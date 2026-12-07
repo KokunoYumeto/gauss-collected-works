@@ -4,6 +4,14 @@ Original-language LaTeX editions and modern English and German translations of G
 
 **Read in translation:** [English collection — 4997 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-english-german-2026-11-11g/Gauss_Collected_English.pdf) · [German collection — 5144 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-english-german-2026-11-11g/Gauss_Werke_Deutsch.pdf)
 
+## On Hexagon
+
+Each volume is also deposited on [Hexagon](https://hexagonmath.org), one deposit per volume: the original text with its English and modern German translations, in one PDF. Texts whose rights belong to their authors or heirs (see [Rights](#rights)) are left out of the deposits and stay here.
+
+| Volume | Deposit | Published |
+|---|---|---|
+| I (1863): *Disquisitiones Arithmeticae* | [hexagon:2612.00714](https://hexagonmath.org/2612.00714) | 7 December 2026 |
+
 ## Original-language editions
 
 The twelve current readers contain 6,932 PDF pages, including modern notices.
@@ -115,6 +123,12 @@ The title vignettes in Volumes I, III, IV, VIII and IX use the matching unsigned
 Volume VIII was AI-translated into English and modern German and typeset by OpenAI GPT-6.1 Sol (Ultra). The original-language transcription and editable mathematical drawings were produced by OpenAI GPT-6 Astra (Ultra).
 
 These editions are freely available for study and teaching.
+
+## Rights
+
+Gauss's own texts, and the texts of the editors and authors of these volumes who died in 1955 or earlier and whose texts were first published in 1930 or earlier, are in the public domain. Our transcriptions, translations, corrections and typesetting were produced by AI; where any right of ours exists in them, it is dedicated to the public domain under CC0 1.0.
+
+Some texts in these volumes are by later scholars whose rights belong to them or their heirs: Alexander Ostrowski's essay in Volume X.2, Harald Geppert's essay in Volume X.2 (first published in 1933), and Clemens Schaefer's remarks in Volume XI.1 (with the contributions of H. Boegehold he credits). For these texts: the rights in the original work belong to its author or the author's representatives or heirs. Our transcription, translation, corrections and typesetting were produced by AI. They have no human author and, in our understanding, are not protected by copyright; where any right of ours exists nonetheless, it is dedicated to the public domain under CC0 1.0. All of this work reproduces or translates the original work, so nothing here licenses or authorizes any reproduction, translation or other use of that work. This edition is published for educational, non-profit purposes, and we claim no rights we do not hold. If you hold rights in this work and object to its publication here, please open a GitHub issue and we will take it down.
 
 Earlier publications in the [manuscript collection](https://github.com/KokunoYumeto/modern-latex-manuscripts): [original-language edition](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/tag/gauss-original-language-2026-10-24), [English and German edition](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/tag/gauss-english-german-2026-10-24h), [later English and German edition](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/tag/gauss-english-german-2026-10-31i).
 
