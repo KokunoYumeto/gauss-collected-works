@@ -4,7 +4,7 @@ Historical author: Carl Friedrich Gauss. The historical editors, correspondents,
 
 Source edition: Carl Friedrich Gauss, *Werke*, Band VII, 1906. The historical titles and references identify the original publications collected in this volume.
 
-AI-transcribed text, AI-produced source comparisons, and AI-created editable mathematical drawings, where present: OpenAI GPT-6 Astra, Ultra. This credit concerns the modern encoding and does not replace historical authorship. No human or independent review is claimed.
+AI-transcribed text, AI-produced source comparisons, and AI-created editable mathematical drawings, where present: OpenAI GPT-6 Astra, max. This credit concerns the modern encoding and does not replace historical authorship. No human or independent review is claimed.
 
 The collected work is *Theoria motus corporum coelestium in sectionibus conicis solem ambientium*, Hamburg, 1809. Digital witness: [Göttinger Digitalisierungszentrum, PPN236008730](https://gdz.sub.uni-goettingen.de/id/PPN236008730).
 

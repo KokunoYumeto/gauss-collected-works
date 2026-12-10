@@ -6,7 +6,7 @@ Historical wording, spelling, expressions, figure labels and references are reta
 
 Build source.tex with XeLaTeX twice. Packages and fonts are declared in common.tex, including TikZ and Latin Modern OpenType fonts. The PowerShell helper acquires the shared TeX mutex once without waiting and holds it through both passes. On another operating system, run the two XeLaTeX passes serially. The build emits spacing and package notices; no clipping was observed in the checked reader.
 
-Historical author: Carl Friedrich Gauss. Historical editorial credits remain in the text. Modern transcription, diagram reconstruction and checking used OpenAI GPT-6 Astra with Ultra reasoning effort. Source comparison and render checking were not independent review. Damaged printing contours and exact historical typeface identity remain qualified.
+Historical author: Carl Friedrich Gauss. Historical editorial credits remain in the text. Modern transcription, diagram reconstruction and checking used OpenAI GPT-6 Astra with max reasoning effort. Source comparison and render checking were not independent review. Damaged printing contours and exact historical typeface identity remain qualified.
 
 The archive contains the complete LaTeX build inputs and the portrait. Its matching reader PDF is supplied separately.
 

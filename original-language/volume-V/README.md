@@ -4,7 +4,7 @@
 
 Historical physical writings through native leaf 648, including the Allgemeine Theorie des Erdmagnetismus, historical remarks, contents and imprint. The geographical V/R map remains excluded.
 
-Historical authorship includes Carl Friedrich Gauss and the named correspondents and editors, including Ernst Schering. The inherited transcription and typesetting are credited to OpenAI GPT-6 Astra (Ultra); AI-produced source comparisons and corrections also include GPT-6.1 Sol at reasoning effort ultra. The exact scope of these contributions is retained in the source package.
+Historical authorship includes Carl Friedrich Gauss and the named correspondents and editors, including Ernst Schering. The inherited transcription and typesetting are credited to OpenAI GPT-6 Astra (max); AI-produced source comparisons and corrections also include GPT-6.1 Sol at reasoning effort ultra. The exact scope of these contributions is retained in the source package.
 
 Source edition: *Carl Friedrich Gauss, Werke*, Volume V, 1867; [Göttinger Digitalisierungszentrum, PPN236006339](https://gdz.sub.uni-goettingen.de/id/PPN236006339). Exact witnesses, inherited credits and qualified readings are retained in the reader and source package. No human or independent review is claimed. Modern fonts and reflow represent the historical content without claiming historical type identity.
 

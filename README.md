@@ -120,7 +120,7 @@ The text follows the [Göttingen State and University Library copy (GDZ PPN23601
 
 The title vignettes in Volumes I, III, IV, VIII and IX use the matching unsigned image from the [1870 second printing of *Werke* I](https://commons.wikimedia.org/w/index.php?oldid=1179960952), digitized from the University of California Libraries copy and marked [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/). The historical Göttingen editions remain the textual witnesses.
 
-Volume VIII was AI-translated into English and modern German and typeset by OpenAI GPT-6.1 Sol (Ultra). The original-language transcription and editable mathematical drawings were produced by OpenAI GPT-6 Astra (Ultra).
+Volume VIII was AI-translated into English and modern German and typeset by OpenAI GPT-6.1 Sol (Ultra). The original-language transcription and editable mathematical drawings were produced by OpenAI GPT-6 Astra (max).
 
 These editions are freely available for study and teaching.
 

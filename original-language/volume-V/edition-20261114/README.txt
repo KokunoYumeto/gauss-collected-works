@@ -17,4 +17,4 @@ Prose, formulas, tables, historical notes, and the twelve included mathematical 
 
 Build source.tex with XeLaTeX twice. The named TeX packages and Latin Modern OpenType fonts are required. The PowerShell helper makes one non-waiting attempt to acquire the shared TeX mutex and holds it throughout both passes. On other operating systems, run the two passes serially.
 
-Historical author: Carl Friedrich Gauss. Modern transcription, editable drawings and checking used OpenAI GPT-6 Astra with Ultra reasoning effort. The Copenhagen and Mailand text, the two Erläuterungen excerpts, and the historical page apparatus on native leaves 351–561 received source comparison and typesetting with OpenAI GPT-6.1 Sol with Ultra reasoning effort.
+Historical author: Carl Friedrich Gauss. Modern transcription, editable drawings and checking used OpenAI GPT-6 Astra with max reasoning effort. The Copenhagen and Mailand text, the two Erläuterungen excerpts, and the historical page apparatus on native leaves 351–561 received source comparison and typesetting with OpenAI GPT-6.1 Sol with Ultra reasoning effort.

@@ -6,7 +6,7 @@ Original wording, spelling, mathematical expressions and source differences are 
 
 Build source.tex with XeLaTeX twice. Required packages are listed in common.tex, including fontspec, TikZ and Latin Modern OpenType fonts. The PowerShell helper takes the shared TeX mutex once without waiting and holds it through both passes. On another operating system, run the two XeLaTeX passes serially. Some mathematical font sizes use substitutions, and the build emits spacing and package notices; no clipping was observed in the checked reader.
 
-Historical author: Carl Friedrich Gauss. Historical editorial credits remain in the text. Modern transcription, diagram reconstruction and checking used OpenAI GPT-6 Astra with Ultra reasoning effort. The source comparison and render checking were not independent review; damaged glyphs and historical typeface identity remain qualified.
+Historical author: Carl Friedrich Gauss. Historical editorial credits remain in the text. Modern transcription, diagram reconstruction and checking used OpenAI GPT-6 Astra with max reasoning effort. The source comparison and render checking were not independent review; damaged glyphs and historical typeface identity remain qualified.
 
 The archive contains the actual LaTeX build inputs and the portrait. The matching reader PDF is supplied separately.
 

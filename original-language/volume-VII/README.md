@@ -328,7 +328,7 @@ The comma following the unbarred cube-root quotient in the third article retains
 
 Source: Carl Friedrich Gauss, *Werke*, Band VII, Göttingen and Leipzig, 1906; *Theoria motus corporum coelestium in sectionibus conicis solem ambientium*, Hamburg, 1809. Digital copy: [Göttinger Digitalisierungszentrum, PPN236008730](https://gdz.sub.uni-goettingen.de/id/PPN236008730).
 
-Transcription and source comparison: OpenAI GPT-6 Astra at reasoning effort ultra. Historical authorship remains with Carl Friedrich Gauss.
+Transcription and source comparison: OpenAI GPT-6 Astra at reasoning effort max. Historical authorship remains with Carl Friedrich Gauss.
 
 ## Build
 

@@ -16,7 +16,7 @@ Die von F. Klein unterzeichneten Bemerkungen nennen Fricke für Arithmetik, Alge
 
 Im Göttinger Scan fehlt der rechte Teil der historischen Seite 95 (Vorlagenblatt 102). Die alternative Aufnahme auf Blatt 52 im Kyushu-Digitalisat liefert den fehlenden Text, die Formeln und Frickes Unterschrift. Das Verhältnis der fotografierten Exemplare zueinander ist ungeklärt. Das Kyushu-Manifest kennzeichnet das eigene Digitalisat als **Public Domain** und nennt **Kyushu University Library Collections** als Quellenangabe. [Kyushu-Katalog](https://hdl.handle.net/2324/410995) · [Aufnahme auf Blatt 52](https://catalog.lib.kyushu-u.ac.jp/image/410995/canvas/p52) · [Rechteangabe und Quellenvermerk](https://catalog.lib.kyushu-u.ac.jp/image/manifest/1/820/410995.json)
 
-Die zugrunde liegende LaTeX-Transkription und die bearbeitbaren Zeichnungen wurden 2026 mit OpenAI GPT-6 Astra (Ultra) von KI erstellt. Die deutsche Fassung wurde 2026 mit OpenAI GPT-6.1 Sol (Ultra) KI-übersetzt und sprachlich modernisiert. Grundlage ist `Gauss_Werke_Band_VIII_LaTeX.zip` mit der SHA-256-Prüfsumme `308f50749cdbf971f447662cb6a3ea41f8db2e1c7cac16673ab148a5eaeb2ef0`.
+Die zugrunde liegende LaTeX-Transkription und die bearbeitbaren Zeichnungen wurden 2026 mit OpenAI GPT-6 Astra (max) von KI erstellt. Die deutsche Fassung wurde 2026 mit OpenAI GPT-6.1 Sol (Ultra) KI-übersetzt und sprachlich modernisiert. Grundlage ist `Gauss_Werke_Band_VIII_LaTeX.zip` mit der SHA-256-Prüfsumme `308f50749cdbf971f447662cb6a3ea41f8db2e1c7cac16673ab148a5eaeb2ef0`.
 
 ## Lesetext setzen
 

@@ -9,7 +9,7 @@ Prose, formulas, tables, historical notes, and the ten included mathematical dra
 
 Build source.tex with XeLaTeX twice. The named TeX packages and Latin Modern OpenType fonts are required. The PowerShell helper makes one non-waiting attempt to acquire the shared TeX mutex and holds it throughout both passes. On other operating systems, run the two passes serially.
 
-Historical author: Carl Friedrich Gauss. Modern transcription, editable drawings and checking used OpenAI GPT-6 Astra with Ultra reasoning effort. Checking took place within the same working session; it was not independent or human review.
+Historical author: Carl Friedrich Gauss. Modern transcription, editable drawings and checking used OpenAI GPT-6 Astra with max reasoning effort. Checking took place within the same working session; it was not independent or human review.
 
 
 This is an AI-transcribed original-language edition with AI-produced typesetting. Historical authorship and inherited editorial contributions retain their printed credits. Authorship, source identity and rights notices appear in RIGHTS_AND_CREDITS.md.
