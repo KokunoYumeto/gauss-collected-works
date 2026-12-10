@@ -183,7 +183,7 @@ Historical sources: Carl Friedrich Gauss, *Werke*, Volume I, Göttingen, 1863;
 Volume II, second printing, Göttingen, 1876. The *Disquisitiones Arithmeticae*
 was first published in Leipzig in 1801. The [original-language Volume-I edition](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/tag/gauss-volume-i-editable-2026-10-10) is available separately.
 
-AI-translated into English and German using OpenAI GPT-6.1 Sol; AI-produced typesetting.
+AI-translated into English and German using OpenAI GPT-6.1 Sol at reasoning effort max; AI-produced typesetting.
 
 The originally German Fragments III–IV and VIII–X, the geometric notes and the historical remarks are rendered in modern German in the German reader. Their historical originals are supplied separately in the source package.
 
@@ -231,9 +231,9 @@ For this work, related English elimination, expression, substitution and geometr
 
 For these texts, related English expression, substitution and mathematical-argument usage in James Caddall Morehead and Adam Miller Hiltebeitel’s 1902 translation, and related German quantity, substitution, equation and expression usage in H. Maser’s 1889 translation and edition, were consulted. These are not parallel translations or attestations of historical wording, chronology or printing details, and are not authority for the formulas. No human running prose or modern formulas from these references are adopted. All earlier human credits, exact source versions and URLs are retained.
 
-For the First Part, related English mathematical-expression, substitution and argument usage in James Caddall Morehead and Adam Miller Hiltebeitel’s 1902 translation, and related German quantity, equation, substitution and argument usage in H. Maser’s 1889 translation and edition, were consulted. The opening source component of Gauss’s German notice of 26 February 1821 was consulted for related error and probability terminology. These are not parallel translations of the observation theory, numerical checks, attestations of its historical phrases or authority for its formulas and proofs. No human running prose or modern formulas are adopted. Historical source encoding and typesetting are credited to OpenAI GPT-6 Astra, Ultra; the translations and their typesetting are AI-produced using OpenAI GPT-6.1 Sol. All earlier scholarly credits, exact source versions and URLs are retained.
+For the First Part, related English mathematical-expression, substitution and argument usage in James Caddall Morehead and Adam Miller Hiltebeitel’s 1902 translation, and related German quantity, equation, substitution and argument usage in H. Maser’s 1889 translation and edition, were consulted. The opening source component of Gauss’s German notice of 26 February 1821 was consulted for related error and probability terminology. These are not parallel translations of the observation theory, numerical checks, attestations of its historical phrases or authority for its formulas and proofs. No human running prose or modern formulas are adopted. Historical source encoding and typesetting are credited to OpenAI GPT-6 Astra, Ultra; the translations and their typesetting are AI-produced using OpenAI GPT-6.1 Sol at reasoning effort max. All earlier scholarly credits, exact source versions and URLs are retained.
 
-For the Second Part, related English expression, substitution, quantity and argument usage in James Caddall Morehead and Adam Miller Hiltebeitel’s 1902 translation, and related German quantity, equation, substitution and argument usage in H. Maser’s 1889 translation and edition, were consulted. These are not parallel translations of the observation theory, numerical checks, attestations of its historical phrases, or authority for its formulas, fourth moments or proofs. No human running prose or modern formulas are adopted. Historical source encoding and typesetting are credited to OpenAI GPT-6 Astra, Ultra; the translations and their typesetting are AI-produced using OpenAI GPT-6.1 Sol. All earlier scholarly credits, exact source versions and URLs are retained.
+For the Second Part, related English expression, substitution, quantity and argument usage in James Caddall Morehead and Adam Miller Hiltebeitel’s 1902 translation, and related German quantity, equation, substitution and argument usage in H. Maser’s 1889 translation and edition, were consulted. These are not parallel translations of the observation theory, numerical checks, attestations of its historical phrases, or authority for its formulas, fourth moments or proofs. No human running prose or modern formulas are adopted. Historical source encoding and typesetting are credited to OpenAI GPT-6 Astra, Ultra; the translations and their typesetting are AI-produced using OpenAI GPT-6.1 Sol at reasoning effort max. All earlier scholarly credits, exact source versions and URLs are retained.
 
 ## Translation sources and terminology
 
@@ -275,7 +275,7 @@ Crystallographic terminology references: Ian O. Angell and Moreton Moore, *Proje
 
 ## AI authorship and sources
 
-These English and German editions are AI-translated using OpenAI GPT-6.1 Sol, with AI-produced typesetting. Gauss is the author of the historical mathematical text; signed historical editorial contributions retain their authorship. The named human translations and writings cited above are credited for their stated terminology and usage roles.
+These English and German editions are AI-translated using OpenAI GPT-6.1 Sol at reasoning effort max, with AI-produced typesetting. Gauss is the author of the historical mathematical text; signed historical editorial contributions retain their authorship. The named human translations and writings cited above are credited for their stated terminology and usage roles.
 
 These editions are freely available for study and teaching.
 

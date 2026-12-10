@@ -7,7 +7,7 @@ The collected edition contains historical brackets describing ephemerides that i
 
 Prose, formulas, numerical tables, headings, thirty-seven historical notes, fourteen printed altar-and-flame symbols, seven printed comet symbols, eight partly unidentified marks, and the optical diagram are editable LaTeX. The sole image is the historical portrait. Historical spellings, punctuation, blank cells and printed numerical irregularities are retained. Contemporary fonts represent historical glyphs; this is not a typographic facsimile. Ambiguous and damaged marks require qualified readings. An inherited CMEX10 font lacks a PDF ToUnicode map, so not every mathematical glyph has a complete Unicode extraction mapping.
 
-AI transcription and source checking: GPT-6 Astra. No human or independent-model review is claimed.
+AI transcription and source checking: GPT-6 Astra at reasoning effort ultra. No human or independent-model review is claimed.
 
 Build requirements: XeLaTeX, the packages named in common.tex and source.tex, Latin Modern OpenType fonts, Times New Roman and Segoe UI Symbol. Run build.ps1 with xelatex on PATH, or run xelatex twice on source.tex. The PowerShell helper uses the shared TeX mutex and exits immediately if another build holds it.
 

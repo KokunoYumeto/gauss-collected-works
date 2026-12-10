@@ -1,8 +1,8 @@
 """Repair CMEX character mappings without changing page graphics.
 
 Derived from the original-language Gauss Volume VII PDF mapping by
-OpenAI GPT-6 Astra, with delimiter extensions and existing-map repair
-by OpenAI GPT-6.1 Sol.
+OpenAI GPT-6 Astra at reasoning effort ultra, with delimiter extensions and existing-map repair
+by OpenAI GPT-6.1 Sol at reasoning effort ultra.
 
 Usage: python pdf_text_mapping.py input.pdf output.pdf
 Requires PyMuPDF and fontTools. The output must be a new file.

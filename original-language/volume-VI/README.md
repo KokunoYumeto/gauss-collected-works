@@ -4,7 +4,7 @@
 
 Historical content of the supplied 1874 collected volume through printed page 664 and the printer imprint.
 
-Carl Friedrich Gauss is the author of the collected astronomical writings; Ernst Schering and the other historical contributors retain their printed credits. The inherited LaTeX transcription and typesetting are credited to OpenAI GPT-6 Astra. Source comparisons and LaTeX corrections are AI-produced, including work by GPT-6.1 Sol.
+Carl Friedrich Gauss is the author of the collected astronomical writings; Ernst Schering and the other historical contributors retain their printed credits. The inherited LaTeX transcription and typesetting are credited to OpenAI GPT-6 Astra at reasoning effort ultra. Source comparisons and LaTeX corrections are AI-produced, including work by GPT-6.1 Sol at reasoning effort ultra.
 
 Source edition: *Carl Friedrich Gauss, Werke*, Volume VI, 1874; [Göttinger Digitalisierungszentrum, PPN236007467](https://gdz.sub.uni-goettingen.de/id/PPN236007467). Exact witnesses, inherited credits and qualified readings are retained in the reader and source package. No human or independent review is claimed. Modern fonts and reflow represent the historical content without claiming historical type identity.
 

@@ -25,6 +25,6 @@ On printed p. 291 (source leaf 296), the first April 13 observation has a raised
 
 The principal digitization's notice is reproduced in SOURCE_NOTICES.txt and in the reader's separate digitization source notice.
 
-The inherited LaTeX transcription and typesetting are credited to OpenAI GPT-6 Astra. Source comparisons and LaTeX corrections are AI-produced, including work by GPT-6.1 Sol.
+The inherited LaTeX transcription and typesetting are credited to OpenAI GPT-6 Astra at reasoning effort ultra. Source comparisons and LaTeX corrections are AI-produced, including work by GPT-6.1 Sol at reasoning effort ultra.
 
 Build requirements: XeLaTeX, the packages named in common.tex and source.tex, Latin Modern OpenType fonts, Times New Roman and Segoe UI Symbol. Run build.ps1 with xelatex on PATH, or run xelatex twice on source.tex. The PowerShell helper uses the shared TeX mutex and exits immediately if another build holds it.

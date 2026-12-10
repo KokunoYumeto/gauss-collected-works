@@ -1,4 +1,4 @@
-# Adapted from the original-language Volume VIII reader assembler by OpenAI GPT-6 Astra.
+# Adapted from the original-language Volume VIII reader assembler by OpenAI GPT-6 Astra at reasoning effort ultra.
 """Build one reader from typeset, editable LaTeX components."""
 from pathlib import Path
 import argparse,json
