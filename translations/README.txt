@@ -231,7 +231,7 @@ https://catalog.lib.kyushu-u.ac.jp/image/410995/canvas/p52
 https://catalog.lib.kyushu-u.ac.jp/image/manifest/1/820/410995.json
 
 OpenAI GPT-6 Astra (max) produced the original-language AI transcription
-and editable drawings in 2026. OpenAI GPT-6.1 Sol (Ultra) AI-translated the
+and editable drawings in 2026. OpenAI GPT-6.1 Sol (max) AI-translated the
 English and modern German editions and produced their typesetting in 2026.
 The source is
 Gauss_Werke_Band_VIII_LaTeX.zip, SHA-256
@@ -260,7 +260,7 @@ L. Krüger prepared the 1903 volume with A. Börsch’s assistance, M. Brendel
 directed the general editorial work, and F. Klein signed the closing
 remarks. H. C. Schumacher’s introduction, Hartmann’s credit in the station
 observations, and the quotation from Goldschmidt retain their attribution.
-Lieutenant J. Gauss devised the Hanover map. OpenAI GPT-6.1 Sol (Ultra) AI-
+Lieutenant J. Gauss devised the Hanover map. OpenAI GPT-6.1 Sol (max) AI-
 translated and AI-typeset both editions, with editable LaTeX text, formulas,
 tables, and diagrams.
 https://gdz.sub.uni-goettingen.de/id/PPN23601515X

@@ -16,7 +16,7 @@ F. Klein’s signed notice credits Fricke with arithmetic, algebra, and analysis
 
 The Göttingen scan cuts off the right-hand portion of historical page 95 (source leaf 102). The alternative photograph on Kyushu canvas 52 supplies the missing text, formulas, and Fricke signature. The physical relationship of the photographed copies remains unestablished. The Kyushu manifest marks its digitized item **Public Domain** and gives the attribution **Kyushu University Library Collections**. [Kyushu catalogue](https://hdl.handle.net/2324/410995) · [Canvas 52](https://catalog.lib.kyushu-u.ac.jp/image/410995/canvas/p52) · [Rights and attribution](https://catalog.lib.kyushu-u.ac.jp/image/manifest/1/820/410995.json)
 
-OpenAI GPT-6 Astra (max) produced the underlying AI transcription and editable drawings in 2026. OpenAI GPT-6.1 Sol (Ultra) AI-translated the English edition in 2026. The source transcription is `Gauss_Werke_Band_VIII_LaTeX.zip`, SHA-256 `308f50749cdbf971f447662cb6a3ea41f8db2e1c7cac16673ab148a5eaeb2ef0`.
+OpenAI GPT-6 Astra (max) produced the underlying AI transcription and editable drawings in 2026. OpenAI GPT-6.1 Sol (max) AI-translated the English edition in 2026. The source transcription is `Gauss_Werke_Band_VIII_LaTeX.zip`, SHA-256 `308f50749cdbf971f447662cb6a3ea41f8db2e1c7cac16673ab148a5eaeb2ef0`.
 
 ## Build the reader
 

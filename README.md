@@ -98,7 +98,7 @@ English and German translations of a growing part of the collected works, with r
   divisions, editorial remarks, errata and additions, contents and publisher’s advertisement.
 - **Volume IX**, the complete 1903 geodesy volume, with the historical preliminaries and pp. 1–528,
   the Hanover foldout map, the final blank leaf, and the publisher’s advertisement. OpenAI GPT-6.1 Sol
-  (Ultra) AI-translated and AI-typeset both editions. [Volume IX sources and title-vignette credit](docs/english-german.md#volume-ix).
+  (max) AI-translated and AI-typeset both editions. [Volume IX sources and title-vignette credit](docs/english-german.md#volume-ix).
 
 The translations keep Gauss's formulations, hypotheses, qualifications, formulas and numerical values, including
 printed irregularities and unfinished passages; the remarks of the historical editors (Schering, Dedekind and others)
@@ -120,7 +120,7 @@ The text follows the [Göttingen State and University Library copy (GDZ PPN23601
 
 The title vignettes in Volumes I, III, IV, VIII and IX use the matching unsigned image from the [1870 second printing of *Werke* I](https://commons.wikimedia.org/w/index.php?oldid=1179960952), digitized from the University of California Libraries copy and marked [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/). The historical Göttingen editions remain the textual witnesses.
 
-Volume VIII was AI-translated into English and modern German and typeset by OpenAI GPT-6.1 Sol (Ultra). The original-language transcription and editable mathematical drawings were produced by OpenAI GPT-6 Astra (max).
+Volume VIII was AI-translated into English and modern German and typeset by OpenAI GPT-6.1 Sol (max). The original-language transcription and editable mathematical drawings were produced by OpenAI GPT-6 Astra (max).
 
 These editions are freely available for study and teaching.
 
