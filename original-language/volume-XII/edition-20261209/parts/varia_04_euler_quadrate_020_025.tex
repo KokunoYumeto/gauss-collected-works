@@ -1,0 +1,142 @@
+\clearpage\begingroup\setlength{\emergencystretch}{3em}\tolerance=1000
+\SourceLeaf{20}\NoSourceHead
+\begin{center}{\large\textbf{4.\ \ Eulersche (magische) Quadrate.}}\end{center}
+
+\begin{center}{\footnotesize [Briefwechsel zwischen \textsc{Gauss} und \textsc{Schumacher} IV, Altona 1862, S\SourceUncertain{.}{no point} 61--65, 80\SourceUncertain{--}{no dash} 81.]}\end{center}
+
+\begin{center}[1.]\end{center}
+\begin{center}\textsc{Schumacher} an \textsc{Gauss}.\quad 12. März 1842\end{center}
+
+\{Ich sende Ihnen, mein theuerster Freund, ein paar Kleinigkeiten von \textsc{Clausen}.
+
+1\ \ .\ \ .\ \ .\ \ .
+
+2\ \ .\ \ .\ \ .\ \ .
+
+3\ \ Ist eine Art magisches Quadrat.\ \ Man schreibt auf \(n\) Zettel \(A\) und bei \(A\) die natürlichen Zahlen von 1 bis \(n\), ebenso auf \(n\) Zettel \(B\) und die natürlichen Zahlen von 1 bis \(n\), und so fort bis man \(n\) Buchstaben hat.\ \ Aus diesen \(nn\) Zetteln soll ein Quadrat gelegt werden, mit der Bedingung, dass sowohl in jeder horizontalen, als verticalen Reihe \textls[120]{alle} Buchstaben und alle Zahlen vorkommen.\ \ Für \(n=2\) ist dies unmöglich\SourceUncertain{.}{,} für \(n=3\) leicht, und ich glaubte früher von Ihnen verstanden zu haben, dass es auch für \(n=4\) unmöglich sei, muss mich aber geirrt haben, da \textsc{Clausen} mir beifolgende Auf-
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[line width=1.6pt] (-0.6,-0.6) rectangle (4.6,4.6);
+\draw[line width=0.8pt] (0,0) rectangle (4,4);
+\foreach \i in {1,2,3}{\draw[line width=0.8pt] (\i,0) -- (\i,4); \draw[line width=0.8pt] (0,\i) -- (4,\i);}
+\node at (0.5,3.5) {\sffamily A{\small 4}};
+\node at (1.5,3.5) {\sffamily B{\small 1}};
+\node at (2.5,3.5) {\sffamily C{\small 2}};
+\node at (3.5,3.5) {\sffamily D{\small 3}};
+\node at (0.5,2.5) {\sffamily C{\small 1}};
+\node at (1.5,2.5) {\sffamily D{\small 4}};
+\node at (2.5,2.5) {\sffamily A{\small 3}};
+\node at (3.5,2.5) {\sffamily B{\small 2}};
+\node at (0.5,1.5) {\sffamily D{\small 2}};
+\node at (1.5,1.5) {\sffamily C{\small 3}};
+\node at (2.5,1.5) {\sffamily B{\small 4}};
+\node at (3.5,1.5) {\sffamily A{\small 1}};
+\node at (0.5,0.5) {\sffamily B{\small 3}};
+\node at (1.5,0.5) {\sffamily A{\small 2}};
+\node at (2.5,0.5) {\sffamily D{\small 1}};
+\node at (3.5,0.5) {\sffamily C{\small 4}};
+\end{tikzpicture}
+
+{\small\textbf{Figur 1.}}
+\end{center}
+\clearpage\SourceLeaf{21}\HistoricalHead{14}{L}{VARIA.}
+\noindent lösung brachte. Darf ich fragen, wenn sonst die Untersuchung Ihnen keine Mühe macht, für welche Werthe von \(n\) (das nur eine ganze Zahl sein kann) es unmöglich ist?
+
+\bigskip\Needspace{13\baselineskip}
+\begin{center}[2.]\end{center}
+\begin{center}\textsc{Gauss} an \textsc{Schumacher}.\quad Göttingen, 2. April 1842.\end{center}
+Von den verschiedenen \textsc{Clausen}’schen Sachen, die Sie, mein theuerster Freund, in einem Ihrer letzten Briefe mitgetheilt haben, habe ich nur der dritten einige Minuten zuwenden können. Dass ich jemahls behauptet haben sollte, die fragliche Aufgabe werde für \(n=4\) unmöglich, kann ich schlechterdings nicht glauben, da man sogar beim ersten Blick erkannt hat, dass Hr. \textsc{Clausen} die Bedingungen sogar noch zu enge gestellt hat. Man muss nemlich noch die beifügen, dass auch in den beiden Diagonalen alle \(ABCD\) und alle 1234 vorkommen sollen, was in dem von Ihnen mitgetheilten Diagramm nicht zutrifft, aber sehr leicht zu erreichen ist. Z. B. (die erste Zeile nach \textsc{Clausen} beibehaltend)
+
+\begin{center}
+\begin{tikzpicture}[x=1.1cm,y=1.1cm]
+\draw[line width=1.6pt] (-0.42,-0.43) rectangle (4.42,4.40);
+\draw[line width=0.7pt] (0,0) grid[step=1] (4,4);
+\node at (0.5,3.5) {\textsf{A4}};
+\node at (1.5,3.5) {\textsf{B1}};
+\node at (2.5,3.5) {\textsf{C2}};
+\node at (3.5,3.5) {\textsf{D3}};
+\node at (0.5,2.5) {\textsf{C3}};
+\node at (1.5,2.5) {\textsf{D2}};
+\node at (2.5,2.5) {\textsf{A1}};
+\node at (3.5,2.5) {\textsf{B4}};
+\node at (0.5,1.5) {\textsf{D1}};
+\node at (1.5,1.5) {\textsf{C4}};
+\node at (2.5,1.5) {\textsf{B3}};
+\node at (3.5,1.5) {\textsf{A2}};
+\node at (0.5,0.5) {\textsf{B2}};
+\node at (1.5,0.5) {\textsf{A3}};
+\node at (2.5,0.5) {\textsf{D4}};
+\node at (3.5,0.5) {\textsf{C1}};
+\end{tikzpicture}
+
+\smallskip{\small\textbf{Figur} 2.}
+\end{center}
+
+Aus jeder gegebenen Auflösung kann man unmittelbar 575 andere erhalten, indem man die Elemente \(ABCD\) auf beliebige Art vertauschen kann, u[nd] daneben wieder auf beliebige Art die Elemente 1, 2, 3, 4. Dann können Sie jede Seite auch zur oberen machen und auch jede Auflösung im Spiegel eine andere geben lassen. Das eigentlich interessante der Aufgabe besteht darin, dass jede Auflösung ein wirkliches magisches Quadrat gibt, indem Sie
+\clearpage\SourceLeaf{22}\HistoricalHead{15}{R}{EULERSCHE (MAGISCHE) QUADRATE.}
+\noindent \(A=0\), \(B=4\), \(C=8\), \(D=12\)[\begingroup\renewcommand{\thefootnote}{*)}\footnotemark\renewcommand{\thefootnote}{[*)}\footnotetext{\textsc{Gauss} schrieb zuerst »\(D=4\)« und korrigierte dann die 4 in 16; in der Handschrift steht neben dieser Zahl, wahrscheinlich von \textsc{Schumacher}s Hand »(12?)«, was in der Tat dem nachfolgenden Schema entspricht.]}\endgroup] (für \(n=4\)) setzen und die beiden zusammenstehenden Elemente addiren, wodurch also obiges Diagr[amm] gibt
+\begin{center}
+\begin{tabular}{@{}r@{\quad}r@{\quad}r@{\quad}r@{}}
+4. & 5. & 10. & 15\\
+11. & 14. & 1. & 8\\
+13. & 12. & 7. & 2\\
+6. & 3. & 16. & 9.
+\end{tabular}
+\end{center}
+Ob aber auch das Umgekehrte allgemein gilt, nemlich, dass es keine andere magische Quadrate gibt, als die aus dieser Quelle abgeleitet werden können, wird wohl etwas schwerer zu entscheiden. Wenn ich nicht irre, findet sich in dem von \textsc{Mollweide} besorgten Bande von \textsc{Klügel}'s mathem. Wörterbuch\begingroup\renewcommand{\thefootnote}{**)}\footnotemark\renewcommand{\thefootnote}{[**)}\footnotetext{G. S. \textsc{Klügel}, \textit{Mathematisches Worterbuch,} 1. Abtheilung, 4. Theil, 1823, S. 13--46, Artikel »Quadrat, magisches«.]}\endgroup{} ein langer Artikel über magische Quadrate u[nd] auch eine besondere Dissertation von \textsc{Mollweide}\begingroup\renewcommand{\thefootnote}{***)}\footnotemark\renewcommand{\thefootnote}{[***)}\footnotetext{C. B. \textsc{Mollweide}, \textit{De quadratis magicis commentatio,} Lipsiae 1816.]}\endgroup{} über diesen Gegenstand. Mir fehlt es an Zeit, darüber jetzt Nachforschungen zu machen.
+
+\noindent .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .
+
+\bigskip\Needspace{13\baselineskip}
+\begin{center}[3.]\end{center}
+\begin{center}\textsc{Schumacher} an \textsc{Gauss}.\quad Altona, 5. April 1842.\end{center}
+\noindent (.\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\par
+\indent Vielen Dank für Ihre Belehrungen über die Quadrate mit doppelten Elementen. Eine Frau v. \textsc{Rosenkranz} in Kopenhagen beschäftigte sich damit, und ich meine, dass Sie 1826 bei meiner Durchreise durch Göttingen mir Fälle genannt hätten, bei denen das Problem unmöglich sei, namentlich meinte ich dies für \(n=4\), \textls[120]{aber ich kann mich sehr gut irren}. Ist \(n=2\) denn der einzige unmögliche Fall?
+
+\noindent .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .)
+\clearpage\SourceLeaf{23}\HistoricalHead{16}{L}{VARIA.}
+\bigskip\Needspace{13\baselineskip}
+\begin{center}[4.]\end{center}
+\begin{center}\textsc{Schumacher} an \textsc{Gauss}.\quad Altona, 10. August 1842.\end{center}
+\indent\{.\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\par
+\textsc{Clausen} ist noch hier, und wird erst in 14 Tagen reisen. Er hat unterdessen über die magischen Quadrate mit doppelten Characteren gearbeitet, deren Sie sich wohl aus unserer Correspondenz vor etwa einem halben Jahre erinnern (z. B. aus 9 kleinen, mit \(a\)\,1, \(a\)\,2, \(a\)\,3, \(b\)\,1, \(b\)\,2, \(b\)\,3, \(c\)\,1\SourceUncertain{,}{.} \(c\)\,2, \(c\)\,3 bezeichneten Quadraten ein Quadrat zusammensetzen, in dem jede Horizontal- und Verticalreihe alle Buchstaben und alle Zahlen, aber keinen Character mehr wie einmal enthält) und kann beweisen, dass dies für 6 (6 Buchstaben und 6 Zahlen) \textls[120]{unmöglich} ist, ebenso wie für 2. Er bringt für 6 alle möglichen Fälle auf 17 Grundformen, deren Discussion die Unmöglichkeit ergiebt. Sie haben mir früher auch eine Zahl genannt, bei der es nicht möglich war, (obgleich Sie sich der Sache nicht mehr erinnern\SourceUncertain{)}{}, dies wird auch 6, und nicht 4, wie ich irrthümlich glaubte, gewesen sein. Ich meine, es war 1817 bei meiner Durchreise nach München. \textsc{Clausen} \textls[120]{vermuthet}, dass es für jede Zahl von der Form \(4\,n+2\) unmöglich sei, kann es aber noch nicht beweisen, und glaubt auch nicht, dass ihm überhaupt der Beweis gelingen wird, da nach seiner Meinung die Auflösung dieser Aufgabe mit der Theorie der Combinationen und deren Anwendung auf die analytische \textls[120]{Auflösung der algebraischen Gleichungen} sehr nahe zusammenhängt. Der Beweis der vermutheten Unmöglichkeit für 10, so geführt wie er ihn für 6 geführt hat, würde, wie er sagt, vielleicht für menschliche Kräfte unausführbar sein.
+\par\noindent.\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\}
+
+\bigskip\bigskip
+\begin{center}BEMERKUNGEN.\end{center}
+{\small Das hier in Rede stehende Problem ist bereits von \textsc{Leonhard Euler} näher untersucht und eingehend behandelt worden (»\textit{Recherches sur une nouvelle espèce de quarrés magiques}« [1779]. Verhandelingen uitgegeven door het Genootschap der Wetenschappen te Vlissingen IX, 1782, p. 85--239 \(=\) \textsc{Leonh. Euleri} \textit{Comment. arithm. coll.} Bd. II, 1849, p. 302--361 \(=\) \textsc{Leonhardi Euleri} \textit{Opera omnia}, Series I, Vol. VII, 1923, p. 291--392). Es erscheint dort in einer Fassung, nach der es heute zumeist als das »Problem der \(n^2\) Offiziere« bezeichnet wird. In dieser Fassung und unter Beschränkung auf den von \textsc{Gauss} hier besonders betrachteten Fall \(n=4\) würde es so lauten: »16 Offiziere gehören 4 verschiedenen Regimentern und 4 verschiedenen Chargen an, und zwar in der Weise, dass jedes Regiment durch jede der 4 Chargen\par}
+\clearpage\SourceLeaf{24}\HistoricalHead{17}{R}{BEMERKUNGEN.}\HistoricalFoot{XII.}{3}
+\noindent einmal vertreten ist. Die 16 Offiziere sollen nun in die 4\(\cdot\)4 Felder eines Quadrats so eingeordnet werden, dass jede »Zeile« (Horizontalreihe) und ebenso jede »Spalte« (Vertikalreihe) des Quadrats jedes Regiment und ebenso jede Charge aufweist.«
+
+Der Sonderfall \(n=4\) zumal legt es nahe, der Aufgabe auch folgende Einkleidung zu geben: »Die Asse, Könige, Damen und Buben eines Kartenspiels sollen so in die 4\(\cdot\)4 Felder eines Quadrats eingeordnet werden, dass jede der 4 Zeilen und ebenso jede der 4 Spalten des Quadrats ein Ass, einen König, eine Dame, einen Buben und überdies auch jede der vier »Farben« des Kartenspiels aufweist.«
+
+In derselben Fassung nun, wie \textsc{Euler}, studierte \textsc{Th. Clausen} das Problem, ohne dass jedoch über seine Ergebnisse etwas Weiteres als das von \textsc{Schumacher} in diesen Briefen an \textsc{Gauss} Mitgeteilte bekannt geworden wäre.
+
+Die Forderung des Problems, bei \textsc{Euler} und \textsc{Clausen}, wie gesagt, für alle »\textls[120]{Zeilen}« und »\textls[120]{Spalten}« des Quadrats gestellt, erstreckt \textsc{Gauss} hier nun auch, insbesondre für seinen Fall \(n=4\), auf die \textls[120]{beiden Diagonalen}. Eine Veranlassung zu dieser weiteren Erschwerung lag für \textsc{Euler} umsoweniger vor, als der Fall \(n=6\), von dem er ausging, sich \textls[120]{schon} unter den \textls[120]{leichteren} Problembedingungen, ohne das Diagonalenpostulat also, als \textls[120]{unlösbar} erweist. Andererseits ist es \textsc{Euler} gewiss nicht entgangen, dass in besonderen Fällen Lösungen möglich sind, in denen auch die Diagonalen die sonst nur von den Zeilen und Spalten geforderten Eigenschaften besitzen, für \(n=4\) gibt \textsc{Euler} selbst die beiden einzigen, wesentlich verschiedenen Anordnungen, die für diesen Fall unter den \textsc{Gauss}schen Bedingungen existieren, an, darunter also auch die von \textsc{Gauss} hier gegebene Lösung.
+
+Um einen einfachen Ausdruck zu haben, mögen die hier in Rede stehenden (aus Buchstaben und Zahlen zusammengesetzten) Quadrate -- ohne Rücksicht darauf, ob sie nur den \textsc{Euler}schen oder den weitergehenden \textsc{Gauss}schen Bedingungen genügen -- »\textsc{Euler}sche Quadrate«, wie sie zumeist auch in der Literatur heissen, genannt werden.
+
+Nach den hier wiedergegebenen brieflichen Äusserungen \textsc{Schumacher}s ist anzunehmen, dass die Unmöglichkeit »\textsc{Euler}scher Quadrate« im Falle \(n=6\) auch von \textsc{Gauss} ehemals bemerkt und im Gespräch erwähnt war. Eine solche Äusserung von \textsc{Gauss} glaubt \textsc{Schumacher} bei einer Durchreise durch Göttingen gehört zu haben, und zwar entweder im Jahre 1817 (über \textsc{Schumacher}s damalige Durchreise durch Göttingen s. den Briefw., Bd. I, S. \SourceUncertain{131}{13}) oder im Jahre 1826 (vgl. Briefw., Bd. II, S. 77--79).
+
+Der erste, der für diese Unlösbarkeit des Falles \(n=6\) einen \textls[120]{Beweis} fand, dürfte \textsc{Clausen} gewesen sein. Der erste, der einen solchen Beweis \textls[120]{veröffentlichte}, war \textsc{G. Tarry} (»\textit{Les permutations carrées de base 6}«, Mém. de la Soc. Roy. des Sc. de Liège (3), II, 1900 \SourceUncertain{=}{--} Mathesis (2) X, Juillet 1900, Suppl. p. 23--30, und »\textit{Le problème des 36 officiers}«, Assoc. franç. pour l'avanc. des sc., XXIX, Congrès de Paris 1900, 1\textsuperscript{re} partie, p. 122--123; 2\textsuperscript{e} partie, 1901, p. 170--\SourceUncertain{263}{203}). Nach \textsc{Schumacher}s Angaben muss man übrigens glauben, dass \textsc{Clausen}s Beweis im wesentlichen dasselbe Verfahren wie der \textsc{Tarry}s befolgte, (vgl. \textsc{W. Ahrens}, »\textit{Mathematische Unterhaltungen und Spiele}«, 2. Aufl., Bd. II, 1918, S. 62). Über weitere einschlägige Veröffentlichungen von \textsc{J. Petersen} und \textsc{Ed. Barbette} s. \textsc{Ahrens}, a. a. O.
+
+Wenn \textsc{Clausen} für die von ihm vermutete Unlösbarkeit des Problems im Falle \textls[120]{jedes ungerad-geraden} \(n\) den Beweis von der Seite der Substitutionentheorie und der Algebra her erwartete, so war diese Erwartung in ihm vermutlich durch seine damalige Beschäftigung mit algebraischen Untersuchungen (s. den Briefw. \textsc{Gauss-Schumacher}, Bd. IV, S. 65) rege geworden. Einen Beweisversuch für die Unlösbarkeit des Problems für jedes ungerad-gerade \(n\) veröffentlichte \textsc{P. Wernicke} (»\textit{Das Problem der 36 Offiziere}«, Jahresbericht d. Deutsch. Mathem.-Vereinig., XIX, 1910, S. 264--266), doch hat dieser der Kritik (\textsc{H. F. Mac Neish}, ebenda, XXX, 1921, S. 151--153) nicht standzuhalten vermocht.
+
+Erwähnt sei noch, dass die Darstellung, die \textsc{S. Günther} in der Abhandlung »\textit{Die magischen Quadrate bei \textsc{Gauss}}« (Zeitschr. f. Math. u. Phys., XXI, 1876, Hist.-litt. Abt., S. 61--64) von der Problemfassung
+\clearpage\SourceLeaf{25}\HistoricalHead{18}{L}{VARIA.}
+\noindent bei \textsc{Euler} und bei \textsc{Gauss} gibt, irrtümlich ist (s. darüber \textsc{Ahrens}, »\textit{Mathematische Unterhaltungen und Spiele}«, \textls[120]{erste} Aufl., 1901, S. 401/402).
+
+Wenn \textsc{Gauss} schliesslich in dem letzten Teil des Briefabschnittes das Verhältnis erörtert, in dem die von ihm hier betrachteten, also unsere »\textsc{Euler}schen Quadrate«, zu den eigentlichen »magischen« Zahlenquadraten stehen, so ist dazu folgendes zu bemerken\SourceUncertain{:}{.} Offenbar hat \textsc{Gauss}, wie auch die Schlussworte \SourceUncertain{(}{}»Mir fehlt es an Zeit« .\ .\ .) zu bestätigen scheinen, dieser ganzen, doch nur flüchtig im Briefe erörterten Frage der »\textsc{Euler}schen Quadrate« keine erhebliche Beachtung geschenkt; bei näherer Prüfung würde er sehr leicht solche »magische« Quadrate, die aus jener »Quelle« der »\textsc{Euler}schen Quadrate« \textls[120]{nicht} herleitbar sind, gefunden haben. Für den \textsc{Gauss}schen Spezialfall \(n = 4\) insbesondre ist das Verhältnis der Quadrate beider Kategorien zahlenmässig das folgende\SourceUncertain{:}{.} Eigentlich »magische« Quadrate, d.\,h. Quadrate aus den Zahlen 1 bis 16, gibt es 880 wesentlich verschiedene, von diesen lassen sich \SourceUncertain{304}{301} aus jener »Quelle« der »\textsc{Euler}schen Quadrate« herleiten, während dies bei allen übrigen 576 nicht angeht \SourceUncertain{(}{}s. W. \textsc{Ahrens} in der Zeitschrift »Der Islam«, Bd. \SourceUncertain{14}{11}, 1924, S. 105\,f). Wenn \textsc{Gauss}, wie es nach \textsc{Schumachers} Zeugnis doch scheint, bereits vor Jahren über den Fall \(n \SourceUncertain{=}{} 6\) in dem angegebenen Sinne sich geäussert hatte, so war ja auch damit bereits implizite ausgesprochen, dass keineswegs alle »magischen« Quadrate aus »\textsc{Euler}schen« herleitbar sind; denn in diesem Falle gibt es, wie \textsc{Gauss} eben damals schon bemerkt hatte, »\textsc{Euler}sche Quadrate« ja überhaupt nicht, während »magische« für \(n = 6\) doch in grosser Zahl existieren.
+
+Wenn übrigens \textsc{Moritz Cantor} in einer auf dem Pariser \textit{Congrès d'histoire des Sciences} \SourceUncertain{(}{}1900) vorgelegten Abhandlung »\textit{Beiträge zur Lebensgeschichte von \textsc{Carl Friedrich Gauss}}« (S. 18/19) in bezug auf den von \textsc{Gauss} (S. 15) erwähnten Artikel des \textsc{Klügel}schen \textit{Wörterbuchs} über magische Quadrate sagt, \textsc{Gauss} sei von \textsc{Klügel} für die Bearbeitung dieses, wie anderer Artikel des \textit{Wörterbuchs} in Aussicht genommen gewesen, so stützt sich \textsc{Cantor} nur auf den folgenden, von ihm erwähnten Satz aus \textsc{Gauss}' Brief an \textsc{Olbers} vom 24. Oktober 1810:
+
+\begin{quote}\large\noindent »\textsc{Klügel} hat mich neulich ersucht, das zur höheren Arithmetik gehörige für sein \textit{Wörterbuch} auszuarbeiten. Ich werde mich aber nur auf den Fall dazu verstehen, dass ich nicht pressirt werde.«\end{quote}
+
+\noindent In Wahrheit hat \textsc{Gauss} zum \textsc{Klügel}schen \textit{Wörterbuch} keine Beiträge geliefert, auch dürfte \textsc{Klügel} bei seiner an \textsc{Gauss} gerichteten Aufforderung kaum an einen Artikel über magische Quadrate gedacht haben. Diesen Artikel hat überhaupt erst \textsc{Klügels} Nachfolger, der für diesen Gegenstand besonders interessierte \textsc{Mollweide}, in das Programm des \textit{Wörterbuchs} eingefügt und auch selbst bearbeitet.
+
+\begin{flushright}\textsc{Ahrens}.\end{flushright}
+
+\vspace{6\baselineskip}
+\begin{center}\rule[.5ex]{1.5em}{.4pt}\ \rule[.5ex]{10em}{.4pt}\ \rule[.5ex]{1em}{.4pt}\end{center}
+\clearpage\endgroup

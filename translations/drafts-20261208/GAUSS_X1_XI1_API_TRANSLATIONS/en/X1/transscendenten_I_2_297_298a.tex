@@ -1,0 +1,62 @@
+\begingroup
+\ArithmeticHead{290}{L}{ANALYSIS. POSTHUMOUS PAPERS.}
+\SourceLeaf{297}
+\NumberedItem{2}
+\par\indent Let
+\[\begin{aligned}
+P={}&1+\frac{x^n.1-x^{2n+1}}{1+x^n.1+x^{n+1}}
++\frac{x^{2n}.1-x^{2n+2}.1-x^{n+1}}{1+x^n.1+x^{n+1}.1+x^{n+2}}\\
+&+\frac{x^{2n}.1-x^{2n+3}.1-x^{n+1}.1-x^{n+2}}{1+x^n.1+x^{n+1}.1+x^{n+2}.1+x^{n+3}}+\text{etc.}
+\end{aligned}\]
+\[\begin{aligned}
+Q={}&\frac{x^n}{1+x^n}+\frac{x^{2n}.1-x^{n+1}}{1+x^n.1+x^{n+1}}
++\frac{x^{3n}.1-x^{n+1}.1-x^{n+2}}{1+x^n.1+x^{n+1}.1+x^{n+2}}\\
+&+\frac{x^{4n}.1-x^{n+1}.1-x^{n+2}.1-x^{n+3}}{1+x^n.1+x^{n+1}.1+x^{n+2}.1+x^{n+3}}+\text{etc.}
+\end{aligned}\]
+\[R=P-Q.\]
+\noindent If one first finds this difference by subtracting the first, second, third, etc., terms of the series $Q$ from the first, second, and third terms of the series $P$, one obtains
+\[\begin{aligned}
+R={}&\frac1{1+x^n}+\frac{x^n.1-x^n}{1+x^n.1+x^{n+1}}
++\frac{x^{2n}.1-x^n\,1-x^{n+1}}{1+x^n.1+x^{n+1}\,1+x^{n+2}}\\
+&+\frac{x^{3n}.1-x^n\,1-x^{n+1}.1-x^{n+2}}{1+x^n.1+x^{n+1}.1+x^{n-2}.1+x^{n+3}}\ \text{etc.}
+\end{aligned}\]
+\noindent We denote this series by $\varphi(x,n)$.
+\par\indent If one next finds that difference $R$ by subtracting the first, second, third, etc., terms of the series $Q$ from the second, third, fourth, etc., terms of the series $P$, one obtains
+\[\begin{aligned}
+R={}&1-\frac{x^{2n+1}}{1+x^{n+1}}-\frac{x^{3n+2}.1-x^{n+1}}{1+x^{n+1}.1+x^{n+2}}\\
+&-\frac{x^{4n+3}\,1-x^{n+1}.1-x^{n+2}}{1+x^{n+1}.1+x^{n+2}.1+x^{n+3}}-\text{u.s.w.}
+\end{aligned}\]
+\noindent or evidently
+\[R=1-x^{2n+1}\varphi(x,n+1)\]
+\noindent consequently
+\[\varphi(x,n)=1-x^{2n+1}\varphi(x,n+1).\]
+\noindent This inference is general as long as $n>1$; under this restriction one therefore has
+\[\varphi(x,n)=1-x^{2n+1}+x^{4n+4}-x^{6n+9}+x^{8n+16}-\text{etc.}\]
+\noindent In the case $n=0$, on the other hand, the last term of $Q$ is not to be regarded as vanishing. If one sets it $=T$, then the first value of $R$ will be $T$ less than the second, hence
+\clearpage
+\ArithmeticHead{291}{R}{{\scriptsize ON THE THEORY OF TRANSCENDENTAL FUNCTIONS. I.}}
+\SourceLeaf{298}
+\[T=1-x\varphi(x,1)-\varphi(x,0)\]
+\noindent or
+\[\varphi(x,0)=1-x\varphi(x,1)-T=1-x+x^4-x^9+x^{16}-{.}{.}{.}-T,\]
+\noindent hence, since
+\par\noindent{\small[S. 42]}\par
+\[\varphi(x,0)=\tfrac12\]
+\noindent and
+\[2T=\frac{1-x}{1+x}.\frac{1-xx}{1+xx}.\frac{1-x^3}{1+x^3}.\frac{1-x^4}{1+x^4}\ \text{etc.},\]
+\noindent one obtains
+\[\begin{gathered}
+\frac{1-x}{1+x}.\frac{1-xx}{1+xx}.\frac{1-x^3}{1+x^3}.\frac{1-x^4}{1+x^4}\ \text{etc.}\\
+=1-2x+2x^4-2x^9+2x^{16}-\text{etc.}
+\end{gathered}\]
+\noindent The left-hand side here is
+\[\begin{aligned}
+&1-x.1-x^3.1-x^5.1-x^7{.}{.}{.}\frac{1-xx}{1+x}.\frac{1-x^4}{1+xx}.\frac{1-x^6}{1+x^3}\ \text{etc.}\\
+&=(1-x)^2(1-xx)(1-x^3)^2(1-x^4)(1-x^5)^2(1-x^6)\ \text{etc.}
+\end{aligned}\]
+\noindent If we further denote
+\[1-2x+2x^4-2x^9+2x^{16}\ \text{etc.}\ \text{mit}\ Fx,\]
+\noindent then evidently
+\[Fx.F(-x)=(Fxx)^2.\]
+\clearpage
+\endgroup

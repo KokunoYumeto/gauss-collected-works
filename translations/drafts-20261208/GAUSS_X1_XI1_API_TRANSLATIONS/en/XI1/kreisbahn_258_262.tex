@@ -1,0 +1,136 @@
+\clearpage
+\begingroup
+\NoSourceHead
+\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\SourceLeaf{258}
+\begin{center}
+{\large\bfseries GAUSS'S METHOD\\FOR CALCULATING A CIRCULAR ORBIT\textsuperscript{*)}.}\par\medskip
+\rule{\linewidth}{.3pt}\\
+{\small [From W. \textsc{Klinkerfues}, Theoretische Astronomie, 1. Aufl., Braunschweig 1871, S. 63,\\
+3. Aufl., edited by H. \textsc{Buchholz}, Braunschweig 1912, S. 237.]}\\
+\rule{\linewidth}{.3pt}
+\end{center}
+\begingroup\renewcommand{\thefootnote}{*)}\footnotetext{The author [\textsc{Klinkerfues}] owes this method to oral communications from \textsc{Gauss} on the occasion of an assignment to investigate the orbit of Eunomia.}\endgroup
+\noindent\hspace*{\parindent}\textsc{Gauss}'s procedure for fitting a circular orbit to two complete observations of a planet affords a very convenient calculation with respect to the ecliptic.
+
+We begin by visualizing the position of the orbital plane relative to the ecliptic, as well as the conditions of the problem . . . . . in [the accompanying] figure.
+\begin{center}\input{parts/fig_kreisbahn_258.tex}\end{center}
+\clearpage
+\HistoricalHead{254}{L}{THEORETICAL ASTRONOMY.}
+\SourceLeaf{259}
+Let $EC$ be the great circle of the celestial sphere representing the ecliptic, and let $T$ and $T'$ be the positions of the Earth on it, i.e. the points of the sphere toward which the Earth's radius vectors are directed in the two observations. From each complete observation the direction, or a straight line, on which the planet must lie at the time of the observation is fully known, and hence also the position of the plane that can be drawn through this straight line and the Earth's radius vector in the same observation. These planes for the first and second observations are represented in the figure by the great circles $TD$ and $T'D$, which intersect at $D$. Let $\AstNode PP'O$ be the orbital plane of the planet, where $\AstNode$ is the ascending node on the ecliptic, and $P$ and $P'$ are the heliocentric positions of the planet in the two observations. The geocentric positions, denoted in the figure by $\Pi$ and $\Pi'$, evidently also lie on the great circles $TD$ and $T'D$. One can also readily see that the arc $TP$ is nothing other than the angle that the planet's radius vector makes with the Earth's radius vector in the first observation, and that $T'P'$ is the corresponding angle for the second observation. These two arcs are not given at the outset, whereas the arcs $T\Pi$ and $T'\Pi'$, i.e. the angles that the directions of observation make at the Earth with the extensions of the Earth's radius vectors in the two observations, are given; these . . . we shall . . . denote by $\chi$ and $\chi'$ . . . If $z$ and $z'$ represent the angles at the planet in the triangle formed by the Sun, the Earth, and the planet at the times of observation $t$ and $t'$, then by the foregoing:
+\[
+\begin{aligned}
+TP&=\chi-z,\\
+T'P'&=\chi'-z',\\
+T\Pi&=\chi,\\
+T'\Pi'&=\chi'.
+\end{aligned}
+\]
+\noindent\hspace*{\parindent}For brevity we also denote the spherical angles $TDT'$ by $\varepsilon$, $DTC$ by $\gamma$, and $DT'C$ by $\gamma'$. If we also draw through $\Pi$ and $\Pi'$ the arcs $\Pi A$ and $\Pi'A'$ perpendicular to the ecliptic, we have, if:
+\[
+\begin{array}{rlll}
+\lambda,\lambda'&\text{the geocentric}&\text{longitudes}&\text{of the planet,}\\
+\beta,\beta'&\text{»}\quad\text{»}&\text{latitudes}&\text{»}\quad\text{»}\\
+L,L'&\multicolumn{3}{l}{\text{denote the longitudes of the Earth,}}
+\end{array}
+\]
+\clearpage
+\HistoricalHead{255}{R}{GAUSS'S METHOD FOR CALCULATING A CIRCULAR ORBIT.}
+\SourceLeaf{260}
+\[
+\begin{aligned}
+TA&=\lambda-L,\\
+T'A'&=\lambda'-L',\\
+\Pi A&=\beta,\\
+\Pi'A'&=\beta',
+\end{aligned}
+\]
+\noindent hence, by the formulas for right spherical triangles
+\begin{equation*}\operatorname{tg}\gamma=\frac{\operatorname{tg}\beta}{\sin(\lambda-L)},\tag*{(1)}\end{equation*}
+\begin{equation*}\sin\chi=\frac{\sin\beta}{\sin\gamma}.\tag*{(2)}\end{equation*}
+\noindent\hspace*{\parindent}The formula for $\chi$:
+\[
+\cos\chi=\cos\beta\cos(\lambda-L)
+\]
+\noindent can serve as a check on the calculation. For a newly discovered planet still near its opposition, the angle $\chi$ is usually not large, so its determination by (1) and (2) is preferable to the other.
+
+Analogously, for the second observation one has:
+\begin{equation*}\operatorname{tg}\gamma'=\frac{\operatorname{tg}\beta'}{\sin(\lambda'-L')},\tag*{(3)}\end{equation*}
+\begin{equation*}\sin\chi'=\frac{\sin\beta'}{\sin\gamma'}.\tag*{(4)}\end{equation*}
+\noindent\hspace*{\parindent}After calculating $\gamma$ and $\gamma'$, one can now proceed at once to the solution of the triangle $TDT'$, i.e. to the determination of the two sides $TD$ and $T'D$ and of the angle $TDT'$ or $\varepsilon$ from the angles $\gamma$, $(180^0-\gamma')$ and the included side $TT'$ or $L'-L$. Here \textsc{Gauss}'s triangle formulas yield the equations:
+\begin{align*}
+\sin\tfrac12\varepsilon\mathbin{.}\sin\tfrac12(TD+T'D)&=\sin\tfrac12(L'-L)\sin\tfrac12(\gamma'+\gamma),\tag*{(5)}\\
+\sin\tfrac12\varepsilon\mathbin{.}\cos\tfrac12(TD+T'D)&=\cos\tfrac12(L'-L)\sin\tfrac12(\gamma'-\gamma),\tag*{(6)}\\
+\cos\tfrac12\varepsilon\mathbin{.}\sin\tfrac12(TD-T'D)&=\sin\tfrac12(L'-L)\cos\tfrac12(\gamma'+\gamma),\tag*{(7)}\\
+\cos\tfrac12\varepsilon\mathbin{.}\cos\tfrac12(TD-T'D)&=\cos\tfrac12(L'-L)\cos\tfrac12(\gamma'-\gamma).\tag*{(8)}
+\end{align*}
+\noindent\hspace*{\parindent}Once one has completed these preparatory calculations, for each hypothesis as to the value of $r$, or the distance of the planet from the Sun, one immediately obtains the arcs $DP$ and $DP'$, from which one can then, in
+\clearpage
+\HistoricalHead{256}{L}{THEORETICAL ASTRONOMY.}
+\SourceLeaf{261}
+\noindent conjunction with their included angle $\varepsilon$, determine the side $PP'$ of the triangle $PDP'$, i.e. the heliocentric arc $PP'$, which, if the hypothesis is correct, should be equal to $\dfrac{k(t'-t)}{r^{\frac32}}$. For a glance at the figure shows that:
+\begin{align*}
+DP&=DT-PT=DT-(\chi-z),\tag*{(9)}\\
+DP'&=DT'-P'T'=DT'-(\chi-z'),\tag*{(10)}
+\end{align*}
+\noindent while
+\[
+\sin z=\frac{R\sin\chi}{r},\qquad\sin z'=\frac{R'\sin\chi'}{r};
+\]
+\noindent where $R$ and $R'$ represent the Earth's radius vectors.
+
+If for brevity we set:
+\[
+\text{angle }DPO=\eta,\qquad\text{angle }DP'O=\eta',
+\]
+\noindent then, again by \textsc{Gauss}'s trigonometric formulas, we have:
+\begin{align*}
+\sin\tfrac12PP'\sin\tfrac12(\eta'+\eta)&=\sin\tfrac12\varepsilon\sin\tfrac12(DP+DP'),\tag*{(11)}\\
+\cos\tfrac12PP'\sin\tfrac12(\eta'-\eta)&=\sin\tfrac12\varepsilon\cos\tfrac12(DP+DP'),\tag*{(12)}\\
+\sin\tfrac12PP'\cos\tfrac12(\eta'+\eta)&=\cos\tfrac12\varepsilon\sin\tfrac12(DP-DP'),\tag*{(13)}\\
+\cos\tfrac12PP'\cos\tfrac12(\eta'-\eta)&=\cos\tfrac12\varepsilon\cos\tfrac12(DP-DP'),\tag*{(14)}
+\end{align*}
+\noindent from which $PP'$, $\eta'$, and $\eta$ are obtained. The latter two quantities $\eta$ and $\eta'$ are of interest only after one has found the definitive value of $r$, so it is advantageous to eliminate them from the trials. To this end one adds equations (11) and (13) after squaring both sides, which gives:
+\begin{equation*}
+\begin{aligned}
+\sin\tfrac12PP'{}^2&=\sin\tfrac12\varepsilon^2\sin\tfrac12(DP+DP')^2\\
+&\quad+\cos\tfrac12\varepsilon^2\sin\tfrac12(DP-DP')^2,
+\end{aligned}\tag*{(15)}
+\end{equation*}
+\noindent (though it hardly seems necessary to remark that the exponent 2 refers not to the arcs in parentheses but to the squaring of the sine).
+
+Once one has found the definitive solution, one calculates using formulas (9) and (12), so that $\eta$ and $\eta'$ also become known. Another glance at [the] figure shows us how the three elements $\AstNode$, $i$, and the distance from the node at the first observation, or the argument of latitude $u$
+\clearpage
+\HistoricalHead{257}{R}{GAUSS'S METHOD FOR CALCULATING A CIRCULAR ORBIT.}
+\SourceLeaf{262}
+\noindent are to be found by solving the triangle $P\AstNode T$. In this triangle it is evident that:
+\[
+\begin{aligned}
+\text{angle }P\AstNode T&=i=\text{inclination of the orbital plane to the ecliptic,}\\
+\AstNode P&=u,\\
+\AstNode T&=L-\AstNode,
+\end{aligned}
+\]
+\noindent and since, in addition, the angle $\AstNode PT=\eta$, $PT\AstNode=180^0-\gamma$, and $PT=\chi-z$, we have by the triangle formulas:
+\begin{align*}
+\sin\tfrac12i\sin\tfrac12[u+(L-\AstNode)]&=\sin\tfrac12(\chi-z)\sin\tfrac12(\gamma+\eta),\tag*{(16)}\\
+\sin\tfrac12i\cos\tfrac12[u+(L-\AstNode)]&=\cos\tfrac12(\chi-z)\sin\tfrac12(\gamma-\eta),\tag*{(17)}\\
+\cos\tfrac12i\sin\tfrac12[u-(L-\AstNode)]&=\sin\tfrac12(\chi-z)\cos\tfrac12(\gamma+\eta),\tag*{(18)}\\
+\cos\tfrac12i\cos\tfrac12[u-(L-\AstNode)]&=\cos\tfrac12(\chi-z)\cos\tfrac12(\gamma-\eta).\tag*{(19)}
+\end{align*}
+\noindent\hspace*{\parindent}The agreement of $i$, or the inclination, as obtained from (16) and (17) and from $\sin\tfrac12i$, with that obtained from (18) and (19) and from $\cos\tfrac12i$ serves as a check on the calculation.
+
+For further assurance of correctness, one can also use the triangle $\AstNode P'T'$ to determine the elements.
+
+Accordingly one also has:
+\begin{align*}
+\sin\tfrac12i\sin\tfrac12[u'+(L'-\AstNode)]&=\sin\tfrac12(\chi'-z')\sin\tfrac12(\gamma'+\eta'),\tag*{(20)}\\
+\sin\tfrac12i\cos\tfrac12[u'+(L'-\AstNode)]&=\cos\tfrac12(\chi'-z')\sin\tfrac12(\gamma'-\eta'),\tag*{(21)}\\
+\cos\tfrac12i\sin\tfrac12[u'-(L'-\AstNode)]&=\sin\tfrac12(\chi'-z')\cos\tfrac12(\gamma'+\eta'),\tag*{(22)}\\
+\cos\tfrac12i\cos\tfrac12[u'-(L'-\AstNode)]&=\cos\tfrac12(\chi'-z')\cos\tfrac12(\gamma'-\eta').\tag*{(23)}
+\end{align*}
+\noindent\hspace*{\parindent}The argument of latitude in the second observation, $u'$, must still satisfy the condition that $u'-u=PP'=\dfrac{k(t'-t)}{r^{\frac32}}$ holds, as will always be the case if the calculation has previously been carried out accurately in all its parts.
+\begin{center}\rule{.24\linewidth}{.3pt}\end{center}
+\clearpage
+\endgroup

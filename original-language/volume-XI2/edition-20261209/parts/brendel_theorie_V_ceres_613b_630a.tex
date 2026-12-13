@@ -1,0 +1,461 @@
+\clearpage\begingroup\setlength{\emergencystretch}{3em}\tolerance=1000
+\hypertarget{native-613b}{}\HistoricalHead{214}{L}{MARTIN BRENDEL, ÜBER DIE ASTRONOMISCHEN ARBEITEN VON GAUSS.}
+\begin{center}\textbf{V.\ Störungen der Ceres.}\end{center}
+\begin{center}1.\ \textls[120]{Erste Methode.}\end{center}
+
+Im Oktober (oder schon im September) 1802 machte sich \textsc{Gauss} an die erste Berechnung der Störungen der Ceres\begingroup\renewcommand{\thefootnote}{1}\footnotemark\endgroup), die er in der Form der Koordinatenstörungen ausführte, wesentlich nach den von \textsc{Laplace} und \textsc{Schubert} gegebenen Methoden, nach denen auch \textsc{Oriani} die Hauptstörungen der Ceres und \textsc{Burckhardt} die der Pallas berechnet hatte. Er entwickelte sich aber seine Formeln selbst; die Entwicklungen finden sich im Nachlass ausserordentlich zerstreut in den \textit{Schedae} und den \textit{Handbüchern} vor.\begingroup\renewcommand{\thefootnote}{1)}\footnotetext{Werke VII, 1906, S. 377\,ff.}\endgroup
+
+Das ihm Eigne ist in erster Linie die Entwicklung der Störungsfunktion, bei der er seine Untersuchungen über das arithmetisch-geometrische Mittel ausnutzen konnte.
+
+Die Gleichungen für die Störungen\begingroup\renewcommand{\thefootnote}{2}\footnotemark\endgroup) nehmen bei ihm die folgende Form an\begingroup\renewcommand{\thefootnote}{3}\footnotemark\endgroup):\begingroup\renewcommand{\thefootnote}{2)}\footnotetext{Ebenda, S. 381.}\endgroup\begingroup\renewcommand{\thefootnote}{3)}\footnotetext{\(r,\ r'\) Radiusvektoren von Ceres und Jupiter,\newline \(\delta r\) Störungen des Radiusvektor,\newline \(\delta v\) Störungen der Länge in der Bahn,\newline \(\theta\) Breite über der als fest angenommenen ungestörten Bahnebene,\newline \(\mu\) Jupitermasse,\newline \(a,\ e,\ n\) Bahnelemente der Ceres,\newline \(V\) wahre Anomalie, wofür auch die wahre Länge \(v\) gesetzt werden kann,\newline \(\rho=\delta r\).}\endgroup
+\[
+\begin{aligned}
+&&\delta r&=\frac{\mu a}{\sqrt{1-e^2}}\{\cos V\!\int\! rQ\sin V.n\,dt-\sin V\!\int\! rQ\cos V.n\,dt\}\\
+\text{52)}\qquad&&\delta v&=\frac{1}{\sqrt{1-e^2}}\Big\{\frac{2r\,d\rho+\rho\,dr}{a^2n\,dt}+3\mu a\iint\partial R.n\,dt+2\mu a\!\int\! r\Big(\frac{dR}{dr}\Big)n\,dt\Big\}\\
+&&\theta&=\frac{\mu a}{\sqrt{1-e^2}}\Big\{\cos V\!\int\! r\Big(\frac{dR}{dz}\Big)\sin V.n\,dt-\sin V\!\int\! r\Big(\frac{dR}{dz}\Big)\cos V.n\,dt\Big\}
+\end{aligned}
+\]
+\clearpage\SourceLeaf{614}\HistoricalHead{215}{R}{THEORETISCHE ASTRONOMIE.\ \ STÖRUNGEN DER CERES, ERSTE METHODE.}
+\noindent wo\begingroup\renewcommand{\thefootnote}{1}\footnotemark\renewcommand{\thefootnote}{1)}\footnotetext{\(z=r\theta\) Abstand der Ceres von der ungestörten Bahnebene,\\
+\(z'\) Abstand des Jupiter von der ungestörten Bahnebene,\\
+\(\mathfrak{R}\) Abstand zwischen Jupiter und Ceres,\\
+\(w\) Winkel zwischen den Radienvektoren von Ceres und Jupiter,\\
+\(\left(\dfrac{dR}{dr}\right)\) und \(\left(\dfrac{dR}{dz}\right)\) partielle Ableitungen von \(R\),\\
+\(\partial R\) Ergebnis der Differentiation von \(R\), wenn nur die Koordinaten der Ceres variiert werden.}\endgroup)
+
+\noindent 53)\hfill\(\displaystyle\begin{aligned}
+R&=\frac{r\cos w}{r'^2}-\frac{1}{\mathfrak{R}}\\
+\mathfrak{R}&=\sqrt{r^2+r'^2-2rr'\cos w}\\
+Q&=2\int\partial R+r\left(\frac{dR}{dr}\right)\\
+\left(\frac{dR}{dz}\right)&=z'\left(\frac{1}{r'^3}-\frac{1}{\mathfrak{R}^3}\right).
+\end{aligned}\)\hfill\null
+
+Es kommt darauf an, alle unter den Integralzeichen vorkommenden Grössen nach Vielfachen von \(nt\) oder der mittleren Längen und Anomalien von Ceres und Jupiter zu entwickeln, damit die Integrationen direkt ausgeführt werden können. Dies erfordert zunächst die Entwicklung von \(r\), \(r'\), \(w\), \(\sin V\), \(\cos V\) und sodann die von \(R\) und \(Q\) nach Vielfachen der mittleren Anomalien \(M\) und \(M'\) und damit auch nach Potenzen der Exzentrizitäten; diese Entwicklung führt \textsc{Gauss} direkt aus, indem er nur die ersten Potenzen der Exzentrizitäten berücksichtigt.
+
+Ist nämlich etwa
+\[
+\frac{1}{\mathfrak{R}}=f(r,r',w)\qquad f_0=f(a,a',D)=(a^2+a'^2-2aa'\cos D)^{-\frac{1}{2}},
+\]
+\noindent wo \(D=M-M'+\mathrm{constans}\), und setzt man
+\begin{alignat*}{2}
+r\ &=a(1+\Delta r)&\qquad\qquad\Delta r\ &=e\cos M\\
+r'&=a'(1+\Delta r')&\qquad\qquad\Delta r'&=e'\cos M'\\
+w&=D+\Delta w&\qquad\qquad\Delta w&=-2e\sin M+2e'\sin M',
+\end{alignat*}
+\noindent wo \(\Delta r\), \(\Delta r'\), \(\Delta w\) die Exzentrizitäten enthalten, so ist
+\[
+\frac{1}{\mathfrak{R}}=f_0+\frac{\partial f_0}{\partial a}\,a\Delta r+\frac{\partial f_0}{\partial a'}\,a'\Delta r'+\frac{\partial f_0}{\partial D}\,\Delta w.
+\]
+\noindent Sodann sind aber \(f_0\) und seine Ableitungen nach Vielfachen von \(D\) zu entwickeln.
+\clearpage\SourceLeaf{615}\HistoricalHead{216}{L}{MARTIN BRENDEL, ÜBER DIE ASTRONOMISCHEN ARBEITEN VON GAUSS.}
+Zur Entwicklung von \(f_0\) braucht man die der Grösse
+
+\noindent\hspace*{\parindent}54)\hfill\(\displaystyle (a^2+a'^2-2aa'\cos D)^{-\frac{1}{2}}=\tfrac{1}{2}P^0+P'\cos D+P''\cos 2D+\cdots\)\hfill\null
+
+\noindent und zur Entwicklung von \(\frac{\partial f_0}{\partial a}\), \(\frac{\partial f_0}{\partial a'}\), \(\frac{\partial f_0}{\partial D}\) die der Grösse
+
+\noindent\hspace*{\parindent}55)\hfill\(\displaystyle (a^2+a'^2-2aa'\cos D)^{-\frac{3}{2}}=\tfrac{1}{2}Q^0+Q'\cos D+\cdots.\)\hfill\null
+
+\noindent Ausserdem braucht man auch die Entwicklung von
+\[
+(a^2+a'^2-2aa'\cos D)^{-\frac{5}{2}}
+\]
+\noindent um die Ausdrücke für \(\partial R\) und \(\left(\frac{dR}{dr}\right)\) herzustellen.
+
+Schon \textsc{Laplace}\begingroup\renewcommand{\thefootnote}{1)}\footnote{\textit{Mécanique céleste}, t. I., S. 267 ff.}\endgroup{} und vor ihm \textsc{Euler}\begingroup\renewcommand{\thefootnote}{2)}\footnote{\textit{Institutiones calculi integralis} I \S\ 279. \textsc{Leonhardi Euleri}, Opera omnia, series I, vol. 11, S. 165 ff.}\endgroup{} zeigten, dass sämtliche Koeffizienten dieser Reihen sich durch Rekursion berechnen lassen, sobald man \(P^0\) und \(P'\) kennt, und auch \textsc{Gauss} leitet sich solche Rekursionsformeln ab. Sie sind hauptsächlich im \textit{Handbuch} Bb, S. 16, entwickelt und finden sich auch an anderen Stellen des Nachlasses; abgedruckt sind sie Werke VII, 1906, S. 384. Zur Berechnung von \(P^0\) und \(P'\) ist \textsc{Laplace} aber gezwungen, die bei nicht sehr kleinem \(\alpha\) schwach konvergenten Reihen
+
+\noindent\hspace*{\parindent}56)\hfill\(\displaystyle\begin{aligned}
+\frac{1}{2}a'P^0&=1+\left(\frac{1}{2}\right)^2\alpha^2+\left(\frac{1.1}{2.4}\right)^2\alpha^4+\left(\frac{1.1.3}{2.4.6}\right)^2\alpha^6+\left(\frac{1.1.3.5}{2.4.6.8}\right)^2\alpha^8+\cdots\\
+-\frac{a'^2}{a}P'&=1-\frac{1.1}{2.4}\alpha^2+\frac{1}{4}\cdot\frac{1.1.3}{2.4.6}\alpha^4-\frac{1.3}{4.6}\cdot\frac{1.1.3.5}{2.4.6.8}\alpha^6+\cdots
+\end{aligned}\)\hfill\null
+
+\noindent zu benutzen, wo \(\alpha=\frac{a}{a'}\).
+
+\textsc{Gauss} war infolge seiner Untersuchungen über das arithmetisch-geometrische Mittel im Stande, zur Berechnung dieser Koeffizienten ein sehr stark konvergentes Verfahren einzuschlagen, da \(P^0\) nichts anderes ist, als das reziproke arithmetisch-geometrische Mittel aus \(\tfrac{1}{2}(a+a')\) und \(\tfrac{1}{2}(a-a')\), und auf ähnliche Weise auch \(P'\) gefunden werden kann. Ihm waren zu jener Zeit (1802) sicherlich die Integraldarstellungen
+\[
+P^{(n)}=\frac{2}{a\pi}\alpha^{n+1}\int_0^\pi\frac{\sin^{2n}\varphi\,d\varphi}{\sqrt{1-\alpha^2\sin^2\varphi}}
+\]
+\noindent geläufig und ebenso die Beziehungen dieser Integrale für \(n=0\) und 1 zum
+\clearpage\SourceLeaf{616}\HistoricalHead{217}{R}{THEORETISCHE ASTRONOMIE. STÖRUNGEN DER CERES, ERSTE METHODE.}\HistoricalFoot{XI 2 Abh. 3.}{28}
+\noindent arithmetisch-geometrischen Mittel. In der unvollendeten Handschrift \textit{De origine proprietatibusque generalibus numerorum mediorum arithm.-geometricorum}\begingroup\renewcommand{\thefootnote}{1)}\footnote{Werke III, S. 361.}\endgroup, in der er sich ausdrücklich auf die Anwendung seiner Untersuchungen zur Entwicklung der Störungsfunktion bezieht, befolgt er zur Berechnung von \(P^0\) den folgenden Gedankengang\begingroup\renewcommand{\thefootnote}{2)}\footnote{Vergl. auch \textsc{Schlesinger}, \textit{Über Gauss' Arbeiten zur Funktionentheorie,} Materialien, Heft III, S. 53 f.}\endgroup:
+
+Es sei
+\begin{flalign*}
+&\text{57)}&&\frac{1}{\sqrt{1-u^2\cos^2\varphi}}=P+2\,Q\cos 2\varphi+2\,R\cos 4\,\varphi+2\,S\cos 6\,\varphi+\cdots&&
+\end{flalign*}
+\noindent Indem man auf beiden Seiten zwischen den Grenzen \(0\) und \(\pi\) integriert, erhält man
+\begin{flalign*}
+&\text{58)}&&\int_0^\pi\frac{d\varphi}{\sqrt{1-u^2\cos^2\varphi}}=\pi P.&&
+\end{flalign*}
+\noindent Andererseits ist aber
+\begin{flalign*}
+&\text{59)}&&\begin{aligned}\int_0^\pi\frac{d\varphi}{\sqrt{1-u^2\cos^2\varphi}}&=\int_0^\pi\Bigl\{1+\tfrac{1}{2}\,u^2\cos^2\varphi+\tfrac{1.3}{2.4}\,u^4\cos^4\varphi+\cdots\Bigr\}\,d\varphi\\&=\Bigl\{1+\Bigl(\tfrac{1}{2}\Bigr)^2u^2+\Bigl(\tfrac{1.3}{2.4}\Bigr)^2u^4+\cdots\Bigr\}\,\pi.\end{aligned}&&
+\end{flalign*}
+\noindent Es ist also
+\begin{flalign*}
+&\text{60)}&&P=1+\Bigl(\tfrac{1}{2}\Bigr)^2u^2+\Bigl(\tfrac{1.3}{2.4}\Bigr)^2u^4+\cdots.&&
+\end{flalign*}
+
+In der \textit{Handschrift} wird nun bewiesen, dass die Entwicklung des reziproken arithmetisch-geometrischen Mittels aus \(1+u\) und \(1-u\) nach Potenzen von \(u\) ebenfalls die vorstehende Reihe ergibt; es ist also
+\begin{flalign*}
+&\text{61)}&&P=\frac{1}{M(1+u,\ 1-u)}=\frac{1}{M(1,\ \sqrt{1-u^2})}.&&
+\end{flalign*}
+\noindent Der Ausdruck \((a^2+a'^2-2\,aa'\cos D)^{-\frac{1}{2}}\) lässt sich auf die Form \(\dfrac{1}{c\sqrt{1-u^2\cos^2\varphi}}\) bringen, wenn man setzt
+\begin{flalign*}
+&\text{62)}&&u^2=\frac{4\,aa'}{(a+a')^2},\quad c=a+a',\quad \varphi=\frac{D}{2}.&&
+\end{flalign*}
+\clearpage\SourceLeaf{617}\HistoricalHead{218}{L}{MARTIN BRENDEL, ÜBER DIE ASTRONOMISCHEN ARBEITEN VON GAUSS.}
+\begingroup\renewcommand{\thefootnote}{\arabic{footnote})}\setcounter{footnote}{0}
+\noindent Es ist also
+\[
+\text{63)}\qquad P^0=\frac{2}{c}\,P=\frac{1}{M\left(\frac{c}{2},\,\frac{c}{2}\sqrt{1-u^2}\right)}=\frac{1}{M\left(\frac{a'+a}{2},\,\frac{a'-a}{2}\right)}.
+\]
+\noindent Zur Bestimmung von \(Q\) und damit auch von \(P'=\frac{2}{c}\,Q\) bietet der zweite Teil der \textit{Handschrift} nur die Entwicklung von \(dM(x,\,y)\). Da \textsc{Gauss} hier ein Zahlenbeispiel vom Planeten Ceres entnimmt, so ist wohl anzunehmen, dass hier auch die Beziehungen zur Bestimmung von \(Q\) abgeleitet werden sollten. Indes bricht die \textit{Handschrift} hier ab. Dagegen finden sich an anderen Stellen des Nachlasses Entwicklungen zur Berechnung von \(P\) und \(Q\). In der \textit{Scheda} \textls[120]{Ac} entwickelt\footnote{Werke X, 1, S. 188.} \textsc{Gauss} den Ausdruck
+\[
+(\mu^2-\cos^2\varphi)^{-\frac{1}{2}}=A+2\,B\cos 2\varphi+\cdots.
+\]
+\noindent und erhält, indem er \(A=F(\mu)\), \(B=G(\mu)\) setzt, die Funktionalgleichungen
+\begin{align*}
+F\left(\frac{1}{2}\left(\mu+\frac{1}{\mu}\right)\right)&=2\,\mu\,F(\mu^2)\\
+G\left(\frac{1}{2}\left(\mu+\frac{1}{\mu}\right)\right)&=\frac{1}{\mu}\,G(\mu^2)+\frac{1}{\mu}\,F(\mu^2).
+\end{align*}
+\noindent Für den Quotienten \(\frac{G}{F}=\frac{A}{B}\) gibt er dann die dort angegebene Reihe\footnote{Ebenda, Gleichung [28].}, die der unten unter 74) abgeleiteten entspricht.
+
+In derselben \textit{Scheda} entwickelt er an anderer Stelle\footnote{Ebenda, S. 198, [6.]} den Ausdruck
+\[
+\frac{1}{\sqrt{1-\mu^2\sin\varphi^2}}=A-2\,A'\cos 2\varphi+\cdots
+\]
+\noindent und gibt die expliziten Reihen für \(A\) und \(A'\), womit man die unten abgeleiteten Reihen 64) und 65) vergleichen kann\footnote{Vergl. hierzu H. \textsc{Geppert}, \textit{Nachlass zur Theorie des arithmetisch-geometrischen Mittels und der Modulfunktion von C. F. Gauss}, \textsc{Ostwalds} Klassiker der exakten Wissenschaften Nr. 225, 1927, §§ 8---10, insbesondere S. 46---47.}.
+
+Zur Ergänzung der in der genannten \textit{Handschrift} gegebenen Entwicklungen kann der folgende Gedankengang dienen: Man hat
+\[
+\frac{\cos 2\varphi}{\sqrt{1-u^2\cos^2\varphi}}=Q+(P+R)\cos 2\varphi+(Q+S)\cos 4\varphi+\cdots
+\]
+\clearpage\endgroup
+\clearpage\SourceLeaf{618}\HistoricalHead{219}{R}{THEORETISCHE ASTRONOMIE. STÖRUNGEN DER CERES, ERSTE METHODE.}\HistoricalFoot{}{28*}
+\noindent und hieraus
+\[
+\int_0^\pi\frac{\cos 2\varphi d\varphi}{\sqrt{1-u^2\cos^2\varphi}}=\pi Q,
+\]
+\noindent also
+\begin{flalign*}
+\quad\text{64)}&&\int_0^\pi\frac{\cos^2\varphi d\varphi}{\sqrt{1-u^2\cos^2\varphi}}=\frac{\pi}{2}(P+Q).&&&
+\end{flalign*}
+Entwickelt man diesen Ausdruck ähnlich wie den Ausdruck 59), so erhält man
+\begin{flalign*}
+\quad\text{65)}\qquad\frac{1}{2}(P+Q)=\frac{1}{2}+\left(\frac{1}{2}\right)^2\cdot\frac{3}{4}u^2+\left(\frac{1.3}{2.4}\right)^2\frac{5}{6}u^4+\left(\frac{1.3.5}{2.4.6}\right)^2\cdot\frac{7}{8}u^6+\cdots;&&
+\end{flalign*}
+\noindent hieraus und aus 60) folgt
+\begin{flalign*}
+\quad\text{66)}\qquad\frac{1}{2}(P-Q)=\frac{1}{2}+\left(\frac{1}{2}\right)^2\cdot\frac{1}{4}u^2+\left(\frac{1.3}{2.4}\right)^2\cdot\frac{1}{6}u^4+\left(\frac{1.3.5}{2.4.6}\right)^2\cdot\frac{1}{8}u^6+\cdots.&&
+\end{flalign*}
+\noindent Aus den beiden letzten Entwicklungen kann man auch die für \(Q\) herstellen, worauf wir jedoch hier verzichten.
+
+Differenziert man 60) nach \(u^2\), so wird
+\begin{flalign*}
+\quad\text{67)}&&\frac{dP}{du^2}=\left(\frac{1}{2}\right)^2+\left(\frac{1.3}{2.4}\right)^2 2u^2+\left(\frac{1.3.5}{2.4.6}\right)^2 3u^4+\cdots&&&
+\end{flalign*}
+\noindent und hieraus findet man
+\begin{flalign*}
+\quad\text{68)}\qquad(1-u^2)\frac{dP}{du^2}=\frac{1}{4}+\left(\frac{1}{2}\right)^2\frac{1}{8}u^2+\left(\frac{1.3}{2.4}\right)^2\frac{1}{12}u^4+\left(\frac{1.3.5}{2.4.6}\right)^2\frac{1}{16}u^6+\cdots,&&
+\end{flalign*}
+\noindent also nach 66)
+\[
+(1-u^2)\frac{dP}{du^2}=\frac{1}{4}(P-Q)\text{\begingroup\renewcommand{\thefootnote}{1)}\footnotemark\endgroup}
+\]
+\begingroup\renewcommand{\thefootnote}{1)}\footnotetext{Man vergleiche hierzu die Bemerkungen von \textsc{Schlesinger}, Werke X, 1, S. 265.}\endgroup
+\noindent und
+\begin{flalign*}
+\quad\text{69)}&&\frac{Q}{P}=1-2\frac{1-u^2}{u}\frac{1}{P}\frac{dP}{du}.&&&
+\end{flalign*}
+\noindent Nach 61) ist aber
+\begin{flalign*}
+\quad\text{70)}&&\frac{1}{P}\frac{dP}{du}=-\frac{1}{M(1,\sqrt{1-u^2})}\frac{dM(1,\sqrt{1-u^2})}{du}.&&&
+\end{flalign*}
+Am Schlusse der genannten Handschrift\begingroup\renewcommand{\thefootnote}{2)}\footnote{Werke III, S. 373.}\endgroup{} gibt \textsc{Gauss} die Formel
+\begin{flalign*}
+\quad\text{71)}\qquad dM(x,y)=\frac{M(x,y)}{2z}\left\{\frac{dx}{x}(z+2z'+4z''+\cdots)+\frac{dy}{y}(z-2z'-4z''\ldots)\right\}&&
+\end{flalign*}
+\clearpage\SourceLeaf{619}\HistoricalHead{220}{L}{MARTIN BRENDEL, ÜBER DIE ASTRONOMISCHEN ARBEITEN VON GAUSS.}
+\noindent wo
+
+\noindent\hspace*{2em}72)\hfill$\displaystyle\begin{aligned}z\;&=x^2-y^2\\z'&=x'^2-y'^2\\z''&=x''^2-y''^2\\&\hspace{-1.2em}\cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\end{aligned}$\hfill\null
+
+\noindent und
+\[
+x'=\frac{x+y}{2},\;\;y'=\sqrt{xy},\;\;x''=\frac{x'+y'}{2},\;\;y''=\sqrt{x'y'},
+\]
+\noindent die nach dem Algorithmus des arithmetisch-geometrischen Mittels gebildeten Grössen sind.\quad Hieraus hat man
+
+\noindent\hspace*{2em}73)\hfill$\displaystyle\frac{1}{M(1,\sqrt{1-u^2})}\,\frac{dM(1,\sqrt{1-u^2})}{du}=-\frac{1}{2z}\,\frac{u}{1-u^2}(z-2z'-4z''-\cdots)$\hfill\null
+
+\noindent und daher nach 69) und 70)
+
+\noindent\hspace*{2em}74)\hfill$\displaystyle\frac{Q}{P}=\frac{2}{z}(z'+2z''+4z'''+\cdots);$\hfill\null
+
+\noindent die Grössen $z$, $z'$, $z''$ \dots\ sind nach 72) zu bilden, und zwar, da sie mit einem Proportionalitätsfaktor multipliziert werden können, mit den Werten
+\[
+x=C,\quad y=C\sqrt{1-u^2}.
+\]
+Wenden wir die Formel 74) auf die Entwicklung 54) an, so wird in Übereinstimmung mit der Gleichung\begingroup\renewcommand{\thefootnote}{1)}\footnotemark\footnotetext{Werke VII, 1906, S. 385.}\endgroup{} für $P'$
+
+\noindent\hspace*{2em}75)\hfill$\displaystyle\frac{P'}{P^0}=\frac{2}{z}(z'+2z''+3z'''+\cdots)$\hfill\null
+
+\noindent wo nach 62)
+\[
+x=C,\quad y=\frac{a'-a}{a'+a}.
+\]
+\noindent Wählt man
+\[
+C=\frac{a'+a}{2},
+\]
+\noindent so erhält man auch für $z$, $z'$, $z''$, \dots\ die gleichen Werte wie in Werke VII.
+
+In dem Werke X, 1, Seite 237 abgedruckten Briefe an \textsc{Bessel} gibt \textsc{Gauss} eine später von ihm aufgefundene Entwicklungsmethode, über die man unten Seite 231\,ff. vergleiche.\quad Eine Kettenbruchentwicklung für den Quotienten $\frac{P'}{P^0}$ findet sich jedoch schon aus dem Jahre 1800 in der \textit{Scheda} Ac\begingroup\renewcommand{\thefootnote}{2)}\footnotemark\footnotetext{Abgedruckt Werke X, 1, S. 185; man vergleiche die Bemerkungen von \textsc{Schlesinger}, ebenda, S. 268.}\endgroup.
+\clearpage\SourceLeaf{620}\HistoricalHead{221}{R}{THEORETISCHE ASTRONOMIE. TAFELN FÜR DIE CERESSTÖRUNGEN.}
+Die Integrationen bieten, sobald die Entwicklungen ausgeführt sind, nichts besonderes, da nur die Divisoren anzubringen sind; die sekularen Glieder verwandelt \textsc{Gauss} in Störungen der Exzentrizität und der Aphellänge bezw. der Neigung und der Knotenlänge.
+
+\textsc{Gauss} stützte seine Rechnung auf die Cereselemente VII; mit Hilfe der so gefundenen Störungen verbesserte er diese Elemente und berechnete die Störungen aufs neue, um daraus schliesslich die Elemente VIII abzuleiten. Mitte Oktober 1802 hatte er diese Arbeit vollendet, wie er \textsc{Olbers} in einem Briefe vom 12. Oktober dieses Jahres mitteilt; die Störungsgleichungen sind in der Monatl. Corresp., Bd. VI, Seite 492---498\begingroup\renewcommand{\thefootnote}{1)}\footnote{Werke VI, S. 227---230.}\endgroup\ veröffentlicht.
+
+\bigskip
+\begin{center}2. \textls[120]{Tafeln der Ceresstörungen.}\end{center}
+
+Zur Vergleichung der Beobachtungen mit der Rechnung und zu der darauf beruhenden Verbesserung der Elemente ist der Betrag der Störungen nach den erhaltenen Störungsgleichungen zu berechnen. Diese langwierige Arbeit kann durch Entwerfen von Tafeln abgekürzt werden.
+
+\textsc{Gauss} sagt darüber\begingroup\renewcommand{\thefootnote}{2)}\footnote{Brief an \textsc{Olbers} vom 12. Oktober 1802.}\endgroup: »In der Zeit, dass ich nach den Störungsformeln den numerischen Wert berechne, könnte ich mehr wie eine Bahnbestimmung machen« und entwirft nach folgenden Grundsätzen eine Tafel der Ceresstörungen:
+
+Die von den Exzentrizitäten unabhängigen Störungsglieder hängen nur vom Argument \(\Ceres-\Jupiter\)\begingroup\renewcommand{\thefootnote}{3)}\footnote{\Ceres\ mittlere Länge der Ceres,\newline\hspace*{0pt}\Jupiter\ mittlere Länge des Jupiter.}\endgroup\ und seinen Vielfachen ab, können also für dies Argument tabuliert werden. Diesen Teil der Störungen nennt \textsc{Gauss} den ersten Teil und tabuliert ihn\begingroup\renewcommand{\thefootnote}{4)}\footnote{Werke VI, S. 237, vergl. auch Werke VII, 1906, S. 396\,f.}\endgroup\ in Tafel I (Länge) und Tafel III (Radiusvektor). Die Störungsglieder, die die erste Potenz der Exzentrizitäten enthalten, sind von der Form
+\[
+a_i\genfrac{}{}{0pt}{}{\sin}{\cos}(iD-\Ceres-c_i),
+\]
+\noindent wo \(a_i\) und \(c_i\) numerisch gegebene Konstanten sind, \(D=\Ceres-\Jupiter\) ist und \(i\) eine
+\clearpage\SourceLeaf{621}\HistoricalHead{222}{L}{MARTIN BRENDEL, ÜBER DIE ASTRONOMISCHEN ARBEITEN VON GAUSS.}
+\noindent ganze positive oder negative Zahl oder Null bedeutet. Die Summe aller dieser Glieder mit verschiedenem \(i\) lässt sich auf die Form bringen\begingroup\renewcommand{\thefootnote}{1)}\footnote{Vergl. Werke VI, S. 236.}\endgroup
+\[
+A\sin\,(\varphi-\Ceres),
+\]
+\noindent wo \(A\) und \(\varphi\) nur von \(D\) abhängen und für dieses Argument tabuliert werden können. Hierbei gebraucht \textsc{Gauss} einen besonderen Kunstgriff; man kann nämlich allgemein statt \(\varphi\) auch eine Grösse \(B+nD\) einführen, wo dann \(B\) gleichfalls als Funktion von \(D\) tabuliert werden kann und die obige Summe die Form
+\[
+A\sin\,(B+nD-\Ceres)
+\]
+\noindent annimmt. Der Vorteil der Einführung von \(B\) liegt darin, dass man \(n\) so wählen kann, dass \(B\) sich möglichst langsam mit der Zeit, also mit \(D\), ändert, wodurch die Entnahme aus der Tafel wesentlich erleichtert wird. \textsc{Gauss} wählt für Ceres \(n=2\), offenbar weil das Hauptstörungsglied das Argument \(2D-\Ceres-c_2\) hat.
+
+Auffallend ist, dass \textsc{Gauss} auch die kleinsten Störungsglieder berücksichtigt und nur beiläufig\begingroup\renewcommand{\thefootnote}{2)}\footnote{Ebenda, S. 235.}\endgroup{} von der Fortlassung der kleineren, »die einzeln unter \(2''\) betragen«, spricht, und dass er die Tafelwerte bis auf Zehntel Sekunden angibt, obwohl er doch bereits die von den zweiten Potenzen der Exzentrizitäten abhängenden Glieder nicht berücksichtigt hat.
+
+Auch hier zeigt sich, wie bei vielen anderen Gelegenheiten, \textsc{Gauss}' Neigung, die Rechnung mit weit mehr Stellen auszuführen, als der Genauigkeit der zugrundeliegenden Zahlen entspricht
+
+\bigskip\Needspace{6\baselineskip}
+\begin{center}3.\ \textls[120]{\textsc{Gauss}' zweite Methode zur Berechnung der Störungen}\\ \textls[120]{der Ceres.}\quad (\textit{Theoria interpolationis.})\end{center}
+
+Da \textsc{Gauss} von den Ergebnissen seiner ersten Methode nicht befriedigt war, schlug er einen neuen Weg zur Entwicklung der Störungsfunktion und der davon abhängenden Grössen ein.
+
+Ganz neue Gesichtspunkte boten sich ihm hier durch seine Untersuchungen über Interpolationstheorie, wie sie in seiner nachgelassenen Handschrift \textit{Theoria}
+\clearpage\SourceLeaf{622}\HistoricalHead{223}{R}{THEORETISCHE ASTRONOMIE. CERESSTÖRUNGEN, ZWEITE METHODE.}
+\noindent\textit{interpolationis methodo nova tractata} niedergelegt sind\begingroup\renewcommand{\thefootnote}{1)}\footnote{Werke III, S. 265.}\endgroup. Es scheint, dass dies Manuskript zum Teil unter der Einwirkung des Gedankens der Anwendung auf die Berechnung der Störungen entstanden ist; insbesondere kommen die Untersuchungen der art. 10\,f. in Betracht.
+
+Es tritt hier an die Stelle der analytischen Entwicklung einer periodischen Funktion in eine Reihe, bei der die Herstellung der allgemeinen Ausdrücke für die Koeffizienten allzu verwickelt wird, die interpolatorische, rein numerische Entwicklung\begingroup\renewcommand{\thefootnote}{2)}\footnote{Diese Methode hat bekanntlich auch \textsc{Hansen} angewandt. Vergl. den Briefwechsel zwischen \textsc{Gauss} und diesem, Werke VII, 1906, S. 433---437.}\endgroup. Der numerische Wert der zu entwickelnden Funktion wird für eine Reihe von Werten des Argumentes berechnet, die auf den ganzen Umkreis von \(2\pi\), also auf die Periode, regelmässig verteilt sind, und daraus ergeben sich durch eine einfache Rechnung die numerischen Werte der Koeffizienten. Je mehr dieser Koeffizienten man berechnen will, für desto mehr Werte des Argumentes ist die Berechnung der Funktion auszuführen, in desto mehr Teile ist also der Umkreis zu teilen.
+
+Ein ähnliches Verfahren wird bekanntlich heutzutage vielfach zur Entwicklung von beobachteten Grössen benutzt, so in der Astronomie zur Entwicklung der Ausdrücke für die Teilungsfehler oder der durch die mechanische Konstruktion entstehenden Fehler eines geteilten Kreises und in der Meteorologie unter der Bezeichnung harmonische Analyse zur Darstellung irgend welcher als periodisch vorausgesetzter Erscheinungen durch eine trigonometrische Reihe, sowie zu vielen anderen Zwecken. Zur besseren Übersicht mögen die Grundlagen des Verfahrens, wie es bei \textsc{Gauss} auftritt, hier auseinandergesetzt werden:
+
+Es sei \(S\) eine periodische Funktion von \(x\) mit der Periode \(2\pi\), die sich durch die Reihe
+\par\smallskip\noindent\hspace*{2em}76)\hfill\(S=\sum\alpha_m\cos mx+\sum\beta_m\sin mx\)\hfill\null\par\smallskip
+\noindent darstellen lässt, und es seien die Zahlenwerte von \(S\) für eine Reihe gleichmässig auf die Periode verteilter Werte von \(x\), nämlich \(x=0,\ \omega,\ 2\omega\ldots(r-1)\,\omega\) bekannt. Diese Zahlenwerte seien \(S_0\), \(S_1\), \(S_2\ldots S_{r-1}\); aus ihnen können die \(\alpha_m\) und \(\beta_m\) berechnet werden. Setzt man nämlich\begingroup\renewcommand{\thefootnote}{3)}\footnote{Vergl. art. 20 der \textit{Theoria interpolationis}; Werke III, S. 295.}\endgroup
+\clearpage\SourceLeaf{623}\HistoricalHead{224}{L}{MARTIN BRENDEL, ÜBER DIE ASTRONOMISCHEN ARBEITEN VON GAUSS.}
+\[
+\text{77)}\qquad\quad
+\begin{array}{l@{\qquad}l}
+\alpha_0=\frac{1}{r}\sum\limits_0^{r-1}S_i & \\[1.5ex]
+\alpha_1=\frac{2}{r}\sum\limits_0^{r-1}S_i\cos i\omega & \beta_1=\frac{2}{r}\sum\limits_0^{r-1}S_i\sin i\omega\\[1.5ex]
+\alpha_2=\frac{2}{r}\sum\limits_0^{r-1}S_i\cos 2i\omega & \beta_2=\frac{2}{r}\sum\limits_0^{r-1}S_i\sin 2i\omega\\[1ex]
+\multicolumn{2}{l}{.\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .}\\[1ex]
+\alpha_m=\frac{2}{r}\sum\limits_0^{r-1}S_i\cos mi\omega & \beta_m=\frac{2}{r}\sum\limits_0^{r-1}S_i\sin mi\omega\\[1ex]
+\multicolumn{2}{l}{.\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .}
+\end{array}
+\]
+\noindent so ist folgendes zu bemerken, wofür \textsc{Gauss} die Beweise erbringt:
+
+Bricht die Reihe 76) mit einem bestimmten Gliede \(m=\mu\) ab, so ist die Anzahl der zu bestimmenden Koeffizienten gleich \(2\mu+1\); ist die Anzahl \(r\) der gegebenen Werte von \(S\), ebenfalls gleich \(2\mu+1\), so sind die Koeffizienten nicht nur eindeutig bestimmt, sondern die Darstellung von \(S\) durch 76---77) ist auch streng richtig; ist \(r=2\mu\), also eine gerade Zahl, so sind durch die obigen Formeln alle Koeffizienten \(\alpha\) und \(\beta\), mit Ausnahme der letzten, \(\alpha_\mu\) und \(\beta_\mu\), streng bestimmt; die beiden letzteren bleiben unbestimmt. Es besteht aber eine Beziehung zwischen ihnen\begingroup\renewcommand{\thefootnote}{1)}\footnote{Ist die Einteilung des Kreisumfanges so gewählt, dass die gegebenen Werte von \(S\) die Werte für \(x=0\) und \(x=\pi\) enthalten, so ist \(\alpha_\mu\) bestimmt, \(\beta_\mu\) unbestimmt. Liegen die gegebenen Werte symmetrisch zu \(x=0\) und \(x=\pi\), ohne diese selbst zu enthalten, so ist \(\alpha_\mu\) unbestimmt, \(\beta_\mu\) bestimmt. Der erstere Fall tritt gewöhnlich bei der numerischen Anwendung ein.}\endgroup.
+
+Ist jedoch die Anzahl der Koeffizienten grösser als die Anzahl der gegebenen Werte \(S_i\), ist die Reihe also im besonderen eine unendliche, so werden zwar, wenn \(r=2\mu+1\) ist, die Koeffizienten bis \(\alpha_\mu\), \(\beta_\mu\), und wenn \(r=2\mu\) ist, bis \(\alpha_{\mu-1}\), \(\beta_{\mu-1}\) eindeutig bestimmt; die Darstellung der Funktion \(S\) ist aber nur eine genäherte und zwar werden die Koeffizienten \(\alpha\), \(\beta\) mit einer Annäherung gefunden, die durch die Vernachlässigung der auf \(\alpha_\mu\), \(\beta_\mu\) bezw. \(\alpha_{\mu-1}\), \(\beta_{\mu-1}\) folgenden Koeffizienten gegeben ist.
+
+Hieraus ergibt sich für die praktische Anwendung folgender Schluss: Schreiten die Koeffizienten \(\alpha\), \(\beta\) nach Potenzen einer Grösse \(\varepsilon\) fort, ist also etwa \(\alpha_i=a_i\varepsilon^i\), \(\beta_i=b_i\varepsilon^i\) und ist die Reihe unendlich, so gilt die Darstellung 76) genähert bis auf Grössen der Ordnung \(\varepsilon^\mu\) einschliesslich, wenn \(r=2\mu+1\), und ausschliesslich, wenn \(r=2\mu\). Die Formeln 77) sind Werke VII, 1906,
+\clearpage\SourceLeaf{624}\HistoricalHead{225}{R}{THEORETISCHE ASTRONOMIE. CERESSTÖRUNGEN. THEORIA INTERPOLATIONIS.}\HistoricalFoot{XI2 Abh.\ 3.}{29}
+\noindent S. 496f. für die Werte \(\mu=48,\ 24,\ 12\) für die praktische Rechnung in vereinfachte Form gebracht, und durch aus dem Nachlass abgedruckte Beispiele erläutert worden.
+
+\textsc{Gauss} benutzt diese Methode auch, um die Richtigkeit seiner Konvergenzuntersuchung der Entwicklung der Mittelpunktsgleichung zu prüfen\begingroup\renewcommand{\thefootnote}{1}\footnotemark\endgroup)\begingroup\renewcommand{\thefootnote}{1)}\footnotetext{Werke X, 1, S. 424 (vergl. auch ebenda S. 432---433 und die \textit{Erläuterungen} S. 442).}\endgroup.
+
+Bei den Störungsrechnungen handelt es sich um die Entwicklung einer Funktion nach zwei Veränderlichen, den mittleren Längen des störenden und des gestörten Körpers; auf diesen Fall kommt \textsc{Gauss} in der \textit{Theoria interpolationis} nicht zu sprechen und es finden sich darüber auch nirgends Aufzeichnungen im Nachlass, ausser den Zahlenrechnungen für die Störungen der Ceres und der Pallas. Es bietet indes keine Schwierigkeiten, das Verfahren auch hierfür zu entwickeln:
+
+Es sei \(S\) eine periodische Funktion mit der Periode \(2\pi\) von zwei Variabeln \(x\) und \(y\), die sich in der Form:
+\begin{flalign*}
+\text{78)} && S=\sum\sum\alpha_{m.n}\cos(mx+ny)+\sum\sum\beta_{m.n}\sin(mx+ny) &&
+\end{flalign*}
+\noindent darstellen lässt.
+
+Ferner seien die Zahlenwerte von \(S\) bekannt für alle Wertepaare \(x, y\), die man erhält, wenn die Periode für \(x\) in \(r\) Teile und die für \(y\) in \(s\) Teile geteilt wird; das Intervall der Teilung für \(x\) sei \(\omega=\frac{2\pi}{r}\), das für \(y\) sei \(\omega'=\frac{2\pi}{s}\) und die zahlenmässig bekannten Werte von \(S\), deren Anzahl \(rs\) ist, seien
+\[
+\begin{array}{l@{\quad}l|l@{\quad}l}
+S_{0.0} & \text{für } x=0,\ \ y=0 & S_{1.0} & \text{für } x=\omega,\ \ y=0\\
+S_{0.1} & \text{für } x=0,\ \ y=\omega' & S_{1.1} & \text{für } x=\omega,\ \ y=\omega'\\
+S_{0.2} & \text{für } x=\ \ 0,y=2\,\omega' & S_{1.2} & \text{für } x=\omega,\ \ y=2\,\omega'\\
+\multicolumn{2}{l|}{.\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .} & \multicolumn{2}{l}{.\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .}\\
+S_{0.s-1} & \text{für } x=0,\ \ y=(s-1)\,\omega' & S_{1.s-1} & \text{für } x=\omega,\ \ y=(s-1)\,\omega'
+\end{array}
+\]
+\centerline{usw.}
+
+\noindent Ferner seien
+\[
+S_0,\ S_1\ldots S_{r-1}\ \text{die Werte von } S \text{ für } x=0,\ \omega,\ 2\,\omega\ldots(r-1)\,\omega;
+\]
+\noindent dann sind diese Werte periodische Funktionen von \(y\) und man kann die Ent-
+\clearpage\SourceLeaf{625}\HistoricalHead{226}{L}{MARTIN BRENDEL, ÜBER DIE ASTRONOMISCHEN ARBEITEN VON GAUSS.}
+\noindent wicklungen ansetzen:
+\[
+\begin{array}{@{}l@{\qquad\qquad}l@{\;}l@{}l@{}}
+ & S_0 & =p_{0.0} & {}+p_{0.1}\cos y+p_{0.2}\cos 2y+\cdots\\
+ & & & {}+q_{0.1}\sin y+q_{0.2}\sin 2y+\cdots\\
+ & S_1 & =p_{1.0} & {}+p_{1.1}\cos y+p_{1.2}\cos 2y+\cdots\\
+\text{79)} & & & {}+q_{1.1}\sin y+q_{1.2}\sin 2y+\cdots\\[1ex]
+ & \multicolumn{3}{l}{.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.}\\[1ex]
+ & S_{r-1} & =p_{r-1.0} & {}+p_{r-1.1}\cos y+p_{r-1.2}\cos 2y+\cdots\\
+ & & & {}+q_{r-1.1}\sin y+q_{r-1.2}\sin 2y+\cdots
+\end{array}
+\]
+\noindent und nach der im vorhergehenden beschriebenen Interpolationsmethode die Koeffizienten \(p\) und \(q\) in diesen Reihen zahlenmässig berechnen und zwar
+\[
+\begin{array}{@{}l@{\qquad}l@{}}
+p_{0.0},\ p_{0.1}\ldots; & q_{0.1},\ q_{0.2}\ldots\ \text{aus}\ S_{0.0},\ S_{0.1}\ldots S_{0.s-1};\\
+p_{1.0},\ p_{1.1}\ldots; & q_{1.1},\ q_{1.2}\ldots\ \text{aus}\ S_{1.0},\ S_{1.1}\ldots S_{1.s-1}\ \text{usw.}
+\end{array}
+\]
+\noindent Setzt man weiter
+\[
+\begin{array}{@{}l@{\qquad\qquad}l@{\;}l@{}l@{}}
+\raisebox{-0.6\normalbaselineskip}[0pt][0pt]{80)} & S & =p_0 & {}+p_1\cos y+p_2\cos 2y+\cdots\\
+ & & & {}+q_1\sin y+q_2\sin 2y+\cdots,
+\end{array}
+\]
+\noindent so sind die Koeffizienten \(p\) und \(q\) in diesem Ausdruck periodische Funktionen von \(x\) und zwar sind \(p_{0.0},\ p_{1.0}\ldots p_{r-1.0}\) die Zahlenwerte von \(p_0\) für \(x=0\), \(\omega\), \(\ldots\ (r-1)\,\omega\); \(p_{1.0},\ p_{1.1},\ \ldots\ p_{r-1.1}\) die Zahlenwerte von \(p_1\) für dieselben \(x\)-Werte usw.\ \ Es lassen sich daher in den Reihen
+\[
+\begin{array}{@{}l@{\qquad\qquad}l@{\;}l@{}l@{}}
+ & p_0 & =\gamma_{0.0} & {}+\gamma_{0.1}\cos x+\gamma_{0.2}\cos 2x+\cdots\\
+ & & & {}+\delta_{0.1}\sin x+\delta_{0.2}\sin 2x+\cdots\\
+\text{81)} & p_1 & =\gamma_{1.0} & {}+\gamma_{1.1}\cos x+\gamma_{1.2}\cos 2x+\cdots\\
+ & & & {}+\delta_{1.1}\sin x+\delta_{1.2}\sin 2x+\cdots\\[1ex]
+ & \multicolumn{3}{l}{.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.}
+\end{array}
+\]
+\noindent die Koeffizienten \(\gamma\) und \(\delta\) wieder zahlenmässig berechnen.
+
+Es bleibt jetzt nur noch übrig, die gefundenen Reihen 81) für \(p_0\), \(p_1\ldots\) in 80) einzusetzen und die Produkte der Cosinus und Sinus auszumultiplizieren, damit man die Entwicklung in der Form 78) erhält.
+
+Bei der Besprechung der Pallasstörungen werden wir noch weitere Kunstgriffe kennen lernen, die \textsc{Gauss} bei diesen seinen Entwicklungen benutzt hat.
+
+Da die Entwicklung der in der Störungsfunktion auftretenden Funktionen in trigonometrische Reihen nach den Vielfachen der mittleren Längen oder
+\clearpage\SourceLeaf{626}\HistoricalHead{227}{R}{THEORETISCHE ASTRONOMIE. CERESSTÖRUNGEN, ZWEITE METHODE.}\HistoricalFoot{}{29*}
+\begingroup\renewcommand{\thefootnote}{\arabic{footnote})}\setcounter{footnote}{0}
+\noindent Anomalien gleichzeitig nach Potenzen der Exzentrizitäten (und Neigungen) fortschreitet, ohne aber eine eigentliche Potenzreihe zu sein, so bedeutet die Einteilung der Periode in eine bestimmte Anzahl von Teilen auch die Vernachlässigung einer bestimmten Potenz der Exzentrizitäten.
+
+Nach einer Äusserung von \textsc{Gauss} in einem Brief an \textsc{Olbers} vom 25. März 1805 plante er die Entwicklung bis zu den 11. Potenzen der Exzentrizitäten, beschränkte sich dann aber nach einem weiteren Briefe vom 10. Mai desselben Jahres auf die 5. Potenzen.
+
+Er begann seine Rechnungen mit den Breitenstörungen der Ceres; diese sind Werke VII, 1906, S. 401f. abgedruckt. Die hier angewandte Methode zeigt aber bei weitem noch nicht die Vollkommenheit, wie die bei den Störungen der Pallas angewandte. Ein Grund hierfür mag darin liegen, dass \textsc{Gauss} zunächst Koordinatenstörungen rechnete, bei denen die Störungen nicht, wie bei den Elementenstörungen, durch einfache Quadraturen gefunden werden.
+
+Die Gleichung für die Breitenstörungen ist dieselbe wie oben, nämlich:
+\[
+\text{82)}\qquad\theta=\frac{\mu a}{\sqrt{1-e^2}}\left\{\cos V\int r\left(\frac{dR}{dz}\right)\sin V.\,n\,dt-\sin V\int r\left(\frac{dR}{dz}\right)\cos V.\,n\,dt\right\}\text{\footnotemark}.
+\]
+\footnotetext{Vergl. auch Werke VII, 1906, S. 402.}
+
+Hier lässt sich die rechte Seite nicht direkt nach der \textit{Theoria interpolationis} entwickeln, sondern es müssen erst die Grössen unter den Integralzeichen entwickelt, dann die Integrationen ausgeführt und dann die Multiplikationen mit den ebenfalls zu entwickelnden Grössen \(\cos V\) und \(\sin V\) ausgeführt werden.
+
+Die Grössen unter den Integralzeichen werden durch trigonometrische Reihen dargestellt, die nach zwei Argumenten, den mittleren Längen des störenden und des gestörten Körpers, fortschreiten.
+
+Um das etwas verwickelte von \textsc{Gauss} hier angewandte Verfahren klar zu machen, wollen wir das Glied unter dem ersten Integralzeichen, nämlich
+\[
+\mathrm{X}=r\left(\frac{dR}{dz}\right)\sin V
+\]
+\noindent betrachten. Es ist, wie oben Gleichung 53)\footnotemark[1],
+\[
+\left(\frac{dR}{dz}\right)=z'\left(\frac{1}{r'^3}-\frac{1}{\mathfrak{R}^3}\right)
+\]
+\endgroup
+\clearpage\SourceLeaf{627}\HistoricalHead{228}{L}{MARTIN BRENDEL, ÜBER DIE ASTRONOMISCHEN ARBEITEN VON GAUSS.}
+\noindent und\begingroup\renewcommand{\thefootnote}{1)}\footnote{$J$ Neigung beider Bahnen gegeneinander,\\ $v'$ wahre Länge Jupiters,\\ $\Node$ Knotenlänge,\\ $\varepsilon'$ \SourceUncertain{Mittelpunktsgleichung}{Mittelpunktagleichung} Jupiters.}\endgroup
+\[
+z'=r'\sin J\sin\,(v'-\Node)=r'\sin J\sin\,(\Jupiter+\varepsilon'-\Node).
+\]
+\noindent Hiermit wird:
+
+\noindent\hspace*{2.5em}83)\hfill$\begin{aligned}
+X\ &=X_1X_2\\
+X_1&=rr'\sin J.\sin V.\sin\,(\Jupiter+\varepsilon'-\Node)\\
+X_2&=\Bigl(\tfrac{1}{r'^3}-\tfrac{1}{\mathfrak{R}^3}\Bigr).
+\end{aligned}$\hfill\hbox{}\par
+
+Die Grösse $\sin J$ wird als konstant angesehen, da die vom Quadrat der störenden Masse abhängenden Glieder nicht berücksichtigt werden; die Grössen $r$ und $\sin V$ können nach Vielfachen der mittleren Anomalie $M$ entwickelt werden in der Form
+
+\noindent\hspace*{2.5em}84)\hfill$\Sigma a_\varkappa\genfrac{}{}{0pt}{}{\cos}{\sin}nM,$\hfill\hbox{}\par
+
+\noindent wo die $a_\varkappa$ von der Form
+
+\noindent\hspace*{2.5em}85)\hfill$a_\varkappa=e^\varkappa\Sigma b_ie^i$\hfill\hbox{}\par
+
+\noindent sind. Die Reihe nach den Vielfachen von $M$ schreitet also nach Potenzen der Exzentrizität $e$ fort, aber in der Weise, dass $a_\varkappa$ nicht gleich dem Produkt aus $e^\varkappa$ in einen konstanten Faktor, sondern selbst gleich einer Potenzreihe nach $e$ ist, die mit dem Gliede in $e^\varkappa$ beginnt. Da die analytische Entwicklung einerseits zu ziemlich unübersichtlichen Ausdrücken führt (man kann sie am besten durch Anwendung der \textsc{Bessel}schen Funktionen ausführen), andererseits bei nicht allzu grossem $e$ die Glieder hinreichend stark abnehmen, so empfiehlt sich hier die interpolatorische Methode. Das gleiche gilt von der Entwicklung der Grösse $r'$ und von der der Grösse $\sin\,(\Jupiter+\varepsilon'-\Node)$, die nach Vielfachen der mittleren Anomalie Jupiters $M'$ und gleichzeitig nach Potenzen von dessen Exzentrizität $e'$ fortschreiten.
+
+\textsc{Gauss} entwickelt daher grundsätzlich $X_1$ nach der interpolatorischen Methode und teilt den Umkreis in 10 Teile, wobei er die Rechnung also für die Werte $M$ und $M'$ gleich \(18^0\), \(54^0\), \(90^0\), .\ .\ .\ \(342^0\) ausführt. Hierdurch vereinfacht sie sich. Die Formeln 77) bedürfen dazu einer Umformung, die
+\clearpage\SourceLeaf{628}\HistoricalHead{229}{R}{THEORETISCHE ASTRONOMIE. CERESSTÖRUNGEN, ZWEITE METHODE.}
+\begingroup\renewcommand{\thefootnote}{\arabic{footnote})}\setcounter{footnote}{0}
+\noindent Werke VII, 1906, S. 404 angegeben ist. Die Einteilung des Umkreises in 10 Teile entspricht nach obigem der Vernachlässigung der 5. Potenzen der Exzentrizitäten.
+
+Anders liegt die Sache bei der Grösse \(\frac{1}{\mathfrak{R}^3}\); es ist
+\[
+\mathfrak{R}=(r^2+r'^2-2\,rr'\cos w)^{\frac{1}{2}}.
+\]
+\noindent Setzt man der Kürze halber\footnote{\(\SourceUncertain{\alpha}{a}\) Mittelpunktsgleichung der Ceres minus Reduktion auf die Jupiterbahn,\\ \(b\) heliozentrische Breite der Ceres.} \(x=\Jupiter-\Ceres+\varepsilon'-\SourceUncertain{\alpha}{a}\), so ist \(\cos w=\cos b\cos x\) und man kann setzen\footnote{Werke VII, 1906, S. 404.}
+\begin{flalign*}
+\text{86)}&&\mathfrak{R}^2=\frac{rr'\cos b}{\beta}\,(1+\beta^2-2\,\beta\cos x),&&
+\end{flalign*}
+\noindent wo
+\begin{flalign*}
+\text{87)}&&\beta=\frac{\sqrt{r^2+r'^2+2rr'\cos b}-\sqrt{r^2+r'^2-2\,rr'\cos b}}{\sqrt{r^2+r'^2+2rr'\cos b}+\sqrt{r^2+r'^2-2\,rr'\cos b}}.&&
+\end{flalign*}
+\noindent\textsc{Gauss} entwickelt
+\begin{flalign*}
+\text{88)}&&\frac{2}{\mathfrak{R}^3}=\frac{1}{2}\,Q+Q'\cos x+Q''\cos 2\,x+\cdots&&
+\end{flalign*}
+\noindent und erhält hiermit
+\begin{flalign*}
+\text{89)}&&-2\,X_2=\frac{2}{\mathfrak{R}^3}-\frac{2}{r'^3}=\frac{1}{2}\,Q^{(0)}+Q'\cos x+\cdots,&&
+\end{flalign*}
+\noindent wo \(Q^{(0)}=Q-\frac{4}{r'^3}\), und wo die \(Q\) ausser von dem Faktor \(\frac{rr'\cos b}{\beta}\) nur noch von \(\beta\) abhängen. Da \(\cos b\) nahe gleich Eins ist, so ist \(\beta\) nahe gleich \(\frac{r}{r'}\), da wir \(r'>r\) voraussetzen. Ist nun das Verhältnis \(\frac{r}{r'}\) nicht erheblich von Eins verschieden, so nehmen die Glieder der Reihe weniger stark ab; denn sie schreiten im wesentlichen nach Potenzen von \(\beta\) fort. Es ist wünschenswert bei der Entwicklung ziemlich weit zu gehen. Hierin wird der Grund zu suchen sein, warum \textsc{Gauss} den Faktor \(X_2\) analytisch entwickelt. Wahrscheinlich hat er schon hier die im Briefe an \textsc{Bessel}\footnote{Werke X, 1, S. 238; vergl. hier unten S. 231.} beschriebene Methode zur Berechnung der \(Q\), wenigstens teilweise, benutzt.
+
+Die Ausführung der ganzen etwas unübersichtlichen Rechnung gestaltet sich etwa so:
+
+Ist zunächst die Entwicklung 89) von \(X_2\) nach der analytischen Methode für jede Wertekombination \(r\), \(r'\), \(\cos b\), also für jedes Wertepaar \(\boldsymbol{M}\), \(\boldsymbol{M}'\), das
+\clearpage\endgroup
+\clearpage\SourceLeaf{629}\HistoricalHead{230}{L}{MARTIN BRENDEL, ÜBER DIE ASTRONOMISCHEN ARBEITEN VON GAUSS.}
+\noindent für die interpolatorische Methode gebraucht wird, durchgeführt, so sind damit die Zahlenwerte der \(Q\) für jedes dieser Wertepaare, 100 an der Zahl, bekannt\begingroup\renewcommand{\thefootnote}{1)}\footnotemark\footnotetext{Vergl. die Werte von log \(Q''\) in der Tabelle Werke VII, 1906, S. 405.}\endgroup. Bei der ersten Methode der Ceresstörungen (oben Gleichung 55 u.\ f.) war diese Entwicklung nur einmal für die konstanten Grössen \(a\) und \(a'\) auszuführen. \textsc{Gauss} hat hier die \(Q\) bis zum Gliede \(Q^{(10)}\) berechnet, also dabei noch die 10.\ Potenz von \(\frac{r}{r'}\) berücksichtigt; denn es ist \(r'^{3}\,Q^{(n)}\) von der Grössenordnung \(\left(\frac{r}{r'}\right)^{n}\).
+
+Setzt man die Reihe 89) für \(X_{2}\) in den Ausdruck 83) für \(X\) ein, so erhält man z.\ B. für den mit \(Q''\) multiplizierten Teil von \(X\)\begingroup\renewcommand{\thefootnote}{2)}\footnotemark\footnotetext{Vergl. auch Werke VII, 1906, S. 403, Gleichung 2).}\endgroup:
+\begin{multline*}
+90)\qquad\mathrm{pars}\,X=\frac{rr'}{4}\sin J\sin V.\,Q''\{\sin(D-\Ceres+\varepsilon'-2a+\Node)\\
+-\sin(3D+\Ceres+3\varepsilon'-2a-\Node)\}.
+\end{multline*}
+
+Die Zahlenwerte dieser Glieder werden wieder für jedes Wertepaar \(M\), \(M'\) berechnet und damit durch die Interpolation nach den Formeln 77)---81) die Entwicklung dieses Teils von \(X\) gefunden.
+
+Die Einzelheiten der \textsc{Gauss}schen Rechnungsart, die hier nur in grossen Umrissen geschildert ist, sind Werke VII, 1906, S. 403---406 an dem zweiten Gliede des vorstehenden Ausdrucks 90) als Beispiel auseinandergesetzt.
+
+Ist die Grösse \(X\) nach Vielfachen von \(M\) und \(M'\) entwickelt, so ist nach 82) die Integration durch Anbringung der Divisoren auszuführen und sodann mit der gleichfalls auf interpolatorischem Wege gewonnenen Entwicklung von \(\cos V\) und dem konstanten Faktor \(\frac{\mu a}{\sqrt{1-e^{2}}}\) zu multiplizieren.
+
+Wie bereits erwähnt, hat \textsc{Gauss} nach der eben besprochenen Methode nur die Breitenstörungen gerechnet, die er in einem Briefe an \textsc{Olbers} vom 2.\ Juli 1805 mitteilt\begingroup\renewcommand{\thefootnote}{3)}\footnotemark\footnotetext{Ebenda, S. 408---409.}\endgroup. Diese Störungen enthalten im ganzen 27, nach Zusammenziehen der Glieder gleicher Periode, 16 Glieder.
+
+Die Rechnung wird vereinfacht durch verschiedene auftretende Symmetrien, insbesondere auch durch die der beiden Glieder in Gleichung 82), von denen wir oben nur das erste betrachtet haben. Sie ist aber dennoch äusserst umständlich. Die Berechnung der Breitenstörungen dehnt sich trotz der raum-
+\clearpage\SourceLeaf{630}\HistoricalHead{231}{R}{THEORETISCHE ASTRONOMIE. CERESSTÖRUNGEN, ZWEITE METHODE.}
+\noindent sparenden Schreibweise von \SourceUncertain{\textsc{Gauss}}{\textsc{Gaüss}}, bei der durchschnittlich 2000---3000 Ziffern auf einer Quartseite des \textit{Handbuchs} Bc stehen, über 11 Seiten aus.
+
+Aus seinen Untersuchungen über Ceres schliesst \textsc{Gauss} im genannten Briefe vom 2. Juli 1805, dass »die sämtlichen bei der Pallas merklichen Gleichungen der Länge, Breite und des Radiusvektor leicht auf 500 steigen können« und »dass man vielleicht mehrere Tage nötig hat, um einen einzigen Ort zu berechnen« und fährt fort: »Durch ähnliche, aber freilich viel zahlreichere Tafeln, wie meine älteren\begingroup\renewcommand{\thefootnote}{1)}\footnote{Vergl. oben S. 221. --- \textsc{Brdl}.}\endgroup{} für die Ceresstörungen, wird indes die Arbeit sehr erleichtert werden können, aber die Berechnung solcher Tafeln wird auch Monate kosten, nachdem die Formeln entwickelt sind«.
+
+\bigskip\bigskip
+\clearpage\endgroup

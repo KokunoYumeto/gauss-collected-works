@@ -1,0 +1,116 @@
+% Principal GDZ PPN236018647,native484lower–488upper/printed477lower–481upper;HKUST485–489.
+\begin{center}[2.]\end{center}
+\indent If there are \(n\) variables, no more than \(n\) inequality constraints can be active, and when regarded as equations they give the minimizing values directly if they are all active.
+
+\indent If we call the analytical locus for the value of the function of \(n\) variables a point when all \(n\) have definite values, a line for \(n-1\), a surface for \(n-2\), a space for \(n-3\), etc., then in our problem we are to seek the point that corresponds to a definite combination of the \(n\) variables. The point is thus \textls[120]{found} when \(n\) inequalities are active; it is to be sought on a line when \(n-1\) are active, on a surface when \(n-2\) are, etc.
+
+\indent The function that is to be made a minimum is the sum of the squares of all the coordinates, or the square of the distance of the point sought from the origin, the square of the radius vector taken in the broader sense. If no inequalities at all are given, the origin itself is the point sought. If one active inequality is given, the point lies in a manifold of \(n-1\) dimensions, as near the origin as possible; for 2 active inequalities, it lies in a manifold of \(n-2\) dimensions, etc. Each additional active inequality moves the point farther from the origin and at the same time restricts its range of motion by one dimension. The whole difficulty lies in finding the active inequalities.
+
+\indent [It is required that]
+\[
+x_1^2+x_2^2+\mathinner{\cdotp\cdotp\cdotp}+x_n^2=\mathrm{Min[imum]}
+\]
+\noindent [hold, and] let [the inequalities] be given:
+\clearpage\SourceLeaf{485}\ArithmeticHead{478}{L}{GEOMETRY. POSTHUMOUS PAPERS.}
+\[
+\begin{array}{@{}l@{\qquad}l@{}}
+a_1'x_1+a_2'x_2+\mathinner{\cdotp\cdotp\cdotp}+b'=u';&u'\geqq0,\\
+a_1''x_1+a_2''x_2+\mathinner{\cdotp\cdotp\cdotp}+b''=u'';&u''\geqq0,\\
+\multicolumn{2}{c}{.\quad .\quad .\quad .\quad .\quad .\quad .\quad .\quad .\quad .\quad .\quad .\quad .\quad .\quad .}\\
+a_1^{(m)}x_1+a_2^{(m)}x_2+\mathinner{\cdotp\cdotp\cdotp}+b^{(m)}=u^{(m)};&u^{(m)}\geqq0,
+\end{array}
+\]
+\noindent where we assume that all the linear equations \(u',u'',.\ .\ .\) have been put in a form that makes the sum of the squares of their coefficients \(=1\). The procedure is then as follows:
+
+\indent One first seeks a system of values of \(x_1,x_2,.\ .\ .\) that makes \(n\) of the inequalities 0 and the remaining \(m-n\) positive. One then obtains \(x_1,x_2,.\ .\ .\) as functions of \(u',.\ .\ .,u^{(n)}\), specifically with the latter set \(=0\) in them. If one substitutes these functions into \(u^{(n+1)},.\ .\ .,u^{(m)}\), one has
+\[
+\begin{array}{@{}l@{\quad}l@{}}
+(1)&\left\{\begin{array}{@{}r@{}l@{}}
+u^{(n+1)}={}&A_1'u'+A_2'u''+\mathinner{\cdotp\cdotp\cdotp}+A_n'u^{(n)}+C',\\
+u^{(n+2)}={}&A_1''u'+A_2''u''+\mathinner{\cdotp\cdotp\cdotp}+A_n''u^{(n)}+C'',\\
+\multicolumn{2}{c}{.\; .\; .\; .\; .\; .\; .\; .\; .\; .\; .\; .\; .\; .\; .\; .\; .\; .}\\
+u^{(m)}={}&A_1^{(m-n)}u'+A_2^{(m-n)}u''+\mathinner{\cdotp\cdotp\cdotp}+A_n^{(m-n)}u^{(n)}+C^{(m-n)},
+\end{array}\right.
+\end{array}
+\]
+\noindent where, then, after the values \(u',.\ .\ .,u^{(n)}\) have been set equal to 0, only the constants \(C',.\ .\ .,C^{(m-n)}\) remain, which, according to the above assumption, are then to be positive quantities. To this system of values there then corresponds a point that lies in the range of motion delimited by all the inequalities, specifically on its boundary. It thus satisfies the inequalities, but in general not yet the condition that the square of its distance from the origin of coordinates be a minimum. Rather, there may be other points on the boundary that likewise make \(n\) of the inequalities equal to 0 and the remaining ones positive but lie nearer the origin. To such points, however, there correspond systems of values of the quantities \(x_1,.\ .\ .,x_n\) that no longer make all of \(u',.\ .\ .\ u^{(n)}\) 0; instead, some of them become inactive, i.e., positive, and just as many of \(u^{(n+1)},.\ .\ .,u^{(m)}\) become 0 in their place.
+
+\indent To go now from our starting point fixed by the \(n\) equations \([u'=0,.\ .\ .,u^{(n)}=0]\), which we conceive of as the point of intersection of \(n\) manifolds of \(n-1\) dimensions, to such nearer points, we must allow the point \([x_1,.\ .\ .,x_n]\) a certain mobility, i.e., allow the quantities \(u',.\ .\ .,u^{(n)}\), of which its position is a function, a
+\clearpage\SourceLeaf{486}\ArithmeticHead{479}{R}{MANIFOLDS OF \(n\) DIMENSIONS.}
+\noindent certain freedom to vary from their present value 0 in the positive direction. But in order at once to make the most effective change in its position, i.e., the one by which it approaches the origin of coordinates most rapidly within the constraints imposed on it, we first form from the formulas \(u',u'',.\ .\ .,u^{(n)}\) an expression for the radius vector of our point or for the sum
+\[
+x_1^2+x_2^2+\mathinner{\cdotp\cdotp\cdotp}+x_n^2
+\]
+\noindent and thus obtain
+\[
+\begin{array}{@{}l@{\qquad}l@{}}
+(2)&\left\{\begin{array}{@{}r@{}l@{}}
+x_1={}&k_1+\alpha_1'u'+\alpha_1''u''+\mathinner{\cdotp\cdotp\cdotp}+\alpha_1^{(n)}u^{(n)},\\
+x_2={}&k_2+\alpha_2'u'+\alpha_2''u''+\mathinner{\cdotp\cdotp\cdotp}+\alpha_2^{(n)}u^{(n)},\\
+\multicolumn{2}{c}{.\quad .\quad .\quad .\quad .\quad .\quad .\quad .\quad .\quad .\quad .\quad .}\\
+x_n={}&k_n+\alpha_n'u'+\alpha_n''u''+\mathinner{\cdotp\cdotp\cdotp}+\alpha_n^{(n)}u^{(n)}.
+\end{array}\right.
+\end{array}
+\]
+\indent We now examine how the sum of the squares of these expressions:
+\[
+R^2=x_1^2+x_2^2+\mathinner{\cdotp\cdotp\cdotp}+x_n^2
+\]
+\noindent can be reduced most rapidly, i.e., which of the quantities \(u',.\ .\ .,u^{(n)}\) we must take as variable in order to give the variation
+\[
+\delta(R^2)
+\]
+\noindent the most negative value. If, then, in the full variation we collect the terms multiplied respectively by \(\delta u',\delta u'',.\ .\ .\), we need only look at their factors:
+\[
+\delta(R^2)=A\delta u'+B\delta u''+\mathinner{\cdotp\cdotp\cdotp}+L\delta u^{(n)}.
+\]
+\noindent If, for example, the factor \(L\) has the most negative value, we know that a change in \(u^{(n)}\) brings the point toward the origin of coordinates most rapidly. We therefore give the quantity \(u^{(n)}\) a value different from 0 and let it increase until, in one of the equations (1), the term \(A_nu^{(n)}\) takes on a negative value as large in magnitude as the positive term \(C\); or, if this does not happen, until the factor \(L\) ceases to be negative as a result of this change, in which latter case the point sought has been found. In the former case, one puts whichever of the equations (1) becomes 0 in place of \(u^{(n)}\), which is now
+\clearpage\SourceLeaf{487}\ArithmeticHead{480}{L}{GEOMETRY. POSTHUMOUS PAPERS.}
+\noindent to be struck out as inactive. One now continues the procedure in the same way with the remaining \(m-1\) inequalities until all the coefficients in the expression \(\delta(R^2)\) are positive.
+
+\indent By means of the remaining equations one can then eliminate just as many \(x,.\ .\ .\) from the equation for the minimum and then proceed according to the usual rules. One seeks a system of values that makes \(n\) of the inequalities 0 and the remaining \(m-n\) positive — we call these values \(k_1,k_2,.\ .\ .,k_n\) — and then determines, by variation of the quantity \(R^2\), the change in the system of values that decreases \(R^2\) most rapidly, i.e., the smallest change in the system of values that produces a definite decrease in the quantity \(R^2\) by \(\lambda\). Here we take as the measure of the change in the system of values
+\[
+\sqrt{\delta x_1^2+\delta x_2^2+\mathinner{\cdotp\cdotp\cdotp}}.
+\]
+\noindent Thus, in the expression
+\[
+2\{x_1\delta x_1+x_2\delta x_2+\mathinner{\cdotp\cdotp\cdotp}\}
+\]
+\noindent we must put in place of \(x_1,x_2,.\ .\ .\) the values \(k_1,k_2,.\ .\ .\) and then set it \(=-[2]\lambda_1\):
+\[
+\begin{array}{@{}l@{\qquad}l@{}}(3)&k_1\delta x_1+k_2\delta x_2+\mathinner{\cdotp\cdotp\cdotp}=-\lambda_1.\end{array}
+\]
+\noindent Furthermore, we are to have
+\[
+\delta x_1^2+\delta x_2^2+\mathinner{\cdotp\cdotp\cdotp}=\mathrm{Min[imum]}.
+\]
+\noindent To find the change in the system of values \(\delta x_1,\delta x_2,.\ .\ .\) that decreases this sum of squares most rapidly, or the smallest change in those values that produces a definite decrease \(\lambda_2\), we again have
+\[
+\delta x_1\delta^2x_1+\delta x_2\delta^2x_2+\mathinner{\cdotp\cdotp\cdotp}=-\lambda_2
+\]
+\noindent and
+\[
+\delta^2x_1^2+\delta^2x_2^2+\mathinner{\cdotp\cdotp\cdotp}=\mathrm{Min[imum]}.
+\]
+\noindent Furthermore, by variation of equation (3) we have:
+\[
+k_1\delta^2x_1+k_2\delta^2x_2+\mathinner{\cdotp\cdotp\cdotp}=0.
+\]
+\noindent If we then write equation (3) with the values of \(\delta x_1,.\ .\ .\) in terms of \(\delta u_1,.\ .\ .\)
+\clearpage\SourceLeaf{488}\ArithmeticHead{481}{R}{MANIFOLDS OF \(n\) DIMENSIONS.}
+\noindent substituted:
+\[
+-\lambda_1=K_1\delta u_1+K_2\delta u_2+\mathinner{\cdotp\cdotp\cdotp}+K_n\delta u_n,
+\]
+\noindent then the largest positive coefficient \(K_n\) will determine which quantity \(u_n\), through its change, contributes most to decreasing the original function. We therefore change this quantity, i.e., we set \(u_n>0\) instead of \(u_n=0\), and are thus left with \(n-1\) equations \(u=0\), and consequently also with
+\[
+\delta u_1\geqq0,\ \delta u_2\geqq0,\ .\ .\ .,\ \delta u_{n-1}\geqq0.
+\]
+\noindent If we denote \(\delta^2x=\delta(\delta x)\) by \(\xi\), then it is required that:
+\[
+\begin{gathered}
+\xi_1\delta x_1+\xi_2\delta x_2+\mathinner{\cdotp\cdotp\cdotp}=-\lambda_2;\\
+\xi_1^2+\xi_2^2+\mathinner{\cdotp\cdotp\cdotp}=\mathrm{Min[imum]}
+\end{gathered}
+\]
+\noindent [hold].

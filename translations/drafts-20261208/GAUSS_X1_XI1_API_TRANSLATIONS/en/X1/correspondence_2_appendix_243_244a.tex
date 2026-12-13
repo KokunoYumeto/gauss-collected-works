@@ -1,0 +1,72 @@
+\begingroup
+\ArithmeticHead{236}{L}{ANALYSIS. CORRESPONDENCE.}
+\SourceLeaf{243}
+\pdfbookmark[1]{Appendix to [2.]: Schumacher's Gaussiana}{x1-correspondence-2-appendix}
+\HistoricTitle{Appendix to [2.]}
+\HistoricCitation{[From H. C. \textsc{Schumacher}'s diary \textit{Gaussiana}, Göttingen, November 1808.]}
+\par\indent \{Let $A$ and $B$ be two arbitrary quantities; let a series be formed in which all the succeeding terms are alternately the arithmetic mean and the geometric mean of the two preceding terms, as follows:
+\[
+a,\ b,\ \frac{a+b}{2},\ \surd\frac{ab+b^2}{2},\ \frac{a+b+\surd2b(a+b)}4,\ldots\}
+\]
+\ClosingRule
+\begin{flushright}\small
+\{Received from \textsc{Gauss} on the $2^{\mathrm{ten}}$\\
+December 1808 Göttingen\\
+H. C. S.\}
+\end{flushright}
+\par\indent Let $t$ and $u$ be determined so that the first quantity $A$ (the larger) $=\dfrac{tt+1}{tt-1}u$, and the other quantity $B$ (the smaller) $=\dfrac{2t}{tt-1}u$. Thus
+\[
+\begin{aligned}
+A'&=\tfrac12(A+B)=\frac{tt+2t+1}{tt-1}.\frac u2\\[.6em]
+B'&=\frac{t+1}{tt-1}.u\surd t
+\end{aligned}
+\]
+\noindent will be obtained, or
+\[
+A'=\frac{t+1}{t-1}.\frac u2\qquad B'=\frac{2\surd t}{t-1}.\frac u2\mathpunct{\raisebox{.5ex}{.}}
+\]
+\noindent It is clear from this that if one puts $t=t't'$, $u=2u'$,
+\[
+A'=\frac{t't'+1}{t't'-1}u'\qquad B'=\frac{2t'}{t't'-1}u'
+\]
+\noindent are obtained, and these expressions are entirely analogous to those for $A$ and $B$.
+
+\par\indent But it is clear that if, further,
+\[
+\begin{array}{ll}
+t'=t''t''&u'=2u''\\
+t''=t'''t'''&u''=2u'''\\
+\multicolumn{2}{c}{\text{etc.}}
+\end{array}
+\]
+\noindent are taken, $A''$, $B''$ are determined by $t''$, $u''$, and $A'''$, $B'''$ likewise by $t'''$, $u'''$, just as $A$, $B$ are determined by $t$, $u$, hence in general
+\clearpage
+\ArithmeticHead{237}{R}{\scriptsize FROM SCHUMACHER'S GAUSSIANA.}
+\SourceLeaf{244}
+\newcommand{\IndexStrokeRoot}[1]{{}^{\underline{#1}}\!\surd}
+\[
+A^n=\frac{\IndexStrokeRoot{2^{n-1}}t+1}{\IndexStrokeRoot{2^{n-1}}t-1}.\frac u{2^n}
+\qquad
+B^n=\frac{\IndexStrokeRoot{2^n}t}{\IndexStrokeRoot{2^{n-1}}t-1}.\frac u{2^{n-1}}\mathpunct{\raisebox{.5ex}{.}}
+\]
+\noindent Now for $i=\infty$ one has
+\[
+i({}^i\!\surd t-1)=\log\operatorname{hyp}t
+\]
+\noindent and hence for $n=\infty$
+\[
+B^\infty=\frac u{\log t}=A^\infty.
+\]
+\noindent To determine $t$ and $u$, one has, moreover, $B(tt+1)=2At$ or
+\[
+t=\frac AB+\surd\left(\frac{AA}{BB}-1\right)
+\]
+\noindent if the larger root is taken for $t$, hence
+\[
+u=\surd(AA-BB)
+\]
+\[
+A^\infty=B^\infty=\frac{\surd(AA-BB)}{\log\left\{\dfrac AB+\surd\left(\dfrac{AA}{BB}-1\right)\right\}}\mathpunct{\raisebox{.5ex}{.}}
+\]
+\clearpage
+\endgroup

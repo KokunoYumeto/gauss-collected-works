@@ -1,0 +1,29 @@
+0008	term	[SPECIME]N	[BEISPIE]L	Titelwort für eine exemplarische Darstellung; die Ergänzung bleibt gekennzeichnet.
+0008	term	TERMINI MEDII	MITTEL	„Terminus medius“ bezeichnet hier das arithmetisch-geometrische Mittel.
+0011	term	Modulus	Modul	Bezeichnung für den einer Größe zugeordneten Modul.
+0011	abbreviation	v.	von	Wohl die deutsche Kurzform in der Angabe zum Modul.
+0018	source-slip	\(\frac{305}{32768}x^7\)	\(\frac{305}{32768}x^7\)	Der Koeffizient siebter Ordnung ist mit der Symmetrie des arithmetisch-geometrischen Mittels nicht vereinbar.
+0023	source-slip	\(+\frac{23}{256}z^6-\frac5{128}z^7\)	\(+\frac{23}{256}z^6-\frac5{128}z^7\)	Die beiden Glieder stimmen nicht mit der Umkehrreihe zu [1] überein.
+0026	term	Basis	Basis	Bezeichnet die zu einem gegebenen Modul gehörige Größe.
+0030	term	Quadratum	Quadrat	Geometrischer und algebraischer Ausdruck für die zweite Potenz.
+0030	term	latus	Seitenlänge	Gemeint ist die Länge der Quadratseite.
+0030	abbreviation	aequal.	gleich	Als „aequale“, bezogen auf „latus“, gelesen.
+0037	term	legem	Gesetz	Bildungsregel der Reihe.
+0037	reading	prior	die erstere	Das Bezugswort ist nicht ausgeschrieben.
+0037	term	radix	Wurzel	Gemeint ist die Quadratwurzel der Reihe in [4].
+0038	source-slip	\(\frac{24}{23296}u^6\)	\(\frac{24}{23296}u^6\)	Das Glied passt nicht zu dem in Nr. 2 fortgesetzten Bildungsgesetz für das Quadrat.
+0040	term	calculum	Berechnung	Gemeint ist die numerische Rechnung mit der Reihe.
+0054	source-slip	\(1{,}1024994\)	\(1{,}1024994\)	Die letzten Stellen stimmen nicht mit der Wurzelrechnung nach Z. 0041 und 0052 überein.
+0055	source-slip	\(-\frac9{17920}t^6\)	\(-\frac9{17920}t^6\)	Beim Quadrieren der Reihe ergibt sich nicht der in Z. 0038 angegebene Koeffizient sechster Ordnung.
+0057	reading	plus minus	ungefähr	Als lateinische Näherungsangabe gelesen.
+0057	source-slip	\(\surd(1+z)-2\)	\(\surd(1+z)-2\)	Das konstante Glied stimmt nicht mit der Entwicklung in Z. 0058 überein.
+0064	source-slip	Zahl,	Zahl,	Auffälliges Komma vor dem Zahlenwert.
+0095	source-slip	\(18931\)	\(18931\)	Die Zwischensumme stimmt nicht mit den beiden angezeigten Summanden überein.
+0097	source-slip	\(18921\)	\(18921\)	Der Endwert ergibt sich nicht aus der angezeigten Zwischensumme und dem Korrekturterm.
+0114	source-slip	\(-\frac13x^3\)	\(-\frac13x^3\)	Der Koeffizient dritter Ordnung stimmt nicht mit der Entwicklung des rechts angegebenen Ausdrucks überein.
+0123	reading	\(z^u\)	\(z^u\)	Der Exponent im Formelfragment ist aus dem Zusammenhang nicht sicher zu deuten.
+0128	source-slip	\(\tfrac{305}{256}y^7\)	\(\tfrac{305}{256}y^7\)	Wiederholt nach der Variablenersetzung die Abweichung aus Z. 0018.
+0133	source-slip	\(\tfrac{23}{256}z^6\)	\(\tfrac{23}{256}z^6\)	Wiederholt den abweichenden Umkehrkoeffizienten aus [2].
+0144	source-slip	\(\partial\frac1M=\frac{\partial M}{M^2}\)	\(\partial\frac1M=\frac{\partial M}{M^2}\)	Bei üblicher Differenzialnotation fehlt rechts ein Minuszeichen.
+0150	source-slip	\([0{,}]85346079\)	\([0{,}]85346079\)	Die letzten Stellen stimmen nicht mit der angegebenen Quadratwurzel überein.
+0158	source-slip	\(M^4\frac12\)	\(M^4\frac12\)	Der Zahlenwert entspricht bereits der auf \(M^2\frac12\) folgenden Iteration.

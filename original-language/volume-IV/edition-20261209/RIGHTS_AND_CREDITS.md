@@ -1,0 +1,9 @@
+# Authorship and sources — Volume IV
+
+Historical author: Carl Friedrich Gauss. The historical editors, correspondents, contributors and issuing institutions retain the attributions printed in the source and reproduced in the historical text. Their writing is not attributed to an AI system.
+
+Source edition: Carl Friedrich Gauss, *Werke*, Band IV, 1873. The historical titles and references identify the original publications collected in this volume.
+
+AI-transcribed text, AI-produced source comparisons, and AI-created editable mathematical drawings, where present: OpenAI GPT-6 Astra, Ultra. This credit concerns the modern encoding and does not replace historical authorship. No human or independent review is claimed.
+
+These editions are freely available for study and teaching.

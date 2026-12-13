@@ -1,0 +1,88 @@
+\clearpage\SourceLeaf{423}\ArithmeticHead{416}{L}{ANALYSIS. POSTHUMOUS PAPERS.}
+\begin{center}8.\end{center}
+\noindent\hspace*{\parindent}A thorough remedy for this deficiency can be obtained only by granting imaginary quantities entirely equal rights, thus extending analysis uniformly over the whole domain of complex quantities. In this domain one can pass continuously from one value of the variable quantity \(t\) to another along infinitely many different paths, and thus, in the integration \(\int ft\,{.}\,dt\), avoid those values of \(t\) for which \(ft\) becomes infinitely large. A complete treatment of the theory of integration as understood from this point of view would require much more space than is permissible here: Some theorems necessary for our main investigation will, however, have to be developed here.
+
+\raisebox{-.4ex}{*}I. If an analytic function \(Ft\) can be given whose differentiation yields \(ft\,{.}\,dt\), and if this function is single-valued, then \(ft\) will also be a single-valued function.\textsuperscript{*} [\textsuperscript{*})]
+\begin{center}9.\end{center}
+\noindent\makebox[\linewidth][s]{.\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .}\par
+\begin{center}\rule{.36\linewidth}{.4pt}\\[2pt]{\small [A slip of paper in Fa, box {\scriptsize 46}a.]}\\[-2pt]\rule{.36\linewidth}{.4pt}\end{center}
+\noindent\hspace*{\parindent}Let the function \(ft\) have, for all values of \(t=x+iy\) whose imaginary part \(iy\) lies below certain bounds, namely with \(y\) not greater than \(h\), definite finite chosen values that are connected continuously and are periodic with period \(2\pi\) in \(x\), so that
+\[f(t+2\pi)=ft.\]
+\noindent For each fixed value of \(y\) not greater than \(h\), \(ft\) can by means of the convergent series[\textsuperscript{**})]
+\[\begin{aligned}
+ft={}&P+2P_1\cos x+2P_2\cos 2x+2P_3\cos 3x+\text{u.s.w.}\\
+ &+2Q_1\sin x+2Q_2\sin 2x+2Q_3\sin 3x+\text{u.s.w.}
+\end{aligned}\]
+\par\vfill\noindent\rule{.25\linewidth}{.4pt}\par\smallskip
+{\footnotesize
+\noindent\hspace*{\parindent}[\textsuperscript{*}) The passage set between \raisebox{-.4ex}{*} \textsuperscript{*} is crossed out in the manuscript.]\par
+\noindent\hspace*{\parindent}[\textsuperscript{**}) Cf. the attempted proof, based on the unjustified interchange of two limiting processes, of the convergence of the \textsc{Fourier} series of a continuous function, Werke VII, {\scriptsize 1906}, S. {\scriptsize 470}.]\par}
+\clearpage\SourceLeaf{424}\ArithmeticHead{417}{R}{CONVERGENCE OF THE EXPANSION OF PERIODIC FUNCTIONS.}
+\noindent be expressed, where
+\[\begin{aligned}
+2\pi P_n&=\int\limits_0^{2\pi}\cos nx\,{.}\,f(x+iy)\,{.}\,dx\\
+2\pi Q_n&=\int\limits_0^{2\pi}\sin nx\,{.}\,f(x+iy)\,{.}\,dx,
+\end{aligned}\]
+\noindent so that they will be definite functions of \(y\). For \(y=0\) let
+\[\begin{array}{cccc}P_n&\text{über}&\text{in}&A_n\\Q_n&\text{„}&\text{„}&B_n.\end{array}\]
+\noindent On setting \(dft=f't\,{.}\,dt\), one has
+\[\begin{aligned}
+2\pi\frac{dP_n}{dy}&=i\int\limits_0^{2\pi}\cos nx f'(x+iy)dx\\
+2\pi\frac{dQ_n}{dy}&=i\int\limits_0^{2\pi}\sin nx f'(x+iy)dx,
+\end{aligned}\]
+\noindent and it is not difficult to convince oneself that these results would remain valid even if, within the prescribed bounds, \(f'(x+iy)\) were to become infinite once or a few times\textsuperscript{*}), although that case is already incompatible with our assumption that the chosen function has only one value.
+\par\vfill\noindent\rule{.25\linewidth}{.4pt}\par\smallskip
+{\footnotesize
+\noindent\hspace*{\parindent}\textsuperscript{*}) The main points of the proof are as follows. Let \(Fx,fx\) be functions of \(x\) that have finite chosen values varying continuously from \(x=A\) to \(x=A+D\), with \(D\) positive. One can prove that \(\frac{dFx}{dx}=fx\) for every value of \(x\) that lies in that interval, but in such a way that the proof does not apply to the case \(x=A\). I claim that the relation will hold for this very value as well.
+
+Let \(a\) be an infinitesimal quantity,
+\[FA=G,\quad fA=g,\quad F(A+ab)=G+ac,\]
+\noindent where one may assume that \(b\) and \(c\) are also infinitesimal. Suppose further that
+\[\begin{gathered}
+f(A+ab)=g+d\\
+\int\limits_{A+ab}^{A+a}fx\,{.}\,dx=(a-ab)(g+d+e),
+\end{gathered}\]
+\noindent where \(d,e\) will be infinitesimal. Thus\par}
+\par\noindent{\footnotesize X1.}\hfill{\footnotesize 53}\par
+\clearpage\SourceLeaf{425}\ArithmeticHead{418}{L}{ANALYSIS. POSTHUMOUS PAPERS.}
+\noindent\hspace*{\parindent}But with \(y\) regarded as constant, one has
+\[\begin{aligned}
+\frac{d\cos nx f(x+iy)}{dx}&=-n\sin nx f(x+iy)+\cos nx f'(x+iy)\\
+\frac{d\sin nx f(x+iy)}{dx}&=n\cos nx f(x+iy)+\sin nx f'(x+iy).
+\end{aligned}\]
+\noindent Thus
+\[\begin{aligned}
+-n\int\limits_0^{2\pi}\sin nx f(x+iy)dx+\int\limits_0^{2\pi}\cos nx f'(x+iy)dx&=0\\
+n\int\limits_0^{2\pi}\cos nx f(x+iy)dx+\int\limits_0^{2\pi}\sin nx f'(x+iy)dx&=0,
+\end{aligned}\]
+\noindent because \(\cos nx f(x+iy)\), by assumption, takes equal values at the limits of integration \(x=0\) and \(x=2\pi\), and \(\sin nx f(x+iy)\) is \(=0\) at both. It follows that
+\[\begin{aligned}
+-2n\pi Q_n-2\pi i\frac{dP_n}{dy}&=0\\
+2n\pi P_n-2\pi i\frac{dQ_n}{dy}&=0
+\end{aligned}\]
+\noindent d. i.
+\[\frac{dP_n}{dy}=inQ_n,\quad\frac{dQ_n}{dy}=-inP_n\]
+\noindent and consequently
+\[\frac{ddP_n}{dy^2}=nnP_n,\]
+\noindent the general solution of which equation is
+\[P_n=\alpha_n e^{ny}+\beta_n e^{-ny}\]
+\noindent in which \(\alpha_n,\beta_n\) denote two arbitrary constants. From this one then also obtains
+\[Q_n=-\alpha_n i e^{ny}+\beta_n i e^{-ny}.\]
+\noindent These constants are determined by the fact that for \(y=0\)
+\par\vfill\noindent\rule{.25\linewidth}{.4pt}\par\smallskip
+{\footnotesize
+\[F(A+a)=G+ac+(a-ab)(g+d+e)\]
+\noindent and
+\[\frac{F(A+a)-FA}{a}=(g+d+e)(1-b)+c,\]
+\noindent thus differing from \(g\) by an infinitesimal quantity.\par}
+\clearpage\SourceLeaf{426}\ArithmeticHead{419}{R}{CONVERGENCE OF THE EXPANSION OF PERIODIC FUNCTIONS.}
+\[P_n=A_n,\quad Q_n=B_n\]
+\noindent must hold, so that
+\[\alpha_n=\tfrac12(A_n+iB_n),\quad\beta_n=\tfrac12(A_n-iB_n).\]
+\noindent We therefore have
+\[P_0=A_0,\quad P_1=\tfrac12 A_1(e^y+e^{-y})+\tfrac12 iB(e^y-e^{-y})\]
+\noindent and in general
+\[P_n=\tfrac12 A_n(e^{ny}+e^{-ny})+\tfrac12 iB_n(e^{ny}-e^{-ny}),\]
+\noindent and likewise
+\[Q_n=\tfrac12 B_n(e^{ny}+e^{-ny})-\tfrac12 iA_n(e^{ny}-e^{-ny}).\]
+\begin{center}\vspace{3em}\rule{.24\linewidth}{.4pt}\end{center}

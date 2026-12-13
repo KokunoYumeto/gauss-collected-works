@@ -1,0 +1,26 @@
+0003	term	BAHNBESTIMMUNG	ORBIT DETERMINATION	Standard astronomical term for determining an orbit.
+0013	term	Längen in der Bahn	longitudes in the orbit	These are angular positions, not lengths.
+0014	term	Abständen	distances	These are the radial distances corresponding to the longitudes.
+0016	term	Bestimmungsstücke	elements	The quantities that specify the conic section.
+0016	term	Kegelschnitts	conic section	Standard geometrical term.
+0018	term	h[alben] Parameter	s[emi]latus rectum	Standard term for half the latus rectum; the editorial brackets are retained.
+0018	term	Eccentricität	eccentricity	Standard name for the eccentricity of a conic.
+0019	term	halbe grosse Axe	semimajor axis	Standard name for half the longer axis.
+0019	term	Länge des Aphelium	longitude of aphelion	Standard term for the longitude of the orbit's farthest point from the Sun.
+0020	term	h[albe] kleine Axe	s[emi]minor axis	Standard name for half the shorter axis; the editorial brackets are retained.
+0033	term	Zähler	numerator	Standard term for the upper part of a fraction.
+0033	term	Ausdrucks	expression	Used here of the displayed mathematical expression.
+0037	term	Nenner	denominator	Standard term for the lower part of a fraction.
+0042	term	Rechnung	computation	Used here of the numerical work for which the formulas are intended.
+0042	term	Formeln	formulas	Standard American plural for mathematical formulas.
+0056	term	THEORETISCHE ASTRONOMIE	THEORETICAL ASTRONOMY	Standard name of the discipline.
+0067	source-slip	\sin\frac12\sin(v''-v')	\sin\frac12\sin(v''-v')	The second sine in this half-angle factor is superfluous.
+0074	source-slip	9{,}577\,2579	9{,}577\,2579	The editorial note cites a different value on S. 234.
+0079	source-slip	0{,}993\,144\,633	0{,}993\,144\,633	The editorial note flags a discrepancy in this ratio.
+0081	source-slip	1{,}008\,237\,624	1{,}008\,237\,624	The editorial note flags a discrepancy in this ratio.
+0094	source-slip	\log\operatorname{cotg}(\omega-\tfrac12(v'+v''))	\log\operatorname{cotg}(\omega-\tfrac12(v'+v''))	The number is the logarithm of the tangent, not the cotangent, and the argument in the preceding formulas uses $v$ rather than $v'$.
+0124	source-slip	9{,}577\,2579	9{,}577\,2579	This repeats the value at 0074 for which the editorial note cites a discrepancy.
+0126	term	Numerus	Antilogarithm	The number corresponding to the logarithm in the preceding row.
+0135	source-slip	p\;\text{. . . . .}&0{,}344\,0230	p\;\text{. . . . .}&0{,}344\,0230	The number tabulated is the logarithm of the labeled quantity.
+0136	source-slip	b\;\text{. . . . .}&0{,}351\,4506	b\;\text{. . . . .}&0{,}351\,4506	The number tabulated is the logarithm of the labeled quantity.
+0137	source-slip	a\;\text{. . . . .}&0{,}358\,8782.	a\;\text{. . . . .}&0{,}358\,8782.	The number tabulated is the logarithm of the labeled quantity.

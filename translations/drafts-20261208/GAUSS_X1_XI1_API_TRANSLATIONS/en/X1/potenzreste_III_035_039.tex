@@ -1,0 +1,160 @@
+% Gauss, Werke X/1 (1917), native leaves 35–39, printed 28–32.
+\SourceLeaf{035}\NoSourceHead
+\SourceGroup{III}
+\HistoricTitle{FIFTH PROOF OF THE FUNDAMENTAL THEOREM ON QUADRATIC RESIDUES.}
+\HistoricCitation{[From Notebook 21, Bg. Essays, notes, and calculations relating to mathematics and astronomy. Begun September 1813, S. 4—5.]}
+\par\indent I) Let $p$ be an (odd) prime number, $a$ a primitive root for the modulus $p$, and $x$ a quantity that remains indeterminate. We denote by $fx$ the function
+\[
+[1+]x+x^a+x^{aa}+x^{a^3}+x^{a^4}+x^{a^5}+\text{etc.}+x^{a^{p-2}}.
+\]
+\noindent One easily sees that
+\[
+fx-([1+]x+xx+x^3+\text{etc.}+x^{p-1})
+\]
+\noindent must be divisible by $1-x^p$, since the numbers $1,a,aa,a^3\ldots,a^{p-2}$ are congruent to the numbers $1,\allowbreak2,\allowbreak3,\allowbreak4,\allowbreak\ldots,\allowbreak p-1$ modulo $p$ (without regard to the order). Thus $fx$ has
+\[
+1+x+xx+\text{etc.}+x^{p-1}=\tfrac{1-x^p}{1-x}
+\]
+\noindent as a divisor. Thus, in general, if $n$ denotes any integer, $f(x^n)$ will also be divisible by $\frac{1-x^{np}}{1-x^n}$. But one can easily prove that
+\[
+\tfrac{1-x^{np}}{1-x^n}\text{ is divisible by }\tfrac{1-x^p}{1-x}
+\]
+\noindent if $n$ is not divisible by $p$; in this case, therefore, $f(x^n)$ will also be divisible by $\frac{1-x^p}{1-x}$. On the other hand, one easily sees that if $n$
+\clearpage
+\SourceLeaf{036}\ArithmeticHead{29}{R}{FIFTH PROOF OF THE FUNDAMENTAL THEOREM.}
+\noindent is divisible by $p$, $f(x^n)-p$ w[ill] be divisible by $1-x^p$ and hence also by $\frac{1-x^p}{1-x}$.
+
+II) Further, let
+\[
+x-x^a+x^{aa}-x^{a^3}+\text{etc.}-x^{a^{p-2}}
+\]
+\noindent be denoted by $\xi$. Then
+\[
++x\xi-(x^2-x^{a+1}+x^{aa+1}-x^{a^3+1}+\text{etc.}-x^{a^{p-2}+1})=0
+\]
+\noindent and the quantities
+\begingroup\small
+\[
+\begin{aligned}
+-x^a\xi&-(x^{2a}-x^{aa+a}+x^{a^3+a}-x^{a^4+a}+\text{etc.}-x^{a^{p-1}+a}),\\
++x^{aa}\xi&-(x^{2aa}-x^{a^3+aa}+x^{a^4+aa}-x^{a^5+aa}+\text{etc.}-x^{a^p+aa}),\\
+-x^{a^3}\xi&-(x^{2a^3}-x^{a^4+a^3}+x^{a^5+a^3}-x^{a^6+a^3}+\text{etc.}-x^{a^{p+1}+a^3}),\\
++x^{a^4}\xi&-(x^{2a^4}-x^{a^5+a^4}+x^{a^6+a^4}-x^{a^7+a^4}+\text{etc.}-x^{a^{p+2}+a^4})
+\end{aligned}
+\]
+\begin{center}etc. up to\end{center}
+\[
+-x^{a^{p-2}}\xi-(x^{2a^{p-2}}-x^{a^{p-1}+a^{p-2}}+x^{a^p+a^{p-2}}-x^{a^{p+1}+a^{p-2}}+\text{etc.}-x^{a^{2p-4}+a^{p-2}})
+\]
+\endgroup
+\noindent are each separately divisible by $1-x^p$. If one adds everything together, it is therefore clear that
+\[
+\xi\xi-f(x^2)+f(x^{a+1})-f(x^{aa+1})+f(x^{a^3+1})-\text{etc.}+f(x^{a^{p-2}+1})
+\]
+\noindent will be divisible by $1-x^p$, and hence also by $\frac{1-x^p}{1-x}$. But it is well known that among the numbers
+\[
+2,\ a+1,\ aa+1,\ a^3+1\text{ etc. up to }a^{p-2}+1
+\]
+\noindent only one, namely $a^{\frac12(p-1)}+1$, is divisible by $p$: according to the preceding theorem, therefore,
+\[
+\xi\xi\mp f(x^{a^{\frac12(p-1)}+1})
+\]
+\noindent and consequently $\xi\xi\mp p$ will be divisible by $\frac{1-x^p}{1-x}$, where the upper or lower sign applies according as $\tfrac12(p-1)$ is even or odd, i.e. according as $p$ is of the form $4m+1$ or $4m-1$.
+\clearpage
+
+\SourceLeaf{037}\ArithmeticHead{30}{L}{ARITHMETIC.\quad POSTHUMOUS PAPERS.}
+\par\indent III) Let $q$ now be any odd (positive) number, so that $\tfrac12(q-1)$ is an integer. Consequently,
+\[
+(\xi\xi)^{\frac12(q-1)}-(\pm p)^{\frac12(q-1)}
+\]
+\noindent will be divisible by $\xi\xi-(\pm p)$, and hence also by $\frac{1-x^p}{1-x}$; the former quantity can also be written as follows:
+\[
+\xi^{q-1}\mp p^{\frac12(q-1)},
+\]
+\noindent where the upper sign will apply when at least one of the numbers $p,q$ is of the form $4m+1$, and the lower, on the other hand, when both are of the form $4m+3$.
+
+IV) If we now assume further that $q$ too is a prime number distinct from $p$, it follows from the theorem given in the \textit{Disqu. Ar.} p. 46\begingroup\renewcommand{\thefootnote}{[*)}\footnote{Werke I, S. 42.]}\textsuperscript{]}\endgroup\ that
+\[
+\xi^q-(x^q-x^{aq}+x^{aaq}-x^{a^3q}+x^{a^4q}-\text{etc.}-x^{a^{p-2}q})
+\]
+\noindent will be divisible by $q$, or of the form $q\mathbf X$, so that $\mathbf X$ denotes a function with integer coefficients throughout. Now $q$ is congruent modulo $p$ to a power of $a$; let $q\equiv a^\mu$. Thus
+\begingroup\small
+\[
+\begin{aligned}
+&x^q-x^{aq}+x^{aaq}-\text{etc.}-x^{a^{p-2}q}\\
+&\qquad-(x^{a^u}-x^{a^{u+1}}+x^{a^{\mu+2}}-x^{a^{\mu+3}}+\text{etc.}-x^{a^{p+\mu-2}})
+\end{aligned}
+\]
+\endgroup
+\noindent is divisible by $1-x^p$; it is, however, by this same quantity that
+\[
+x^{a^u}-x^{a^{\mu+1}}+x^{a^{\mu+2}}-x^{a^{\mu+3}}+\text{etc.}-x^{a^{p+\mu-2}}\mp\xi
+\]
+\noindent will also be divisible, where the upper or lower sign applies according as $\mu$ is even or odd, i.e. according as $q$ is a quadratic residue or nonresidue of $p$. To avoid causing confusion with the double signs, we will assume that the letter $\varepsilon$ denotes the quantity $+1$ in the former case and the quantity $-1$ in the second; consequently,
+\[
+x^q-x^{aq}+x^{aaq}-x^{a^3q}+\text{etc.}-x^{a^{p-2}q}-\varepsilon\xi
+\]
+\clearpage
+
+\SourceLeaf{038}\ArithmeticHead{31}{R}{FIFTH PROOF OF THE FUNDAMENTAL THEOREM.}
+\noindent or
+\[
+\xi^q-q\mathbf X-\varepsilon\xi
+\]
+\noindent will be divisible by $1-x^p$; it follows also, since by III) $\xi^q\mp\xi p^{\frac12(q-1)}$ is divisible by $\frac{1-x^p}{1-x}$, that
+\[
+\mp\xi p^{\frac12(q-1)}+q\mathbf X+\varepsilon\xi
+\]
+\noindent or
+\[
+q\mathbf X+(\varepsilon\mp p^{\frac12(q-1)})\xi
+\]
+\noindent will be divisible by $\frac{1-x^p}{1-x}$. It is therefore also by the same function that
+\[
+q\xi\mathbf X+(\varepsilon-(\pm p)^{\frac12q-1})\xi\xi
+\]
+\noindent and consequently also
+\[
+q\xi\mathbf X\pm p[\varepsilon-(\pm p)^{\frac12q-1}]
+\]
+\noindent are divisible, where the upper signs refer to the form $4m+1$ and the lower to the form $4m-1$ of $p$. Now if we assume that, when $\xi\mathbf X$ is divided by $\frac{1-x^p}{1-x}$ in the usual way, the remainder
+\[
+ax^{p-2}+bx^{p-3}+cx^{p-4}+\text{etc.}+l=R
+\]
+\noindent is obtained, then it is evident also that
+\[
+qR\pm p(\varepsilon-(\pm p)^{\frac12q-1})
+\]
+\noindent will be divisible by $\frac{x^p-1}{x-1}$, which is possible only if that quantity is identically $=0$. Thus we have
+\[
+lq\pm p\,(\varepsilon-(\pm p)^{\frac12(q-1)})=0,
+\]
+\noindent consequently,
+\[
+p(\varepsilon-(\pm p)^{\frac12q-1})
+\]
+\noindent is divisible by $q$, and hence so is $\varepsilon-(\pm p)^{\frac12q-1}$, a quantity that can also be represented by $\varepsilon\mp p^{\frac12(q-1)}$, if the upper sign is taken in the case where at least one of the quantities $p,q$ is of the form $4m+1$, and the lower, on the other hand, when both have the form $4m+3$. From this, therefore, we draw the conclusion:
+\clearpage
+
+\SourceLeaf{039}\ArithmeticHead{32}{L}{ARITHMETIC.\quad POSTHUMOUS PAPERS.}
+\par\indent If $q$ is a quadratic residue of $p$, then, according to the rule just stated for the signs,
+\[
+p^{\frac12(q-1)}\equiv\pm1\ (\mathrm{mod.}\ q),
+\]
+\noindent so that $p$ too is a quadratic residue of $q$, provided at least one of the prime numbers $p,q$ is of the form $4m+1$, and a nonresidue of $q$ if both have the form $4m+3$.
+
+If, on the other hand, $q$ is a quadratic nonresidue of $p$, so that $\varepsilon=-1$, then
+\[
+p^{\frac12(q-1)}\equiv\mp1\ (\mathrm{mod.}\ q),
+\]
+\noindent and consequently $p$ too is a nonresidue of $q$ in the former case and a residue in the other.
+
+This is precisely the fundamental theorem itself.
+\ClosingRule
+\bigskip
+\begin{center}\textbf{REMARK.}\end{center}
+\begingroup\small
+\par\indent The foregoing treatise, which dates from September of the year 1813, is a German presentation, differing only slightly from the Latin text of the \textit{Demonstratio sexta} (1818, Werke II, S. 55 ff.), of this proof of the law of reciprocity; the numbering of the proofs here is the reverse of that in the published treatise. Cf. Article 20 of \textsc{Bachmann}'s essay »Über \textsc{Gauss}' zahlentheoretische Arbeiten«.
+\begin{flushright}\textsc{Schlesinger.}\end{flushright}
+\ClosingRule\clearpage
+\endgroup

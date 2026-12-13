@@ -1,0 +1,99 @@
+\begingroup
+\makeatletter\tagsleft@true\let\veqno\@@leqno\makeatother
+\fancyhead{}\fancyhead[R]{\small257}\fancyhead[C]{\scriptsize BEMERKUNGEN ZUM AGM. ABSCHNITT I.}
+\SourceLeaf{264b}
+\pdfbookmark[1]{Erläuterungen zu [I.]}{x1-agm-erlaeuterung-i}
+\begin{center}\textls[120]{Erläuterungen zu [I.], S. 172—176.}\end{center}
+\par\indent In der Formel [1] des art. [1.] bedeutet $\mathrm{Tm.}\,(1+x)$, was als »Mittel von $1+x$« zu lesen wäre, das agM. zwischen $1+x$ und $1$, also
+\begin{equation*}\tag*{$[1]'$}\mathrm{Tm.}\,(1+x)=M(1+x,1),\end{equation*}
+\noindent die für $|x|<1$ konvergente Potenzreihe findet sich (mit einer Methode zu ihrer Herleitung) im art. 5. der Abhandlung von 1800, Werke III, S. 365 Eine andere Methode, um zu dieser Reihenentwicklung zu gelangen, gibt \textsc{Pfaff} in seinem Brief vom 24. November 1799 (siehe Briefwechsel [1.], S. 232, vgl. auch die unten folgenden Erläuterungen dazu). In [2] stellt \textsc{Gauss} die Umkehrung der Reihe [1] auf.
+\par\indent In [3] wird eine neue Funktion eingeführt, die \textsc{Gauss} als »Basis mit dem Modul $u$«, also als Umkehrfunktion einer Funktion namens »Modul«, bezeichnet\textsuperscript{$\dagger$)}. Diese erscheint am Ende des art. [2.] als $\lambda(1+z)$; in dem der Scheda Ab entnommenen art. [3.] wird sie mit $l(1+x)$ bezeichnet. Die im art. [4.], Formel [8], oben S. 175 angedeutete Rechnung zeigt, dass, soweit die ersten Glieder in Betracht kommen,
+\begin{equation*}\tag*{$[3]'$}1+x=1+u+\frac{u^2}{4}+\frac{u^4}{448}-\frac{u^5}{2240}+\ldots\end{equation*}
+\noindent in der Tat die Umkehrung der Reihe
+\begin{equation*}\tag*{$[6]'$}u=l(1+x)=x-\frac{x^2}{4}+\frac{x^3}{8}-\frac9{112}x^4+\frac{131}{2240}x^5+\ldots\end{equation*}
+\vfill
+\par\smallskip\noindent\rule{.25\linewidth}{.4pt}\par
+{\small\par\indent $\dagger$) Vgl. die Angabe zu Beginn des art. [1.]; die Reihe [3] liefert für $u=0{,}82781$ in der Tat näherungsweise den Wert $2$.\par}
+\noindent X1.\hfill33\par
+\clearpage
+\ArithmeticHead{258}{L}{ANALYSIS. NACHLASS.}
+\SourceLeaf{265}
+\noindent ist; die Addition der in [8] untereinander stehenden Reihen ergibt nämlich $1+x$. Zu einer analytischen Definition der Funktion »Basis mit dem Modul $u$« oder $1+x$ führt die Darstellung [4] (oben S. 172) für $x^2$. Danach gilt nämlich
+\begin{equation*}\tag*{$[4]'$}x^2=u^2+\frac{u^3}{1\, .\,2}+\frac{u^4}{1\, .\,2\, .\,8}+\frac{u^5}{1\, .\,2\, .\,8\, .\,14}+\frac{u^6}{1\, .\,2\, .\,8\, .\,14\, .\,20}+\ldots,\end{equation*}
+\noindent also, wenn wir in bekannter Weise\textsuperscript{*)}
+\[
+P_u(k)=\int_0^u e^{-t}t^{k-1}dt=e^{-u}u^k\left\{\frac1k+\frac{u}{k(k+1)}+\frac{u^2}{k(k+1)(k+2)}+\ldots\right\}
+\]
+\noindent setzen,
+\begin{equation*}\tag*{$[4]''$}x^2=u^2+\frac{u^3}{1\, .\,2}\left\{1+e^{\frac u6}\left(\frac u6\right)^{-\frac13}P_{\frac u6}\left(\frac86\right)\right\}.\end{equation*}
+\noindent Hieraus folgt
+\[1+x=1+\sqrt{u^2+\frac{u^3}{2}\left(1+e^{\frac u6}\left(\frac u6\right)^{-\frac13}\int_0^{\frac u6}e^{-t}t^{\frac13}dt\right)}\]
+\noindent oder
+\begin{equation*}\tag*{$[3]''$}x=u\sqrt{1+\frac u2\left(1+e^{\frac u6}u^{-\frac13}\frac16\int_0^u e^{-\frac u6}u^{\frac13}du\right)}.\end{equation*}
+\noindent Daraus ergibt sich für $x$ und $u$ die Differentialgleichung
+\begin{equation*}\tag*{$(\alpha)$}du(16x^2-4u^2+ux^2)=12uxdx.\end{equation*}
+\par\indent Die neuere Theorie der Differentialgleichungen erster Ordnung ermöglicht es, mithilfe dieser Differentialgleichung die Angaben von \textsc{Gauss} zu bestätigen. Ich verdanke der Freundlichkeit von J. \textsc{Horn} die folgende Analyse der Differentialgleichung $(\alpha)$.
+\par\indent »Setzt man $u=x(1+w)$, so verwandelt sich unsere Differentialgleichung in
+\begin{equation*}\tag*{$(\beta)$}x\frac{dw}{dx}=\frac{8w-x+12w^2-2xw+4w^3-xw^2}{12-8w+x-4w^2+xw},\end{equation*}
+\noindent die für kleine Werte von $x$ und $w$ die Form
+\[x\frac{dw}{dx}=\frac23w-\frac1{12}x+\ldots\]
+\noindent hat. Setzt man also $\xi=cx^{\frac23}$ ($c$ ist eine Konstante), so wird die Differentialgleichung $(\beta)$ durch eine Potenzreihe
+\[w=C_{10}x+C_{01}\xi+\ldots\]
+\noindent in $x$ und $\xi$ erfüllt, die für kleine $|x|$ und $|\xi|$ konvergiert. Für $c=0$ erhält man die in einer Umgebung von $x=0$ holomorphe Lösung
+\[w=C_1x+C_2x^2+C_3x^3+\ldots\]
+\par\smallskip\noindent\rule{.25\linewidth}{.4pt}\par
+{\small\par\indent *) Vgl. z. B. \textsc{Niels Nielsen}, \textit{Handbuch der Theorie der Gammafunktion}, Leipzig 1906, S. 25, l. (1), S. 28, Gl. (4), S. 210, Gl. (1).\par}
+\clearpage
+\fancyhead{}\fancyhead[R]{\small259}\fancyhead[C]{\scriptsize BEMERKUNGEN ZUM AGM. ABSCHNITT I.}
+\SourceLeaf{266}
+\noindent Bestimmt man in dieser die Koeffizienten $C_1,C_2,C_3,\ldots$ durch Einsetzen in die Differentialgleichung und geht dann zu $u=x(1+w)$ zurück, so findet man für $u$ in der Tat die Reihe $[6]'$. — Andererseits lautet für $x^2=X$ die Differentialgleichung $(\alpha)$:
+\[6u\frac{dX}{du}=(16+u)X-4u^2;\]
+\noindent sie hat die Lösung
+\[X=Cu^{\frac83}e^{\frac u6}+\sum_{n=2}^{\infty}c_nu^n,\]
+\noindent wobei $C$ beliebig ist und $c_2=1$ sowie $(6n-16)c_n=c_{n-1}$ gelten. Für $C=0$ ergibt sich für $X$ die \textls[120]{überall konvergente} Potenzreihe $[4]'$.«
+\par\indent So weit die Mitteilung von \textsc{Horn}.
+\par\indent Wie die Funktion $l(1+x)$ mit dem agM. zusammenhängt, lässt sich dem art. [3.] entnehmen. Addiert man die in [5] (oben S. 174) untereinander geschriebenen Reihen, so erhält man
+\[\frac12x-\frac18x^2+\frac1{16}x^3-\frac9{224}x^4+\ldots,\]
+\noindent d. h. $\frac12l(1+x)$. Setzt man also die Reihe [7]
+\[z=\mathrm{Tm.}\,(1+x)-1=\frac12x+\frac1{16}xx+\frac1{32}x^3-\frac{21}{1024}x^4+\ldots\]
+\noindent in $l(1+x)$ an die Stelle von $x$ ein, so ist
+\begin{equation*}\tag*{$[5]'$}l(1+z)=\frac12l(1+x).\end{equation*}
+\noindent Im art. [5.] wird diese Gleichung in etwas anderer Form ausdrücklich angegeben. Das $y$ der dortigen Gleichung [12], oben S. 175, ist nämlich mit dem $x$ der Gleichung [2] des art. [1.] identisch, d. h. $y$ ist mit $z$ durch die Gleichung
+\[1+z=\mathrm{Tm.}\,(1+y)=M(1+y,1)\]
+\noindent verknüpft; lässt man also $\varphi z$ dasselbe bedeuten wie $l(1+z)$, so stimmt die Gleichung [13] vollständig mit $[5]'$ überein.
+\par\indent Wir wollen nun in diese Funktionalgleichung $[5]'$ noch die Umkehrfunktion zu $u=l(1+x)$ einführen, also die Funktion, die \textsc{Gauss} in den artt. [1.] und [2.] \textls[120]{Basis mit dem Modul} $=u$ nennt und im art. [2.] auf S. 173 mit
+\[\varepsilon^{*u*}=1+x=1+\sqrt{u^2+\frac12u^3+\frac1{16}u^4+\ldots}=1+u+\frac{u^2}{4}+\frac{u^4}{448}-\ldots\]
+\noindent bezeichnet\textsuperscript{*)}; hier ist also $x^2$ eine \textls[120]{ganze transzendente Funktion} von $u$, vgl. oben die Gleichungen $[4]'$ und $[4]''$. Die Gleichung $[5]'$ ergibt dann die Darstellung
+\par\smallskip\noindent\rule{.25\linewidth}{.4pt}\par
+{\small\par\indent *) Dass $\varepsilon^{*u*}$ tatsächlich diese Bedeutung hat, ergibt sich daraus, dass die Reihe für $\surd(\varepsilon^{*t*})$, ins Quadrat erhoben, die Reihe $1+t+\frac{t^2}{4}+\frac{t^4}{448}+\ldots$ liefert und dass auch die numerischen Werte von $\varepsilon^{*0{,}1*}$, ferner von $\varepsilon=\varepsilon^{*1*}$ und von $\varepsilon^{-1}=\varepsilon^{*-1*}$ stimmen. Wie $l(1+x)$ an den Logarithmus, so soll also die Umkehrfunktion an die Exponentialfunktion erinnern. Im art. [4.], S. 175, wird in [9] versucht, einen unmittelbaren Zusammenhang zwischen den Funktionen $l(1+x)$ und $\log(1+x)$ herzustellen; addiert man nämlich die untereinander geschriebenen Reihen, so erhält man\par}
+\begin{flushright}33\textsuperscript{*}\end{flushright}
+\clearpage
+\ArithmeticHead{260}{L}{ANALYSIS. NACHLASS.}
+\SourceLeaf{267}
+\begin{equation*}\tag*{$[5]''$}1+x=\varepsilon^{*u*},\qquad\mathrm{Tm.}\,(1+x)=1+z=\varepsilon^{*\frac u2*}\end{equation*}
+\noindent die \textsc{Gauss} vermutlich vor Augen hatte, als er die hier verwendeten Bezeichnungen einführte. Man kann die Bedeutung der im Abschnitt [I.] enthaltenen Aufzeichnungen wohl darin sehen, dass \textsc{Gauss} \textls[120]{die durch die Darstellung} $[5]''$ \textls[120]{bewirkte Uniformisierung des agM.} $M(1+x,1)$ \textls[120]{angestrebt hat.} Dass er diesen Weg später verlassen hat, zeigt, dass ihm dessen Mängel bewusst geworden sind. Die Uniformisierung $[5]''$ gilt nämlich nur für den in der Umgebung von $x=0$ durch die Reihe [1] dargestellten Zweig von $M(1+x,1)$, wie auch die Funktionalbeziehung $[5]'$ auf die Konvergenzbereiche der Reihen für $z$ und für $l(1+x)$ beschränkt ist. Wie \textsc{Gauss} zu der Erkenntnis gelangt sein mag, dass der hier verfolgte Gedankengang unzulänglich ist, ließ sich aus dem uns überlieferten Nachlass ebenso wenig feststellen wie der Ursprung der Funktion $l(1+x)$. Charakteristisch ist, dass \textsc{Gauss} sich hier der bloßen Induktion bedient, indem er Reiheninversionen, das Einsetzen einer Reihe in eine andere usw. durch die Berechnung der ersten 4 bis 5 Glieder erledigt; dies weist auf eine sehr frühe Abfassungszeit hin.
+\par\indent Der Zettel, dem die artt. [1.] und [2.] entstammen und der die Überschrift trägt, die hier dem ganzen Abschnitt [I.] vorangestellt wurde, ist die älteste Aufzeichnung über das agM., die wir besitzen, und jedenfalls die erste, in der die Bezeichnung »agM.« verwendet wird\textsuperscript{*)}; er dürfte älter sein als die Aufzeichnungen in den artt. [3.]—[5.] der Scheda Ab, die aus den ersten Monaten des Jahres 1799 stammen\textsuperscript{**)}. In der Scheda Ab werden auch andere Bezeichnungen verwendet als auf dem Zettel: So heißt die Funktion »Modul von $1+x$« auf dem Zettel (siehe art. [2.]) $\lambda(1+x)$, in der Scheda Ab (siehe art. [3.]) dagegen $l(1+x)$, und für das agM. wird statt der Bezeichnung Tm. auf dem Zettel (art. [1.]) in der Scheda Ab (art. [5.]) die auch später beibehaltene Bezeichnung $M$ benutzt.
+\par\indent Besonders bemerkenswert ist, dass auf S. 26 der Scheda Ab (siehe den art. [5.], S. 176) zum ersten Mal der \textls[120]{Kehrwert} des agM. erscheint. In seiner Abhandlung aus dem Jahr 1800 (aus dem Nachlass abgedruckt in Werke III, S. 361) vollzieht \textsc{Gauss} den Übergang vom agM. selbst zu seinem Kehrwert im art. 6 (a. a. O., S. 366, 367) und kündigt ihn am Schluss des art. 5 (a. a. O., S. 366) mit folgenden Worten an: »Da diese Koeffizienten\textsuperscript{***)} keine leicht erkennbare Gesetzmäßigkeit aufweisen, lassen wir diese Reihen beiseite und versuchen es auf einem anderen Weg, der mehr Erfolg bringen wird«. In diesen Worten kommt ein Erlebnis zum Ausdruck, und dieses kann nichts anderes sein als die in der Tagebuchnotiz Nr. 98 vom 30. Mai 1799 festgehaltene Bemerkung:
+\begin{quote}»Wir haben bis zur elften Stelle bestätigt, dass das arithmetisch-geometrische Mittel zwischen $1$ und $\surd2$ $=\dfrac\pi\varpi$ ist; wenn dies bewiesen ist, wird sich in der Analysis gewiss ein ganz neues Gebiet eröffnen«\end{quote}
+\noindent die ja im besonderen Fall von $M(\surd2,1)$ die Bedeutung gerade des Kehrwerts dieser Größe hervortreten lässt. Beachtet man, dass in der Scheda Ab, nämlich im art. [3.], oben S. 174, das agM. zwischen
+\par\smallskip\noindent\rule{.25\linewidth}{.4pt}\par
+{\small
+\[x-\frac14x^2+\frac18x^3-\frac9{112}x^4+\frac{131}{2240}x^5+\ldots=l(1+x).\]
+\noindent Übrigens reduziert sich die oben von uns für die Darstellung von $x^2$ herangezogene Funktion $P_u(k)$ für $k=1$ auf $1-e^{-u}$.
+\par\indent *) Die linke obere Ecke dieses Zettels ist abgerissen; dadurch sind die in eckigen Klammern stehenden Ergänzungen in der Überschrift auf S. 172 sowie in der ersten und dritten Textzeile auf S. 173 nötig geworden.
+\par\indent **) Die Scheda Ab enthält nämlich auf S. 3 das Datum 1798, Nov. 28, auf S. 4 Dec. 10 und auf S. 5 1799, Febr. 5. Unsere Aufzeichnungen beginnen auf S. 20.
+\par\indent ***) Gemeint sind die Koeffizienten der Reihe [1] (oben S. 172) für $M(1+x,1)$.
+\par}
+\clearpage
+\fancyhead{}\fancyhead[R]{\small261}\fancyhead[C]{\scriptsize BEMERKUNGEN ZUM AGM. ABSCHNITT II.}
+\SourceLeaf{268a}
+\noindent $1$ und $\surd2$ vorkommt\textsuperscript{*)}, so steht fest, dass diese Bemerkung über $M(\surd2,1)$\textsuperscript{**)} den Schritt ausgelöst hat, der auf jenen verheißungsvollen »anderen Weg« hinüberführte, und dass unsere Aufzeichnungen in der Scheda Ab gerade in jenen letzten Maitagen des Jahres 1799 entstanden sind. Was die Entwicklungen auf dem Zettel, d. h. die artt. [1.] und [2.], betrifft, so gibt es für ihre Datierung keinen sicheren Anhaltspunkt; sollte das $l(1+x)$ der Tagebuchnotiz Nr. 83 mit der durch die Reihe [6] definierten Funktion übereinstimmen, so müsste der Zettel vor April 1798 geschrieben worden sein; andernfalls könnte er mit der Tagebuchnotiz Nr. 95 vom Oktober 1798 in Verbindung gebracht werden, in der ja wie auch in Nr. 98 das »neue Feld in der Analysis« erwähnt wird.
+\par\indent Die in den Abschnitten [II.], [III.], [IV.] zusammengestellten Aufzeichnungen zeigen das zielbewusste Fortschreiten auf dem nach dem 30. Mai 1799 eingeschlagenen Weg und die Eröffnung des neuen Feldes der Analysis: der Theorie der Modulfunktion und der elliptischen Funktionen. — Vgl. den Abschnitt III. des Aufsatzes »Über \textsc{Gauss}’ Arbeiten zur Funktionentheorie«, Werke X2.
+\vfill
+\par\smallskip\noindent\rule{.25\linewidth}{.4pt}\par
+{\small
+\par\indent *) Die Zahl $0{,}19814$ entspricht $M(\surd2,1)-1$ auf fünf Dezimalstellen genau; vgl. Werke III, S. 364, Beispiel 4.
+\par\indent **) Wie aus dem bereits erwähnten Brief [1.], S. 232, von \textsc{Pfaff} hervorgeht, hat \textsc{Gauss} diese Bemerkung an \textsc{Pfaff} brieflich mitgeteilt.
+\par}
+\clearpage
+\endgroup

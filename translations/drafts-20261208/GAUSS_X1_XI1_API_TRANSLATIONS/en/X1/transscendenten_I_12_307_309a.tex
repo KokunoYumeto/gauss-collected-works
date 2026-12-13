@@ -1,0 +1,124 @@
+\begingroup
+\newcommand{\TransBracket}[1]{\boldsymbol{[}#1\boldsymbol{]}}
+\ArithmeticHead{300}{L}{ANALYSIS. POSTHUMOUS PAPERS.}
+\SourceLeaf{307}
+\NumberedItem{12}
+\noindent[S. 47]\par
+\par\indent For the proof of the first propositions, however, one will proceed as follows.
+\[\begin{aligned}
+&(1-xy)(1+xxy)\left(1+\frac{x^8}{y}\right)\left(1-\frac{x^9}{y}\right)\\
+&\qquad(1-x^{11}y)(1+x^{12}y)\ \text{etc.}
+\end{aligned}\]
+\noindent is expanded into
+\[\begin{aligned}
+&P\left\{\begin{aligned}
+&1-x^3yy+x^{26}y^4-x^{69}y^6+{.}{.}{.}\\
+&\phantom{1}{-}\frac{x^{17}}{yy}+\frac{x^{54}}{y^4}-\frac{x^{111}}{y^6}+{.}{.}{.}
+\end{aligned}\right\}\\[1ex]
+&{}+Q\left\{\begin{aligned}
+&\phantom{{}-{}}y-x^{13}y^3+x^{46}y^5-{.}{.}{.}\\
+&-\frac{x^7}{y}+\frac{x^{34}}{y^3}-\frac{x^{81}}{y^5}+{.}{.}{.}
+\end{aligned}\right\}
+\end{aligned}\]
+\noindent where $P$ and $Q$ are functions of $x$ alone. To determine them, we first put $y=x^{\frac72}$, which gives
+\[\begin{aligned}
+&(1-x^9)(1-x^{11})(1-x^{29})(1-x^{31}){.}{.}{.}\\
+&\qquad=P(1-2x^{10}+2x^{40}-{.}{.}{.})
+=P\frac{\TransBracket{x^{10}}^2}{\TransBracket{x^{20}}}.
+\end{aligned}\]
+\noindent Second, we put
+\[
+y=\frac1x,
+\]
+\noindent which gives
+\[\begin{aligned}
+&P\{1-x-x^{19}+x^{22}+x^{58}{.}{.}{.}\}\\
+&\qquad+\frac Qx\{1-x^9-x^{11}+x^{38}+x^{42}-x^{87}{.}{.}{.}\}=0,\ \text{[*)]}
+\end{aligned}\]
+\noindent thus
+\[\begin{aligned}
+Q&=-xP\frac{(1-x)(1-x^{19})(1-x^{21}){.}{.}{.}}{(1-x^9)(1-x^{11})(1-x^{29}){.}{.}{.}}\\
+&=-x\left[\frac{\TransBracket{x^{20}}}{\TransBracket{x^{10}}^2}\right](1-x)(1-x^{19})(1-x^{21}){.}{.}{.}
+\end{aligned}\]
+\noindent Thus, if we put
+\[\begin{aligned}
+(1-x)(1+xx)(1+x^8)(1-x^9){.}{.}{.}&=t\\
+(1-x^3)(1+x^4)(1+x^6)(1-x^7){.}{.}{.}&=u,
+\end{aligned}\]
+\noindent then one has (from $y=1$ and $y=xx$)
+\Needspace{3\baselineskip}
+\par\smallskip\noindent\rule{.25\linewidth}{.4pt}\par
+{\small\par\indent [*) The manuscript has $x^{67}$ instead of $x^{87}$.]\par}
+\clearpage
+\ArithmeticHead{301}{R}{{\scriptsize ON THE THEORY OF TRANSCENDENTAL FUNCTIONS. I.}}
+\SourceLeaf{308}
+\[\begin{aligned}
+t&=P(1-x^3-x^{17}+x^{26}+x^{54}-{.}{.}{.})\\
+&\qquad+Q(1-x^7-x^{13}+{.}{.}{.})\\[.8ex]
+u&=P(1-x^7-x^{13}+x^{34}+x^{46}-{.}{.}{.})\\
+&\qquad+Qxx(1-x^3-x^{17}+x^{26}+x^{54}{.}{.}{.}).
+\end{aligned}\]
+\ClosingRule
+\par\indent But by a very similar procedure one also finds
+\[\begin{aligned}
+&(1-x^3y)(1+x^4y)\left(1+\frac{x^6}{y}\right)\left(1-\frac{x^7}{y}\right){.}{.}{.}\\
+&=P\left(1-x^7yy-\frac{x^{13}}{yy}\quad\begin{aligned}
+&+x^{34}y^4{.}{.}{.}\\
+&+\frac{x^{46}}{y^4}{.}{.}{.}
+\end{aligned}\right)\\[1ex]
+&\qquad+Qxx\left(\begin{aligned}
+&\phantom{{}-{}}y-x^{17}y^3+{.}{.}{.}\\
+&-\frac{x^3}{y}+\frac{x^{26}}{y^3}-{.}{.}{.}
+\end{aligned}\right).
+\end{aligned}\]
+\ClosingRule
+\par\indent From this it follows that
+\[\begin{aligned}
+tx+u&=(P+Qx)\{1+x-x^4-x^7-x^{13}-x^{18}+x^{27}+x^{34}{.}{.}{.}\}\\
+-tx+u&=(P-Qx)\{1-x+x^4-x^7-x^{13}+x^{18}-x^{27}+x^{34}{.}{.}{.}\}
+\end{aligned}\]
+\noindent or
+\[\begin{aligned}
+tx+u&=(P+Qx)\TransBracket{-x^5}(1+x)(1-x^4)(1-x^6)(1+x^9){.}{.}{.}\\
+u-tx&=(P-Qx)\TransBracket{-x^5}(1-x)(1+x^4)(1+x^6)(1-x^9){.}{.}{.}
+\end{aligned}\]
+\noindent Now, furthermore, one has
+\[\begin{aligned}
+&(P+Qx)(1-x-x^{19}+x^{22}+{.}{.}{.})\\
+&\qquad=-\frac Qx(1-xx+x^3-x^9-x^{11}+x^{21}+x^{24}{.}{.}{.})\\
+&\qquad=-\frac Qx\TransBracket{-x^5}(1-xx)(1+x^3)(1+x^7)(1-x^8){.}{.}{.}
+\end{aligned}\]
+\[\begin{aligned}
+&(P-Qx)(1-x-x^{19}+x^{22}+{.}{.}{.})\\
+&\qquad=-\frac Qx(1+xx-x^3-x^9-x^{11}-x^{21}+x^{24}\quad{.}{.})\\
+&\qquad=-\frac Qx\TransBracket{-x^5}(1+xx)(1-x^3)(1-x^7)(1+x^8){.}{.}{.},
+\end{aligned}\]
+\noindent thus
+\[\begin{aligned}
+P+Qx&=\frac{\TransBracket{-x^5}}{\TransBracket{x^{10}}^2}(1-xx)(1+x^3)(1+x^7)(1-x^8){.}{.}{.}\\
+P-Qx&=\frac{\TransBracket{-x^5}}{\TransBracket{x^{10}}^2}(1+xx)(1-x^3)(1-x^7)(1+x^8){.}{.}{.}
+\end{aligned}\]
+\[\begin{aligned}
+tx+u&=(1+x^5)^2(1+x^{15})^2{.}{.}{.}\\
+&\qquad.(1+x)(1-xx)(1+x^3)(1-x^4)\\
+&\qquad\phantom{.}(1-x^6)(1+x^7)(1-x^8)(1+x^9){.}{.}{.}
+\end{aligned}\]
+\clearpage
+\ArithmeticHead{302}{L}{ANALYSIS. POSTHUMOUS PAPERS.}
+\SourceLeaf{309}
+\[\begin{aligned}
+u-tx&=(1+x^5)^2(1+x^{15})^2{.}{.}{.}\\
+&\qquad.(1-x)(1+xx)(1-x^3)(1+x^4)\\
+&\qquad\phantom{.}(1+x^6)(1-x^7)(1+x^8)(1-x^9){.}{.}{.}
+\end{aligned}\]
+\noindent[S. 48]\par
+\par\indent From this it follows that
+\[\begin{aligned}
+tx+u&=\frac{\TransBracket{xx}^3}{\TransBracket{x}\TransBracket{x^4}}\cdot\frac{\TransBracket{x^{10}}}{\TransBracket{x^5}\TransBracket{x^{20}}}\\
+&=\frac{\TransBracket{x}\TransBracket{x^4}}{\TransBracket{xx}^2}\frac{\TransBracket{x^{10}}}{\TransBracket{x^5}\TransBracket{x^{20}}}(1+2x+2x^4+2x^9{.}{.}{.})\\[1ex]
+u-tx&=\frac{\TransBracket{x}\TransBracket{x^4}}{\TransBracket{xx}^2}\cdot\frac{\TransBracket{x^{10}}^6}{\TransBracket{x^5}^3\TransBracket{x^{20}}^3}\\
+&=\frac{\TransBracket{x}\TransBracket{x^4}}{\TransBracket{xx}^2}\frac{\TransBracket{x^{10}}}{\TransBracket{x^5}\TransBracket{x^{20}}}(1+2x^5+2x^{20}+2x^{45}{.}{.}{.}).
+\end{aligned}\]
+\noindent From which the theorem [the first two equations of art. 10., S. 297, 298] follows of itself.
+\clearpage
+\endgroup

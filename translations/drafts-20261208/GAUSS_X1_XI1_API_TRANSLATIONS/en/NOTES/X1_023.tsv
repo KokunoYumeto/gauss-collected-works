@@ -1,0 +1,26 @@
+0008	term	Bezeichnung	notation	Refers to the system of symbols used throughout the outline.
+0008	term	agM.	AGM	Standard English abbreviation for arithmetic-geometric mean.
+0011	term	beliebige Zahlen	arbitrary numbers	Conventional wording for numbers freely chosen subject to the stated conditions.
+0011	term	Algorithmus	algorithm	Standard term for the iterative procedure.
+0038	source-slip	$c^2=\sqrt{a^2-b^2}$	$c^2=\sqrt{a^2-b^2}$	Equation (15) instead gives $c^2=a^2-b^2$.
+0048	term	Grenzwerte	limit	Standard term for the common limiting value of the two sequences.
+0050	term	Rückwärtsverlängerung	backward extension	Extension of the iteration to negative indices.
+0070	term	Folgen	sequences	Standard term for the indexed lists of iterates.
+0077	term	Indizes	indices	Standard term for the subscripts labeling the iterates.
+0081	term	Existenzbeweis	existence proof	Standard term for a proof that the limit exists.
+0081	term	reale positive	positive real	Conventional English order of the two qualifiers.
+0081	term	Quadratwurzeln	square roots	Standard term for roots of degree two.
+0081	term	Vorzeichen	sign	Refers to the choice of sign of a square root.
+0085	source-slip	\tag*{(8)}	\tag*{(8)}	The equation tag repeats that on line 0078.
+0105	source-slip	$\frac{b_{-n}}{2^n}$	$\frac{b_{-n}}{2^n}$	For the term corresponding to $\bar c_n$, (8) gives $c_{-n}$ as the numerator.
+0119	term	Definitionsgleichungen	defining equations	The equations that specify the iteration.
+0126	term	positive ganze Zahl	positive integers	Standard term; the English construction takes the plural.
+0147	source-slip	$-\frac C{a^2}(AdB-BdA)$	$-\frac C{a^2}(AdB-BdA)$	Substitution of (16) into (13) gives the opposite sign on the right.
+0150	term	Reihenentwicklungen	series expansions	Standard term for the representations by power series given here.
+0159	source-slip	$\left(\frac{1\, .\,3}{2\, .\,4}\right)^2k^2$	$\left(\frac{1\, .\,3}{2\, .\,4}\right)^2k^2$	The hypergeometric series on the next line has $k^4$ in this term.
+0164	term	linearunabhängiger Lösungen	linearly independent solutions	Standard term for solutions with no nontrivial linear relation.
+0164	term	Differentialgleichung	differential equation	Standard term for an equation involving derivatives.
+0166	term	rechte Seite	right-hand side	Conventional term for the expression to the right of the equality sign.
+0167	term	Ellipsenquadranten	quadrant of an ellipse	Refers to a quarter of the ellipse, measured here by its arc length.
+0168	term	Ellipse	ellipse	Standard name for the conic considered here.
+0168	term	Halbachsen	semiaxes	Standard term for the halves of the ellipse's axes.

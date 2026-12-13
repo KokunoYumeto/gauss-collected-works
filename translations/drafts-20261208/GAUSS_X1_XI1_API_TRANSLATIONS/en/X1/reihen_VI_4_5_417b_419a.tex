@@ -1,0 +1,39 @@
+\begin{center}4.\end{center}
+\noindent\hspace*{\parindent}To illustrate this by a simple example, let \(A,a,a',A'\) be real quantities, each successive one algebraically greater than the preceding one, i.e., \(a-A\), \(a'-a\), \(A'-a'\) all positive; and let the real quantities \(B,b,b',B'\) be related in a similar way. I denote the eight complex quantities
+\[
+\begin{gathered}
+A+Bi,\quad A'+Bi,\quad A+B'i,\quad A'+B'i,\\
+a+bi,\quad a'+bi,\quad a+b'i,\quad a'+b'i
+\end{gathered}
+\]
+\noindent in order by \(C^{0,0},\,C^{1,0},\,C^{0,1},\,C^{1,1},\,c^{0,0},\,c^{1,0},\,c^{0,1},\,c^{1,1}\). I further denote the region of complex quantities \(x+yi\), where \(x\) lies between \(A\) and \(A'\), while \(y\) lies between \(B\) and \(B'\), by \(S\). I likewise denote the region where \(x\) lies between \(a\) and \(a'\), while \(y\) lies between \(b\) and \(b'\), by \(s\). Finally, one should note that \(S\) is bounded by the closed path \(Z\), composed of four subpaths from \(C^{00}\) to \(C^{10}\), from \(C^{10}\) to \(C^{11}\), from \(C^{11}\) to \(C^{01}\), and from \(C^{01}\) to \(C^{00}\), in such a way that the imaginary part remains constant in the first and third pieces, and the real part in the second and fourth. Similarly, let \(z\) be the closed path that bounds the region \(s\), and whose four components are obtained if in those of \(Z\) one merely replaces \(C\) everywhere by \(c\). It is easy to see that in this way the region \(S\)
+\clearpage\SourceLeaf{418}\ArithmeticHead{411}{R}{CONVERGENCE OF THE EXPANSION OF PERIODIC FUNCTIONS.}
+\noindent stands in a positive relation to the path \(Z\), as does the region \(s\) to the path \(z\), if the indicated order of traversal is assumed for both paths, or that these orders of traversal are the same for \(Z\) with respect to \(S\) and for \(z\) with respect to \(s\).
+
+If, however, we now remove from the complex quantities \(S\) those that form the region \(s\) and at the same time those that form the path \(z\), a single connected region remains, which I denote by \(\Sigma\), and of which the two paths \(Z,z\) form the complete boundary. In relation to this region \(\Sigma\), the above orders of traversal of the paths are now not the same but opposite: the order of traversal \(C^{00}\ C^{10}\ C^{11}\ C^{01}\ C^{00}\) would be matched by this one: \(c^{00}\ c^{01}\ c^{11}\ c^{10}\ c^{00}\). Cf. the spatial representation, in which the arrows indicate the matching orders of traversal.
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,line width=.5pt]
+\draw (0,0) rectangle (6,4.8);
+\draw (1.33,1.8) rectangle (2.88,3.88);
+\node[above left,inner sep=2pt] at (0,4.8) {\(C^{11}\)};
+\node[above right,inner sep=2pt] at (6,4.8) {\(C^{01}\)};
+\node[below left,inner sep=2pt] at (0,0) {\(C^{10}\)};
+\node[below right,inner sep=2pt] at (6,0) {\(C^{00}\)};
+\node[above left,inner sep=2pt] at (1.33,3.88) {\(c^{11}\)};
+\node[above right,inner sep=2pt] at (2.88,3.88) {\(c^{01}\)};
+\node[below left,inner sep=2pt] at (1.33,1.8) {\(c^{10}\)};
+\node[below right,inner sep=2pt] at (2.88,1.8) {\(c^{00}\)};
+\draw[->,>=stealth] (-.42,1.23)--(-.42,3.65);
+\draw[->,>=stealth] (4.2,-.48)--(1.5,-.48);
+\draw[->,>=stealth] (2.1,1.27) .. controls (3.2,1.02) and (3.72,1.83) .. (3.63,2.78);
+\end{tikzpicture}
+\end{center}
+\begin{center}5.\end{center}
+\noindent\hspace*{\parindent}One must further emphasize here the theorem that a region \(\Sigma\) bounded by two or more closed paths can be decomposed into just as many subregions, each of which is bounde\raisebox{.45ex}{d} by only one path. To prove this theorem it will only be necessary to show that \(\Sigma\) can always be decomposed into two other regions \(\Sigma'\) and \(\Sigma''\), so that \(\Sigma'\) is bounded by only one path, and the number of paths by which \(\Sigma''\) is bounded is one less than the number of boundary paths of \(\Sigma\). Let \(Z\) and \(z\) be two separate boundary paths of \(\Sigma\), and let \(\zeta=Cc\), \(\zeta'=C'c'\) be two other paths, such that their starting points \(C\) and \(C'\) belong to \(Z\) and their endpoints \(c\) and \(c'\) to \(z\), that they themselves have no point in common, and that the region bounded by the closed path \(CC'c'cC\) (where \(CC',\,cc'\) are parts of \(Z,z\) respectively) belongs wholly to the region \(\Sigma\) and thus forms a part of it. Of the possibil-
+\par\vfill\hfill{\small 52\textsuperscript{*}}\par
+\clearpage\SourceLeaf{419}\ArithmeticHead{412}{L}{ANALYSIS. POSTHUMOUS PAPERS.}
+\noindent ity of satisfying these conditions one readily convinces oneself by considering that, owing to the continuous connectedness of the region \(\Sigma\), the two paths \(Z,z\) can be joined by a path \(Cc\) belonging wholly to this region, and that, if necessary, one may take the second path \(C'c'\) as close to the first as one wishes. Thus in the region bounded by the path \(CC'c'cC\) we have the required \(\Sigma'\); if what remains after its removal from \(\Sigma\) is called \(\Sigma''\), then its boundary will consist of the following: first, any paths that, in addition to \(Z\) and \(z\), may have formed the boundary of \(\Sigma\); second, in place of these two paths \(Z,z\), the simple and likewise closed path \(Ccc''c'C'C''C\), where \(c''\) denotes an arbitrary point on the nonclosed path that remains of \(z\) when one removes \(cc'\) from it, and likewise \(C''\) denotes an arbitrary point of \(Z\) outside \(CC'\).
+
+It could, moreove[r], also be shown that in this way \(\Sigma''\) really forms a single continuously connected region; I omit this here, however, partly because this would require some further discussion, and partly because for the present purpose it suffices that \(\Sigma''\), whether it represents a single connected [region] or several separate ones, certainly has a total number of closed boundary paths one less than that of \(\Sigma\).
+
+One should further note that in the totality of the boundary paths of \(\Sigma'\) and \(\Sigma''\) there reappear: first, the boundary paths of \(\Sigma\), and then in addition the paths \(\zeta\) and \(\zeta'\), each twice. But it is easy to see that opposite orders of traversal must apply in \(\zeta\) as a boundary path of \(\Sigma'\), and in \(\zeta\) as a boundary path of \(\Sigma''\), if these regions are to have the same relation to it, and the same holds for \(\zeta'\). Thus in those applications in which two paths that are the same in themselves but occur with opposite orders of traversal can be regarded as canceling each other, one can equate the totality of the boundary paths of \(\Sigma\) with the totality of the boundary paths of \(\Sigma'\) and \(\Sigma''\), and hence also with the totality of the simple boundary paths of all the regions resulting from further decomposition.

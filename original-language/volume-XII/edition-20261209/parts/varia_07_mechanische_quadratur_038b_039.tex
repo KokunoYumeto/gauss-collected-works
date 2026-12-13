@@ -1,0 +1,39 @@
+\clearpage\begingroup\setlength{\emergencystretch}{3em}\tolerance=1000
+\hypertarget{native-38b}{}\HistoricalHead{31}{R}{INTERPOLATION. MECHANISCHE QUADRATUR.}
+\begin{center}\textbf{7. Mechanische Quadratur}[\begingroup\renewcommand{\thefootnote}{*)}\footnotemark\renewcommand{\thefootnote}{[*)}\footnotetext{Vergl. hierzu die Aufsätze \textit{Über mechanische Quadratur} (1837) und \textit{Über die Cotesischen Integrations-Faktoren} (1863) von J. F. \textsc{Encke} im Berliner Astronomischen Jahrbuch, Gesammelte Abhandlungen von J. F. \textsc{Encke}, I, S. 21—60, bezw. 100—124, deren erster von dem Verfasser mit folgenden Worten eingeleitet wird (a. a. O., S. 21, Fussnote): »Bei meinem Aufenthalt in Göttingen im Jahre 1812 übertrug mir Herr Hofrath \textsc{Gauss} die Berechnung der speciellen Störungen der Pallas, und leitete mir zu diesem Behufe seine Methoden und Formeln ab, deren er seit längerer Zeit sich bedient hatte. Er hatte damals die Absicht, selbst etwas über diesen Gegenstand bekannt zu machen und behielt sich diese Erläuterung vor. Jetzt wo leider die Aussicht auf ein eigenes Werk von \textsc{Gauss}, wegen seiner vielfachen andern wichtigen Untersuchungen, so gut wie verschwunden scheint, hat er es mir gestattet, das was ich aus seinen Vorträgen für die nachherige häufige Anwendung auf Cometen und kleine Planeten benutzt habe, hier zu publiciren. . . .«]}\endgroup].\end{center}
+\begin{center}\small[Briefwechsel zwischen \textsc{Gauss} und \textsc{Bessel}, Berlin 1885, S. 228, 230.]\end{center}
+
+\begin{center}\textsc{Bessel} an \textsc{Gauss}.\quad Königsberg, 10. Januar 1816.\end{center}
+\noindent\hspace*{\parindent}\{. . . . Erlauben Sie mir eine Frage, lieber \textsc{Gauss}! — es ist klar, dass man durch die \textsc{Cotes}ischen Formeln immer mehr Genauigkeit erhält, je mehr Ordinaten man zwischen \textls[120]{zwei gegebenen} annimmt; — dieses findet aber nicht immer statt, wenn die äusseren, durch die Vermehrung der Anzahl der zwischenliegenden, aus einanderrücken; — oder, wenn die Ordinaten einmahl bestimmte Intervalle haben, so wird es oft vortheilhafter sein, wenigere miteinander zu verbinden als mehrere. — Lässt sich dafür eine \textls[120]{bestimmte Regel} angeben? . . .\}
+
+\bigskip
+\begin{center}\textsc{Gauss} an \textsc{Bessel}.\quad Göttingen, 27. Januar 1816.\end{center}
+\noindent\hspace*{\parindent}. . . . Das Integriren durch Näherung bei \textls[120]{bestimmten} Intervallen habe ich bei meinen ersten Störungsrechnungen über die Pallas immer in folgender
+\clearpage\SourceLeaf{39}\HistoricalHead{32}{L}{VARIA.}
+\noindent Form ausgeführt
+\begin{center}
+Differenzreihen\\[4pt]
+\begin{tabular}{l|c|c|c|c|c|l}
+\hline
+\multicolumn{1}{l|}{} & I & II & III & IV & V & \\[10pt]
+$\varphi(x-2)$ & & & & & & \\
+ & $*$ & & & & & \\
+$\varphi(x-1)$ & & $*$ & & & & \\
+ & $*$ & & $*$ & & & \\
+$\varphi x$ & & $*$ & & $*$ & & \\
+ & $A$ & & $B$ & & $C$ & etc. \\
+$\varphi(x+1)$ & & $*$ & & $*$ & & \\
+ & $*$ & & $*$ & & & \\
+$\varphi(x+2)$ & & & & & & \\
+\end{tabular}
+\end{center}
+\begin{align*}
+&\int\varphi x\,dx=fx\\
+&f(x+\tfrac{1}{2})=\Sigma x+\frac{1}{24}A-\frac{17}{5760}B+\frac{367}{967\,680}C-\frac{27\,859}{464\,486\,400}D+\text{ etc.}
+\end{align*}
+In der Regel divergirt diese Reihe, wenn sie \textls[120]{weit} fortgesetzt wird; ich glaube, dass man aufhören muss, wenn die Divergenz anfängt; ich habe aber immer meine Intervalle so klein genommen, 50 Tage, dass ich mit \(\tfrac{1}{24}A\) schliessen, ja selbst dies Glied gewöhnlich vernachlässigen konnte. Die Coefficienten obiger Reihe findet man, wenn man 1 mit
+\[
+1-\frac{1}{6}\left(\frac{x}{2}\right)+\frac{3}{40}\left(\frac{x}{2}\right)^{2}-\frac{5}{112}\left(\frac{x}{2}\right)^{3}+\text{ etc.}
+\]
+\noindent dividirt; in diesem Divisor sind die Coeff[icienten] dieselben, wie in Arc.\ sin., den Wechsel der Zeichen abgerechnet.\ .\ .\ .\ .\ .
+\clearpage\endgroup

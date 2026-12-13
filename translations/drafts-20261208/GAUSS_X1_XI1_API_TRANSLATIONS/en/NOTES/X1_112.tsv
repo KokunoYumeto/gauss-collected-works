@@ -1,0 +1,27 @@
+0007	term	REIHENENTWICKELUNGEN	SERIES EXPANSIONS	Standard term for representations by series.
+0007	term	ADDITIONSTHEOREME	ADDITION THEOREMS	Standard term for identities relating a function of a sum to functions of the summands.
+0012	term	Einbanddecke	Cover	Bookbinding term; neither the front nor the back is specified.
+0043	term	Schutzblatt	Flyleaf	Here a protective blank leaf in the bound volume.
+0045	source-slip	\(x^{\frac23}\)	\(x^{\frac23}\)	The exponent is inconsistent with the antiderivative of \(\surd x\).
+0055	term	reductione	reduction	Standard mathematical rendering for the reduction applied to the calculation.
+0061	term	Curva (Elastica) Lemniscata	(elastic) lemniscate curve	Elastica qualifies the curve in the Latin phrase.
+0062	term	Sehne	chord	Standard geometric term for the straight segment joining the endpoints of an arc.
+0062	term	Bogens	arc	Standard geometric term for the portion of the curve.
+0062	term	Compl[ements]	compl[ement]	Complement of an arc; the editorial brackets are retained.
+0065	source-slip	\(2(s+s^3c\)	\(2(s+s^3c\)	The numerator contains an unclosed parenthesis.
+0066	term	Cosehne	Cochord	Gauss's term for the chord of the complementary arc.
+0069	term	Summe	sum	Standard term for the result of addition.
+0069	term	Diff[erenz]	diff[erence]	Standard term for the result of subtraction; the editorial brackets are retained.
+0072	term	Rechnung	calculation	Here the mathematical working that precedes the formulas.
+0076	source-slip	\(\frac{1-2cc-c^4}{1+2cc-c^4}\)	\(\frac{1-2cc-c^4}{1+2cc-c^4}\)	Under the relation in 0063 the right-hand fraction is the negative of the left-hand fraction.
+0080	source-slip	\(c\frac{3-6c^4-c^8}{1+4cc-6c^4+4c^6+c^8}=c\frac{1+6s^4-3s^8}{1+4ss-6s^4+4s^6+s^8}\)	\(c\frac{3-6c^4-c^8}{1+4cc-6c^4+4c^6+c^8}=c\frac{1+6s^4-3s^8}{1+4ss-6s^4+4s^6+s^8}\)	The two expressions disagree at \(s=0\), \(c=1\); the right-hand expression also disagrees with the quadratic term of 0104 when the arc is tripled.
+0085	term	Peripherie	circumference	Here the full length of the lemniscate.
+0087	term	chorda	chord	Latin equivalent of Sehne.
+0087	term	arcus	arc	Latin equivalent of Bogen.
+0101	source-slip	\(\frac{1+ss}{cs}\)	\(\frac{1+ss}{cs}\)	The two coefficients of \(d\varphi\) are not equal under the relation in 0063.
+0111	term	Kreises	circle	Standard geometric term for the figure used in the analogy.
+0114	source-slip	\(\left(\frac12\left(1+\frac1{cc}\right)+\frac12\left(\frac1{cc}+\frac{ss}{cc}\right)\right)\)	\(\left(\frac12\left(1+\frac1{cc}\right)+\frac12\left(\frac1{cc}+\frac{ss}{cc}\right)\right)\)	At \(s=0\), \(c=1\) this coefficient disagrees with the derivative of \(s/c\) obtained from the preceding series.
+0115	source-slip	\(-20s^{12}\)	\(-20s^{12}\)	The sign disagrees with the denominator obtained by applying the double-arc formula twice.
+0118	source-slip	S. 24]	S. 24]	The closing square bracket has no opening counterpart in the supplied line.
+0123	reading	\(\surd\tfrac22\tfrac45\)	\(\surd\tfrac22\tfrac45\)	The adjacent fractions leave the intended radicand uncertain; read as factors, they do not give the complementary chord implied by 0122.
+0125	source-slip	\(\frac{mm-2m-1}{mm+2m-1}\)	\(\frac{mm-2m-1}{mm+2m-1}\)	At \(m=2\) this gives the opposite sign from 0122.

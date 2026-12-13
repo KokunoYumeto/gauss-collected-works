@@ -1,0 +1,107 @@
+\begingroup
+\makeatletter\tagsleft@true\let\veqno\@@leqno\makeatother
+\clearpage\SourceLeaf{318}\NoSourceHead
+\SourceGroup{III}
+\HistoricTitle{[MAPPING, SIMILAR IN THE SMALLEST PARTS, OF THE AREA\\ OF AN ELLIPSE ONTO THE AREA OF A CIRCLE.]}
+\HistoricCitation{[From Notebook 19, Be, Short essays from various parts\\ of mathematics, Begun in May 1809.]}
+\noindent {\small[S 172]}
+\begin{center}\bfseries Attraction in the plane, inversely proport[ional] to the distance.\end{center}
+\par\indent Let a line returning into itself $=L$ be given. One wishes in general to determine every other $L'$ such that the annular region between the two exerts no attraction at all on the interior region.
+\par\indent\textsubscript{*} The general solution comes down to this: with the coordinates of each point on $L$ denoted by $x,y$, further $x+yi$ by $t$, an indeterminate quantity by $\varphi$, and $\cos\varphi+i\sin\varphi$ by $\varepsilon$, $t$ is to be represented in the form of a function of $\varepsilon$, $t=f\varepsilon$. Then in general, with $t'$ denoting $x'+iy'$ on $L'$, one has $t'=af\varepsilon$.\textsuperscript{*}
+\par\medskip\noindent
+\begin{minipage}[c]{.25\linewidth}\centering
+\begin{tikzpicture}[x=1.05cm,y=1.05cm,line width=.6pt]
+\draw (0,0) ellipse[x radius=1,y radius=.99];
+\draw (.64,.94) circle[radius=.60];
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[c]{.70\linewidth}
+\setlength{\parindent}{1.2em}
+\par\indent\textsubscript{**} A beautiful theorem. If a line return[ing] into itself $L$ exerts the same attraction at every point of the unbounded region as another line $L'$, and the two intersect, then that equality also holds within the common region.
+\end{minipage}
+\par\medskip\noindent
+\begin{minipage}[c]{.70\linewidth}
+\setlength{\parindent}{1.2em}
+\par\indent Perhaps something similar also if they do not intersect but one merely encloses the other?\textsuperscript{**}[*)]
+\end{minipage}\hfill
+\begin{minipage}[c]{.25\linewidth}\centering
+\begin{tikzpicture}[x=1.05cm,y=1.05cm,line width=.6pt]
+\draw (0,0) circle[radius=1];
+\draw (.04,-.19) circle[radius=.49];
+\end{tikzpicture}
+\end{minipage}
+\par\bigskip\noindent\rule{.25\linewidth}{.4pt}\par\smallskip
+{\small\par\indent [*) In the manuscript the paragraph placed above between \textsubscript{*}\ \textsuperscript{*} is crossed out in pencil, and the one placed between \textsubscript{**}\ \textsuperscript{**} in ink.]\par}
+\clearpage\SourceLeaf{319}\ArithmeticHead{312}{L}{ANALYSIS.\quad POSTHUMOUS PAPERS.}
+\NumberedItem{2}
+\noindent {\small[S. 173]}
+\par\indent The points of an ellipse have
+\[2t=(a+b)\varepsilon+(a-b)\varepsilon^{-1}\]
+\noindent as their representation.
+\par\indent Here $t$ is determined by the equation
+\[\begin{gathered}
+(t+\surd(tt-(aa-bb)))^n\pm(t-\surd(tt-(aa-bb)))^n\\
+=(a+b)^n\pm(a-b)^n.
+\end{gathered}\]
+\NumberedItem{3}
+\noindent {\small[S. 176]}
+\par\indent Let $x,y$ be, indef[initely], the coordinates of the points of an ellipse whose semiaxes $=a,b$, and let $x+yi=T$, and further let
+\[\frac{aa-bb}{2(aa+bb)}=k.\]
+\noindent Let $t$ further be a function of an indeterminate angle, $=\cos\varphi+i\sin\varphi$. For $T$, the form
+\begin{equation}
+t+At^3+Bt^5+Ct^7\,{.}{.}{.}\tag*{[1]}
+\end{equation}
+\noindent is to be obtained.
+\par\indent If one sets $x-yi=T'$, then one obtains
+\begin{equation}
+T'=t^{-1}+At^{-3}+Bt^{-5}+Ct^{-7}\,{.}{.}{.}\tag*{[2]}
+\end{equation}
+\noindent and the coefficients are determined by the eq[uation]
+\begin{equation}
+k(TT+T'T')=TT'-\frac{2aabb}{aa+bb}\mathpunct{\raisebox{.5ex}{.}}\tag*{[3]}
+\end{equation}
+\noindent One finds
+\clearpage\SourceLeaf{320}\ArithmeticHead{313}{R}{{\scriptsize MAPPING OF THE ELLIPSE ONTO THE CIRCLE.}}
+\[\begin{aligned}
+T={}&t\\
+&+t^3(k-2k^3+3k^5-k^7\\
+&+t^5(2kk-9k^4+24k^6-35k^8\\
+&+t^7(5k^3-36k^5+142k^7-348k^9\\
+&+t^9(14k^4-140k^6+740k^8\\
+&+t^{11}(42k^5-540k^7+3600k^9\\
+&+t^{13}(132k^6-2079k^8+16786k^{10}.\\
+&+t^{15}(429k^7-8008k^9
+\end{aligned}\]
+\[\begin{aligned}
+t={}&T-T^3(k-2k^3+3k^5-k^7\\
+&+T^5(k^2-3k^4+6k^6-7k^8\\
+&-T^7(k^3-4k^5+10k^7-24k^9
+\end{aligned}\]
+\[\begin{aligned}
+TT={}&tt\\
+&+t^4(2k-4k^3+6k^5-2k^7\\
+&+t^6(5kk-22k^4+58k^6-84k^8\\
+&+t^8(14k^3-98k^5+380k^7-920k^9\\
+&+t^{10}(42k^4-408k^6+2115k^8\\
+&+t^{12}(132k^5-1650k^7+10780k^9\\
+&+t^{14}(429k^6-6578k^8\\
+&+t^{16}(1430k^7-26026k^9\\
+&+t^{18}(4862k^8\\
+&+t^{20}(16796k^9
+\end{aligned}\]
+\noindent {\small[S. 177]}
+\par\indent The first vertical series in $T$ is
+\[=\frac{1-(1-4ktt)^{\frac12}}{2kt},\]
+\noindent the second
+\[=\frac{1-(1-2ktt-2kkt^4)(1-4ktt)^{-\frac12}}{2t^3},\]
+\noindent the third
+\[=\frac{k}{t^5}\left\{1-ktt-(1-7ktt+12kkt^4-2k^3t^6-k^4t^8).\,(1-4ktt)^{-\frac32}\right\}.\]
+\noindent Here the constant part of $TT'$ is
+\par\medskip\noindent X1.\hfill40
+\clearpage\SourceLeaf{321}\ArithmeticHead{314}{L}{ANALYSIS.\quad POSTHUMOUS PAPERS.}
+\[\begin{aligned}
+&=1+kk\quad\ast\quad-k^6-k^8+k^{10}\,{.}{.}{.}\\
+&=1:(1-kk+k^4\quad\ast\quad\ast\quad-k^{10}\,{.}{.}{.}
+\end{aligned}\]
+\clearpage
+\endgroup

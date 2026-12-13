@@ -1,0 +1,160 @@
+% Gauss, Werke X/1 (1917), native leaves 35–39, printed 28–32.
+\SourceLeaf{035}\NoSourceHead
+\SourceGroup{III}
+\HistoricTitle{FÜNFTER BEWEIS DES FUNDAMENTALSATZES ÜBER QUADRATISCHE RESTE.}
+\HistoricCitation{[Aus Handbuch 21, Bg. Aufsätze, Notizen und Rechnungen, die zur Mathematik und Astronomie gehören. Begonnen im September 1813, S. 4—5.]}
+\par\indent I) Es sei $p$ eine (ungerade) Primzahl, $a$ eine Primitivwurzel für den Modul $p$ und $x$ eine Größe, die unbestimmt bleibt. Wir bezeichnen mit $fx$ die Funktion
+\[
+[1+]x+x^a+x^{aa}+x^{a^3}+x^{a^4}+x^{a^5}+\text{etc.}+x^{a^{p-2}}.
+\]
+\noindent Man sieht leicht, dass
+\[
+fx-([1+]x+xx+x^3+\text{etc.}+x^{p-1})
+\]
+\noindent durch $1-x^p$ teilbar sein muss, da die Zahlen $1,a,aa,a^3\ldots,a^{p-2}$ den Zahlen $1,\allowbreak2,\allowbreak3,\allowbreak4,\allowbreak\ldots,\allowbreak p-1$ nach dem Modul $p$ kongruent sind (ohne Berücksichtigung der Reihenfolge). Es ist also $fx$ durch
+\[
+1+x+xx+\text{etc.}+x^{p-1}=\tfrac{1-x^p}{1-x}
+\]
+\noindent teilbar. Allgemein ist also auch, wenn $n$ eine beliebige ganze Zahl bezeichnet, $f(x^n)$ durch $\frac{1-x^{np}}{1-x^n}$ teilbar. Nun ist aber leicht zu beweisen, dass
+\[
+\tfrac{1-x^{np}}{1-x^n}\text{ durch }\tfrac{1-x^p}{1-x}
+\]
+\noindent teilbar ist, wenn $n$ nicht durch $p$ teilbar ist. In diesem Fall ist also $f(x^n)$ auch durch $\frac{1-x^p}{1-x}$ teilbar. Dagegen sieht man leicht, dass, wenn $n$
+\clearpage
+\SourceLeaf{036}\ArithmeticHead{29}{R}{FÜNFTER BEWEIS DES FUNDAMENTALSATZES.}
+\noindent durch $p$ teilbar ist, $f(x^n)-p$ durch $1-x^p$ und damit auch durch $\frac{1-x^p}{1-x}$ teilbar sein w[ird].
+
+II) Man bezeichne ferner
+\[
+x-x^a+x^{aa}-x^{a^3}+\text{etc.}-x^{a^{p-2}}
+\]
+\noindent mit $\xi$. Dann ist
+\[
++x\xi-(x^2-x^{a+1}+x^{aa+1}-x^{a^3+1}+\text{etc.}-x^{a^{p-2}+1})=0
+\]
+\noindent und die Größen
+\begingroup\small
+\[
+\begin{aligned}
+-x^a\xi&-(x^{2a}-x^{aa+a}+x^{a^3+a}-x^{a^4+a}+\text{etc.}-x^{a^{p-1}+a}),\\
++x^{aa}\xi&-(x^{2aa}-x^{a^3+aa}+x^{a^4+aa}-x^{a^5+aa}+\text{etc.}-x^{a^p+aa}),\\
+-x^{a^3}\xi&-(x^{2a^3}-x^{a^4+a^3}+x^{a^5+a^3}-x^{a^6+a^3}+\text{etc.}-x^{a^{p+1}+a^3}),\\
++x^{a^4}\xi&-(x^{2a^4}-x^{a^5+a^4}+x^{a^6+a^4}-x^{a^7+a^4}+\text{etc.}-x^{a^{p+2}+a^4})
+\end{aligned}
+\]
+\begin{center}usw. bis zu\end{center}
+\[
+-x^{a^{p-2}}\xi-(x^{2a^{p-2}}-x^{a^{p-1}+a^{p-2}}+x^{a^p+a^{p-2}}-x^{a^{p+1}+a^{p-2}}+\text{etc.}-x^{a^{2p-4}+a^{p-2}})
+\]
+\endgroup
+\noindent sind jeweils für sich durch $1-x^p$ teilbar. Addiert man alles, so ist folglich klar, dass
+\[
+\xi\xi-f(x^2)+f(x^{a+1})-f(x^{aa+1})+f(x^{a^3+1})-\text{etc.}+f(x^{a^{p-2}+1})
+\]
+\noindent durch $1-x^p$ teilbar ist, also auch durch $\frac{1-x^p}{1-x}$. Nun ist aber bekanntlich unter den Zahlen
+\[
+2,\ a+1,\ aa+1,\ a^3+1\text{ etc. bis }a^{p-2}+1
+\]
+\noindent nur eine einzige, nämlich $a^{\frac12(p-1)}+1$, durch $p$ teilbar: Dem vorhergehenden Lehrsatz zufolge ist also
+\[
+\xi\xi\mp f(x^{a^{\frac12(p-1)}+1})
+\]
+\noindent und folglich $\xi\xi\mp p$ durch $\frac{1-x^p}{1-x}$ teilbar, wobei das obere oder das untere Vorzeichen gilt, je nachdem, ob $\tfrac12(p-1)$ gerade oder ungerade ist, d. h. je nachdem, ob $p$ von der Form $4m+1$ oder $4m-1$ ist.
+\clearpage
+
+\SourceLeaf{037}\ArithmeticHead{30}{L}{ARITHMETIK.\quad NACHLASS.}
+\par\indent III) Es sei nun $q$ eine beliebige ungerade (positive) Zahl, also $\tfrac12(q-1)$ eine ganze Zahl. Folglich ist
+\[
+(\xi\xi)^{\frac12(q-1)}-(\pm p)^{\frac12(q-1)}
+\]
+\noindent durch $\xi\xi-(\pm p)$, also auch durch $\frac{1-x^p}{1-x}$ teilbar; die erstgenannte Größe kann man auch so schreiben:
+\[
+\xi^{q-1}\mp p^{\frac12(q-1)},
+\]
+\noindent wobei das obere Vorzeichen gilt, wenn von dem Zahlen $p,q$ wenigstens eine von der Form $4m+1$ ist, das untere hingegen, wenn beide von der Form $4m+3$ sind.
+
+IV) Nehmen wir jetzt noch an, dass auch $q$ eine von $p$ verschiedene Primzahl ist, so folgt aus dem Lehrsatz, der in den \textit{Disqu. Ar.} p. 46\begingroup\renewcommand{\thefootnote}{[*)}\footnote{Werke I, S. 42.]}\textsuperscript{]}\endgroup\ steht, dass
+\[
+\xi^q-(x^q-x^{aq}+x^{aaq}-x^{a^3q}+x^{a^4q}-\text{etc.}-x^{a^{p-2}q})
+\]
+\noindent durch $q$ teilbar ist, also die Form $q\mathbf X$ hat, wobei $\mathbf X$ eine Funktion mit lauter ganzzahligen Koeffizienten bezeichnet. Nun ist $q$ nach dem Modul $p$ zu einer Potenz von $a$ kongruent; es sei $q\equiv a^\mu$. Es ist also
+\begingroup\small
+\[
+\begin{aligned}
+&x^q-x^{aq}+x^{aaq}-\text{etc.}-x^{a^{p-2}q}\\
+&\qquad-(x^{a^u}-x^{a^{u+1}}+x^{a^{\mu+2}}-x^{a^{\mu+3}}+\text{etc.}-x^{a^{p+\mu-2}})
+\end{aligned}
+\]
+\endgroup
+\noindent durch $1-x^p$ teilbar; durch dieselbe Größe ist aber auch
+\[
+x^{a^u}-x^{a^{\mu+1}}+x^{a^{\mu+2}}-x^{a^{\mu+3}}+\text{etc.}-x^{a^{p+\mu-2}}\mp\xi
+\]
+\noindent teilbar, wobei das obere oder das untere Vorzeichen gilt, je nachdem, ob $\mu$ gerade oder ungerade ist, d. h. je nachdem, ob $q$ ein quadratischer Rest oder Nichtrest modulo $p$ ist. Um Verwirrung durch die doppelten Vorzeichen zu vermeiden, wollen wir annehmen, dass der Buchstabe $\varepsilon$ im ersten Fall die Größe $+1$, im zweiten die Größe $-1$ bezeichnet; folglich ist
+\[
+x^q-x^{aq}+x^{aaq}-x^{a^3q}+\text{etc.}-x^{a^{p-2}q}-\varepsilon\xi
+\]
+\clearpage
+
+\SourceLeaf{038}\ArithmeticHead{31}{R}{FÜNFTER BEWEIS DES FUNDAMENTALSATZES.}
+\noindent oder
+\[
+\xi^q-q\mathbf X-\varepsilon\xi
+\]
+\noindent durch $1-x^p$ teilbar. Da nach III) $\xi^q\mp\xi p^{\frac12(q-1)}$ durch $\frac{1-x^p}{1-x}$ teilbar ist, ist folglich auch
+\[
+\mp\xi p^{\frac12(q-1)}+q\mathbf X+\varepsilon\xi
+\]
+\noindent oder
+\[
+q\mathbf X+(\varepsilon\mp p^{\frac12(q-1)})\xi
+\]
+\noindent durch $\frac{1-x^p}{1-x}$ teilbar. Durch dieselbe Funktion ist also auch
+\[
+q\xi\mathbf X+(\varepsilon-(\pm p)^{\frac12q-1})\xi\xi
+\]
+\noindent und folglich auch
+\[
+q\xi\mathbf X\pm p[\varepsilon-(\pm p)^{\frac12q-1}]
+\]
+\noindent teilbar, wobei sich die oberen Vorzeichen auf die Form $4m+1$, die unteren auf die Form $4m-1$ von $p$ beziehen. Nehmen wir nun an, dass $\xi\mathbf X$ bei der Division durch $\frac{1-x^p}{1-x}$ nach dem üblichen Verfahren den Rest
+\[
+ax^{p-2}+bx^{p-3}+cx^{p-4}+\text{etc.}+l=R
+\]
+\noindent ergibt, so ist offenbar auch
+\[
+qR\pm p(\varepsilon-(\pm p)^{\frac12q-1})
+\]
+\noindent durch $\frac{x^p-1}{x-1}$ teilbar, was nur möglich ist, wenn diese Größe identisch $=0$ ist. Wir haben also
+\[
+lq\pm p\,(\varepsilon-(\pm p)^{\frac12(q-1)})=0,
+\]
+\noindent folglich ist
+\[
+p(\varepsilon-(\pm p)^{\frac12q-1})
+\]
+\noindent durch $q$ teilbar, also auch $\varepsilon-(\pm p)^{\frac12q-1}$. Diese Größe lässt sich auch als $\varepsilon\mp p^{\frac12(q-1)}$ darstellen, wobei das obere Vorzeichen in den Falle gewählt wird, dass wenigstens eine der Größen $p,q$ von der Form $4m+1$ ist, das untere hingegen, wenn beide die Form $4m+3$ haben. Daraus ziehen wir also den folgenden Schluss:
+\clearpage
+
+\SourceLeaf{039}\ArithmeticHead{32}{L}{ARITHMETIK.\quad NACHLASS.}
+\par\indent Ist $q$ ein quadratischer Rest modulo $p$, so gilt nach der eben angegebenen Festlegung der Vorzeichen
+\[
+p^{\frac12(q-1)}\equiv\pm1\ (\mathrm{mod.}\ q),
+\]
+\noindent also ist auch $p$ ein quadratischer Rest modulo $q$, sofern wenigstens eine der Primzahlen $p,q$ von der Form $4m+1$ ist, und ein Nichtrest modulo $q$, wenn beide die Form $4m+3$ haben.
+
+Ist hingegen $q$ ein quadratischer Nichtrest modulo $p$, also $\varepsilon=-1$, so gilt
+\[
+p^{\frac12(q-1)}\equiv\mp1\ (\mathrm{mod.}\ q),
+\]
+\noindent folglich ist auch $p$ im ersten Fall ein Nichtrest modulo $q$ und im anderen ein Rest.
+
+Das ist eben der Fundamentalsatz selbst.
+\ClosingRule
+\bigskip
+\begin{center}\textbf{BEMERKUNG.}\end{center}
+\begingroup\small
+\par\indent Die vorstehende Abhandlung, die aus dem September des Jahres 1813 stammt, ist eine deutsche Darstellung dieses Beweises des Reziprozitätssatzes, die nur wenig vom lateinischen Text der \textit{Demonstratio sexta} (1818, Werke II, S. 55 ff.) abweicht; die Zählung der Beweise ist hier gegenüber der veröffentlichten Abhandlung umgekehrt. Vgl. den Artikel 20 des \textsc{Bachmann}'schen Aufsatzes »Über \textsc{Gauss}' zahlentheoretische Arbeiten«.
+\begin{flushright}\textsc{Schlesinger.}\end{flushright}
+\ClosingRule\clearpage
+\endgroup

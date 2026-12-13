@@ -1,0 +1,161 @@
+\clearpage\begingroup
+\SourceLeaf{137b}\HistoricalHead{132}{L}{PHYSICS.\quad POSTHUMOUS PAPERS.}
+\newcommand{\IVdoublebar}[1]{\overline{\overline{#1}}}
+\begin{center}\textbf{EXPLANATIONS.}\end{center}
+\noindent\hspace*{\parindent}The problem posed here, of determining $\alpha',\beta',\mu',\nu'$ from $\alpha,\beta,\mu,\nu$, is the same as that in the »\textit{Dioptrischen Untersuchungen}« (Werke V, S. 246 ff.); it is solved differently here than there.
+
+The special case $\mu=\nu=0$ treated first here means that the incident ray enters parallel to the $x$-axis (i.\,e., the axis of the optical system); if one refers to the following figure, which is drawn in the plane of $x$ and $\rho=\sqrt{y^2+z^2}$, i.\,e., in the plane of the incident and refracted rays, one evidently has the following:
+\begin{center}
+\begin{tikzpicture}[x=.012cm,y=-.012cm,line width=.6pt,font=\small]
+\draw[->] (160,246)--(1095,246);
+\draw[->] (595,430)--(595,22);
+\node[right] at (1095,246) {$x$};
+\node[right] at (610,23) {$\rho=\sqrt{z^2+y^2}$};
+\draw (40,145)--(415,145);
+\draw[->] (140,145)--(205,145);
+\draw (303,84)--(595,246);
+\draw (415,145)--(870,246);
+\draw (415,145)--(415,246);
+\draw (445,108)..controls (370,190) and (375,308)..(450,388);
+\node[above right] at (418,143) {$B$};
+\node[above right] at (870,244) {$C$};
+\node[right] at (415,193) {$\IVdoublebar\rho$};
+\draw (369,145)..controls (369,138) and (372,132)..(375,123);
+\node at (348,125) {$\vartheta$};
+\draw (539,246)..controls (539,236) and (541,229)..(546,219);
+\node at (523,228) {$\vartheta$};
+\draw (469,157)..controls (469,163) and (467,169)..(463,172);
+\draw (476,159)..controls (476,166) and (473,173)..(469,176);
+\node at (497,176) {$\varepsilon$};
+\draw (786,246)..controls (786,240) and (787,235)..(790,228);
+\draw (792,246)..controls (792,240) and (793,235)..(796,230);
+\draw (798,246)..controls (798,241) and (799,236)..(802,231);
+\node at (750,233) {$\sigma$};
+\draw (415,246)..controls (415,265) and (431,265)..(447,265)--(475,265)
+ ..controls (488,265) and (495,272)..(500,282)
+ ..controls (504,272) and (511,265)..(525,265)--(563,265)
+ ..controls (581,265) and (594,260)..(595,246);
+\node[below] at (500,283) {$\IVdoublebar x$};
+\draw (595,246)..controls (596,264) and (621,265)..(641,265)--(696,265)
+ ..controls (716,265) and (729,274)..(733,284)
+ ..controls (737,274) and (748,265)..(768,265)--(833,265)
+ ..controls (853,265) and (867,260)..(870,246);
+\node[below] at (733,285) {$\bar x$};
+\end{tikzpicture}
+\end{center}
+\noindent\hspace*{\parindent}The coordinates of the point $B$ at which the incident ray strikes the spherical surface are $\IVdoublebar\rho=\sqrt{\alpha^2+\beta^2}$, in accordance with the condition that $\mu=\nu=0$ for the incident ray, and $\IVdoublebar x=\sqrt{r^2-\alpha^2-\beta^2}$, since $B$ also lies on the circle $x^2+\rho^2=r^2$. Thus one obtains the following values for the cosine and sine of the acute angle $\vartheta$:
+\[
+\cos\vartheta=\frac{\sqrt{r^2-\alpha^2-\beta^2}}r,\qquad
+\sin\vartheta=\frac{\sqrt{\alpha^2+\beta^2}}r.
+\]
+\noindent By the law of refraction,
+\[
+\frac{\sin\vartheta}n=\sin\varepsilon,
+\]
+\noindent and hence one obtains for the acute angle $\varepsilon$:
+\[
+\sin\varepsilon=\frac{\sqrt{\alpha^2+\beta^2}}{nr},\qquad
+\cos\varepsilon=\frac{\sqrt{n^2r^2-\alpha^2-\beta^2}}{nr}.
+\]
+\clearpage\SourceLeaf{138}\HistoricalHead{133}{R}{PROBLEM IN DIOPTRICS.}
+\noindent Finally, the acute angle $\sigma$ that the refracted ray makes with the $x$-axis is equal to $\vartheta-\varepsilon$, so that:
+\[
+\sin\sigma=\sin(\vartheta-\varepsilon)
+=\frac{\sqrt{\alpha^2+\beta^2}\{\sqrt{n^2r^2-\alpha^2-\beta^2}-\sqrt{r^2-\alpha^2-\beta^2}\}}{nr^2},
+\]
+\noindent hence by the law of sines
+\[
+\bar x=r\frac{\sin\varepsilon}{\sin\sigma}
+=\frac{r^2}{\sqrt{n^2r^2-\alpha^2-\beta^2}-\sqrt{r^2-\alpha^2-\beta^2}},
+\]
+\noindent or
+\[
+\bar x=\frac{\sqrt{n^2r^2-\alpha^2-\beta^2}+\sqrt{r^2-\alpha^2-\beta^2}}{n^2-1},
+\]
+\noindent which is exactly the value given by \textsc{Gauss}. The coordinates of the point $C$ at which the refracted ray meets the axis are therefore as follows:
+\[
+\bar x=\frac{\sqrt{n^2r^2-\alpha^2-\beta^2}+\sqrt{r^2-\alpha^2-\beta^2}}{n^2-1},\qquad \bar\rho=0,
+\]
+\noindent d.\,h. $\bar y=\bar z=0$.
+
+If one now assumes that the plane
+\[
+y=\alpha'+\mu'x
+\]
+\noindent passes through the two points $B$ and $C$, one immediately obtains the values given by \textsc{Gauss} in the text for $\alpha'$ and $\mu'$, and likewise for $\beta'$ and $\gamma'$.
+
+The second special case is characterized by $\beta=\nu=0$, i.\,e., the plane of the incident and refracted rays is taken to coincide with the $xy$-plane, which, moreover, in no way restricts generality. We then have the following figure:
+\begin{center}
+\begin{tikzpicture}[x=.0105cm,y=-.0105cm,line width=.6pt,font=\small]
+\draw[->] (28,280)--(1210,280);
+\draw[->] (773,439)--(773,50);
+\node[right] at (1220,280) {$x$};
+\draw (165,280)--(500,130);
+\draw (322,30)--(773,280);
+\draw (500,130)--(1080,280);
+\draw (500,130)--(500,280);
+\draw (544,69)..controls (437,183) and (445,337)..(507,435);
+\node[below left] at (165,280) {$A$};
+\node[above right] at (505,132) {$B$};
+\node[above right] at (1077,279) {$C$};
+\node[below] at (498,294) {$D$};
+\node[right] at (500,214) {$\IVdoublebar y$};
+\node at (324,188) {$R$};
+\node at (617,212) {$r$};
+\node at (236,266) {$\varphi$};
+\node at (445,132) {$\varphi+\vartheta$};
+\node at (571,155) {$\varepsilon$};
+\node at (714,265) {$\vartheta$};
+\node at (987,265) {$\sigma$};
+\draw (165,280)..controls (166,301) and (187,302)..(205,302)--(293,302)
+ ..controls (311,302) and (326,312)..(331,323)
+ ..controls (335,312) and (349,302)..(365,302)--(463,302)
+ ..controls (482,302) and (496,295)..(500,280);
+\node[below] at (331,324) {$x-\IVdoublebar x$};
+\draw (500,280)..controls (501,301) and (522,302)..(542,302)--(600,302)
+ ..controls (621,302) and (635,312)..(640,323)
+ ..controls (644,312) and (657,302)..(676,302)--(733,302)
+ ..controls (752,302) and (769,294)..(773,280);
+\node[below] at (640,324) {$\IVdoublebar x$};
+\end{tikzpicture}
+\end{center}
+\noindent First one obtains the following values for the coordinates $\IVdoublebar x,\IVdoublebar y$ of $B$, the point of intersection of the incident ray with the spherical surface:
+\[
+\IVdoublebar x=-\frac{\alpha\mu+P}{1+\mu^2},\qquad
+\IVdoublebar y=\frac{\alpha-\mu P}{1+\mu^2},
+\]
+\noindent where $P$ is the abbreviation used by \textsc{Gauss} for $\sqrt{(1+\mu^2)r^2-\alpha^2}$.
+
+The coordinates $x,y$ of the point $A$ at which the incident ray intersects the axis of abscissas are evidently:
+\[
+x=-\frac\alpha\mu,\qquad y=0,
+\]
+\noindent hence one obtains for the segment $AB=R$ the value
+\[
+R=\frac{\alpha-\mu P}{\mu\sqrt{1+\mu^2}}.
+\]
+\clearpage\SourceLeaf{139}\HistoricalHead{134}{L}{PHYSICS.\quad POSTHUMOUS PAPERS.}
+\noindent One then obtains in succession the following values for the cosine and sine of the angles $\vartheta,\varphi,\varepsilon,\sigma$, whose relations can be read off from the figure:
+\[
+\begin{aligned}
+\cos\vartheta&=\frac{\alpha\mu+P}{r(1+\mu^2)},&\sin\vartheta&=\frac{\alpha-\mu P}{r(1+\mu^2)},\\[6pt]
+\cos\varphi&=\frac1{\sqrt{1+\mu^2}},&\sin\varphi&=\frac\mu{\sqrt{1+\mu^2}},\\[6pt]
+\cos\varepsilon&=\frac Q{nr\sqrt{1+\mu^2}},&\sin\varepsilon&=\frac\alpha{nr\sqrt{1+\mu^2}},
+\end{aligned}
+\]
+\[
+\begin{aligned}
+\cos\sigma&=\frac{Q(\alpha\mu+P)+\alpha(\alpha-\mu P)}{nr^2(1+\mu^2)\sqrt{1+\mu^2}},\\[6pt]
+\sin\sigma&=\frac{Q(\alpha-\mu P)-\alpha(\alpha\mu+P)}{nr^2(1+\mu^2)\sqrt{1+\mu^2}};
+\end{aligned}
+\]
+\noindent thus one finally obtains for $\operatorname{tg}\sigma$, which by definition is equal to $-\mu'$,
+\[
+-\mu'=\operatorname{tg}\sigma=\frac{Q(\alpha-\mu P)-\alpha(\alpha\mu+P)}{Q(\alpha\mu+P)+\alpha(\alpha-\mu P)},
+\]
+\noindent where $Q$, as in the text, is to be taken equal to $\sqrt{(1+\mu^2)n^2r^2-\alpha^2}$. Substituting the values in this expression, one obtains the value given by \textsc{Gauss} for $\mu'$, and from it at once that for $\alpha'$.
+
+The problem posed is thus solved.
+\begin{flushright}\textsc{Schaefer.}\end{flushright}
+\begin{center}\rule{.25\linewidth}{.4pt}\end{center}
+\clearpage\endgroup

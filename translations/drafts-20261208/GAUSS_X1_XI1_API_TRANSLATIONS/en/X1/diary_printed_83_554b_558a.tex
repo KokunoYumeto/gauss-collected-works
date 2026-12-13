@@ -1,0 +1,180 @@
+% GDZ PPN236018647,native554lower–558upper;HKUST555–559.
+\NumberedItem{83}
+\indent If one sets:
+\[
+l(1+x)=\varphi'x;\quad l(1+\varphi'x)=\varphi''x;\quad l(1+\varphi''x)=\varphi'''x,\quad\text{etc.}
+\]
+\noindent then one has
+\[
+\varphi^i x={}^3\!\surd\frac1{\frac32 i}+\cdots.
+\]
+\begingroup\renewcommand{\thefootnote}{[*)]}
+\par\noindent\hfill Brunsv[igae, 1798] Apr.\footnotemark
+\renewcommand{\thefootnote}{[*)}
+\footnotetext{The interruption in the entries from 16 October 1797 to April 1798 suggests that \textsc{Gauss}, when he went to Göttingen in mid-October 1797, had left the diary behind in Braunschweig. Only after his return does he resume his entries.]}
+\par\endgroup
+
+\medskip\begingroup\small
+\indent In this entry, a function \(l(1+x)\) is used to form the \(i\)th iterate \(\varphi^{(i)}(x)\), which is represented by a series whose first term, the only one given, suggests that the series is intended to determine the asymptotic behavior of \(\varphi^{(i)}(x)\) for large values of the index \(i\). Which function \textsc{Gauss} means here by \(l(1+x)\) cannot be determined directly either from the entry itself or from
+\par\endgroup
+
+\clearpage\SourceLeaf{555}\ArithmeticHead{526}{L}{DIARY WITH EXPLANATORY NOTES.}
+\begingroup\small
+\makeatletter\tagsleft@true\let\veqno\@@leqno\makeatother
+\noindent other items in the posthumous papers. One might think of identifying \(l(1+x)\) with the natural logarithm or with the function occurring in the \textit{Specimen termini medii etc.} (above, S. 172), which is denoted in art. [3.] (above, S. 174) by \(l(1+x)\), i.e., of setting in the neighborhood of \(x=0\)
+\begin{equation}
+l(1+x)=x-\frac{x^2}{2}+\frac{x^3}{3}-\frac{x^4}{4}+\cdots\tag*{(1)}
+\end{equation}
+\noindent or
+\begin{equation}
+l(1+x)=x-\frac{x^2}{4}+\frac{x^3}{8}-\frac9{112}x^4+\cdots;\tag*{(2)}
+\end{equation}
+\noindent but both these possibilities are ruled out, since, as will presently be seen, for the two functions (1), (2) the leading term of the expansion of the \(i\)th iterate differs from the one \textsc{Gauss} gives. We shall instead ask what can be inferred from \textsc{Gauss}'s leading term about the function \(l(1+x)\), if we assume that in the neighborhood of \(x=0\) an expansion of this function in the form
+\begin{equation}
+l(1+x)=x+a_2x^2+a_3x^3+\cdots\tag*{(3)}
+\end{equation}
+\noindent is possible.
+
+If one sets
+\begin{equation}
+l(1+x)=x_1,\quad l(1+x_1)=x_2,\quad\ldots,\quad l(1+x_i)=x_{i+1},\quad\ldots,\tag*{(4)}
+\end{equation}
+\noindent then for \(x_i=\varphi^{(i)}(x)\) one has the functional or difference equation
+\begin{equation}
+x_{i+1}=x_i+a_2x_i^2+a_3x_i^3+\cdots.\tag*{(5)}
+\end{equation}
+\noindent This equation is a special case that the equation
+\begin{equation}
+\begin{gathered}
+x_{i+1}=ax_i+\sum A_{\lambda\mu}\left(\frac1i\right)^\lambda x_i^\mu
+\qquad(\lambda=1,\ \mu=0;\ \lambda+\mu\geqq1)
+\end{gathered}\tag*{(6)}
+\end{equation}
+\noindent contains; J. \textsc{Horn} investigates the latter under the assumption \(a\ne1\) in the first part of his paper \textit{Laplacesche Integrale als Lösungen von Funktionalgleichungen}\footnote{\textsc{Crelles} Journal für Mathematik \textbf{146}, 1915, S. 95.}. The case \(a=1\), which by (5) is precisely the one relevant to us here\begingroup\renewcommand{\thefootnote}{**)}\footnote{We explain below why only form (5), and hence form (3) of the expansion of \(l(1+x)\), is relevant here.}\endgroup, was not treated by \textsc{Horn} loc. cit.; in a letter he gives the following discussion of it. Equation (5), or as we shall write it:
+\begin{equation}
+x_{i+1}=x_i+a_{m+1}x_i^{m+1}+a_{m+2}x_i^{m+2}+\cdots,\tag*{(7)}
+\end{equation}
+\noindent where \(a_{m+1}\ne0\) is required, admits a formal series of the form
+\begin{equation}
+x_i=\sum C_{\lambda\mu}i^{-\frac{\lambda+1}{m}}\left(\frac{\log i}{i}\right)^\mu
+\qquad(\lambda,\mu=0,1,2,\ldots)\tag*{(8)}
+\end{equation}
+\noindent as a solution, with the coefficients in the series determined by recurrence formulas, except for \(C_{m0}\), which is to be regarded as an arbitrary constant (or a periodic function of \(i\) with period 1). For the leading coefficient \(C_{00}\) one has
+\[
+\begin{aligned}
+x_{i+1}-x_i&=C_{00}\left\{(i+1)^{-\frac1m}-i^{-\frac1m}\right\}+\cdots\\
+&=C_{00}i^{-\frac1m}\left\{\left(1+\frac1i\right)^{-\frac1m}-1\right\}+\cdots\\
+&=-\frac{C_{00}}m i^{-\frac{m+1}{m}}+\cdots,
+\end{aligned}
+\]
+\[
+a_{m+1}x_i^{m+1}+\cdots=a_{m+1}C_{00}^{m+1}i^{-\frac{m+1}{m}}+\cdots
+\]
+\par\endgroup
+
+\clearpage\SourceLeaf{556}\ArithmeticHead{527}{R}{1798 APR.}
+\begingroup\small
+\makeatletter\tagsleft@true\let\veqno\@@leqno\makeatother
+\noindent and hence obtains it from the equation
+\[
+-\frac{C_{00}}m=a_{m+1}C_{00}^{m+1};
+\]
+\noindent thus the series (8), if we write down only the leading term, reads
+\begin{equation}
+x_i=\sqrt[m]{-\frac1{ma_{m+1}i}}+\cdots.\tag*{(9)}
+\end{equation}
+
+To obtain agreement with \textsc{Gauss}'s leading term, one must take
+\begin{equation}
+m=3,\quad a_{m+1}=-\tfrac12,\tag*{(10)}
+\end{equation}
+\noindent i.e., for \(l(1+x)\) an expansion in the neighborhood of \(x=0\) of the form
+\begin{equation}
+l(1+x)=x-\frac{x^4}{2}+x^5\mathfrak{P}(x),\tag*{(11)}
+\end{equation}
+\noindent where \(\mathfrak{P}(x)\) denotes an arbitrary ordinary power series convergent in the neighborhood of \(x=0\). By contrast, under assumptions (1) and (2) the leading term of the expansion (8) would be \(\frac2i\) and \(\frac4i\), respectively.
+
+\textsc{Horn} further remarks that, with the aid of the methods he uses elsewhere, one would now have to relate the series (8) to the solutions of the difference equation (7) and, in order to obtain from (8) an asymptotic series for the \(i\)th iterate \(x_i\), determine the still arbitrary \(C_{m0}\) in such a way that the corresponding solution of (7) satisfies the initial condition \(x_0=x\).
+
+If, however, one wishes to restrict oneself to bringing out the quantitative significance of the \textls[120]{first} term of the series (8), one needs only the much simpler methods given by L. \textsc{Leau}\footnote{\textit{Étude sur les équations fonctionnelles etc.} Theses, Paris 1897, also Annales de la Faculté des Sciences de Toulouse \textbf{11}, paper E.}. Since only the first term is given by \textsc{Gauss}, this restriction seems justified. As a further simplification we shall assume that the coefficients \(a_{m+1},\ a_{m+2},\ldots\) in equation (7) are real, and that \(x\) also denotes a real variable, an assumption that \textsc{Gauss} surely made in 1798. We now follow \textsc{Leau}\begingroup\renewcommand{\thefootnote}{**)}\footnote{Loc. cit., Chapter III, S. 29 ff.}\endgroup.
+
+From (7) or
+\begin{equation}
+x_i=x_{i-1}+a_{m+1}x_{i-1}^{m+1}+a_{m+2}x_{i-1}^{m+2}+\cdots\tag*{(7)$'$}
+\end{equation}
+\noindent one has
+\begin{equation}
+\frac1{x_i^m}=\frac1{x_{i-1}^m}-h(x_{i-1}),\tag*{(12)}
+\end{equation}
+\noindent where
+\begin{equation}
+h(x)=\frac1{x^m}-\frac1{x_1^m}=ma_{m+1}+\cdots\tag*{(13)}
+\end{equation}
+\noindent is holomorphic in the neighborhood of \(x=0\). From (12) it follows that
+\[
+\frac1{x_i^m}=\frac1{x^m}-\left\{h(x)+h(x_1)+\cdots+h(x_{i-1})\right\}
+\]
+\noindent or
+\begin{equation}
+x_i^m=\frac{x^m}{1-(h(x)+\cdots+h(x_{i-1}))x^m}.\tag*{(14)}
+\end{equation}
+\noindent If one sets
+\begin{equation}
+h(x)=ma_{m+1}(1+\delta(x)),\tag*{(15)}
+\end{equation}
+\par\endgroup
+
+\clearpage\SourceLeaf{557}\ArithmeticHead{528}{L}{DIARY WITH EXPLANATORY NOTES.}
+\begingroup\small
+\makeatletter\tagsleft@true\let\veqno\@@leqno\makeatother
+\noindent then \(\delta(0)=0\) and \(\delta(x)\) is holomorphic in the neighborhood of \(x=0\). To have a definite case in view, we assume that \(a_{m+1}\) is \textls[120]{negative}; this is indeed the case for the form (11) of \textsc{Gauss}'s \(l(1+x)\). Then, for sufficiently small positive values of \(x\), one has \textls[120]{first} \(0<x_1<x\), and \textls[120]{second}, one can choose \(x\) so small that \(|\delta(x)|<K<1\). Let a region of positive values of \(x\) delimited in this way be called \(G\). If \(x\) lies within \(G\), then the same is true of each \(x_i\), and consequently \(|\delta(x_i)|<K<1\) also holds; thus by (14) and (15) we have
+\begin{equation}
+x_i^m=\frac{x^m}{1-ima_{m+1}x^m\left(1+\frac1i(\delta(x)+\delta(x_1)+\cdots+\delta(x_{i-1}))\right)},\tag*{(16)}
+\end{equation}
+\noindent and since
+\[
+\frac1i|\delta(x)+\delta(x_1)+\cdots+\delta(x_{i-1})|<K<1
+\]
+\noindent holds, it follows that \(\displaystyle\lim_{i\to\infty}x_i^m=0\), and hence also that \(\displaystyle\lim_{i\to\infty}x_i=0\). Thus, given a value in the region \(G\) for \(x\) and an arbitrarily small positive \(\varepsilon\), one can choose \(k\) so large that for \(i\geqq k\), \(|\delta(x_i)|<\varepsilon\). Then one has
+\[
+\frac1i|\delta(x)+\delta(x_1)+\cdots+\delta(x_{i-1})|<\frac{kK+(i-k)\varepsilon}{i},
+\]
+\noindent where, as \(i\to\infty\), the right-hand side has the limit \(\varepsilon\). If one now writes (16) in the form
+\[
+ix_i^m=\frac1{-ma_{m+1}+\frac1{ix^m}-ma_{m+1}\frac1i\bigl(\delta(x)+\delta(x_1)+\cdots+\delta(x_{i-1})\bigr)},
+\]
+\noindent then one sees that \(ix_i^m\) differs from \(-\frac1{ma_{m+1}}\) by arbitrarily little if \(i\) is chosen sufficiently large. Thus, if \(x\) belongs to the region \(G\), one has
+\[
+\lim_{i\to\infty}ix_i^m=-\frac1{ma_{m+1}},
+\]
+\noindent or, written somewhat differently,
+\begin{equation}
+\lim_{i\to\infty}\sqrt[m]{i}\left(x_i-\sqrt[m]{-\frac1{ma_{m+1}i}}\right)=0,\tag*{(17)}
+\end{equation}
+\noindent thus in particular for \textsc{Gauss}'s case (10)
+\begin{equation}
+\lim_{i\to\infty}\sqrt[3]{i}\left(\varphi^{(i)}(x)-\sqrt[3]{\frac1{\frac32 i}}\right)=0.\tag*{(18)}
+\end{equation}
+
+\textsc{Gauss} undoubtedly set up, for his function \(l(1+x)\), the series (8) or (9) by formal means and in doing so had the limit (18) in view. As we have seen, the information in our diary entry implies for \(l(1+x)\) only the form (11). That in fact only the assumed form (3) for the representation of \(l(1+x)\) in the neighborhood of \(x=0\) agrees with the information in the diary note is clear from the fact that for the assumed form
+\begin{equation}
+l(1+x)=a_1x+a_2x^2+\cdots,\tag*{(3)$'$}
+\end{equation}
+\noindent where \(a_1\ne1\), and thus for the difference equation
+\begin{equation}
+x_{i+1}=a_1x_i+a_2x_i^2+\cdots,\tag*{(5)$'$}
+\end{equation}
+\noindent if \(0<|a_1|<1\) is assumed, according to \textsc{Koenigs} (\textit{Recherches sur les intégrales de certaines équations}
+\par\endgroup
+
+\clearpage\SourceLeaf{558}\ArithmeticHead{529}{R}{1798 APR.—1798 MAI.}
+\begingroup\small
+\noindent\textit{fonctionnelles}, Annales de l'École Norm. Sup. 2. series \textbf{1}, 1884, Supplém. S. 1) the equation
+\[
+\lim_{i\to\infty}\frac{x_i}{a_1^i}=B(x)
+\]
+\noindent holds, where \(B(x)\) is holomorphic in a neighborhood of \(x=0\), has a zero of the first order at \(x=0\), and satisfies \(B'(0)=1\).
+
+Cf. the historical remarks above, S. 443, 444.
+\par\noindent\hfill\textsc{Schlesinger.}
+\par\endgroup

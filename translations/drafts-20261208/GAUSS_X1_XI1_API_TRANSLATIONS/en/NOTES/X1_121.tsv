@@ -1,0 +1,55 @@
+0003	term	Veränderliche	variables	Quantities allowed to vary in the problem.
+0003	term	Bedingungsungleichheiten	inequality constraints	Constraints stated as inequalities.
+0003	term	wirksam	active	A constraint that holds as an equality at the point.
+0003	term	Minimalwerthe	minimizing values	Values of the variables at the minimum.
+0005	term	analytischen Ort	analytical locus	Geometric locus described analytically.
+0005	term	Funktion	function	Quantity that depends on the variables.
+0005	term	Variabeln	variables	Alternative source term for the variable quantities.
+0005	term	Punkt	point	Locus with all coordinates fixed.
+0005	term	Linie	line	Geometric term for the one-dimensional locus.
+0005	term	Fläche	surface	Geometric term for the two-dimensional locus.
+0005	term	Raum	space	Geometric term for the three-dimensional locus in this enumeration.
+0005	term	Combination	combination	A joint assignment of values to the variables.
+0005	term	Ungleichheiten	inequalities	Standard term for the relations imposed on the variables.
+0007	term	Minimum	minimum	Least value sought for the function.
+0007	term	Summe der Quadrate	sum of the squares	Standard expression for the sum of the squared quantities.
+0007	term	Coordinaten	coordinates	Components specifying the point.
+0007	term	Quadrat	square	Second power of a quantity.
+0007	term	Entfernung	distance	Geometric distance between the point and the origin.
+0007	term	Ursprung	origin	Common zero of the coordinates.
+0007	term	radius vector	radius vector	Established geometrical term in English.
+0007	term	Mannigfaltigen; Mannigfaltigkeit	manifold	Both source nouns denote the geometric locus.
+0007	term	Dimensionen	dimensions	Number of independent coordinates needed for the locus.
+0007	term	Spielraum	range of motion	Region available to the point under the constraints.
+0007	term	Ungleichungen	inequalities	Same mathematical designation as Ungleichheiten.
+0014	term	GEOMETRIE	GEOMETRY	Name of the subject in the running head.
+0023	term	linearen Gleichungen	linear equations	First-degree equations in the variables.
+0023	term	Coefficienten	coefficients	Multipliers of the variables.
+0025	term	System von Werthen	system of values	Values taken together for all the variables.
+0025	term	positiv	positive	Sign of a nonzero quantity in these inequalities.
+0025	term	Substituirt	substitutes	Inserts expressions in place of variables.
+0036	term	Constanten	constants	Terms independent of the variables.
+0036	term	Werthen-System	system of values	Compound form corresponding to System von Werthen.
+0036	term	Begrenzung	boundary	Boundary of the region delimited by the inequalities.
+0036	term	Abstandes	distance	Same geometric sense as Entfernung.
+0036	term	Ursprung der Coordinaten	origin of coordinates	Reference point at which all coordinates are zero.
+0036	term	unwirksam	inactive	An inequality that is strict at the point.
+0038	term	Ausgangspunkte	starting point	Initial point of the procedure.
+0038	term	Durchschnittspunkt	point of intersection	Point common to the manifolds.
+0040	term	Ortsveränderung	change in its position	Displacement of the point.
+0040	term	Beschränkungen	constraints	Restrictions imposed on the point's motion.
+0040	term	Formeln	formulas	Analytic formulas used to express the coordinates.
+0040	term	Ausdruck	expression	Analytic representation of a quantity.
+0040	source-slip	den radius vector unseres Punktes oder für die Summe	the radius vector of our point or for the sum	The sum that follows is identified as the square of the radius vector in line 0007.
+0059	term	Variation	variation	Change denoted by \(\delta\).
+0063	term	negativen	negative	Sign of a variation that gives a decrease.
+0063	term	vollständigen Variation	full variation	Variation including contributions from all the variables.
+0063	term	multiplicirten	multiplied	Forming a product with the indicated variation.
+0063	term	Factoren	factors	Multipliers of the individual variations.
+0067	term	Coordinaten-Ursprung	origin of coordinates	Compound equivalent of Ursprung der Coordinaten.
+0071	term	Minimal-Gleichung	equation for the minimum	Equation specifying the expression to be minimized.
+0071	term	eliminiren	eliminate	Remove variables by means of the remaining equations.
+0071	term	Maass	measure	Magnitude used to compare changes.
+0087	term	Quadratsumme	sum of squares	Compound equivalent of Summe der Quadrate.
+0087	reading	derselben	in those values	The pronoun is read as referring to the \(\delta x\) values varied in the following equations.
+0105	source-slip	grösste positive Coefficient	largest positive coefficient	The positive sign is retained; with a positive variation in \(u_n\), a decrease in (3) calls for a negative coefficient.

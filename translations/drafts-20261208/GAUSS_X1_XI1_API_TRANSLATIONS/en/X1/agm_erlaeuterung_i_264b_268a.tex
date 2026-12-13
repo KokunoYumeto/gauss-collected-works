@@ -1,0 +1,99 @@
+\begingroup
+\makeatletter\tagsleft@true\let\veqno\@@leqno\makeatother
+\fancyhead{}\fancyhead[R]{\small257}\fancyhead[C]{\scriptsize REMARKS ON THE AGM. SECTION I.}
+\SourceLeaf{264b}
+\pdfbookmark[1]{Explanatory notes on [I.]}{x1-agm-erlaeuterung-i}
+\begin{center}\textls[120]{Explanatory notes on [I.], S. 172—176.}\end{center}
+\par\indent In formula [1] of art. [1.], $\mathrm{Tm.}\,(1+x)$, which would be read as »Mean term of $1+x$«, denotes the agM. between $1+x$ and $1$, thus
+\begin{equation*}\tag*{$[1]'$}\mathrm{Tm.}\,(1+x)=M(1+x,1),\end{equation*}
+\noindent and the power series, which converges for $|x|<1$, is found (with a method for its derivation) in art. 5. of the treatise of 1800, Werke III, S. 365 Another method of arriving at this series expansion is given by \textsc{Pfaff} in his letter of 24. November 1799 (see Correspondence [1.], S. 232, cf. also the explanatory notes on it below). In [2] \textsc{Gauss} sets out the inverse of series [1].
+\par\indent In [3] a new function is introduced, which \textsc{Gauss} designates as »Base whose modulus is $u$«, thus as the inverse of a function called »Modulus«\textsuperscript{$\dagger$)}. The latter appears at the end of art. [2.] as $\lambda(1+z)$; in art. [3.], taken from Scheda Ab, it is denoted by $l(1+x)$. The calculation indicated in art. [4.], formula [8], S. 175 above, shows that, as far as the first terms are concerned,
+\begin{equation*}\tag*{$[3]'$}1+x=1+u+\frac{u^2}{4}+\frac{u^4}{448}-\frac{u^5}{2240}+\ldots\end{equation*}
+\noindent and the actual inverse of the series
+\begin{equation*}\tag*{$[6]'$}u=l(1+x)=x-\frac{x^2}{4}+\frac{x^3}{8}-\frac9{112}x^4+\frac{131}{2240}x^5+\ldots\end{equation*}
+\vfill
+\par\smallskip\noindent\rule{.25\linewidth}{.4pt}\par
+{\small\par\indent $\dagger$) Cf. the statement at the beginning of art. [1.]; series [3] does indeed give, for $u=0{,}82781$, approximately the value $2$.\par}
+\noindent X1.\hfill33\par
+\clearpage
+\ArithmeticHead{258}{L}{ANALYSIS. POSTHUMOUS PAPERS.}
+\SourceLeaf{265}
+\noindent coincide; for adding the series set one below the other in [8] gives $1+x$. The representation [4], S. 172 above, of $x^2$ leads to an analytic definition of the function Base whose modulus is $u$, or $1+x$. For it gives
+\begin{equation*}\tag*{$[4]'$}x^2=u^2+\frac{u^3}{1\, .\,2}+\frac{u^4}{1\, .\,2\, .\,8}+\frac{u^5}{1\, .\,2\, .\,8\, .\,14}+\frac{u^6}{1\, .\,2\, .\,8\, .\,14\, .\,20}+\ldots,\end{equation*}
+\noindent so, if we take in the usual way\textsuperscript{*)}
+\[
+P_u(k)=\int_0^u e^{-t}t^{k-1}dt=e^{-u}u^k\left\{\frac1k+\frac{u}{k(k+1)}+\frac{u^2}{k(k+1)(k+2)}+\ldots\right\}
+\]
+\noindent as the definition,
+\begin{equation*}\tag*{$[4]''$}x^2=u^2+\frac{u^3}{1\, .\,2}\left\{1+e^{\frac u6}\left(\frac u6\right)^{-\frac13}P_{\frac u6}\left(\frac86\right)\right\}.\end{equation*}
+\noindent From this it follows that
+\[1+x=1+\sqrt{u^2+\frac{u^3}{2}\left(1+e^{\frac u6}\left(\frac u6\right)^{-\frac13}\int_0^{\frac u6}e^{-t}t^{\frac13}dt\right)}\]
+\noindent or
+\begin{equation*}\tag*{$[3]''$}x=u\sqrt{1+\frac u2\left(1+e^{\frac u6}u^{-\frac13}\frac16\int_0^u e^{-\frac u6}u^{\frac13}du\right)}.\end{equation*}
+\noindent Accordingly, $x$ and $u$ satisfy the differential equation
+\begin{equation*}\tag*{$(\alpha)$}du(16x^2-4u^2+ux^2)=12uxdx.\end{equation*}
+\par\indent The more recent theory of first-order differential equations makes it possible to verify \textsc{Gauss}'s statements with the aid of this differential equation. I owe to the kindness of J. \textsc{Horn} the following analysis of the differential equation $(\alpha)$.
+\par\indent »If one puts $u=x(1+w)$, our differential equation becomes
+\begin{equation*}\tag*{$(\beta)$}x\frac{dw}{dx}=\frac{8w-x+12w^2-2xw+4w^3-xw^2}{12-8w+x-4w^2+xw},\end{equation*}
+\noindent of which, for small values of $x$ and $w$,
+\[x\frac{dw}{dx}=\frac23w-\frac1{12}x+\ldots\]
+\noindent is the form. If, then, one puts $\xi=cx^{\frac23}$ ($c$ a constant), the differential equation $(\beta)$ has a power series
+\[w=C_{10}x+C_{01}\xi+\ldots\]
+\noindent in $x$ and $\xi$ as a solution, convergent for small $|x|$ and $|\xi|$. For $c=0$ one has the holomorphic solution in a neighborhood of $x=0$
+\[w=C_1x+C_2x^2+C_3x^3+\ldots\]
+\par\smallskip\noindent\rule{.25\linewidth}{.4pt}\par
+{\small\par\indent *) Cf. e.g. \textsc{Niels Nielsen}, \textit{Handbuch der Theorie der Gammafunktion}, Leipzig 1906, S. 25, l. (1), S. 28, Gl. (4), S. 210, Gl. (1).\par}
+\clearpage
+\fancyhead{}\fancyhead[R]{\small259}\fancyhead[C]{\scriptsize REMARKS ON THE AGM. SECTION I.}
+\SourceLeaf{266}
+\noindent If one determines the coefficients $C_1,C_2,C_3,\ldots$ in this solution by substitution into the differential equation and then returns to $u=x(1+w)$, one does indeed find for $u$ the series $[6]'$. — On the other hand, for $x^2=X$ the differential equation $(\alpha)$ reads:
+\[6u\frac{dX}{du}=(16+u)X-4u^2;\]
+\noindent it has the solution
+\[X=Cu^{\frac83}e^{\frac u6}+\sum_{n=2}^{\infty}c_nu^n,\]
+\noindent where $C$ is arbitrary, $c_2=1$, $(6n-16)c_n=c_{n-1}$. For $C=0$ one obtains for $X$ the \textls[120]{everywhere convergent} power series $[4]'$.«
+\par\indent Thus far the communication from \textsc{Horn}.
+\par\indent The relation of the function $l(1+x)$ to the agM. can be gathered from art. [3.]. The series written one below the other in [5], S. 174 above, give when added
+\[\frac12x-\frac18x^2+\frac1{16}x^3-\frac9{224}x^4+\ldots,\]
+\noindent i.e. $\frac12l(1+x)$. If, then, one substitutes the series [7]
+\[z=\mathrm{Tm.}\,(1+x)-1=\frac12x+\frac1{16}xx+\frac1{32}x^3-\frac{21}{1024}x^4+\ldots\]
+\noindent into $l(1+x)$ in place of $x$, one has
+\begin{equation*}\tag*{$[5]'$}l(1+z)=\frac12l(1+x).\end{equation*}
+\noindent In art. [5.] this equation is given explicitly in a somewhat different form. For the $y$ in equation [12] there, S. 175 above, is identical with the $x$ in equation [2] of art. [1.], i.e. $y$ bears to $z$ the relation that the equation
+\[1+z=\mathrm{Tm.}\,(1+y)=M(1+y,1)\]
+\noindent expresses; thus, if one lets $\varphi z$ mean the same as $l(1+z)$, equation [13] agrees completely with $[5]'$.
+\par\indent We now wish also to introduce into this functional equation $[5]'$ the inverse function of $u=l(1+x)$, that is, the function which \textsc{Gauss} in artt. [1.] and [2.] calls \textls[120]{Base whose modulus} $=u$, and for which in art. [2.], S. 173, he uses
+\[\varepsilon^{*u*}=1+x=1+\sqrt{u^2+\frac12u^3+\frac1{16}u^4+\ldots}=1+u+\frac{u^2}{4}+\frac{u^4}{448}-\ldots\]
+\noindent as his notation\textsuperscript{*)}; thus here $x^2$ is an \textls[120]{entire transcendental function} of $u$, cf. equations $[4]'$ and $[4]''$ above. Equation $[5]'$ then gives the representation
+\par\smallskip\noindent\rule{.25\linewidth}{.4pt}\par
+{\small\par\indent *) That $\varepsilon^{*u*}$ actually has this meaning follows from the fact that the series for $\surd(\varepsilon^{*t*})$, when squared, gives the series $1+t+\frac{t^2}{4}+\frac{t^4}{448}+\ldots$, and that the numerical values of $\varepsilon^{*0{,}1*}$, as well as of $\varepsilon=\varepsilon^{*1*}$ and of $\varepsilon^{-1}=\varepsilon^{*-1*}$, also agree. Thus, just as $l(1+x)$ recalls the logarithm, so the inverse function is meant to recall the exponential function. In art. [4.], S. 175, an attempt is made in [9] to establish a direct connection between the functions $l(1+x)$ and $\log(1+x)$; for adding the series written one below the other gives\par}
+\begin{flushright}33\textsuperscript{*}\end{flushright}
+\clearpage
+\ArithmeticHead{260}{L}{ANALYSIS. POSTHUMOUS PAPERS.}
+\SourceLeaf{267}
+\begin{equation*}\tag*{$[5]''$}1+x=\varepsilon^{*u*},\qquad\mathrm{Tm.}\,(1+x)=1+z=\varepsilon^{*\frac u2*}\end{equation*}
+\noindent which \textsc{Gauss} presumably had in mind when he introduced the notation used here. One may perhaps see the significance of the notes contained in section [I.] in the fact that \textsc{Gauss} \textls[120]{had the uniformization effected by the representation} $[5]''$ \textls[120]{for the agM.} $M(1+x,1)$ \textls[120]{as his aim.} That he later abandoned this path shows that he had become aware of its shortcomings. For the uniformization $[5]''$ holds only for that branch, represented in the neighborhood of $x=0$ by series [1], of $M(1+x,1)$, just as the functional relation $[5]'$ is restricted to the regions of convergence of the series for $z$ and for $l(1+x)$. How \textsc{Gauss} may have come to realize that the line of thought followed here is inadequate could no more be established from the posthumous papers that have come down to us than could the origin of the function $l(1+x)$. It is characteristic that \textsc{Gauss} makes use here of mere induction, dealing with series inversions, the substitution of one series into another, etc., by calculating the first 4 to 5 terms; this points to a very early date of composition.
+\par\indent The slip from which artt. [1.] and [2.] come and which bears the heading placed here at the beginning of the whole of section [I.] is the oldest note on the agM. that we possess, and in any event the first in which the designation »agM.« is used\textsuperscript{*)}; it is probably older than the notes in artt. [3.]—[5.] of Scheda Ab, which date from the first months of the year 1799\textsuperscript{**)}. The notation used in Scheda Ab also differs from that on the slip: thus the function »Modulus of $1+x$« is denoted on the slip (see art. [2.]) by $\lambda(1+x)$, but in Scheda Ab (see art. [3.]) by $l(1+x)$, and for the agM., in place of the Tm. on the slip (art. [1.]), Scheda Ab (art. [5.]) uses the notation $M$, which was retained later as well.
+\par\indent It is particularly noteworthy that on S. 26 of Scheda Ab (see art. [5.], S. 176) the \textls[120]{reciprocal value} of the agM. appears for the first time. In his treatise of the year 1800 (printed from the posthumous papers in Werke III, S. 361), \textsc{Gauss} makes the transition from the agM. itself to its reciprocal value in art. 6 (loc. cit., S. 366, 367) and announces it at the close of art. 5 (loc. cit., S. 366) in the following words: »Since these coefficients\textsuperscript{***)} exhibit no obvious law, we pass over these series and try another path, which will yield a more favorable outcome«. An experience finds expression in these words, and this can be nothing other than the remark recorded in diary entry Nr. 98 of 30. May 1799:
+\begin{quote}»We have verified to the eleventh digit that the arithmetic-geometric mean between $1$ and $\surd2$ is $=\dfrac\pi\varpi$; once this fact is proved, an entirely new field in analysis will certainly open up«\end{quote}
+\noindent which, in the particular case of $M(\surd2,1)$, indeed brings out the significance of precisely the reciprocal value of this quantity. If one notes that in Scheda Ab, namely in art. [3.], S. 174 above, the agM. between
+\par\smallskip\noindent\rule{.25\linewidth}{.4pt}\par
+{\small
+\[x-\frac14x^2+\frac18x^3-\frac9{112}x^4+\frac{131}{2240}x^5+\ldots=l(1+x).\]
+\noindent Incidentally, the function we used above for the representation of $x^2$, $P_u(k)$, reduces for $k=1$ to $1-e^{-u}$.
+\par\indent *) The upper left corner of this slip has been torn off, making necessary the additions in square brackets in the heading on S. 172 and also in the first and third lines of text on S. 173.
+\par\indent **) For Scheda Ab contains on S. 3 the date 1798, Nov. 28, on S. 4, Dec. 10 and on S. 5, 1799, Febr. 5. Our notes begin on S. 20.
+\par\indent ***) The coefficients referred to are those of the series [1] (above, S. 172) for $M(1+x,1)$.
+\par}
+\clearpage
+\fancyhead{}\fancyhead[R]{\small261}\fancyhead[C]{\scriptsize REMARKS ON THE AGM. SECTION II.}
+\SourceLeaf{268a}
+\noindent $1$ and $\surd2$ occurs\textsuperscript{*)}, then it becomes certain that this remark on $M(\surd2,1)$\textsuperscript{**)} prompted the step that led onto that promising »other path«, and that our notes in Scheda Ab were made in precisely those last days of May 1799. As for the expansions on the slip, i.e. artt. [1.] and [2.], there is no firm basis for dating them; should the $l(1+x)$ of diary entry Nr. 83 agree with the function defined by the series [6], the slip would have to have been written before April 1798; otherwise it could be connected with diary entry Nr. 95 of Oktober 1798, in which, as also in Nr. 98, the »new field in analysis« is indeed mentioned.
+\par\indent The notes collected in sections [II.], [III.], [IV.] show the purposeful progress along the path taken after 30. Mai 1799 and the opening of the new field of analysis: the theory of the modular function and of elliptic functions. — Cf. section III. of the paper »Über \textsc{Gauss}’ Arbeiten zur Funktionentheorie«, Werke X2.
+\vfill
+\par\smallskip\noindent\rule{.25\linewidth}{.4pt}\par
+{\small
+\par\indent *) The number $0{,}19814$ is $M(\surd2,1)-1$ to five decimal places, cf. Werke III, S. 364, Example 4.
+\par\indent **) As the previously mentioned letter [1.], S. 232, from \textsc{Pfaff} shows, \textsc{Gauss} communicated this remark to \textsc{Pfaff} by letter.
+\par}
+\clearpage
+\endgroup

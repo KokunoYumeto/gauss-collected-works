@@ -1,0 +1,89 @@
+\documentclass[11pt,oneside,openany]{book}
+\usepackage[paperwidth=6.5in,paperheight=9.5in,inner=.72in,outer=.72in,top=.75in,bottom=.78in,headheight=14pt]{geometry}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf,SmallCapsFont=lmromancaps10-regular.otf]
+\usepackage[main=ngerman]{babel}
+\usepackage{amsmath,amssymb,graphicx,microtype,fancyhdr,needspace}
+% Italic capitals in formulas print bold throughout this volume (checked on a spread of pages in every
+% part, 9 Dec 2026; CHECKED_PAGES.tsv, rows "form check"): the math capitals A-Z come from the bold math
+% italic. \mathrm, \mathsf, \mathfrak, \mathit and \text keep their own letters.
+\DeclareSymbolFont{GaussBoldLetters}{OML}{cmm}{b}{it}
+\SetSymbolFont{GaussBoldLetters}{bold}{OML}{cmm}{b}{it}
+\DeclareMathSymbol{A}{\mathalpha}{GaussBoldLetters}{`A}
+\DeclareMathSymbol{B}{\mathalpha}{GaussBoldLetters}{`B}
+\DeclareMathSymbol{C}{\mathalpha}{GaussBoldLetters}{`C}
+\DeclareMathSymbol{D}{\mathalpha}{GaussBoldLetters}{`D}
+\DeclareMathSymbol{E}{\mathalpha}{GaussBoldLetters}{`E}
+\DeclareMathSymbol{F}{\mathalpha}{GaussBoldLetters}{`F}
+\DeclareMathSymbol{G}{\mathalpha}{GaussBoldLetters}{`G}
+\DeclareMathSymbol{H}{\mathalpha}{GaussBoldLetters}{`H}
+\DeclareMathSymbol{I}{\mathalpha}{GaussBoldLetters}{`I}
+\DeclareMathSymbol{J}{\mathalpha}{GaussBoldLetters}{`J}
+\DeclareMathSymbol{K}{\mathalpha}{GaussBoldLetters}{`K}
+\DeclareMathSymbol{L}{\mathalpha}{GaussBoldLetters}{`L}
+\DeclareMathSymbol{M}{\mathalpha}{GaussBoldLetters}{`M}
+\DeclareMathSymbol{N}{\mathalpha}{GaussBoldLetters}{`N}
+\DeclareMathSymbol{O}{\mathalpha}{GaussBoldLetters}{`O}
+\DeclareMathSymbol{P}{\mathalpha}{GaussBoldLetters}{`P}
+\DeclareMathSymbol{Q}{\mathalpha}{GaussBoldLetters}{`Q}
+\DeclareMathSymbol{R}{\mathalpha}{GaussBoldLetters}{`R}
+\DeclareMathSymbol{S}{\mathalpha}{GaussBoldLetters}{`S}
+\DeclareMathSymbol{T}{\mathalpha}{GaussBoldLetters}{`T}
+\DeclareMathSymbol{U}{\mathalpha}{GaussBoldLetters}{`U}
+\DeclareMathSymbol{V}{\mathalpha}{GaussBoldLetters}{`V}
+\DeclareMathSymbol{W}{\mathalpha}{GaussBoldLetters}{`W}
+\DeclareMathSymbol{X}{\mathalpha}{GaussBoldLetters}{`X}
+\DeclareMathSymbol{Y}{\mathalpha}{GaussBoldLetters}{`Y}
+\DeclareMathSymbol{Z}{\mathalpha}{GaussBoldLetters}{`Z}
+\usepackage{tikz}
+\usepackage{longtable,pdflscape}
+\usepackage[unicode,hidelinks]{hyperref}
+\setlength{\parindent}{1.2em}\setlength{\parskip}{0pt plus .3pt}
+\setlength{\emergencystretch}{1.4em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small THEORIA MOTUS CORPORUM COELESTIUM}
+\fancyfoot[C]{\thepage}\renewcommand{\headrulewidth}{.25pt}
+\newcommand{\SourceLeaf}[1]{\hypertarget{native-#1}{}\label{native-#1}}
+\newcommand{\VIIInlineSourceHead}[4]{%
+  \par\Needspace{4\baselineskip}\smallskip
+  \hbox to\linewidth{#1%
+    \makebox[.125\linewidth][l]{\small #2}%
+    \parbox[c]{.75\linewidth}{\centering\small #3}%
+    \makebox[.125\linewidth][r]{\small #4}%
+  }\nopagebreak[4]\smallskip
+}
+\renewcommand{\thefootnote}{*)}
+\widowpenalty=10000\clubpenalty=10000\displaywidowpenalty=10000
+\raggedbottom
+\newcommand{\BareRoot}[2][]{\mathord{{}^{#1}\!\surd}#2}
+
+\makeatletter
+\newcommand{\HistoricalNoteEight}[1]{\begingroup
+\renewcommand{\thefootnote}{[*)]}
+\long\def\@makefntext##1{\noindent [*)\ ##1}
+\footnote{#1}\endgroup}
+\makeatother
+
+\makeatletter
+\newcommand{\HistoricalDisplayNoteMark}{\begingroup\renewcommand{\thefootnote}{[*)]}\footnotemark\endgroup}\newcommand{\HistoricalDisplayNoteText}[1]{\begingroup\renewcommand{\thefootnote}{[*)]}\long\def\@makefntext##1{\noindent [*)\ ##1}\footnotetext{#1}\endgroup\ignorespaces}
+\makeatother
+\newfontfamily\AstroSymbols{DejaVuSans.ttf}[Path=../fonts/]
+\newcommand{\AscendingNode}{\text{\mdseries\AstroSymbols ☊}}
+
+\makeatletter
+\newcommand{\HistoricalNoteDouble}[1]{\begingroup
+\renewcommand{\thefootnote}{[**)]}
+\long\def\@makefntext##1{\noindent [**)\ ##1}
+\footnote{#1}\endgroup}
+\makeatother
+
+\newcommand{\HistoricalNoteDoubleUnbracketed}[1]{\begingroup\renewcommand{\thefootnote}{**)}\footnote{#1}\endgroup}
+
+\makeatletter
+\newcommand{\HistoricalUnmarkedNote}[1]{\begingroup
+\renewcommand{\thefootnote}{}
+\long\def\@makefntext##1{\noindent ##1}
+\footnote{#1}\endgroup\ignorespaces}
+\makeatother
+
+\hypersetup{pdftitle={Carl Friedrich Gauss. Werke, Band VII. Theorie der Bewegung der Himmelskörper},pdfauthor={Carl Friedrich Gauss}}

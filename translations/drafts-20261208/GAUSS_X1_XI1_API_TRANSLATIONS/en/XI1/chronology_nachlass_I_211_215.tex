@@ -1,0 +1,215 @@
+\clearpage\begingroup\NoSourceHead\SourceLeaf{211}
+\makeatletter\tagsleft@true\let\veqno\@@leqno\makeatother
+\begin{center}
+{\Large\textls[180]{POSTHUMOUS PAPERS.}}\\[1.5em]
+{[I.]}\\[.8em]
+\textbf{[TO FIND THE DAY OF THE WEEK FOR 1 JANUARY OF A GIVEN YEAR.\\
+GOLDEN NUMBER. EPACT. PASCHAL LIMIT.]}\\[.8em]
+\rule{\textwidth}{.35pt}\\[.2em]
+{\small [Handwritten entry in: Sammlung astronomischer Tafeln, unter Aufsicht der Kgl. Preußischen Akademie der Wissenschaften, Volume I, Berlin 1776. — Acquired in 1798 by \textsc{Gauss}.]}\\[.2em]
+\rule{\textwidth}{.35pt}
+\end{center}
+\noindent\hspace*{\parindent}If one denotes the least positive remainder of a quantity $A$ modulo $m$ by $R:A$ (mod. $m$), then all the rules of the Gregori[an] calendar can be expressed in the following convenient way:
+\begin{center}1.\end{center}
+\noindent\hspace*{\parindent}If one counts the days from the 1\textsuperscript{st} of January 1701 onward, i.e. denotes that day by 1, the 2\textsuperscript{nd} by 2, the 31\textsuperscript{st} of Dec. 1700 by 0, the 30\textsuperscript{th} by $-1$, etc., then the 1\textsuperscript{st} of January in any year $A$ is
+\[
+\begin{aligned}
+={}&1+(A-1701)365+\frac14\bigl((A-1701)-R:(A-1701)\ \mathrm{mod.}\,4\bigr)\\
+&-\frac1{100}\bigl((A-1701)-R:(A-1701)\ \mathrm{mod.}\,100\bigr)\\
+&+\frac1{400}\bigl((A-1601)-R:(A-1601)\ \mathrm{mod.}\,400\bigr).
+\end{aligned}
+\]
+\begin{center}2.\end{center}
+\noindent\hspace*{\parindent}If the days of the week Sunday, Monday, etc. are denoted by 0, 1, etc., then the 1\textsuperscript{st} of January in any year, as a day of the week, is
+\clearpage\SourceLeaf{212}\HistoricalHead{207}{R}{DAY OF THE WEEK FOR 1 JANUARY. GOLDEN NUMBER. EPACT. PASCHAL LIMIT.}
+\[
+\left.\begin{aligned}
+\equiv{}&6+A+(2A+5R:(A-1)\ \mathrm{mod.}\,4)\\
+&+(3A+4R:(A-1)\ \mathrm{mod.}\,100)\\
+&+(A+2+6R:(A-1)\ \mathrm{mod.}\,400)
+\end{aligned}\right\}\ \mathrm{mod.}\,7.
+\]
+\noindent Thus from 1601 to 2000
+\[
+\equiv6+6A+5R:(A-1)\ \mathrm{mod.}\,4+4R:(A-1)\ \mathrm{mod.}\,100.
+\]
+\noindent In general
+\[
+\begin{aligned}
+\equiv{}&1+5R:(A-1)\ \mathrm{mod.}\,4+4R:(A-1)\ \mathrm{mod.}\,100\\
+&+6R:(A-1)\ \mathrm{mod.}\,400.
+\end{aligned}
+\]
+\begin{center}3.\end{center}
+\noindent\hspace*{\parindent}Golden number $=1+R:A$ (mod. 19).\par
+\noindent\hspace*{\parindent}Epact from 1700 to $1900\equiv11(R:A\ \mathrm{mod.}\,19)\ \mathrm{mod.}\,30$.\par
+\noindent\hspace*{\parindent}Paschal limit
+\[
+\begin{aligned}
+&18\ \text{April}-R:(5+11R:A\ \mathrm{mod.}\,19)\ \mathrm{mod.}\,30\\
+={}&21\ \text{March}+R:(23+19\text{[*)]}R:A\ \mathrm{mod.}\,19)\ \mathrm{mod.}\,30.
+\end{aligned}
+\]
+\begingroup\renewcommand{\thefootnote}{}\footnotetext{[*) The manuscript erroneously has 11 here instead of 19.]}\endgroup
+\begin{center}\textbf{REMARKS ON 1 AND 2.}\end{center}
+\begingroup\small
+\noindent\hspace*{\parindent}If one chooses 31 December 1700 as the starting date and, as \textsc{Gauss} requires, counts it as 0, the following 1 January 1701 as 1, etc., then by 1 January of the year $A$ ($A\geqq1701$), counting that day as well, the number of days elapsed on the basis of the 365 regular days in a year is $1+(A-1701)\mathbin{.}365$. To this, if every fourth year were a leap year, would be added the following number of leap days:
+\[
+Q\left(\frac{A-1701}{4}\right)^{**)}.
+\]
+\begingroup\renewcommand{\thefootnote}{}\footnotetext{**) If $a$ and $b$ are any integers ($b>0$), then $R\left(\frac ab\right)$ is to denote the least nonnegative remainder on division of $a$ by $b$, and $Q\left(\frac ab\right)$ the corresponding quotient. (For $R\left(\frac ab\right)$ \textsc{Gauss} writes $R:a$ (mod. $b$); the definition given above on S. 206, in the first line of text, by \textsc{Gauss} for the symbol $R:a$ (mod. $b$) must therefore be supplemented by the stipulation that it is to be assigned the value zero when $a$ is divisible by $b$.) For example, for $A=1696$ one has:
+\[
+\begin{gathered}
+Q\left(\frac{1696-1701}{4}\right)=-2,\quad R\left(-\frac54\right)=3,\\
+Q\left(\frac{1696-1701}{100}\right)=-1,\quad R\left(-\frac5{100}\right)=95.
+\end{gathered}
+\]
+With this convention (cf. Article 1 above, S. 206), for $A<1701$ the negative number
+\[
+\begin{aligned}
+&1+(A-1701)\mathbin{.}365+Q\left(\frac{A-1701}{4}\right)\\
+&\qquad-Q\left(\frac{A-1701}{100}\right)+Q\left(\frac{A-1601}{400}\right)
+\end{aligned}
+\]
+indicates how many days 1 January of the year $A$ falls before 31 December 1700. Hence the day of the week for 1 January of a year $A<1701$ is also determined by our formula (2) (see above in the text), so that the rule given by \textsc{Gauss} in Article 2 holds generally from the introduction of the Gregorian calendar onward, even for $A<1701$.}\endgroup
+\clearpage\SourceLeaf{213}\HistoricalHead{208}{L}{CHRONOLOGY. POSTHUMOUS PAPERS.}
+\noindent Now the century years not divisible by 400 are not leap years; consequently, to the expression
+\[
+1+(A-1701)\mathbin{.}365+Q\left(\frac{A-1701}{4}\right)
+\]
+\noindent the further number
+\[
+-Q\left(\frac{A-1701}{100}\right)+Q\left(\frac{A-1601}{400}\right)
+\]
+\noindent must be added; for the quantity to be subtracted gives the number of leap days that would be omitted if \textls[120]{no} century year were a leap year, and the quantity to be added determines the number of leap days that are added, since the century years divisible by 400 are leap years.
+
+If $\lambda$ and $a$ denote positive integers, then one has
+\[
+A-a=\lambda Q\left(\frac{A-a}{\lambda}\right)+R\left(\frac{A-a}{\lambda}\right)
+\]
+\noindent or
+\begin{equation}
+Q\left(\frac{A-a}{\lambda}\right)=\frac1\lambda\left\{A-a-R\left(\frac{A-a}{\lambda}\right)\right\}.\tag*{(1)}
+\end{equation}
+\noindent If one applies equation (1) in turn, first for $a=1701$ and $\lambda=4$, second for $a=1701$ and $\lambda=100$, and third for $a=1601$ and $\lambda=400$, one obtains
+\[
+\begin{aligned}
+&1+(A-1701)\mathbin{.}365+Q\left(\frac{A-1701}{4}\right)-Q\left(\frac{A-1701}{100}\right)+Q\left(\frac{A-1601}{400}\right)\\
+&\quad=1+(A-1701)\mathbin{.}365+\frac14\left[(A-1701)-R\left(\frac{A-1701}{4}\right)\right]\\
+&\qquad\qquad-\frac1{100}\left[(A-1701)-R\left(\frac{A-1701}{100}\right)\right]\\
+&\qquad\qquad+\frac1{400}\left[(A-1601)-R\left(\frac{A-1601}{400}\right)\right],
+\end{aligned}
+\]
+\noindent as \textsc{Gauss} states in Article 1.
+
+1 January 1701 was a Saturday; if one follows \textsc{Gauss} in numbering the days of the week in the order Sunday, Monday, etc., as 0, 1, etc., then Saturday receives the number 6. The number corresponding to the day of the week for 1 January of the year $A$ is therefore congruent to
+\begin{equation}
+\begin{aligned}
+&6+(A-1701)\mathbin{.}365+Q\left(\frac{A-1701}{4}\right)-Q\left(\frac{A-1701}{100}\right)+Q\left(\frac{A-1601}{400}\right)\\
+&\quad\equiv6+A+\left[Q\left(\frac{A-1}{4}\right)-425\right]-\left[Q\left(\frac{A-1}{100}\right)-17\right]\\
+&\qquad\qquad+\left[Q\left(\frac{A-1}{400}\right)-4\right]\quad(\mathrm{mod.}\,7).
+\end{aligned}\tag*{(2)}
+\end{equation}
+\noindent If one multiplies the identity
+\[
+A-1=4Q\left(\frac{A-1}{4}\right)+R\left(\frac{A-1}{4}\right)
+\]
+\noindent by 2, one obtains
+\[
+2A-2=8Q\left(\frac{A-1}{4}\right)+2R\left(\frac{A-1}{4}\right)
+\]
+\noindent and consequently
+\begin{equation}
+Q\left(\frac{A-1}{4}\right)\equiv2A-2-2R\left(\frac{A-1}{4}\right)\quad(\mathrm{mod.}\,7).\tag*{(3)}
+\end{equation}
+\clearpage\SourceLeaf{214}\HistoricalHead{209}{R}{REMARKS.}
+\noindent If one multiplies the identity
+\[
+A-1=100Q\left(\frac{A-1}{100}\right)+R\left(\frac{A-1}{100}\right)
+\]
+\noindent by 3, one obtains
+\[
+3A-3=300Q\left(\frac{A-1}{100}\right)+3R\left(\frac{A-1}{100}\right)
+\]
+\noindent and consequently
+\[
+3A-3\equiv6Q\left(\frac{A-1}{100}\right)+3R\left(\frac{A-1}{100}\right)\quad(\mathrm{mod.}\,7)
+\]
+\noindent or
+\begin{equation}
+-Q\left(\frac{A-1}{100}\right)\equiv3A-3+4R\left(\frac{A-1}{100}\right)\quad(\mathrm{mod.}\,7).\tag*{(4)}
+\end{equation}
+\noindent Furthermore, one has
+\[
+A-1=400Q\left(\frac{A-1}{400}\right)+R\left(\frac{A-1}{400}\right)
+\]
+\noindent and consequently
+\begin{equation}
+Q\left(\frac{A-1}{400}\right)\equiv A-1+6R\left(\frac{A-1}{400}\right)\quad(\mathrm{mod.}\,7).\tag*{(5)}
+\end{equation}
+\noindent If one substitutes the values of $Q\left(\frac{A-1}{4}\right)$, $-Q\left(\frac{A-1}{100}\right)$ and $Q\left(\frac{A-1}{400}\right)$ from (3), (4), and (5) into (2), then (2) becomes
+\[
+\begin{aligned}
+&6+A+\left[2A-2-2R\left(\frac{A-1}{4}\right)-425\right]\\
+&\qquad+\left[3A-3+4R\left(\frac{A-1}{100}\right)+17\right]+\left[A-1+6R\left(\frac{A-1}{400}\right)-4\right]\\
+&\quad\equiv6+A+\left[2A+5R\left(\frac{A-1}{4}\right)\right]+\left[3A+4R\left(\frac{A-1}{100}\right)\right]\\
+&\qquad\qquad+\left[A+2+6R\left(\frac{A-1}{400}\right)\right]\quad(\mathrm{mod.}\,7)\\
+&\quad\equiv1+5R\left(\frac{A-1}{4}\right)+4R\left(\frac{A-1}{100}\right)+6R\left(\frac{A-1}{400}\right)\quad(\mathrm{mod.}\,7).
+\end{aligned}
+\]
+
+This is \textsc{Gauss}'s result. His statements about the years from 1601 to 2000 follow from the fact that in this period the century years are not leap years and that consequently in formula (2) the term $Q\left(\frac{A-1601}{400}\right)$, and hence in the penultimate formula the term $A+2+6R\left(\frac{A-1}{400}\right)$, can be omitted.
+\begin{center}\textbf{REMARKS ON 3.}\end{center}
+\noindent\hspace*{\parindent}The golden number, the ordinal number of the year $A$ in the 19-year lunar cycle, is, as \textsc{Gauss} states, $1+R\left(\frac A{19}\right)$ (cf. also Werke VI, S. 75).
+
+The Gregorian epact for the year $A$ has the value
+\[
+E=R\left(\frac{53+11R\left(\dfrac A{19}\right)-M}{30}\right),
+\]
+\clearpage\HistoricalFoot{XI\textsubscript{1}.}{27}
+\noindent where
+\[
+M=R\left(\frac{15+k-Q\left(\dfrac{8k+13}{25}\right)-Q\left(\dfrac k4\right)}{30}\right),\quad k=Q\left(\frac A{100}\right)
+\]
+\noindent is to be taken. The Gregorian Easter limit (i.e., the paschal full moon) falls on
+\[
+\text{March }21+R\left(\frac{M+19R\left(\dfrac A{19}\right)}{30}\right);
+\]
+\clearpage\SourceLeaf{215}\HistoricalHead{210}{L}{CHRONOLOGY. POSTHUMOUS PAPERS.}
+\noindent if, however, the result is 19 April, one must always take the 18th, and if the result is 18 April and at the same time $R\left(\frac A{19}\right)>10$, 17 April. The first exceptional case
+\[
+R\left(\frac{M+19R\left(\dfrac A{19}\right)}{30}\right)=29
+\]
+\noindent is possible only if, for $M$, one of the 19 values given by \textsc{Gauss} in Werke VI, S. 79
+\[
+0,\ 2,\ 3,\ 5,\ 6,\ 8,\ 10,\ 11,\ 13,\ 14,\ 16,\ 17,\ 19,\ 21,\ 22,\ 24,\ 25,\ 27,\ 29
+\]
+\noindent is obtained; the second exceptional case
+\[
+R\left(\frac{M+19R\left(\dfrac A{19}\right)}{30}\right)=28,\quad R\left(\frac A{19}\right)>10
+\]
+\noindent can occur only if, for $M$, one of the 8 values given by \textsc{Gauss} in the same place
+\[
+2,\ 5,\ 10,\ 13,\ 16,\ 21,\ 24,\ 29
+\]
+\noindent is obtained. If one therefore sets
+\[
+R\left(\frac{M+19R\left(\dfrac A{19}\right)}{30}\right)=d,\quad R\left(\frac A{19}\right)=a,
+\]
+\noindent then the Gregorian Easter limit is determined \textls[120]{without exception} by the formula
+\[
+\text{March }21+d-Q\left(\frac{d+Q\left(\dfrac a{11}\right)}{29}\right).
+\]
+
+For the years 1700 to 1899, $M$ has the value 23; for this period, therefore, in agreement with \textsc{Gauss}'s statement (above, S. 207, Article 3), one obtains
+\[
+E=R\left(\frac{11R\left(\dfrac A{19}\right)}{30}\right).
+\]
+\noindent Since the value $M=23$ does not occur in either of the two exceptional cases discussed, the Easter limit for the years 1700 to 1899 is, as \textsc{Gauss} states loc. cit. and also in his first publication, Werke VI, S. 75, what the formula
+\[
+\text{March }21+R\left(\frac{23+19R\left(\dfrac A{19}\right)}{30}\right)=\text{April }18-R\left(\frac{5+11R\left(\dfrac A{19}\right)}{30}\right)
+\]
+\noindent determines, without any correction being necessary here.
+\begin{flushright}\textsc{Loewy.}\end{flushright}
+{\normalsize \begin{center}\rule{.24\textwidth}{.35pt}\end{center}}
+\clearpage\endgroup\endgroup

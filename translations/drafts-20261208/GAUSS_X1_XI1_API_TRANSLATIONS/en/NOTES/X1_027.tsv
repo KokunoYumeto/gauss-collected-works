@@ -1,0 +1,17 @@
+0007	term	SINUS LEMNISCATICI	LEMNISCATIC SINE	Standard name of the function.
+0010	term	Gleichheitszeichen	equals sign	Standard name of the symbol.
+0039	term	ANALYSIS	ANALYSIS	Standard English name of the mathematical subject.
+0054	term	positiven Vorzeichen	positive signs	Standard term for the plus signs.
+0054	term	negative	negative signs	The noun Vorzeichen is understood.
+0062	term	quadrato	square	Standard term for the second power.
+0084	source-slip	\(\tfrac12l\varpi'\surd-1\)	\(\tfrac12l\varpi'\surd-1\)	If \(l\) ranges over all integers, the imaginary spacing is half that given by the ensuing product for \(T\).
+0085	reading	\((l+\tfrac12)\varpi\surd-1\)	\((l+\tfrac12)\varpi\surd-1\)	The imaginary term is unprimed here; whether a prime was intended is uncertain.
+0093	source-slip	\(\sin n\pi\)	\(\sin n\pi\)	The sine is unsquared, unlike in the corresponding paired product factors.
+0093	source-slip	\(e^{\frac12\frac{\varpi'}\varpi\pi}+e^{\frac12\frac{\varpi'}\varpi\pi}\)	\(e^{\frac12\frac{\varpi'}\varpi\pi}+e^{\frac12\frac{\varpi'}\varpi\pi}\)	The exponentials are identical rather than reciprocal.
+0107	source-slip	\(+\dfrac2{x^8}\)	\(+\dfrac2{x^8}\)	The sign disagrees with the numerator at \(\varphi=\frac\pi4\), where the product is \(1\).
+0115	source-slip	\((1+y^4)^2\)	\((1+y^4)^2\)	The printed factors give \(6\), not \(2\), as the coefficient of \(y^4\).
+0129	source-slip	\(\left(1+\frac{x^6}{a^3}\right)\left(1+\frac{x^8}{a^3}\right)\)	\(\left(1+\frac{x^6}{a^3}\right)\left(1+\frac{x^8}{a^3}\right)\)	The reciprocal factors do not match the powers of the corresponding factors on line 0128.
+0135	reading	cöperamus	We had begun	Read as the pluperfect coeperamus.
+0144	term	DIFFERENTIATIO	DIFFERENTIATION	Standard calculus term.
+0148	source-slip	\(M(xy)\)	\(M(xy)\)	The comma between the two arguments is absent here.
+0180	source-slip	\(\frac12.\frac M{x'}\)	\(\frac12.\frac M{x'}\)	The common prefactor retains \(x'\), although iteration of the preceding line advances the prime in the subsequent terms.

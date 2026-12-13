@@ -1,0 +1,136 @@
+\clearpage
+\begingroup
+\NoSourceHead
+\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\SourceLeaf{258}
+\begin{center}
+{\large\bfseries DIE GAUSS’SCHE METHODE\\ZUR BERECHNUNG EINER KREISBAHN\textsuperscript{*)}.}\par\medskip
+\rule{\linewidth}{.3pt}\\
+{\small [Aus W. \textsc{Klinkerfues}, Theoretische Astronomie, 1. Aufl., Braunschweig 1871, S. 63,\\
+3. Aufl., herausgegeben von H. \textsc{Buchholz}, Braunschweig 1912, S. 237.]}\\
+\rule{\linewidth}{.3pt}
+\end{center}
+\begingroup\renewcommand{\thefootnote}{*)}\footnotetext{Der Verfasser [\textsc{Klinkerfues}] verdankt diese Methode den mündlichen Mitteilungen von \textsc{Gauss} anlässlich eines Auftrags zur Untersuchung der Bahn der Eunomia.}\endgroup
+\noindent\hspace*{\parindent}Das Verfahren von \textsc{Gauss}, eine Kreisbahn an zwei vollständige Beobachtungen eines Planeten anzupassen, ermöglicht für die Ekliptik eine sehr bequeme Rechnung.
+
+Wir beginnen damit, uns die Lage der Bahnebene zur Ekliptik sowie die Bedingungen der Aufgabe . . . . . in [der beigefügten] Abbildung zu veranschaulichen.
+\begin{center}\input{parts/fig_kreisbahn_258.tex}\end{center}
+\clearpage
+\HistoricalHead{254}{L}{THEORETISCHE ASTRONOMIE.}
+\SourceLeaf{259}
+Es sei $EC$ der Großkreis der Himmelskugel, der die Ekliptik darstellt; $T$ und $T'$ seien die Positionen der Erde auf dieser Kugel, d. h. diejenigen Punkte der Sphäre, auf die die Radiusvektoren der Erde bei den beiden Beobachtungen gerichtet sind. Durch jede vollständige Beobachtung wird die Richtung oder eine Gerade, auf der sich der Planet zum Zeitpunkt der Beobachtung befinden muss, vollständig bestimmt und damit auch die Lage der Ebene, die sich durch diese Gerade und den Radiusvektor der Erde bei derselben Beobachtung legen lässt. Diese Ebenen für die erste und die zweite Beobachtung werden in der Abbildung durch die Großkreise $TD$ und $T'D$ dargestellt, die sich in $D$ schneiden. $\AstNode PP'O$ sei die Bahnebene des Planeten, wobei $\AstNode$ der aufsteigende Knoten in der Ekliptik ist und $P$ und $P'$ die heliozentrischen Positionen des Planeten bei den beiden Beobachtungen sind. Die geozentrischen Positionen, in der Abbildung mit $\Pi$ und $\Pi'$ bezeichnet, liegen offenbar ebenfalls auf den Großkreisen $TD$ und $T'D$. Man sieht auch leicht, dass der Bogen $TP$ nichts anderes ist als der Winkel, den der Radiusvektor des Planeten mit dem Radiusvektor der Erde bei der ersten Beobachtung bildet; für $T'P'$ gilt dasselbe bei der zweiten Beobachtung. Diese beiden Bögen sind nicht von vornherein gegeben, wohl aber die Bögen $T\Pi$ und $T'\Pi'$, d. h. die Winkel, die die Beobachtungsrichtungen an der Erde mit den Verlängerungen der Radiusvektoren der Erde bei den beiden Beobachtungen bilden; diese . . . wollen wir . . . mit $\chi$ und $\chi'$ bezeichnen . . . Stellen $z$ und $z'$ die Winkel am Planeten im Dreieck aus Sonne, Erde und dem Planeten zu den Beobachtungszeiten $t$ und $t'$ dar, so gilt nach dem Vorhergehenden:
+\[
+\begin{aligned}
+TP&=\chi-z,\\
+T'P'&=\chi'-z',\\
+T\Pi&=\chi,\\
+T'\Pi'&=\chi'.
+\end{aligned}
+\]
+\noindent\hspace*{\parindent}Der Kürze halber bezeichnen wir außerdem die sphärischen Winkel $TDT'$ mit $\varepsilon$, $DTC$ mit $\gamma$ und $DT'C$ mit $\gamma'$. Ziehen wir noch durch $\Pi$ und $\Pi'$ die Bögen $\Pi A$ und $\Pi'A'$ senkrecht zur Ekliptik, so gilt, wenn
+\[
+\begin{array}{rlll}
+\lambda,\lambda'&\text{die geozentrischen}&\text{Längen}&\text{des Planeten,}\\
+\beta,\beta'&\text{»}\quad\text{»}&\text{Breiten}&\text{»}\quad\text{»}\\
+L,L'&\multicolumn{3}{l}{\text{die Längen der Erde bedeuten,}}
+\end{array}
+\]
+\clearpage
+\HistoricalHead{255}{R}{DIE GAUSS’SCHE METHODE ZUR BERECHNUNG EINER KREISBAHN.}
+\SourceLeaf{260}
+\[
+\begin{aligned}
+TA&=\lambda-L,\\
+T'A'&=\lambda'-L',\\
+\Pi A&=\beta,\\
+\Pi'A'&=\beta',
+\end{aligned}
+\]
+\noindent also nach den Formeln rechtwinkliger sphärischer Dreiecke
+\begin{equation*}\operatorname{tg}\gamma=\frac{\operatorname{tg}\beta}{\sin(\lambda-L)},\tag*{(1)}\end{equation*}
+\begin{equation*}\sin\chi=\frac{\sin\beta}{\sin\gamma}.\tag*{(2)}\end{equation*}
+\noindent\hspace*{\parindent}Die Formel für $\chi$
+\[
+\cos\chi=\cos\beta\cos(\lambda-L)
+\]
+\noindent kann zur Kontrolle der Rechnung dienen. Bei einem gerade entdeckten Planeten, der sich noch in der Nähe seiner Opposition befindet, ist der Winkel $\chi$ in der Regel nicht groß, weshalb seine Bestimmung durch (1) und (2) der anderen vorzuziehen ist.
+
+Bei der zweiten Beobachtung hat man analog:
+\begin{equation*}\operatorname{tg}\gamma'=\frac{\operatorname{tg}\beta'}{\sin(\lambda'-L')},\tag*{(3)}\end{equation*}
+\begin{equation*}\sin\chi'=\frac{\sin\beta'}{\sin\gamma'}.\tag*{(4)}\end{equation*}
+\noindent\hspace*{\parindent}Nach der Berechnung von $\gamma$ und $\gamma'$ kann man nun sofort zur Auflösung des Dreiecks $TDT'$ übergehen, d. h. zur Bestimmung der beiden Seiten $TD$ und $T'D$ sowie des Winkels $TDT'$ oder $\varepsilon$ aus den Winkeln $\gamma$, $(180^0-\gamma')$ und der dazwischenliegenden Seite $TT'$ oder $L'-L$. Die \textsc{Gauss}’schen Dreiecksformeln liefern hier die Gleichungen:
+\begin{align*}
+\sin\tfrac12\varepsilon\mathbin{.}\sin\tfrac12(TD+T'D)&=\sin\tfrac12(L'-L)\sin\tfrac12(\gamma'+\gamma),\tag*{(5)}\\
+\sin\tfrac12\varepsilon\mathbin{.}\cos\tfrac12(TD+T'D)&=\cos\tfrac12(L'-L)\sin\tfrac12(\gamma'-\gamma),\tag*{(6)}\\
+\cos\tfrac12\varepsilon\mathbin{.}\sin\tfrac12(TD-T'D)&=\sin\tfrac12(L'-L)\cos\tfrac12(\gamma'+\gamma),\tag*{(7)}\\
+\cos\tfrac12\varepsilon\mathbin{.}\cos\tfrac12(TD-T'D)&=\cos\tfrac12(L'-L)\cos\tfrac12(\gamma'-\gamma).\tag*{(8)}
+\end{align*}
+\noindent\hspace*{\parindent}Hat man diese vorbereitenden Rechnungen abgeschlossen, so erhält man für jede Hypothese über den Wert von $r$, also den Abstand des Planeten von der Sonne, sofort die Bögen $DP$ und $DP'$, aus denen man dann in
+\clearpage
+\HistoricalHead{256}{L}{THEORETISCHE ASTRONOMIE.}
+\SourceLeaf{261}
+\noindent Verbindung mit dem von ihnen eingeschlossenen Winkel $\varepsilon$ die Seite $PP'$ des Dreiecks $PDP'$, d. h. den heliozentrischen Bogen $PP'$, der bei richtiger Hypothese gleich $\dfrac{k(t'-t)}{r^{\frac32}}$ sein soll, bestimmen kann. Denn ein Blick auf die Abbildung zeigt, dass
+\begin{align*}
+DP&=DT-PT=DT-(\chi-z),\tag*{(9)}\\
+DP'&=DT'-P'T'=DT'-(\chi-z'),\tag*{(10)}
+\end{align*}
+\noindent während
+\[
+\sin z=\frac{R\sin\chi}{r},\qquad\sin z'=\frac{R'\sin\chi'}{r};
+\]
+\noindent dabei stellen $R$ und $R'$ die Radiusvektoren der Erde dar.
+
+Setzen wir der Kürze halber
+\[
+\text{Winkel }DPO=\eta,\qquad\text{Winkel }DP'O=\eta',
+\]
+\noindent so erhalten wir wieder nach den \textsc{Gauss}’schen trigonometrischen Formeln:
+\begin{align*}
+\sin\tfrac12PP'\sin\tfrac12(\eta'+\eta)&=\sin\tfrac12\varepsilon\sin\tfrac12(DP+DP'),\tag*{(11)}\\
+\cos\tfrac12PP'\sin\tfrac12(\eta'-\eta)&=\sin\tfrac12\varepsilon\cos\tfrac12(DP+DP'),\tag*{(12)}\\
+\sin\tfrac12PP'\cos\tfrac12(\eta'+\eta)&=\cos\tfrac12\varepsilon\sin\tfrac12(DP-DP'),\tag*{(13)}\\
+\cos\tfrac12PP'\cos\tfrac12(\eta'-\eta)&=\cos\tfrac12\varepsilon\cos\tfrac12(DP-DP'),\tag*{(14)}
+\end{align*}
+\noindent aus denen sich $PP'$, $\eta'$ und $\eta$ ergeben. Die beiden zuletzt genannten Größen $\eta$ und $\eta'$ sind erst von Interesse, wenn man den endgültigen Wert von $r$ gefunden hat. Deshalb ist es vorteilhaft, sie bei den Versuchen zu eliminieren. Dazu addiert man die Gleichungen (11) und (13), nachdem man jeweils beide Seiten quadriert hat. Daraus ergibt sich:
+\begin{equation*}
+\begin{aligned}
+\sin\tfrac12PP'{}^2&=\sin\tfrac12\varepsilon^2\sin\tfrac12(DP+DP')^2\\
+&\quad+\cos\tfrac12\varepsilon^2\sin\tfrac12(DP-DP')^2,
+\end{aligned}\tag*{(15)}
+\end{equation*}
+\noindent (wobei es kaum nötig scheint, darauf hinzuweisen, dass sich der Exponent 2 nicht auf die in Klammern stehenden Bögen, sondern auf das Quadrieren des Sinus bezieht).
+
+Hat man die endgültige Lösung gefunden, so rechnet man nach den Formeln (9) und (12), sodass auch $\eta$ und $\eta'$ bekannt werden. Ein weiterer Blick auf [die] Abbildung zeigt uns, wie die drei Bahnelemente $\AstNode$, $i$ und der Abstand vom Knoten bei der ersten Beobachtung, also das Argument der Breite $u$,
+\clearpage
+\HistoricalHead{257}{R}{DIE GAUSS’SCHE METHODE ZUR BERECHNUNG EINER KREISBAHN.}
+\SourceLeaf{262}
+\noindent durch Auflösung des Dreiecks $P\AstNode T$ zu finden sind. In diesem gilt offenbar:
+\[
+\begin{aligned}
+\text{Winkel }P\AstNode T&=i=\text{Neigung der Bahnebene zur Ekliptik,}\\
+\AstNode P&=u,\\
+\AstNode T&=L-\AstNode,
+\end{aligned}
+\]
+\noindent und da außerdem für die Winkel $\AstNode PT=\eta$ und $PT\AstNode=180^0-\gamma$ gilt und $PT=\chi-z$ ist, folgt aus den Dreiecksformeln:
+\begin{align*}
+\sin\tfrac12i\sin\tfrac12[u+(L-\AstNode)]&=\sin\tfrac12(\chi-z)\sin\tfrac12(\gamma+\eta),\tag*{(16)}\\
+\sin\tfrac12i\cos\tfrac12[u+(L-\AstNode)]&=\cos\tfrac12(\chi-z)\sin\tfrac12(\gamma-\eta),\tag*{(17)}\\
+\cos\tfrac12i\sin\tfrac12[u-(L-\AstNode)]&=\sin\tfrac12(\chi-z)\cos\tfrac12(\gamma+\eta),\tag*{(18)}\\
+\cos\tfrac12i\cos\tfrac12[u-(L-\AstNode)]&=\cos\tfrac12(\chi-z)\cos\tfrac12(\gamma-\eta).\tag*{(19)}
+\end{align*}
+\noindent\hspace*{\parindent}Zur Kontrolle der Rechnung dient die Übereinstimmung der Werte für $i$, also für die Neigung, die sich einerseits aus (16) und (17) über $\sin\tfrac12i$ und andererseits aus (18) und (19) über $\cos\tfrac12i$ ergeben.
+
+Zur weiteren Überprüfung der Richtigkeit kann man noch das Dreieck $\AstNode P'T'$ zur Bestimmung der Bahnelemente verwenden.
+
+Daraus ergibt sich auch:
+\begin{align*}
+\sin\tfrac12i\sin\tfrac12[u'+(L'-\AstNode)]&=\sin\tfrac12(\chi'-z')\sin\tfrac12(\gamma'+\eta'),\tag*{(20)}\\
+\sin\tfrac12i\cos\tfrac12[u'+(L'-\AstNode)]&=\cos\tfrac12(\chi'-z')\sin\tfrac12(\gamma'-\eta'),\tag*{(21)}\\
+\cos\tfrac12i\sin\tfrac12[u'-(L'-\AstNode)]&=\sin\tfrac12(\chi'-z')\cos\tfrac12(\gamma'+\eta'),\tag*{(22)}\\
+\cos\tfrac12i\cos\tfrac12[u'-(L'-\AstNode)]&=\cos\tfrac12(\chi'-z')\cos\tfrac12(\gamma'-\eta').\tag*{(23)}
+\end{align*}
+\noindent\hspace*{\parindent}Das Argument der Breite bei der zweiten Beobachtung, $u'$, muss noch die Bedingung erfüllen, dass $u'-u=PP'=\dfrac{k(t'-t)}{r^{\frac32}}$ gilt, was immer der Fall sein wird, wenn die Rechnung zuvor in allen Teilen genau durchgeführt worden ist.
+\begin{center}\rule{.24\linewidth}{.3pt}\end{center}
+\clearpage
+\endgroup
