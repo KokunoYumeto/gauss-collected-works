@@ -1,0 +1,77 @@
+{
+  "inquiry": "A0023",
+  "volume": "VI",
+  "source leaf": 246,
+  "status": "current principal trace retained; source unchanged",
+  "primary tight reader": "vi_notation",
+  "independent principal reader": "root (actual broad native and PDF views reported separately)",
+  "finding": "The tight principal crop shows a detached low comma-like trace between94 and15 in row19, VI-s B column. The matched grey row has no resolved comma there. The current $94,\\ 15$ retains the principal trace. The earlier broad-crop report of no visible comma is explicitly corrected by this tighter actual view; neither punctuation intent nor an image-processing cause is assigned. No edition byte is changed.",
+  "actually opened images": [
+    {
+      "source": "scans/VI/VI_s0246.png",
+      "source SHA-256": "4d7ee2d86eabb9613eebec9ce043a715b26df97e72c4026e4321a72815656128",
+      "image": "knowledge/CHEATSHEET/cases/G030/VI246-A0023-row19-principal.png",
+      "SHA-256": "52aa8566ef2d29fdd106b02e2ff42033f84a38ff072568bde94d7e5d87c39155",
+      "native pixel box": [
+        440,
+        2250,
+        970,
+        2440
+      ],
+      "actually opened by": "vi_notation"
+    },
+    {
+      "source": "scans_second/VI/VI_grey_leaf0251_p241.jpg",
+      "source SHA-256": "3cc748c1b0c88d76145a1b41ca1f9d800a6a06ce9d71af54a26433f7743438c8",
+      "image": "knowledge/CHEATSHEET/cases/G030/VI246-A0023-grey-context.png",
+      "SHA-256": "13fca54609503e8281fa5effbe5a33938fa95fdb7e3fe42a70b39b3077bd0a7c",
+      "native pixel box": [
+        250,
+        1650,
+        1450,
+        3000
+      ],
+      "actually opened by": "vi_notation"
+    },
+    {
+      "source": "scans_second/VI/VI_grey_leaf0251_p241.jpg",
+      "source SHA-256": "3cc748c1b0c88d76145a1b41ca1f9d800a6a06ce9d71af54a26433f7743438c8",
+      "image": "knowledge/CHEATSHEET/cases/G030/VI246-A0023-row19-grey.png",
+      "SHA-256": "761561e8a7a80ecaa803bfacfe6bc7c818334791766d3e0416efc3321f5646a9",
+      "native pixel box": [
+        250,
+        2180,
+        850,
+        2420
+      ],
+      "actually opened by": "vi_notation"
+    }
+  ],
+  "exact current counterparts": [
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/ceres_tables_242_248.tex",
+      "SHA-256": "4af9ed3a0bcec91b9ba48f636e0b41d2aec5f889b338dcc46dbd5056bfb77891",
+      "byte offset": 28759,
+      "line": 310,
+      "exact current fragment": "$94,\\ 15$"
+    },
+    {
+      "file": "translations/volume_VI/english/sections/ceres_perturbations_tables_242_248.tex",
+      "SHA-256": "d3950cb58c74dd358662f7bf8e67a110c883c83b8b1f7b9f90fa821a3bf04121",
+      "byte offset": 25885,
+      "line": 277,
+      "exact current fragment": "$94,\\ 15$"
+    },
+    {
+      "file": "translations/volume_VI/german/sections/ceres_perturbations_tables_242_248.tex",
+      "SHA-256": "c45f31ef112c989c046280b4d0953ff1e3db210692c3a1e099f872fcd33a14da",
+      "byte offset": 25892,
+      "line": 277,
+      "exact current fragment": "$94,\\ 15$"
+    }
+  ],
+  "earlier observation": "The initial broad-crop no-comma impression was provisional and is superseded by the tight principal observation above.",
+  "independent tight reader": "root: actually opened both principal and matched-grey tight crops; confirms retained principal trace",
+  "outcome": "right as it stands",
+  "translations": "nothing changed"
+}

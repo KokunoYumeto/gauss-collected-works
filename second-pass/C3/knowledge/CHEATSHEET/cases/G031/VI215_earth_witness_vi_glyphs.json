@@ -1,0 +1,78 @@
+{
+  "source leaf": 215,
+  "printed page": 210,
+  "worker": "vi_glyphs",
+  "matched grey leaf": 220,
+  "content match": "Distance table: 1801 December 7, 1802 March 16, May 6, June 29; first row 2.5453, 2.4892, 0.4227; last row 2.6305, 2.5735, 0.3703.",
+  "principal observation": "Circle, horizontal bar and lower connecting stem; upper vertical part unresolved.",
+  "grey observation": "Circle with connected upright crossing the horizontal bar; a short vertical upper stem is visible.",
+  "outcome": "Current Earth glyph supported by the matched grey contour; no source mutation.",
+  "actual images": [
+    {
+      "witness": "principal",
+      "source": "scans/VI/VI_s0215.png",
+      "source SHA-256": "6789e89ab47af3fe41ccda55081f8ab4a42db21ff9d0998abf87304f78d5336e",
+      "source dimensions": [
+        2768,
+        3824
+      ],
+      "crop": "out/knowledge/CHEATSHEET/cases/G031/VI215-earth-native-detail.png",
+      "native crop rectangle": [
+        1470,
+        2850,
+        1740,
+        3100
+      ],
+      "crop SHA-256": "d6d0f341b9450406d5a02431d072809849ef2538ac2c350a138c905c15860c2b",
+      "crop dimensions": [
+        270,
+        250
+      ],
+      "actually opened": true
+    },
+    {
+      "witness": "grey context",
+      "source": "scans_second/VI/VI_grey_leaf0220_p210.jpg",
+      "source SHA-256": "0a8bf1697cf3c481fd07e694997b4f945e2f6813175e5a9fb60651de8e8995f5",
+      "source dimensions": [
+        2808,
+        3822
+      ],
+      "crop": "out/knowledge/CHEATSHEET/cases/G031/VI215-earth-grey-context.png",
+      "native crop rectangle": [
+        1200,
+        2400,
+        2650,
+        3700
+      ],
+      "crop SHA-256": "045402d3c281d8e0439fef3514b886bb57658b2777878b9a3ce3447f6fd9b24e",
+      "crop dimensions": [
+        1450,
+        1300
+      ],
+      "actually opened": true
+    },
+    {
+      "witness": "grey detail",
+      "source": "scans_second/VI/VI_grey_leaf0220_p210.jpg",
+      "source SHA-256": "0a8bf1697cf3c481fd07e694997b4f945e2f6813175e5a9fb60651de8e8995f5",
+      "source dimensions": [
+        2808,
+        3822
+      ],
+      "crop": "out/knowledge/CHEATSHEET/cases/G031/VI215-earth-grey-detail.png",
+      "native crop rectangle": [
+        1770,
+        2640,
+        1885,
+        2735
+      ],
+      "crop SHA-256": "1c65989eeea63fe6472ccbb7cd122d6767762c2d6ff58fa9fc725601fbdc9a7d",
+      "crop dimensions": [
+        115,
+        95
+      ],
+      "actually opened": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+--- tools/check_places.py (supplied)
++++ tools/check_places.py (proposed)
+@@ -144,7 +144,10 @@
+                                                                  or chg["CHANGES_DE.tsv"][pid]):
+             bad("change", pid, "outcome %r without a row of CHANGES_ORIGINAL.tsv (or of CHANGES_EN/DE.tsv for a translation flag) with this place" % o); ok = False
+         if o == "corrected" and v in TRANSLATED and t == "nothing changed" and chg["CHANGES_ORIGINAL.tsv"][pid]:
+-            bad("translations", pid, "the original was corrected: carry it into the translations or say they have no counterpart"); ok = False
++            from counterpart_preservation import validate as validate_preserved_counterparts
++            preserved, reason = validate_preserved_counterparts(root, out, pid, r)
++            if not preserved:
++                bad("translations", pid, "the original was corrected; unchanged targets require the exact preservation certificate: " + reason); ok = False
+         if t == "carried into English and German" and not (chg["CHANGES_EN.tsv"][pid] and chg["CHANGES_DE.tsv"][pid]):
+             bad("translations", pid, "`carried into English and German` without rows of CHANGES_EN.tsv and CHANGES_DE.tsv with this place"); ok = False
+         if t == "no translation of this volume yet" and v in TRANSLATED:

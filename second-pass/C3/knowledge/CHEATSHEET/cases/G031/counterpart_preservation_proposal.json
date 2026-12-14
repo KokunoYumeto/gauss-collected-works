@@ -1,0 +1,22 @@
+{
+  "status": "root review required before checker mutation",
+  "supplied checker": "out/knowledge/CHEATSHEET/cases/G031/check_places_supplied.py",
+  "supplied checker SHA-256": "80e513247e57df1d8fde2f443b40837eac723969e050baed29996a0fbf4e7170",
+  "record": "out/COUNTERPARTS_PRESERVED.json",
+  "record SHA-256": "616af71e7d5f6c630b295340e9866931c3c00767cf305f81b9ad72b19bf46698",
+  "validator draft": "out/scripts/c3_preserved_counterparts.py",
+  "proposed destination": "tools/counterpart_preservation.py",
+  "proposed patch": "out/knowledge/CHEATSHEET/cases/G031/check_places_preservation.proposed.patch",
+  "independent byte validation without approval": {
+    "P0173": [
+      true,
+      "Both source corrections have independently read, byte-identical input/current English and German counterparts."
+    ],
+    "P0174": [
+      true,
+      "Both source corrections have independently read, byte-identical input/current English and German counterparts."
+    ]
+  },
+  "conflict": "The prompt permits nothing changed. The supplied checker unconditionally rejects corrected original places with already-correct unchanged target counterparts. The two records preserve both actual corrections and truthful zero target mutations.",
+  "narrow acceptance": "Only the two named VI places, complete matching original ledgers, exact whole-file forward reconstruction, both actual current targets byte-identical to supplied inputs, all exact shared-atom/context spans, distinct existing native readers, evidence hashes, and explicit root exception approval. Other cases retain rejection."
+}

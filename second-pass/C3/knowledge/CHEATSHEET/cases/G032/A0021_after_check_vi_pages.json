@@ -1,0 +1,59 @@
+{
+  "place": "A0021",
+  "volume": "VI",
+  "worker": "vi_pages",
+  "scope": "Independent actual-after inspection of all three current equation 19 source lines and common.tex definitions; no new native or rendered reading is claimed by this byte check.",
+  "source reading": "The second numerator is wrapped exactly once; denominator, preceding numerator, and differential factor remain unchanged. The balanced first argument includes the original spacing and empty-base prime tokens.",
+  "checks": [
+    {
+      "edition": "original",
+      "file": "original-language/volume-VI/edition-20261114/sections/poli_052_054.tex",
+      "line": 66,
+      "byte offset": 4316,
+      "actual current SHA-256": "234dff6f049413200815c1bc7fce9597f9d80c67a11503187d7434d19f7f5df1",
+      "inverse SHA-256": "e421992a0ef755e2e1acb5bd304986bb944696e69c563d07655253243f2c3a1d",
+      "expected preimage SHA-256": "e421992a0ef755e2e1acb5bd304986bb944696e69c563d07655253243f2c3a1d",
+      "exact current fragment": "\\SourceUncertain{\\sin A\\;{}^{\\prime}}{\\sin A}",
+      "parsed first argument": "\\sin A\\;{}^{\\prime}",
+      "parsed unselected second argument": "\\sin A",
+      "definition": "\\newcommand{\\SourceUncertain}[2]{#1}",
+      "common.tex SHA-256": "a17ebfd94124b35d6fd124094b7ed8cf75f88d90f5bab23192e7b272a16002dd",
+      "expanded tokens equal complete old fragment": true,
+      "neighboring bytes preserved by exact inverse": true
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_VI/english/sections/poli_052_054.tex",
+      "line": 55,
+      "byte offset": 3777,
+      "actual current SHA-256": "24fa6932f621353fe4b85b5dbfc68bbd2324dce544e9f63641f77d95c6291968",
+      "inverse SHA-256": "1ea5a16f06e502856b9aa2fd4e43ea3b8bddd72f0bf3f20246aefc766c733a5b",
+      "expected preimage SHA-256": "1ea5a16f06e502856b9aa2fd4e43ea3b8bddd72f0bf3f20246aefc766c733a5b",
+      "exact current fragment": "\\SourceUncertain{\\sin A\\;{}^{\\prime}}{\\sin A}",
+      "parsed first argument": "\\sin A\\;{}^{\\prime}",
+      "parsed unselected second argument": "\\sin A",
+      "definition": "\\newcommand{\\SourceUncertain}[2]{#1}",
+      "common.tex SHA-256": "28e8593b42384d9d2c633cc58571c32fcd504dc7db465c34524767a42f552612",
+      "expanded tokens equal complete old fragment": true,
+      "neighboring bytes preserved by exact inverse": true
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_VI/german/sections/poli_052_054.tex",
+      "line": 51,
+      "byte offset": 3788,
+      "actual current SHA-256": "d84e5067312eb8a1eb5356ea4149848f76718a94fcfcb5286a60c49b3e1e0d84",
+      "inverse SHA-256": "25b701cb1432395071e5959e4bcdaa7fff278406dd8aa55673fc7188a5af5778",
+      "expected preimage SHA-256": "25b701cb1432395071e5959e4bcdaa7fff278406dd8aa55673fc7188a5af5778",
+      "exact current fragment": "\\SourceUncertain{\\sin A\\;{}^{\\prime}}{\\sin A}",
+      "parsed first argument": "\\sin A\\;{}^{\\prime}",
+      "parsed unselected second argument": "\\sin A",
+      "definition": "\\newcommand{\\SourceUncertain}[2]{#1}",
+      "common.tex SHA-256": "38f2407848abe08ecdf85a6cf9df46234e2a012423d5a0cf7f1384809adb9283",
+      "expanded tokens equal complete old fragment": true,
+      "neighboring bytes preserved by exact inverse": true
+    }
+  ],
+  "result": "All three current hashes and byte offsets match the applied receipt; exact inverse returns all three saved preimage hashes. Substituting #1 returns the entire original displayed token sequence.",
+  "recorded UTC": "2026-12-13T23:09:38.723674+00:00"
+}

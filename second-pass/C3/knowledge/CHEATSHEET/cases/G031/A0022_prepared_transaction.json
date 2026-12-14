@@ -1,0 +1,47 @@
+{
+  "place": "A0022",
+  "changes": [
+    {
+      "edition": "original",
+      "file": "original-language/volume-VI/edition-20261114/sections/ceres_pallas_222_231.tex",
+      "source leaf": 228,
+      "line": 324,
+      "byte offset": 30763,
+      "before": "$\\Ceres$",
+      "after": "$\\CeresReversed$",
+      "before source line": "\\indent Wenn ich künftig auch eine Ephemeride der $\\Ceres$ nach verbesserten Elementen berechnen werde, so werde ich nicht ermangeln, dieselbe Ew.\\ — gleichfalls zuzusenden\\footnotemark. [Die Ephemeride geht von Febr.\\ 4 bis Juni 28 Mitternacht im Seeberger Meridian, 1803, und gibt mit Intervallen von drei Tagen AR.\\ und Decl.\\ bis auf Minuten genau.]\r",
+      "before SHA-256": "8cb3021a14365ba54c143e9bbef0bf02d94ae02ecfcba961acfd9781e58e9b2c",
+      "after SHA-256": "65891911bbb5d7771ea6a0335bec7d0e8366646cf6d8363ba9f369aeef83ce19",
+      "whole-file inverse verified": true,
+      "all adjacent bytes and SourceLeaf markers unchanged": true
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_VI/english/sections/bode_sep_228.tex",
+      "source leaf": 228,
+      "line": 39,
+      "byte offset": 2428,
+      "before": "$\\Ceres$",
+      "after": "$\\CeresReversed$",
+      "before source line": "If I later calculate an ephemeris of $\\Ceres$ from improved elements, I shall be sure to send it to Your — as well\\HistoricalNote{21}. [The ephemeris covers Feb.\\ 4 to June 28 at midnight on the Seeberg meridian in 1803. It gives R.A. and declination to the nearest minute at intervals of three days.]\r",
+      "before SHA-256": "16ebe70c851b14d7774313f6bbe4777fb7ccc09772a15f4c9306be31c31e11ab",
+      "after SHA-256": "dd497c37aa2e9afd2f91bcee5b440098696db63e443fc5afff44a88ed841fd73",
+      "whole-file inverse verified": true,
+      "all adjacent bytes and SourceLeaf markers unchanged": true
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_VI/german/sections/bode_sep_228.tex",
+      "source leaf": 228,
+      "line": 39,
+      "byte offset": 2564,
+      "before": "$\\Ceres$",
+      "after": "$\\CeresReversed$",
+      "before source line": "Wenn ich künftig auch eine Ephemeride der $\\Ceres$ nach verbesserten Elementen berechne, werde ich sie Ew.\\ — ebenfalls zusenden\\HistoricalNote{21}. [Die Ephemeride reicht vom 4. Febr.\\ bis zum 28. Juni, jeweils um Mitternacht im Seeberger Meridian, 1803. Sie gibt Rektaszension und Deklination in Abständen von drei Tagen minutengenau an.]\r",
+      "before SHA-256": "5b8ec22a3a85a14f1db21de347f4623c1b46d862c2d7ff9acc6ab5b40c5dfcb1",
+      "after SHA-256": "05f40287c0cdfccd70fffad6f7022ef865a8d9c1966e18fbd7af9f3f002bdc20",
+      "whole-file inverse verified": true,
+      "all adjacent bytes and SourceLeaf markers unchanged": true
+    }
+  ]
+}

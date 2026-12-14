@@ -1,0 +1,26 @@
+{
+  "place": "A0020",
+  "field": "outcome",
+  "before": "notation settled",
+  "after": "notation applied",
+  "why": "Exact permitted vocabulary in user prompt and tools/check_places.py; the source decision, native/independent readers and all evidence fields are unchanged.",
+  "prior row": {
+    "id": "A0020",
+    "volume": "VI",
+    "scan page": "154,157,159,160,162,164,168",
+    "file (under repo/)": "original-language/volume-VI/edition-20261114/sections/summarische_153_170.tex",
+    "line": "44",
+    "what the scan shows": "All31 beta positions in the printed Summarische article on native leaves154,157,159,160,162,164,168 have the upper curl and closed lower bowl. Root and vi_glyphs read every listed occurrence independently. Each corresponding source token now maps from \\(\\beta\\) to the existing canonical \\(\\varbeta\\). The same 31-position map is applied in the original, English and German; all adjacent prime and power atoms are retained, including \\(\\varbeta^{\\prime2}\\) under the radical on164. Exact native views, offsets and whole-file inverse/replay appear in G031/A0020_applied_receipt.json.",
+    "outcome": "notation settled",
+    "translations": "carried into English and German",
+    "read by": "root",
+    "checked by": "vi_glyphs"
+  },
+  "global invalid outcomes before": [
+    {
+      "id": "A0020",
+      "volume": "VI",
+      "outcome": "notation settled"
+    }
+  ]
+}

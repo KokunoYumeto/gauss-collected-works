@@ -1,0 +1,104 @@
+{
+  "place": "A0021",
+  "volume": "VI",
+  "source leaf": 53,
+  "reader": "root",
+  "independent reader": "vi_pages",
+  "native finding": "In the second numerator of formula 19, both principal and grey copies preserve a short detached high oblique trace well to the right of \\(A\\). The trace is shorter and more remote than the complete adjacent primes. The existing \\(\\sin A\\;{}^{\\prime}\\) remains displayed, with \\(\\sin A\\) recorded as the unselected reading that leaves the detached trace unassigned. The images leave its identity unresolved. Two exact evaluations at \\((A,A^{\\prime},\\varphi,\\mathrm d\\varphi,\\mathrm d\\lambda)=(0,\\pi/2,0,0,-1)\\) give \\(\\mathrm dh=0\\), \\(\\mathrm dh^{\\prime}=1\\); assigning the trace to \\(A^{\\prime}\\) gives formula 19 right side \\(1\\), and evaluating the second numerator as \\(\\sin A\\) gives \\(0\\). The assigned \\(\\mathrm d\\varphi=0\\) and these values are recorded without selecting the trace identity.",
+  "actual native images": [
+    {
+      "image": "knowledge/CHEATSHEET/cases/G030/VI053-native-locator-1-left.png",
+      "SHA-256": "bbe20e9fb3e38c55ff6444f37b90e59c9e716a4a80ccd0a7b1dd05bb0d70f640"
+    },
+    {
+      "image": "knowledge/CHEATSHEET/cases/G030/VI053-native-locator-1-right.png",
+      "SHA-256": "004acb1d205eab6d35eb1531402c5717ea536618fa6994d4013f2f2dbbf4fbd5"
+    },
+    {
+      "image": "knowledge/CHEATSHEET/cases/G030/VI053-native-locator-2-left.png",
+      "SHA-256": "f4a9a6dbba4b98ff85309d94aac586c0b4d7c24ce16d1ed3a1476cd8fd3eeadf"
+    },
+    {
+      "image": "knowledge/CHEATSHEET/cases/G030/VI053-native-locator-2-right.png",
+      "SHA-256": "48bf1dffeb5d948e53d5c5c327c9549d1a5bd71363f09f1a1775f32185166557"
+    },
+    {
+      "image": "knowledge/CHEATSHEET/cases/G030/VI053-grey-formula-region.png",
+      "SHA-256": "191c5da406ecd64b88b8491887ec249f0ba62624f43d121bd6876fd22fd07f54"
+    }
+  ],
+  "principal equation17": "\\mathrm dh=-\\cos A\\,\\mathrm d\\varphi-\\cos\\varphi\\sin A\\,\\mathrm d\\lambda",
+  "principal equation18": "\\mathrm dh^{\\prime}=-\\cos A^{\\prime}\\,\\mathrm d\\varphi-\\cos\\varphi\\sin A^{\\prime}\\,\\mathrm d\\lambda",
+  "exact angle and differential assignment": "(A,A^{\\prime},\\varphi,\\mathrm d\\varphi,\\mathrm d\\lambda)=(0,\\pi/2,0,0,-1)",
+  "exact sine and cosine values": {
+    "sin A": "0",
+    "cos A": "1",
+    "sin A prime": "1",
+    "cos A prime": "0",
+    "cos phi": "1",
+    "sin(A prime-A)": "1"
+  },
+  "finite evaluations": {
+    "dh": "0",
+    "dh prime": "1",
+    "RHS assigning trace to A prime": "1",
+    "RHS evaluating unprimed sin A": "0",
+    "assigned dphi": "0"
+  },
+  "semantic map for primed evaluation": "The displayed empty-base prime in \\sin A\\;{}^{\\prime} is assigned to the adjacent A, evaluating that numerator as \\sin(A^{\\prime}).",
+  "semantic map for unprimed evaluation": "The second numerator is evaluated as \\sin A; the short detached trace has no assigned variable-changing role in that evaluation.",
+  "changes": [
+    {
+      "edition": "original",
+      "file": "original-language/volume-VI/edition-20261114/sections/poli_052_054.tex",
+      "line": 66,
+      "byte offset": 4316,
+      "before": "\\sin A\\;{}^{\\prime}",
+      "after": "\\SourceUncertain{\\sin A\\;{}^{\\prime}}{\\sin A}",
+      "before SHA-256": "e421992a0ef755e2e1acb5bd304986bb944696e69c563d07655253243f2c3a1d",
+      "after SHA-256": "234dff6f049413200815c1bc7fce9597f9d80c67a11503187d7434d19f7f5df1",
+      "exact inverse verified": true,
+      "all neighboring bytes unchanged": true,
+      "common.tex SHA-256": "a17ebfd94124b35d6fd124094b7ed8cf75f88d90f5bab23192e7b272a16002dd",
+      "exact emitting definition": "\\newcommand{\\SourceUncertain}[2]{#1}",
+      "expanded first argument": "\\sin A\\;{}^{\\prime}",
+      "expanded first argument equals complete old fragment": true
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_VI/english/sections/poli_052_054.tex",
+      "line": 55,
+      "byte offset": 3777,
+      "before": "\\sin A\\;{}^{\\prime}",
+      "after": "\\SourceUncertain{\\sin A\\;{}^{\\prime}}{\\sin A}",
+      "before SHA-256": "1ea5a16f06e502856b9aa2fd4e43ea3b8bddd72f0bf3f20246aefc766c733a5b",
+      "after SHA-256": "24fa6932f621353fe4b85b5dbfc68bbd2324dce544e9f63641f77d95c6291968",
+      "exact inverse verified": true,
+      "all neighboring bytes unchanged": true,
+      "common.tex SHA-256": "28e8593b42384d9d2c633cc58571c32fcd504dc7db465c34524767a42f552612",
+      "exact emitting definition": "\\newcommand{\\SourceUncertain}[2]{#1}",
+      "expanded first argument": "\\sin A\\;{}^{\\prime}",
+      "expanded first argument equals complete old fragment": true
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_VI/german/sections/poli_052_054.tex",
+      "line": 51,
+      "byte offset": 3788,
+      "before": "\\sin A\\;{}^{\\prime}",
+      "after": "\\SourceUncertain{\\sin A\\;{}^{\\prime}}{\\sin A}",
+      "before SHA-256": "25b701cb1432395071e5959e4bcdaa7fff278406dd8aa55673fc7188a5af5778",
+      "after SHA-256": "d84e5067312eb8a1eb5356ea4149848f76718a94fcfcb5286a60c49b3e1e0d84",
+      "exact inverse verified": true,
+      "all neighboring bytes unchanged": true,
+      "common.tex SHA-256": "38f2407848abe08ecdf85a6cf9df46234e2a012423d5a0cf7f1384809adb9283",
+      "exact emitting definition": "\\newcommand{\\SourceUncertain}[2]{#1}",
+      "expanded first argument": "\\sin A\\;{}^{\\prime}",
+      "expanded first argument equals complete old fragment": true
+    }
+  ],
+  "display preservation": "Each current SourceUncertain definition expands to its first argument #1, whose exact token sequence is the complete old fragment; the unselected alternative is not emitted.",
+  "source after-check": "Independently checked by vi_pages: all three current equation 19 lines, byte offsets and hashes, exact inverse preimage hashes, and balanced first-argument expansion; see A0021_after_check_vi_pages.json.",
+  "new rendered comparison": "pending final rebuild; old emitted tokens are preserved exactly",
+  "recorded UTC": "2026-12-13T23:07:12+00:00"
+}

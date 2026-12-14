@@ -2,7 +2,7 @@
   "volume": "VI",
   "worker": "vi_notation",
   "scope": "Current VI notation and bounded A0018 source state. The independent all-reached-path comparison is credited to vi_pages; its named native associations remain in the original reading receipts. No new native or PDF reading is claimed.",
-  "status": "Notation source plus the three bounded post-notation steps (AscendingNode mode wrappers, A0019 digit repairs, A0020 beta contours) are certified through exact recorded maps. Final PDF reconciliation and release gate remain separate.",
+  "status": "Source certificate extended through the exact AscendingNode wrappers, A0019 final digits, A0020 beta contours, A0022 reflected Ceres contours and A0021 identity-expanding doubt wrappers. Current PDF reconciliation and the release gate remain separate.",
   "artifact references": [
     {
       "file": "notation_applied_receipt.json",
@@ -9146,7 +9146,7 @@
   ],
   "pre-notation phases": "G031 glyph/font changes, G032 qualified readings and A0017, then G030 A0018 precede the exact pre-notation hashes. Their separate receipts remain the proof of those bounded operations.",
   "interruption": "The saved current and preimage hashes include the documented duplicate changed-path alias reconciliation and exact in-memory partial-phase reconstruction. The final hashes equal the independently audited original preview.",
-  "historical all-reached comparison": "The historical actual-after notation receipt predates the three AscendingNode wrappers, the three A0019 one-byte final-digit repairs, and the three A0020 bounded beta maps. Each later step is separately inverted and replayed below; its resulting hashes extend the preceding graph map.",
+  "historical all-reached comparison": "The historical actual-after notation receipt predates the AscendingNode mode wrappers and A0019, A0020, A0022 and A0021 steps. Each later step is separately inverted and replayed; its resulting hashes extend the preceding graph map. No notation transaction is rerun.",
   "post-notation common wrapper": {
     "receipt": "knowledge/CHEATSHEET/cases/G031/ascending_node_mode_applied.json",
     "receipt SHA-256": "fdf4cf96aeb03d455d9fa154a6b44e1e4f37c1e5967ee0ba40a25d2919afbb99",
@@ -9259,7 +9259,7 @@
     },
     {
       "file": "original-language/volume-VI/edition-20261114/sections/ceres_pallas_222_231.tex",
-      "SHA-256": "8cb3021a14365ba54c143e9bbef0bf02d94ae02ecfcba961acfd9781e58e9b2c"
+      "SHA-256": "65891911bbb5d7771ea6a0335bec7d0e8366646cf6d8363ba9f369aeef83ce19"
     },
     {
       "file": "original-language/volume-VI/edition-20261114/sections/ceres_pallas_232_241.tex",
@@ -9767,7 +9767,7 @@
     },
     {
       "file": "original-language/volume-VI/edition-20261114/sections/poli_052_054.tex",
-      "SHA-256": "e421992a0ef755e2e1acb5bd304986bb944696e69c563d07655253243f2c3a1d"
+      "SHA-256": "234dff6f049413200815c1bc7fce9597f9d80c67a11503187d7434d19f7f5df1"
     },
     {
       "file": "original-language/volume-VI/edition-20261114/sections/refraction_190_195.tex",
@@ -10455,7 +10455,7 @@
     },
     {
       "file": "translations/volume_VI/english/sections/bode_sep_228.tex",
-      "SHA-256": "16ebe70c851b14d7774313f6bbe4777fb7ccc09772a15f4c9306be31c31e11ab"
+      "SHA-256": "dd497c37aa2e9afd2f91bcee5b440098696db63e443fc5afff44a88ed841fd73"
     },
     {
       "file": "translations/volume_VI/english/sections/bodeaug1825_sources.tex",
@@ -12163,7 +12163,7 @@
     },
     {
       "file": "translations/volume_VI/english/sections/poli_052_054.tex",
-      "SHA-256": "1ea5a16f06e502856b9aa2fd4e43ea3b8bddd72f0bf3f20246aefc766c733a5b"
+      "SHA-256": "24fa6932f621353fe4b85b5dbfc68bbd2324dce544e9f63641f77d95c6291968"
     },
     {
       "file": "translations/volume_VI/english/sections/psyche818_sources.tex",
@@ -13079,7 +13079,7 @@
     },
     {
       "file": "translations/volume_VI/german/sections/bode_sep_228.tex",
-      "SHA-256": "5b8ec22a3a85a14f1db21de347f4623c1b46d862c2d7ff9acc6ab5b40c5dfcb1"
+      "SHA-256": "05f40287c0cdfccd70fffad6f7022ef865a8d9c1966e18fbd7af9f3f002bdc20"
     },
     {
       "file": "translations/volume_VI/german/sections/bodeaug1825_sources.tex",
@@ -14787,7 +14787,7 @@
     },
     {
       "file": "translations/volume_VI/german/sections/poli_052_054.tex",
-      "SHA-256": "25b701cb1432395071e5959e4bcdaa7fff278406dd8aa55673fc7188a5af5778"
+      "SHA-256": "d84e5067312eb8a1eb5356ea4149848f76718a94fcfcb5286a60c49b3e1e0d84"
     },
     {
       "file": "translations/volume_VI/german/sections/psyche818_sources.tex",
@@ -15539,5 +15539,92 @@
       }
     ],
     "scope": "Only the three Summarische article files and their 31 named beta tokens per edition. Native contour credit belongs to the actual root/vi_glyphs receipts. The existing prime, raised-sign and mode-wrapper proofs remain historical exact steps; no notation rerun is performed."
+  },
+  "post-notation A0022": {
+    "scope": "one reflected Ceres contour on228",
+    "receipt": "knowledge/CHEATSHEET/cases/G031/A0022_applied_receipt.json",
+    "receipt SHA-256 at certification": "d1d89218cdf4106ee4f3612c8784bf15643123ee4653f5edaebb7dd0f84f8032",
+    "independent reversal worker": "vi_notation",
+    "exact current files": [
+      {
+        "file": "original-language/volume-VI/edition-20261114/sections/ceres_pallas_222_231.tex",
+        "before SHA-256": "8cb3021a14365ba54c143e9bbef0bf02d94ae02ecfcba961acfd9781e58e9b2c",
+        "current SHA-256": "65891911bbb5d7771ea6a0335bec7d0e8366646cf6d8363ba9f369aeef83ce19",
+        "byte offset": 30763,
+        "before": "$\\Ceres$",
+        "after": "$\\CeresReversed$",
+        "full-file inverse and independent gap replay": true,
+        "all surrounding bytes and line endings preserved": true
+      },
+      {
+        "file": "translations/volume_VI/english/sections/bode_sep_228.tex",
+        "before SHA-256": "16ebe70c851b14d7774313f6bbe4777fb7ccc09772a15f4c9306be31c31e11ab",
+        "current SHA-256": "dd497c37aa2e9afd2f91bcee5b440098696db63e443fc5afff44a88ed841fd73",
+        "byte offset": 2428,
+        "before": "$\\Ceres$",
+        "after": "$\\CeresReversed$",
+        "full-file inverse and independent gap replay": true,
+        "all surrounding bytes and line endings preserved": true
+      },
+      {
+        "file": "translations/volume_VI/german/sections/bode_sep_228.tex",
+        "before SHA-256": "5b8ec22a3a85a14f1db21de347f4623c1b46d862c2d7ff9acc6ab5b40c5dfcb1",
+        "current SHA-256": "05f40287c0cdfccd70fffad6f7022ef865a8d9c1966e18fbd7af9f3f002bdc20",
+        "byte offset": 2564,
+        "before": "$\\Ceres$",
+        "after": "$\\CeresReversed$",
+        "full-file inverse and independent gap replay": true,
+        "all surrounding bytes and line endings preserved": true
+      }
+    ],
+    "native-reading scope": "Native readings remain attributed to the actual readers in the linked receipt; this certificate adds exact byte reversal and replay only."
+  },
+  "post-notation A0021": {
+    "scope": "display-preserving doubt wrapper on53",
+    "receipt": "knowledge/CHEATSHEET/cases/G032/A0021_applied_receipt.json",
+    "receipt SHA-256 at certification": "5d55a879eb83fdcce4f053e363b2d5636b87a8d02145c0ad597a4f2d54b54c08",
+    "independent reversal worker": "vi_notation",
+    "exact current files": [
+      {
+        "file": "original-language/volume-VI/edition-20261114/sections/poli_052_054.tex",
+        "before SHA-256": "e421992a0ef755e2e1acb5bd304986bb944696e69c563d07655253243f2c3a1d",
+        "current SHA-256": "234dff6f049413200815c1bc7fce9597f9d80c67a11503187d7434d19f7f5df1",
+        "byte offset": 4316,
+        "before": "\\sin A\\;{}^{\\prime}",
+        "after": "\\SourceUncertain{\\sin A\\;{}^{\\prime}}{\\sin A}",
+        "full-file inverse and independent gap replay": true,
+        "all surrounding bytes and line endings preserved": true,
+        "exact emitting definition": "\\newcommand{\\SourceUncertain}[2]{#1}",
+        "displayed expansion equals the entire old fragment": true,
+        "common.tex SHA-256": "a17ebfd94124b35d6fd124094b7ed8cf75f88d90f5bab23192e7b272a16002dd"
+      },
+      {
+        "file": "translations/volume_VI/english/sections/poli_052_054.tex",
+        "before SHA-256": "1ea5a16f06e502856b9aa2fd4e43ea3b8bddd72f0bf3f20246aefc766c733a5b",
+        "current SHA-256": "24fa6932f621353fe4b85b5dbfc68bbd2324dce544e9f63641f77d95c6291968",
+        "byte offset": 3777,
+        "before": "\\sin A\\;{}^{\\prime}",
+        "after": "\\SourceUncertain{\\sin A\\;{}^{\\prime}}{\\sin A}",
+        "full-file inverse and independent gap replay": true,
+        "all surrounding bytes and line endings preserved": true,
+        "exact emitting definition": "\\newcommand{\\SourceUncertain}[2]{#1}",
+        "displayed expansion equals the entire old fragment": true,
+        "common.tex SHA-256": "28e8593b42384d9d2c633cc58571c32fcd504dc7db465c34524767a42f552612"
+      },
+      {
+        "file": "translations/volume_VI/german/sections/poli_052_054.tex",
+        "before SHA-256": "25b701cb1432395071e5959e4bcdaa7fff278406dd8aa55673fc7188a5af5778",
+        "current SHA-256": "d84e5067312eb8a1eb5356ea4149848f76718a94fcfcb5286a60c49b3e1e0d84",
+        "byte offset": 3788,
+        "before": "\\sin A\\;{}^{\\prime}",
+        "after": "\\SourceUncertain{\\sin A\\;{}^{\\prime}}{\\sin A}",
+        "full-file inverse and independent gap replay": true,
+        "all surrounding bytes and line endings preserved": true,
+        "exact emitting definition": "\\newcommand{\\SourceUncertain}[2]{#1}",
+        "displayed expansion equals the entire old fragment": true,
+        "common.tex SHA-256": "38f2407848abe08ecdf85a6cf9df46234e2a012423d5a0cf7f1384809adb9283"
+      }
+    ],
+    "native-reading scope": "Native readings remain attributed to the actual readers in the linked receipt; this certificate adds exact byte reversal and replay only."
   }
 }

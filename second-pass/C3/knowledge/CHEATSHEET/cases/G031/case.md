@@ -46,3 +46,10 @@ Exact transaction: `A0019_applied_receipt.json`; final rendered comparison remai
 All31 beta positions in the printed Summarische article on native leaves154,157,159,160,162,164,168 have the upper curl and closed lower bowl. Root and vi_glyphs read every listed occurrence independently. Each corresponding source token now maps from \(\beta\) to the existing canonical \(\varbeta\). The same 31-position map is applied in the original, English and German; all adjacent prime and power atoms are retained, including \(\varbeta^{\prime2}\) under the radical on164. Exact native views, offsets and whole-file inverse/replay appear in G031/A0020_applied_receipt.json.
 
 This explicit later step updates the pre-A0020 claim that all51 inherited beta tokens were retained. All31 positions in this article were actually reread by two workers and now follow their native curled forms. The prior receipt remains an exact certificate of its historical input/output state.
+
+
+## A0022: native leaf228 Ceres reflection
+
+In the closing paragraph on native leaf228, the Ceres outline has its C-shaped upper curve opening right and its crossed vertical stem at the right. The reviewed German PDF has the opening and stem at the left. vi_glyphs and root independently opened both images. At the one corresponding site per edition, apply the existing \CeresReversed glyph, whose box map is \(R(x,y)=(w-x,y)\). Its second application is \(R(R(x,y))=(w-(w-x),y)=(x,y)\); the box width and vertical extent are preserved. No other glyph in the paragraph is changed.
+
+The exact source transaction and appended count reconciliation are in `A0022_applied_receipt.json` and `A0022_current_counts.json`.

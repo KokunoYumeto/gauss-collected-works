@@ -1,0 +1,65 @@
+{
+  "preparation only": true,
+  "crops": [
+    {
+      "source": "scans/VI/VI_s0457.png",
+      "source dimensions": [
+        2768,
+        3824
+      ],
+      "source SHA-256": "b2206fd974323f9ae7d26967088d742431793418576946b0a4c31dfc7cecc973",
+      "crop box": [
+        500,
+        2660,
+        1050,
+        2960
+      ],
+      "image": "knowledge/CHEATSHEET/cases/G031/VI457-node-digits-native.png",
+      "dimensions": [
+        550,
+        300
+      ],
+      "SHA-256": "bd75eb0ad99082f52ee7396cbf4a16fbe06c2e5d4ba8970f7a6e3e017c9c686a"
+    },
+    {
+      "source": "scans/VI/VI_s0457.png",
+      "source dimensions": [
+        2768,
+        3824
+      ],
+      "source SHA-256": "b2206fd974323f9ae7d26967088d742431793418576946b0a4c31dfc7cecc973",
+      "crop box": [
+        1680,
+        2190,
+        2100,
+        2520
+      ],
+      "image": "knowledge/CHEATSHEET/cases/G031/VI457-log-digits-native.png",
+      "dimensions": [
+        420,
+        330
+      ],
+      "SHA-256": "ec6f125b46f061458f29aa57fb8271f4984b5b9aaf46f47899a0b920044b1c02"
+    },
+    {
+      "source": "scans_second/VI/VI_grey_leaf0462_p452.jpg",
+      "source dimensions": [
+        2808,
+        3822
+      ],
+      "source SHA-256": "37e7ef24f9552790975832f98949654174919f50eb78de5c1dc38ab9be7fcb21",
+      "crop box": [
+        200,
+        1800,
+        2700,
+        3300
+      ],
+      "image": "knowledge/CHEATSHEET/cases/G031/VI457-table-grey-context.png",
+      "dimensions": [
+        2500,
+        1500
+      ],
+      "SHA-256": "43b5ba8158cf14edb0806ee5ff4cd1a956894ade4e293a6bbb05c78515e98b82"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "place": "A0022",
+  "volume": "VI",
+  "source leaf": 228,
+  "primary reader": "vi_glyphs",
+  "independent native/PDF reader": "root",
+  "finding": "In the closing paragraph on native leaf228, the Ceres outline has its C-shaped upper curve opening right and its crossed vertical stem at the right. The reviewed German PDF has the opening and stem at the left. vi_glyphs and root independently opened both images. At the one corresponding site per edition, apply the existing \\CeresReversed glyph, whose box map is \\(R(x,y)=(w-x,y)\\). Its second application is \\(R(R(x,y))=(w-(w-x),y)=(x,y)\\); the box width and vertical extent are preserved. No other glyph in the paragraph is changed.",
+  "images actually opened": [
+    {
+      "image": "knowledge/CHEATSHEET/cases/G031/VI228-ceres-contour-detail.png",
+      "SHA-256": "52fef753947ef89b98113297481f0edde9d36ab5a5c602d1918dd446542d7f5d",
+      "dimensions": [
+        140,
+        120
+      ],
+      "actual readers": [
+        "vi_glyphs",
+        "root"
+      ]
+    },
+    {
+      "image": "reviews/VI/german/s0228_pdf0250_band02.png",
+      "SHA-256": "98522ed8ade0e4fd569174d7c4165801452e8073301825b31552be1a0b85d69c",
+      "dimensions": [
+        1592,
+        1151
+      ],
+      "actual readers": [
+        "vi_glyphs",
+        "root"
+      ]
+    }
+  ],
+  "pre-rebuild German PDF": "builds/VI/german/VI_german.pdf",
+  "pre-rebuild German PDF SHA-256": "aa16340fe43750a63c66f5bf93745bb61b8a3402c46d9ce14f33bedec36ca095",
+  "changes": [
+    {
+      "edition": "original",
+      "file": "original-language/volume-VI/edition-20261114/sections/ceres_pallas_222_231.tex",
+      "source leaf": 228,
+      "line": 324,
+      "byte offset": 30763,
+      "before": "$\\Ceres$",
+      "after": "$\\CeresReversed$",
+      "before source line": "\\indent Wenn ich künftig auch eine Ephemeride der $\\Ceres$ nach verbesserten Elementen berechnen werde, so werde ich nicht ermangeln, dieselbe Ew.\\ — gleichfalls zuzusenden\\footnotemark. [Die Ephemeride geht von Febr.\\ 4 bis Juni 28 Mitternacht im Seeberger Meridian, 1803, und gibt mit Intervallen von drei Tagen AR.\\ und Decl.\\ bis auf Minuten genau.]\r",
+      "before SHA-256": "8cb3021a14365ba54c143e9bbef0bf02d94ae02ecfcba961acfd9781e58e9b2c",
+      "after SHA-256": "65891911bbb5d7771ea6a0335bec7d0e8366646cf6d8363ba9f369aeef83ce19",
+      "whole-file inverse verified": true,
+      "all adjacent bytes and SourceLeaf markers unchanged": true
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_VI/english/sections/bode_sep_228.tex",
+      "source leaf": 228,
+      "line": 39,
+      "byte offset": 2428,
+      "before": "$\\Ceres$",
+      "after": "$\\CeresReversed$",
+      "before source line": "If I later calculate an ephemeris of $\\Ceres$ from improved elements, I shall be sure to send it to Your — as well\\HistoricalNote{21}. [The ephemeris covers Feb.\\ 4 to June 28 at midnight on the Seeberg meridian in 1803. It gives R.A. and declination to the nearest minute at intervals of three days.]\r",
+      "before SHA-256": "16ebe70c851b14d7774313f6bbe4777fb7ccc09772a15f4c9306be31c31e11ab",
+      "after SHA-256": "dd497c37aa2e9afd2f91bcee5b440098696db63e443fc5afff44a88ed841fd73",
+      "whole-file inverse verified": true,
+      "all adjacent bytes and SourceLeaf markers unchanged": true
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_VI/german/sections/bode_sep_228.tex",
+      "source leaf": 228,
+      "line": 39,
+      "byte offset": 2564,
+      "before": "$\\Ceres$",
+      "after": "$\\CeresReversed$",
+      "before source line": "Wenn ich künftig auch eine Ephemeride der $\\Ceres$ nach verbesserten Elementen berechne, werde ich sie Ew.\\ — ebenfalls zusenden\\HistoricalNote{21}. [Die Ephemeride reicht vom 4. Febr.\\ bis zum 28. Juni, jeweils um Mitternacht im Seeberger Meridian, 1803. Sie gibt Rektaszension und Deklination in Abständen von drei Tagen minutengenau an.]\r",
+      "before SHA-256": "5b8ec22a3a85a14f1db21de347f4623c1b46d862c2d7ff9acc6ab5b40c5dfcb1",
+      "after SHA-256": "05f40287c0cdfccd70fffad6f7022ef865a8d9c1966e18fbd7af9f3f002bdc20",
+      "whole-file inverse verified": true,
+      "all adjacent bytes and SourceLeaf markers unchanged": true
+    }
+  ],
+  "appended count reconciliation": {
+    "historical G031 canonical Ceres positions per edition": 140,
+    "historical G031 canonical CeresReversed positions per edition": 13,
+    "A0022 Ceres to CeresReversed positions per edition": 1,
+    "current mapped Ceres positions per edition": 139,
+    "current mapped CeresReversed positions per edition": 14,
+    "unchanged total mapped Ceres outlines per edition": 153,
+    "historical glyph_applied_receipt.json retained unchanged": true
+  },
+  "macro definitions changed": 0,
+  "source after-check": "Root actually read all three current counterpart lines and their adjacent lines; current hashes match and exact single-fragment inverse recovers each recorded preimage. See A0022_actual_after_root.json.",
+  "new rendered comparison": "pending coordinated final rebuild"
+}

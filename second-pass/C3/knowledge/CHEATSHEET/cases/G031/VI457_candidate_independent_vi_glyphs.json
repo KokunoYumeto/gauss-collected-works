@@ -1,0 +1,137 @@
+{
+  "worker": "vi_glyphs",
+  "source leaf": 457,
+  "source mapping": "GREY_MAP our457/printed452/IA leaf462, verified by matching table labels, five rows and following prose",
+  "finding": "Actual principal and matched grey readings agree on the Sch. ascending-node row \\(246\\ 34\\ 52\\): the final digit of \\(246\\) has an open curved upper stroke and one lower bowl, while the nearby E. row has the two-lobed \\(8\\) in \\(248\\). The E. and O. least-distance logarithms read \\(9.96474\\) and \\(9.94460\\), respectively, in both opened witnesses. These exact strings are present in all three active source counterparts. No source mutation and no added-place claim are made for this resolved candidate.",
+  "actual opened images": [
+    {
+      "source": "scans/VI/VI_s0457.png",
+      "source dimensions": [
+        2768,
+        3824
+      ],
+      "source SHA-256": "b2206fd974323f9ae7d26967088d742431793418576946b0a4c31dfc7cecc973",
+      "crop box": [
+        500,
+        2660,
+        1050,
+        2960
+      ],
+      "image": "knowledge/CHEATSHEET/cases/G031/VI457-node-digits-native.png",
+      "dimensions": [
+        550,
+        300
+      ],
+      "SHA-256": "bd75eb0ad99082f52ee7396cbf4a16fbe06c2e5d4ba8970f7a6e3e017c9c686a"
+    },
+    {
+      "source": "scans/VI/VI_s0457.png",
+      "source dimensions": [
+        2768,
+        3824
+      ],
+      "source SHA-256": "b2206fd974323f9ae7d26967088d742431793418576946b0a4c31dfc7cecc973",
+      "crop box": [
+        1680,
+        2190,
+        2100,
+        2520
+      ],
+      "image": "knowledge/CHEATSHEET/cases/G031/VI457-log-digits-native.png",
+      "dimensions": [
+        420,
+        330
+      ],
+      "SHA-256": "ec6f125b46f061458f29aa57fb8271f4984b5b9aaf46f47899a0b920044b1c02"
+    },
+    {
+      "source": "scans_second/VI/VI_grey_leaf0462_p452.jpg",
+      "source dimensions": [
+        2808,
+        3822
+      ],
+      "source SHA-256": "37e7ef24f9552790975832f98949654174919f50eb78de5c1dc38ab9be7fcb21",
+      "crop box": [
+        200,
+        1800,
+        2700,
+        3300
+      ],
+      "image": "knowledge/CHEATSHEET/cases/G031/VI457-table-grey-context.png",
+      "dimensions": [
+        2500,
+        1500
+      ],
+      "SHA-256": "43b5ba8158cf14edb0806ee5ff4cd1a956894ade4e293a6bbb05c78515e98b82"
+    }
+  ],
+  "additional actual opened broad images": [
+    {
+      "image": "knowledge/CHEATSHEET/cases/G030/VI457-native-locator-3-left.png",
+      "SHA-256": "9fd4f84a0b321b49e65efc09d301f17bf2ddd25c64bc94cb4a4bfa38008c32f7"
+    },
+    {
+      "image": "knowledge/CHEATSHEET/cases/G030/VI457-native-locator-2-right.png",
+      "SHA-256": "2f63cff172db07163f6e0ffa70652bbf5a02a8c2e6f5164d674b1c78cfc6e6d4"
+    }
+  ],
+  "source counterparts": [
+    {
+      "edition": "original",
+      "file": "original-language/volume-VI/edition-20261114/sections/comet1826_456b_458a.tex",
+      "SHA-256": "8c2bf1c884eea28497d896ac6fbcdc69ad4efd5ddd0afb5ae58aac06a01b1890",
+      "actual lines": [
+        {
+          "line": 68,
+          "text": "$246\\quad34\\quad52$ & Sch. \\\\"
+        },
+        {
+          "line": 84,
+          "text": "9.96474 & E. \\\\"
+        },
+        {
+          "line": 85,
+          "text": "9.94460 & O. \\\\"
+        }
+      ]
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_VI/english/sections/comet1826_456b_458a.tex",
+      "SHA-256": "ff73515f93d2374c491a825acee6a26b2c991de1f7c9b292f8a9e55b6dbc849c",
+      "actual lines": [
+        {
+          "line": 42,
+          "text": "$246\\quad34\\quad52$ & Sch. \\\\"
+        },
+        {
+          "line": 58,
+          "text": "9.96474 & E. \\\\"
+        },
+        {
+          "line": 59,
+          "text": "9.94460 & O. \\\\"
+        }
+      ]
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_VI/german/sections/comet1826_456b_458a.tex",
+      "SHA-256": "fda2bce9352a03e807ae3130927958283d8dd97bdab97205b25d6ab14b3420e2",
+      "actual lines": [
+        {
+          "line": 42,
+          "text": "$246\\quad34\\quad52$ & Sch. \\\\"
+        },
+        {
+          "line": 58,
+          "text": "9.96474 & E. \\\\"
+        },
+        {
+          "line": 59,
+          "text": "9.94460 & O. \\\\"
+        }
+      ]
+    }
+  ]
+}

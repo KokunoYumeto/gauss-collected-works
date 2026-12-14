@@ -87,13 +87,35 @@ After root independently checked the proof and render, vi_glyphs applied exactly
 
 After the first successful PDF build, the actual review of source leaf 16 exposed the terminal digit of the mean-longitude cell. The native reading is 48; the three source cells had 49. G031 records the two native readers and the exact one-byte change in each edition. The prime and raised-zero atoms remain identical. [A0019_applied_receipt.json](../G031/A0019_applied_receipt.json) preserves the three preimages and resulting bytes. The vi_notation source certificate independently reverses each resulting file to its exact preceding graph hash and replays the one-byte step. This extends the historical notation certificate; it does not rerun or expand that transaction.
 
+## Subsequent bounded review steps
+
+- The actual Summarische article comparisons led to 31 bounded beta-contour changes per edition on leaves 154, 157, 159, 160, 162, 164 and 168. The native readings belong to root and vi_glyphs; the separate source certificate reverses and replays all 31 exact tokens per file, preserving the adjacent superscripts. [A0020_applied_receipt.json](../G031/A0020_applied_receipt.json).
+
+- The one Ceres contour on leaf 228 is reflected through the existing CeresReversed macro. The exact single-token counterpart maps and the independent source replay retain every neighboring byte. [A0022_applied_receipt.json](../G031/A0022_applied_receipt.json).
+
+- The short remote trace in formula 19 on leaf 53 remains displayed. Its SourceUncertain wrapper expands to the entire old first argument, while storing an unselected unprimed reading. The exact current definition and each three-file inverse step are recorded separately. [A0021_applied_receipt.json](../G032/A0021_applied_receipt.json).
+
+The historical notation transaction remains unchanged. Its current graph hash map is extended only by the separately inverted and replayed fragments in [final_source_certificate.json](final_source_certificate.json). These source steps await the separately recorded final PDF reconciliation.
+
+## Retained punctuation after tighter witness comparison
+
+[A0023](A0023_case.md) retains the comma-like principal trace between 94 and 15 on leaf 246, row 19. The initial broad-crop impression and the tight-crop correction are both preserved. The matched grey does not resolve that trace; both readers retain the principal-based source with no byte change.
+
 ## Actual original-PDF comparison receipt
 
-The vi_notation comparison receipt covers **88 source leaves**, **122 actually opened PDF bands**, and **194 actually opened native crops**. It records the assigned 67 contexts above source leaf 250 and the explicitly transferred 21 selected contexts between 119 and 170. Each row gives the precise images, SHA-256 values, source leaf and observed finding; it supplies no whole-page reading credit. The deferred notes were compared at their actual emitted footnote locations.
+The vi_notation comparison receipt covers **132 source leaves**, **217 actually opened PDF bands**, and **371 actually opened native crops**. It records the assigned 67 contexts above source leaf 250 and the explicitly transferred 21 selected contexts between 119 and 170 plus 44 selected contexts between 193 and 249. Each row gives the precise images, SHA-256 values, source leaf and observed finding; it supplies no whole-page reading credit. The deferred notes were compared at their actual emitted footnote locations.
 
 This receipt belongs to the historical PDF with SHA-256 `065f894a82edde235f22cfe0fd59decc42b395bd67594f65e3eb73b98176c7f0`. Its source-leaf 164 and 168 findings explicitly retain the six observed beta-contour mismatches on each leaf under the bounded A0020 work. The native looped forms and the historical PDF's descending-stem forms are described separately. Final build reconciliation and the volume release gate remain distinct records.
 
 The machine receipt is [vi_notation_actual_review.json](../../../../reviews/VI/original/vi_notation_actual_review.json). The human-readable companion gives the same leaf-specific findings and image identities.
+
+## Actual German-PDF comparison receipt
+
+The vi_notation German receipt covers **37 selected source leaves above 350** and **50 actually opened PDF images**. Its **95 native witness identities** are bound to their actual earlier readings in the original-edition receipt; the German rows name that prior receipt explicitly, and additional native openings are credited only where performed. Every selected German PDF region was opened. The findings remain local to the specified titles, formulas, tables and notes.
+
+The restored notice on source leaf 466 was compared in three dedicated clips on PDF pages 774–775. They cover all eight solar rows and five Ceres rows, including the two restored minus signs, the five raised rings and the selected prime groups. The emitted historical note 36 on source leaf 642 was compared in its dedicated PDF-page-1170 footnote crop. The respective supplement manifests are [vi_notation_supplement_manifest.json](../../../../reviews/VI/german/vi_notation_supplement_manifest.json) and [vi_glyphs_supplement_manifest.json](../../../../reviews/VI/german/vi_glyphs_supplement_manifest.json).
+
+This receipt belongs to the PDF with SHA-256 `aa16340fe43750a63c66f5bf93745bb61b8a3402c46d9ce14f33bedec36ca095`. Its selected scopes yielded no additional discrepancy. Final build reconciliation is recorded separately. The machine receipt is [vi_notation_actual_review.json](../../../../reviews/VI/german/vi_notation_actual_review.json); its Markdown companion preserves the same leaf-specific findings and hashes.
 
 ## Reuse rule
 

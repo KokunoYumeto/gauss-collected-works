@@ -59,3 +59,8 @@ The additional50 complete notation-bearing editorial-note files (25 per language
 ## Rule for reuse
 
 Compare the literal contour with its immediate native context and the matched second witness. Preserve a surviving contour when its identity remains undecided. When a second witness supplies the complete character, record the exact local substitution and its counterpart mapping. For an apparent short translation, map complete emitted entry or notice arguments before changing text; a source-file count alone does not establish a missing passage.
+
+
+## Added trace doubt A0021
+
+See `A0021_case.md` and `A0021_applied_receipt.json` for scan53 formula19: the displayed detached mark is preserved by an identity-expanding uncertainty wrapper in all three editions, with two exact finite evaluations recorded separately from its unresolved identity.
