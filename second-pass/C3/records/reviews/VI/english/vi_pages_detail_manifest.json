@@ -1,0 +1,38 @@
+{
+  "PDF": "builds/VI/english/VI_english.pdf",
+  "PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+  "dpi": 600,
+  "scope": "Bounded detail renders only; actual views recorded separately.",
+  "regions": [
+    {
+      "source leaf": 288,
+      "PDF page": 363,
+      "clip points": [
+        100,
+        260,
+        355,
+        318
+      ],
+      "image": "reviews/VI/english/s0288_pdf0363_detail_vi_pages.png",
+      "SHA-256": "9ec50a1bb7cd75b67802669eff50da914f1cf0d695f8a05b2760631c898c18c1",
+      "width": 2126,
+      "height": 484,
+      "scope": "qualified seconds-letter lower trace"
+    },
+    {
+      "source leaf": 296,
+      "PDF page": 380,
+      "clip points": [
+        90,
+        50,
+        228,
+        99
+      ],
+      "image": "reviews/VI/english/s0296_pdf0380_detail_vi_pages.png",
+      "SHA-256": "127c798d33dda7fe4ee9a0d1f1d33df30877b8baeb485e4094a1057e208dd79b",
+      "width": 1150,
+      "height": 409,
+      "scope": "qualified raised time trace"
+    }
+  ]
+}

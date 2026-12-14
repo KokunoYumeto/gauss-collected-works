@@ -505,3 +505,16 @@ The German unchanged-source prefix through `cometa1813_note.tex` compiled to a 3
 - 2026-12-13T22:51:34+00:00, before checkpoint09 preparation: disk free 3,708,010,496 bytes of 20,957,446,144; memory {'MemTotal': '10206448 kB', 'MemAvailable': '9386748 kB', 'SwapFree': '0 kB'}; cgroup memory.max not exposed.
 
 - 2026-12-13T22:51:35+00:00, before streaming GAUSS_STANDARD_CHECK_C3_checkpoint_09: disk free 3,707,990,016 bytes of 20,957,446,144; memory {'MemTotal': '10206448 kB', 'MemAvailable': '9364860 kB', 'SwapFree': '0 kB'}; cgroup memory.max not exposed.
+
+- Checkpoint09 captured2026-12-13T22:51:35Z; saved and verified in four parts with11083 members and10319 current edition/check inputs. Each part is below95MiB. Receipt analysis/checkpoint_09_save_receipt.json records both saves, hashes and local version attributes. All15 current PDFs/logs are included; VI PDFs precede A0019/A0020 and remain under actual review. Next checkpoint due23:36:35 UTC.
+
+- 2026-12-13T23:29:00+00:00, before VI final rebuild preparation after 175 current PDF contexts per edition: disk free 3,439,325,184 bytes of 20,957,446,144; memory {'MemTotal': '10206448 kB', 'MemAvailable': '9347592 kB', 'SwapFree': '0 kB'}; cgroup memory.max not exposed.
+
+- 2026-12-13T23:31:46+00:00, before the build of Volume VI (all available editions): disk free 3,434,106,880 bytes of 20,957,446,144; memory {'MemTotal': '10206448 kB', 'MemAvailable': '9375864 kB', 'SwapFree': '0 kB'}; cgroup memory.max not exposed.
+
+
+## Volume VI final render correspondence
+
+The final 180-leaf manifests contain 2,970 current images. Exact historical geometry, image hashes and worker-receipt texts were captured before rebuilding, with no duplicate old PDF/render tree. The final comparison carries 315 of 319 original, 409 of 413 English and 308 of 316 German actual image identities by identical PNG bytes and geometry. Sixteen previously viewed images require actual new views, and five new source leaves require their first final-build views. All twelve source-53 regions preserve exact visible identity after A0021. The comparison and the recorded destination movements are in `reviews/VI/final_reconciliation/comparison.json`; the actual final review and release gate remain separate. Telegram001 keeps these useful notes/certificates and the current PDFs/logs while omitting reproducible images and obsolete build copies.
+
+- 2026-12-13T23:36:47+00:00, before streaming GAUSS_STANDARD_CHECK_C3_checkpoint_10: disk free 3,426,816,000 bytes of 20,957,446,144; memory {'MemTotal': '10206448 kB', 'MemAvailable': '9362244 kB', 'SwapFree': '0 kB'}; cgroup memory.max not exposed.

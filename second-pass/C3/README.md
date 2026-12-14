@@ -2,19 +2,20 @@
 
 The run GAUSS_STANDARD_CHECK_C3 (GPT-6 Astra in ChatGPT Pro mode; its prompt and package prepared by Claude Opus 5.5 at effort max)
 continued the second pass over this edition. It went through the places that earlier passes had marked for a second look, and the
-places it added itself, 1,993 in all, and checked each against the GDZ scans. Every change rests on a primary reading and an
+places it added itself, 1,996 in all by its checkpoint 10, and checked each against the GDZ scans. Every change rests on a primary reading and an
 independent second reading of the scan. The run also applied the edition's notation standard to the original-language text and both
 translations: the raised zero against the degree ring, the number of primes, and Gauss's looped beta.
 
-## State at its checkpoint 09 (13 December 2026, 22:51 UTC)
+## State at its checkpoint 10 (13 December 2026, 23:37 UTC)
 
 - **Volumes I, II, III and IV are released by the run's own finish check.** Every place of the volume is settled. All three editions
   (original, English, German) were rebuilt with no errors and no missing characters, and each changed region was viewed beside the
   scan. The run's builds had no box overfull by more than 2 pt, except three in the English and one in the German edition of Volume IV.
   This commit fixes those four in the build (see below).
-- 461 of the 1,993 places are recorded so far.
-- **Volume VI is in progress:** all 183 of its places are recorded and its builds succeed, but its final PDF review and finish check
-  are pending. Its changed sources are on the branch
+- 464 of the 1,996 places are recorded so far.
+- **Volume VI is in progress:** all 186 of its places are recorded, and its final builds succeed (1,114 / 1,182 / 1,223 pages,
+  with no errors, no missing characters and no box more than 2 pt too wide). The final reading of the rebuilt regions and the
+  run's finish check are pending. Its changed sources are on the branch
   [`second-pass-c3`](https://github.com/KokunoYumeto/gauss-collected-works/tree/second-pass-c3) until the run releases it.
 - No later volume has been opened.
 
@@ -29,11 +30,12 @@ translations: the raised zero against the degree ring, the number of primes, and
 - **Volume IV, English and German `common.tex`:** a reader-level layout fix, added after the run. The three wide tables of
   `witwen_IV_H.tex` are scaled to the line width, and one paragraph of `superficies_260.tex` (German) gets more emergency
   stretch. No line now runs more than 2 pt into the margin, and the text is unchanged.
-- **`records/`:** the run's own records, as it delivered them.
+- **`records/`:** the run's own records, as it delivered them, updated to its checkpoint 10. Checkpoint 10 changed no file of
+  Volumes I-IV.
 
 | File | What it holds |
 |---|---|
-| `README.md`, `GAUSS_STANDARD_CHECK_C3_checkpoint_0*_out.md` | the run's account of its state, and its note at each checkpoint |
+| `README.md`, `GAUSS_STANDARD_CHECK_C3_checkpoint_*_out.md` | the run's account of its state, and its note at each checkpoint |
 | `PROGRESS_C3.tsv`, `PLACES_DONE.tsv`, `PLACES_ADDED_BY_RUN.tsv` | each place with its outcome, and the places the run added |
 | `CHECK_EVENTS.tsv` | the append-only history of every reading and check: who, when, how |
 | `CHANGES_ORIGINAL.tsv`, `CHANGES_EN.tsv`, `CHANGES_DE.tsv`, `CHANGED_FILES.tsv` | every exact change fragment, and every file it touches |
@@ -45,8 +47,14 @@ translations: the raised zero against the degree ring, the number of primes, and
 
 ## Not in this commit
 
-- **The reader PDFs.** The run built its PDFs from the snapshot, which predates the credit lines of 10 December. New readers of
-  Volumes I-IV are being built from this commit and will replace the assets of the releases.
+- **The run's own PDFs.** They were built from the snapshot, which predates the credit lines of 10 December. The readers
+  were rebuilt from this commit on 14 December 2026 with XeLaTeX, the run's build procedure: all twelve readers of Volumes
+  I-IV (original, English, German), with no TeX errors, no missing characters and no box more than 2 pt too wide.
+  - They replace Volumes I-IV and both collections in the release
+    [gauss-english-german-2026-11-11g](https://github.com/KokunoYumeto/gauss-collected-works/releases/tag/gauss-english-german-2026-11-11g),
+    under the same names, with the editable package.
+  - They are added, dated 20261214, to
+    [gauss-original-language-2026-10-24](https://github.com/KokunoYumeto/gauss-collected-works/releases/tag/gauss-original-language-2026-10-24).
 - **The page images and the run's case files** (`knowledge/`, 169 MB of inventories and receipts). They are in its checkpoint. The
   case files are also on the branch `second-pass-c3`.
 
@@ -61,6 +69,7 @@ translations: the raised zero against the degree ring, the number of primes, and
 - **Our own transcription, corrected:**
   - Volume IV, leaf 485: 22.087 for the printed 33.087.
   - Volume VI, leaf 16: 49 for 48 in a mean longitude.
+  - Volume VI, leaf 228: the Ceres sign in the closing paragraph was set facing the wrong way; it now opens to the right, as printed.
   - Volume VI, leaf 466: a notice on the sun and Ceres was missing from both translations, and two Ceres rows had lost their minus
     signs.
 - See `records/SOURCE_FINDINGS.tsv` and the checkpoint notes for every case.

@@ -1,0 +1,105 @@
+{
+  "volume": "VI",
+  "edition": "original",
+  "worker": "root_final",
+  "PDF": "builds/VI/original/VI_original.pdf",
+  "PDF SHA-256": "883171e250d76d48f44bb98d9c8e29a6a5353a133c7735f79f2779ec791803c0",
+  "scope": "Only the listed actually opened PDF and native images are credited. Findings concern the selected marked regions and confer no whole-page reading credit.",
+  "readings": [
+    {
+      "source leaf": 16,
+      "actual PDF images": [
+        {
+          "source leaf": 16,
+          "PDF page": 15,
+          "clip points": [
+            43.0,
+            312.96002197265625,
+            425.0,
+            588.9600219726562
+          ],
+          "image": "reviews/VI/original/s0016_pdf0015_band02.png",
+          "SHA-256": "823ace7fe51ef344b33094f37ce67b43a21ce5405033a284a1b152cf17ec12a9",
+          "width": 1592,
+          "height": 1150
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI016-native-locator-3-right.png",
+          "SHA-256": "bb1dc5e505bfb0569331407522c469f4fc6f675b3680495c789410f65ebf1f5a"
+        }
+      ],
+      "prior actual native receipts": [],
+      "finding": "Final rebuilt mean longitude is \\(89^{0}\\,20^{\\prime}\\,34^{\\prime\\prime}48\\), with the last digit showing two closed lobes. This agrees with the reopened principal line. The adjacent anomaly \\(328^{0}\\,20^{\\prime}\\,55^{\\prime\\prime}20\\) and the displayed double-prime groups remain legible. A0019 rendered correction confirmed.",
+      "recorded UTC": "2026-12-13T23:35:28+00:00"
+    },
+    {
+      "source leaf": 228,
+      "actual PDF images": [
+        {
+          "source leaf": 228,
+          "PDF page": 250,
+          "clip points": [
+            43.0,
+            40,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/original/s0228_pdf0250_band01.png",
+          "SHA-256": "91519fd09080f93c6d9065097d5071e3a2fd19ed96f2b89cf6d460d1e61ed695",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G031/VI228-ceres-contour-detail.png",
+          "SHA-256": "52fef753947ef89b98113297481f0edde9d36ab5a5c602d1918dd446542d7f5d"
+        }
+      ],
+      "prior actual native receipts": [],
+      "finding": "Final rebuilt Ceres contour has its upper C opening to the right and its crossed vertical stem at the right side, agreeing with the reopened principal detail. The reflected token sits on the original text baseline, followed by the complete ephemeris sentence. A0022 rendered reflection confirmed.",
+      "recorded UTC": "2026-12-13T23:35:28+00:00"
+    },
+    {
+      "source leaf": 157,
+      "actual PDF images": [
+        {
+          "source leaf": 157,
+          "PDF page": 156,
+          "clip points": [
+            43.0,
+            48.96002197265625,
+            425.0,
+            324.96002197265625
+          ],
+          "image": "reviews/VI/original/s0157_pdf0156_band01.png",
+          "SHA-256": "5a93479544e41c1dcd59913f8782c4f03594fe7447deb1dd9eb6baa841438ea7",
+          "width": 1592,
+          "height": 1150
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI157-native-locator-1-left.png",
+          "SHA-256": "420d158770d5010da461b60dfddf06a1101ba74e105ad752950186b703fa9d41"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI157-native-locator-1-right.png",
+          "SHA-256": "3002311c5109dbffdb114920a8cc0b0c3e884b03e050b39cc9f7ee53cc659686"
+        }
+      ],
+      "prior actual native receipts": [],
+      "finding": "Both final A0020 forms have the upper curl and closed lower bowl seen in the reopened principal scan: the third angle-definition row \\(\\varbeta\\), and the displayed \\(\\delta=\\rho\\cos\\varbeta\\). The table rules, adjacent Latin letters, and single prime following \\(r\\) remain separate and legible. Two of the article’s31 corrected beta positions checked here.",
+      "recorded UTC": "2026-12-13T23:35:49+00:00"
+    }
+  ],
+  "source leaves": [
+    16,
+    157,
+    228
+  ],
+  "actual PDF image count": 3,
+  "actual native image count": 4
+}
