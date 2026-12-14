@@ -1,0 +1,148 @@
+{
+  "scope": "Font-cmap and outline inventory; actual rendering and native comparison are separately required.",
+  "font source URL": "https://ftp.gnu.org/gnu/freefont/freefont-ttf-20120503.zip",
+  "archive bytes": 6076197,
+  "archive SHA-256": "7c85baf1bf82a1a1845d1322112bc6ca982221b484e3b3925022e25b5cae89af",
+  "fonts": [
+    {
+      "family": "DejaVu Sans",
+      "file": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+      "font SHA-256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+      "glyphs": [
+        {
+          "code point": "U+260A",
+          "mapped glyph index": 3810,
+          "mapped glyph name": "uni260A",
+          "outline commands SHA-256": "90c239a64e6abe819553882539b3db74d01119116254a32cb2bdd880a64b7ba2",
+          "mapped": true
+        },
+        {
+          "code point": "U+260B",
+          "mapped glyph index": 3811,
+          "mapped glyph name": "uni260B",
+          "outline commands SHA-256": "b6fe93add4b9a0157c83b57af9722dbd1da9c0aae14f6be25cdcba2f1b12cfef",
+          "mapped": true
+        },
+        {
+          "code point": "U+260D",
+          "mapped glyph index": 3813,
+          "mapped glyph name": "uni260D",
+          "outline commands SHA-256": "0c3c104b6deeb7f97b7667748c59e2c22c5b1bcdd5975411fad304826d090437",
+          "mapped": true
+        },
+        {
+          "code point": "U+263D",
+          "mapped glyph index": 3861,
+          "mapped glyph name": "uni263D",
+          "outline commands SHA-256": "1600c3bc356c470f936661500319b61dcc2d72f6511247457840a379b41b0bf9",
+          "mapped": true
+        },
+        {
+          "code point": "U+263F",
+          "mapped glyph index": 3863,
+          "mapped glyph name": "uni263F",
+          "outline commands SHA-256": "2775b22e525b0c08836744044b2cd66ed7642206afc82bb88cf4b68233277279",
+          "mapped": true
+        },
+        {
+          "code point": "U+2641",
+          "mapped glyph index": 3865,
+          "mapped glyph name": "uni2641",
+          "outline commands SHA-256": "0866906bffe5789e649f3019f7eeb02917605567564020e369e53f7af6369b2d",
+          "mapped": true
+        },
+        {
+          "code point": "U+2643",
+          "mapped glyph index": 3867,
+          "mapped glyph name": "uni2643",
+          "outline commands SHA-256": "052c9cba647f6995be756d781f340d0eba6b3d000404e36d15a587aed0b07c3e",
+          "mapped": true
+        },
+        {
+          "code point": "U+2649",
+          "mapped glyph index": 3873,
+          "mapped glyph name": "uni2649",
+          "outline commands SHA-256": "d2f23f3004315d5a250c6758b4958ba91acc028896c8316841e3c2b282a9fcb2",
+          "mapped": true
+        },
+        {
+          "code point": "U+264D",
+          "mapped glyph index": 3877,
+          "mapped glyph name": "uni264D",
+          "outline commands SHA-256": "b4b4e369fe807aa9cfe16a59a91e3675cdb8db443e9ed82c7392276f322c3888",
+          "mapped": true
+        },
+        {
+          "code point": "U+2652",
+          "mapped glyph index": 3882,
+          "mapped glyph name": "uni2652",
+          "outline commands SHA-256": "21ffdd7f081793df615709c6c35ecf36478dd9882e6dd88d29caaca266d61cfa",
+          "mapped": true
+        },
+        {
+          "code point": "U+26B3",
+          "mapped glyph index": 3978,
+          "mapped glyph name": "uni26B3",
+          "outline commands SHA-256": "8a0a5aa5305376401e787cba1f4bb58ca98b5ea3de4e8472b4231a1cc2b9ecaf",
+          "mapped": true
+        },
+        {
+          "code point": "U+26B4",
+          "mapped glyph index": 3979,
+          "mapped glyph name": "uni26B4",
+          "outline commands SHA-256": "0eca8bfdd32399a6f4020dcf701659a0d9cf9e9a2ece27942209b381dbeb2786",
+          "mapped": true
+        },
+        {
+          "code point": "U+26B5",
+          "mapped glyph index": 3980,
+          "mapped glyph name": "uni26B5",
+          "outline commands SHA-256": "0c65b5eff0dd0fc21af1eab0e56d18025e8df642f8606cf63a46da77b62a094f",
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "family": "FreeSerif",
+      "file": "/home/agent/.local/share/fonts/gauss_C3_VI/FreeSerif.ttf",
+      "font SHA-256": "658563c732eafdc851de2b3f38b27d0afcde5674b2f93440971b9693438c6494",
+      "glyphs": [
+        {
+          "code point": "U+03B2",
+          "mapped glyph index": 875,
+          "mapped glyph name": "beta",
+          "outline commands SHA-256": "3e3e114f2142b4259aadd489bade7d6519d021a56cadd15a5664a6c7b70ae919",
+          "mapped": true
+        },
+        {
+          "code point": "U+03D0",
+          "mapped glyph index": 905,
+          "mapped glyph name": "betasymbolgreek",
+          "outline commands SHA-256": "3f7ced852040a1cea61559764e205cbb105a72554d8b84cdb3d2e1dade2fabb8",
+          "mapped": true
+        }
+      ]
+    },
+    {
+      "family": "Liberation Serif",
+      "file": "/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf",
+      "font SHA-256": "9caef765d2e891c10dd73658894f01e660fe0c1c83e0bda7d6edf561d8f623d4",
+      "glyphs": [
+        {
+          "code point": "U+03B2",
+          "mapped glyph index": 868,
+          "mapped glyph name": "beta",
+          "outline commands SHA-256": "2dfde501e40ac3995aec7393f6d088d892833273aeed19490458d1e5adf424b2",
+          "mapped": true
+        },
+        {
+          "code point": "U+03D0",
+          "mapped glyph index": 897,
+          "mapped glyph name": "uni03D0",
+          "outline commands SHA-256": "85c2d0b77fe8015edf74a4a1af1dce42f6d19cd3e5b093bf59e36ceb0cc92963",
+          "mapped": true
+        }
+      ]
+    }
+  ]
+}

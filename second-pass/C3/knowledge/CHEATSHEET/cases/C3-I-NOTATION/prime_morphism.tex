@@ -1,0 +1,35 @@
+\def\BookRunningTitle{C3 notation encoding proof}
+\input{/workspace/scratch/fb4c0b56a585/work/out/repo/original-language/volume-I/common.tex}
+\showboxbreadth=10000
+\showboxdepth=1000
+\newcommand{\Compare}[3]{%
+\begingroup
+\setbox0=\hbox{$#2$}\setbox2=\hbox{$#3$}%
+\typeout{C3PAIR #1 LEFT}\showbox0
+\typeout{C3PAIR #1 RIGHT}\showbox2
+\noindent\texttt{#1}\quad\box0\qquad\box2\par\medskip
+\endgroup}
+\begin{document}
+\pagestyle{empty}
+\Compare{right-1}{x'}{x^{\prime}}
+\Compare{left-1}{{}'f}{{}^{\prime}f}
+\Compare{right-2}{x''}{x^{\prime\prime}}
+\Compare{left-2}{{}''f}{{}^{\prime\prime}f}
+\Compare{right-3}{x'''}{x^{\prime\prime\prime}}
+\Compare{left-3}{{}'''f}{{}^{\prime\prime\prime}f}
+\Compare{right-4}{x''''}{x^{\prime\prime\prime\prime}}
+\Compare{left-4}{{}''''f}{{}^{\prime\prime\prime\prime}f}
+\Compare{right-5}{x'''''}{x^{\prime\prime\prime\prime\prime}}
+\Compare{left-5}{{}'''''f}{{}^{\prime\prime\prime\prime\prime}f}
+\Compare{right-6}{x''''''}{x^{\prime\prime\prime\prime\prime\prime}}
+\Compare{left-6}{{}''''''f}{{}^{\prime\prime\prime\prime\prime\prime}f}
+\Compare{right-7}{x'''''''}{x^{\prime\prime\prime\prime\prime\prime\prime}}
+\Compare{left-7}{{}'''''''f}{{}^{\prime\prime\prime\prime\prime\prime\prime}f}
+\Compare{single-brace}{x^\prime}{x^{\prime}}
+\Compare{zero-brace}{t^0}{t^{0}}
+\Compare{ring-brace}{1^\circ}{1^{\circ}}
+\Compare{combined-letter}{p'^{\mathrm{ti}}}{p^{\prime\mathrm{ti}}}
+\Compare{script-style}{\scriptstyle x'''}{\scriptstyle x^{\prime\prime\prime}}
+\Compare{subscript}{x_i''}{x_i^{\prime\prime}}
+\Compare{math-font}{\mathfrak A'}{\mathfrak A^{\prime}}
+\end{document}

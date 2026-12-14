@@ -1,0 +1,195 @@
+{
+  "worker": "root",
+  "volume": "IV",
+  "pairs": [
+    {
+      "id": "combined-e-list",
+      "old": "e^4,e'^4,e''^4",
+      "new": "e^4,e^{\\prime4},e^{\\prime\\prime4}",
+      "identical actual inner node lines": [
+        "....\\OML/cmm/m/it/10.95 e",
+        "....\\hbox(5.15556+0.0)x4.75006, shifted -3.97366",
+        ".....\\OT1/cmr/m/n/8 4",
+        "....\\OML/cmm/m/it/10.95 ;",
+        "....\\glue(\\thinmuskip) 1.82497",
+        "....\\OML/cmm/m/it/10.95 e",
+        "....\\hbox(5.15556+0.0)x7.05562, shifted -3.97366",
+        ".....\\OMS/cmsy/m/n/8 0",
+        ".....\\OT1/cmr/m/n/8 4",
+        "....\\OML/cmm/m/it/10.95 ;",
+        "....\\glue(\\thinmuskip) 1.82497",
+        "....\\OML/cmm/m/it/10.95 e",
+        "....\\hbox(5.15556+0.0)x9.36118, shifted -3.97366",
+        ".....\\OMS/cmsy/m/n/8 0",
+        ".....\\OMS/cmsy/m/n/8 0",
+        ".....\\OT1/cmr/m/n/8 4"
+      ],
+      "identical dimensions": "wd=46.19594pt; ht=9.12923pt; dp=2.12917pt"
+    },
+    {
+      "id": "combined-e-breaks",
+      "old": "e^4,\\allowbreak e'^4,\\allowbreak e''^4",
+      "new": "e^4,\\allowbreak e^{\\prime4},\\allowbreak e^{\\prime\\prime4}",
+      "identical actual inner node lines": [
+        "....\\OML/cmm/m/it/10.95 e",
+        "....\\hbox(5.15556+0.0)x4.75006, shifted -3.97366",
+        ".....\\OT1/cmr/m/n/8 4",
+        "....\\OML/cmm/m/it/10.95 ;",
+        "....\\penalty 0",
+        "....\\glue(\\thinmuskip) 1.82497",
+        "....\\OML/cmm/m/it/10.95 e",
+        "....\\hbox(5.15556+0.0)x7.05562, shifted -3.97366",
+        ".....\\OMS/cmsy/m/n/8 0",
+        ".....\\OT1/cmr/m/n/8 4",
+        "....\\OML/cmm/m/it/10.95 ;",
+        "....\\penalty 0",
+        "....\\glue(\\thinmuskip) 1.82497",
+        "....\\OML/cmm/m/it/10.95 e",
+        "....\\hbox(5.15556+0.0)x9.36118, shifted -3.97366",
+        ".....\\OMS/cmsy/m/n/8 0",
+        ".....\\OMS/cmsy/m/n/8 0",
+        ".....\\OT1/cmr/m/n/8 4"
+      ],
+      "identical dimensions": "wd=46.19594pt; ht=9.12923pt; dp=2.12917pt"
+    },
+    {
+      "id": "combined-m-breaks",
+      "old": "m^4,\\allowbreak m'^4,\\allowbreak m''^4",
+      "new": "m^4,\\allowbreak m^{\\prime4},\\allowbreak m^{\\prime\\prime4}",
+      "identical actual inner node lines": [
+        "....\\OML/cmm/m/it/10.95 m",
+        "....\\hbox(5.15556+0.0)x4.75006, shifted -3.97366",
+        ".....\\OT1/cmr/m/n/8 4",
+        "....\\OML/cmm/m/it/10.95 ;",
+        "....\\penalty 0",
+        "....\\glue(\\thinmuskip) 1.82497",
+        "....\\OML/cmm/m/it/10.95 m",
+        "....\\hbox(5.15556+0.0)x7.05562, shifted -3.97366",
+        ".....\\OMS/cmsy/m/n/8 0",
+        ".....\\OT1/cmr/m/n/8 4",
+        "....\\OML/cmm/m/it/10.95 ;",
+        "....\\penalty 0",
+        "....\\glue(\\thinmuskip) 1.82497",
+        "....\\OML/cmm/m/it/10.95 m",
+        "....\\hbox(5.15556+0.0)x9.36118, shifted -3.97366",
+        ".....\\OMS/cmsy/m/n/8 0",
+        ".....\\OMS/cmsy/m/n/8 0",
+        ".....\\OT1/cmr/m/n/8 4"
+      ],
+      "identical dimensions": "wd=59.74286pt; ht=9.12923pt; dp=2.12917pt"
+    },
+    {
+      "id": "combined-epsilon",
+      "old": "\\varepsilon^4,\\varepsilon'^4,\\varepsilon''^4",
+      "new": "\\varepsilon^4,\\varepsilon^{\\prime4},\\varepsilon^{\\prime\\prime4}",
+      "identical actual inner node lines": [
+        "....\\OML/cmm/m/it/10.95 \"",
+        "....\\hbox(5.15556+0.0)x4.75006, shifted -3.97366",
+        ".....\\OT1/cmr/m/n/8 4",
+        "....\\OML/cmm/m/it/10.95 ;",
+        "....\\glue(\\thinmuskip) 1.82497",
+        "....\\OML/cmm/m/it/10.95 \"",
+        "....\\hbox(5.15556+0.0)x7.05562, shifted -3.97366",
+        ".....\\OMS/cmsy/m/n/8 0",
+        ".....\\OT1/cmr/m/n/8 4",
+        "....\\OML/cmm/m/it/10.95 ;",
+        "....\\glue(\\thinmuskip) 1.82497",
+        "....\\OML/cmm/m/it/10.95 \"",
+        "....\\hbox(5.15556+0.0)x9.36118, shifted -3.97366",
+        ".....\\OMS/cmsy/m/n/8 0",
+        ".....\\OMS/cmsy/m/n/8 0",
+        ".....\\OT1/cmr/m/n/8 4"
+      ],
+      "identical dimensions": "wd=46.21864pt; ht=9.12923pt; dp=2.12917pt"
+    },
+    {
+      "id": "phantom44-zero",
+      "old": "\\phantom{\\frac1{\\mathfrak{A}^0}+{}}",
+      "new": "\\phantom{\\frac1{\\mathfrak{A}^{0}}+{}}",
+      "identical actual inner node lines": [
+        "....\\hbox(9.46692+4.06392)x25.6907"
+      ],
+      "identical dimensions": "wd=25.6907pt; ht=9.46692pt; dp=4.06392pt"
+    },
+    {
+      "id": "phantom44-zero-prime",
+      "old": "\\phantom{\\frac1{\\mathfrak{A}^0}+\\frac1{\\mathfrak{B}'}+{}}",
+      "new": "\\phantom{\\frac1{\\mathfrak{A}^{0}}+\\frac1{\\mathfrak{B}^{\\prime}}+{}}",
+      "identical actual inner node lines": [
+        "....\\hbox(9.46692+4.06392)x51.2402"
+      ],
+      "identical dimensions": "wd=51.2402pt; ht=9.46692pt; dp=4.06392pt"
+    },
+    {
+      "id": "phantom256-zero",
+      "old": "\\phantom{+g^0q^3}",
+      "new": "\\phantom{+g^{0}q^3}",
+      "identical actual inner node lines": [
+        "....\\hbox(9.12923+2.12917)x28.91357"
+      ],
+      "identical dimensions": "wd=28.91357pt; ht=9.12923pt; dp=2.12917pt"
+    }
+  ],
+  "common live bindings from the three actual logs": {
+    "original": [
+      "prime=\\mathchar\"230",
+      "active@math@prime=macro:->^\\bgroup \\prim@s ",
+      "prim@s=macro:->\\prime \\futurelet \\@let@token \\pr@m@s ",
+      "pr@@@t=macro:#1#2->#2\\egroup ",
+      "phantom=macro:->\\protect \\phantom  ",
+      "ph@nt=macro:->\\ifmmode \\expandafter \\mathpalette \\expandafter \\mathph@nt \\else \\expandafter \\makeph@nt \\fi ",
+      "mathph@nt=macro:#1#2->\\setbox \\z@ \\hbox {$\\m@th #1{#2}$}\\finph@nt ",
+      "finph@nt=macro:->\\setbox \\tw@ \\null \\ifv@ \\ht \\tw@ \\ht \\z@ \\dp \\tw@ \\dp \\z@ \\fi \\ifh@ \\wd \\tw@ \\wd \\z@ \\fi \\leavevmode@ifvmode \\box \\tw@ ",
+      "apostrophe-mathcode=32768",
+      "apostrophe-catcode=12",
+      "textfont0=\"[lmroman10-regular.otf]/OT:script=latn;language=dflt;mapping=tex-text;\" at 10.95pt",
+      "textfont1=cmmi10 at 10.95pt",
+      "textfont2=cmsy10 at 10.95pt",
+      "scriptfont0=\"[lmroman10-regular.otf]/OT:script=latn;language=dflt;mapping=tex-text;\" at 8.0pt",
+      "scriptfont1=cmmi8",
+      "scriptfont2=cmsy8"
+    ],
+    "english": [
+      "prime=\\mathchar\"230",
+      "active@math@prime=macro:->^\\bgroup \\prim@s ",
+      "prim@s=macro:->\\prime \\futurelet \\@let@token \\pr@m@s ",
+      "pr@@@t=macro:#1#2->#2\\egroup ",
+      "phantom=macro:->\\protect \\phantom  ",
+      "ph@nt=macro:->\\ifmmode \\expandafter \\mathpalette \\expandafter \\mathph@nt \\else \\expandafter \\makeph@nt \\fi ",
+      "mathph@nt=macro:#1#2->\\setbox \\z@ \\hbox {$\\m@th #1{#2}$}\\finph@nt ",
+      "finph@nt=macro:->\\setbox \\tw@ \\null \\ifv@ \\ht \\tw@ \\ht \\z@ \\dp \\tw@ \\dp \\z@ \\fi \\ifh@ \\wd \\tw@ \\wd \\z@ \\fi \\leavevmode@ifvmode \\box \\tw@ ",
+      "apostrophe-mathcode=32768",
+      "apostrophe-catcode=12",
+      "textfont0=\"[lmroman10-regular.otf]/OT:script=latn;language=dflt;mapping=tex-text;\" at 10.95pt",
+      "textfont1=cmmi10 at 10.95pt",
+      "textfont2=cmsy10 at 10.95pt",
+      "scriptfont0=\"[lmroman10-regular.otf]/OT:script=latn;language=dflt;mapping=tex-text;\" at 8.0pt",
+      "scriptfont1=cmmi8",
+      "scriptfont2=cmsy8"
+    ],
+    "german": [
+      "prime=\\mathchar\"230",
+      "active@math@prime=macro:->^\\bgroup \\prim@s ",
+      "prim@s=macro:->\\prime \\futurelet \\@let@token \\pr@m@s ",
+      "pr@@@t=macro:#1#2->#2\\egroup ",
+      "phantom=macro:->\\protect \\phantom  ",
+      "ph@nt=macro:->\\ifmmode \\expandafter \\mathpalette \\expandafter \\mathph@nt \\else \\expandafter \\makeph@nt \\fi ",
+      "mathph@nt=macro:#1#2->\\setbox \\z@ \\hbox {$\\m@th #1{#2}$}\\finph@nt ",
+      "finph@nt=macro:->\\setbox \\tw@ \\null \\ifv@ \\ht \\tw@ \\ht \\z@ \\dp \\tw@ \\dp \\z@ \\fi \\ifh@ \\wd \\tw@ \\wd \\z@ \\fi \\leavevmode@ifvmode \\box \\tw@ ",
+      "apostrophe-mathcode=32768",
+      "apostrophe-catcode=12",
+      "textfont0=\"[lmroman10-regular.otf]/OT:script=latn;language=dflt;mapping=tex-text;\" at 10.95pt",
+      "textfont1=cmmi10 at 10.95pt",
+      "textfont2=cmsy10 at 10.95pt",
+      "scriptfont0=\"[lmroman10-regular.otf]/OT:script=latn;language=dflt;mapping=tex-text;\" at 8.0pt",
+      "scriptfont1=cmmi8",
+      "scriptfont2=cmsy8"
+    ]
+  },
+  "proof receipt SHA-256": "798b5e7346fe4fa57a007f0fb1327c550f2fb605944a2f79bfe710e1bfcf805a",
+  "proof log SHA-256": "27de15bbed7a2cd486dbb9916f7f6388b224c285a6756ff3c2ec895294cfd931",
+  "kernel SHA-256": "8420904f06764a8cc2ec81e13215c22fec8e599c269160dcc02ad84507851f32",
+  "argument mapping": "The actual active apostrophe opens one superscript group. prim@s emits one prime atom per apostrophe; pr@@@t appends the immediately following explicit superscript argument to that group. The seven exact old/new inputs above produce identical internal node lines and dimensions.",
+  "phantom mapping": "The actual finph@nt definition outputs a null box with the measured width, height and depth. The three recorded wrapper pairs each contain exactly one empty inner hbox of identical dimensions. Their argument glyphs receive no native printed-glyph reading credit.",
+  "scope": "Independent parsing of existing actual logs and direct kernel reading. This check creates no native-glyph or whole-page reading credit and does not rerun an edition build."
+}

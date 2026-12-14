@@ -46,21 +46,21 @@ kritische Prüfung auszeichnen.
 Wir legen durch den Mittelpunkt der Sonne drei zueinander senkrechte,
 im Übrigen beliebige Ebenen. Die senkrechten Abstände des beobachteten
 Planeten von ihnen nennen wir $x$, $y$, $z$, die Abstände der Erde dagegen
-$x'$, $y'$, $z'$. Ferner setzen wir
+$x^{\prime}$, $y^{\prime}$, $z^{\prime}$. Ferner setzen wir
 \[
 \begin{aligned}
-x'-x&=\Delta\cos\alpha\cos\ObservedBeta\\
-y'-y&=\Delta\sin\alpha\cos\ObservedBeta\\
-z'-z&=\Delta\sin\ObservedBeta
+x^{\prime}-x&=\Delta\cos\alpha\cos\varbeta\\
+y^{\prime}-y&=\Delta\sin\alpha\cos\varbeta\\
+z^{\prime}-z&=\Delta\sin\varbeta
 \end{aligned}
 \]
 Dabei ist $\Delta$ der Abstand des Planeten von der Erde,
-$\ObservedBeta$ die Neigung der vom Planeten zur Erde gezogenen Geraden
+$\varbeta$ die Neigung der vom Planeten zur Erde gezogenen Geraden
 gegen eine durch die Erde gelegte Ebene parallel zur Ebene der
 $z$-Koordinaten und $\alpha$ der Winkel zwischen der Projektion dieser
 Geraden auf diese Ebene und einer durch die Erde gelegten Ebene parallel
 zur Ebene der $y$-Koordinaten. Auf der Himmelskugel bestimmen also $\alpha$
-und $\ObservedBeta$ die geozentrische Position des Planeten in Bezug auf die
+und $\varbeta$ die geozentrische Position des Planeten in Bezug auf die
 Großkreise, die von den Ebenen der $z$-, $y$-, $x$-Koordinaten (genauer:
 von den dazu parallelen Ebenen durch die Erde) gebildet werden. Ebenso
 bestimmen Länge und Breite die Position in Bezug auf die Ekliptik und
@@ -69,45 +69,45 @@ die Äquinoktial- und Solstitialkoluren.
 Aus der Beschaffenheit der Planetenbahn ergeben sich zwei Gleichungen
 zwischen $x$, $y$, $z$. Daher kann man diese drei veränderlichen Größen
 als Funktionen \textit{einer} veränderlichen Größe betrachten, die wir
-mit $t$ bezeichnen und im Übrigen noch offenlassen. Ebenso sollen $x'$,
-$y'$, $z'$ Funktionen der veränderlichen Größe
+mit $t$ bezeichnen und im Übrigen noch offenlassen. Ebenso sollen $x^{\prime}$,
+$y^{\prime}$, $z^{\prime}$ Funktionen der veränderlichen Größe
 \SourceLeaf{113}%
-$t'$ sein. Damit sind $\alpha$ und $\ObservedBeta$ Funktionen beider
-Größen $t$, $t'$. Sie mögen durch die folgenden Differentialgleichungen
+$t^{\prime}$ sein. Damit sind $\alpha$ und $\varbeta$ Funktionen beider
+Größen $t$, $t^{\prime}$. Sie mögen durch die folgenden Differentialgleichungen
 bestimmt sein.
 \[
-\mathrm{d}\alpha=p\mathrm{d}t+p'\mathrm{d}t',\qquad \mathrm{d}\ObservedBeta=q\mathrm{d}t+q'\mathrm{d}t'
+\mathrm{d}\alpha=p\mathrm{d}t+p^{\prime}\mathrm{d}t^{\prime},\qquad \mathrm{d}\varbeta=q\mathrm{d}t+q^{\prime}\mathrm{d}t^{\prime}
 \]
 
 Unter dieser Voraussetzung ist klar, dass bei gleichzeitiger Änderung
-von $t$, $t'$ im Verhältnis $\mathrm{d}t:\mathrm{d}t'=-p':p$ die Größe
-$\alpha$ unverändert bleibt, während $\ObservedBeta$ so lange zu- oder
+von $t$, $t^{\prime}$ im Verhältnis $\mathrm{d}t:\mathrm{d}t^{\prime}=-p^{\prime}:p$ die Größe
+$\alpha$ unverändert bleibt, während $\varbeta$ so lange zu- oder
 abnimmt, bis es einen größten oder kleinsten Wert erreicht hat. Das
-geschieht offenbar, wenn $pq'-qp'=0$ wird. Die Verbindung \textit{aller}
-Werte von $t$ und $t'$ ergibt nun alle möglichen geozentrischen
+geschieht offenbar, wenn $pq^{\prime}-qp^{\prime}=0$ wird. Die Verbindung \textit{aller}
+Werte von $t$ und $t^{\prime}$ ergibt nun alle möglichen geozentrischen
 Positionen des Planeten. Unter allen Verbindungen, die dasselbe
-$\alpha$ ergeben, muss diejenige eintreten, bei der $\ObservedBeta$
+$\alpha$ ergeben, muss diejenige eintreten, bei der $\varbeta$
 einen größten oder kleinsten Wert annimmt, wenn die geozentrische
 Position auf den Grenzen des Zodiakus des Planeten liegen soll.
-Daraus folgt, dass die Bedingungsgleichung $pq'-qp'=0$ diese Grenzen
+Daraus folgt, dass die Bedingungsgleichung $pq^{\prime}-qp^{\prime}=0$ diese Grenzen
 bestimmt.
 
 Durch Differenzieren der obigen Gleichungen erhält man
 \[
 \begin{aligned}
-\mathrm{d}x'-\mathrm{d}x&=\cos\alpha\cos\ObservedBeta\,\mathrm{d}\Delta-\Delta\sin\alpha\cos\ObservedBeta\,\mathrm{d}\alpha-\Delta\cos\alpha\sin\ObservedBeta\,\mathrm{d}\ObservedBeta\\
-\mathrm{d}y'-\mathrm{d}y&=\sin\alpha\cos\ObservedBeta\,\mathrm{d}\Delta+\Delta\cos\alpha\cos\ObservedBeta\,\mathrm{d}\alpha-\Delta\sin\alpha\sin\ObservedBeta\,\mathrm{d}\ObservedBeta\\
-\mathrm{d}z'-\mathrm{d}z&=\sin\ObservedBeta\,\mathrm{d}\Delta+\Delta\cos\ObservedBeta\,\mathrm{d}\ObservedBeta
+\mathrm{d}x^{\prime}-\mathrm{d}x&=\cos\alpha\cos\varbeta\,\mathrm{d}\Delta-\Delta\sin\alpha\cos\varbeta\,\mathrm{d}\alpha-\Delta\cos\alpha\sin\varbeta\,\mathrm{d}\varbeta\\
+\mathrm{d}y^{\prime}-\mathrm{d}y&=\sin\alpha\cos\varbeta\,\mathrm{d}\Delta+\Delta\cos\alpha\cos\varbeta\,\mathrm{d}\alpha-\Delta\sin\alpha\sin\varbeta\,\mathrm{d}\varbeta\\
+\mathrm{d}z^{\prime}-\mathrm{d}z&=\sin\varbeta\,\mathrm{d}\Delta+\Delta\cos\varbeta\,\mathrm{d}\varbeta
 \end{aligned}
 \]
 
 Zusammen mit jenen Gleichungen folgt daraus leicht
 \[
 \begin{gathered}
--\sin\alpha(\mathrm{d}x'-\mathrm{d}x)+\cos\alpha(\mathrm{d}y'-\mathrm{d}y)=\Delta\cos\ObservedBeta\,\mathrm{d}\alpha\\
+-\sin\alpha(\mathrm{d}x^{\prime}-\mathrm{d}x)+\cos\alpha(\mathrm{d}y^{\prime}-\mathrm{d}y)=\Delta\cos\varbeta\,\mathrm{d}\alpha\\
 \begin{aligned}
--\cos\alpha\sin\ObservedBeta(\mathrm{d}x'-\mathrm{d}x)-\sin\alpha\sin\ObservedBeta(\mathrm{d}y'-\mathrm{d}y)&\\
-{}+\cos\ObservedBeta(\mathrm{d}z'-\mathrm{d}z)&=\Delta\mathrm{d}\ObservedBeta
+-\cos\alpha\sin\varbeta(\mathrm{d}x^{\prime}-\mathrm{d}x)-\sin\alpha\sin\varbeta(\mathrm{d}y^{\prime}-\mathrm{d}y)&\\
+{}+\cos\varbeta(\mathrm{d}z^{\prime}-\mathrm{d}z)&=\Delta\mathrm{d}\varbeta
 \end{aligned}
 \end{gathered}
 \]
@@ -115,44 +115,44 @@ Zusammen mit jenen Gleichungen folgt daraus leicht
 Aus den partiellen Differentialen ergibt sich also
 \[
 \begin{aligned}
-\Delta\cos\ObservedBeta\,p\mathrm{d}t&=\sin\alpha\,\mathrm{d}x-\cos\alpha\,\mathrm{d}y\\
-\Delta\cos\ObservedBeta\,p'\mathrm{d}t'&=-\sin\alpha\,\mathrm{d}x'+\cos\alpha\,\mathrm{d}y'\\
-\Delta q\mathrm{d}t&=\cos\alpha\sin\ObservedBeta\,\mathrm{d}x+\sin\alpha\sin\ObservedBeta\,\mathrm{d}y-\cos\ObservedBeta\,\mathrm{d}z\\
-\Delta q'\mathrm{d}t'&=-\cos\alpha\sin\ObservedBeta\,\mathrm{d}x'-\sin\alpha\sin\ObservedBeta\,\mathrm{d}y'+\cos\ObservedBeta\,\mathrm{d}z'
+\Delta\cos\varbeta\,p\mathrm{d}t&=\sin\alpha\,\mathrm{d}x-\cos\alpha\,\mathrm{d}y\\
+\Delta\cos\varbeta\,p^{\prime}\mathrm{d}t^{\prime}&=-\sin\alpha\,\mathrm{d}x^{\prime}+\cos\alpha\,\mathrm{d}y^{\prime}\\
+\Delta q\mathrm{d}t&=\cos\alpha\sin\varbeta\,\mathrm{d}x+\sin\alpha\sin\varbeta\,\mathrm{d}y-\cos\varbeta\,\mathrm{d}z\\
+\Delta q^{\prime}\mathrm{d}t^{\prime}&=-\cos\alpha\sin\varbeta\,\mathrm{d}x^{\prime}-\sin\alpha\sin\varbeta\,\mathrm{d}y^{\prime}+\cos\varbeta\,\mathrm{d}z^{\prime}
 \end{aligned}
 \]
 
-Setzt man diese Werte von $p$, $p'$, $q$, $q'$ in die Bedingungsgleichung
-$pq'=p'q$ ein, so erhält man nach den nötigen Umformungen
+Setzt man diese Werte von $p$, $p^{\prime}$, $q$, $q^{\prime}$ in die Bedingungsgleichung
+$pq^{\prime}=p^{\prime}q$ ein, so erhält man nach den nötigen Umformungen
 \[
 \begin{aligned}
-\cos\alpha\cos\ObservedBeta(\mathrm{d}y'\mathrm{d}z-\mathrm{d}y\,\mathrm{d}z')&+\sin\alpha\cos\ObservedBeta(\mathrm{d}z'\mathrm{d}x-\mathrm{d}z\,\mathrm{d}x')\\
-&+\sin\ObservedBeta(\mathrm{d}x'\mathrm{d}y-\mathrm{d}x\,\mathrm{d}y')=0
+\cos\alpha\cos\varbeta(\mathrm{d}y^{\prime}\mathrm{d}z-\mathrm{d}y\,\mathrm{d}z^{\prime})&+\sin\alpha\cos\varbeta(\mathrm{d}z^{\prime}\mathrm{d}x-\mathrm{d}z\,\mathrm{d}x^{\prime})\\
+&+\sin\varbeta(\mathrm{d}x^{\prime}\mathrm{d}y-\mathrm{d}x\,\mathrm{d}y^{\prime})=0
 \end{aligned}
 \]
 \SourceLeaf{114}%
 oder nach Multiplikation mit $\Delta$
 \[
 \begin{aligned}
-(x'-x)(\mathrm{d}y'\mathrm{d}z-\mathrm{d}y\,\mathrm{d}z')&+(y'-y)(\mathrm{d}z'\mathrm{d}x-\mathrm{d}z\,\mathrm{d}x')\\
-&+(z'-z)(\mathrm{d}x'\mathrm{d}y-\mathrm{d}x\,\mathrm{d}y')=0
+(x^{\prime}-x)(\mathrm{d}y^{\prime}\mathrm{d}z-\mathrm{d}y\,\mathrm{d}z^{\prime})&+(y^{\prime}-y)(\mathrm{d}z^{\prime}\mathrm{d}x-\mathrm{d}z\,\mathrm{d}x^{\prime})\\
+&+(z^{\prime}-z)(\mathrm{d}x^{\prime}\mathrm{d}y-\mathrm{d}x\,\mathrm{d}y^{\prime})=0
 \end{aligned}
 \]
 Diese Gleichung lässt sich noch besser in folgender Form schreiben.
 \[
 \left.\begin{aligned}
-\mathrm{d}x(y'\mathrm{d}z'-z'\mathrm{d}y')&+\mathrm{d}x'(y\,\mathrm{d}z-z\,\mathrm{d}y)\\
-{}+\mathrm{d}y(z'\mathrm{d}x'-x'\mathrm{d}z')&+\mathrm{d}y'(z\,\mathrm{d}x-x\,\mathrm{d}z)\\
-{}+\mathrm{d}z(x'\mathrm{d}y'-y'\mathrm{d}x')&+\mathrm{d}z'(x\,\mathrm{d}y-y\,\mathrm{d}x)
+\mathrm{d}x(y^{\prime}\mathrm{d}z^{\prime}-z^{\prime}\mathrm{d}y^{\prime})&+\mathrm{d}x^{\prime}(y\,\mathrm{d}z-z\,\mathrm{d}y)\\
+{}+\mathrm{d}y(z^{\prime}\mathrm{d}x^{\prime}-x^{\prime}\mathrm{d}z^{\prime})&+\mathrm{d}y^{\prime}(z\,\mathrm{d}x-x\,\mathrm{d}z)\\
+{}+\mathrm{d}z(x^{\prime}\mathrm{d}y^{\prime}-y^{\prime}\mathrm{d}x^{\prime})&+\mathrm{d}z^{\prime}(x\,\mathrm{d}y-y\,\mathrm{d}x)
 \end{aligned}\right\}=0
 \]
 
 Diese Gleichung gibt allgemein den Zusammenhang zwischen den
 Positionen der Erde und des Planeten an, bei denen die geozentrische
 Position des Planeten auf den Grenzen liegt. Man muss darin nur für
-$x$, $y$, $z$ ihre Werte in Abhängigkeit von $t$ und für $x'$, $y'$, $z'$
-ihre Werte in Abhängigkeit von $t'$ einsetzen, wie sie sich jeweils
-aus der Bahn ergeben, um eine endliche Gleichung zwischen $t$ und $t'$
+$x$, $y$, $z$ ihre Werte in Abhängigkeit von $t$ und für $x^{\prime}$, $y^{\prime}$, $z^{\prime}$
+ihre Werte in Abhängigkeit von $t^{\prime}$ einsetzen, wie sie sich jeweils
+aus der Bahn ergeben, um eine endliche Gleichung zwischen $t$ und $t^{\prime}$
 zu erhalten. Es schien die Mühe wert, diese Gleichung durch eine
 allgemeine Analyse herzuleiten. Es ist aber leicht zu zeigen, dass sie
 zugleich die Bedingung dafür ist, \textit{dass die Tangenten an den
@@ -160,32 +160,32 @@ Positionen der Erde und des Planeten in einer Ebene liegen}, und gerade
 diese Bedingung aus den Anforderungen unserer Aufgabe abzuleiten.
 Der Kürze halber gehen wir hier jedoch nicht weiter darauf ein.
 
-Für die Größen $t$, $t'$, die wir bisher offengelassen haben, wählen wir
+Für die Größen $t$, $t^{\prime}$, die wir bisher offengelassen haben, wählen wir
 am bequemsten die heliozentrischen Winkelabstände des Planeten und der
 Erde auf ihren Bahnen von der gemeinsamen Knotenlinie, und zwar vom
 aufsteigenden Knoten der Planetenbahn auf der Erdbahn. Bezeichnen wir
-nun die Abstände des Planeten und der Erde von der Sonne mit $r$, $r'$,
+nun die Abstände des Planeten und der Erde von der Sonne mit $r$, $r^{\prime}$,
 so lassen sich die Koordinaten wie folgt ausdrücken.
 \[
 \begin{aligned}
 x&=r\sin a\sin(t+A)\\
 y&=r\sin b\sin(t+B)\\
 z&=r\sin c\sin(t+C)\\
-x'&=r'\sin a'\sin(t'+A')\\
-y'&=r'\sin b'\sin(t'+B')\\
-z'&=r'\sin c'\sin(t'+C')
+x^{\prime}&=r^{\prime}\sin a^{\prime}\sin(t^{\prime}+A^{\prime})\\
+y^{\prime}&=r^{\prime}\sin b^{\prime}\sin(t^{\prime}+B^{\prime})\\
+z^{\prime}&=r^{\prime}\sin c^{\prime}\sin(t^{\prime}+C^{\prime})
 \end{aligned}
 \]
 
 Dies und die Bedeutung der Konstanten $a$, $A$ usw. lassen sich leicht
 durch Verallgemeinerung der in der \textit{Mon. Corr.} vom Mai 1804
-[S.\,98 d.\,B.] vorgetragenen Untersuchung verstehen. Sind ferner $k$, $k'$
+[S.\,98 d.\,B.] vorgetragenen Untersuchung verstehen. Sind ferner $k$, $k^{\prime}$
 \SourceLeaf{115}%
 die Halbparameter der Kegelschnitte, die der Planet und die Erde
-beschreiben, $e$, $e'$ die Exzentrizitäten und $g$, $g'$ die
+beschreiben, $e$, $e^{\prime}$ die Exzentrizitäten und $g$, $g^{\prime}$ die
 Winkelabstände der Aphele von der Knotenlinie, so ergibt sich
 \[
-r=\frac{k}{1-e\cos(t-g)},\qquad r'=\frac{k'}{1-e'\cos(t'-g')}
+r=\frac{k}{1-e\cos(t-g)},\qquad r^{\prime}=\frac{k^{\prime}}{1-e^{\prime}\cos(t^{\prime}-g^{\prime})}
 \]
 
 Die Rechnung ergibt daraus
@@ -195,8 +195,8 @@ Die Rechnung ergibt daraus
 
 Die Werte von $\mathrm{d}y$, $\mathrm{d}z$ haben eine ähnliche Form.
 Um sie zu erhalten, braucht man nur $a$, $A$ durch $b$, $B$ oder durch
-$c$, $C$ zu ersetzen. Die Werte von $\mathrm{d}x'$, $\mathrm{d}y'$,
-$\mathrm{d}z'$ erhält man aus denen von $\mathrm{d}x$, $\mathrm{d}y$,
+$c$, $C$ zu ersetzen. Die Werte von $\mathrm{d}x^{\prime}$, $\mathrm{d}y^{\prime}$,
+$\mathrm{d}z^{\prime}$ erhält man aus denen von $\mathrm{d}x$, $\mathrm{d}y$,
 $\mathrm{d}z$, indem man die auf den Planeten bezogenen Größen durch
 die entsprechenden Größen für die Erde ersetzt.
 
@@ -221,19 +221,19 @@ Setzt man alle diese Werte ein und formt entsprechend um, so
 erhält die obige Bedingungsgleichung die folgende Gestalt.
 \[
 \begin{aligned}
-&k'\cos a'\sin a\,(\cos(t+A)-e\cos(g+A))\\
-&{}+k'\cos b'\sin b\,(\cos(t+B)-e\cos(g+B))\\
-&{}+k'\cos c'\sin c\,(\cos(t+C)-e\cos(g+C))\\
-&{}+k\cos a\sin a'\,(\cos(t'+A')-e'\cos(g'+A'))\\
-&{}+k\cos b\sin b'\,(\cos(t'+B')-e'\cos(g'+B'))\\
-&{}+k\cos c\sin c'\,(\cos(t'+C')-e'\cos(g'+C'))=0
+&k^{\prime}\cos a^{\prime}\sin a\,(\cos(t+A)-e\cos(g+A))\\
+&{}+k^{\prime}\cos b^{\prime}\sin b\,(\cos(t+B)-e\cos(g+B))\\
+&{}+k^{\prime}\cos c^{\prime}\sin c\,(\cos(t+C)-e\cos(g+C))\\
+&{}+k\cos a\sin a^{\prime}\,(\cos(t^{\prime}+A^{\prime})-e^{\prime}\cos(g^{\prime}+A^{\prime}))\\
+&{}+k\cos b\sin b^{\prime}\,(\cos(t^{\prime}+B^{\prime})-e^{\prime}\cos(g^{\prime}+B^{\prime}))\\
+&{}+k\cos c\sin c^{\prime}\,(\cos(t^{\prime}+C^{\prime})-e^{\prime}\cos(g^{\prime}+C^{\prime}))=0
 \end{aligned}
 \]
 
 Bezeichnet man die Neigung der Planetenbahn gegen die Erdbahn mit
 $i$, so lassen sich die ersten drei Terme dieser Gleichung durch
-geeignete Umformungen in $k'\sin i\,(\cos t-e\cos g)$ und die letzten
-drei in $-k\sin i\,(\cos t'-e'\cos g')$ verwandeln.
+geeignete Umformungen in $k^{\prime}\sin i\,(\cos t-e\cos g)$ und die letzten
+drei in $-k\sin i\,(\cos t^{\prime}-e^{\prime}\cos g^{\prime})$ verwandeln.
 \SourceLeaf{116}%
 Die Umformungen sind an sich leicht, wenn auch etwas umständlich.
 Wir können uns hier ihre Ausführung umso eher ersparen, als wir zum
@@ -242,27 +242,27 @@ offengelassenen Grundebenen, auf die sich die Koordinaten beziehen,
 geeignet wählen. Wir nehmen nämlich für die Ebene der $z$-Koordinaten
 die Ekliptik und wählen die Ebenen der $x$-, $y$-Koordinaten so, dass
 der Pol der ersten in den aufsteigenden Knoten der Planetenbahn fällt,
-der Pol der zweiten dagegen $90^0$ weiter vorwärts auf der Ekliptik
+der Pol der zweiten dagegen $90^{0}$ weiter vorwärts auf der Ekliptik
 liegt. Auf der Seite \textit{dieser} Pole und auf der Nordseite der
 Ekliptik sollen die Koordinaten $x$, $y$, $z$ positiv angesetzt werden.
 Man sieht leicht, dass unter diesen Voraussetzungen gilt
 \[
 \begin{array}{llll}
-a=90^0,&b=90^0+i,&c=i,&C=0\\
-a'=90^0,&b'=90^0.&c'=0,&B'=0
+a=90^{0},&b=90^{0}+i,&c=i,&C=0\\
+a^{\prime}=90^{0},&b^{\prime}=90^{0}.&c^{\prime}=0,&B^{\prime}=0
 \end{array}
 \]
 und somit die obige Gleichung übergeht in
 \[
-k'\sin i\,(\cos t-e\cos g)-k\sin i\,(\cos t'-e'\cos g')=0
+k^{\prime}\sin i\,(\cos t-e\cos g)-k\sin i\,(\cos t^{\prime}-e^{\prime}\cos g^{\prime})=0
 \]
 oder
 \[
-k'(\cos t-e\cos g)=k(\cos t'-e'\cos g')
+k^{\prime}(\cos t-e\cos g)=k(\cos t^{\prime}-e^{\prime}\cos g^{\prime})
 \]
 
 Aus der Theorie der Kegelschnitte lässt sich leicht zeigen, dass
-$\frac{k}{\cos t-e\cos g}$ und $\frac{k'}{\cos t'-e'\cos g'}$ die
+$\frac{k}{\cos t-e\cos g}$ und $\frac{k^{\prime}}{\cos t^{\prime}-e^{\prime}\cos g^{\prime}}$ die
 Abstände der Sonne von den Schnittpunkten der Knotenlinie der beiden
 Bahnen mit den Tangenten an den Positionen des Planeten und der Erde
 angeben. Die soeben gefundene Gleichung zeigt also, dass diese beiden
@@ -283,36 +283,36 @@ Planeten hat gegenüber der Erde oder einem anderen Planeten die Lage,
 die der dritte Fall erfordert.
 \SourceLeaf{117}%
 Kometen dieser Art gibt es dagegen in großer Zahl. Die analytische
-Bedingung für den ersten Fall ist, dass $k-k'$ positiv und ohne
-Rücksicht auf das Vorzeichen größer ist als $k'e\cos g-ke'\cos g'$.
-Im zweiten Fall muss $k'-k$ diese Eigenschaften haben. Im dritten
-Fall muss $k-k'$ oder $k'-k$ ohne Rücksicht auf das Vorzeichen kleiner
-sein als $k'e\cos g-ke'\cos g'$.
+Bedingung für den ersten Fall ist, dass $k-k^{\prime}$ positiv und ohne
+Rücksicht auf das Vorzeichen größer ist als $k^{\prime}e\cos g-ke^{\prime}\cos g^{\prime}$.
+Im zweiten Fall muss $k^{\prime}-k$ diese Eigenschaften haben. Im dritten
+Fall muss $k-k^{\prime}$ oder $k^{\prime}-k$ ohne Rücksicht auf das Vorzeichen kleiner
+sein als $k^{\prime}e\cos g-ke^{\prime}\cos g^{\prime}$.
 
 Im ersten dieser drei Fälle erhält man aus der obigen Gleichung zu
-jedem beliebigen Wert von $t$ zwischen $0^0$ und $360^0$ zwei Werte
-von $t'$. Im zweiten Fall liefert jeder Wert von $t'$ zwei Werte
-von $t$. Der eine Wert von $t'$ (im ersten Fall, bzw. von $t$ im
+jedem beliebigen Wert von $t$ zwischen $0^{0}$ und $360^{0}$ zwei Werte
+von $t^{\prime}$. Im zweiten Fall liefert jeder Wert von $t^{\prime}$ zwei Werte
+von $t$. Der eine Wert von $t^{\prime}$ (im ersten Fall, bzw. von $t$ im
 zweiten) liegt stets zwischen $0$ und $180$, der andere zwischen $180$
-und $360^0$, oder vielmehr innerhalb noch engerer Grenzen, die sich
+und $360^{0}$, oder vielmehr innerhalb noch engerer Grenzen, die sich
 leicht genauer bestimmen lassen. Im ersten Fall entsprechen also
 jeder heliozentrischen Position des Planeten zwei heliozentrische
 Positionen der Erde. Umgekehrt gilt das nicht, denn die Erde kann den
 Planeten nur in zwei getrennten Abschnitten ihrer Bahn auf seinen
 Grenzen sehen. Der eine liegt unterhalb oder südlich der Ebene der
 Planetenbahn, der andere oberhalb oder nördlich davon. Auf der
-nördlichen Grenze ist der Planet nur zu sehen, wenn $t'$ einen seiner
+nördlichen Grenze ist der Planet nur zu sehen, wenn $t^{\prime}$ einen seiner
 möglichen Werte zwischen $0$ und $180$ annimmt, auf der südlichen bei
-einem Wert zwischen $180$ und $360^0$. Ebenso entsprechen im zweiten
+einem Wert zwischen $180$ und $360^{0}$. Ebenso entsprechen im zweiten
 Fall jeder heliozentrischen Position der Erde zwei heliozentrische
 Positionen des Planeten. Umgekehrt gilt das auch hier nicht, denn der
 Planet kann der Erde nur in zwei getrennten Abschnitten seiner Bahn
 auf seinen Grenzen erscheinen, von denen der eine nördlich, der
 andere südlich der Ekliptik liegt. Auf der nördlichen Grenze erscheint
 er bei den Werten zwischen $0$ und $180$, auf der südlichen bei den
-Werten zwischen $180$ und $360^0$.
+Werten zwischen $180$ und $360^{0}$.
 
-Im dritten Fall dagegen können $t$ und $t'$ jeweils nur Werte
+Im dritten Fall dagegen können $t$ und $t^{\prime}$ jeweils nur Werte
 innerhalb bestimmter Grenzen annehmen. Anders gesagt, Erde und
 Planet müssen sich jeweils in einem bestimmten Abschnitt ihrer
 Bahn befinden, wenn die obige Bedingungsgleichung erfüllt sein soll.
@@ -380,9 +380,9 @@ Für \textit{Pallas} setzen wir nach den neuesten Elementen für den
 Anfang des Jahres 1803 (\textit{Mon. Corr.}, März 1804)
 \[
 \begin{array}{rl@{\qquad}rl}
-e&=0.2457396&\varphi&=14^0\;13'\;31''966\\
+e&=0.2457396&\varphi&=14^{0}\;13^{\prime}\;31^{\prime\prime}966\\
 k&=2.602122&&\\
-g&=128^0\;49'\;20''7&&\\
+g&=128^{0}\;49^{\prime}\;20^{\prime\prime}7&&\\
 \AscendingNode&=172\;28\;13.7&i&=34\;38\;1.1
 \end{array}
 \]
@@ -390,25 +390,25 @@ g&=128^0\;49'\;20''7&&\\
 Für die Erde dagegen
 \[
 \begin{array}{rl@{\qquad}rl}
-e'&=0.016792&\varphi&=0^0\;57'\;43''802\\
-k'&=0.999718&&\\
-g'&=107^0\;5'\;39''&&\\
+e^{\prime}&=0.016792&\varphi&=0^{0}\;57^{\prime}\;43^{\prime\prime}802\\
+k^{\prime}&=0.999718&&\\
+g^{\prime}&=107^{0}\;5^{\prime}\;39^{\prime\prime}&&\\
 \mathrm{Aph.}&=279\;33\;52.7&&
 \end{array}
 \]
 
 Setzt man diese Werte ein, so erhält unsere obige Gleichung die Form
 \[
-\cos t'=0.384193\cos t+0.0542514
+\cos t^{\prime}=0.384193\cos t+0.0542514
 \]
 
-Daraus folgt, dass die beiden äußersten Werte von $\cos t'$
-$+0.438444$ und $-0.329942$ sind. Alle möglichen Werte von $t'$
-liegen also entweder zwischen $63^0\;59'\;43''$ und $109^0\;15'\;55''$
-oder zwischen $250^0\;44'\;5''$ und $296^0\;0'\;17''$. Daher kann
+Daraus folgt, dass die beiden äußersten Werte von $\cos t^{\prime}$
+$+0.438444$ und $-0.329942$ sind. Alle möglichen Werte von $t^{\prime}$
+liegen also entweder zwischen $63^{0}\;59^{\prime}\;43^{\prime\prime}$ und $109^{0}\;15^{\prime}\;55^{\prime\prime}$
+oder zwischen $250^{0}\;44^{\prime}\;5^{\prime\prime}$ und $296^{0}\;0^{\prime}\;17^{\prime\prime}$. Daher kann
 \textit{Pallas} der Erde nur dann auf ihren Grenzen erscheinen,
-wenn die heliozentrische Länge der Erde zwischen $236^0\;28'$
-und $281^0\;44'$ oder zwischen $63^0\;12'$ und $180^0\;29'$ liegt,
+wenn die heliozentrische Länge der Erde zwischen $236^{0}\;28^{\prime}$
+und $281^{0}\;44^{\prime}$ oder zwischen $63^{0}\;12^{\prime}$ und $180^{0}\;29^{\prime}$ liegt,
 also etwa vom 18.\,Mai bis 4.\,Juli und vom 26.\,November bis
 9.\,Januar. Im ersten Abschnitt ihrer Bahn liegt die Erde südlich,
 im anderen nördlich der Ebene der Pallasbahn. Daher wird ihr
@@ -419,9 +419,9 @@ auch leicht zeigen, dass \textit{Pallas}
 jedes Jahr zu den angegebenen Zeiten je einmal die nördliche und
 die südliche Grenze berühren muss. --- Um genügend Punkte auf beiden
 Grenzen zu erhalten, nehmen wir für $t$ der Reihe nach alle Werte
-von $0$ bis $360^0$ von $10$ zu $10$ Grad. Kombinieren wir
+von $0$ bis $360^{0}$ von $10$ zu $10$ Grad. Kombinieren wir
 jeden davon mit den beiden zugehörigen, aus der obigen Formel
-zu bestimmenden Werten von $t'$, so leiten wir unmittelbar die
+zu bestimmenden Werten von $t^{\prime}$, so leiten wir unmittelbar die
 entsprechenden geozentrischen Positionen in Rektaszension und
 Deklination ab. Dazu können wir das im genannten Aufsatz erklärte
 Verfahren und die dort bereits berechneten Konstanten verwenden.
@@ -432,7 +432,7 @@ Die folgende Tabelle enthält die Ergebnisse dieser Rechnungen.
 \begin{tabular}{r||rr|rrl||rr|rrl}
 &\multicolumn{5}{c||}{Nördliche Grenze}&\multicolumn{5}{c}{Südliche Grenze}\\
 $t$&\multicolumn{2}{c|}{Rektasz.}&\multicolumn{3}{c||}{Deklination}&\multicolumn{2}{c|}{Rektasz.}&\multicolumn{3}{c}{Deklination.}\\\hline
-$0^0$&$148^0$&$4'$&$12^0$&$56'$&nördl.&$196^0$&$54'$&$7^0$&$12'$&südl.\\
+$0^{\circ}$&$148^{\circ}$&$4^{\prime}$&$12^{\circ}$&$56^{\prime}$&nördl.&$196^{\circ}$&$54^{\prime}$&$7^{\circ}$&$12^{\prime}$&südl.\\
 $10$&$159$&$30$&$15$&$56$&&$205$&$54$&$4$&$26$&\\
 $20$&$171$&$54$&$18$&$55$&&$214$&$15$&$2$&$11$&\\
 $30$&$185$&$6$&$21$&$38$&&$222$&$3$&$0$&$23$&\\
@@ -483,7 +483,7 @@ Rektaszensionen steigen von $5$ zu $5$ Grad.
 \multicolumn{14}{c}{\textit{Zodiakus der Pallas}}\\[4pt]
 &\multicolumn{6}{c||}{Deklination}&&\multicolumn{6}{c}{Deklination}\\
 \shortstack{Rektasz.}&\multicolumn{3}{c|}{\shortstack{der nördlichen\\Grenze}}&\multicolumn{3}{c||}{\shortstack{der südlichen\\Grenze}}&\shortstack{Rektasz.}&\multicolumn{3}{c|}{\shortstack{der nördlichen\\Grenze}}&\multicolumn{3}{c}{\shortstack{der südlichen\\Grenze}}\\\hline
-$0^0$&$6^0$&$48'$&nördl.&$17^0$&$56'$&südl.&$180^0$&$20^0$&$38'$&nördl.&$12^0$&$58'$&südl.\\
+$0^{\circ}$&$6^{\circ}$&$48^{\prime}$&nördl.&$17^{\circ}$&$56^{\prime}$&südl.&$180^{\circ}$&$20^{\circ}$&$38^{\prime}$&nördl.&$12^{\circ}$&$58^{\prime}$&südl.\\
 $5$&$5$&$47$&&$19$&$32$&&$185$&$21$&$37$&&$11$&$12$&\\
 $10$&$4$&$49$&&$21$&$4$&&$190$&$22$&$31$&&$9$&$29$&\\
 $15$&$3$&$54$&&$22$&$33$&&$195$&$23$&$19$&&$7$&$49$&\\
@@ -529,21 +529,21 @@ Für \textit{Ceres} haben wir nach den neuesten Elementen für 1803
 \begin{aligned}
 e&=0.0788941.\\
 k&=2.750681\\
-g&=245^0\;34'\;56''
+g&=245^{0}\;34^{\prime}\;56^{\prime\prime}
 \end{aligned}
 \]
 \SourceLeaf{122}
-Für die Erde gelten $e'$ und $k'$ wie oben sowie $g'=198^0\;35'\;31''$.
+Für die Erde gelten $e^{\prime}$ und $k^{\prime}$ wie oben sowie $g^{\prime}=198^{0}\;35^{\prime}\;31^{\prime\prime}$.
 Daraus ergibt sich die Bedingungsgleichung
 \[
-\cos t'=.\,0.363444\cos t-0.004063
+\cos t^{\prime}=.\,0.363444\cos t-0.004063
 \]
 
-Die Werte von $t'$ liegen also zwischen $68^0\;56'\;16''$ und
-$111^0\;33'\;43''$ sowie zwischen $248^0\;26'\;17''$ und
-$291^0\;3'\;44''$. Die heliozentrische Länge der Erde liegt folglich
-zwischen $149^0\;55'$ und $192^0\;32'$ sowie zwischen $329^0\;25'$
-und $12^0\;2'$. Die Erde kann \textit{Ceres} daher ungefähr nur
+Die Werte von $t^{\prime}$ liegen also zwischen $68^{0}\;56^{\prime}\;16^{\prime\prime}$ und
+$111^{0}\;33^{\prime}\;43^{\prime\prime}$ sowie zwischen $248^{0}\;26^{\prime}\;17^{\prime\prime}$ und
+$291^{0}\;3^{\prime}\;44^{\prime\prime}$. Die heliozentrische Länge der Erde liegt folglich
+zwischen $149^{0}\;55^{\prime}$ und $192^{0}\;32^{\prime}$ sowie zwischen $329^{0}\;25^{\prime}$
+und $12^{0}\;2^{\prime}$. Die Erde kann \textit{Ceres} daher ungefähr nur
 vom 19.\,Februar bis 3.\,April auf ihren nördlichen und vom
 23.\,August bis 6.\,Oktober auf ihren südlichen Grenzen sehen.
 Mit dieser Formel wurden wie zuvor bei \textit{Pallas} auf jeder
@@ -553,7 +553,7 @@ Aufsatz wurden dabei für die Konstanten $a$, $A$ usw. die folgenden
 Werte verwendet.
 \[
 \begin{array}{rcrrr}
-a&=&79^0&30'&5''\\
+a&=&79^{0}&30^{\prime}&5^{\prime\prime}\\
 b&=&114&42&11\\
 c&=&27&7&24\\
 A&=&170&49&4\\
@@ -565,16 +565,16 @@ Bezeichnet $v$ die wahre Anomalie von \textit{Ceres}, so ergeben
 sich die drei Koordinaten aus den folgenden Formeln.
 \[
 \begin{aligned}
-x&=\frac{\alpha\sin(v+56^0\;24'\;0'')}{1-e\cos v}\\[8pt]
-y&=\frac{\ObservedBeta\sin(v+331^0\;17'\;25'')}{1-e\cos v}\\[8pt]
-z&=\frac{\gamma\sin(v+305^0\;11'\;29'')}{1-e\cos v}
+x&=\frac{\alpha\sin(v+56^{0}\;24^{\prime}\;0^{\prime\prime})}{1-e\cos v}\\[8pt]
+y&=\frac{\varbeta\sin(v+331^{0}\;17^{\prime}\;25^{\prime\prime})}{1-e\cos v}\\[8pt]
+z&=\frac{\gamma\sin(v+305^{0}\;11^{\prime}\;29^{\prime\prime})}{1-e\cos v}
 \end{aligned}
 \]
 wobei
 \[
 \begin{aligned}
 \log\alpha&=\log k\sin a=0.432108\\
-\log\ObservedBeta&=\log k\sin b=0.397758\\
+\log\varbeta&=\log k\sin b=0.397758\\
 \log\gamma&=\log k\sin c=0.098319
 \end{aligned}
 \]
@@ -590,7 +590,7 @@ nur die $144$ Punkte an, die auf ähnliche Weise wie bei
 \multicolumn{14}{c}{\textit{Zodiakus der Ceres}}\\[4pt]
 &\multicolumn{6}{c||}{Deklination}&&\multicolumn{6}{c}{Deklination}\\
 \shortstack{Rektasz.}&\multicolumn{3}{c|}{\shortstack{der nördlichen\\Grenze}}&\multicolumn{3}{c||}{\shortstack{der südlichen\\Grenze}}&\shortstack{Rektasz.}&\multicolumn{3}{c|}{\shortstack{der nördlichen\\Grenze}}&\multicolumn{3}{c}{\shortstack{der südlichen\\Grenze}}\\\hline
-$0^0$&$8^0$&$37'$&südl.&$17^0$&$29'$&südl.&$180^0$&$18^0$&$49'$&nördl.&$8^0$&$17'$&nördl.\\
+$0^{\circ}$&$8^{\circ}$&$37^{\prime}$&südl.&$17^{\circ}$&$29^{\prime}$&südl.&$180^{\circ}$&$18^{\circ}$&$49^{\prime}$&nördl.&$8^{\circ}$&$17^{\prime}$&nördl.\\
 $5$&$6$&$15$&&$15$&$13$&&$185$&$16$&$31$&&$5$&$56$&\\
 $10$&$3$&$45$&&$12$&$51$&&$190$&$14$&$5$&&$3$&$28$&\\
 $15$&$1$&$11$&&$10$&$26$&&$195$&$11$&$33$&&$0$&$55$&\\

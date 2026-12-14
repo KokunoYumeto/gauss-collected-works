@@ -1,0 +1,310 @@
+{
+  "scope": "Exact38 beta glyph positions actually read by iii_notation and root; source span selectors for one coordinated local transaction. No edition mutation.",
+  "source spans": [
+    {
+      "leaf": 121,
+      "file": "original-language/volume-III/sections/anzeige_1816_116_121.tex",
+      "line": 286,
+      "start": 11713,
+      "before": "\\[\r\n\\begin{aligned}&T=R^{m-1}\\cos45^0\\bigl(R-\\surd2.(\\alpha A+\\beta B+\\gamma C+\\mathrm{etc.})\\bigr)\\\\\r\n&\\quad+R^{m-1}\\bigl(\\alpha A+A\\cos(45^0+\\varphi)\\bigr)\\\\\r\n&\\quad+R^{m-2}\\bigl(\\beta BR+B\\cos(45^0+2\\varphi)\\bigr)+\\mathrm{etc.}\r\n\\end{aligned}\r\n\\]",
+      "count": 2,
+      "place": "P0758",
+      "primary": "iii_notation",
+      "checker": "root"
+    },
+    {
+      "leaf": 141,
+      "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "line": 481,
+      "start": 18551,
+      "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha,\\beta,\\gamma)&=F\r\n\\end{array}\r\n\\]",
+      "count": 1,
+      "place": "P0523",
+      "primary": "iii_notation",
+      "checker": "root"
+    },
+    {
+      "leaf": 141,
+      "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "line": 486,
+      "start": 18618,
+      "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+1,\\beta,\\gamma)&=F'\r\n\\end{array}\r\n\\]",
+      "count": 1,
+      "place": "P0523",
+      "primary": "iii_notation",
+      "checker": "root"
+    },
+    {
+      "leaf": 141,
+      "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "line": 491,
+      "start": 18688,
+      "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+1,\\beta+1,\\gamma)&=F''\r\n\\end{array}\r\n\\]",
+      "count": 1,
+      "place": "P0523",
+      "primary": "iii_notation",
+      "checker": "root"
+    },
+    {
+      "leaf": 141,
+      "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "line": 496,
+      "start": 18761,
+      "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+1,\\beta+1,\\gamma+1)&=F'''\r\n\\end{array}\r\n\\]",
+      "count": 1,
+      "place": "P0523",
+      "primary": "iii_notation",
+      "checker": "root"
+    },
+    {
+      "leaf": 141,
+      "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "line": 501,
+      "start": 18837,
+      "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+2,\\beta+1,\\gamma+1)&=F''''\r\n\\end{array}\r\n\\]",
+      "count": 1,
+      "place": "P0523",
+      "primary": "iii_notation",
+      "checker": "root"
+    },
+    {
+      "leaf": 141,
+      "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "line": 506,
+      "start": 18914,
+      "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+2,\\beta+2,\\gamma+1)&=F'''''\r\n\\end{array}\r\n\\]",
+      "count": 1,
+      "place": "P0523",
+      "primary": "iii_notation",
+      "checker": "root"
+    },
+    {
+      "leaf": 141,
+      "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "line": 511,
+      "start": 18992,
+      "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+2,\\beta+2,\\gamma+2)&=F''''''\r\n\\end{array}\r\n\\]",
+      "count": 1,
+      "place": "P0523",
+      "primary": "iii_notation",
+      "checker": "root"
+    },
+    {
+      "leaf": 141,
+      "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "line": 517,
+      "start": 19146,
+      "before": "\\[\r\n\\begin{array}{rcl}\r\n\\mathrm{I.}&0=&(\\gamma-\\alpha-1)F-(\\gamma-\\alpha-1-\\beta)F'-\\beta(1-x)F''\r\n\\end{array}\r\n\\]",
+      "count": 2,
+      "place": "P0523",
+      "primary": "iii_notation",
+      "checker": "root"
+    },
+    {
+      "leaf": 141,
+      "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "line": 532,
+      "start": 19476,
+      "before": "\\[\r\n\\begin{array}{rcl}\r\n\\mathrm{IV.}&0=&(\\gamma-\\alpha-1)F'''-(\\gamma-\\alpha-2-\\beta)F''''-(\\beta+1)(1-x)F'''''\r\n\\end{array}\r\n\\]",
+      "count": 2,
+      "place": "P0523",
+      "primary": "iii_notation",
+      "checker": "root"
+    },
+    {
+      "leaf": 142,
+      "file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+      "line": 2,
+      "start": 18,
+      "before": "\\[\r\n\\mathrm{VI.}\\quad 0=\\gamma F-\\gamma(1-x)F''-(\\gamma-\\alpha-\\beta-1)xF'''\r\n\\]",
+      "count": 1,
+      "place": "P0523",
+      "primary": "iii_notation",
+      "checker": "root"
+    },
+    {
+      "leaf": 142,
+      "file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+      "line": 6,
+      "start": 137,
+      "before": "\\[\r\n\\mathrm{VII.}\\quad 0=\\gamma F-(\\gamma-\\alpha-1-\\beta x)F'''-(\\alpha+1)(1-x)F''''\r\n\\]",
+      "count": 1,
+      "place": "P0523",
+      "primary": "iii_notation",
+      "checker": "root"
+    },
+    {
+      "leaf": 142,
+      "file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+      "line": 10,
+      "start": 269,
+      "before": "\\[\r\n\\mathrm{VIII.}\\quad 0=(\\gamma+1)F'''-(\\gamma+1)F''''+(\\beta+1)xF''''''\r\n\\]",
+      "count": 1,
+      "place": "P0523",
+      "primary": "iii_notation",
+      "checker": "root"
+    },
+    {
+      "leaf": 142,
+      "file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+      "line": 14,
+      "start": 389,
+      "before": "\\[\r\n\\begin{aligned}&\\mathrm{IX.}\\quad 0=\\gamma(\\gamma+1)F\\\\&{}-(\\gamma+1)(\\gamma-(\\alpha+\\beta+1)x)F'''\\\\&{}-(\\alpha+1)(\\beta+1)x(1-x)F''''''\\end{aligned}\r\n\\]",
+      "count": 2,
+      "place": "P0523",
+      "primary": "iii_notation",
+      "checker": "root"
+    },
+    {
+      "leaf": 213,
+      "file": "original-language/volume-III/sections/anzeigen_212_215.tex",
+      "line": 48,
+      "start": 3136,
+      "before": "\\[\r\n\\beta+\\beta'u+\\beta''uu+\\beta'''u^3+\\text{etc.}\r\n\\]",
+      "count": 4,
+      "place": "P0523",
+      "primary": "iii_notation",
+      "checker": "root"
+    },
+    {
+      "leaf": 246,
+      "file": "original-language/volume-III/sections/anzeigen_242_251.tex",
+      "line": 178,
+      "start": 9154,
+      "before": "\\[\r\n\\begin{aligned}\r\n\\mathrm{d}x'&=\\xi'\\mathrm{d}x+\\alpha'\\mathrm{d}y+\\beta'\\mathrm{d}y'+\\gamma'\\mathrm{d}y''+\\text{etc.}\\\\\r\n\\mathrm{d}x''&=\\xi''\\mathrm{d}x+\\alpha''\\mathrm{d}y+\\beta''\\mathrm{d}y'+\\gamma''\\mathrm{d}y''+\\text{etc.}\\\\\r\n\\mathrm{d}x'''&=\\xi'''\\mathrm{d}x+\\alpha'''\\mathrm{d}y+\\beta'''\\mathrm{d}y'+\\gamma'''\\mathrm{d}y''+\\text{etc.}\\quad\\text{u.\\,s.\\,w.}\r\n\\end{aligned}\r\n\\]",
+      "count": 3,
+      "place": "P0523",
+      "primary": "iii_notation",
+      "checker": "root"
+    },
+    {
+      "leaf": 208,
+      "file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+      "line": 77,
+      "start": 6668,
+      "before": "$\\beta'-\\beta$",
+      "count": 2,
+      "place": "P0523",
+      "primary": "iii_notation",
+      "checker": "root"
+    },
+    {
+      "leaf": 208,
+      "file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+      "line": 77,
+      "start": 6684,
+      "before": "$\\beta''-\\beta$",
+      "count": 2,
+      "place": "P0523",
+      "primary": "iii_notation",
+      "checker": "root"
+    },
+    {
+      "leaf": 208,
+      "file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+      "line": 77,
+      "start": 6771,
+      "before": "$F(\\alpha,\\beta,\\gamma,x)$",
+      "count": 1,
+      "place": "P0523",
+      "primary": "iii_notation",
+      "checker": "root"
+    },
+    {
+      "leaf": 208,
+      "file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+      "line": 77,
+      "start": 6799,
+      "before": "$F(\\alpha',\\beta',\\gamma',x)$",
+      "count": 1,
+      "place": "P0523",
+      "primary": "iii_notation",
+      "checker": "root"
+    },
+    {
+      "leaf": 208,
+      "file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+      "line": 77,
+      "start": 6830,
+      "before": "$F(\\alpha'',\\beta'',\\gamma'',x)$",
+      "count": 1,
+      "place": "P0523",
+      "primary": "iii_notation",
+      "checker": "root"
+    },
+    {
+      "leaf": 352,
+      "note": 26,
+      "file": "original-language/volume-III/sections/note_native352.tex",
+      "line": 2,
+      "start": 470,
+      "before": "$\\beta'=\\beta''$",
+      "count": 2,
+      "place": "P0522",
+      "primary": "iii_notation",
+      "checker": "root"
+    },
+    {
+      "leaf": 352,
+      "note": 26,
+      "file": "original-language/volume-III/sections/note_native352.tex",
+      "line": 3,
+      "start": 498,
+      "before": "$-\\alpha'\\alpha''-\\beta'\\beta''+\\allowbreak \\gamma'\\gamma''=\\allowbreak -\\alpha'\\alpha'-\\beta'\\beta'+\\allowbreak \\gamma'\\gamma'=1$",
+      "count": 4,
+      "place": "P0522",
+      "primary": "iii_notation",
+      "checker": "root"
+    }
+  ],
+  "counterpart input files": {
+    "english": {
+      "121": [
+        "translations/volume_III/english/sections/anzeige_1816_116_121.tex"
+      ],
+      "141": [
+        "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex"
+      ],
+      "142": [
+        "translations/volume_III/english/sections/sixth_paper11_13_142_144.tex",
+        "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex"
+      ],
+      "208": [
+        "translations/volume_III/english/sections/review1812_206_211.tex"
+      ],
+      "213": [
+        "translations/volume_III/english/sections/review1814_211_215.tex"
+      ],
+      "246": [
+        "translations/volume_III/english/sections/pfaff1815_method_closing_240_250.tex"
+      ],
+      "352": [
+        "translations/volume_III/english/sections/note_native352.tex"
+      ]
+    },
+    "german": {
+      "121": [
+        "translations/volume_III/german/sections/anzeige_1816_116_121.tex"
+      ],
+      "141": [
+        "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex"
+      ],
+      "142": [
+        "translations/volume_III/german/sections/sixth_paper11_13_142_144.tex",
+        "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex"
+      ],
+      "208": [
+        "translations/volume_III/german/sections/review1812_206_211.tex"
+      ],
+      "213": [
+        "translations/volume_III/german/sections/review1814_211_215.tex"
+      ],
+      "246": [
+        "translations/volume_III/german/sections/pfaff1815_method_closing_240_250.tex"
+      ],
+      "352": [
+        "translations/volume_III/german/sections/note_native352.tex"
+      ]
+    }
+  }
+}

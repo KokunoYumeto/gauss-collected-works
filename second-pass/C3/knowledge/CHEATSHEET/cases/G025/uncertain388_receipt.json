@@ -1,0 +1,134 @@
+{
+  "status": "applied after notation transaction",
+  "exact display identity": "\\SourceUncertain{71^{0}}{71} expands literally to71^{0}; macro body#1",
+  "reader": "iii_pages",
+  "checker": "iii_notation",
+  "files": [
+    {
+      "edition": "original",
+      "file": "original-language/volume-III/common.tex",
+      "before sha256": "42a663f849e1d7cddd6ce70c1fe41b1641c13775ecc81d0388624cb00ea9f5a2",
+      "after sha256": "c2736457b97adf7627f50385e105bf6eca5ae865026d132d28d50def7934f236",
+      "exact fragments": [
+        {
+          "volume": "III",
+          "scan page": "388",
+          "file": "original-language/volume-III/common.tex",
+          "line": "68",
+          "before": "\\usepackage{tikz}\r\n",
+          "after": "\\usepackage{tikz}\r\n\\newcommand{\\SourceUncertain}[2]{#1}\r\n",
+          "kind": "uncertainty macro definition",
+          "what the scan shows": "N404 definition copied literally from the established contract. Its two-argument expansion is exactly its first argument; the stored second argument contributes no displayed tokens. Existing common.tex bytes and mixed line endings remain untouched.",
+          "place": "A0003"
+        }
+      ],
+      "inverse recovered notation-final preimage": true,
+      "forward recovered current bytes": true
+    },
+    {
+      "edition": "original",
+      "file": "original-language/volume-III/sections/agm_384_391.tex",
+      "before sha256": "e64e7f5323b573380e952401ff8a00239dd74bdd14d0f3d2e54e573ef2a624a0",
+      "after sha256": "c47f49086362dc91604f27acaff335c1f0bae834fa766955bcd57dbb6facd149",
+      "exact fragments": [
+        {
+          "volume": "III",
+          "scan page": "388",
+          "file": "original-language/volume-III/sections/agm_384_391.tex",
+          "line": "144",
+          "before": "71^{0}",
+          "after": "\\SourceUncertain{71^{0}}{71}",
+          "kind": "doubt marked without display change",
+          "what the scan shows": "Native388 fifth raised-sign candidate after71 in the a-four-prime row is only a broken thin vertical trace; same-copy grey shows no raised mark. The two readers cannot count a readable oval there. N404 retains the existing displayed71-zero and stores71 without a raised sign as the alternative. First four table zero signs are separately readable and unchanged; the native52-minute value stays as printed.",
+          "place": "A0003"
+        }
+      ],
+      "inverse recovered notation-final preimage": true,
+      "forward recovered current bytes": true
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_III/english/common.tex",
+      "before sha256": "baa9ceffbcf4ee7121f296814b975f9dae3bec464c2b0f5c8cbdd950accf9bb4",
+      "after sha256": "50ac3b4a71f3f938dbbdd176c04b8b9dacccffba370c142fdd815900883d3119",
+      "exact fragments": [
+        {
+          "volume": "III",
+          "scan page": "388",
+          "file": "translations/volume_III/english/common.tex",
+          "line": "45",
+          "before": "\\newcommand{\\CurvaArticle}[2]{\\par\\medskip\\Needspace{4\\baselineskip}\\pdfbookmark[1]{Art. #1}{lemn-ii-art-#1}\\centerline{#2}\\nobreak\\smallskip}\n",
+          "after": "\\newcommand{\\CurvaArticle}[2]{\\par\\medskip\\Needspace{4\\baselineskip}\\pdfbookmark[1]{Art. #1}{lemn-ii-art-#1}\\centerline{#2}\\nobreak\\smallskip}\n\\newcommand{\\SourceUncertain}[2]{#1}\n",
+          "kind": "uncertainty macro definition",
+          "why": "N404 definition copied literally from the established contract. Its two-argument expansion is exactly its first argument; the stored second argument contributes no displayed tokens. Existing common.tex bytes and mixed line endings remain untouched.",
+          "place": "A0003"
+        }
+      ],
+      "inverse recovered notation-final preimage": true,
+      "forward recovered current bytes": true
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_III/english/sections/AGM11OPEN_CONTINUATION12_383_388.tex",
+      "before sha256": "41790dff3a42ca85ba22ac10b8b01e8e9753ef06779d9ecbe3d4ddfe33e57710",
+      "after sha256": "1f30087dbe6bc0a0542037e938e20348748e19b23f4d034ec11161f9e16c71e5",
+      "exact fragments": [
+        {
+          "volume": "III",
+          "scan page": "388",
+          "file": "translations/volume_III/english/sections/AGM11OPEN_CONTINUATION12_383_388.tex",
+          "line": "187",
+          "before": "71^{0}",
+          "after": "\\SourceUncertain{71^{0}}{71}",
+          "kind": "doubt marked without display change",
+          "why": "Native388 fifth raised-sign candidate after71 in the a-four-prime row is only a broken thin vertical trace; same-copy grey shows no raised mark. The two readers cannot count a readable oval there. N404 retains the existing displayed71-zero and stores71 without a raised sign as the alternative. First four table zero signs are separately readable and unchanged; the native52-minute value stays as printed.",
+          "place": "A0003"
+        }
+      ],
+      "inverse recovered notation-final preimage": true,
+      "forward recovered current bytes": true
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_III/german/common.tex",
+      "before sha256": "296701641e3aa71f7567bb09950d089b340b94d4712d8086902a60fbd457915d",
+      "after sha256": "086bd816eff024d80ee4650399eff646a34ae3dc05207a029c2c1f3f91db5264",
+      "exact fragments": [
+        {
+          "volume": "III",
+          "scan page": "388",
+          "file": "translations/volume_III/german/common.tex",
+          "line": "45",
+          "before": "\\newcommand{\\CurvaArticle}[2]{\\par\\medskip\\Needspace{4\\baselineskip}\\pdfbookmark[1]{Art. #1}{lemn-ii-art-#1}\\centerline{#2}\\nobreak\\smallskip}\n",
+          "after": "\\newcommand{\\CurvaArticle}[2]{\\par\\medskip\\Needspace{4\\baselineskip}\\pdfbookmark[1]{Art. #1}{lemn-ii-art-#1}\\centerline{#2}\\nobreak\\smallskip}\n\\newcommand{\\SourceUncertain}[2]{#1}\n",
+          "kind": "uncertainty macro definition",
+          "why": "N404 definition copied literally from the established contract. Its two-argument expansion is exactly its first argument; the stored second argument contributes no displayed tokens. Existing common.tex bytes and mixed line endings remain untouched.",
+          "place": "A0003"
+        }
+      ],
+      "inverse recovered notation-final preimage": true,
+      "forward recovered current bytes": true
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_III/german/sections/AGM11OPEN_CONTINUATION12_383_388.tex",
+      "before sha256": "07cabf8d012aed4941f387e55cbf794161f58a144fd6f9ea704380029a0bd65f",
+      "after sha256": "dfbd73dae395affa11261692f4d08f2ea0b2023073b330abc42f1b16d00cc4e0",
+      "exact fragments": [
+        {
+          "volume": "III",
+          "scan page": "388",
+          "file": "translations/volume_III/german/sections/AGM11OPEN_CONTINUATION12_383_388.tex",
+          "line": "187",
+          "before": "71^{0}",
+          "after": "\\SourceUncertain{71^{0}}{71}",
+          "kind": "doubt marked without display change",
+          "why": "Native388 fifth raised-sign candidate after71 in the a-four-prime row is only a broken thin vertical trace; same-copy grey shows no raised mark. The two readers cannot count a readable oval there. N404 retains the existing displayed71-zero and stores71 without a raised sign as the alternative. First four table zero signs are separately readable and unchanged; the native52-minute value stays as printed.",
+          "place": "A0003"
+        }
+      ],
+      "inverse recovered notation-final preimage": true,
+      "forward recovered current bytes": true
+    }
+  ]
+}

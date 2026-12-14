@@ -1,0 +1,367 @@
+{
+  "scope": "Volume III actual prime syntax; no glyph identity asserted by this TeX proof",
+  "actual combined occurrences": 29,
+  "unique combined forms": 5,
+  "pair count": 22,
+  "common path": "out/repo/original-language/volume-III/common.tex",
+  "common sha256": "c3e05fc6ccc044aab99135abf22fadab19441bbf890a57c99e330f3338f73d63",
+  "pairs": [
+    {
+      "id": "right-1",
+      "old": "x'",
+      "new": "x^{\\prime}",
+      "dimensions": "wd=9.06378pt; ht=8.41812pt; dp=0.0pt",
+      "node lines": 3,
+      "identical node lists": true
+    },
+    {
+      "id": "left-1",
+      "old": "{}'f",
+      "new": "{}^{\\prime}f",
+      "dimensions": "wd=9.34517pt; ht=8.41812pt; dp=2.12917pt",
+      "node lines": 5,
+      "identical node lists": true
+    },
+    {
+      "id": "right-2",
+      "old": "x''",
+      "new": "x^{\\prime\\prime}",
+      "dimensions": "wd=11.36934pt; ht=8.41812pt; dp=0.0pt",
+      "node lines": 4,
+      "identical node lists": true
+    },
+    {
+      "id": "left-2",
+      "old": "{}''f",
+      "new": "{}^{\\prime\\prime}f",
+      "dimensions": "wd=11.65073pt; ht=8.41812pt; dp=2.12917pt",
+      "node lines": 6,
+      "identical node lists": true
+    },
+    {
+      "id": "right-3",
+      "old": "x'''",
+      "new": "x^{\\prime\\prime\\prime}",
+      "dimensions": "wd=13.6749pt; ht=8.41812pt; dp=0.0pt",
+      "node lines": 5,
+      "identical node lists": true
+    },
+    {
+      "id": "left-3",
+      "old": "{}'''f",
+      "new": "{}^{\\prime\\prime\\prime}f",
+      "dimensions": "wd=13.95628pt; ht=8.41812pt; dp=2.12917pt",
+      "node lines": 7,
+      "identical node lists": true
+    },
+    {
+      "id": "right-4",
+      "old": "x''''",
+      "new": "x^{\\prime\\prime\\prime\\prime}",
+      "dimensions": "wd=15.98045pt; ht=8.41812pt; dp=0.0pt",
+      "node lines": 6,
+      "identical node lists": true
+    },
+    {
+      "id": "left-4",
+      "old": "{}''''f",
+      "new": "{}^{\\prime\\prime\\prime\\prime}f",
+      "dimensions": "wd=16.26184pt; ht=8.41812pt; dp=2.12917pt",
+      "node lines": 8,
+      "identical node lists": true
+    },
+    {
+      "id": "right-5",
+      "old": "x'''''",
+      "new": "x^{\\prime\\prime\\prime\\prime\\prime}",
+      "dimensions": "wd=18.28601pt; ht=8.41812pt; dp=0.0pt",
+      "node lines": 7,
+      "identical node lists": true
+    },
+    {
+      "id": "left-5",
+      "old": "{}'''''f",
+      "new": "{}^{\\prime\\prime\\prime\\prime\\prime}f",
+      "dimensions": "wd=18.5674pt; ht=8.41812pt; dp=2.12917pt",
+      "node lines": 9,
+      "identical node lists": true
+    },
+    {
+      "id": "right-6",
+      "old": "x''''''",
+      "new": "x^{\\prime\\prime\\prime\\prime\\prime\\prime}",
+      "dimensions": "wd=20.59157pt; ht=8.41812pt; dp=0.0pt",
+      "node lines": 8,
+      "identical node lists": true
+    },
+    {
+      "id": "left-6",
+      "old": "{}''''''f",
+      "new": "{}^{\\prime\\prime\\prime\\prime\\prime\\prime}f",
+      "dimensions": "wd=20.87296pt; ht=8.41812pt; dp=2.12917pt",
+      "node lines": 10,
+      "identical node lists": true
+    },
+    {
+      "id": "explicit-prime-brace",
+      "old": "x^\\prime",
+      "new": "x^{\\prime}",
+      "dimensions": "wd=9.06378pt; ht=8.41812pt; dp=0.0pt",
+      "node lines": 3,
+      "identical node lists": true
+    },
+    {
+      "id": "zero-brace",
+      "old": "x^0",
+      "new": "x^{0}",
+      "dimensions": "wd=11.00829pt; ht=9.12923pt; dp=0.0pt",
+      "node lines": 3,
+      "identical node lists": true
+    },
+    {
+      "id": "ring-brace",
+      "old": "1^\\circ",
+      "new": "1^{\\circ}",
+      "dimensions": "wd=10.22507pt; ht=7.62646pt; dp=0.0pt",
+      "node lines": 3,
+      "identical node lists": true
+    },
+    {
+      "id": "combined-01",
+      "old": "x'''^{\\mathrm{ti}}",
+      "new": "x^{\\prime\\prime\\prime\\mathrm{ti}}",
+      "dimensions": "wd=19.0109pt; ht=9.22966pt; dp=0.0pt",
+      "node lines": 8,
+      "identical node lists": true
+    },
+    {
+      "id": "combined-02",
+      "old": "x'^2",
+      "new": "x^{\\prime2}",
+      "dimensions": "wd=13.31384pt; ht=9.12923pt; dp=0.0pt",
+      "node lines": 4,
+      "identical node lists": true
+    },
+    {
+      "id": "combined-03",
+      "old": "x'^3",
+      "new": "x^{\\prime3}",
+      "dimensions": "wd=13.31384pt; ht=9.12923pt; dp=0.0pt",
+      "node lines": 4,
+      "identical node lists": true
+    },
+    {
+      "id": "combined-04",
+      "old": "x'^4",
+      "new": "x^{\\prime4}",
+      "dimensions": "wd=13.31384pt; ht=9.12923pt; dp=0.0pt",
+      "node lines": 4,
+      "identical node lists": true
+    },
+    {
+      "id": "combined-05",
+      "old": "x'^{\\mathrm{ti}}",
+      "new": "x^{\\prime\\mathrm{ti}}",
+      "dimensions": "wd=14.39978pt; ht=9.22966pt; dp=0.0pt",
+      "node lines": 6,
+      "identical node lists": true
+    },
+    {
+      "id": "script-three",
+      "old": "\\scriptstyle x'''",
+      "new": "\\scriptstyle x^{\\prime\\prime\\prime}",
+      "dimensions": "wd=11.8681pt; ht=6.15668pt; dp=0.0pt",
+      "node lines": 5,
+      "identical node lists": true
+    },
+    {
+      "id": "subscript-two",
+      "old": "x_i''",
+      "new": "x_i^{\\prime\\prime}",
+      "dimensions": "wd=11.36934pt; ht=8.41812pt; dp=3.06699pt",
+      "node lines": 8,
+      "identical node lists": true
+    }
+  ],
+  "artifacts": {
+    "prime_morphism.tex": "54723fcf5c189748a2ae469ff4bb8df4f279ed6d9360c6e73db1d3f836be62c2",
+    "prime_morphism.pdf": "62a3221deeae33397031280ec819eb0b865ef8524d6b46f47cf5e6d73af74399",
+    "prime_morphism.log": "f3c9987708ba3044bf62454a829f9042d3aff9ed9715bb49ad432dc08943d032"
+  },
+  "source occurrences": [
+    {
+      "file": "original-language/volume-III/sections/first_paper_022_023.tex",
+      "page": 23,
+      "line": 56,
+      "old": "'^{\\mathrm{ti}}"
+    },
+    {
+      "file": "original-language/volume-III/sections/first_paper_022_023.tex",
+      "page": 23,
+      "line": 63,
+      "old": "'''^{\\mathrm{ti}}"
+    },
+    {
+      "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+      "page": 362,
+      "line": 5,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+      "page": 362,
+      "line": 5,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+      "page": 362,
+      "line": 17,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+      "page": 362,
+      "line": 23,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+      "page": 362,
+      "line": 23,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+      "page": 362,
+      "line": 30,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+      "page": 362,
+      "line": 30,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+      "page": 362,
+      "line": 30,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+      "page": 362,
+      "line": 36,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+      "page": 362,
+      "line": 36,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+      "page": 362,
+      "line": 40,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+      "page": 362,
+      "line": 40,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+      "page": 362,
+      "line": 40,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+      "page": 362,
+      "line": 45,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+      "page": 362,
+      "line": 45,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+      "page": 362,
+      "line": 45,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+      "page": 362,
+      "line": 49,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+      "page": 362,
+      "line": 49,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+      "page": 362,
+      "line": 49,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+      "page": 362,
+      "line": 49,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-III/sections/lemn_432_441.tex",
+      "page": 437,
+      "line": 270,
+      "old": "'^3"
+    },
+    {
+      "file": "original-language/volume-III/sections/lemn_432_441.tex",
+      "page": 438,
+      "line": 321,
+      "old": "'^3"
+    },
+    {
+      "file": "original-language/volume-III/sections/transscendentes_452_454.tex",
+      "page": 453,
+      "line": 58,
+      "old": "'^4"
+    },
+    {
+      "file": "original-language/volume-III/sections/transscendentes_452_454.tex",
+      "page": 453,
+      "line": 64,
+      "old": "'^3"
+    },
+    {
+      "file": "original-language/volume-III/sections/transscendentes_452_454.tex",
+      "page": 453,
+      "line": 64,
+      "old": "'^3"
+    },
+    {
+      "file": "original-language/volume-III/sections/transscendentes_452_454.tex",
+      "page": 453,
+      "line": 65,
+      "old": "'^3"
+    },
+    {
+      "file": "original-language/volume-III/sections/transscendentes_452_454.tex",
+      "page": 453,
+      "line": 65,
+      "old": "'^3"
+    }
+  ]
+}

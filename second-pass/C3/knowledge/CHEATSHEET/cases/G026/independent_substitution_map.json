@@ -1,0 +1,1081 @@
+{
+  "worker": "iii_pages",
+  "claim id": "C2-III-11",
+  "place": "P0828",
+  "coefficient ring": "Z[a,b,c,d]",
+  "input polynomial": "ab+cd",
+  "input monomial exponent vectors": [
+    [
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      1
+    ]
+  ],
+  "map": "For a substitution word s=(s0,s1,s2,s3), a maps to s0, b to s1, c to s2, d to s3. Each input exponent vector e maps to e_new[j]=sum(e[i] for i with s[i]=VARIABLES[j]); coefficients of equal exponent vectors are added. This is the explicitly defined variable-substitution homomorphism of Z[a,b,c,d].",
+  "equality criterion": "Polynomials are represented by their integer coefficients on the monomial basis. Equal coefficient functions are equal polynomials; the listed three outputs have different coefficients, already at ab, ac and ad respectively.",
+  "listed within-group symmetries": {
+    "swap a,b": "bacd -> ba+cd -> ab+cd",
+    "swap c,d": "abdc -> ab+dc -> ab+cd"
+  },
+  "additional demonstrated symmetry": "cdab -> cd+ab -> coefficient vector (1,0,0,0,0,1), the same vector as abcd",
+  "parameters": {
+    "m": 4,
+    "mu": 4,
+    "nu": 2,
+    "nu-prime": 2
+  },
+  "printed numerator evaluated": 24,
+  "printed denominator evaluated": 4,
+  "printed quotient evaluated": 6,
+  "actual distinct polynomial count": 3,
+  "complete substitution map": [
+    {
+      "input images of (a,b,c,d)": "abcd",
+      "substitution": {
+        "a": "a",
+        "b": "b",
+        "c": "c",
+        "d": "d"
+      },
+      "ordered substituted terms": [
+        "ab",
+        "cd"
+      ],
+      "monomial support with coefficients": [
+        {
+          "exponent vector (a,b,c,d)": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent vector (a,b,c,d)": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "coefficient": 1
+        }
+      ],
+      "coefficient vector in (ab,ac,ad,bc,bd,cd)": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "polynomial": "ab+cd"
+    },
+    {
+      "input images of (a,b,c,d)": "abdc",
+      "substitution": {
+        "a": "a",
+        "b": "b",
+        "c": "d",
+        "d": "c"
+      },
+      "ordered substituted terms": [
+        "ab",
+        "dc"
+      ],
+      "monomial support with coefficients": [
+        {
+          "exponent vector (a,b,c,d)": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent vector (a,b,c,d)": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "coefficient": 1
+        }
+      ],
+      "coefficient vector in (ab,ac,ad,bc,bd,cd)": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "polynomial": "ab+cd"
+    },
+    {
+      "input images of (a,b,c,d)": "acbd",
+      "substitution": {
+        "a": "a",
+        "b": "c",
+        "c": "b",
+        "d": "d"
+      },
+      "ordered substituted terms": [
+        "ac",
+        "bd"
+      ],
+      "monomial support with coefficients": [
+        {
+          "exponent vector (a,b,c,d)": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent vector (a,b,c,d)": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "coefficient": 1
+        }
+      ],
+      "coefficient vector in (ab,ac,ad,bc,bd,cd)": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "polynomial": "ac+bd"
+    },
+    {
+      "input images of (a,b,c,d)": "acdb",
+      "substitution": {
+        "a": "a",
+        "b": "c",
+        "c": "d",
+        "d": "b"
+      },
+      "ordered substituted terms": [
+        "ac",
+        "db"
+      ],
+      "monomial support with coefficients": [
+        {
+          "exponent vector (a,b,c,d)": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent vector (a,b,c,d)": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "coefficient": 1
+        }
+      ],
+      "coefficient vector in (ab,ac,ad,bc,bd,cd)": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "polynomial": "ac+bd"
+    },
+    {
+      "input images of (a,b,c,d)": "adbc",
+      "substitution": {
+        "a": "a",
+        "b": "d",
+        "c": "b",
+        "d": "c"
+      },
+      "ordered substituted terms": [
+        "ad",
+        "bc"
+      ],
+      "monomial support with coefficients": [
+        {
+          "exponent vector (a,b,c,d)": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent vector (a,b,c,d)": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "coefficient vector in (ab,ac,ad,bc,bd,cd)": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "polynomial": "ad+bc"
+    },
+    {
+      "input images of (a,b,c,d)": "adcb",
+      "substitution": {
+        "a": "a",
+        "b": "d",
+        "c": "c",
+        "d": "b"
+      },
+      "ordered substituted terms": [
+        "ad",
+        "cb"
+      ],
+      "monomial support with coefficients": [
+        {
+          "exponent vector (a,b,c,d)": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent vector (a,b,c,d)": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "coefficient vector in (ab,ac,ad,bc,bd,cd)": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "polynomial": "ad+bc"
+    },
+    {
+      "input images of (a,b,c,d)": "bacd",
+      "substitution": {
+        "a": "b",
+        "b": "a",
+        "c": "c",
+        "d": "d"
+      },
+      "ordered substituted terms": [
+        "ba",
+        "cd"
+      ],
+      "monomial support with coefficients": [
+        {
+          "exponent vector (a,b,c,d)": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent vector (a,b,c,d)": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "coefficient": 1
+        }
+      ],
+      "coefficient vector in (ab,ac,ad,bc,bd,cd)": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "polynomial": "ab+cd"
+    },
+    {
+      "input images of (a,b,c,d)": "badc",
+      "substitution": {
+        "a": "b",
+        "b": "a",
+        "c": "d",
+        "d": "c"
+      },
+      "ordered substituted terms": [
+        "ba",
+        "dc"
+      ],
+      "monomial support with coefficients": [
+        {
+          "exponent vector (a,b,c,d)": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent vector (a,b,c,d)": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "coefficient": 1
+        }
+      ],
+      "coefficient vector in (ab,ac,ad,bc,bd,cd)": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "polynomial": "ab+cd"
+    },
+    {
+      "input images of (a,b,c,d)": "bcad",
+      "substitution": {
+        "a": "b",
+        "b": "c",
+        "c": "a",
+        "d": "d"
+      },
+      "ordered substituted terms": [
+        "bc",
+        "ad"
+      ],
+      "monomial support with coefficients": [
+        {
+          "exponent vector (a,b,c,d)": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent vector (a,b,c,d)": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "coefficient vector in (ab,ac,ad,bc,bd,cd)": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "polynomial": "ad+bc"
+    },
+    {
+      "input images of (a,b,c,d)": "bcda",
+      "substitution": {
+        "a": "b",
+        "b": "c",
+        "c": "d",
+        "d": "a"
+      },
+      "ordered substituted terms": [
+        "bc",
+        "da"
+      ],
+      "monomial support with coefficients": [
+        {
+          "exponent vector (a,b,c,d)": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent vector (a,b,c,d)": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "coefficient vector in (ab,ac,ad,bc,bd,cd)": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "polynomial": "ad+bc"
+    },
+    {
+      "input images of (a,b,c,d)": "bdac",
+      "substitution": {
+        "a": "b",
+        "b": "d",
+        "c": "a",
+        "d": "c"
+      },
+      "ordered substituted terms": [
+        "bd",
+        "ac"
+      ],
+      "monomial support with coefficients": [
+        {
+          "exponent vector (a,b,c,d)": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent vector (a,b,c,d)": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "coefficient": 1
+        }
+      ],
+      "coefficient vector in (ab,ac,ad,bc,bd,cd)": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "polynomial": "ac+bd"
+    },
+    {
+      "input images of (a,b,c,d)": "bdca",
+      "substitution": {
+        "a": "b",
+        "b": "d",
+        "c": "c",
+        "d": "a"
+      },
+      "ordered substituted terms": [
+        "bd",
+        "ca"
+      ],
+      "monomial support with coefficients": [
+        {
+          "exponent vector (a,b,c,d)": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent vector (a,b,c,d)": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "coefficient": 1
+        }
+      ],
+      "coefficient vector in (ab,ac,ad,bc,bd,cd)": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "polynomial": "ac+bd"
+    },
+    {
+      "input images of (a,b,c,d)": "cabd",
+      "substitution": {
+        "a": "c",
+        "b": "a",
+        "c": "b",
+        "d": "d"
+      },
+      "ordered substituted terms": [
+        "ca",
+        "bd"
+      ],
+      "monomial support with coefficients": [
+        {
+          "exponent vector (a,b,c,d)": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent vector (a,b,c,d)": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "coefficient": 1
+        }
+      ],
+      "coefficient vector in (ab,ac,ad,bc,bd,cd)": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "polynomial": "ac+bd"
+    },
+    {
+      "input images of (a,b,c,d)": "cadb",
+      "substitution": {
+        "a": "c",
+        "b": "a",
+        "c": "d",
+        "d": "b"
+      },
+      "ordered substituted terms": [
+        "ca",
+        "db"
+      ],
+      "monomial support with coefficients": [
+        {
+          "exponent vector (a,b,c,d)": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent vector (a,b,c,d)": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "coefficient": 1
+        }
+      ],
+      "coefficient vector in (ab,ac,ad,bc,bd,cd)": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "polynomial": "ac+bd"
+    },
+    {
+      "input images of (a,b,c,d)": "cbad",
+      "substitution": {
+        "a": "c",
+        "b": "b",
+        "c": "a",
+        "d": "d"
+      },
+      "ordered substituted terms": [
+        "cb",
+        "ad"
+      ],
+      "monomial support with coefficients": [
+        {
+          "exponent vector (a,b,c,d)": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent vector (a,b,c,d)": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "coefficient vector in (ab,ac,ad,bc,bd,cd)": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "polynomial": "ad+bc"
+    },
+    {
+      "input images of (a,b,c,d)": "cbda",
+      "substitution": {
+        "a": "c",
+        "b": "b",
+        "c": "d",
+        "d": "a"
+      },
+      "ordered substituted terms": [
+        "cb",
+        "da"
+      ],
+      "monomial support with coefficients": [
+        {
+          "exponent vector (a,b,c,d)": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent vector (a,b,c,d)": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "coefficient vector in (ab,ac,ad,bc,bd,cd)": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "polynomial": "ad+bc"
+    },
+    {
+      "input images of (a,b,c,d)": "cdab",
+      "substitution": {
+        "a": "c",
+        "b": "d",
+        "c": "a",
+        "d": "b"
+      },
+      "ordered substituted terms": [
+        "cd",
+        "ab"
+      ],
+      "monomial support with coefficients": [
+        {
+          "exponent vector (a,b,c,d)": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent vector (a,b,c,d)": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "coefficient": 1
+        }
+      ],
+      "coefficient vector in (ab,ac,ad,bc,bd,cd)": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "polynomial": "ab+cd"
+    },
+    {
+      "input images of (a,b,c,d)": "cdba",
+      "substitution": {
+        "a": "c",
+        "b": "d",
+        "c": "b",
+        "d": "a"
+      },
+      "ordered substituted terms": [
+        "cd",
+        "ba"
+      ],
+      "monomial support with coefficients": [
+        {
+          "exponent vector (a,b,c,d)": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent vector (a,b,c,d)": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "coefficient": 1
+        }
+      ],
+      "coefficient vector in (ab,ac,ad,bc,bd,cd)": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "polynomial": "ab+cd"
+    },
+    {
+      "input images of (a,b,c,d)": "dabc",
+      "substitution": {
+        "a": "d",
+        "b": "a",
+        "c": "b",
+        "d": "c"
+      },
+      "ordered substituted terms": [
+        "da",
+        "bc"
+      ],
+      "monomial support with coefficients": [
+        {
+          "exponent vector (a,b,c,d)": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent vector (a,b,c,d)": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "coefficient vector in (ab,ac,ad,bc,bd,cd)": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "polynomial": "ad+bc"
+    },
+    {
+      "input images of (a,b,c,d)": "dacb",
+      "substitution": {
+        "a": "d",
+        "b": "a",
+        "c": "c",
+        "d": "b"
+      },
+      "ordered substituted terms": [
+        "da",
+        "cb"
+      ],
+      "monomial support with coefficients": [
+        {
+          "exponent vector (a,b,c,d)": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent vector (a,b,c,d)": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "coefficient": 1
+        }
+      ],
+      "coefficient vector in (ab,ac,ad,bc,bd,cd)": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "polynomial": "ad+bc"
+    },
+    {
+      "input images of (a,b,c,d)": "dbac",
+      "substitution": {
+        "a": "d",
+        "b": "b",
+        "c": "a",
+        "d": "c"
+      },
+      "ordered substituted terms": [
+        "db",
+        "ac"
+      ],
+      "monomial support with coefficients": [
+        {
+          "exponent vector (a,b,c,d)": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent vector (a,b,c,d)": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "coefficient": 1
+        }
+      ],
+      "coefficient vector in (ab,ac,ad,bc,bd,cd)": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "polynomial": "ac+bd"
+    },
+    {
+      "input images of (a,b,c,d)": "dbca",
+      "substitution": {
+        "a": "d",
+        "b": "b",
+        "c": "c",
+        "d": "a"
+      },
+      "ordered substituted terms": [
+        "db",
+        "ca"
+      ],
+      "monomial support with coefficients": [
+        {
+          "exponent vector (a,b,c,d)": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent vector (a,b,c,d)": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "coefficient": 1
+        }
+      ],
+      "coefficient vector in (ab,ac,ad,bc,bd,cd)": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "polynomial": "ac+bd"
+    },
+    {
+      "input images of (a,b,c,d)": "dcab",
+      "substitution": {
+        "a": "d",
+        "b": "c",
+        "c": "a",
+        "d": "b"
+      },
+      "ordered substituted terms": [
+        "dc",
+        "ab"
+      ],
+      "monomial support with coefficients": [
+        {
+          "exponent vector (a,b,c,d)": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent vector (a,b,c,d)": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "coefficient": 1
+        }
+      ],
+      "coefficient vector in (ab,ac,ad,bc,bd,cd)": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "polynomial": "ab+cd"
+    },
+    {
+      "input images of (a,b,c,d)": "dcba",
+      "substitution": {
+        "a": "d",
+        "b": "c",
+        "c": "b",
+        "d": "a"
+      },
+      "ordered substituted terms": [
+        "dc",
+        "ba"
+      ],
+      "monomial support with coefficients": [
+        {
+          "exponent vector (a,b,c,d)": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "coefficient": 1
+        },
+        {
+          "exponent vector (a,b,c,d)": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "coefficient": 1
+        }
+      ],
+      "coefficient vector in (ab,ac,ad,bc,bd,cd)": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "polynomial": "ab+cd"
+    }
+  ],
+  "fibres": {
+    "ab+cd": [
+      "abcd",
+      "abdc",
+      "bacd",
+      "badc",
+      "cdab",
+      "cdba",
+      "dcab",
+      "dcba"
+    ],
+    "ac+bd": [
+      "acbd",
+      "acdb",
+      "bdac",
+      "bdca",
+      "cabd",
+      "cadb",
+      "dbac",
+      "dbca"
+    ],
+    "ad+bc": [
+      "adbc",
+      "adcb",
+      "bcad",
+      "bcda",
+      "cbad",
+      "cbda",
+      "dabc",
+      "dacb"
+    ]
+  },
+  "scope": "Finite example only. No replacement general theorem is asserted and no edition text is modified."
+}

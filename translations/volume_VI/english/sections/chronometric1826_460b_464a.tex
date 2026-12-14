@@ -10,69 +10,69 @@ Astronomische Nachrichten. Vol. V. No. 110. cols. 227\,..\,234. November 1826.\\
 \rule{0.55\linewidth}{0.4pt}
 \end{center}
 
-Let $\theta, \theta', \theta''\ldots$ be the times ($n$ in all) when the chronometer was ahead of the local times at places of longitudes $x, x', x''$ etc. by the differences $a, a', a''$ etc. I assume that the readings $\theta, \theta', \theta''$ etc. have already been reduced to a single place. Thus if the daily rate of the chronometer is $=u$, one would have the $n-1$ equations if the chronometer were perfect.
+Let $\theta, \theta^{\prime}, \theta^{\prime\prime}\ldots$ be the times ($n$ in all) when the chronometer was ahead of the local times at places of longitudes $x, x^{\prime}, x^{\prime\prime}$ etc. by the differences $a, a^{\prime}, a^{\prime\prime}$ etc. I assume that the readings $\theta, \theta^{\prime}, \theta^{\prime\prime}$ etc. have already been reduced to a single place. Thus if the daily rate of the chronometer is $=u$, one would have the $n-1$ equations if the chronometer were perfect.
 
 \[
-a-\theta u-x = a'-\theta' u-x' = a''-\theta'' u-x'' = a'''-\theta''' u-x''' = \text{etc.}
+a-\theta u-x = a^{\prime}-\theta^{\prime} u-x^{\prime} = a^{\prime\prime}-\theta^{\prime\prime} u-x^{\prime\prime} = a^{\prime\prime\prime}-\theta^{\prime\prime\prime} u-x^{\prime\prime\prime} = \text{etc.}
 \]
 
 \begingroup\rightskip=0pt plus 1em
-For these equations to suffice to determine the unknown quantities $u, x, x', x''$ etc., one of the quantities $x, x', x''$ etc. is taken as given, and it is assumed that observations were made twice at at least one place, so that two of the quantities $x, x', x''$ etc. are identical. If no more than two are identical, the problem is fully determined. Otherwise it is overdetermined, and the unknown quantities must then be chosen so that the $n-1$ equations\par\endgroup
+For these equations to suffice to determine the unknown quantities $u, x, x^{\prime}, x^{\prime\prime}$ etc., one of the quantities $x, x^{\prime}, x^{\prime\prime}$ etc. is taken as given, and it is assumed that observations were made twice at at least one place, so that two of the quantities $x, x^{\prime}, x^{\prime\prime}$ etc. are identical. If no more than two are identical, the problem is fully determined. Otherwise it is overdetermined, and the unknown quantities must then be chosen so that the $n-1$ equations\par\endgroup
 
 \[
 \begin{aligned}
-0 &= a-a'+(\theta'-\theta)u-x+x'\\
-0 &= a'-a''+(\theta''-\theta')u-x'+x''\\
-0 &= a''-a'''+(\theta'''-\theta'')u-x''+x''' \quad \text{etc.}
+0 &= a-a^{\prime}+(\theta^{\prime}-\theta)u-x+x^{\prime}\\
+0 &= a^{\prime}-a^{\prime\prime}+(\theta^{\prime\prime}-\theta^{\prime})u-x^{\prime}+x^{\prime\prime}\\
+0 &= a^{\prime\prime}-a^{\prime\prime\prime}+(\theta^{\prime\prime\prime}-\theta^{\prime\prime})u-x^{\prime\prime}+x^{\prime\prime\prime} \quad \text{etc.}
 \end{aligned}
 \]
 \noindent are satisfied as closely as possible, since the imperfections that all chronometers invariably have will make it impossible to satisfy them all exactly. But these equations clearly must not be given equal weights, for the quantities
 
 \[
 \begin{aligned}
-&a-a'+(\theta'-\theta)u-x+x'\\
-&a'-a''+(\theta''-\theta')u-x'+x''
+&a-a^{\prime}+(\theta^{\prime}-\theta)u-x+x^{\prime}\\
+&a^{\prime}-a^{\prime\prime}+(\theta^{\prime\prime}-\theta^{\prime})u-x^{\prime}+x^{\prime\prime}
 \end{aligned}
 \]
-\noindent express only the sums of all deviations from the mean rate of the chronometer during the intervals $\theta'-\theta$, $\theta''-\theta'$, and so on. For a good chronometer, to which one can indeed assign a mean rate free of gradually increasing changes in one direction, the mean value to be expected for such a sum must be taken as proportional to the square root of the interval.
+\noindent express only the sums of all deviations from the mean rate of the chronometer during the intervals $\theta^{\prime}-\theta$, $\theta^{\prime\prime}-\theta^{\prime}$, and so on. For a good chronometer, to which one can indeed assign a mean rate free of gradually increasing changes in one direction, the mean value to be expected for such a sum must be taken as proportional to the square root of the interval.
 
 \Needspace{3\baselineskip}
 \SourceLeaf{461}
-Thus, in treating the equations above by the method of least squares, one must assign them unequal weights inversely proportional to the intervals $\theta'-\theta$, $\theta''-\theta'$, $\theta'''-\theta''$, etc.
+Thus, in treating the equations above by the method of least squares, one must assign them unequal weights inversely proportional to the intervals $\theta^{\prime}-\theta$, $\theta^{\prime\prime}-\theta^{\prime}$, $\theta^{\prime\prime\prime}-\theta^{\prime\prime}$, etc.
 
-Solving the equations then presents no difficulty and yields both the most plausible values of $u, x, x', x''$ etc. and their relative reliability. I add a few remarks on this.
+Solving the equations then presents no difficulty and yields both the most plausible values of $u, x, x^{\prime}, x^{\prime\prime}$ etc. and their relative reliability. I add a few remarks on this.
 
 1) If the first and last observations were made at the same place, the most plausible value of $u$ is exactly the one that follows from comparing those two observations alone. The calculation then becomes extraordinarily simple, because an easily proved theorem permits direct substitution of this most plausible value of $u$ into the equations or, equivalently, reduction of all the observed chronometer times to those of an imaginary chronometer whose lead would be $=0$.
 
-2) If the equations are simply given the weights $\dfrac{1}{\theta'-\theta}$, $\dfrac{1}{\theta''-\theta'}$, the unit underlying the weights found for the final longitude determinations is the accuracy one would expect with \emph{this} chronometer in determining a difference in longitude after an interval of one day, with its rate known (provided that the times $\theta, \theta', \theta''$ are expressed in days). To compare the results of \emph{different} chronometers of unequal quality, however, a further factor must be included that depends on the quality of each chronometer. To find it, set the values of the quantities
+2) If the equations are simply given the weights $\dfrac{1}{\theta^{\prime}-\theta}$, $\dfrac{1}{\theta^{\prime\prime}-\theta^{\prime}}$, the unit underlying the weights found for the final longitude determinations is the accuracy one would expect with \emph{this} chronometer in determining a difference in longitude after an interval of one day, with its rate known (provided that the times $\theta, \theta^{\prime}, \theta^{\prime\prime}$ are expressed in days). To compare the results of \emph{different} chronometers of unequal quality, however, a further factor must be included that depends on the quality of each chronometer. To find it, set the values of the quantities
 
 \[
 \begin{aligned}
-&a-a'+(\theta'-\theta)u-x+x'\\
-&a'-a''+(\theta''-\theta')u-x'+x''\\
-&a''-a'''+(\theta'''-\theta'')u-x''+x''' \quad \text{etc.}
+&a-a^{\prime}+(\theta^{\prime}-\theta)u-x+x^{\prime}\\
+&a^{\prime}-a^{\prime\prime}+(\theta^{\prime\prime}-\theta^{\prime})u-x^{\prime}+x^{\prime\prime}\\
+&a^{\prime\prime}-a^{\prime\prime\prime}+(\theta^{\prime\prime\prime}-\theta^{\prime\prime})u-x^{\prime\prime}+x^{\prime\prime\prime} \quad \text{etc.}
 \end{aligned}
 \]
-\noindent after substituting the most plausible values found for $u, x, x', x''$ etc., $=\lambda, \lambda', \lambda''$ etc. and
+\noindent after substituting the most plausible values found for $u, x, x^{\prime}, x^{\prime\prime}$ etc., $=\lambda, \lambda^{\prime}, \lambda^{\prime\prime}$ etc. and
 
 \[
-\frac{\lambda\lambda}{\theta'-\theta} + \frac{\lambda'\lambda'}{\theta''-\theta'} + \frac{\lambda''\lambda''}{\theta'''-\theta''} + \text{etc.} = S
+\frac{\lambda\lambda}{\theta^{\prime}-\theta} + \frac{\lambda^{\prime}\lambda^{\prime}}{\theta^{\prime\prime}-\theta^{\prime}} + \frac{\lambda^{\prime\prime}\lambda^{\prime\prime}}{\theta^{\prime\prime\prime}-\theta^{\prime\prime}} + \text{etc.} = S
 \]
 
-Let $\nu$ also be the total number of quantities that were unknown, and let $m=\BareRoot{\dfrac{S'}{n-\nu-1}}$. The factor specific to each chronometer is then proportional to $\dfrac{1}{mm}$ or $\dfrac{n-\nu-1}{S}$. One may regard $m$ as the mean deviation from the mean rate to be expected after an interval of one day.
+Let $\nu$ also be the total number of quantities that were unknown, and let $m=\BareRoot{\dfrac{S^{\prime}}{n-\nu-1}}$. The factor specific to each chronometer is then proportional to $\dfrac{1}{mm}$ or $\dfrac{n-\nu-1}{S}$. One may regard $m$ as the mean deviation from the mean rate to be expected after an interval of one day.
 
 3) The rules above apply to a chronometer whose rate shows no appreciable progressive change. If the opposite is the case and the series of observations is not excessively long, one may be content to assume a change in the daily rate proportional to time. One more unknown quantity must then be introduced, and the equations take the following form:
 
 \[
 \begin{aligned}
-0 &= a-a'+(\theta'-\theta)u+(\theta'\theta'-\theta\theta)v-x+x'\\
-0 &= a'-a''+(\theta''-\theta')u+(\theta''\theta''-\theta'\theta')v-x'+x''\\
-0 &= a''-a'''+(\theta'''-\theta'')u+(\theta'''\theta'''-\theta''\theta'')v-x''+x'''\\
+0 &= a-a^{\prime}+(\theta^{\prime}-\theta)u+(\theta^{\prime}\theta^{\prime}-\theta\theta)v-x+x^{\prime}\\
+0 &= a^{\prime}-a^{\prime\prime}+(\theta^{\prime\prime}-\theta^{\prime})u+(\theta^{\prime\prime}\theta^{\prime\prime}-\theta^{\prime}\theta^{\prime})v-x^{\prime}+x^{\prime\prime}\\
+0 &= a^{\prime\prime}-a^{\prime\prime\prime}+(\theta^{\prime\prime\prime}-\theta^{\prime\prime})u+(\theta^{\prime\prime\prime}\theta^{\prime\prime\prime}-\theta^{\prime\prime}\theta^{\prime\prime})v-x^{\prime\prime}+x^{\prime\prime\prime}\\
 &\text{etc.}
 \end{aligned}
 \]
 
-4) It would hardly be advisable to go further and introduce yet another unknown quantity and terms of the form $(\theta'^3-\theta^3)w$. I would prefer to exclude altogether, along with others, chronometers that show large, distinct changes in their mean rate that are themselves irregular. Their results are much less accurate, and it is much harder to express their \SourceLeaf{462}accuracy numerically for comparison. I therefore do not dwell here on the much more complicated theory of such cases, since the foregoing will suffice in the present case.
+4) It would hardly be advisable to go further and introduce yet another unknown quantity and terms of the form $(\theta^{\prime3}-\theta^3)w$. I would prefer to exclude altogether, along with others, chronometers that show large, distinct changes in their mean rate that are themselves irregular. Their results are much less accurate, and it is much harder to express their \SourceLeaf{462}accuracy numerically for comparison. I therefore do not dwell here on the much more complicated theory of such cases, since the foregoing will suffice in the present case.
 
 4) As for solving the equations by the method of least squares, it may be worth recalling that in most cases it is best to write each unknown quantity as the sum of a known part (as close an approximation as possible) and an unknown part (thus a very small one). This advice has been given repeatedly elsewhere, and the advantage of this method is evident in itself. Still, it seemed worth recalling because I see it is often forgotten, which makes numerical calculations unnecessarily difficult and mistakes more likely.
 

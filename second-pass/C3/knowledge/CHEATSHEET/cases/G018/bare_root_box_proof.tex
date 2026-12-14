@@ -1,0 +1,65 @@
+\documentclass[11pt,oneside,openany]{book}
+\usepackage[paperwidth=7in,paperheight=10in,inner=0.72in,outer=0.72in,top=0.75in,bottom=0.78in,headheight=14pt]{geometry}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf,SmallCapsFont=lmromancaps10-regular.otf]
+\usepackage{amsmath,amssymb,graphicx,array,microtype,fancyhdr,needspace}
+\usepackage{tabularx,pdflscape,longtable}
+\usepackage[unicode,hidelinks]{hyperref}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0pt plus 0.3pt}
+\setlength{\emergencystretch}{1.2em}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\nouppercase{\BookRunningTitle}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.25pt}
+\newcommand{\SourceLeaf}[1]{\hypertarget{native-#1}{}\label{native-#1}}
+\newcommand{\BookRule}[1]{\par\smallskip\centerline{\rule{#1}{0.35pt}}\smallskip}
+\newcommand{\Article}[1]{\par\smallskip\centerline{\textbf{#1.}}\nobreak\smallskip}
+\newcommand{\GaussFourDots}{\mathinner{\ldotp\ldotp\ldotp\ldotp}}
+\newcommand{\HistoricalNote}[2]{\begingroup\renewcommand{\thefootnote}{#1}\footnote{#2}\endgroup}
+\newcommand{\SourceUncertain}[2]{#1}
+\newfontfamily\GaussBetaFont{Noto Serif Italic}
+\newcommand{\varbeta}{\mathord{\text{\GaussBetaFont\symbol{"03D0}}}}
+\newcommand{\BareRoot}[2][]{\mathord{\if\relax\detokenize{#1}\relax\surd\else{}^{#1}\!\surd\fi}{#2}}
+\newcommand{\HistoricalHead}[3]{%
+  \par\nobreak\smallskip\noindent
+  \hbox to \linewidth{\small
+    \if L#2\rlap{#1}\fi\hfil{\footnotesize #3}\hfil
+    \if R#2\llap{#1}\fi}\par\nobreak\smallskip}
+\newcommand{\HistoricalFoot}[2]{%
+  \par\nobreak\smallskip\noindent
+  \hbox to \linewidth{\footnotesize #1\hfil #2}\par}
+\newcommand{\HistoricalDisplayNote}[2]{\begingroup\renewcommand{\thefootnote}{#1}\footnotetext{#2}\endgroup}
+
+\newcommand{\ContentsEntry}[1]{\par\begingroup\leftskip=1.2em\parindent=0pt\hangindent=0.8em #1\par\endgroup}
+\newcommand{\ContentsHeading}[2]{\par\medskip\Needspace{4\baselineskip}\noindent\parbox[t]{\dimexpr\linewidth-3.8em\relax}{\raggedright #1\dotfill}\hfill\makebox[3.8em][r]{#2}\par\smallskip}
+
+\pagestyle{empty}
+\newbox\OldMath
+\newbox\NewMath
+\showboxbreadth=1000
+\showboxdepth=1000
+\tracingoutput=1
+\newcommand{\CompareMath}[3]{%
+\setbox\OldMath=\hbox{$#2$}%
+\setbox\NewMath=\hbox{$#3$}%
+\typeout{C3BOX #1 OLD wd=\the\wd\OldMath; ht=\the\ht\OldMath; dp=\the\dp\OldMath}%
+\typeout{C3BOX #1 NEW wd=\the\wd\NewMath; ht=\the\ht\NewMath; dp=\the\dp\NewMath}%
+\dimen0=\wd\NewMath\advance\dimen0 by -\wd\OldMath
+\dimen2=\ht\NewMath\advance\dimen2 by -\ht\OldMath
+\dimen4=\dp\NewMath\advance\dimen4 by -\dp\OldMath
+\typeout{C3DIFF #1 wd=\the\dimen0; ht=\the\dimen2; dp=\the\dimen4}%
+\typeout{C3NODES #1 OLD}%
+\shipout\vbox{\hbox{\box\OldMath}}%
+\typeout{C3NODES #1 NEW}%
+\shipout\vbox{\hbox{\box\NewMath}}%
+}
+\begin{document}
+\CompareMath{parenthesized-alone}{\surd(bb-ac)}{\BareRoot{(bb-ac)}}
+\CompareMath{parenthesized-heading}{\surd(bb-ac)(\mathit{mod.}\,M)}{\BareRoot{(bb-ac)}(\mathit{mod.}\,M)}
+\CompareMath{parenthesized-inline-modulus}{\surd(bb-ac)\ (\mathrm{mod.}\,M)}{\BareRoot{(bb-ac)}\ (\mathrm{mod.}\,M)}
+\CompareMath{parenthesized-display-modulus}{\displaystyle\surd(bb-ac)\ (\mathrm{mod.}\,M)}{\displaystyle\BareRoot{(bb-ac)}\ (\mathrm{mod.}\,M)}
+\CompareMath{fraction-bound}{>\surd{\frac43 D}}{>\BareRoot{\frac43 D}}
+\CompareMath{fraction-before-comma}{\surd{\frac43 D},C}{\BareRoot{\frac43 D},C}
+\end{document}

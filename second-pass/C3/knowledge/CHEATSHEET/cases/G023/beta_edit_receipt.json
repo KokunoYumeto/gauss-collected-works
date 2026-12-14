@@ -1,0 +1,313 @@
+{
+  "place": "D0058",
+  "worker": "iii_figures",
+  "native scan": 492,
+  "root second native reading": "Completed before this byte transaction; active-counterpart check remains for root.",
+  "glyphs per edition": 6,
+  "ledger rows per edition": 7,
+  "files": [
+    {
+      "edition": "original",
+      "file": "original-language/volume-III/diagrams/native492_pentagon.tex",
+      "source path": "/workspace/scratch/fb4c0b56a585/work/repo/original-language/volume-III/diagrams/native492_pentagon.tex",
+      "before SHA-256": "ffeb23ee646ed574d4ab4e857635fd8da5d7829aa51806de49ed4b10e319a461",
+      "after SHA-256": "cffcd4cb5d33492514138c2443794c7bdfd46c80ab91a0b835aacec0fece4c17",
+      "before CRLF": 36,
+      "before bare LF": 0,
+      "after CRLF": 36,
+      "after bare LF": 0,
+      "glyph positions changed": 5,
+      "inverse byte reconstruction": true,
+      "edits": [
+        {
+          "byte offset": 1464,
+          "old": "\\ensuremath{\\varepsilon\\alpha\\beta}",
+          "new": "\\ensuremath{\\varepsilon\\alpha\\varbeta}",
+          "line": 18,
+          "position": "lower-right three-letter product",
+          "kind": "source glyph correction"
+        },
+        {
+          "byte offset": 1588,
+          "old": "\\ensuremath{\\alpha\\beta}",
+          "new": "\\ensuremath{\\alpha\\varbeta}",
+          "line": 19,
+          "position": "lower-right two-letter product",
+          "kind": "source glyph correction"
+        },
+        {
+          "byte offset": 1701,
+          "old": "\\ensuremath{\\alpha\\beta\\gamma}",
+          "new": "\\ensuremath{\\alpha\\varbeta\\gamma}",
+          "line": 20,
+          "position": "bottom three-letter product",
+          "kind": "source glyph correction"
+        },
+        {
+          "byte offset": 1820,
+          "old": "\\ensuremath{\\beta\\gamma}",
+          "new": "\\ensuremath{\\varbeta\\gamma}",
+          "line": 21,
+          "position": "lower-left two-letter product",
+          "kind": "source glyph correction"
+        },
+        {
+          "byte offset": 1933,
+          "old": "\\ensuremath{\\beta\\gamma\\delta}",
+          "new": "\\ensuremath{\\varbeta\\gamma\\delta}",
+          "line": 22,
+          "position": "left-lower three-letter product",
+          "kind": "source glyph correction"
+        }
+      ]
+    },
+    {
+      "edition": "original",
+      "file": "original-language/volume-III/sections/pentagramma_bemerkungen_492_501.tex",
+      "source path": "/workspace/scratch/fb4c0b56a585/work/repo/original-language/volume-III/sections/pentagramma_bemerkungen_492_501.tex",
+      "before SHA-256": "b39bc7a1ac8a97f0f39fb2708d9c91238690e822a681bbe1642168a8873a3b45",
+      "after SHA-256": "94e8aa1790c1a0ae953cb26d409f21d34f97ae8b851308dc49b9d810f1ab4b17",
+      "before CRLF": 333,
+      "before bare LF": 0,
+      "after CRLF": 333,
+      "after bare LF": 0,
+      "glyph positions changed": 1,
+      "inverse byte reconstruction": true,
+      "edits": [
+        {
+          "byte offset": 216,
+          "old": "\\cos B=\\beta",
+          "new": "\\cos B=\\varbeta",
+          "line": 8,
+          "position": "cosine line beneath the pentagon",
+          "kind": "source glyph correction"
+        }
+      ]
+    },
+    {
+      "edition": "original",
+      "file": "original-language/volume-III/common.tex",
+      "source path": "/workspace/scratch/fb4c0b56a585/work/repo/original-language/volume-III/common.tex",
+      "before SHA-256": "56e3d6f23468a14be2c1b19232fcefaf703bafeb24676cd5b4afea5c9b1c5346",
+      "after SHA-256": "c3e05fc6ccc044aab99135abf22fadab19441bbf890a57c99e330f3338f73d63",
+      "before CRLF": 66,
+      "before bare LF": 0,
+      "after CRLF": 68,
+      "after bare LF": 0,
+      "glyph positions changed": 0,
+      "inverse byte reconstruction": true,
+      "edits": [
+        {
+          "byte offset": 166,
+          "old": "\\usepackage{fontspec}",
+          "new": "\\usepackage{fontspec}\r\n\\newfontfamily\\GaussBetaFont{Noto Serif Italic}\r\n\\newcommand{\\varbeta}{\\mathord{\\text{\\GaussBetaFont\\symbol{\"03D0}}}}",
+          "line": 3,
+          "position": "one glyph definition for the six witnessed positions",
+          "kind": "source glyph definition"
+        }
+      ]
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_III/english/diagrams/native492_pentagon.tex",
+      "source path": "/workspace/scratch/fb4c0b56a585/work/repo/translations/volume_III/english/diagrams/native492_pentagon.tex",
+      "before SHA-256": "ffeb23ee646ed574d4ab4e857635fd8da5d7829aa51806de49ed4b10e319a461",
+      "after SHA-256": "cffcd4cb5d33492514138c2443794c7bdfd46c80ab91a0b835aacec0fece4c17",
+      "before CRLF": 36,
+      "before bare LF": 0,
+      "after CRLF": 36,
+      "after bare LF": 0,
+      "glyph positions changed": 5,
+      "inverse byte reconstruction": true,
+      "edits": [
+        {
+          "byte offset": 1464,
+          "old": "\\ensuremath{\\varepsilon\\alpha\\beta}",
+          "new": "\\ensuremath{\\varepsilon\\alpha\\varbeta}",
+          "line": 18,
+          "position": "lower-right three-letter product",
+          "kind": "source glyph correction"
+        },
+        {
+          "byte offset": 1588,
+          "old": "\\ensuremath{\\alpha\\beta}",
+          "new": "\\ensuremath{\\alpha\\varbeta}",
+          "line": 19,
+          "position": "lower-right two-letter product",
+          "kind": "source glyph correction"
+        },
+        {
+          "byte offset": 1701,
+          "old": "\\ensuremath{\\alpha\\beta\\gamma}",
+          "new": "\\ensuremath{\\alpha\\varbeta\\gamma}",
+          "line": 20,
+          "position": "bottom three-letter product",
+          "kind": "source glyph correction"
+        },
+        {
+          "byte offset": 1820,
+          "old": "\\ensuremath{\\beta\\gamma}",
+          "new": "\\ensuremath{\\varbeta\\gamma}",
+          "line": 21,
+          "position": "lower-left two-letter product",
+          "kind": "source glyph correction"
+        },
+        {
+          "byte offset": 1933,
+          "old": "\\ensuremath{\\beta\\gamma\\delta}",
+          "new": "\\ensuremath{\\varbeta\\gamma\\delta}",
+          "line": 22,
+          "position": "left-lower three-letter product",
+          "kind": "source glyph correction"
+        }
+      ]
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_III/english/sections/PENTAGRAMMA491_493_ARTICLE2.tex",
+      "source path": "/workspace/scratch/fb4c0b56a585/work/repo/translations/volume_III/english/sections/PENTAGRAMMA491_493_ARTICLE2.tex",
+      "before SHA-256": "e84ac5f917c128cdc020c03428f2a353c92b502f4819a58dd4585a3fbec62de9",
+      "after SHA-256": "dd1664021f86ad9b63bbc3ce0eae695ce3d370f6b9d0db2704c279cbc571b530",
+      "before CRLF": 61,
+      "before bare LF": 0,
+      "after CRLF": 61,
+      "after bare LF": 0,
+      "glyph positions changed": 1,
+      "inverse byte reconstruction": true,
+      "edits": [
+        {
+          "byte offset": 841,
+          "old": "\\cos B=\\beta",
+          "new": "\\cos B=\\varbeta",
+          "line": 17,
+          "position": "cosine line beneath the pentagon",
+          "kind": "source glyph correction"
+        }
+      ]
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_III/english/common.tex",
+      "source path": "/workspace/scratch/fb4c0b56a585/work/repo/translations/volume_III/english/common.tex",
+      "before SHA-256": "8578ac891d08c09278331adcf1a01cc6b87ec777e76e05372d91746c92d75576",
+      "after SHA-256": "baa9ceffbcf4ee7121f296814b975f9dae3bec464c2b0f5c8cbdd950accf9bb4",
+      "before CRLF": 35,
+      "before bare LF": 8,
+      "after CRLF": 37,
+      "after bare LF": 8,
+      "glyph positions changed": 0,
+      "inverse byte reconstruction": true,
+      "edits": [
+        {
+          "byte offset": 166,
+          "old": "\\usepackage{fontspec}",
+          "new": "\\usepackage{fontspec}\r\n\\newfontfamily\\GaussBetaFont{Noto Serif Italic}\r\n\\newcommand{\\varbeta}{\\mathord{\\text{\\GaussBetaFont\\symbol{\"03D0}}}}",
+          "line": 3,
+          "position": "one glyph definition for the six witnessed positions",
+          "kind": "source glyph definition"
+        }
+      ]
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_III/german/diagrams/native492_pentagon.tex",
+      "source path": "/workspace/scratch/fb4c0b56a585/work/repo/translations/volume_III/german/diagrams/native492_pentagon.tex",
+      "before SHA-256": "ffeb23ee646ed574d4ab4e857635fd8da5d7829aa51806de49ed4b10e319a461",
+      "after SHA-256": "cffcd4cb5d33492514138c2443794c7bdfd46c80ab91a0b835aacec0fece4c17",
+      "before CRLF": 36,
+      "before bare LF": 0,
+      "after CRLF": 36,
+      "after bare LF": 0,
+      "glyph positions changed": 5,
+      "inverse byte reconstruction": true,
+      "edits": [
+        {
+          "byte offset": 1464,
+          "old": "\\ensuremath{\\varepsilon\\alpha\\beta}",
+          "new": "\\ensuremath{\\varepsilon\\alpha\\varbeta}",
+          "line": 18,
+          "position": "lower-right three-letter product",
+          "kind": "source glyph correction"
+        },
+        {
+          "byte offset": 1588,
+          "old": "\\ensuremath{\\alpha\\beta}",
+          "new": "\\ensuremath{\\alpha\\varbeta}",
+          "line": 19,
+          "position": "lower-right two-letter product",
+          "kind": "source glyph correction"
+        },
+        {
+          "byte offset": 1701,
+          "old": "\\ensuremath{\\alpha\\beta\\gamma}",
+          "new": "\\ensuremath{\\alpha\\varbeta\\gamma}",
+          "line": 20,
+          "position": "bottom three-letter product",
+          "kind": "source glyph correction"
+        },
+        {
+          "byte offset": 1820,
+          "old": "\\ensuremath{\\beta\\gamma}",
+          "new": "\\ensuremath{\\varbeta\\gamma}",
+          "line": 21,
+          "position": "lower-left two-letter product",
+          "kind": "source glyph correction"
+        },
+        {
+          "byte offset": 1933,
+          "old": "\\ensuremath{\\beta\\gamma\\delta}",
+          "new": "\\ensuremath{\\varbeta\\gamma\\delta}",
+          "line": 22,
+          "position": "left-lower three-letter product",
+          "kind": "source glyph correction"
+        }
+      ]
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_III/german/sections/PENTAGRAMMA491_493_ARTICLE2.tex",
+      "source path": "/workspace/scratch/fb4c0b56a585/work/repo/translations/volume_III/german/sections/PENTAGRAMMA491_493_ARTICLE2.tex",
+      "before SHA-256": "956db03ae1240041226c57dad37642559ae26747cc60eff23b4c095f1fa755f4",
+      "after SHA-256": "d83664dc7fd945ac970cc729c9a89279dd389ba6197615471df084fc5cbedae3",
+      "before CRLF": 62,
+      "before bare LF": 0,
+      "after CRLF": 62,
+      "after bare LF": 0,
+      "glyph positions changed": 1,
+      "inverse byte reconstruction": true,
+      "edits": [
+        {
+          "byte offset": 876,
+          "old": "\\cos B=\\beta",
+          "new": "\\cos B=\\varbeta",
+          "line": 17,
+          "position": "cosine line beneath the pentagon",
+          "kind": "source glyph correction"
+        }
+      ]
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_III/german/common.tex",
+      "source path": "/workspace/scratch/fb4c0b56a585/work/repo/translations/volume_III/german/common.tex",
+      "before SHA-256": "dee6b7ca76fbb14c1a244d9a0e8e2ac8d049f36a0905aa01b48cd36c415b3822",
+      "after SHA-256": "296701641e3aa71f7567bb09950d089b340b94d4712d8086902a60fbd457915d",
+      "before CRLF": 35,
+      "before bare LF": 8,
+      "after CRLF": 37,
+      "after bare LF": 8,
+      "glyph positions changed": 0,
+      "inverse byte reconstruction": true,
+      "edits": [
+        {
+          "byte offset": 166,
+          "old": "\\usepackage{fontspec}",
+          "new": "\\usepackage{fontspec}\r\n\\newfontfamily\\GaussBetaFont{Noto Serif Italic}\r\n\\newcommand{\\varbeta}{\\mathord{\\text{\\GaussBetaFont\\symbol{\"03D0}}}}",
+          "line": 3,
+          "position": "one glyph definition for the six witnessed positions",
+          "kind": "source glyph definition"
+        }
+      ]
+    }
+  ]
+}

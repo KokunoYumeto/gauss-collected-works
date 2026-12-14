@@ -1,0 +1,126 @@
+{
+  "worker": "iii_pages",
+  "volume": "III",
+  "places": [
+    "P0137",
+    "P0138",
+    "P0139",
+    "P0140",
+    "P0141"
+  ],
+  "actually opened native crops": [
+    {
+      "source": "scans/III/III_s0004.png",
+      "source SHA-256": "7d9d816d9e3d1935cfd7f108e6467029f23cf207a825881a853fd7a81c0c44a1",
+      "crop": "knowledge/CHEATSHEET/cases/G024/III004-title-left.png",
+      "box": [
+        150,
+        200,
+        1500,
+        1300
+      ],
+      "crop SHA-256": "caa00e8997f4591b8da57e3a9ab3dd2d8d5aa92915430b5df88791fd3a83e7ee"
+    },
+    {
+      "source": "scans/III/III_s0004.png",
+      "source SHA-256": "7d9d816d9e3d1935cfd7f108e6467029f23cf207a825881a853fd7a81c0c44a1",
+      "crop": "knowledge/CHEATSHEET/cases/G024/III004-title-right.png",
+      "box": [
+        1400,
+        200,
+        2750,
+        1300
+      ],
+      "crop SHA-256": "fea01b27a25a78b3fc74547b89fa86f39053a50317750b93a6fa586e58e1ce1a"
+    },
+    {
+      "source": "scans/III/III_s0004.png",
+      "source SHA-256": "7d9d816d9e3d1935cfd7f108e6467029f23cf207a825881a853fd7a81c0c44a1",
+      "crop": "knowledge/CHEATSHEET/cases/G024/III004-portrait.png",
+      "box": [
+        650,
+        1300,
+        2050,
+        2500
+      ],
+      "crop SHA-256": "0779d4b07172db7e909bd3d48bd9ebe4f460d2b7bcd49534ac91e0cfb4a2ccfb"
+    },
+    {
+      "source": "scans/III/III_s0004.png",
+      "source SHA-256": "7d9d816d9e3d1935cfd7f108e6467029f23cf207a825881a853fd7a81c0c44a1",
+      "crop": "knowledge/CHEATSHEET/cases/G024/III004-imprint-left.png",
+      "box": [
+        150,
+        2450,
+        1500,
+        3550
+      ],
+      "crop SHA-256": "f77d9e09b74890947c3c79fcdc02f4cea0da6d4d2271adeae1eb35950e344444"
+    },
+    {
+      "source": "scans/III/III_s0004.png",
+      "source SHA-256": "7d9d816d9e3d1935cfd7f108e6467029f23cf207a825881a853fd7a81c0c44a1",
+      "crop": "knowledge/CHEATSHEET/cases/G024/III004-imprint-right.png",
+      "box": [
+        1400,
+        2450,
+        2750,
+        3550
+      ],
+      "crop SHA-256": "1c09110ef6b405cee1b255fa2e4196930f5c567b5f364685746a060fc0052ef2"
+    },
+    {
+      "source": "scans/III/III_s0434.png",
+      "source SHA-256": "287077adf2db9abb39800b44c52ea29ae1d2bbd92fec0c4294a048e5faa058cb",
+      "crop": "knowledge/CHEATSHEET/cases/G024/III434-ending-left.png",
+      "box": [
+        100,
+        2600,
+        1500,
+        3750
+      ],
+      "crop SHA-256": "108e493e0c1766290a4d56a82a650e3780425be4dea433cf171589f770895b91"
+    },
+    {
+      "source": "scans/III/III_s0434.png",
+      "source SHA-256": "287077adf2db9abb39800b44c52ea29ae1d2bbd92fec0c4294a048e5faa058cb",
+      "crop": "knowledge/CHEATSHEET/cases/G024/III434-ending-right.png",
+      "box": [
+        1400,
+        2600,
+        2768,
+        3750
+      ],
+      "crop SHA-256": "9147825b3b5334d526e0e086c2077671278353d92748798c4eb2472e05717752"
+    }
+  ],
+  "edition image assets inspected": [
+    {
+      "file": "original-language/volume-III/assets/portrait_native004_complete.png",
+      "SHA-256": "cc6c5d5053b7c1ca527754e09a0e9100f585817ab97a73b7d7e41a67c5fde606"
+    },
+    {
+      "file": "translations/volume_III/english/assets/gauss_title_vignette_1870.jpg",
+      "SHA-256": "9f1e8769c72d64bb49001db86e6f3160cafe5d58851fa9cdee5f281441951c31"
+    },
+    {
+      "file": "translations/volume_III/german/assets/gauss_title_vignette_1870.jpg",
+      "SHA-256": "9f1e8769c72d64bb49001db86e6f3160cafe5d58851fa9cdee5f281441951c31"
+    }
+  ],
+  "translation asset byte equality": {
+    "English SHA-256": "9f1e8769c72d64bb49001db86e6f3160cafe5d58851fa9cdee5f281441951c31",
+    "German SHA-256": "9f1e8769c72d64bb49001db86e6f3160cafe5d58851fa9cdee5f281441951c31",
+    "byte for byte": true
+  },
+  "edition source paths read": [
+    "original-language/volume-III/sections/front_titles.tex",
+    "translations/volume_III/english/sections/front_titles.tex",
+    "translations/volume_III/german/sections/front_titles.tex",
+    "/workspace/scratch/fb4c0b56a585/work/repo/original-language/volume-III/sections/lemn_432_441.tex",
+    "translations/volume_III/english/sections/CURVA17_433_434.tex",
+    "translations/volume_III/german/sections/CURVA17_433_434.tex"
+  ],
+  "result": "Five precise page-check exceptions; three portrait registry entries; no edition mutations.",
+  "reading scope": "The seven named native crops and the marked image assets. No whole-source-page reading credit."
+}

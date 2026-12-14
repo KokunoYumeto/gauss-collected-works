@@ -1,0 +1,43 @@
+
+\def\BookRunningTitle{Volume III exact prime encoding proof}
+\input{/workspace/scratch/fb4c0b56a585/work/out/repo/original-language/volume-III/common.tex}
+\pagestyle{empty}
+\newbox\OldMath
+\newbox\NewMath
+\showboxbreadth=10000
+\showboxdepth=1000
+\tracingoutput=1
+\newcommand{\CompareMath}[3]{%
+\setbox\OldMath=\hbox{$#2$}%
+\setbox\NewMath=\hbox{$#3$}%
+\typeout{C3BOX #1 OLD wd=\the\wd\OldMath; ht=\the\ht\OldMath; dp=\the\dp\OldMath}%
+\typeout{C3BOX #1 NEW wd=\the\wd\NewMath; ht=\the\ht\NewMath; dp=\the\dp\NewMath}%
+\typeout{C3NODES #1 OLD}%
+\shipout\vbox{\hbox{\box\OldMath}}%
+\typeout{C3NODES #1 NEW}%
+\shipout\vbox{\hbox{\box\NewMath}}%
+}
+\begin{document}
+\CompareMath{right-1}{x'}{x^{\prime}}
+\CompareMath{left-1}{{}'f}{{}^{\prime}f}
+\CompareMath{right-2}{x''}{x^{\prime\prime}}
+\CompareMath{left-2}{{}''f}{{}^{\prime\prime}f}
+\CompareMath{right-3}{x'''}{x^{\prime\prime\prime}}
+\CompareMath{left-3}{{}'''f}{{}^{\prime\prime\prime}f}
+\CompareMath{right-4}{x''''}{x^{\prime\prime\prime\prime}}
+\CompareMath{left-4}{{}''''f}{{}^{\prime\prime\prime\prime}f}
+\CompareMath{right-5}{x'''''}{x^{\prime\prime\prime\prime\prime}}
+\CompareMath{left-5}{{}'''''f}{{}^{\prime\prime\prime\prime\prime}f}
+\CompareMath{right-6}{x''''''}{x^{\prime\prime\prime\prime\prime\prime}}
+\CompareMath{left-6}{{}''''''f}{{}^{\prime\prime\prime\prime\prime\prime}f}
+\CompareMath{explicit-prime-brace}{x^\prime}{x^{\prime}}
+\CompareMath{zero-brace}{x^0}{x^{0}}
+\CompareMath{ring-brace}{1^\circ}{1^{\circ}}
+\CompareMath{combined-01}{x'''^{\mathrm{ti}}}{x^{\prime\prime\prime\mathrm{ti}}}
+\CompareMath{combined-02}{x'^2}{x^{\prime2}}
+\CompareMath{combined-03}{x'^3}{x^{\prime3}}
+\CompareMath{combined-04}{x'^4}{x^{\prime4}}
+\CompareMath{combined-05}{x'^{\mathrm{ti}}}{x^{\prime\mathrm{ti}}}
+\CompareMath{script-three}{\scriptstyle x'''}{\scriptstyle x^{\prime\prime\prime}}
+\CompareMath{subscript-two}{x_i''}{x_i^{\prime\prime}}
+\end{document}

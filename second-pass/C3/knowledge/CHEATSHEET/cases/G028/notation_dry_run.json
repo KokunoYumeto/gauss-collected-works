@@ -1,0 +1,3178 @@
+{
+  "status": "complete dry-run; no notation edition write",
+  "unique changed files": 613,
+  "actual residual candidates": {
+    "original": {
+      "zero-retained": 804,
+      "ring-retained": 279
+    },
+    "english": {
+      "zero-retained": 804,
+      "ring-retained": 279
+    },
+    "german": {
+      "zero-retained": 804,
+      "ring-retained": 279
+    }
+  },
+  "families": [
+    {
+      "family": "zero-retained",
+      "changed occurrences": {
+        "original": 239,
+        "english": 239,
+        "german": 239
+      },
+      "exact fragments": {
+        "original": 239,
+        "english": 239,
+        "german": 239
+      }
+    },
+    {
+      "family": "p1",
+      "changed occurrences": {
+        "original": 2823,
+        "english": 2823,
+        "german": 2823
+      },
+      "exact fragments": {
+        "original": 1183,
+        "english": 1183,
+        "german": 1183
+      }
+    },
+    {
+      "family": "p2",
+      "changed occurrences": {
+        "original": 1830,
+        "english": 1830,
+        "german": 1830
+      },
+      "exact fragments": {
+        "original": 943,
+        "english": 943,
+        "german": 943
+      }
+    },
+    {
+      "family": "p3",
+      "changed occurrences": {
+        "original": 152,
+        "english": 152,
+        "german": 152
+      },
+      "exact fragments": {
+        "original": 68,
+        "english": 68,
+        "german": 68
+      }
+    },
+    {
+      "family": "p4",
+      "changed occurrences": {
+        "original": 32,
+        "english": 32,
+        "german": 32
+      },
+      "exact fragments": {
+        "original": 15,
+        "english": 15,
+        "german": 15
+      }
+    },
+    {
+      "family": "zero",
+      "changed occurrences": {
+        "original": 844,
+        "english": 844,
+        "german": 844
+      },
+      "exact fragments": {
+        "original": 370,
+        "english": 370,
+        "german": 370
+      }
+    },
+    {
+      "family": "absent481",
+      "changed occurrences": {
+        "original": 1,
+        "english": 1,
+        "german": 1
+      },
+      "exact fragments": {
+        "original": 1,
+        "english": 1,
+        "german": 1
+      }
+    }
+  ],
+  "files": [
+    {
+      "file": "original-language/volume-IV/sections/theoria_prior_011.tex",
+      "before sha256": "f8c78f3150897e078d76d1104828b46c32368548ef92bb10a783347b5c4e7a0d",
+      "after sha256": "c1d575d2ba69eca8b55bf75e31d96420b05d94d561e66081089b02cf1b04c8d2"
+    },
+    {
+      "file": "original-language/volume-IV/sections/theoria_prior_012_015.tex",
+      "before sha256": "73794e29964e1bcc781702be1c28663b417156c36558420678d3799676bbd3b5",
+      "after sha256": "28568d422dd11e2866375837d2bd3cca885f09da7468c80642d3feb32c1273fc"
+    },
+    {
+      "file": "original-language/volume-IV/sections/theoria_prior_016_018.tex",
+      "before sha256": "fb5b9195629fe139640095e4b1ec536063d7af517e2597171c735b2e25ec3f3f",
+      "after sha256": "7abcdc149bd64f8b4805e864e629fd7651c71957c991dcf4b6de18de605d2c70"
+    },
+    {
+      "file": "original-language/volume-IV/sections/theoria_prior_019_021.tex",
+      "before sha256": "551cc99ae0518a4a48b4d4e854c001413f6bf8796391bcc101ae7eafb4f07903",
+      "after sha256": "9fb7a7a78cfce0f8dda6e73711bdb882b08d7b294cc40c405193f46f55b407f1"
+    },
+    {
+      "file": "original-language/volume-IV/sections/theoria_prior_022_024.tex",
+      "before sha256": "0e7a31ef1ed141794bc5b573e0b6ddd633f603d010333d4d0959d9606f51f970",
+      "after sha256": "99594e8697e3c5380707191e43146f3a2ead44c73a5559adad7f893ad5a0d89c"
+    },
+    {
+      "file": "original-language/volume-IV/sections/theoria_prior_025_026.tex",
+      "before sha256": "5ba980e1f8e31db80a42eeed40d9ae3b06c4115fddaca8bfcd767c62eb833ae1",
+      "after sha256": "76902f930190e585ca63b4613975fa9197d4802cb298de961fda52ba8704251e"
+    },
+    {
+      "file": "original-language/volume-IV/sections/theoria_prior_027_029.tex",
+      "before sha256": "4f6bf7503aa7c7e68e3007f78efa536a59e12c3871cc1fd4d4162b570477d09e",
+      "after sha256": "c1a70fa4fa6b00fa72f34f394e809fa4490fe848a3c5f5f79d9a627eb98f8e58"
+    },
+    {
+      "file": "original-language/volume-IV/sections/theoria_prior_030_031.tex",
+      "before sha256": "34f6302c6ba6b5649325db629654c218545dce7b372400d8fb09d063a1d259c2",
+      "after sha256": "25e921c365a7e6c7d8770d7399bc2206a159b855149a761b5f5d44f50a6931e7"
+    },
+    {
+      "file": "original-language/volume-IV/sections/theoria_posterior_034_036.tex",
+      "before sha256": "015e5e4039ff6bf348f2d9e5513bc6c5b0ff175fdc39f02c039f4a7ba181a26b",
+      "after sha256": "5ce40d4c542fa539a25175789890923e939e5c6d6d6fa5f37fba31e7cfca6a91"
+    },
+    {
+      "file": "original-language/volume-IV/sections/theoria_posterior_037_039.tex",
+      "before sha256": "87a0070e694c384190edfdefc296f79b8f9d4aea8cd248b6a7fa6f24ab6d1908",
+      "after sha256": "9580a6d26109a7aee2c9ca68c4cbc122fa73e4d2c1256acd7fa07cadaee8da78"
+    },
+    {
+      "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+      "before sha256": "fde5670bd0a47209e0708f491be0877fb0844971baad62b21776cbb491f8b3dc",
+      "after sha256": "549b8e8490768ee2b63f4437c23f9a2a3c996025b6ce8c800d30053537547e2a"
+    },
+    {
+      "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+      "before sha256": "cb657eb300fa10e17e90a0a86dda3047ec4ebbd71b654c500369f38433e5b445",
+      "after sha256": "d91f125c8ce55b1ebc9309e5bdc3758568c12b02f1714a9a48842573b86c9e36"
+    },
+    {
+      "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+      "before sha256": "8a134f9994560f7acfacec77d88b59ee5ccef3cadcda58a40bd6e4683c5d7b8d",
+      "after sha256": "a4222f94049f1297e36fd75a883652e4f6cbc62e0d9b5c4df9b8a82532075fec"
+    },
+    {
+      "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+      "before sha256": "e30569d3d8099dab100acd07fb8e0fc0b80f781845a83c91ee906dffe89029f5",
+      "after sha256": "86ae767ca290711c0a4e37c962f28ccd67ea2544fe721e384eebed1775153e61"
+    },
+    {
+      "file": "original-language/volume-IV/sections/theoria_posterior_058.tex",
+      "before sha256": "ec200e8dcec663fc8f9619db76cb865e8ad9a76f571bcca3ddf2c23492838550",
+      "after sha256": "7b5ddaa36f37e32d869d7308b62d5c006332d33348916ea5da4ae48ab1bcbc7c"
+    },
+    {
+      "file": "original-language/volume-IV/sections/supplementum_062_064.tex",
+      "before sha256": "accaf10358430e0b48b24d50a70d71303b4b934bbc01fe5cb5ebb9175798f788",
+      "after sha256": "a11de6fd0c68d0e5dca705eb28194befd6c8f2ba9038baeed190c74b8abe725e"
+    },
+    {
+      "file": "original-language/volume-IV/sections/supplementum_065_067.tex",
+      "before sha256": "1f4a6233e6ce79c94487ea466c27465b6730b4e8f73a43363b009b3b2bd252af",
+      "after sha256": "a8e1dbf4597826f6b8512636ffe16e84eec9eab17b96180c57236b3aae4b34cc"
+    },
+    {
+      "file": "original-language/volume-IV/sections/supplementum_068_069.tex",
+      "before sha256": "e8fb64c5ca4ab691496e6d0b5ed33c01e997ee983df1aa9203b4387880a5085b",
+      "after sha256": "8eeb782e466f6a106e893469d07839fef33147526b61fc0f83bc84c9cf888a76"
+    },
+    {
+      "file": "original-language/volume-IV/sections/supplementum_070_071.tex",
+      "before sha256": "c0a9e530d413215a052bdca08ee63838786253821869f0a03cdd55ce428b9e52",
+      "after sha256": "fd558f405b86bd1c0eca8cd016e769a3fb5dc05c781c89933360a26e41ed8fa4"
+    },
+    {
+      "file": "original-language/volume-IV/sections/supplementum_072_073.tex",
+      "before sha256": "015676a6ec729580f983094ed86510b11ea791cf4eea67aa0c4eac33e2e424fa",
+      "after sha256": "1b73366c1735ca87f2b97cbb7197935313ab71e3e090a43b9c57b4ec204a6de5"
+    },
+    {
+      "file": "original-language/volume-IV/sections/supplementum_074_075.tex",
+      "before sha256": "dd57b3e4699d94a6c2db661c31d5c55d13c443571b021b1412673bb90afeb969",
+      "after sha256": "133b23252b3d5b5c27b9c19a625d2ae57e5c9e39ba5d1e76630535a5dbf6b04b"
+    },
+    {
+      "file": "original-language/volume-IV/sections/supplementum_076_078.tex",
+      "before sha256": "1f40605ee975c0ff0eb349c215f2c115eddf0278a7a71bc3fcbebc05daa2d19d",
+      "after sha256": "ea0249489bacd6a3e4f280ac83d8febec827277547dfb3fa0b46b14e10fa5df8"
+    },
+    {
+      "file": "original-language/volume-IV/sections/supplementum_079_081.tex",
+      "before sha256": "47873ef7277152e23d1532fb15cf5741391ba0c7cc71c500e08e849a28d16c11",
+      "after sha256": "6a7bb8f9095535c681a90276a044f87f93f44408fd2ec8615143016ac02837fd"
+    },
+    {
+      "file": "original-language/volume-IV/sections/supplementum_082_083.tex",
+      "before sha256": "9f09b3a306516e66d3b986c30a0932003fd6910e1a4ae0c23366cdb408db3bd2",
+      "after sha256": "fb73f051b2ba30f372585ddd38dad52de3a6af9379ca481157593b7ef9d8019c"
+    },
+    {
+      "file": "original-language/volume-IV/sections/supplementum_084_086.tex",
+      "before sha256": "032d937e767d529bd79f4a533b520eb5a108cbec302fe889c0239c08612e172e",
+      "after sha256": "76f76c13add70a132e96fbc28935200c306cf285ac690524a0d9922ad0af2877"
+    },
+    {
+      "file": "original-language/volume-IV/sections/supplementum_087_089.tex",
+      "before sha256": "60f0251f272dab0029ec84dc924361c62666d39a3e7796b070b3f866193d62ba",
+      "after sha256": "f722cf6c6cb4ffe02ac7512c5ee62309990baf584dfa0e6e6dca5c31c6f89cb1"
+    },
+    {
+      "file": "original-language/volume-IV/sections/supplementum_090_091.tex",
+      "before sha256": "9b2f9e7f265b56e09988b7eff388ac8b6912d51b011163e657141ff700de9d90",
+      "after sha256": "f037a13e8941430e97dc860f2c735fc2f44cbc79d9f6350ebd2e28e564d0f453"
+    },
+    {
+      "file": "original-language/volume-IV/sections/supplementum_092_094.tex",
+      "before sha256": "af0bb214a3036486fdc0bf363efeb697e51d98d93e341313eef5199d20c82713",
+      "after sha256": "c7baa73427ed98bdfb176bd48f4dbcfa5b47cc7c98c6f09e4a7e5d86adb8afd8"
+    },
+    {
+      "file": "original-language/volume-IV/sections/supplementum_095_096.tex",
+      "before sha256": "1e2155b50824b666273ecd1995fa06d3c15049b7a5627e0ef145ecbf7012d742",
+      "after sha256": "bef0bfbf18c54617f99f19019ebfcd7820d05d646f41efe88842332cc061b915"
+    },
+    {
+      "file": "original-language/volume-IV/sections/supplementum_097_098.tex",
+      "before sha256": "06ad3aa6bbbbe2e78cecc899f07de7543ec198093b4a76be079e3fd5f1d54e79",
+      "after sha256": "9d5f1df747a065bf30eae6e0d6ff456fb8e20521946ec1e9e7233769266727fd"
+    },
+    {
+      "file": "original-language/volume-IV/sections/anzeigen_109_111.tex",
+      "before sha256": "567b466dcbc68e96513d7102c433dd83d8564ef1ecf366b46372ec092a275b63",
+      "after sha256": "69b0cbb5f8b6e71498ff794f2a40a12c2def6a7b79bf3dccf3ce1e9ad4f52c1f"
+    },
+    {
+      "file": "original-language/volume-IV/sections/genauigkeit_116_117.tex",
+      "before sha256": "831bc72872bf95367bd7bba566c7ae43fc241fcbe3158d6d14a326525b06852f",
+      "after sha256": "15a3434f7a8a38941f32a0be2a72dfc75f913ffa09bf5f89a8b69275f3b5ca0b"
+    },
+    {
+      "file": "original-language/volume-IV/sections/genauigkeit_118_119.tex",
+      "before sha256": "afdf24c3e4e92a432dc5314c91f97718e23a1202dca961a573b04c3ffcf6b79c",
+      "after sha256": "5397c4ad9dd75910f75968eca28ae82e3c3d8d37b53bd0cd506fd2d2bf60db68"
+    },
+    {
+      "file": "original-language/volume-IV/sections/genauigkeit_120_121.tex",
+      "before sha256": "62695460100f9f633b6dd382e831323373229eac8f40d0e531fa03c388ba7c15",
+      "after sha256": "f0d22df38f96fb105d4657264b567cb7bb2a26a803829114ce3173307fbb4a37"
+    },
+    {
+      "file": "original-language/volume-IV/sections/genauigkeit_122.tex",
+      "before sha256": "d868df52ab11a77f94d0cc62c13fa73262ac40561d72932dfe7525a37e81c206",
+      "after sha256": "67608ebbed468925cc90b5040785591356e090b07aa05be5debcee38b58b97de"
+    },
+    {
+      "file": "original-language/volume-IV/sections/witwen_191.tex",
+      "before sha256": "a776ebb41cbb867832de0898c7ec6dbd68e720a10375ea25f712941c1b1a6d55",
+      "after sha256": "593c4977933209aa6e49a275e2d0fdf0001553fe0c1b633ff00e944d0a5e7fab"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abbildung_199.tex",
+      "before sha256": "04f3f6f5c3c06d442702325ccb0caa8126c1a4149b4492660fc7359ad598b3d2",
+      "after sha256": "afe2f15df403ed5aa86b83d248da0170fac0907b911ad80340660b3e23a735ea"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abbildung_200.tex",
+      "before sha256": "f5073cab4b5c0b8a4846e4fb62d25f6bce7fe281bf636c71d861e1e46e0e2381",
+      "after sha256": "52f1258d121a00d3b9e929912de917d358e92a988e61bd3ba7334f52df0f0cf6"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abbildung_201.tex",
+      "before sha256": "a48c2f6213a7ebc6ce427a3ad09bbe05fb46a2f4cad847488f7989bc6518f931",
+      "after sha256": "eab06d8729596200d3d0328031fa383b3624f628370b228ed1ecdcfef8cadb63"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abbildung_202.tex",
+      "before sha256": "106959b0a5dea44d90b0363e41cf0f72c654a7cf727bcb4749de4738f6e5e3f0",
+      "after sha256": "37f735358801e08f7cd04d711d9dfc70c865b85c3cef12f53991251372b75177"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abbildung_203.tex",
+      "before sha256": "fab7b77f02e85de2bef6120f3237110f4015dcc475657b151dae3f2b66ed73ac",
+      "after sha256": "6162555115f7f8448037822c60be9ff7fa46917a78a80ae473548dcea514c414"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abbildung_204.tex",
+      "before sha256": "8ade6a39f46fd41c939c6d6540f6402f4341158b500c60c72f4c9c695cb95aaf",
+      "after sha256": "4c78c47648963e336f40f22789d0e6c66620b54ecf4381f7af12842f385fb5fa"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abbildung_205.tex",
+      "before sha256": "f19a9cd70ceddc04060f40e4d91f13858f8666e23a005bff550c467f9b376869",
+      "after sha256": "a0e28b79415718d19d98338b3e5cb17b0df0cf13fc2a0cce75ea222d5dd2a3c8"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abbildung_207.tex",
+      "before sha256": "3d5f2f51e4498e5a095e2c25e2a1093d141bc5abaff49ad011826f934ab5cd4b",
+      "after sha256": "11dda1f130bf37e0a1432fbde3d102aa1006ccc9136f520358b6d93d10aab136"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abbildung_208.tex",
+      "before sha256": "3fdcd770e67fcfd8964409e26f7a2d84ba3f95e0a5a3ec7e7c5b267d5dce4a20",
+      "after sha256": "72eb08ed2fdafd279a6ae3b71d86806cee4a9b09d9b4f018486c30dbe3c800a2"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abbildung_209.tex",
+      "before sha256": "5062c5cac8431f422078077281614fe37f540ba9c14260fe7f5dca87e14c5712",
+      "after sha256": "d2c2dadaafba895ebc8b8ff21fa662f6928acb2f9232229917022624d67fda1e"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abbildung_210.tex",
+      "before sha256": "1ba206ce33dcd9197e355c2e307f2a89890718987f42d578ed36aeb03e82de47",
+      "after sha256": "bc2cdfb1e8addf8681a63debcfc82c6db8429cf6788fc48b33de7f5cade85761"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abbildung_211.tex",
+      "before sha256": "7e5ee5390984d06c7efe2424b36cf1ea28d391dcdb4a8dfb56eb9e0e6e1aec08",
+      "after sha256": "1b619420e5609220cb9eca963dbd44437e72de1c1be3fb4c67d218b3f1f0e02c"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abbildung_213.tex",
+      "before sha256": "7347f28860458fb7067350883efe473d3dfc14c8d7dc06f196e97866b45be970",
+      "after sha256": "2d4f3dd8f75b0a2520b5ff9a0a45aebbab8651dc966b4044d5fcc7dbaad1cee6"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abbildung_214.tex",
+      "before sha256": "ad324016dbdf7e43d7adc164db0f6702aa188f9a66a3c886b32cc55c8797f58d",
+      "after sha256": "c5110dad630ccbbd3ea2417fe458d93970477889a168b67b8e19d891019c830a"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abbildung_215.tex",
+      "before sha256": "871c8a8ffdf3cfd1acfd6c4fbd90bdd6d4faeef5120aaa4c52587ba218b20477",
+      "after sha256": "f76f5bef7c6535f009f3e6afc663037ddf11f89c8f04ef98a9a1cd42eca8f79b"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abbildung_216.tex",
+      "before sha256": "d34e0f952162fc4cc5f7317759b546bed2dcf69c72feabbd5f795001d72ace5b",
+      "after sha256": "253dca69755cc8e15645d6dc2f7abba165a6061c5611e767b6e2062aff5a4810"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abbildung_218.tex",
+      "before sha256": "28e9df43efee9a3db1fbaa56dd295f57f9c14654d2ede1b36636f37d92c6279d",
+      "after sha256": "60bb7d81846b287225ac923d5d742e0248179ae5a0d3c070dd501bed596dc2bb"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abbildung_219.tex",
+      "before sha256": "4d7336f929ee08c0700f9e1a3d4f9a931e6f91b8d6011eeb30e72aa2c6041c7c",
+      "after sha256": "f645a0ef8cc091c349c5d902fb6fd67b230b6b6bb974516f7af7b6681dd4378e"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abbildung_220.tex",
+      "before sha256": "63dcf5078c1f05f5adaf2dff9ed7d0fdfa3f189da4ade33d469fe8bec8025e5f",
+      "after sha256": "2646a3265e36c65b065a0a2215186feb810157247b834f4cb834ea4099c47f84"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_225.tex",
+      "before sha256": "f89b68a38c540066b6a71a5fd8ee4066071aa5969c87172ead34d7f7eeeaa759",
+      "after sha256": "c36f80b0bc4cc9baad22252df2a1fe3c1f53bef47b531c9ea59708e74248fcea"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_226.tex",
+      "before sha256": "52160a13847a31de4b61d91ba6f9e9e02a7e5f6b18e355574c0d4bce1f706ee3",
+      "after sha256": "a6dd74ad4c8d901c537c47c76f48403048339c9798575ba411fe271ef924373e"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_227.tex",
+      "before sha256": "9f1c61814ef15db51a6f41b95bd3d9719f65262d4935cd735dfd13e37d366345",
+      "after sha256": "a5bcfefc0ebfccbb9d610399a835b1db34ea1e195cadf2790afc6729a86b6255"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_228.tex",
+      "before sha256": "f6104a2a4a17ac71bc413c60944340fd0657dc05605ac67d39a9d29c08d74b1f",
+      "after sha256": "a3784cf0abaf56bb9b758a36b78f380e51ee351e6445bf4dfb91c10b2d8b79ae"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_229.tex",
+      "before sha256": "21addad43f92c9b00ed4554c6620b265be4f3c03ae6750008c9da0622b590b81",
+      "after sha256": "6817e2942eb90ea250f7c76f97ee35a5508c92355350cf46fb3c42ed755cd704"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_235.tex",
+      "before sha256": "5443b6cdadb6f697e117d727758bde9e75d3a8468cdc0defea327bada284ed99",
+      "after sha256": "10115212c894977bfe24d8b431c9ed554bfce15c7bcd1f2a60d7f4a924d58915"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_237.tex",
+      "before sha256": "c8e08e648713e3ff291e2023ac15a51aa6504ecfa24cce08bcb267fe24baf9ca",
+      "after sha256": "afbd78393d7e4f53abb20662dce8e844edd53458f7779cdfdc0fd7e032c0a439"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_238.tex",
+      "before sha256": "833abecdcb8298de20d574901c79c23c81c7aa93c831b2813a45bd78610d1b64",
+      "after sha256": "cc8015dd650cf84bc14694ae4c48e30858de723304119a90f204e2e7f665d3a3"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_239.tex",
+      "before sha256": "46b350d51db2a31a36c092bb3e7f522ee5a261544a46183617aeb5e25bf9b9a7",
+      "after sha256": "0ca753a055c1342cc45997a4c35b314130b0fb87270581d4f45d3b286e0ced63"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_240.tex",
+      "before sha256": "b7c434ef05b085961e2e9b51aada8aa1affc53a70cfa0570df7a57b262b19e23",
+      "after sha256": "b85a90547638efac976d9cdcf8833b664bb9b978dfb25ee8286ada8d8c42a3f3"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_241.tex",
+      "before sha256": "bc087077dcedaf3b48f4cac9b32fa3cb158a72c45878851ce2c7b019fc292659",
+      "after sha256": "fb09b979e9e54667a8f093f0bc17638b374dda02259bddcd0a374946f55f61e9"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_242.tex",
+      "before sha256": "d2b32fea0d0ef5ce326499b82383d31ccd7d1e6840aa333a7ef14bf75b49149d",
+      "after sha256": "6d9ec1eb941a22521c5dff8547d9e9c630724025eb34c41ba7617155cca2a071"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_245.tex",
+      "before sha256": "f6f85e6fee54f2fef8d7fb4f8bf9279c8ae013a4b945190024200846fea00796",
+      "after sha256": "b56fa6f5d42c23129cc49835c922ee81a60330fb83797a1978c673833d9b1546"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_246.tex",
+      "before sha256": "270a5de8e0e27481cebad7afed27c504e6bb30643b8d32e66f052d752d467e3d",
+      "after sha256": "469bffd642d64a67751f79c08cc79ae2dcdb5e0077b5e75b5560066a4b5d074d"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_248.tex",
+      "before sha256": "1d08dd4b2b1ac03fa128cf3625d338bc17b68ed8ffef0b7361cf0fec27f1dbb5",
+      "after sha256": "08f825707687c5dad2a0bc416d719b81d73d0c6eecacf955c655ea382ff235dd"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_250.tex",
+      "before sha256": "e8c5838aa965a102b41a504e52a8cbff1160d245b0057c9c1586174de77e672b",
+      "after sha256": "c65f220a0e46f51f1b29a6e50ffd81cc30c38c16a07b5e1c86cf9fb578cbf6e8"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_251.tex",
+      "before sha256": "e2cd44c293072318ecc3aea6541c75784d95d98f8cfad7459373ee244104bda4",
+      "after sha256": "0226a98cb0341d507c867e051b5cbf86766b88fbedeabc3843cdd7a2e256ce4c"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_252.tex",
+      "before sha256": "96761f00266c094498cfcfc169ff6a2824e4e15c0cfacb51da0273ca1c96ca2d",
+      "after sha256": "f30cfdc484be18fe81d428cdaefdf5fbcc981873d0f731f4b216d7c319294e34"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_253.tex",
+      "before sha256": "19691112d7aad01fc3abce9684988b4d36d9266c651a7cca557dcb959b060d5e",
+      "after sha256": "0db1fba7a463ec8cdfe599cbc3bc87bb063f8cdeea32e08abfebff4e108e5023"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_254.tex",
+      "before sha256": "de8aae68ba2b909cfa9f2f1824ae88a1ecf2bd34e194f07bde0f6b9c85434de2",
+      "after sha256": "2a7ad72b7acc9128f7d43f96062568e4191730b81dfd6d70e2e5a528129d0011"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_255.tex",
+      "before sha256": "e06d69d8dbb2798a44feb6be0ae3dddbd429b00613798b690be57ed782062200",
+      "after sha256": "ba7432fc2fbf5178b2bcc43801f553755a7f18d8693ff0d95223a61b36752db5"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_256.tex",
+      "before sha256": "2dd4e6c1fea414cae8bbd8d593f41eb6e3c94705fd1791a609471cf16a980778",
+      "after sha256": "b116a6104dfdeb45633cb79fcc015aac7329419e30fab87fab8ceb98d28b0017"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_257.tex",
+      "before sha256": "98812454e7ab4f6d2cf66fb1dce77d40fd1dc5ec78b63c156da99dc173aac6f1",
+      "after sha256": "a2cfc102563ab683fd10e7ab9eacb53536abd4fc2f0eac23b7709476a6fe5d75"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_258.tex",
+      "before sha256": "a46d64173030f0e212ea0c129be05445614354a3e3d4db2606b144676171dd1d",
+      "after sha256": "2f68510e3d50f9a3d62af6ff75986fa84e5bf18a5d1715fc27856a24e9f0d65c"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_259.tex",
+      "before sha256": "7d0eb7b6eda087bef41a161008ece75ccebae7ed5aa6ba18f05fd36dc0c503d9",
+      "after sha256": "e83eb0f3027683fa230bdacb5948636ca46042e50307cd64e714a35e50ba15a9"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_260.tex",
+      "before sha256": "9684327e366087d367a42eb56af6d477e4d6b145eba3520133f70358e8ad8e17",
+      "after sha256": "96765e857877812bb01039bb734c40860000031bc80a06afe8cb6cc0b203c473"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_261.tex",
+      "before sha256": "5d601515b13052108a1e39a30f915897d76b86e5817a5fccc34907c1c42f754c",
+      "after sha256": "01f320a033ad69abfffce542bff500a3c8294c8ac98e72af4ad231e7df9371eb"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_262.tex",
+      "before sha256": "df4d9c9be637577a71aa1807454a1df3d6ac06bc14f9d3f0608d69562241c2ac",
+      "after sha256": "6aedc07823c3e58abafc5776114a58b7dced6e4e39b4410241d6ebfd5b25b9fd"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_263.tex",
+      "before sha256": "3064b298f8b1b995d454ff3e9630fec72b61825149035f5ca2aa02e917468ab2",
+      "after sha256": "027096cf91b0fa7f2d292e413ae22daf165463b0c0ad2eccea83e2ad274e215c"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_268.tex",
+      "before sha256": "e6abaa2d10bcf60b89f8483ebc95cbe0d59e93045a922fe9c02fe12598838816",
+      "after sha256": "fa3713d4deec5f56b9a948b05ddded7157b7cfa7611d2d53c47a42f66d10f90a"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_270.tex",
+      "before sha256": "2f24648724962fb0f1baf195428192427e913e02cc43bc1bca07be26a11ce0ac",
+      "after sha256": "a7218252d772d3d1864ed7f26f3c6787838b0394b81447ae62871e85c1e4235f"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_271.tex",
+      "before sha256": "b02e909b923dacc53025511e65ba19bc137af656bdecb47865290940cb89bcbc",
+      "after sha256": "0b7f689d6cd2dac9a037fc976799aac19056c8786233846f5f95677bc77013fc"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_272.tex",
+      "before sha256": "24bf3303a32bea14ad9376b806b572666ea2af468789d277d8c2c954edead9c5",
+      "after sha256": "ca018726a607102b6554a75b33d1ab2767c987ba3af49427704663cd412bae89"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_273.tex",
+      "before sha256": "bc6f2218d4e2789eabaa67af198917c6e910749d83fc7fcbb221d1add527c899",
+      "after sha256": "df0a6f4588859a0e519af47d5659900cd33666fb4453c2ed8ec5b5c566809abb"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_274.tex",
+      "before sha256": "d9e5e25ad551da0ab28b500e14465e9307f560ba3e21d5e88cb9c0a75a89cb45",
+      "after sha256": "cdd7f3808a94dfef0190e707181535a9569a9b4269e5514aa24a71877fd12427"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_275.tex",
+      "before sha256": "9cf9142f26adb04fac05af09c4910a505a87873de97dbe0cab106a6b3c5ff576",
+      "after sha256": "5aabc0093d3791e9cda7dd3eccb57304e2a3e553dc186f04b8d81685a5250670"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_276.tex",
+      "before sha256": "b5805a95c49ecbdaef58f2d994abe6c7eaa0041a800b65559a4b801221cc1ee6",
+      "after sha256": "714e8098bb794156600e72cbda52cee5a30c97ef4074e74c61f8e16664ca63f9"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_277.tex",
+      "before sha256": "67ec28930f38a5cfe4807b05b4594ffaa21629905c65517038df35b6485f2957",
+      "after sha256": "f1d1ea323c020808c9a40c9322c11d2de14097b3ede4d95121067b51d46b0f42"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_278.tex",
+      "before sha256": "0dc3c8e08613a079d8d61e6de484f2456ca841a9e1b60a9d55f8a4c21618171e",
+      "after sha256": "8e8adf184edc173fe83548f186446dec1208261acbd45d9804751de0caca0598"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_281.tex",
+      "before sha256": "f3db572b98a2c64b411088c2bbf541b216c420adc54b10a09950fd8df906f113",
+      "after sha256": "ac2cd6c1a6e617e1daf9fadf6b2099cd909af193fe9485231fc194c249cd738e"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_282.tex",
+      "before sha256": "f21d7436e758cd2fedd1e733379831d4c7d015dc287513719636b78c45b016b0",
+      "after sha256": "381ec2fb2aad9a9c5f43166db3bfba688e690fd9e864de9944c7f3b9e4498e21"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_283.tex",
+      "before sha256": "41f540576aa15993ca824282df0384e274226786f5ad40703bdd292f1167cbd9",
+      "after sha256": "82842438ec2130857db27639f0b0b4b6fecabd1b26c843e67026aeaa09517efb"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_284.tex",
+      "before sha256": "8e4adb853828f191fa90c23e3bc32def1028b69b1735f99dfb3728300fe10c81",
+      "after sha256": "4b51e033c13597e1888ae34c4e15542915b1df7c637cbae18cf12a2a330fa4ed"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_285.tex",
+      "before sha256": "acce2e43424e536ef01e76c6ea96f8b5fcebaf5414338e04ab5ac8483d126451",
+      "after sha256": "d8bcc6ed1bee3a8ff0bcd596afe32865aed47d275cc9539626c236b70db83c0e"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_286.tex",
+      "before sha256": "8da4ff4583d7b7d45197f560829fce653c406c85538b585afc571f64605687bf",
+      "after sha256": "16f9fad32cd41f07e0f5cd6b396dfe68deb048c305ad776f23318d9d3aa7ac61"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_287.tex",
+      "before sha256": "c338eb6daa15ca80dd98d318caf9bebff7e51f8227a8879fc0a45dda4419235a",
+      "after sha256": "0245913d641e48e70ba5905191355d225b9c8eaeea39f191d3cc6d36a31ef517"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_288.tex",
+      "before sha256": "608c52525988426020e1593eb08fed9769810fb0181ee90224d178a6408f79ee",
+      "after sha256": "0a032bce0871edc3dca917a02d4ee12b6b4c1aa5c605f8e5dd2c0eb13ddab3ad"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_289.tex",
+      "before sha256": "ddabdf762ec37178e9d3ad0fd35d0e4acca882cbe444d42b7ae40f1e75762a0a",
+      "after sha256": "4cb2027e9ecea381fb52a918fdc16f4a10fade1d17501d146ce9e0cc76286e1f"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_290.tex",
+      "before sha256": "4048fb1fdfbaa3b96df721012ee364e0b37bbe3239cc2c1b369f39909b7a58bc",
+      "after sha256": "247fbeaf79429d5dc2ec824f1539e34bd5e7ef1fc90addf6c5d316b419ed1918"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_291.tex",
+      "before sha256": "716771914ee88d49ac0b5d85c397e6372bcf0256cd5c444c534e44f45577a3a2",
+      "after sha256": "d41642d1b3b374b744af6e4bad6cfb4eef3cbd1db11dcf05a37f35f8e557589b"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_292.tex",
+      "before sha256": "bb5ff6eb98add8152e438b2eba51db42969d3a0d9fbcee26c74ff89d31239953",
+      "after sha256": "d4abbbf1de32503b0a183eab9486585a9ec68a3a0a13e9d8e93a0c44f96a5385"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_293.tex",
+      "before sha256": "7d32fdd161a06f6b64b889b1326c56a922d1554389d723c49ea6aaf6a6a7fa16",
+      "after sha256": "92db0da5bd0d2823054d131f58d6a7ec7869023ce82fd645cf40df3ffe0b1995"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_294.tex",
+      "before sha256": "bf2f83f733277229586074d6cc72a8eda49296f21aec873268a30019e1771af8",
+      "after sha256": "63c99e5a975f4d7a3ffd49643bc18faecf0226f647b1e4d4dd6a68bb8525e8e5"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_295.tex",
+      "before sha256": "dbf044951aa223d70d48659f2bfe3a58d093956dd16b3eb113edca390686365e",
+      "after sha256": "72414e6d43ddf7c0899d456941d5f9d9af83e0ca90be055ad861f1fadc790f6f"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_298.tex",
+      "before sha256": "431ebc077e2d6eb2f6beaae9af9628ecbf4bce6c462c819038f05fede95a1d22",
+      "after sha256": "8f2ff45e8d043f9f1ab35476695435cdddef0d96c04a8c8891a97d6b42c13452"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_299.tex",
+      "before sha256": "0c20f0483fba0373b11a971791f5bdd7a5894d5c36c3b589362aaa4dc6dbc883",
+      "after sha256": "d6d0430999041dbb6d0c4541dbcbe3af82418dc5ec3511a5df1a5c9e1147b53f"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_300.tex",
+      "before sha256": "11e3904dabf45f6c7b239f348ea9dcc5c764217ebe968d3b4920973fe5f3743b",
+      "after sha256": "436df6133c8a7ccf76ea7fb3bbe3517a69b1e9e679b6d1fd32c24a8eb748b2bf"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_301.tex",
+      "before sha256": "8911d4e1f7d3ba9c35bafec4d1b7655d1821ef417bcd700873ddd2839d57a15a",
+      "after sha256": "c56d283aab4f8a4373278fb20c95cddd3463077ea579e8a7476b24893327182e"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_302.tex",
+      "before sha256": "5ac7fe83c754700096698ff11b18da684c8a72910a0b239b8adda49b1ead92a0",
+      "after sha256": "364c786afd2316776ee2f2ba5d4ad8448d8de14551f551a6ca5f115d20586484"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_303.tex",
+      "before sha256": "acc159b8165729842ff977187f4c37939dfb53209ab09a6a0496d1eac5fe465e",
+      "after sha256": "9676a4ea232dba19972f8db336eddefb53fa4d7b70b26efb49dda35823f3537f"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_304.tex",
+      "before sha256": "6f2da0a2496266912d5ff1684ab6b48f943326a65848410da836c49a2f240068",
+      "after sha256": "d44183022f7202c80a88dc425a4edc18349e0ddfb2effbc730994b8a0a078021"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie1_305.tex",
+      "before sha256": "2f3d6caa6ac3f86e0bba18412358c97e1ec5d57122dd4ec1489f2954662ca0be",
+      "after sha256": "5ea24b3a1feb23e16fbcf9f792ec6252199d0da85efe8a97553c44765f1356b6"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie2_309.tex",
+      "before sha256": "5903fc2e96fac74a54a7f3b2c4254aa6057977d166ff8a9a47eda83183ec1ce3",
+      "after sha256": "a56d6e1113844a008ec248ac77b6c33f0bc2ea19ecbae1c6cd9c55a49b169136"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie2_314.tex",
+      "before sha256": "d992823d8c976435c01192ebff57a2e034f3161428979bf7820bb87874ad043c",
+      "after sha256": "214bd3bdd945ba80d667c74ce0411374b67f1ceceada48d65eddf1853f90613a"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie2_315.tex",
+      "before sha256": "ba0039396f5128a97725db3121681e4d8ddf3ee5865adc45642bb58a89047ffe",
+      "after sha256": "c234dc64eaf691e79cf327dbb091900f0c7da5469d98870db4898dca2ee4d28a"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie2_316.tex",
+      "before sha256": "e68538c08c91ba934e43fe45127a751a91efa01205c73fe44294e5073b0e1d9d",
+      "after sha256": "f889df1bf86f5bc02eed64069fb974efb94267a99c5c801c6dc0a8f3f0ad31f2"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie2_317.tex",
+      "before sha256": "06e45683840b357f30ec5bc19f29dc0dbb68554e318278a29cb63a5b6236e6bc",
+      "after sha256": "e207c4b02b9616f74aa08e2aff5c6b8d28e48c31f99f464669f938fe3c7a671d"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie2_318.tex",
+      "before sha256": "9a22fa1f539bc3dd8229377b746154c9f3ce06f98da80f5da5980b6873e9bb2f",
+      "after sha256": "52b5f8c7ac6f79863c2783417338bae97e3fc47cebf6207c1d1d12eb737a5799"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie2_320.tex",
+      "before sha256": "4bbeda8afcde9d974dd4ed09faadfa8070c6d1a55827c3422d0a144b36ab9361",
+      "after sha256": "1a056834f13b4392775bdfad184cd2a9f36ff7a7d6caf350d85a57e2ae55b142"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie2_321.tex",
+      "before sha256": "0f7e5ff4b878be22c09263543dcbcd125f25f80a83722257de5667a1d9129311",
+      "after sha256": "923a5a9e8f7d7d5c769c6492c9b3f9dce4647769b64375450d334e52ef7a91f6"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie2_326.tex",
+      "before sha256": "5e2aa6acf42fc2d1b13d8971c06e6b26fddbd0b1544f226da97717c0830bdd67",
+      "after sha256": "961da066ff6662b6cbe03a031ab8028d1ecb59dc47259f3b452ee72e2706c9d3"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie2_327.tex",
+      "before sha256": "cb34283d96133fc49ae330261072d3c7ca82e48fe404326aacd195e385e274ef",
+      "after sha256": "960a8a80485ab9dcb50649adeea28ebd332b3bda376f85d2d866f6ffbf753453"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie2_328.tex",
+      "before sha256": "6320bc728327c888e8b4b49514c3f21696d9d4c7e27f40d4f27877bd55c44989",
+      "after sha256": "5da7ab8e24cdb45c7299394f236ada32ec3e52b983f679da8141b0387d64dd98"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie2_329.tex",
+      "before sha256": "14dbc5613a9871b3ebb14112d41b707783470c6a55c3e31e5a76dc5f45ff7f1c",
+      "after sha256": "0f7f3381f46ddd86b1cfe884c9601da8cb1da19fc5898008f854390cd0b1185a"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie2_330.tex",
+      "before sha256": "c2559d5325a2a931eaad2dc4e345bdab35d6a3dadc0ffdfd905dca054205b440",
+      "after sha256": "3d7e07ca731a068f8805ef4840593a16425d10aa13f2bd5938798a16b548194a"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie2_331.tex",
+      "before sha256": "25db8929f1c81e9c7e131b252d13cd7517821908ededdd1c73907cd39965f17a",
+      "after sha256": "22e22de13918070f34f3e7d00cb88782422fb308836d29b4d64749ed3adfa817"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie2_335.tex",
+      "before sha256": "e68deac8ffc1e4b4f9ed3180a54051f1eff3ec887d6886a956f7fc811e38960b",
+      "after sha256": "a467909553bfb46ba6810e0cbf6f4a529c2e2451d9106752b3adc28cc46db7b0"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie2_336.tex",
+      "before sha256": "2165d5c09eeab538d8aee5765942162ca60930e994f118416be1ffa221a785c5",
+      "after sha256": "59817506a34fc74226a900906b3887500a60de37db72e304181d196b96cf9214"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie2_337.tex",
+      "before sha256": "68b3699c27fd0c56d9287f51ab51a241f4a216fbc8e29015ea77c4586cdf1e8d",
+      "after sha256": "05389d3cf66e671bb8e6aa0a7173c4e74d4bc7723c933fa2c7c9e37b559950c0"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie2_338.tex",
+      "before sha256": "ebbad03c65a3a12f81fb7c9a47a4a4cf124bc395312a50b5a196337c946f56ab",
+      "after sha256": "1e4757b1a4618bbdc1511a9a86ba586e4a4047b6aec41fb913efc17d0600caf0"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie2_339.tex",
+      "before sha256": "d1dcd78ad6736c8b5b16bf096e091d8741e914c1f302584544adbaab61509056",
+      "after sha256": "7eb46b7f70524de237128e4a6a6a5841d7c2fc8ec8b7ab4f7a6b25eceb464794"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie2_342.tex",
+      "before sha256": "251684b77b8c4ee2e1057f4aeb80049e43bac53e8d03952bfd3a917e206b53b7",
+      "after sha256": "dc6d8b78db10ded9b1e9f27f0dfb7b923b4dab641570609d6c669f9a2e715ab7"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie2_343.tex",
+      "before sha256": "c85e07620ea5347a8347f38c1554182085c6dfb122bfbfc34f5fb9d7036e20e2",
+      "after sha256": "5a5694d4dd683f744f1a3ddb5869c896a3db6df9da064e788ca3b5a38d67a71b"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie2_344.tex",
+      "before sha256": "a36ba68ba2bb6a50c002cd4b43d6f266e68376aba652c7a9af12d1bee7ac3d2f",
+      "after sha256": "ea6ef51f4217e3fd6fc4857eeff8afb84729acabeda3b3bae8ce48ed54a6bbde"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geodaesie2_345.tex",
+      "before sha256": "2e7d6962ade959b04b9aee41ca11419b4d65a9dd275323f3be802d9a132470f4",
+      "after sha256": "2bf0c334a1c89f837022d0fa314fbe5f839bf1327ff900bc7a882a6e4b8ca679"
+    },
+    {
+      "file": "original-language/volume-IV/sections/anzeigen_curvas_350.tex",
+      "before sha256": "c72e0a475661b710c8d12dd2b73c14c5b7ca739bcf0e2283f51ceee9d109a1fd",
+      "after sha256": "22e06a1aebe481ae45a26651528cd5bdd56630c4b358b4e12c3ad0b0783dd46b"
+    },
+    {
+      "file": "original-language/volume-IV/sections/anzeigen_geodaesie_352.tex",
+      "before sha256": "b074eaa13ea3b94f0ce7b25f05b9d8dc82102b8d084fd68de0040e4461f61f0a",
+      "after sha256": "85fec26c44a9eef91fe05fccd68999a112575649f9f6966a10672f65be8b9884"
+    },
+    {
+      "file": "original-language/volume-IV/sections/anzeigen_geodaesie_356.tex",
+      "before sha256": "e529a790e766bcbb26453e67313ea0d0cdb0e6361da650521f0c2c8cc8f13559",
+      "after sha256": "05364c1fcd9c5cce82e730069b80091ae78d1dae95365465bea3ae97245edfd6"
+    },
+    {
+      "file": "original-language/volume-IV/sections/anzeigen_geometrie_363.tex",
+      "before sha256": "68a8f4dfad0de97076a8353638d116fcffcd63869119e9a2a962baa4f873c250",
+      "after sha256": "2b6312f914c807fccb60b5ac766251d61b135ec7966292986bf73ca046528ed6"
+    },
+    {
+      "file": "original-language/volume-IV/sections/anzeigen_geometrie_366.tex",
+      "before sha256": "d4450405412718b3e456bf8dd445223838fdb9df7b5365f6ed87401f8e19f118",
+      "after sha256": "90fb7271d5ec948b8287d154922d1b86e930af99228c9a1a47736b57a1153e03"
+    },
+    {
+      "file": "original-language/volume-IV/sections/anzeigen_geometrie_371.tex",
+      "before sha256": "b05b62292dd56254aa31d2e161b6986d5569f73af01cd321d57daacfd3b9ed67",
+      "after sha256": "5597d2017a4eeb6159ba55399e6216e275a0f8015c67d4e6232c0c0661109454"
+    },
+    {
+      "file": "original-language/volume-IV/sections/anzeigen_geometrie_372.tex",
+      "before sha256": "e832bbfb39aeee7ac0043b4672f29701241e71c9b8f21bc052f1953514cf9f9c",
+      "after sha256": "3c15977b55ed4003f5cc55f95618e5021a2fc2003c5d5fe9348532f7030ccb29"
+    },
+    {
+      "file": "original-language/volume-IV/sections/anzeigen_geometrie_377.tex",
+      "before sha256": "87354021f377a34f3e104ca9992a91cab4848cc93f4a872e067f156d5ab0ff85",
+      "after sha256": "534794377d7e9404414ba878aac703307c1d99d76ac9792fec12c95c6e40e133"
+    },
+    {
+      "file": "original-language/volume-IV/sections/anzeigen_geometrie_380.tex",
+      "before sha256": "58cdc291e80f8c66182dda9b8330b999102a6be6ea5ada2877439f7ff6ef3e01",
+      "after sha256": "30475e84fe843fca332cb3212a5bc0115f1478f9a4b7bef29c6548a757eb657c"
+    },
+    {
+      "file": "original-language/volume-IV/sections/anzeigen_geometrie_381.tex",
+      "before sha256": "0453c3f3f0656b2eda9fa377ebad92c7bc07c26b2e18354c41075e23ed985c0c",
+      "after sha256": "4489a51a311d060ff48925f517d43ae2dc316ea1dfe539ac67ab04e9151f7654"
+    },
+    {
+      "file": "original-language/volume-IV/sections/anzeigen_geometrie_382.tex",
+      "before sha256": "4c5dbe5d2c16815542f704f27b2895e80df0f64f2a4f2d9989c3f044e466dc61",
+      "after sha256": "6545d54ef0d7191739cb534553b03c358b8d5b5ef21e15bd21230045105fe6b9"
+    },
+    {
+      "file": "original-language/volume-IV/sections/anzeigen_geometrie_383.tex",
+      "before sha256": "1ad407bcaa3bc4b89117d40dcea4f85379e1274fe6b868af69b043ab5799dac8",
+      "after sha256": "b4d3e1c372979876052fc06c813d71cb61e14909bad23d8fcf0dc32029225415"
+    },
+    {
+      "file": "original-language/volume-IV/sections/anzeigen_geometrie_384.tex",
+      "before sha256": "9c8651c6a3e1b1d6141dd539cf9bda40ed0eab4ac95990c67ec0dea0c39edbdb",
+      "after sha256": "e511c1cc46b43450525cd78e975b025cc32c85f2d0ff8f92ae2cc2344ae48c7f"
+    },
+    {
+      "file": "original-language/volume-IV/sections/groesste_ellipse_390.tex",
+      "before sha256": "b8a048f2c5650df83911d85d543f6d6d1a1a6fec369607cd0a04cc30c530b6ba",
+      "after sha256": "ef50a989b6c3948279704b63a2482f0c275b5a51acb61fd8e71f37e34be202cc"
+    },
+    {
+      "file": "original-language/volume-IV/sections/groesste_ellipse_391.tex",
+      "before sha256": "9a8dd82d89a70691fa6cab8bc79a579a17bba98ce8b1e83918cc0cce73892c25",
+      "after sha256": "dc654737d102d54ad68a8dc66c6f348c7761ae3ca01f55fccb4aebfb5ae39dd0"
+    },
+    {
+      "file": "original-language/volume-IV/sections/groesste_ellipse_392.tex",
+      "before sha256": "2801d1070da688d0fa103021c09df2c9109e68aee6047475ca93ae9ecc5044c0",
+      "after sha256": "a6c11842ccc6478ba521ec77337d877f61278d72c945164abc567d251e5b2532"
+    },
+    {
+      "file": "original-language/volume-IV/sections/groesste_ellipse_393.tex",
+      "before sha256": "85bfb8e621fcff187b9a899ca54517dfcb54a9b81a0a7060fc7e0e0cd387c5ea",
+      "after sha256": "19033386e9d5a53914ebebc2e4454eb93706d3d9b8188260fd1b13a3a4299fc5"
+    },
+    {
+      "file": "original-language/volume-IV/sections/groesste_ellipse_394.tex",
+      "before sha256": "f1c9682d38167e8bcab80835db2e7c877f60c1f0c1959643ecc13b023dbe45b2",
+      "after sha256": "3c3dc11252c391a42ea64835bde03e2bdd4139e749ebaf8554d7afbe156fad31"
+    },
+    {
+      "file": "original-language/volume-IV/sections/groesste_ellipse_395.tex",
+      "before sha256": "f8f46761e404d5c4bcf9550ce5ab98731155bd4e3913b36ecc1513c6100a0ca9",
+      "after sha256": "50abeba9d6f8cee8b4a205f488005bf5fc512b9626ad58c3d84c4d47c5762ea8"
+    },
+    {
+      "file": "original-language/volume-IV/sections/groesste_ellipse_396.tex",
+      "before sha256": "9a797300296f0dd21ac5a8a9a1d4d743047cf274f628c69080ece458098ace30",
+      "after sha256": "af795abb1ac5df9d0206820e20b9f1613f116d64e9f3ca2192323e26892ae5a3"
+    },
+    {
+      "file": "original-language/volume-IV/sections/groesste_ellipse_397.tex",
+      "before sha256": "dae40a61e5dd1442682784dce45da6f904d0ee43ccc44f2367e14a0fbcd8df34",
+      "after sha256": "95a14dc4cb761feaef54b0e0819b49a9e6f69adc01b1e59eb0ff42599bba0720"
+    },
+    {
+      "file": "original-language/volume-IV/sections/carnot_zusaetze_398.tex",
+      "before sha256": "2c27d00ba669b9ddc374024e6c9b7614c04f2a50b4a3c68b7af3f66dcb3f4303",
+      "after sha256": "63d2522d71cac8c2fe9b8e659073d8e2f995a82e8da7b318348d867969eda64d"
+    },
+    {
+      "file": "original-language/volume-IV/sections/carnot_zusaetze_399.tex",
+      "before sha256": "75e0de99b5e5e703f9a0c72042b1741306d98e7ec73ad3f1491263fc19c70833",
+      "after sha256": "52ca425a98e0062289cb269091e6f9cda7f0fe09f23476f6b7f4bf1378054b5e"
+    },
+    {
+      "file": "original-language/volume-IV/sections/carnot_zusaetze_400.tex",
+      "before sha256": "20bb0166f0f1d3206606e06be998d9dc68468db11837e0a11faac72dd9af5eba",
+      "after sha256": "303402637e3d624f651b2a5a70e08fa08a07ac76c9f929a92afa2f0cf7ce4c58"
+    },
+    {
+      "file": "original-language/volume-IV/sections/carnot_zusaetze_402.tex",
+      "before sha256": "54f582211df14b4c44271c777af58bdbf502b047bd748138fa987d9a971077b7",
+      "after sha256": "c20104a2fe74f89f2a59684b6901f789a509099095c0b92de15f7fc12b48a10f"
+    },
+    {
+      "file": "original-language/volume-IV/sections/carnot_zusaetze_403.tex",
+      "before sha256": "93751fd1ee774a0219d7df07cc382d773d970efb74d7c7f460ab43240856e875",
+      "after sha256": "b0f816c7f60f5e3a97f5499623dbfa369f28cb1486e770d636a85b643208d0fa"
+    },
+    {
+      "file": "original-language/volume-IV/sections/carnot_zusaetze_404.tex",
+      "before sha256": "43695438ada945d4bbea14eff34420866467d6edf179990fdb0a30bea5a8158c",
+      "after sha256": "4506a4c49ffb27e0569ba4259ed8fabe8db5832ce655a56cb17934887fc4bb86"
+    },
+    {
+      "file": "original-language/volume-IV/sections/carnot_zusaetze_405.tex",
+      "before sha256": "fa8a45656a0dd20f26cb6f7f2548b30fd70abef0979c534d940da93bfed78614",
+      "after sha256": "c555355bcecf8549a30a697a3a1b86f09868b3ff2fc83ea076a846196d2e7b34"
+    },
+    {
+      "file": "original-language/volume-IV/sections/carnot_zusaetze_406.tex",
+      "before sha256": "b3eb0f7e4a04142232b35eb517f6192feac12ffd01e313145ff5738fdbb975ab",
+      "after sha256": "947eab489bfe256b438a49bfea52cf4e898ba898b65b6eb0987711c8a8555eff"
+    },
+    {
+      "file": "original-language/volume-IV/sections/carnot_zusaetze_407.tex",
+      "before sha256": "715771ccbea06fe241490acbacb851a2c13262317c843fd0c7d16523bdad7160",
+      "after sha256": "c4a85f19534a231e620f907064f3b5121e706134fd60f60dfb679c9559909a17"
+    },
+    {
+      "file": "original-language/volume-IV/sections/carnot_zusaetze_409.tex",
+      "before sha256": "0f5dd04cb025f38513da5a4fed49669a6fe684050f1edffcbed0c0c65da7d17f",
+      "after sha256": "fa40e852806a01984c1e0cbe60fc944feb47fc26971456d9babdd71083f1073e"
+    },
+    {
+      "file": "original-language/volume-IV/sections/geometrische_aufgabe_412.tex",
+      "before sha256": "ad017edb4274d5e58b234aee61c16a88d125041cd06b1f4a68eb05ea8cc8fe9b",
+      "after sha256": "460e6d098f601800612464220fbca37324366379f550ad8952011b7afb540557"
+    },
+    {
+      "file": "original-language/volume-IV/sections/schiffahrtskunde_413.tex",
+      "before sha256": "88600f914e78d5b7c38d3b66ec69fda0bfea2c0906761554a5f5246c87f1e101",
+      "after sha256": "206f6dcef4fb73a3780d8c79a691ec3a0ea94194f14858751e055a0f7bd67f0d"
+    },
+    {
+      "file": "original-language/volume-IV/sections/schiffahrtskunde_415.tex",
+      "before sha256": "5fffdf49cfb141583e312085bd72608321d67deb597345c49c77b3610bb43aca",
+      "after sha256": "841ffe1ea0fe97b5b7d9c5da4ccb8c9a294f3bcd6b0a5aaaec40baa62d78a338"
+    },
+    {
+      "file": "original-language/volume-IV/sections/schiffahrtskunde_416.tex",
+      "before sha256": "1ac2c8eeef1b0338e08b34704afc8248cddf7ec479c48862a4783a3abee4223c",
+      "after sha256": "e26c3186120f801b031e87255dea5c59de5e173692a9e46312633c7cba4152e1"
+    },
+    {
+      "file": "original-language/volume-IV/sections/coordinaten_bemerkungen_451.tex",
+      "before sha256": "1b9ea72e547765cff7891fd5491f49dcd9afba329736c924186964abe65ae452",
+      "after sha256": "2ca653bd18d379f6ae0a9c0ec618bc06dd8d48d10bcf69508909ab74cd7d163a"
+    },
+    {
+      "file": "original-language/volume-IV/sections/coordinaten_bemerkungen_452.tex",
+      "before sha256": "f0dc7d17a2d182855419cb88ff49cf22670a74444d5a98d6c572855689778841",
+      "after sha256": "66caa177abf9a1d26c2b86c78f7e48d5bf6b9dcd5c4767fb0d06707f30cc6c94"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_454.tex",
+      "before sha256": "8ec5c587a6b56cf2d650a6e9f142ddca4f0d60ca98d7604416e82677b7c8f241",
+      "after sha256": "49779a98ef6c448b14df27371f591fd8ce82643a6864fea3082b48cf62ba3dda"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_455.tex",
+      "before sha256": "75608520054be106e8767f6bcc677612501ea3f79612466859b60d1439ab1ae1",
+      "after sha256": "51519d2c5c74de32044ae3b02be6b9e78bd5df0188d98523e541e9432839535c"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_456.tex",
+      "before sha256": "f71a4be1129d1d5b01202cc1d6baaf58ac4f8013e1965dcd129064a6a474d8b9",
+      "after sha256": "3eb9bc84adbb2f765c2f9dd45999633aa686cc991cef23479d52d034d9bff307"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_457.tex",
+      "before sha256": "b9b9ed2d9708f91311405c09567968ca18399e1a3dd84c261a6d6ad20e6300bb",
+      "after sha256": "d626958aa9aab65aaf3a895352f8c44215f1816e8faf3c7df35c8c7c675e9322"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_458.tex",
+      "before sha256": "690f281c29230ab1a54b6db55156b1b580c5497d8574b8c7438458356ecb4628",
+      "after sha256": "34999a2cb84eba0c38b40326a9d866a1f15193949d78e913d2d7a0c10915d5b3"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_459.tex",
+      "before sha256": "0d98386e0fbfca1480d8ae565e8bc52fb4457a386f85d9b9c0870ae1fa57227c",
+      "after sha256": "22455d0e51d812cf6c6b3a74933d78fe01c09f7e68db1a1ee7d7ca6906032aad"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_460.tex",
+      "before sha256": "e3abfb0b5004aa6af874610991ac8a9f7aea0b6af59a41593c18b74e94711fec",
+      "after sha256": "79b060c331464cc54bd256d7ca91cd8136fd311a8718333188a517346e82c62a"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_461.tex",
+      "before sha256": "a2a882d1a0184ba1dab2d64fc43c37fc95d6db62ece196e0f0828e17c7eba166",
+      "after sha256": "975f693993cfe9d883e46a9e0ddb791dff37cae07768b9fe5f4a67cd3b5ee148"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_462.tex",
+      "before sha256": "79ba1b91f58d439fb531c01c9cb5590ba11e7cd810c1d2ca1fd761d97f1a49ce",
+      "after sha256": "b7b99d17f7526f1a45d1de7864524d34d0dc670430f65f80d9dc012afcf785ec"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_463.tex",
+      "before sha256": "c1db39749c82e26d0b26c85a78db2af6eea8f83ba7e61753f1f04454461782a0",
+      "after sha256": "2c203f66337b50c7a6a79712432d7e0b08d262976c64dcd026f5d02c5bb949c8"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_464.tex",
+      "before sha256": "2e3aac55a8290086d318854c2c7d683ee89e25cc0c9c81377673ae35b9225f8c",
+      "after sha256": "1a5437f6831e51cfd47778eb9df8181adefd7a65d2c1554dea871ff9ccf4662a"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_465.tex",
+      "before sha256": "c2b4a5e7a115b6972c95b64e467d770a6557a61529efd648ee8f8fbd5277e169",
+      "after sha256": "9ebd59ff31225078d53a2cdb3ad7211abe132443737cebc5f9b7f973fe679b29"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_466.tex",
+      "before sha256": "569f18c20e3e0ac07e7f7a111fbea47fc82c893da556f6592110414c6a7aaa03",
+      "after sha256": "77917da9c13256ac7027bb50c3ece3ffc21772d33faaaab2bacccdded8f01030"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_467.tex",
+      "before sha256": "574e9057c6da316de39c8f2aca295b2d1a19ad6def905b9785b4d0f1b700741a",
+      "after sha256": "211339514981e08e09c83459babf5c3663211011aad5eebd0b77e4448091cac6"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_468.tex",
+      "before sha256": "54c5ae356f385e83ba6de6de67387eeb5aad7be0e3115cc68d70185017b0d355",
+      "after sha256": "ca2f76ee63b1482d265ba18f756076f0b09fbc79a5efb6f4074599eccd59ace7"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_469.tex",
+      "before sha256": "05089fb4b1834e0117246ab3f877407574794d76f672dbd1ef8fb77a5354b368",
+      "after sha256": "3dd9e6d8cd4db0b6571ab70e2f22d219e135af8a46ff42f0f9eb2c3ac152b335"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_470.tex",
+      "before sha256": "a1a54c4fee47d864893463f8a06d83a8eeebbe127bf27268e5cd5119da78061c",
+      "after sha256": "cdade865d6d5493cc2b4f0407be58e7d1fddeaccc718529f58a8ddff1b515d73"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_471.tex",
+      "before sha256": "493c83bec857260c5b133e9251a005987f565af2eeec3240c2c0e26b13f5617a",
+      "after sha256": "c8612573bb2339e87e3219ddd19207d951fe0d7d4d3b522a5ea31946debfd1ee"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_472.tex",
+      "before sha256": "a394faa2170e8ec56aa5decebd03de02b91e0b9687bd34e33222c320e3dbbbdc",
+      "after sha256": "a62dde542e77ad5657f1e178274c2f0e3f1cd961b4bcedc3ea8084478a0d6359"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_473.tex",
+      "before sha256": "8661f62fd2c914015f9cad0309f9d3afd26e53ebe87701a37dd6b3388e6cd6e7",
+      "after sha256": "d041adb52f581af929f25ab175e7d1c3066a81938bcd86e584878cc2449ff973"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_474.tex",
+      "before sha256": "615b4ff3bd2f2f7729b51b08d6d0f839174ab1d375e29fd7285101fba9c4152d",
+      "after sha256": "d61078adb949a882099450f88e99bc5348f3843da4afc03ef6c6bc2c99834490"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_475.tex",
+      "before sha256": "92a2b2cf6a55b584e6fb0724cf513bc0c5f75b7fc0c2164e5e35f2b243c3d0d9",
+      "after sha256": "784374b8c380d882813bbcded402134a791f5f9351d510ca99b7ace90d88cf41"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_476.tex",
+      "before sha256": "b485cffd9de37c2d320cf28b56b9e5ecfce103c32b6c8731096617db11b4d4a4",
+      "after sha256": "9105742cbcaa979e78ac7f20a52610ec9b53d046a309830ec47e379b186232d0"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_477.tex",
+      "before sha256": "9fde41b2c939b071f4c5f03ccd43a7b9197f5d2115cebf5c50514fdc9017b6c5",
+      "after sha256": "c865471c6a01166fd3481e029863a8c397e25b833e733d7ec8cb519d4d9d5324"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_478.tex",
+      "before sha256": "d3aa454923108447544745cb0947d70438c27b74261ea0de362059de8e4495ea",
+      "after sha256": "8b1a5391130b3c752b3cb931bbfaf40f516212cbd3915b91aea44229a07c3a27"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_479.tex",
+      "before sha256": "7235c7e3db8a5692fd745722b46a050879447a2ec27c64d9cc8ce2ff52ed67bc",
+      "after sha256": "30a597db1ff24d8a1386044c2e2b0992c0fd475c1f9ec410da96260c292c6649"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_480.tex",
+      "before sha256": "b020a60c7078224697500d124a3aaaa4ae5f76d05f55b8c335ecc8f3b7079213",
+      "after sha256": "a5deb25876ec9da9104b37b7e0679f5caae8d0a5c59258fd0cba214bebc7aa0c"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_481.tex",
+      "before sha256": "5dc6f91a38b2ca8023f00369f4da28ace6680a29d6145014242d8aedb0f86c6e",
+      "after sha256": "cf7fa73a1b559a1d4c3aa7dea3660c6ca5d5ab1c8fa276c7f61984919811237d"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_482.tex",
+      "before sha256": "7b66affb3e68ea75e504b883418560679d41104b6384528d11c22d430a831d5e",
+      "after sha256": "dff0398a92dd7b385fca7fb093a65e818e5130adc87c3061bfdaf2151c8c6a8e"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_483.tex",
+      "before sha256": "bc863137bca57fe5df547d8433b8ab0e5a7ef75f3f7a763b308ac6580a7b9cb1",
+      "after sha256": "6ba60fe773dc7115a4041e32f8628418012ec7f8c543b255704bb93bf98a86a2"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_484.tex",
+      "before sha256": "8096e45e3f4fd1497544178e2ed4fe455e936168de448e531ab57bb1b2320bb4",
+      "after sha256": "4556e4de19081ee58b9649bae633a82fadfae7c4b7d272a9830e7201b0b3bf9a"
+    },
+    {
+      "file": "original-language/volume-IV/sections/abrisse_485.tex",
+      "before sha256": "f8b76a2a91d4e695d49b71569ebcb0815cb204c649f4ce57403c14946b563c49",
+      "after sha256": "071105361b00b2316c30e8ec84b5458c50d7e773e6fb7acb5f2af3bdb3dddda4"
+    },
+    {
+      "file": "original-language/volume-IV/sections/berichte_487.tex",
+      "before sha256": "99fab20c4eab8bbb5a2244a0cb7d27b8994e246c09823502250778756dfc97a5",
+      "after sha256": "dad566d7902ddf3e0645e38239d8f24c2b431736213d0d451f3dc8d4fb42a96f"
+    },
+    {
+      "file": "original-language/volume-IV/sections/berichte_494.tex",
+      "before sha256": "72ee9054f301453c7e94483c7057a2449461cf93df594f57786ec455d87abb57",
+      "after sha256": "d56e6f9c9c68681605b7138da841bb2cbe3e56df5e65436360ceeba7de998341"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/prior4_6.tex",
+      "before sha256": "a56dab3ca3b31586f7de0c714acf42852ff5f49316a174fd52cba2969bcee489",
+      "after sha256": "07724f98464e4ba634624798eddbd7ae9a591129d7f3f78e78678e84b488cca0"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/prior7_9.tex",
+      "before sha256": "8a2b0b30abdbab2e43559fa1b4a20aa9819aa7763b631efbf3ee1b2cbe3e2a79",
+      "after sha256": "a20bfcd96e6007f9e42720baaba9511c76a3fe4b565d4ee5e2b6a70083569715"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/prior10_11.tex",
+      "before sha256": "3c612dbb63fa405a7a6bab10ab68e4a358259ad725370716d21eb3d9655cc179",
+      "after sha256": "6801c9d56098e3deb00ced51b55ff21f7dd4bd3b566664c4daee19c4e5917dee"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/prior12_13.tex",
+      "before sha256": "355c0de13dd361381aad60a6052571e67d8d92af282f67f322d955f6e1221b16",
+      "after sha256": "6f62ac07c5df998c334f0c233c481618f99311819478b46b39cba0d5c4fc9f47"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/prior14_15.tex",
+      "before sha256": "1b4fef933fdf41a2a75c61287c79fd0b46285e62511eeabc404e62334e9899b4",
+      "after sha256": "32ced62bd9aa7b03ee7fb95f4e4db0e308e87de1ab93db270f45340da331fbc0"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/prior16_17.tex",
+      "before sha256": "8754a61b87e41f396cfb5a84cf40c3db0cde34def14019b270f7170d35a32520",
+      "after sha256": "cb923c58f1d1fad270679e7b7d6535bc2dcd6e6d5971ad6c6b564cda8f4c1691"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/prior18_19.tex",
+      "before sha256": "60630edfd39e574ececff1c6569901d871b162337d80ca1fd935981b56a8f55a",
+      "after sha256": "2bd44ac925e6429c100fc3956bc1a0a412a80f57e3931cec8cddd0370d0fce4b"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/prior20.tex",
+      "before sha256": "9764661e75e75311e814056a2a289e76a2dda6112de624ece5ef2559fe74c27b",
+      "after sha256": "9201178a41ce63307dcfa5aa873c80ec9766187651915c2877942478aa071b54"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/prior21_22.tex",
+      "before sha256": "7bcc3832f839934b080cd5b9387edca51378b60a415da5a7f6da63a8e41c9d88",
+      "after sha256": "2f8c3b57be771e0d082a3604dd7c7c856ea8611f56581b9f6093ac5d69e5313b"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/posterior_title23_24.tex",
+      "before sha256": "49201e05a01f9001e02558d86f91e75e44b960fe247fee3acf55d71e6af67b08",
+      "after sha256": "3df4b9b78d2707161772a9e4d33a5504d550b934aada864e42905104f3c483be"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/posterior25_26.tex",
+      "before sha256": "05a2dfd8502bd3b55b0148e71a30743122e588f32e7ec6da01f347696be81cb4",
+      "after sha256": "6d9f2961b2933b7b706df38e1af9033ef25f98628c14c6aea8ab60a3c0ce21c1"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/posterior27_28.tex",
+      "before sha256": "3c48d9f43dae28c6d550bccfd15472d470a4efaccb7d8d085433ff3497a34c65",
+      "after sha256": "27bfdf1a0fc036673548af3d8876c3633b977119647ff7ba0068dc8b30311f2e"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/posterior31_32.tex",
+      "before sha256": "488338ea6ddd4bddb42554f8cbd132a1987af06823adf064451c0b108f07497b",
+      "after sha256": "e3acb078accb4039c0141a773913bcbdac4f61e6744d4ae45c81bf030599f9f4"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/posterior33_34.tex",
+      "before sha256": "5a8b71fc8b299cbe0a201721ac1cd7171cce070574975ce6026cee22422e6c68",
+      "after sha256": "87efd41c1d7a0adaf516e24787b66d3b4e92bba729196635720ab76874b09498"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/posterior35_36.tex",
+      "before sha256": "34dd0ad0ac1529aaed37df2763195efc7723d3bcaf6041226c6e5679ec0b471b",
+      "after sha256": "6c8fb83878ed2a72a36eb39c12dc632f97b1e35c184942f077ddd6c6de3d6ea5"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/posterior37_38.tex",
+      "before sha256": "8a7a1d1846b34d28380a15772ccf66ca8c172da0dc1ded32e2493b974d047c9f",
+      "after sha256": "a11cb8d355139552692412f1fde3fd9ae6aa96cf72c56de2e96daa849a6aa228"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/posterior39_40.tex",
+      "before sha256": "c1fcf92c7115100efec0a49795d94e236bc140dfd3a3aaed621e49a30b4dca08",
+      "after sha256": "573ba00ae5e2734eb0db03c42b065d8acab2807bd3a14b0542559dcd64ea79d9"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/supplementum_title1_2.tex",
+      "before sha256": "6b12a5ff1519a0ce8753abbd1d5608b454182e2d352164553a7bdcc2a77f15a8",
+      "after sha256": "c43450217b0452e9e111468e133d050974fcccb8119abfd71577fb591aabf363"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/supplementum3_4.tex",
+      "before sha256": "65f85509815ee7375a2efd68fe53ca00e5a6b78c9fb125cae2c19f6a6ecf2376",
+      "after sha256": "56cec8fd8b7d12f4a28a5b4f257884713738eb85a520960d6af637daa838594e"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/supplementum5_6.tex",
+      "before sha256": "c26d39fd8f0971e3d01b38c53920ca19e5d650f4120b0dd9cb1855677d2b680a",
+      "after sha256": "9eeaa174f3e115a4e575b0f97fcdc308904b4bcad2516798e8108276e4b4c889"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/supplementum7_8.tex",
+      "before sha256": "2bb4c28f109d1b75850bf4725c1462a752c95cf5c0b0283bc41c0fbdf97ce63b",
+      "after sha256": "b4c4cc17eb71079eb21133f59ce7418f552e42c6d2875c29fa4bcf1448199809"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/supplementum9_10.tex",
+      "before sha256": "232cdf9057e685204a12ff3269ea205e5608a6a153aa3873f310479116006e04",
+      "after sha256": "0358b43213c2e76c0d6983b8b942520d98952cb646fbc041bad3f062d9023101"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/supplementum11_12.tex",
+      "before sha256": "5eed801a7da67de0b5a0159b7c5580eacfbd1688d2e4b0bcce5da472f8476eb3",
+      "after sha256": "eee48c3887462a42a7f7a515fb5e327fcb3e5157a5712ad5761511dbd52582ef"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/supplementum13_14.tex",
+      "before sha256": "8825f348ce673f8dc37d21164e365f37043b08e9323297b6f5ee67ac82f65001",
+      "after sha256": "6f96ccd976a7647f2821c401fce58d2f0cf23562874ba3e3469e950edd2cc762"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/supplementum15_16.tex",
+      "before sha256": "74a51b0607fa7cfe9243b53be19c6ab958d01713151c4b211a1a896fc37bb338",
+      "after sha256": "9301bfaddd76e9766226b51176387f1f4aeb4eff24531e863e78b44c8153eeca"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/supplementum17_19.tex",
+      "before sha256": "ebed2a3e571594ea84d44f5110d0398bf8b3f46ea577680c6edec9a55068b2b2",
+      "after sha256": "6c47d8c3b70a30697f20583c7c708997742e261b2bb0f49cfa88fc5c7ebc1852"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/supplementum20_21.tex",
+      "before sha256": "7691912637fcf536c079e9e9c7ec9242f30072f8fe1d95fd66c4964d5d5a0eb8",
+      "after sha256": "7906119993e73d516f4972fc6ac3316b3c1e0b667cd64b0def8b50190e334158"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/supplementum22.tex",
+      "before sha256": "293dceb679856932272d8c8f9229ff607c1439158d78e8d5d9779707cc97ad24",
+      "after sha256": "de96cac39d6ec7f884fd288d2a46eb792fa02be701ed05e8082abb54eb4f4790"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/supplementum23.tex",
+      "before sha256": "115bdf15308131ba8e22da0f267bbbe724ed73a7210ce74af8cfbddc65c1046a",
+      "after sha256": "d4ff6d92f5febfdbaab3e55cc4a853ff10bede752de2320e02a35512d0d4d785"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/supplementum24.tex",
+      "before sha256": "fb01ae89bbcacc44402df6d4aaaa7827427770e56247a4ec89ed27e0f1e6ac6d",
+      "after sha256": "cd80cd4fe71f94926020c9e2786c31335eed4e3534d48669144d213f5620ae14"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/supplementum25.tex",
+      "before sha256": "c65355ab819a0eee82bdf16a357624a1134f0b68d171fffdf22dca359e565932",
+      "after sha256": "c63db54a94a4b6b5d0f59150c2e078bcd01d65267351c64bd6e115b7f8271f33"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/anzeige1826.tex",
+      "before sha256": "6ca0c7c9e743664304e98bedc73cff31aefc6a0d455f6f55cca924064c77bf6a",
+      "after sha256": "1aee32c3bdd847d245511d7325f090b3661eac1691f6ad33d59dc5333d3f9127"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/genauigkeit.tex",
+      "before sha256": "6516fd24e532c5aafce6b40cfac96d428f8f7d26d349e9864357b09b6f2ca66c",
+      "after sha256": "9ea65af2f04352a9646dd66ec52c00e0b8512abdd19812484103e512665cd406"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/annuity_notes.tex",
+      "before sha256": "59299f030d0c3f164465e40b6a1ad1f76788c4cac78b4f81b95acd611e74f050",
+      "after sha256": "e76380e28a4ccc818835761541e98b070ad114a52059061653780cc3cbeada73"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abbildung_B.tex",
+      "before sha256": "9c594f8da08da410d90302460f2dd595d969aead62f43a91a9e91fa6261162a4",
+      "after sha256": "1fbdff6e024c29b80b6a973e432c9089ae90d9eddc1e1eba57e2df8b8e15f811"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abbildung_C.tex",
+      "before sha256": "2f3b0357c7176930308a51d69c3fb6aeb63dc06405ef5e1d002e81eecf77b7fe",
+      "after sha256": "86f3dfa201cd7463951e26885e5542b2d8cfdb1809b286b97b3f55362fd60c89"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abbildung_D.tex",
+      "before sha256": "79e248cc35d4a008995b912c952922863ab58e254b763176b9441e988174d9d8",
+      "after sha256": "4bfa979ee3fc734f3e2e8d8fcf0b923bfb3c88c76d35d779295d446171902bfb"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abbildung_E.tex",
+      "before sha256": "4d2692a4a51f8ea8222c7bb42da1eb8a0375222b4480f150259550c284764cdc",
+      "after sha256": "29ef1072b733c5250bac483eeea4da790532de5619117b1f4cb18db279ac947f"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abbildung_F.tex",
+      "before sha256": "4fa3948673e8f0fa24ee1e5509532eda221ce18c6241c8ba6f5a9c40e47d85f9",
+      "after sha256": "1734364ef1bb47f27180c34b68444f3b8695604b1b8a91919e113ea307cbd2bb"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abbildung_G.tex",
+      "before sha256": "7d495ec27a822dd981910a97bf937dff22f9b2fbe1a3ac099085e954f287bd9b",
+      "after sha256": "730735992850e641cf82de7c1cda59c9339ba02913f4a3c4d20a2fe034f5d314"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abbildung_H.tex",
+      "before sha256": "e62be7aea2b7439d1c451f0242aa9dcb36b9f13e9a48bc4bd4e3241af138b8f1",
+      "after sha256": "4883431bd37578c384bd28bf539818b34b3c506308302130e171e01de23d63b7"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abbildung_I.tex",
+      "before sha256": "ed60f9bf794dba20a53659655de41e6f23cab069ed8847bf524d9dea214b1a1a",
+      "after sha256": "9fccaf90ecd98b9fd1398f4a947be243021bc0f4d96575a4a96dfbf45704fefa"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abbildung_J.tex",
+      "before sha256": "4473373a1ef1d8d804f1d449b075c58d39df66160da8d7e92fb330223b511b4e",
+      "after sha256": "47c772b4a7f6ed903ca9581bfb11975ac41846eb14ca2542a79d77fc01500086"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abbildung_K.tex",
+      "before sha256": "331d005e433214c3c3536a6a6e1a4f36708d289c94270e86abaf026d51613b4d",
+      "after sha256": "0b549564e17b7b5b66bdd30499770b55c62a6403a046a6622f4cd4009142951d"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abbildung_L.tex",
+      "before sha256": "0ef643e84293c0721125e1e6ed5823dd6c578975b50c2a8ac1ddceb7da0e8ae7",
+      "after sha256": "d28ecb0bdb3052fa254a6b7fb26c54779e99ac7516ec81b0adfeadda11da2b4c"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_225.tex",
+      "before sha256": "f95eaca03aa40532adc77961687b531bd9e9dfd9a6e88964d0e9fd8dbdb5c83a",
+      "after sha256": "efe5371db1831fdc53a1c0a1c5d2d0cb629faee38f9d01832c44166dff5d34fa"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_226.tex",
+      "before sha256": "c65b6dc68b60a876f3921a8cdaa260562a058f674e78e0aa2c3441754af6301c",
+      "after sha256": "7aec95c60c09f4895069796167b6c82155499c22ba4e88324c38d3282b35f26c"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_227.tex",
+      "before sha256": "9e5b1c173eb5172be15c15debee05b0137567d31a13f6d51ac2996d61aceab5d",
+      "after sha256": "0661133026d44daaf7e08d2daa0f3581592f8914f7b9c7727fc979ff51f0cb60"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_228.tex",
+      "before sha256": "97c9aedfa8cd7bc044a88fd9520ecf3b7d00115c2ea4162939cd9c58600980d9",
+      "after sha256": "43dca9beb2102f306f8fab005d44fc0fa4f9a4cc2645a2564c2bd6278aced764"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_229.tex",
+      "before sha256": "1169fa880fef0a3bdd422ac00b56663528a00e64159ec33cecb19326470c2e14",
+      "after sha256": "0499fcda9e16322e18e7c2f2ef09b8bb47c87d55c8571c033720932d94ca1e2d"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_235.tex",
+      "before sha256": "45c4336360cd3539b3a1622440174531af8741566a459b1ef8efbcdf15816cad",
+      "after sha256": "1091a6a7cf1f86e8c7c28b7911f9d17e913877db065972df019fb389f8628e33"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_237.tex",
+      "before sha256": "15aeb01cc0afb514bd45b5d508d394e2fcdef3bf6ec16758a63dd8d6bda68e6e",
+      "after sha256": "253ef3c1c965482953ff250ea13ee565356ef791f6ad2094e375ad405e94bd4c"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_238.tex",
+      "before sha256": "c545186de2e82a55278b3bdc5cef8efd2a2fcb8aec6c03f6ceca8526bf504377",
+      "after sha256": "b8db364bd242975dc0d5e2016e7d846060308093e3d4d0f837843bfe8cbae626"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_239.tex",
+      "before sha256": "d6cb25ae8d78533e8e9e488e7cfa98e99e67692984a3d71944c034ee85d32da1",
+      "after sha256": "269b0fa15565fb63a270ac58534d4cf70cf8b2981033fe23763af70a88741f4b"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_240.tex",
+      "before sha256": "7ecd08d49cface6bc378c3611e0c420eece73e80c3141dccd2276768d5b59de6",
+      "after sha256": "4fdc461bc891878d2c4df6c1f2d15b07269ca764d7af025ff02d3bc36d6ba772"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_241.tex",
+      "before sha256": "0ffaedcfa1531d3ce6251ca9abd47438423bfaedf511f80f604f35ec4451bae1",
+      "after sha256": "7f004c764be75b5f1528e3c58b348687a2bf0293621d6a1b557fa9f8360f22f7"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_242.tex",
+      "before sha256": "25c757ff1905c920309d34f83333d95e1f29622669bd418ef1b3dc7290c99b51",
+      "after sha256": "78926db87793f730482ccaf191c911f0f52656314bd31516bdd346a8715522d2"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_245.tex",
+      "before sha256": "5cb52601a1c7d3d54d3338c0fe3d90ccc4e9d45a022b5feb021836d63105764d",
+      "after sha256": "9ff9e01286d01aa6acf8f659879c0340c3f9d27a3f50cf4502e5d831fe3a286a"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_246.tex",
+      "before sha256": "4391f37a9424059474d4dce569b5197bc8fb2e8873c514356d8f6d9431fae095",
+      "after sha256": "87b27285db23bc938eb4c5ac1be84a930e27372a37686290d4fe198794b2ad0f"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_248.tex",
+      "before sha256": "c62c343a0ddae9323a84e330e853796fdeb9c038d54f20279674e9736881eeaa",
+      "after sha256": "8b3c7a11d8599fb33895d6ee887739d7ca77274073125e18b060030b8e4928a2"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_250.tex",
+      "before sha256": "0f6d7658867f6168506292a244150f946797c5a96294f2a4523f1e0d83dd69f2",
+      "after sha256": "b9d8d4d604165eebdd29fc1b8692d3d6faafc150a7063cd571909e0a4a6263a3"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_251.tex",
+      "before sha256": "3b3c51ad8e9db3985a65469836b12e506cd45a337a7da1d446a0e699f6359619",
+      "after sha256": "734007574146ec7cc06fd6472aec53a819a742e91600cf5be653e16495dd9641"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_252.tex",
+      "before sha256": "b9039fca2532067d31b1b459cba994b7ac6e0464d896ac91680d1313ad3402a2",
+      "after sha256": "1ff2f85c4ecd256fd2504e22da9a69d78d7a8a53e9d7f7518f5cb604690353c0"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_253.tex",
+      "before sha256": "4e82b9ebe65f599a0b1b1b4680589a5e46076be94421a0bf901fe2c10f1f267d",
+      "after sha256": "02b48672867b93bdc789a748d370df03810de430205e5014edf1785b5f4e411f"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_254.tex",
+      "before sha256": "26146743ea210c9ef9ebf7e6f60105ca43ceccabec61874a364502f7649684fd",
+      "after sha256": "59dfcb449e74196644ad9eb5addd8a088048ebf603f0c97453f28d16cf4708e0"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_255.tex",
+      "before sha256": "91561bb158c5265c8b606c7ec294056c8912ad1e64b0c4ad373beac2864475fc",
+      "after sha256": "cb98cef04c5b4bd39a2a34a2766e8d63739c7134ef455d017f2f1d13e34ae952"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_256.tex",
+      "before sha256": "e7dc8806a1fa1ec17324d64b71e417ba29a177e2afd2c3442d6c774f52d89d8e",
+      "after sha256": "d2bf0385b9af95fd2f0e6ad0f741bab76198f08c0a7974d5d76671d9f94bea9f"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_257.tex",
+      "before sha256": "1dd7a9a2184d3ae44b11fed89e367847b75d0a48e582a3ae83b6654a53316616",
+      "after sha256": "a5ff39d5bca4026f7234fa0780809e96ed502b3be3cac37be769630492fc0692"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_258.tex",
+      "before sha256": "74f640127917bba343f0fa643c9eb4be0502edf18ba82e32a129b37ab2444f3b",
+      "after sha256": "56f036bacddea7111ecc965f78cd2c61d4956196ad9b240f8dd0bc6b8dfadc74"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_259.tex",
+      "before sha256": "fb1d4f1545f0429f5a6cf44c573ab2cba25155f1e1c7e5dddb3b14ca35ef48ef",
+      "after sha256": "b853898321530b06e4c6ee236ebf376699bd8be5d922ed09547d547b2cae024f"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_260.tex",
+      "before sha256": "c26aae546c02f8a162a6a34b59f6fa73dbcc5af6ffb509cdad7eef1d31aae568",
+      "after sha256": "2147382c8821f709c2f9893eb77a99c23177573e7a3a050ab2a0ed9b3118d9c5"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_261.tex",
+      "before sha256": "d8bc4c17d0d8b1de95e8ba3c5aea49071065f21f22ba5bda1fdb67b06fc3fc95",
+      "after sha256": "77b48d4bbdb4de0e1671e7913dc46d5e421059fa5363018166d249ca0bda7904"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_262.tex",
+      "before sha256": "e9295f175126f01ff4c0d21a92d3825f3b3cf136ba03ff61b110fc4cb0b3812d",
+      "after sha256": "a05aa19c2226cd2a4882cca0de4abcd5fb0766f95b64a9b02bd863220c2675e4"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/superficies_263.tex",
+      "before sha256": "3f6ed85f0218e41e315a934632facdd9c941a6a387e029962fb8bfe8f9ebac15",
+      "after sha256": "45c704454dc7f3a5e7b9bced40042a817d10d9e528e492aebf3daace5937c890"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_268.tex",
+      "before sha256": "ed73a6e6dc88bb6eb371361c92871e3b3e1547379a3f0213d5e19cbf2c9b9a49",
+      "after sha256": "b39082bc9f720eaa1074961d8b5782c23f73c051590d1ba50cbcc8f7bbf32226"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_270.tex",
+      "before sha256": "dc9a38b639b5bf5cf0d65508f297d0f0fdbd399f640250dfc4173d242de4fd62",
+      "after sha256": "1b54f0d2528a925528eec0d9d43a4494194c6e81878242ef0e1c21b1a73f0283"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_271.tex",
+      "before sha256": "ccc7a7b6919533899b0f790309c1f74b098baeb0e8e4f7ad3f511e0fd5fc3615",
+      "after sha256": "85fa284883af37aba06f9be5379a66f5ad5f16d136a49d254be07f46808c229c"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_272.tex",
+      "before sha256": "7f801b22887b550cdedcfba8b7e187aa1f5f87ff79f4344dfb8ee5c5fcb53d0a",
+      "after sha256": "c8523a6630140f23fddc72508acefc96f6994e8bba8a1646bac80d925031d018"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_273.tex",
+      "before sha256": "1e6605a6abf59479fd9ce584cebc3a9093e531d293ff7218d9b4feb5e4c5b17f",
+      "after sha256": "d6271a677536f05183e5448d9dc359ee21229119600c1fbc7a025c887d57c49b"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_274.tex",
+      "before sha256": "87f84df91379990512ff7e9383ab11b541d53d1bed8dd8b090fab2bf421d0ec8",
+      "after sha256": "22d0177d97785f7ffd99a77d46500b58484394d6a4ec99c01cf53ce0716893c1"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_275.tex",
+      "before sha256": "417dc6cb1f7a9e0c2c577e587fced799656d3b9195759a659545e214f44fd81c",
+      "after sha256": "5e596fd0ee079a4d260d5f47ee220f852ed26f613efa4c0f65a71eb46a44268b"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_276.tex",
+      "before sha256": "55a9169742979ff06f87eca9bdb45a4432d3a946644594d1436a036fe5cfd19b",
+      "after sha256": "2d7939cb94cfaa6fe605f7f2da59bd1ca27ff8b24e1eae4a670683362b10b95c"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_277.tex",
+      "before sha256": "8885817e71fb29f1b458902a9c7a3f1a54dd4ca0dc865ba8591318bc45277f31",
+      "after sha256": "5ca5ce0d800a5238ddd0854f7fb47ea1069d8830e8a96c684cadad9714f4786d"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_278.tex",
+      "before sha256": "eaa1864852596c58cf75738dd340afc92ddd574e059324fe7d450c0c99d2e5f8",
+      "after sha256": "bc87ca55d09284392d24d2001b1930fa873450503cc62a6f4fd362c54cbdfcf8"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_281.tex",
+      "before sha256": "698cde68f15f095a01215142b1036506afa0f49439d00f99a835498a5acee1c9",
+      "after sha256": "577e9f296c9080a74d62821be8e34ea2e531e16161ca539d2e591657cb2e1281"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_282.tex",
+      "before sha256": "dbb3cb42609488e29271680f763c8ebe1073ce4c1e3d84613b120c7859a72e3e",
+      "after sha256": "d41c6ef5439ee5defc609187da7fa140dc9da17879224a8b6ac96316d6ca1be4"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_283.tex",
+      "before sha256": "6d22a11ab71bbf6864b8340fd190274e23005b64969e5906335ff84b5288dfc8",
+      "after sha256": "ed64a403c8dc10c14033b4c3df61d238936404f69b9391cc5f898950436024dc"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_284.tex",
+      "before sha256": "2d8d5fd75c9dba79ed51b114c707375842febf7a4def544ea9a398a41ad90c86",
+      "after sha256": "1ad61a2415e2a922847a9bb79b3b4729e9915d03942b0a8036a29b324909353b"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_285.tex",
+      "before sha256": "74f28a843b73447000132d70b5369e5a8a5f06fec7f7d2f445f15e6f2d05a59d",
+      "after sha256": "776f00f9a1a81eb3dca900b66c45cf7b544b66682d748db9e074544320ac4c6c"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_286.tex",
+      "before sha256": "a3d1ecaa238b0b966eaaef68b90cf6f630d3425557f55e4ae969271c92d8c11b",
+      "after sha256": "17ea2b447e518604e44f053a025323c19c7cb18154df6d4d587d8e7d5ff196f7"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_287.tex",
+      "before sha256": "d23b18a028d6649c7376e4a3d9c54bf22e6b5010a031446d292a2bab519ade3c",
+      "after sha256": "97bc75b9f6fcc387c8ccda0c8f2cca0ff829712d530b569d063268595720b828"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_288.tex",
+      "before sha256": "b5c10848d5abf889316480375507e7204371614d34623a419da89eb02110dc32",
+      "after sha256": "22725227f4c3565cdf0d926d2dc00eb7e11304166895fa945c9e617106b9f645"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_289.tex",
+      "before sha256": "c2df0218cc30ec2ef71921c328ff56c54e558a193befbee6046bc878d8600b3d",
+      "after sha256": "bb333816af1410490d73cddee248b8efa2573f3ec2f76eb877d983044741d87f"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_290.tex",
+      "before sha256": "a0bd72ceb720eab0fff5b509bed7cfcb557fbcc5f6c97e0f63341cda28ee4719",
+      "after sha256": "b249fe7fcff5dce3fc3b5a00374fb33deb83a4509fe749f85e568a4871605272"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_291.tex",
+      "before sha256": "1dfde8258ad1c92ff7eb4ee13892fb2df18a948b65057d95e7721de154793547",
+      "after sha256": "96e9f7faf73627c82738c8ced1fc5b749c78610d76d25b292744d522ae9b596e"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_292.tex",
+      "before sha256": "c53f50444f6f33cdbac8adebfc2ba06a1282743140c7872e4861c208a0b5a656",
+      "after sha256": "be7d29da604f3ef2e1bcaa8590b6b4c602939a16dec70a02f9dd7ae32733259b"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_293.tex",
+      "before sha256": "de6d08a7aea3aa03445473df427ff7a4732f22f52ab46fd7d03402fe822613b9",
+      "after sha256": "b26221eb2f319bb2a46bf6f21edc0f0560f1878b29726ef5690fc38f13ba5107"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_294.tex",
+      "before sha256": "973d5afcab078eadf45a472c7515376e6dfa3edba7d9e59d88aa661ffaa818a5",
+      "after sha256": "9b7dd4c2dd18c86016596ee0e46a0e8199fbd3a876cdeb8ef8fcd454a16247a7"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_295.tex",
+      "before sha256": "61444340feab7f58177979710e7781c42399bea96156e0387fbf1a2c948c0125",
+      "after sha256": "3883e9c516a9fbbee7a0900ab8066fdb01e6a13c202412df073d07428db17afe"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_298.tex",
+      "before sha256": "431ebc077e2d6eb2f6beaae9af9628ecbf4bce6c462c819038f05fede95a1d22",
+      "after sha256": "8f2ff45e8d043f9f1ab35476695435cdddef0d96c04a8c8891a97d6b42c13452"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_299.tex",
+      "before sha256": "0c20f0483fba0373b11a971791f5bdd7a5894d5c36c3b589362aaa4dc6dbc883",
+      "after sha256": "d6d0430999041dbb6d0c4541dbcbe3af82418dc5ec3511a5df1a5c9e1147b53f"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_300.tex",
+      "before sha256": "11e3904dabf45f6c7b239f348ea9dcc5c764217ebe968d3b4920973fe5f3743b",
+      "after sha256": "436df6133c8a7ccf76ea7fb3bbe3517a69b1e9e679b6d1fd32c24a8eb748b2bf"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_301.tex",
+      "before sha256": "8911d4e1f7d3ba9c35bafec4d1b7655d1821ef417bcd700873ddd2839d57a15a",
+      "after sha256": "c56d283aab4f8a4373278fb20c95cddd3463077ea579e8a7476b24893327182e"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_302.tex",
+      "before sha256": "5ac7fe83c754700096698ff11b18da684c8a72910a0b239b8adda49b1ead92a0",
+      "after sha256": "364c786afd2316776ee2f2ba5d4ad8448d8de14551f551a6ca5f115d20586484"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_303.tex",
+      "before sha256": "acc159b8165729842ff977187f4c37939dfb53209ab09a6a0496d1eac5fe465e",
+      "after sha256": "9676a4ea232dba19972f8db336eddefb53fa4d7b70b26efb49dda35823f3537f"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_304.tex",
+      "before sha256": "6f2da0a2496266912d5ff1684ab6b48f943326a65848410da836c49a2f240068",
+      "after sha256": "d44183022f7202c80a88dc425a4edc18349e0ddfb2effbc730994b8a0a078021"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie1_305.tex",
+      "before sha256": "2f3d6caa6ac3f86e0bba18412358c97e1ec5d57122dd4ec1489f2954662ca0be",
+      "after sha256": "5ea24b3a1feb23e16fbcf9f792ec6252199d0da85efe8a97553c44765f1356b6"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie2_309.tex",
+      "before sha256": "a4ba2564cfb7d158fb1bce7dd30d33b47cdef05c455e857c1bbcdebccbed8126",
+      "after sha256": "99f250c4927c6b4a264ecca30bb43754eaed8e2652521688892317215492c23d"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie2_314.tex",
+      "before sha256": "322946ddc3eba69ee619daaeacf620bc64bbbedbdbf61d1107db55bcbc7aa159",
+      "after sha256": "1d3e76bdd09fd7f9793bf34bf0abebde432210b958aa0dd0ee544b2a3ae245c0"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie2_315.tex",
+      "before sha256": "5c7e9364073b7fbaf1ec108df69e176793472d82494dbe67489184456a25980b",
+      "after sha256": "5b844b205299120bf3ce75e4ecfdc98a7ab7a9765f7f4024cf3bfecfeebb2329"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie2_316.tex",
+      "before sha256": "742cc70349643730314b7dcfc686ceeb66c6a206dd890a07281059fc98c2c0bb",
+      "after sha256": "3e3d9131b1857045a780d291ca5439c9366e84c45a323d8742ba8a11b7f35d44"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie2_317.tex",
+      "before sha256": "5716310abf916283c4aef2707206f0d01a655b542b3ea5aab4c3a39da0a0cfbe",
+      "after sha256": "41213b9bc9f40f83e6c2fff7a1816510313bd106598e630761ed47be61e52c95"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie2_318.tex",
+      "before sha256": "085375a24f0a96b7990b4cbaa94b053d9af2d6b6e07f90d8de7e8bd9da6b1c14",
+      "after sha256": "cbcb46cebea6fc1f0ef35d01ef48651a57ee1a14e19ba8b12b4f0288cef5c67c"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie2_320.tex",
+      "before sha256": "d59d7b0eced54c3dc28a9f167ef2b9edbd47784121403ac5aeadbc59dc60cce8",
+      "after sha256": "c264d85939032a3daa1a2a45406ee31247983cbac82a0161c29b8643156a3ff4"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie2_321.tex",
+      "before sha256": "e409f39e0b73e9db73b840c241a822b990c01b0191c0f86cfcb7c7852e2d36cf",
+      "after sha256": "07be261716a5dc283e8d838070970d2d0d9a2b48e79679c93c54dc7628ddebc4"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie2_326.tex",
+      "before sha256": "a10e988df79c5b8799d382d6210272fe13d7bbb8caa7a089bbae2da8a8638d36",
+      "after sha256": "31fe6cc0aa1b13d4f276895e99789c8e9d7e8a2c21e3ef20ff20697edab61b13"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie2_327.tex",
+      "before sha256": "071ae9510a4dccdfb1d39bbbea88f39035cfbbeec4786c02e417a7aefa1550a5",
+      "after sha256": "c1eb94f507f5d3e5ea24544177c544ecf0e9841aea71ce8cdbb6ea07a0afd549"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie2_328.tex",
+      "before sha256": "3c4e215788b21e792c9c8dcdbc24896cbc8f109bab70f19e8c4478934477a56e",
+      "after sha256": "a05e881a40333f926fa8f3bcb364037f4a3bd6fd977b57f5ae94a46d6317042f"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie2_329.tex",
+      "before sha256": "bdaa42d8fe39092786f994f1ccd301aa951dcbd232934ca1a40161631e129358",
+      "after sha256": "f12e31f41a526d00cf4f57f7e6b220b723cd45d9b1ddf3bfc69e3cd1d9ec4ef0"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie2_330.tex",
+      "before sha256": "034032b86ccf17df7dcf394224f14020d04688ab67318f3d9ba44f70f2825958",
+      "after sha256": "8bcce5552d84969e156016d36d7e8ee2eb22e872704c6ee01d6f39cd385cbaf9"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie2_331.tex",
+      "before sha256": "0527b48ec7637f332fb95c4ea1e07fdb7f56db69509ccfe21dc9bfdaac079c68",
+      "after sha256": "9b4851320c97340ba0b50a2704fa9d3d7f4a5a81ca65ccf84a74906dfd3f870c"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie2_335.tex",
+      "before sha256": "80e0dd8e1d1c4e7e7c7d72e7489fb55aad5cdb3ce8df31e93b769978251b49fb",
+      "after sha256": "bbc9be92f051cc5a25aa3f77d67e8a0836dc0aab577802ed9301cfd62a072568"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie2_336.tex",
+      "before sha256": "24c4a623e8384a9c40d5cc35ae41b34fa6e3f249cde1958ac92b962fa2d3e6af",
+      "after sha256": "25b1a4ba454350c3d5177ef77bdd69c54a997ac53902c36e426fd3feac4e9265"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie2_337.tex",
+      "before sha256": "3dc63e15bc98b87d414da375e7a30383cc9858c3d8ea961053c0c7d08960ad73",
+      "after sha256": "b7cc1853c423813a2b6e57f337fdc728d3f9930399a4c430e6ed026450cf4c73"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie2_338.tex",
+      "before sha256": "62e0750c7867275dd220be2b365844c020af97f0540a959fbb7e2355b31338a0",
+      "after sha256": "dc99f23c18c49476ef815ef524ddfe182afd0c36f549c87a815dd9cd40c7615e"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie2_339.tex",
+      "before sha256": "e416ef54b337db66e233da2d360a061cbb97bf3a0c896e7684bca169a893ab81",
+      "after sha256": "391d09fa1ac882f7c1b098e61d0b30bf07aa570784f382b9c8de6acbbd2c92a3"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie2_342.tex",
+      "before sha256": "251684b77b8c4ee2e1057f4aeb80049e43bac53e8d03952bfd3a917e206b53b7",
+      "after sha256": "dc6d8b78db10ded9b1e9f27f0dfb7b923b4dab641570609d6c669f9a2e715ab7"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie2_343.tex",
+      "before sha256": "c85e07620ea5347a8347f38c1554182085c6dfb122bfbfc34f5fb9d7036e20e2",
+      "after sha256": "5a5694d4dd683f744f1a3ddb5869c896a3db6df9da064e788ca3b5a38d67a71b"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie2_344.tex",
+      "before sha256": "a36ba68ba2bb6a50c002cd4b43d6f266e68376aba652c7a9af12d1bee7ac3d2f",
+      "after sha256": "ea6ef51f4217e3fd6fc4857eeff8afb84729acabeda3b3bae8ce48ed54a6bbde"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/geodaesie2_345.tex",
+      "before sha256": "2e7d6962ade959b04b9aee41ca11419b4d65a9dd275323f3be802d9a132470f4",
+      "after sha256": "2bf0c334a1c89f837022d0fa314fbe5f839bf1327ff900bc7a882a6e4b8ca679"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/anzeigen_curvas_350.tex",
+      "before sha256": "6830c1ebb49e577c03078e75fa08a96145cfb165be0acdf9370995f293777650",
+      "after sha256": "0f94d87809b977f749c1252dcef83b9b7079ee6ccfc3e64e9b69392917fc19b0"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/anzeigen_curvas_352.tex",
+      "before sha256": "d63b27b8a27b598c9c91cc94299d9bf403728000570bb4e2f42c8a0ae8bd1de7",
+      "after sha256": "83f6f8614ea627f47603598f20d0aee0a688dd5d42030f76a50c5962c0594d86"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/anzeigen_geodaesie1_356.tex",
+      "before sha256": "380b3974b6de415c4be0315b70b7fc63bb606831e5e91c851af5f83875389e35",
+      "after sha256": "edf415d3daae32c602dd12a739b4b5a71ce07cf05507951e30c7422c5a5148fd"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/anzeigen_mollweide1808_363.tex",
+      "before sha256": "261a0b720d154b9c667233af9b3a4b15267fd8979a6299b4dd1df72903c3538f",
+      "after sha256": "821ae722b6b2f89c0d94fcc5c4c3d974d7b50411ff16871af9754a7450d610bb"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/anzeigen_herschel1814_366.tex",
+      "before sha256": "a6c6ef1b402b444b5225a4b779fe7b0935884d377ee2bec01d3845a78ad12022",
+      "after sha256": "9e3cfad3dc4ba1c63916d063479cd2172da7d2690de78e601772375c618cfafd"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/anzeigen_schwab_metternich1816_371.tex",
+      "before sha256": "626085df21015809852d50bf8bc6d0a8bc81425dda9a2d7edba0f3745c24f0f1",
+      "after sha256": "2070019be6cf58e281dfa6032e1d01eda4bca9f2f6beec3a593110579d67aebe"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/anzeigen_schwab_metternich1816_372.tex",
+      "before sha256": "f7f095d9a1c0ff3760bcbbe2c6fa83f5d02e5f1031df86f6cde3aefbbe69efe3",
+      "after sha256": "ebbbcce8473cd590ee3f84dc32d010c14072bbbb41b705debe32092fb06d7d94"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/anzeigen_operations1830_377.tex",
+      "before sha256": "3c7d0607d97eca8bfe56da0580ec4ba098f98edf9d684ff410a8e66cac1378ac",
+      "after sha256": "215fb9851b96fc14bad72162398d28060f848f05960415981a95387d89bd5013"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/anzeigen_operations1830_380.tex",
+      "before sha256": "65b917dd4687a3b8db8266cd2c73a69de64433dc46b74fcf5e53116670b5a725",
+      "after sha256": "7f462ece913ee883dfacb9de05dacfd65d753ac8c2329c1908066ac00551810b"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/anzeigen_operations1830_381.tex",
+      "before sha256": "e75b33103aff80c7bdd597fbd115212712e1140719297cc205ccf11de213efd7",
+      "after sha256": "b97199125ff0824943227fc08795ed6157490d8dc9ae17a6cdcea7e363ac766c"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/anzeigen_operations1830_382.tex",
+      "before sha256": "6e65799cc62e8ad2d53c5449d2e5494e2b9dc0892e9348cdd22e6737fff9bea1",
+      "after sha256": "62819bd21e552e3c482cfd3ed1d3e573b9d11b3ae7a73666b9f554cef4dd0a88"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/anzeigen_operations1830_383.tex",
+      "before sha256": "0ac0063bbeefa6c3fcc5721a37ba71df42f326db98e7c49a9db2883ff5d8baee",
+      "after sha256": "ec44708f326f15b455fc6dc0a3fc3af5ebb0e1b7b76485643e203be43788f3ce"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/anzeigen_operations1830_384.tex",
+      "before sha256": "25390bb7abc81a80d64aec40922d0b9eefab95f054b030d4a81a1823418c25d8",
+      "after sha256": "640b8cae8320f9f590b5124d0d36d78db048276364046381df4ac119a5d993a5"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/groesste_ellipse1810_390.tex",
+      "before sha256": "03ad5c56a3673dafc9ce47dd91e7d873f025ec61b89a3d4aa404a070c285c5bb",
+      "after sha256": "676bf577a749488690f70abfca6af6f0317d152c71dad00910a08c696e89709a"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/groesste_ellipse1810_391.tex",
+      "before sha256": "ff7f4215d8e9bb5c8dd5e5153b149a48bfce93f5f318a5ac034d8ea7a279b2df",
+      "after sha256": "f66b85abaa6a813bdc6fa93011da273e5b9cc5a2940e037f8863a345d38d45d5"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/groesste_ellipse1810_392.tex",
+      "before sha256": "36ad9ef6072237978dbd276f36c49e9a2f06cbc8519e723541735ac5ae5d9aaa",
+      "after sha256": "41ae087296a61fbbe7160820468881e20c6c9c72f15b27bca008ccfc3f920db2"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/groesste_ellipse1810_393.tex",
+      "before sha256": "dffc9e6627fb8ce2a8f677be523a8b039a5e0f555703f1de857f4fd17ca33e07",
+      "after sha256": "ceac95304d9cffc8007e9cfcc2d9e30f5fdd2d3df6d4ed5d3044c837472da3ad"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/groesste_ellipse1810_394.tex",
+      "before sha256": "998bad8e66abe3a49e4a6120eb543008f18c2ef9200f2b7c1171ace7f85dafdb",
+      "after sha256": "108562cf54b579034eedd3944d3be1409665e14857bd188fefa1349c0a6c33c2"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/groesste_ellipse1810_395.tex",
+      "before sha256": "b761544ae64dcc508f03e25125be3fc66ffd5da7bb3db8d63f9616d314c9f258",
+      "after sha256": "0de3cfcf715151b8dc7f553c31acb4da9f55d73e1529e2ef2a89050d50601497"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/groesste_ellipse1810_396.tex",
+      "before sha256": "9dea26a668acd1a7a57acd5ac8fad3b409bf3282473d78d2a0e864da69ddd20b",
+      "after sha256": "d8f3fe84fa2e1d88b95cdf070c5dd80be1101ef9da117a4a7ee0e678b95daddf"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/groesste_ellipse1810_397.tex",
+      "before sha256": "f905bb6c72d4ef46843649ace651e4e9f43679ce1adf70a8399f7d5028ecdd0b",
+      "after sha256": "23399df0826a5e13ce365d1d456e88795fc74c742f4b97ecee86e8ba618df3ff"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/carnot_zusaetze1810_398.tex",
+      "before sha256": "ee0e9717ec8ad93e2b67669455f47537cea076e0981b5a2d214bbb7901152404",
+      "after sha256": "15788ee51e20e6194110d972b11dd62041c8e2063e5ba4947fdf88932c3d88f3"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/carnot_zusaetze1810_399.tex",
+      "before sha256": "1fdf652e91687261e431698202a371cb8b8e03dd9beeb7e28366de90372f8517",
+      "after sha256": "670e01dedbe99e1c8ca23ee735df9277c1c2698e86b31c1a68e86340d9046b41"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/carnot_zusaetze1810_400.tex",
+      "before sha256": "d0d47d222dc46d87037c58d3e0ad65db7c5fee7ae06dae5bb340ea52815e2f19",
+      "after sha256": "ad9651c65313f384fa6a083eb2a179e859c8e7d9cee5232e17dcc3f767054184"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/carnot_zusaetze1810_402.tex",
+      "before sha256": "386771d358ccd881626aed3579c477784c29cef32d06594627c4bb1962fc4f38",
+      "after sha256": "c48ecc8f466df34563d229b0d50d789ce5549f52da677e58df27371d89a65a6f"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/carnot_zusaetze1810_403.tex",
+      "before sha256": "cb6a3f632d57b1848f42b18a3fe6e97f42fa46f858a5a5f2e8215c4187b46621",
+      "after sha256": "15b9a8cf55411f7f0b29afbb6ab63d84efeb0c8cb71657cc03c3fb3d44680604"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/carnot_zusaetze1810_404.tex",
+      "before sha256": "4fa3d0352cdbcaa5ceadb16b619025cfcdf54e1d42958a3b095ae1777a5f4288",
+      "after sha256": "ae1e6583c6a0cb840af19b101c9e4cf731532c43036963550c73d29ca644a125"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/carnot_zusaetze1810_405.tex",
+      "before sha256": "8220773d58461fbc11ddc303a0d9bfcb09df36ee6a5e0a39e06d679ae4e8bfce",
+      "after sha256": "c1fd0a0d5599e18d34ce58d057858d8968285d3a7312a103856193aa00173f67"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/carnot_zusaetze1810_406.tex",
+      "before sha256": "978a477535f9de95663abc005c8184f07455bd5bc4565eddb0218f8ef6b11d2e",
+      "after sha256": "849739a8d41e35bfcdd3cc8213d7ae514865314341b4f2e8db01d436a511f342"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/carnot_zusaetze1810_407.tex",
+      "before sha256": "aadf821f800085a405d47e10de45b10a41d0f5bffa5ea919e57cd9dcd9701ada",
+      "after sha256": "8cd7f3087671749e887ffd67180dc41442a6bddb8276cb41a19d49f8ae43ef1c"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/carnot_zusaetze1810_409.tex",
+      "before sha256": "05ac269b54bccb850670820e41b80beb026bde1fae578861b99edd790a76ea7d",
+      "after sha256": "b831dd4cab5e3d76e2f8b93a487957955d9e380a29a3f1b22c5da17a4c92bf7f"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/rumker1850_412.tex",
+      "before sha256": "8e4a7c8c780e0c333cf484be341b74816d08fd12d91cc1e9c0a15a9e4b59dd08",
+      "after sha256": "aa23ddc6777e620eb21423c5b1b8f82753b3df52ebbe5a48d8b168dffd76c647"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/rumker1850_413.tex",
+      "before sha256": "27001d20ec9e1cc8ac564b77283dee041c9e2394cdd349e6ac7bac5289d85999",
+      "after sha256": "51dca6b07020f7b15f8e86423b87a2b2f22b296f2d7354c7c22f2f7f935702db"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/rumker1850_415.tex",
+      "before sha256": "5bef3fb6aaec39716c7158888136f0a3d08600da9ebf15deda2f2827507a554f",
+      "after sha256": "b1b17bca2e578a00c81b29dc7529c254582550d0b1a80abf7f9ecbbc121b3bdc"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/rumker1850_416.tex",
+      "before sha256": "90433184bfd56a840ec3d4f35ca3a90e41fe7ce8f0714a8d635cabe786f5efe1",
+      "after sha256": "75d877637e9adcea8603993aa3b03a05c388bffaaf6094e6af962f5376b6da21"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/coordinate_remarks_451.tex",
+      "before sha256": "d09affa26eff1ecb7ebee99062e7cbc37f604b39cb66edb82a92c2a69ab83433",
+      "after sha256": "3a022c42c6a0e72c02b2b428ee44c5b0b3f2f7395b46df2e591a52af219a1956"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/coordinate_remarks_452.tex",
+      "before sha256": "c2bf3e8f3506221445d593cfa347cdba8e8668af4e175cdd063b505e5b7408e2",
+      "after sha256": "cf08412ac23347f48d34508670f2cb2bcfd8f69eef0d13d72525dfee27dc1bc8"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_454.tex",
+      "before sha256": "067eea65fd37cf4632c820732b612b11ba0f05486abed2876dfe4c6f47943cd6",
+      "after sha256": "aa3b17f960493b24cc67d306f79a98afc3db1614cf2b4d012b5f4cd0df7da028"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_455.tex",
+      "before sha256": "979c8b39c89784aaf217f5d0f4a9eb04ca1bc5638fda3404330dc00dbff4af15",
+      "after sha256": "ac4853e254cdedbd86196f0fe0234f108b0f36358033fa28ff2697e8469baf89"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_456.tex",
+      "before sha256": "925ca126f08bc4120dd763d91e21a55c1ad9e9cc28e5f19e45feba975ee350a7",
+      "after sha256": "e991ff64fce3120c8666a6d57ed06eeea42c0c4b0dd2333f3bcbf22b50714810"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_457.tex",
+      "before sha256": "895435054e5d230de13b1d70d88f728b82e5d5ae2a39fa013eb2a983c47fdc36",
+      "after sha256": "61586b86c79912dfab2e6df5e60480360b69f9c765026902dbf82e96837805c5"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_458.tex",
+      "before sha256": "b9a33b99874618e8c8ed900689f439588330c08904b0d6bada16d348b2647133",
+      "after sha256": "5d7f88484da7711ab6fbae9e572c12ef26fb73643d2a06c0a00acd90f702357c"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_459.tex",
+      "before sha256": "54937829ad3f30bcbed2722e31d36314cb95fb423701286594d87b88f11d209a",
+      "after sha256": "d1ef207d046f54bfa99b8eccbda0b04887fa04fbc1c88740fff55360b5c5db4b"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_460.tex",
+      "before sha256": "012301a545402124dd9aea40a32f15fdea714fa0d2aae58152b63dbaccabd671",
+      "after sha256": "78273115c04690bc7a9f7d87648b76b71a6e7fb19c528a9118543d94525178b9"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_461.tex",
+      "before sha256": "c77ebefaff9ba8e5f7180d7b3cff8a3b025899ca92a3d89457e66acbc39939f1",
+      "after sha256": "fca843953e67a537113a4dce53453ec5a24e9b30cbca0fe4e53f69d2fcedb24a"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_462.tex",
+      "before sha256": "95032be6a6216a349c5d4d824849826e620851271905e376b3f24dd040820f22",
+      "after sha256": "c6c944a36520d20f701b6927ce9935aad099e4481633e81cbc313b5de4489742"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_463.tex",
+      "before sha256": "f5bc6ae398479d982b8ece0aa0e86ae8ba4e8be9e5e3c013db79b4fbf92d3066",
+      "after sha256": "9a32a738d7ef41aa46645a74a1de12dcab37129c5680554d8f2fe56de68cc428"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_464.tex",
+      "before sha256": "78ae53c04650b06c2831af26c2b48e6b83d81e8644512ae95559ef509c7cf18d",
+      "after sha256": "88f57e84b5e68212c81af459a8523dfdab1c89f56486c426aec113ce4a152a21"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_465.tex",
+      "before sha256": "7fab25c8b9e06bece6f55c8f12ae23c225089a53edd431bca62213f979956b0d",
+      "after sha256": "7d0b08179df8151a957a99cd4a87cf1d679cf67feaf070675151e9034e3ff0ee"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_466.tex",
+      "before sha256": "b897c589c8677aba356c6ff66385f08b277b3760f34928c4613439e1e313772d",
+      "after sha256": "fbf7f7a1584d4cf06710bd105cca62dd6cbc102164c9233717ce0c2e9483962e"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_467.tex",
+      "before sha256": "8cf162024a5de17e304915a143cb36c215cc8a4665c9e5f2e7fd15ba4785bc1d",
+      "after sha256": "dfed820a46c9b614a22c3c5278309920eb7e439119d6c4eaa0977182eaaa3784"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_468.tex",
+      "before sha256": "082a0747c6e57f115ec036eb3241d5f5e70a3204f2be0e64d0224c0093e9cb6d",
+      "after sha256": "5a2e6d5aa118f448b56dc3c04978fe83fde089a275976a8ac1eb9d79e4dbe8f3"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_469.tex",
+      "before sha256": "1eb0bba03d218b16a1d76e6308ef1c95c2b0011e6331d71298a82691b66a9c2b",
+      "after sha256": "f42777c94076cb9dc121e35b74b1f7a5047a76407d0a520c79d531cd70ebcabb"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_470.tex",
+      "before sha256": "beb26d5ad6c4e5c269eead4266fcbe8916d75172cddfeaf0720901a15af2c23b",
+      "after sha256": "6b492ad5bc56f707bef31bc097b6e68dccc964e29e517595df3388838ddbad02"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_471.tex",
+      "before sha256": "15583233f3389cf409a95f1c99f238d673add96e978a94c09071002cc9b7011b",
+      "after sha256": "06abfdbc987dc93439ede9c5c089a79a3221f7e782f77c3b79cb6b6bba0475c7"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_472.tex",
+      "before sha256": "7effcc5de30b9fd84c090524b96980c811a178d0b95eef76a13296d107d0b6f8",
+      "after sha256": "e5ed24df674d7eee462d66b4967c57a71ccde95fe9e9a1fda925af8d4c7aa465"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_473.tex",
+      "before sha256": "9807e9d2db5ea86f1d2b585681650e0a9e532a3fbf5e006630849676a1fd584d",
+      "after sha256": "05d59e25a50e81f2da7a09fd472ed8c95182fecdfc1b5d0cf5a0986669ba74fb"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_474.tex",
+      "before sha256": "0b53b8b2cfbf4b13a7dd7f462b22fd67a71d169c7534cccb0854874fed4fa635",
+      "after sha256": "6aed1f8c5501773d54bef7d8d7f3a2be936f1a26a8fe22cc651c730390087d0c"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_475.tex",
+      "before sha256": "5071b9316b5ecb5858536dcbcaed9f03e744ffed47ca90bf5701708502747d3c",
+      "after sha256": "623f49c28f3ceff24a3a0c11fc54ee605dcb270ca2c0761cade4cf8a453a4962"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_476.tex",
+      "before sha256": "3fdad84ac168d108cd058186470da5bee79304fb3aa5cd2c0734d1506b59c229",
+      "after sha256": "06f0fb7fff9c8270e8f207d186c50833eeaa14e93c9d3413532b4af9e987163c"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_477.tex",
+      "before sha256": "055be00e975b8f95d3ad6383116fc870883b3e88b7c92498ee6dcca684a2d0b9",
+      "after sha256": "3a7b2e99c302be740b607dcb0b9d93ce8798385155899d76736b449960ba4551"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_478.tex",
+      "before sha256": "6d9ab7d83ea56a1e8de147459d6b4ae13061dcede9d6c2185ce0f2dff71bc9ba",
+      "after sha256": "eb88e30550a4865fd95bd564f0ba0afb12f098363d597651c12ee9585943ab16"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_479.tex",
+      "before sha256": "44e9e93a9ff9183c730da8cdb722dd1f87705764316d9be7740d588ccc089fee",
+      "after sha256": "7f1f1927f4287d69310d95d3bfd720da4ce94e1a2cedb31a831068f62657c788"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_480.tex",
+      "before sha256": "807bcab96416e51db3531a8208810f959b02a7563f5fbbd3412d4746fcb18a00",
+      "after sha256": "34f1bda1eeb4c5ec8921d8785c6d6d49a28daecc2ba7d21a53271a49f163a371"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_481.tex",
+      "before sha256": "bc0c3667b59418c5394f8c01859efe14e09cab7da5e9e3f0d78143e49e7557f4",
+      "after sha256": "1efde93bcc00c2df0cacac78841083ca70b76539291b64a696a0e7b629700177"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_482.tex",
+      "before sha256": "5ad8a2f9eb2092ff07f1cd836b59e525af2102cfd8fd890366df334bdebc8bd1",
+      "after sha256": "bac743be41f5f9d41335a9076c26ac83aa196ee82e4170885a93e563952816b6"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_483.tex",
+      "before sha256": "9379b63c859eed0a6b9e079337f3763d461d22f4220999f3f50c3646c05bd14f",
+      "after sha256": "91ce68b879c9a3d51ed3151fe73d9db6265f10b8dfe78d8c7bd0f1b4d375dd49"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_484.tex",
+      "before sha256": "2867bdfd6e7a00fa9f2c6c3def913a753e8bca64f4c5e848654cd566ccef10e6",
+      "after sha256": "f5269fc9dc0a963c6314584c97e8bc8f80cf080f18a85f55a772a155d72fffe6"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/abrisse_485.tex",
+      "before sha256": "526cdb42852357a3e6b9abd7cb6ea4a5516e082433a3977b27da756d8766a475",
+      "after sha256": "37d017319f4cf0fe4c91e22b838ab2aa860d8b4e84e2ce26009e3dc60391094e"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/berichte_487.tex",
+      "before sha256": "99b0b53b8e632e38a1003a85f4f8879dbea33e3ab1867fbb708b351102f7f151",
+      "after sha256": "a68f0d053294eae9fdffe154e3ac17ed6a3b716d52ab7253bc79e4a232182252"
+    },
+    {
+      "file": "translations/volume_IV/english/sections/berichte_494.tex",
+      "before sha256": "86e85a77ed5b137dbd4ffcfb3134616307ad2ffc807a6c7c32b915cd47658045",
+      "after sha256": "10868330f3157a9a272e78348d16260b4c9cbb8e5a77b28a0cac322f6cf29715"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/prior4_6.tex",
+      "before sha256": "5dcf6b5b52c8ee06d13e9576a6973821d547879c7b797ead65485f9aee129b92",
+      "after sha256": "100295b945145398d8c32a05d50b08c2965804ace20e826f6e97bbbe88d4ec55"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/prior7_9.tex",
+      "before sha256": "28c12ba7b52134d00e4a2a69e433c9b22eb2226a82780221421d0c9eef5c1a46",
+      "after sha256": "c2b925abd84bb8ba7fc8080f9b2dbf7346b2f03c7e5505afc31c1bde0f0cd667"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/prior10_11.tex",
+      "before sha256": "ba86da8e73aace3270598cbfffc50a67d256dace9d1fb7e50d0947089357d1ba",
+      "after sha256": "8b357aeca306d9cb1097346a992302c14c286df48d28f417cccc5c3d8dda5d3d"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/prior12_13.tex",
+      "before sha256": "f1f21548221f07b2b48c6d5ad64a79fda1fc70b46be99388916904ac9a5cc39c",
+      "after sha256": "fe6b6db40b6bbbace21be11e988f7bcfe89920a0662b2a0358fa907db8ca5a92"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/prior14_15.tex",
+      "before sha256": "ccd2208ccb908621b13df3ea34c99e21d66013b160a34131d5eac0fadc7e7b85",
+      "after sha256": "1d7ff2f845ad8f2e3cf143a36b1367d6cde86e46c1c1d27f772754034c8eefbd"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/prior16_17.tex",
+      "before sha256": "de98f1c46f4d3108dfe070f78f9d194b7e0b78249793293a2f10e9562c83bc14",
+      "after sha256": "5155bc0e900247450e28f460dce267482e16adafe6ead39d5f2fa7a20494c021"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/prior18_19.tex",
+      "before sha256": "814650d1a9cf7016c83e17c44200e0baf704fceea7138dd1e4f7ef61e3ae20d9",
+      "after sha256": "1166ac9a9bb7521347f9debe5d791b7d5bb7d0a3b0c3c47d1cf190c3c53d5727"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/prior20.tex",
+      "before sha256": "4b51cd3e0f0fe8bbc6523be10580aaccd5a785a08164c0871c727f09fb6ce094",
+      "after sha256": "49d3ba5d757e374e69c5795794f947cfa11c81dcf0713bcb01468e1e46a72c1f"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/prior21_22.tex",
+      "before sha256": "3f0623387d87b7f78e3e6c25939152dbdfe0df8ea4716feeec10b22d87a1c007",
+      "after sha256": "e9403277fbbaa89caeb4226bf3bbe7155066eb449a861054f84f83da0513d39e"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/posterior_title23_24.tex",
+      "before sha256": "601241fe2c0bc1d834fd475d8cf802ccaeeacd6a91cbbc79c6226bfd46edfc80",
+      "after sha256": "184fc5b54c4b884164f8e8fcd31ca2ba73b00af2e240ec614329a005393126c8"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/posterior25_26.tex",
+      "before sha256": "d176bd488ed36af8b370af4eee768e18f1c89c50a1e2a9b7ff19806ce6b5eccf",
+      "after sha256": "0ead16937163f487b28f2a7714616760340f61283b479a2ed8a4671ed2f467ac"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/posterior27_28.tex",
+      "before sha256": "7f6c7b725df0bfd0332831ede68da6b7357a6cb8211e5a1a5397df655283886d",
+      "after sha256": "bf34d3a7a00e1c0dc1cc503fb5a567c73ce3926877265915ad3d85d3ab9c2f20"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/posterior31_32.tex",
+      "before sha256": "60c6275468dd9044c4e8d4100f0ed2bedcfebf7b2b06770c54773412fd028c8f",
+      "after sha256": "37e63f6cf399ca38116bacaa8946f4a3e5f1a3d8f5db1db9a7ea758df7e27c51"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/posterior33_34.tex",
+      "before sha256": "c8a2b817fd58f8ba786025de3d56e48dcf01a8442dd4b6fe78d95cf4b16c17a4",
+      "after sha256": "945badcc9cb2e9d6c3616093df93e95646d468479eea67c72a744af913004b84"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/posterior35_36.tex",
+      "before sha256": "76047a2af0acbdeb2209c9cdb345498a31447de6c29c088107e286443d68e688",
+      "after sha256": "c765c33887261e1ca89880c7b676c6cea5c44cf47be52b1a0977ac2fb2ca5f60"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/posterior37_38.tex",
+      "before sha256": "4de57bee358ae69383e706cb7b2933c26fca3d8f0a5fe2db81f4cfcb6d5d9793",
+      "after sha256": "332b8fc62acd9c9848b29dab4dc1c14876b54f90daf6ca4ce3014200a09f3523"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/posterior39_40.tex",
+      "before sha256": "71ff6cee3a5fbb58b06b00dbaa8dffa34124e4d5dde74d112f4d9760f7e9e349",
+      "after sha256": "3a28e68ab30edcc020e600f6eaca244e9e1e979729dd8db51559ed3bc5ebbe35"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/supplementum_title1_2.tex",
+      "before sha256": "b6a4afc5d4411fdb8ce8d30e2b79e807e9190e08745a6e5a63b1d46634b343a5",
+      "after sha256": "b4d92b68f376b995fc44f363f96a7f705226776a401183c49d35dc7cf1bcd9c2"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/supplementum3_4.tex",
+      "before sha256": "e85b3c81b44afa3c78b2f20cd85fe9a69ca4788a06b6562b037575b8b27be757",
+      "after sha256": "73f93a828d2f5a65db617a653f3a46bad76bb53874f75fa421f5f5b4596ebb3d"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/supplementum5_6.tex",
+      "before sha256": "763026ac5595007b76ef334c1e5e990295bc4a198327fa2c3ca280b14800a665",
+      "after sha256": "2d5fae447f0f1776e5468a6a3913dd83f5b25a0d2771f76eb5307dda3ea5cc40"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/supplementum7_8.tex",
+      "before sha256": "2d5de4a758796f576b939f6e5b671145257645e9d18777b2cfb2688f2b1d99ed",
+      "after sha256": "d91dff4d3dee301193ad5e7e8502e89a952a2831a1edb794d3ca054fa69d265a"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/supplementum9_10.tex",
+      "before sha256": "beb9235ff6260a1a3273498c124162c11df372690c4c95c609f5c2bf0b891cd7",
+      "after sha256": "f6d66ee4a3e9e9f5c27f8e380ea13adf1f325bb1a632ef630cf42b77e12b7b62"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/supplementum11_12.tex",
+      "before sha256": "843cc5d5954f6017cbbd97c900d7312227d029c0f5ea6cbd81acd187c84ca269",
+      "after sha256": "4b9e694309a25a15bf4d0374cf3d54961645cf4487992aa9d848677d78b0398e"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/supplementum13_14.tex",
+      "before sha256": "2c44429f05fdd8a1dce0922e402d53f796c0bed707d391bab90494d85b39170e",
+      "after sha256": "aa5f034f5599a0a558ba950241e4e8cf39b64c9593b23ac0cffd35e0b064602d"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/supplementum15_16.tex",
+      "before sha256": "df9bfaf3d34f0c9f447c0acfe829fc07f0c5518dc8ea4b25dc943302c6bcdc9d",
+      "after sha256": "5ab2ce7a584c3ba6fe183e5a2c82c2c6f8a82df9a54f2ffebbfe4bf9b166b9cd"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/supplementum17_19.tex",
+      "before sha256": "c5ef566101c823b5c39fafe78dd08f20d15029ec94ce27ba5581dc922aa7f2ec",
+      "after sha256": "f3eb9f5e29c8df3b3db875e1547c753755f62ad11e105fb7baa450546929c6d2"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/supplementum20_21.tex",
+      "before sha256": "1490940036a015603b156e67789427f5b297427854ea3a8ceb8f0c847fdd02bd",
+      "after sha256": "72c4edf95eabc00d0d831a6b6b3007d8ca1b012ea38bfb9c4d54144d6c025a38"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/supplementum22.tex",
+      "before sha256": "241dd7469ec6604888d1ae0b794c86bca18fed190edbcb2c2f316ec2fdef0bc7",
+      "after sha256": "6d1943041b4f318b9a5e43d9a8416e0fa81674b9a5201aff1f2458c5005a2725"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/supplementum23.tex",
+      "before sha256": "fae9890dbf51f09e729204a0d1555a07cb8a4e4c642c41ca354dca8bcc32f28c",
+      "after sha256": "a8c3520a7ed554ebb42f4d1eec77b6c0dbfe268c0048f27b30f1497790e5b865"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/supplementum24.tex",
+      "before sha256": "d92e57179ba3207a1d04e295e96886e971b1761f388f43ab2a847bde61bf75f4",
+      "after sha256": "b90fdd54e5e6f77d55de9c49fa711640ab4eb4de34795938443e82104eac7af3"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/supplementum25.tex",
+      "before sha256": "468c2f722b2871e504e288e0f0c0d5c167ea25febb0f8c4d35cfadaa738a2ff9",
+      "after sha256": "fb36c1b93525f6e1798c1dc1ba17272180f32568ba46679fe1ab801af1a90a9d"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/anzeige1826.tex",
+      "before sha256": "66992eb8a31e8237a0bbaddaeb91ee6eed4df8bfb9128677f4d36c825e2e8942",
+      "after sha256": "9b3ae66df6fb16e2150aa765545cca7008ce660b89227d3fa330e372d93062ed"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/genauigkeit.tex",
+      "before sha256": "71affc4df3b97a5d63320459a49d3b89b9db9540d2908f685fed3b2e4c2dee53",
+      "after sha256": "197928cc019edeaa68d1bc5e3a4c2e321d9dfd95fa6b67da4d4f4a76f4e0f4f7"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/annuity_notes.tex",
+      "before sha256": "c76e8206a02f6d70aca4ea4b51a90a9ddfdddff142bb4e83e90e870a9faeb6f9",
+      "after sha256": "5c7c5b19869f0eaeb97b887ac30cbc73f934e4912104cb402ff4710d5ea37da5"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abbildung_B.tex",
+      "before sha256": "de577ae0e08c780d7a12231945cd4e377afbe482ac0f82b4278965fdde6c2c15",
+      "after sha256": "c6eaedcd9c0bc28d2b07186cc3b4353413b0e464ef2f18fd9c44550ef68b82f1"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abbildung_C.tex",
+      "before sha256": "44d25fe2ea692371b0170321b5800bf9a11bc11ea410c13980617ebe82dd8a09",
+      "after sha256": "71350eb941ab433c4d4b26e41630c9dc6e41ca618e63c1c221f6d06a5088b331"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abbildung_D.tex",
+      "before sha256": "195817b9845bc379976b9b4eb814a172cd95d231869406c37c2c1a465be728e0",
+      "after sha256": "6b1741638e40a5dcd64d9070c65dbf5c9769302eb32bc644ce5e64e027537cef"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abbildung_E.tex",
+      "before sha256": "6a38aeafb2b2232e885e22926187609c1d2cb46a88ba2d6e8116a2d58c1faf05",
+      "after sha256": "d33e125e13670187b74bac224803cf847c34cd644d7ff9ccb309739299234f52"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abbildung_F.tex",
+      "before sha256": "1a34a8fb72fa3b163d85b0082bff781b66a804696e42d22f286fc0f8ddb7b1ef",
+      "after sha256": "28eba316dc1842caaeb4c745b2b180b0069318eee6c1b60697bdf63f1c70c50d"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abbildung_G.tex",
+      "before sha256": "3cd3144465db5e5c50f6050d373fac08f4f5a4b948358e8bab5859a3c3866414",
+      "after sha256": "afc782b305188a53e381a1ed22f095dcf2036f4a243cd1c7cce75373b48160ac"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abbildung_H.tex",
+      "before sha256": "c2e0d97d859cd4230a6f0ba44afc50df6a388014c34137faeb4d31bcd7d4df84",
+      "after sha256": "1d6ae92bd0b6670596ec8bbf0db5cfd75869951aedf745c0d7f091b27d5f9226"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abbildung_I.tex",
+      "before sha256": "15400fd6d00db711e57c824ff75d1b39226163f5e8a17355967bb1c8a9fcb25e",
+      "after sha256": "e9d2bc7dc3ca656d616d7b54d6275394c6b70097311b21a6e03588335da391c1"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abbildung_J.tex",
+      "before sha256": "bb64750b0f3d8dfbbdfa93c031405718c2591f6480ab776f4f1295297893c7d5",
+      "after sha256": "3be6f9f43f5c2144585c1c6390036784584eed23154d0ea90a9aeac4c1bdf9e4"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abbildung_K.tex",
+      "before sha256": "dc6b4c8f5d9aef0dfae5cfa389504cd3234ed81606a994a699282898ec1cf2a8",
+      "after sha256": "8f6324eb8355efffcacc3aaeadf31abc718179c6884760e26079662c104a70f0"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abbildung_L.tex",
+      "before sha256": "dd700b8c559fe4fed54ff6bae825273cb0e71a86a99f3031e7d50fc6d0ea480a",
+      "after sha256": "8ab4511a7db4a5b9e8c5b57fef33bd57c2d2ece2d6fd838e32afe8c0e3393af2"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_225.tex",
+      "before sha256": "452039ac4617f11effc5ca168abb91cc910ce69f3ea95cec2e122f516a2a89b7",
+      "after sha256": "0bdef80169be9bc1b6a4a87e134280b407e5cd95902191e7b5215fd5ad96b625"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_226.tex",
+      "before sha256": "3d9995b922a807753e30ebc6aa0ff7dff761e9fad38b4f588a9ffc42220b99ea",
+      "after sha256": "c324f75f4dc61bc79048370cc3c2e898ab16903c80307e3a960f6eb5aae312c8"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_227.tex",
+      "before sha256": "a456a3a6605c9175d0c2fa7584982a6d8af77f57a278fa09aa440e0213ff3332",
+      "after sha256": "18115891219fcfb303b7082a64256fe7d0ec45804fbbfa6886024f678bb12c3c"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_228.tex",
+      "before sha256": "1a0e6fe2eb91f0880a5b8d8e1487df93f6af492154dd73e46c308fb60ffb2b3e",
+      "after sha256": "f1c30bafbd58462f04d37dc0756ea842532cfa8d5e8f0762e2584acefe1f9f63"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_229.tex",
+      "before sha256": "a26b79fa4df808bcf54e45c6108a63f02632d6c89179d6217e375ec670a412e3",
+      "after sha256": "c320399577b3ebe2e9f03b6c60477a73cdf4179f1d4447885ba923c1e733a978"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_235.tex",
+      "before sha256": "c0eec687316a0f0496d8c071e5e3215fd1a21c6dab2a7b7f87148cb32f884ceb",
+      "after sha256": "b58689c66fa17b18aba16dc8255bc5573e80a41ef8e57b90d8863829653b4b03"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_237.tex",
+      "before sha256": "6724d73cecd31e53908040a30eb68bb07503df1e77158bfd2acb869943fcbbbb",
+      "after sha256": "b641a4116a9741cd06ad87e6973e3084dd7ba7cb243952fa1e64676783d0c546"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_238.tex",
+      "before sha256": "c5857564533b7d86b71ca206112882aec8a71f3042363f92739e80a40606513a",
+      "after sha256": "2eb33da937446ae7549a1b0d4e4b5100313a1bc1f07e949eb14749d3be81696f"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_239.tex",
+      "before sha256": "e6e32046d2ef4a7d37967aed3cd5c0691b28d784e224b04585d60cd94d9e8bfc",
+      "after sha256": "d4807b190e1ab41485bc68c609ed8aa06282812939940f214f82d0898ae80272"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_240.tex",
+      "before sha256": "31a578389debbd7ed7d7a1736a9dec7e31e50ba56b6cd9aea1da34886f029a67",
+      "after sha256": "a2811db7c6b9020c1257cb440a7ce5bd957d51d12a57a14303527b62550d6e0a"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_241.tex",
+      "before sha256": "ea550384d887bf58ac358e807b6bcb156377b31822e2e627bd5bac1251554512",
+      "after sha256": "1356fb138f195e69eda328de1aba767106ffe39024e2d900f2386cbb954dbbe0"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_242.tex",
+      "before sha256": "6795bdee24c6cbf86df5eecb1af213be95e0efb7c82f6845bd53d726a18ccae7",
+      "after sha256": "e76a45f71309d22cffff12dcbc35999c8b18ff04f2b646621ffeafefff0fe788"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_245.tex",
+      "before sha256": "69cc8d8f6b61d709a7e079bb60795f87aed7cc5b8e24baa82f7f5c96f46e4830",
+      "after sha256": "0f67a9217ae14dc94c790ecbe0ebc026adfb532d88773215b512d2dafc1ed128"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_246.tex",
+      "before sha256": "639182834dc9d2b65d6fd921ff23221b308106cf71993a1be623903181d007a6",
+      "after sha256": "979fae263a2845621b60eadf8363d20a015154dc5e135a70e0ff86f1ede5d08c"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_248.tex",
+      "before sha256": "cad9e49a9fa5e2d0be767d2120509322811a4d6a76e6bf5274ac4ef0b1c084b3",
+      "after sha256": "197fa5ede711fb9f7e8a73e7e520330e37145ba26d8f372c60e1ed0d7b801540"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_250.tex",
+      "before sha256": "82d0eba6e3e3a1c439538463a3704056ed8386c3350d5913a35c35d6baf5ae8d",
+      "after sha256": "5ecafb7fb035bea429c37b3dc7fcf9081c7b92149b394e4fed81f632d8fddca7"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_251.tex",
+      "before sha256": "3fed09c4f987305d7b5640989762524d2b1aa4185662bc11c816fe1de22a225b",
+      "after sha256": "e8d25a750766876528c69b9f17dae563541f1709461279232818b821f98f08d3"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_252.tex",
+      "before sha256": "7866d74037ddfa69c8e51a9ed54ce657a532e72502bbb59827eeb0d5c995af9b",
+      "after sha256": "175de29e11629676f9a08a29ec3002ba6b7bacfc48dd7b24979e4b53b038c41c"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_253.tex",
+      "before sha256": "408d99bcfabb89c67bc730c84a98c83734002aa9170b3100a93ded7321d90313",
+      "after sha256": "7ea4b327a754759116da87576d1b7d08b205c33aacc7378c582827c6189d19c2"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_254.tex",
+      "before sha256": "4f563d1e09369f24621f2c8367305c3f49fd2f051cfb77b65e2d37be39f70b51",
+      "after sha256": "724966d4148b019bbfcb7ab944357cac3b38b4db385419f3b4ac647811c0fb43"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_255.tex",
+      "before sha256": "8d974f0116a4d6617c9f4e84e6ffa09cffae99f73727e8c196677aed48c6b5b7",
+      "after sha256": "730cb3652ab516163f1f7b9226f65fd6c2f8cf049fe62202701c7d28ef7fb6e6"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_256.tex",
+      "before sha256": "1536c9987ee7f9365fe9ab6dc7792bc34856969886a08576ea1736c54cf47b24",
+      "after sha256": "b16399f6453ed69e9c106c7ac2a92754a0fad03658c50ff7fa003f61fca301a5"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_257.tex",
+      "before sha256": "e41fd61bc5ffa304f3a61ca1b47985a36a64f3fb8089f49992e1cd41c0699aef",
+      "after sha256": "a0dbd909ebcd617b0bd6dbcd4cc715e972a035992dd74618f1f7a80732192854"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_258.tex",
+      "before sha256": "132f8116879744e3916f8312fdb8d16557b55c75e85b50c6fa06d4da0e326bd2",
+      "after sha256": "eff4624801bffbe529df2c27404d7032cd161345af96892b22ffe17a36835cec"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_259.tex",
+      "before sha256": "066879797bf16fabd9add64cac51fde9e883c9fdbcbf2409f37ff3aa18f2d57f",
+      "after sha256": "a43f6d5de5e6d56ecf68ef48a678ee02c4b01ec5395e477209dddd1ef8f7ef16"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_260.tex",
+      "before sha256": "8833b26425d1d6b43a28352abd8e9ec3dd00ba64784fa38362eb1a473bd1a2c9",
+      "after sha256": "74d93dd3336342eb4e4005b861fb0d9311085a0e21310538b72c174e7266b3c2"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_261.tex",
+      "before sha256": "a47264b7c0b344117b1ea06454c829fcb248dfdee8ad18598c3afc84e3328015",
+      "after sha256": "daba9dec2f4623040c4f3b4c5c854cbd31a2e0026341b02fd6abd742e9bc4188"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_262.tex",
+      "before sha256": "fc42f7e3bdb426d466b9b199d389c5a9d6a8ab992576f047fbffdbdaa56efe10",
+      "after sha256": "16959fef3c1dd9fa66505f9d697be3df8797dd4cc9706f6f93287895c8581bb0"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/superficies_263.tex",
+      "before sha256": "155b342bc3b073618df512c678d8e00f3c4b98f79c71942d7c5248ad2e05bead",
+      "after sha256": "aef2f1926e6c2bd19f1133c1c89e3205311c5826365fa329fd8cab5c5c5f4b7e"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_268.tex",
+      "before sha256": "a8a912a7a3a53a909ef13b6b614e453862ae960197431b6bca533515ac6692f2",
+      "after sha256": "49b3b2857b5c0a0a9e8990c1c44515e51b4d6e0885fd8016fe09231495f750c9"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_270.tex",
+      "before sha256": "af5048aa9ca04660c4a18e03aa034924de7fac782e198217d47dd0761cc3551c",
+      "after sha256": "c7b88aa0303b22a943b95c0a0ce17b0112e5cc35fd65912ccf4aaf4068eed56e"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_271.tex",
+      "before sha256": "67863126602bbc4f0dda406886a44be6aa4d8df4760ab687bbf15f2277eaeefe",
+      "after sha256": "36b758a4186d966df304b6f7426cd70f680268bf2248dd610b941a947993baa8"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_272.tex",
+      "before sha256": "9f015c45ccb26a7d0a8c8d12cfd1d785eac09e77cff522519b8293dbccfc5d8e",
+      "after sha256": "9156f714e8e5f9fba87f0517fcef17c92491a4aa1c987608eaa64309ffe8b90b"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_273.tex",
+      "before sha256": "bcc38e658f79f8c7f4ebf9807a01dc2870e51538e63b2394f548f0a89d379ac9",
+      "after sha256": "7c0233282f6344d0f65ab1cb382b702cf9c3b88711acd9462b04835828869ccb"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_274.tex",
+      "before sha256": "2ea628163706ce6c938472f4fc9f48704d098299871190188cd1f371baa364bc",
+      "after sha256": "65ee4aa630d758c64384cc89b55e95b034b8919c3136ec28f1891717c98c5016"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_275.tex",
+      "before sha256": "43647fcbae47d3925d7a5bb11a9cc2d994a85cc7068f780f4cf448fd8b6c0d57",
+      "after sha256": "8442e9fcb9b2015d66be3ce2ea3c15b039729e0b9ea9b0837e637ecb645e069c"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_276.tex",
+      "before sha256": "8aec83f7abb775527aa05cce725b555136c2578c45b43f0b1e07870b7bd41d9d",
+      "after sha256": "25432b372037d6436cdedacb2400d5106622d0780d5f1aedcdc23cf1969c984d"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_277.tex",
+      "before sha256": "685fd8f0a408a1b50df24fe6c9962e7cfdd51465c1daf562d16c242dc896b5a1",
+      "after sha256": "6de13e805d39b81e04c56e2817ce6f39427068a3fb7112995bb9a1a914fcd4b5"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_278.tex",
+      "before sha256": "e512a98a9273599790f8bce121f45e3259d3197567dc18a49e7f43e9835297f8",
+      "after sha256": "2e9c841664ee2a7bbba4cd401a11e98d25cbc5b91dce7befc0de5a11192826ae"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_281.tex",
+      "before sha256": "96adf2eed48388381b7b9b3efb706f4c838f064b2f63c583ed4b87e45452c607",
+      "after sha256": "b1be570ecda5d3733d4985d3b54e31aafa9669106a9410d44f29d6b5cc9ed1c2"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_282.tex",
+      "before sha256": "8e5e9fdfd3eecb53f1259d475de4b0139e788e0ed2aa5d193b8ecefce89cf7bb",
+      "after sha256": "cd13bf7ec0e15f200183cea2ab8991fbbda6c741cd1103a3d8ee4d08a748940e"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_283.tex",
+      "before sha256": "fa454b33e74e28e3509121f1d46bf8462b226f21c96e365f15bb54d9a5f42379",
+      "after sha256": "4181b93e4039a2db1e8643793eb3e0905082810241192bde236ab5b509593cc7"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_284.tex",
+      "before sha256": "a0e409324b01cd7abd2592d728703e4bd354245681267095acdd2e7991150c99",
+      "after sha256": "34cef27b669cb3d89f94daddd23aff23edac79514298493348412d916dc5ba5d"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_285.tex",
+      "before sha256": "21158b601878030bd0b9a984702d62dd7a4aacdf552059e853cb1a48ffcfe0fb",
+      "after sha256": "82e3433bf1d1595592e092a3bf2d04400f0d43bc135190f0e61b95f3ac281174"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_286.tex",
+      "before sha256": "9aaaa78a45056908f5312d69a1ab569bc5c1cdffbc82ac3edc7df78f3271a688",
+      "after sha256": "9eb3b62f2be92d454774786727d3270fd367f3e3ed5c76271342ae81f95036b4"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_287.tex",
+      "before sha256": "05cfb32dfe097e5cc8b4aae0b641fea6a37b893af45fa697a83fa1f9c6e84c5c",
+      "after sha256": "aaf9ae63ad64d49b00a6e75337e7ba2bab9f13854ae7a04da6c911a01f0f3d5e"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_288.tex",
+      "before sha256": "478f10b8570fbf99a3aca001af1fc9acecacff13ee065b0a6704346834920737",
+      "after sha256": "f85649ca69f852bc0856ab9773a170e57665fbf49c7b5ea6f9d18cb759fb575c"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_289.tex",
+      "before sha256": "8c454fa765a6176f19ea34af9d01895962cc9ac9ba6df0b7b8ff0e6e7f2a2da8",
+      "after sha256": "610a98ba7de5b937eccdbe0f5d821f0de3e5c3967d05e480e8f0707c5ec36cca"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_290.tex",
+      "before sha256": "91f3578e0118036abaf761e34f8fe2b21db57c4fc94fe0b2fd1b692effadf8fe",
+      "after sha256": "3b95acf2ad8d0a903e026c6c1ffa931bb66a704f2cfe60c239aed42fd1103197"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_291.tex",
+      "before sha256": "20bc39dcb64dfce3cd28f1ef3aaef8780c1ddba5ef6af3781ee4683429c6f634",
+      "after sha256": "b16f7c4b6fc4d9417f03efc50e4c9336abf0c076af4c4e561325212a1a407554"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_292.tex",
+      "before sha256": "fa490dec842133d295a73e956bf26e703523b703b378eb76bd78b26976254db8",
+      "after sha256": "acf8a8271de75ec60f10ab8e765436b59aff59f88feb8607839d453b3a8f1ec4"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_293.tex",
+      "before sha256": "0f32fcade7323188036e654ce857a6e6ff85d5ce3cc7605b2433f861cb97d159",
+      "after sha256": "fe3275c2d4340777acec1f6fc592ec947ba0a33ba7e623605cfc4d4920b8d16e"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_294.tex",
+      "before sha256": "712eb5cd24dfbd837fed7fdd55b2220e86c9b552e714bf461c60223c02e24581",
+      "after sha256": "77a96bf93233167319fa72058b93c31b8bdda6085db9a8c5d758e59a324522d7"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_295.tex",
+      "before sha256": "0ba62b73ed5589526d4ff47f440be68e44bc8bc06ee8c21173272995ffcc8ab3",
+      "after sha256": "7fa3e886aaec3797ced6a65164d1993d5505bb9893306253fca7c2a9d2db32d1"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_298.tex",
+      "before sha256": "431ebc077e2d6eb2f6beaae9af9628ecbf4bce6c462c819038f05fede95a1d22",
+      "after sha256": "8f2ff45e8d043f9f1ab35476695435cdddef0d96c04a8c8891a97d6b42c13452"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_299.tex",
+      "before sha256": "0c20f0483fba0373b11a971791f5bdd7a5894d5c36c3b589362aaa4dc6dbc883",
+      "after sha256": "d6d0430999041dbb6d0c4541dbcbe3af82418dc5ec3511a5df1a5c9e1147b53f"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_300.tex",
+      "before sha256": "11e3904dabf45f6c7b239f348ea9dcc5c764217ebe968d3b4920973fe5f3743b",
+      "after sha256": "436df6133c8a7ccf76ea7fb3bbe3517a69b1e9e679b6d1fd32c24a8eb748b2bf"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_301.tex",
+      "before sha256": "8911d4e1f7d3ba9c35bafec4d1b7655d1821ef417bcd700873ddd2839d57a15a",
+      "after sha256": "c56d283aab4f8a4373278fb20c95cddd3463077ea579e8a7476b24893327182e"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_302.tex",
+      "before sha256": "5ac7fe83c754700096698ff11b18da684c8a72910a0b239b8adda49b1ead92a0",
+      "after sha256": "364c786afd2316776ee2f2ba5d4ad8448d8de14551f551a6ca5f115d20586484"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_303.tex",
+      "before sha256": "acc159b8165729842ff977187f4c37939dfb53209ab09a6a0496d1eac5fe465e",
+      "after sha256": "9676a4ea232dba19972f8db336eddefb53fa4d7b70b26efb49dda35823f3537f"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_304.tex",
+      "before sha256": "6f2da0a2496266912d5ff1684ab6b48f943326a65848410da836c49a2f240068",
+      "after sha256": "d44183022f7202c80a88dc425a4edc18349e0ddfb2effbc730994b8a0a078021"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie1_305.tex",
+      "before sha256": "2f3d6caa6ac3f86e0bba18412358c97e1ec5d57122dd4ec1489f2954662ca0be",
+      "after sha256": "5ea24b3a1feb23e16fbcf9f792ec6252199d0da85efe8a97553c44765f1356b6"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie2_309.tex",
+      "before sha256": "ed5b179a92de7aae156ff3b343283f210170fef232cbc46cc05194f76344885e",
+      "after sha256": "9fbabaade2964827d98ce548029164a572a788308b693fe05c3521d0c04a4327"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie2_314.tex",
+      "before sha256": "fc8f462e35990219101a383b31fbb12c4fbb4f62c304db4d0ff530e209aab84d",
+      "after sha256": "85583688197c559aa9146dda8e64497237b8064245e902e5bf9c7974ec2cda4f"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie2_315.tex",
+      "before sha256": "a653b6726a92fd801285915ba18033c093b1c8aba0d7334b32965cea1760ba57",
+      "after sha256": "e8b83175aa44e37cb2c226f04f99ee308263f9ea80ecbecc6d2f6721ca922531"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie2_316.tex",
+      "before sha256": "de4d753255a86f78690029f1ebdfd49bcddddc3b5d8d1fc8bd169b5847284ce9",
+      "after sha256": "7ad549529058e8c313e992911e53cdf23fae3a8a5d7e211b6c0aad08b061035a"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie2_317.tex",
+      "before sha256": "92d56f67f505fb9a71ccf4539743b2c20e5b7cf09c3d48d88fd6595c0ea835c0",
+      "after sha256": "0c3a261412b5d3629be4471fbd6333fc7262fcc0bc1151d28254d4c742e0e4f3"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie2_318.tex",
+      "before sha256": "e9632971a9003f750b50f94cda412bf1f2bc6f61eb9e92e419ea60b880d29274",
+      "after sha256": "fbc2a54758668b3d57b06cfc485737c45031458819d4b176baa5f9f606502aab"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie2_320.tex",
+      "before sha256": "c4c7888339dfa400d43c3e49a66bded791e66c96df3b36458f9cc7471ab084bd",
+      "after sha256": "8e680948d8f1ea17924448f043c332950e5fc11f02e32e4360399a4823afa617"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie2_321.tex",
+      "before sha256": "2ecb838afde5ff72d87b927733fcd194e9a2f52bbd3d02d1f2a9292025a126b2",
+      "after sha256": "5d37a79745e1e9dacdf8d13a96d94aee7d645dce1a00fc322fafb4907efa8f00"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie2_326.tex",
+      "before sha256": "931d47039cdbdea29fd495752c34cf2f8f65b1184d4e55b79892af27644c2277",
+      "after sha256": "c221d5d54e3b6374179cdf1b6de84f12c119b006c34c53f3c9c5c0829efc9348"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie2_327.tex",
+      "before sha256": "1dbf0c3c1475735a1c01d4bfcd778c48183f503f4592881c608afdb2c04758b2",
+      "after sha256": "aa48f48b357e72e248dd6e6260c30e10dbf6cd2daa70597d4573b3bccb04213d"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie2_328.tex",
+      "before sha256": "28c586caa63040790a1024abf3490bb1a883f0c1f9225bcba1b032a00535188b",
+      "after sha256": "4fe72e023759f492857e8005678bd22e9e6cad3a23266525fc71d8c45452eda8"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie2_329.tex",
+      "before sha256": "a550a9843632ad728daebdc0fd73d9b98739d4ed180fcf68ceb1fa47fb60a348",
+      "after sha256": "a0b875d49b93a4619b73d57c4281c1ea7f7dfa96e3c9f9dafcf3d5d3f0ade093"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie2_330.tex",
+      "before sha256": "00e3e708dd859420c66833496c3e07f28d793ec314f206c534224f3194c8e4a2",
+      "after sha256": "6441740a08f8b74f12bebd68414aba7040a426b465e1c26a3bf8f56e3a72cbb8"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie2_331.tex",
+      "before sha256": "dea80be4884cf0c4369da6e61b18f5e66e3edcf71cc695446d12096258b142c6",
+      "after sha256": "ab5cfa43fbddd8c2a4edc6fb9ffb7f97fcead2bfb595075346d5a1090d4ebed4"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie2_335.tex",
+      "before sha256": "e853afc9a96b0dfb83f7df8f512aefd49e46f8ecfd986f06ce1d072e6cb7b1b9",
+      "after sha256": "03fcd4a1a8a79d7d5c55c99e6cbbab5dc0733cd7e820bc3021ae3cb418c99318"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie2_336.tex",
+      "before sha256": "fa6ee9c750e725f348f272430b2cac642c2ceb5ca2e8cb0efaa393d183013797",
+      "after sha256": "0a1a920783158ffcda766d5514ebf48046f9545509a888e712236a5a852f9c84"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie2_337.tex",
+      "before sha256": "243e002f9beaefafb17768b646788f868b90e1861d4a22d1bbfbc9f334d593a2",
+      "after sha256": "ae9fd075cab32b7ea3d34c13d45bc0a53de9790f92f71ecd7d1e6dadac120bfc"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie2_338.tex",
+      "before sha256": "7736ab9fa625c8df3f4d09ff65df3f49b2781e1ed183534a63eaaaf971709e6a",
+      "after sha256": "611a196eac0bbaecb76def587b653a2296e58877cffc55ff7473f3dd2d358954"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie2_339.tex",
+      "before sha256": "0d0748441904f8204fe6a9054f53aab586ca47d1ccf45d92233ab27d85f23156",
+      "after sha256": "8ed1d8be1f1ba999b9de91b335f80ef6f00483ed62216a07d75e9b00e66bc7c7"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie2_342.tex",
+      "before sha256": "251684b77b8c4ee2e1057f4aeb80049e43bac53e8d03952bfd3a917e206b53b7",
+      "after sha256": "dc6d8b78db10ded9b1e9f27f0dfb7b923b4dab641570609d6c669f9a2e715ab7"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie2_343.tex",
+      "before sha256": "c85e07620ea5347a8347f38c1554182085c6dfb122bfbfc34f5fb9d7036e20e2",
+      "after sha256": "5a5694d4dd683f744f1a3ddb5869c896a3db6df9da064e788ca3b5a38d67a71b"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie2_344.tex",
+      "before sha256": "a36ba68ba2bb6a50c002cd4b43d6f266e68376aba652c7a9af12d1bee7ac3d2f",
+      "after sha256": "ea6ef51f4217e3fd6fc4857eeff8afb84729acabeda3b3bae8ce48ed54a6bbde"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/geodaesie2_345.tex",
+      "before sha256": "2e7d6962ade959b04b9aee41ca11419b4d65a9dd275323f3be802d9a132470f4",
+      "after sha256": "2bf0c334a1c89f837022d0fa314fbe5f839bf1327ff900bc7a882a6e4b8ca679"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/anzeigen_curvas_350.tex",
+      "before sha256": "c276d21ff37fa9a99df014ef194b12bc5a1c5937edafabbc8bca25bd042d6db9",
+      "after sha256": "b624986191193cb2c9adedb1d5b4c063cf8c5f10245b68c0db41baf8de88170a"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/anzeigen_curvas_352.tex",
+      "before sha256": "c14e0a2935880234fbaab060f0dbdc7baf80a7ca14db04ea516228b614aa0997",
+      "after sha256": "e59d5affde08e6989f8a61a5f4ba08ab7644d94ec3a5208dd439636ff96d5fc3"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/anzeigen_geodaesie1_356.tex",
+      "before sha256": "b6295582b1e8096e78931536671918cb6a5b1ebf946432cd37debb852f48d2ca",
+      "after sha256": "0af5c2cdd4b1e7c6c0cbb54deeaf2f7e50d8ebd3ef61faaa1d858934fb47f4cc"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/anzeigen_mollweide1808_363.tex",
+      "before sha256": "5daf40a5dabb3691b35ee8873985a2bc312fac92722d8c20023806095e0e8a87",
+      "after sha256": "e64cb44100f47fa0ec8c8520d791c2658d9e9440cd38f639d92400400ee6b60b"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/anzeigen_herschel1814_366.tex",
+      "before sha256": "2c9ad4eb60b04714c948e4605b6826b2aea6dc89fc6eaf277738cc492a363c09",
+      "after sha256": "cfc9440d8367d422546813e44f8a67a71d018361a2c71199421f0587628cff13"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/anzeigen_schwab_metternich1816_371.tex",
+      "before sha256": "03ea0315eac8a94ef6c2846ffccfa8e4b83c6fe12a80013c145528fc1945ab7c",
+      "after sha256": "c86ae7f1bd9fcc5c024277f06c81374bad61a93edc86c66266c9fe45863e1fe9"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/anzeigen_schwab_metternich1816_372.tex",
+      "before sha256": "d155b4c9974d68f7ccbcbe84984c3531da9b95eac4a10edaac06ca79ad52f325",
+      "after sha256": "73b3c743c1620e6ef1dfa9fb4bdaac637af52265761a91a6c8b5da2b632319a7"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/anzeigen_operations1830_377.tex",
+      "before sha256": "8ffc6321234bcfc12965cc041b508ba493f457241c7d6303fd44a3200261fed7",
+      "after sha256": "ee990d84a8f61fb941a376bb353a36d52f13645e78e601b1206fc33a2a1680e5"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/anzeigen_operations1830_380.tex",
+      "before sha256": "58bcf608e83b830bae78dd144ed2b8984cfaae8b91d6011f5e2c0e5c26e669ce",
+      "after sha256": "41ba4df19ca82dc57437415a292f57bf1daa7ed43a8a6194b7ee9772081bb623"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/anzeigen_operations1830_381.tex",
+      "before sha256": "b46f7367a740530d519dc5353f61ce087835b0737b6557a06100837310e792a5",
+      "after sha256": "e3c635976f35c1c4506253c293e26616b6c86ae80fca2ec8eedecbb29ec4ab86"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/anzeigen_operations1830_382.tex",
+      "before sha256": "21f3bb90ed5aa8653069d70215d90f00cdae561c4e320d5b4fadffe476da42fc",
+      "after sha256": "9d833e83eae3db9e41102908d6a8ca8e14b9e3cdee453ea06ccd5d1bdda8aabc"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/anzeigen_operations1830_383.tex",
+      "before sha256": "2c60b5f4ad72288ab61271c169896aca339b091bfa05dd884042da7d78153775",
+      "after sha256": "8214647029c0dab4bbe7a021ec9df1edc2dbf1e6e582891d81afdf0c0090ef05"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/anzeigen_operations1830_384.tex",
+      "before sha256": "b38e5b196159d3d8a8053de1b84109bfdd76bc316200236ad0ae55eb4c170593",
+      "after sha256": "cc2112ddd09b0021032b64434ced61e18703e5480b272487dad689e3191d2a2c"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/groesste_ellipse1810_390.tex",
+      "before sha256": "731c3fecd1c59a146aa38e1f2c036a2c829816cb8cdaab988bcfe20f98f5b9e3",
+      "after sha256": "f6e954aed437dbd349494dea95ff2fd79125f2f943df2b92573c385bba41d19d"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/groesste_ellipse1810_391.tex",
+      "before sha256": "d825fe975716e369df038db02ec1ab715db0cec4eb9f3b0cd2854e46a257dfe9",
+      "after sha256": "b9b8314ac97586068203ffbfd7ff36c566c2379a1428164d6f968fd7c2c7a1fc"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/groesste_ellipse1810_392.tex",
+      "before sha256": "e8c7eaf73e7c8fdc6767edee3be41a9ad18d751cb2e4adb935975064f1f8c3d0",
+      "after sha256": "0dc00aad6466167cbe40e268c8e0c11ea54b9cdf0e013b6355255114bca49a19"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/groesste_ellipse1810_393.tex",
+      "before sha256": "e07d1e9483837d7a05992ea411c4c97e6d2a2177b5e824f4adc19c3d5fa858f1",
+      "after sha256": "95f4c7bf52d65ac3527496e1a0774db37c9c52478c4cbc0e3c9cde36ea3124bd"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/groesste_ellipse1810_394.tex",
+      "before sha256": "26447aca42f6cc9655315cee6e4f1c2c7c348317b5c21c48a63a33f92eb51118",
+      "after sha256": "df037b60f909e4fedde62792b28fa6e6589260ae769dbeb1ec732d75dd7e4875"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/groesste_ellipse1810_395.tex",
+      "before sha256": "2d359bc53c3a97652e9f0a0fa1fcd22c32eccc8520b9e6b0a495c64613e7ff3f",
+      "after sha256": "39edf9b7f3e1f4d4018825da130337bde1bf603388ab49fcb4f9f5deda686a77"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/groesste_ellipse1810_396.tex",
+      "before sha256": "62fc1799b4eb9aa39aefdf612846ebc6261ce1e2b116d6744396681900004950",
+      "after sha256": "54629c448dde6237840beed658835183d2af48669095b76327a86099522efcb0"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/groesste_ellipse1810_397.tex",
+      "before sha256": "7fad4380d58f5d1a875294a9b931a386c23309f6766a144fe697386fddda59fa",
+      "after sha256": "99c593afbaa5a50536041d148fa68da71a9ebb6a3c8accb4d2a5c196ceaff140"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/carnot_zusaetze1810_398.tex",
+      "before sha256": "1244de4a08f7c867e3180c2f342cddeffdf9aea47fc432bfce63488fa9403f04",
+      "after sha256": "5b61a6e3c22817a219b6bdc8941ce376bb2e95dde34576d20a8ec3c570032d13"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/carnot_zusaetze1810_399.tex",
+      "before sha256": "1afc5b04178dc00191c0d06422cbd8249b9455b2592e588a0a2b33a0ff532ae5",
+      "after sha256": "65bb6bb052b226e0b6e34ea88d8bf6b6d25f8afad6efd6577763aba1c9f92f16"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/carnot_zusaetze1810_400.tex",
+      "before sha256": "d554b2b02e074cd95e0a08db153c86e208f68333b1263f15ca91b763b3270ffb",
+      "after sha256": "bd7bb74301a064d51fc916f6e09c4b0b449794423b139a01b166344d45e7c3cf"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/carnot_zusaetze1810_402.tex",
+      "before sha256": "17c5ddb16b91be217170c3e1f8a4ece1ef18959ea1fc3e9484eb947db5b99fe6",
+      "after sha256": "da367281fb99be83464133c4fb14f0bf7d4106b506fbd8f98a65129f1eeeb108"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/carnot_zusaetze1810_403.tex",
+      "before sha256": "b4547c595674eb80ba34d4ddef2ddd702f0da288a3dd97a9be591231be3c956e",
+      "after sha256": "9552c3db05620f7c06c6454273141ba57471fb11800f707319181daf127759cc"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/carnot_zusaetze1810_404.tex",
+      "before sha256": "bb611df93d9254a6e48ef396a224446bd4e9e125a1dbaebd7fd455bcf21aa787",
+      "after sha256": "c5f9825fd7fff5cc106ac187479ecbf8017cc4c75cbb8c166a46e9878c9d8eed"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/carnot_zusaetze1810_405.tex",
+      "before sha256": "a4b3c70a4763a8f3575ea7e0b367e36cb16d31ab70a2a80f24978e740fefbcdf",
+      "after sha256": "c5b6e933a7eb90e4c6a4a60a1cb7640fb312cc7053e2d85773b340a4e454e01a"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/carnot_zusaetze1810_406.tex",
+      "before sha256": "8b811a568b37e6d017bc120fc57bf352b22c1d4c653b3c2e2f3aa43647aa696c",
+      "after sha256": "f9f653ab25be218c1811b8538f2e29d3108f536de65d01e3881656cb7a56c1e3"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/carnot_zusaetze1810_407.tex",
+      "before sha256": "0473d156ec8860891b16d6621cd0bec20eae32a1f67e73aef43e0b13d286f143",
+      "after sha256": "eafbef3bf80d2e91a287b88a1104707886c9da5d6c75e12b04164e34f866e692"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/carnot_zusaetze1810_409.tex",
+      "before sha256": "ae9c3742452230c5f391a3b873789e6db68368c5bfee4a0263c988fc17a7d283",
+      "after sha256": "d2463259a919cb480065bd291a91b70ad925ffebf31f484ff9bf83fa90bd37ac"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/rumker1850_412.tex",
+      "before sha256": "af35f2cf6158e2a63b9643aed44d5d25868b4ee6f320dbdb33cc59ab10aaf0cd",
+      "after sha256": "c2a16385f1afff4c146fe99270005c78aeb99e4472f8551db3279319f62f93bb"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/rumker1850_413.tex",
+      "before sha256": "e4e465c5ab2f3d751b8e999aa7b15803fab77515740f6d1feec17613ba701f71",
+      "after sha256": "b7929a54b4d88e0b8db1f666b926afb91226724875457212be92f5c526165e37"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/rumker1850_415.tex",
+      "before sha256": "1d51dc7c0782d8339ffd5fa015df4bbade0e17b80ebb5ccaedccd6dcdae36830",
+      "after sha256": "c6577d216ba03cc3390a12241b3bc75e98b2e76f895748c3dfe455100d0b73d8"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/rumker1850_416.tex",
+      "before sha256": "e7e558c5a02247a405e458be3913cd6582755d6e307d9f721e980ce27d35b1e8",
+      "after sha256": "1c1611be9c7a4ef662f3909e6121bc23737afd6309ca794fd763182fdda487a0"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/coordinate_remarks_451.tex",
+      "before sha256": "a7e038db0870ba649dcdc8d52ed9a92bc0e089d181ef86ab9f7092c27228ebc1",
+      "after sha256": "060391cbd99e926f3e4a37830bff14954500524d61b010a4d503f930172cf6fa"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/coordinate_remarks_452.tex",
+      "before sha256": "eb5f831c3d9833f790753c0b6aa8bd2591b57e48f767bca7745b14e6a4f2d803",
+      "after sha256": "6ed4b782d629cf046dd35dad6f47974f5f63815847b8bbb3b573a525e8fde3e4"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_454.tex",
+      "before sha256": "5405a6392cab36b2d270cdc1a0441ae6762ebece86e6052ada9b68fd3ad3e117",
+      "after sha256": "6424f14b8a0dfd2582c305c35d3911deb975a6e000eddcfc61ed36d4d213c1e4"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_455.tex",
+      "before sha256": "449338d42919f87918e6dbf52e39fe13f7a15beb68f3ce7eb6c6c06feed0ea21",
+      "after sha256": "2f3dbb5fe116c5804e8c059a6f768bd993aba40961a3ed0a2f2802c41b203574"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_456.tex",
+      "before sha256": "de323bb368aedcc2e49d66f860244ef68771d998fb51ab03cf7d7ca5f1c5dcea",
+      "after sha256": "3e12792995ab4193eb8384711e3b08ed032e79a4ac3a981acd212fbae28422b7"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_457.tex",
+      "before sha256": "a97058cfac7136c22312823ffdc225aeae5f1d8ba93a98f5ea4efe9ed3b36308",
+      "after sha256": "64a62a6dfba42188eaf7bcdd1526f34325ab0ef3a73632ee9a32a133e6871704"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_458.tex",
+      "before sha256": "7e3a18a53057a14c7f99c0c68ba256dbe63b48f488540c6de159fe4c453c0e3b",
+      "after sha256": "254a14728e451af5f7a7ac3f5f137e92e3d40e2cfde888076e1a4a57874cacf4"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_459.tex",
+      "before sha256": "fa936c85ca62b13c04733b6fdd6fd805fb52caa6e939e823df7e1aebc366b48f",
+      "after sha256": "f663804a96afbd5130e9e5684034ff86e882758d8d803fc3bfef21055246ef86"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_460.tex",
+      "before sha256": "b9aa36ceb799f6b8b0b60699eb3a832d000d5c929b3bcc4899b48733b98c06fe",
+      "after sha256": "a04993e90320e509619bb5ab89854ed02028ab05c58716669123c2f81df09ec8"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_461.tex",
+      "before sha256": "42cf6152ed325f9bc84b4a4e010164766e9fb86b2816801ea65da20a36683f96",
+      "after sha256": "df3a6db5313a4a375bfe44e9dd77da8f86a0c4ad3242cdcd9eff1465cc4dce04"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_462.tex",
+      "before sha256": "b70d5891f91777449d780dca685d865093fc656e76b928bb27d2c9ea96829b9d",
+      "after sha256": "8726d39059dc49db09051796edc87e618ab1045adfc437cb15b5403e07e851c9"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_463.tex",
+      "before sha256": "ef4835b133f70e24f5897174579739dd829913f96c1786c8c99403a42a8a99d8",
+      "after sha256": "43576a3755c80e08567d0280f73d23fa4c39b83eb543cc5493688266819286ec"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_464.tex",
+      "before sha256": "90535e9b4f7359101e7c44ee3dc53cd3c5d4946e01e6d2c23b2cc8523a6bf9c7",
+      "after sha256": "79943f76b09898a0d1ae1987dbf05594fbc95b117945ad37623a912a62931fe9"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_465.tex",
+      "before sha256": "3553cdf90b61ede2fd53de359c3658de97ba310ed99662892e6923b8b4af7384",
+      "after sha256": "fe4a619073760b8737f09a4f6c899ec4148c83ec872c5dec04e45e5626cea840"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_466.tex",
+      "before sha256": "73cd02be70ed324dbff990bc95cab44724ec7cf924519ec02788b78e2359ea7c",
+      "after sha256": "b90ac76456d90299ab25458fd7686648cc8128d173f743786ec4e38825d316b2"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_467.tex",
+      "before sha256": "0e1cd67c639662497e24eb20c5f3151904b0742707f5909c58c5fbadcca17c41",
+      "after sha256": "bcf4c160237e2c7655227d0d59d4aae7195f9163929b5b4f6e9710f02cbf0a30"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_468.tex",
+      "before sha256": "c96d60a5cfff796f4914e28c55f7e43d08e990053d76e93ace0cf73f7f8f160c",
+      "after sha256": "9a68fc2df10279dfae4d7ebca6e98308cb3fd58491bd6ae5671c662eda6137dc"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_469.tex",
+      "before sha256": "a728f31b5a5eadf4a70f4a504641d4f52c4abcaecd6024bcf57a23aee8fdc4fd",
+      "after sha256": "987bf4fec31b7497df24093929a75b3767a26feac7b76b6c846dd4176e0ff22f"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_470.tex",
+      "before sha256": "3c831957aff3d89ef9ee4750aa09a775e1a45e54d18d91a39a5eb2fde914edf1",
+      "after sha256": "acbd6ea70644694cdfbe4d18a045ebaeaf8774cbf08faecc4e639bcca8e155c0"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_471.tex",
+      "before sha256": "7d006612252b1f05e473e606f602377be5ae579d7e8e8f536b158b5246592545",
+      "after sha256": "8ef30e297139838542b423b652dc6f2ea841a17e4849de71efbe37a9d20e2150"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_472.tex",
+      "before sha256": "90d3680a9e4acf38d51b0457a33286cc139d732ef7ef2df0770f79f2f24b76db",
+      "after sha256": "9ece7300f8ba1912fbcbe87c54d0e4302d8dc77f3749317ac169502d663cf679"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_473.tex",
+      "before sha256": "205d736091b365fcff271fdffd017761fae190f415214f754f936e925408d2e1",
+      "after sha256": "6c839426af2807025e9546a42995d66d9d2e8023fe4da840e6781dac2075f446"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_474.tex",
+      "before sha256": "38fa67ea4aea97d0fbbcebe4aa7c1ef2b74dc81f9339dbd50bdb1d98ed7d64b5",
+      "after sha256": "5b368afb92916604a33de5138e1bb0641d2ecef5981c30cad4432a355530f7a1"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_475.tex",
+      "before sha256": "c607116831afc877da8c5d3487d655509f46f4c60304d76f960792bacf3369c6",
+      "after sha256": "ca606cbb28ea2755c89e358599e746fab9f6077cf2aae551efc64158dc943667"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_476.tex",
+      "before sha256": "878cb943b4992109534267e28e1e90e0732266d58557725e74f4e1eb9ef5ae5b",
+      "after sha256": "c10b6043f8cf56bb194fda50738557b6129337ff34d90c27072287a0abb1ae4c"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_477.tex",
+      "before sha256": "3ab680dcdd57f41ce116d8d9cd440a2362ad748033f2382f283b9b8a44ce5b36",
+      "after sha256": "55fd04b97d4376ee508f61b84a91829163004810021fdd41abf39437a162c7f8"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_478.tex",
+      "before sha256": "0c7c511438399ebf34d9b2088f70635e201337bda47e26d635760f653b9fc4eb",
+      "after sha256": "e0d8fda9455f4096af8eb72ea125fdf081c65901c6ff9a6ad71e8d3b54e88d7a"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_479.tex",
+      "before sha256": "2eac941de1a03adc2cc974ef6d77fb56279b412aabb242c8b279969563c3754d",
+      "after sha256": "7191e84e4f728a3ba8c494ffe21f1a67bd7d7881195d82e039b921512bba9ce7"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_480.tex",
+      "before sha256": "c3acf751ab289cb26533ae0d47ab8dd41305f4902d877a7059c5bd94a6c4efc5",
+      "after sha256": "423ccbcb1a40958a318e3eb9d71f8b3e3420761e300f9d263bef9b6afd40104d"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_481.tex",
+      "before sha256": "cd1cf362db95a1aa4b116d2775263abd6bba8923da015ce9d0e64389b597348e",
+      "after sha256": "e74b56988ab86884ff65be72cf6f8929443dc92d9abb5ef260261a5737c01ded"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_482.tex",
+      "before sha256": "c0f88b749af323c32e2329acc8684d64cb42e00f881db4a783c73d02bf2f4b83",
+      "after sha256": "05cd5e435742a9762429bb6feb6c1e2a78c3ab5e1f32fb92bf652db6547a6963"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_483.tex",
+      "before sha256": "44a56db4fd7256fd2e378fd3c55eef194eb53c2bde06bf35651ea7d525ebe484",
+      "after sha256": "2222bd25882d49e586ad6284297cefc523d9535e33b5cfc9c1a9f9d9709d3273"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_484.tex",
+      "before sha256": "24a149a56a94b97741fa5c885ca65852182e078da9167ec9bcd6d835c6134b88",
+      "after sha256": "b983cfc8d2c0e967997d02a35dc58bec58788020f01c744979d992e460fee6c0"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/abrisse_485.tex",
+      "before sha256": "56da9b1fbf142ae568d57139df9a9d64ea8bd87d6acdd44c7bf10ad980479429",
+      "after sha256": "e64c2d7ecbd594d4e16a989724555e74e3d883a65e1dd7c5214ef18d5b96a5f6"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/berichte_487.tex",
+      "before sha256": "5351164a9bc8aec9cb08c17242b4dca936ed36be4ba94bfeff81fb7101e16d3d",
+      "after sha256": "cd75a883857a1030fda18c2033e38ad205c2e202f13075f4cba703919af7625e"
+    },
+    {
+      "file": "translations/volume_IV/german/sections/berichte_494.tex",
+      "before sha256": "5f3a26f3e1efbc422489fa72d5d54d51fc593f3601e595891daa0c5c40e148a2",
+      "after sha256": "6ac07ae37f1c669f59a97888d4c43838fa8c34c03d3244d26ac733b862849f6f"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "worker": "vi_notation",
+  "source leaf": 207,
+  "finding": "Principal has one full oblique stroke and a smaller detached point after 23 in the first Jan. 1 longitude row. Matched grey has one full stroke there; its separate double-prime after 2 is clear. Existing single-prime atom retained with witness-specific qualification, no source edit and no claim about cause of the point.",
+  "images": [
+    {
+      "file": "knowledge/CHEATSHEET/cases/G030/VI207-first-row-23-native4x.png",
+      "sha256": "6e82fbbfa294d2e8d69d0b933d132a53d749d3994cc30318212445d5441233d1",
+      "witness": "scans/VI/VI_s0207.png",
+      "witness SHA-256": "6a64aab9cd04119c178c3c2889b49198ba09e08c903741673387d5fd6190e34e",
+      "crop box": [
+        440,
+        660,
+        760,
+        820
+      ],
+      "scale": 4,
+      "resampling": "nearest neighbour"
+    },
+    {
+      "file": "knowledge/CHEATSHEET/cases/G030/VI207-first-row-23-grey4x.png",
+      "sha256": "1524b9278b94d472879921b78910df64932447f5d64acab19f3c05a14a1c1db9",
+      "witness": "scans_second/VI/VI_grey_leaf0212_p202.jpg",
+      "witness SHA-256": "fc405c804154942f7ff291f1ba87c9fbded817561389504c7cc122912647bd62",
+      "crop box": [
+        610,
+        590,
+        910,
+        725
+      ],
+      "scale": 4,
+      "resampling": "nearest neighbour"
+    }
+  ]
+}

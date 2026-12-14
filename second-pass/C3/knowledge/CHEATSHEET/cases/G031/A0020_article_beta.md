@@ -1,0 +1,5 @@
+# A0020 — curled beta throughout the Summarische article
+
+All31 beta positions in the printed Summarische article on native leaves154,157,159,160,162,164,168 have the upper curl and closed lower bowl. Root and vi_glyphs read every listed occurrence independently. Each corresponding source token now maps from \(\beta\) to the existing canonical \(\varbeta\). The same 31-position map is applied in the original, English and German; all adjacent prime and power atoms are retained, including \(\varbeta^{\prime2}\) under the radical on164. Exact native views, offsets and whole-file inverse/replay appear in G031/A0020_applied_receipt.json.
+
+The finite occurrence map has counts154:5,157:2,159:6,160:2,162:4,164:6,168:6. The exact change is one glyph control token at each recorded byte position. The inverse replaces only those31 tokens and recovers every byte of the preceding source file. The same construction is recorded separately for each translation. The historical prime-node certificate remains a certificate of its recorded earlier source state; this later glyph step preserves the prime and exponent token strings while selecting the witnessed letter contour.

@@ -1,0 +1,146 @@
+{
+  "place": "A0006",
+  "volume": "IV",
+  "source leaf": 485,
+  "date UTC": "2026-12-13T20:22:54+00:00",
+  "worker applying exact fragments": "iv_notation",
+  "primary native reader": "root",
+  "independent native reader": "iv_pages",
+  "author additional actual native view": "iv_notation",
+  "native image": "knowledge/CHEATSHEET/cases/G028/IV485-right-ordinal5-iv-figures.png",
+  "native image SHA-256": "5b5d51a4b660729527b900690459e502d5cab0111c8d567bc735150e452fb498",
+  "native and historical PDF finding receipt": "reviews/IV/original/s0485_pdf0545_rows_tight.json",
+  "native and historical PDF finding receipt SHA-256": "1be88b135ef4d2ae796cccdebef6ef9300e52ffc2cee2886719c8ee901bc607b",
+  "historical original PDF SHA-256": "e7eabbfafffa47af683043dd5a1c51bce341671539428b4cf49ab42dbf5532f6",
+  "exact transformation": "\\(22.087\\) to \\(33.087\\) in the Basdahl Postament/pedestal/Sockel row only",
+  "files": [
+    {
+      "edition": "original",
+      "file": "original-language/volume-IV/sections/abrisse_485.tex",
+      "ledger": "CHANGES_ORIGINAL.tsv",
+      "line": 51,
+      "before sha256": "071105361b00b2316c30e8ec84b5458c50d7e773e6fb7acb5f2af3bdb3dddda4",
+      "after sha256": "71224bfb3b6a508e5125f5169784e913f65d8927ebcdaca3fe167bde8388530e",
+      "before row": "\\(8\\)&\\(38\\)&\\(22.087\\)&\\raggedright Basdahl Postament\\tabularnewline",
+      "after row": "\\(8\\)&\\(38\\)&\\(33.087\\)&\\raggedright Basdahl Postament\\tabularnewline",
+      "character offset": 3548,
+      "byte offset": 3552,
+      "exact fragment": {
+        "volume": "IV",
+        "scan page": "485",
+        "file": "original-language/volume-IV/sections/abrisse_485.tex",
+        "line": "51",
+        "before": "\\(22.087\\)",
+        "after": "\\(33.087\\)",
+        "kind": "local transcription",
+        "what the scan shows": "Native485 Basdahl Postament row is \\(8\\mid38\\mid33.087\\), independently read by root and iv_pages. The exact local cell \\(22.087\\mapsto33.087\\) retains both neighbouring columns, the edition-specific station words, and every other byte. Evidence: G028/IV485-right-ordinal5-iv-figures.png and reviews/IV/original/s0485_pdf0545_rows_tight.json.",
+        "place": "A0006"
+      },
+      "inverse recovers pre-A0006 bytes": true,
+      "full ordered inverse recovers initial hash": "f8b76a2a91d4e695d49b71569ebcb0815cb204c649f4ce57403c14946b563c49",
+      "forward recovers final bytes": true,
+      "line endings unchanged": true,
+      "SourceLeaf sequence unchanged": true
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_IV/english/sections/abrisse_485.tex",
+      "ledger": "CHANGES_EN.tsv",
+      "line": 51,
+      "before sha256": "37d017319f4cf0fe4c91e22b838ab2aa860d8b4e84e2ce26009e3dc60391094e",
+      "after sha256": "2c8be7d5acc83a4cefcf8b19cab36efb20313aac9cc2d000793b463f8f9722bc",
+      "before row": "\\(8\\)&\\(38\\)&\\(22.087\\)&\\raggedright Basdahl pedestal\\tabularnewline",
+      "after row": "\\(8\\)&\\(38\\)&\\(33.087\\)&\\raggedright Basdahl pedestal\\tabularnewline",
+      "character offset": 3620,
+      "byte offset": 3620,
+      "exact fragment": {
+        "volume": "IV",
+        "scan page": "485",
+        "file": "translations/volume_IV/english/sections/abrisse_485.tex",
+        "line": "51",
+        "before": "\\(22.087\\)",
+        "after": "\\(33.087\\)",
+        "kind": "local transcription",
+        "why": "Native485 Basdahl Postament row is \\(8\\mid38\\mid33.087\\), independently read by root and iv_pages. The exact local cell \\(22.087\\mapsto33.087\\) retains both neighbouring columns, the edition-specific station words, and every other byte. Evidence: G028/IV485-right-ordinal5-iv-figures.png and reviews/IV/original/s0485_pdf0545_rows_tight.json.",
+        "place": "A0006"
+      },
+      "inverse recovers pre-A0006 bytes": true,
+      "full ordered inverse recovers initial hash": "526cdb42852357a3e6b9abd7cb6ea4a5516e082433a3977b27da756d8766a475",
+      "forward recovers final bytes": true,
+      "line endings unchanged": true,
+      "SourceLeaf sequence unchanged": true
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_IV/german/sections/abrisse_485.tex",
+      "ledger": "CHANGES_DE.tsv",
+      "line": 51,
+      "before sha256": "e64c2d7ecbd594d4e16a989724555e74e3d883a65e1dd7c5214ef18d5b96a5f6",
+      "after sha256": "a33f76926a722d65025ace5d629bdb87aeb186593861fc6f659f043198f950e6",
+      "before row": "\\(8\\)&\\(38\\)&\\(22.087\\)&\\raggedright Basdahl Sockel\\tabularnewline",
+      "after row": "\\(8\\)&\\(38\\)&\\(33.087\\)&\\raggedright Basdahl Sockel\\tabularnewline",
+      "character offset": 3562,
+      "byte offset": 3564,
+      "exact fragment": {
+        "volume": "IV",
+        "scan page": "485",
+        "file": "translations/volume_IV/german/sections/abrisse_485.tex",
+        "line": "51",
+        "before": "\\(22.087\\)",
+        "after": "\\(33.087\\)",
+        "kind": "local transcription",
+        "why": "Native485 Basdahl Postament row is \\(8\\mid38\\mid33.087\\), independently read by root and iv_pages. The exact local cell \\(22.087\\mapsto33.087\\) retains both neighbouring columns, the edition-specific station words, and every other byte. Evidence: G028/IV485-right-ordinal5-iv-figures.png and reviews/IV/original/s0485_pdf0545_rows_tight.json.",
+        "place": "A0006"
+      },
+      "inverse recovers pre-A0006 bytes": true,
+      "full ordered inverse recovers initial hash": "56da9b1fbf142ae568d57139df9a9d64ea8bd87d6acdd44c7bf10ad980479429",
+      "forward recovers final bytes": true,
+      "line endings unchanged": true,
+      "SourceLeaf sequence unchanged": true
+    }
+  ],
+  "total changed cells": 3,
+  "exact fragments per edition": 1,
+  "pre-A0006 final source certificate SHA-256": "1e05d4de29329d093b3bdb64e181c1d95558b595938bd7a8366e121995241a3f",
+  "pre-A0006 edition totals": {
+    "original": {
+      "active files": 415,
+      "changed files reconstructed": 212,
+      "unchanged file hashes retained": 203,
+      "exact current C3 fragments": 2861,
+      "lexical residual": {
+        "zero-retained": 804,
+        "ring-retained": 279
+      },
+      "current varbeta body uses": 74,
+      "current prime atoms": 7067,
+      "prime-proof preamble reconstructed by inverse of exact two-line beta macro addition": "9c34538bb28d06696ba66dba00c6592b10b4551ab0a1236263554385061b1db0"
+    },
+    "english": {
+      "active files": 393,
+      "changed files reconstructed": 202,
+      "unchanged file hashes retained": 191,
+      "exact current C3 fragments": 2861,
+      "lexical residual": {
+        "zero-retained": 804,
+        "ring-retained": 279
+      },
+      "current varbeta body uses": 74,
+      "current prime atoms": 7067,
+      "prime-proof preamble reconstructed by inverse of exact two-line beta macro addition": "5011cc6a14caad392f2ba5c7b0e385e3badb4d6c8edaddad40754d8a37fd5fde"
+    },
+    "german": {
+      "active files": 393,
+      "changed files reconstructed": 202,
+      "unchanged file hashes retained": 191,
+      "exact current C3 fragments": 2861,
+      "lexical residual": {
+        "zero-retained": 804,
+        "ring-retained": 279
+      },
+      "current varbeta body uses": 74,
+      "current prime atoms": 7067,
+      "prime-proof preamble reconstructed by inverse of exact two-line beta macro addition": "80185ed4dfbeb5ad760c5f2837a517638e57caabee144ecc645ab6fb2d4db891"
+    }
+  }
+}

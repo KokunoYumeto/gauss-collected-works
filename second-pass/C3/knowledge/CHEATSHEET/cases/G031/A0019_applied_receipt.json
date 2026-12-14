@@ -1,0 +1,72 @@
+{
+  "place": "A0019",
+  "volume": "VI",
+  "source leaf": 16,
+  "primary reader": "vi_glyphs",
+  "independent native/PDF reader": "root",
+  "finding": "The final mean-longitude cell on native leaf16 reads \\(89^{0}\\,20^{\\prime}\\,34^{\\prime\\prime}48\\). The last digit has two enclosed lobes. The pre-repair German PDF shows \\(49\\) in that cell, and all three source counterparts contain the same terminal \\(49\\). Change only its final digit to \\(8\\). vi_glyphs and root independently opened the native crop and German PDF band.",
+  "source after-check": "root: actually read all three final source rows and their neighboring cell, independently inverted the unique final digit 8 to 9 at the recorded byte offset and matched every whole-file before hash; all other bytes fixed.",
+  "images actually opened": [
+    {
+      "image": "knowledge/CHEATSHEET/cases/G030/VI016-native-locator-3-right.png",
+      "SHA-256": "bb1dc5e505bfb0569331407522c469f4fc6f675b3680495c789410f65ebf1f5a",
+      "actual readers": [
+        "vi_glyphs",
+        "root"
+      ]
+    },
+    {
+      "image": "reviews/VI/german/s0016_pdf0016_band01.png",
+      "SHA-256": "e9400415abe63319aa063304206a6d5821711fbb63e07ea89683702f58ac40ad",
+      "actual readers": [
+        "vi_glyphs",
+        "root"
+      ]
+    }
+  ],
+  "pre-rebuild German PDF": "builds/VI/german/VI_german.pdf",
+  "pre-rebuild German PDF SHA-256": "aa16340fe43750a63c66f5bf93745bb61b8a3402c46d9ce14f33bedec36ca095",
+  "changes": [
+    {
+      "edition": "original",
+      "file": "original-language/volume-VI/edition-20261114/sections/palladis_012_021.tex",
+      "line": 193,
+      "byte offset": 14826,
+      "before": "$89^{0}\\,20^{\\prime}\\,34^{\\prime\\prime}49$",
+      "after": "$89^{0}\\,20^{\\prime}\\,34^{\\prime\\prime}48$",
+      "before SHA-256": "381151c1051bb1f4ce5d8eecc21b5ffa4d5694e2724c49658c5846e79d4c1ad3",
+      "after SHA-256": "e3335fc423a68fe4d44e33da7bda78cca8ff909207931c53d849374f9f36820e",
+      "changed bytes": 1,
+      "whole-file inverse verified": true,
+      "SourceLeaf sequence and all other bytes unchanged": true
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_VI/english/sections/palladis.tex",
+      "line": 234,
+      "byte offset": 23637,
+      "before": "$89^{0}\\,20^{\\prime}\\,34^{\\prime\\prime}49$",
+      "after": "$89^{0}\\,20^{\\prime}\\,34^{\\prime\\prime}48$",
+      "before SHA-256": "0cd8e53a45bebc092ee456315c6b06135f6f38e3660c4af15fc3accc22499429",
+      "after SHA-256": "47f77bd4c53cfbd39b9ae27758850b45f98861371d0b26423ccb59aba9a0ae88",
+      "changed bytes": 1,
+      "whole-file inverse verified": true,
+      "SourceLeaf sequence and all other bytes unchanged": true
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_VI/german/sections/palladis.tex",
+      "line": 235,
+      "byte offset": 24774,
+      "before": "$89^{0}\\,20^{\\prime}\\,34^{\\prime\\prime}49$",
+      "after": "$89^{0}\\,20^{\\prime}\\,34^{\\prime\\prime}48$",
+      "before SHA-256": "188701d60115af99a13a4d3766c55eeb9abc181e4dde688b5859654d17027fda",
+      "after SHA-256": "d0d776a8a95b228d0224fc5193c401c8da9403320aa5d256ee61a65cdbf9c4e0",
+      "changed bytes": 1,
+      "whole-file inverse verified": true,
+      "SourceLeaf sequence and all other bytes unchanged": true
+    }
+  ],
+  "new rendered comparison": "pending final rebuild",
+  "source after-check UTC": "2026-12-13T22:21:54.629193+00:00"
+}

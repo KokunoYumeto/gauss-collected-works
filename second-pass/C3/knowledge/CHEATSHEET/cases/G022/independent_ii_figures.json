@@ -1,0 +1,763 @@
+{
+  "worker": "ii_figures",
+  "independent_algorithm": "Integer coordinate multiplication and set-valued class matching; primary script was not imported or executed by this checker.",
+  "m": [
+    3,
+    0
+  ],
+  "M": [
+    1,
+    1
+  ],
+  "coprimality_identity": [
+    1,
+    0
+  ],
+  "ordered_residue_pair_operation_checks": 81,
+  "partitions": {
+    "A": {
+      "classes": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "coverage": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "source_relations": [
+        {
+          "from_class": 0,
+          "unit": [
+            0,
+            1
+          ],
+          "to_class": 1,
+          "image": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "from_class": 0,
+          "unit": [
+            -1,
+            0
+          ],
+          "to_class": 2,
+          "image": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "from_class": 0,
+          "unit": [
+            0,
+            -1
+          ],
+          "to_class": 3,
+          "image": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "from_class": 1,
+          "unit": [
+            0,
+            1
+          ],
+          "to_class": 2,
+          "image": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "from_class": 1,
+          "unit": [
+            -1,
+            0
+          ],
+          "to_class": 3,
+          "image": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "from_class": 1,
+          "unit": [
+            0,
+            -1
+          ],
+          "to_class": 0,
+          "image": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "from_class": 2,
+          "unit": [
+            0,
+            1
+          ],
+          "to_class": 3,
+          "image": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "from_class": 2,
+          "unit": [
+            -1,
+            0
+          ],
+          "to_class": 0,
+          "image": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "from_class": 2,
+          "unit": [
+            0,
+            -1
+          ],
+          "to_class": 1,
+          "image": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "from_class": 3,
+          "unit": [
+            0,
+            1
+          ],
+          "to_class": 0,
+          "image": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "from_class": 3,
+          "unit": [
+            -1,
+            0
+          ],
+          "to_class": 1,
+          "image": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "from_class": 3,
+          "unit": [
+            0,
+            -1
+          ],
+          "to_class": 2,
+          "image": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        }
+      ],
+      "products": [
+        {
+          "input": [
+            1,
+            0
+          ],
+          "integer_product": [
+            1,
+            1
+          ],
+          "reduced_product": [
+            1,
+            1
+          ],
+          "class": 0
+        },
+        {
+          "input": [
+            1,
+            1
+          ],
+          "integer_product": [
+            0,
+            2
+          ],
+          "reduced_product": [
+            0,
+            2
+          ],
+          "class": 3
+        }
+      ],
+      "counts": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "literal_N": 0
+    },
+    "B": {
+      "classes": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "coverage": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "source_relations": [
+        {
+          "from_class": 0,
+          "unit": [
+            0,
+            1
+          ],
+          "to_class": 1,
+          "image": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "from_class": 0,
+          "unit": [
+            -1,
+            0
+          ],
+          "to_class": 2,
+          "image": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "from_class": 0,
+          "unit": [
+            0,
+            -1
+          ],
+          "to_class": 3,
+          "image": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "from_class": 1,
+          "unit": [
+            0,
+            1
+          ],
+          "to_class": 2,
+          "image": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        {
+          "from_class": 1,
+          "unit": [
+            -1,
+            0
+          ],
+          "to_class": 3,
+          "image": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "from_class": 1,
+          "unit": [
+            0,
+            -1
+          ],
+          "to_class": 0,
+          "image": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "from_class": 2,
+          "unit": [
+            0,
+            1
+          ],
+          "to_class": 3,
+          "image": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "from_class": 2,
+          "unit": [
+            -1,
+            0
+          ],
+          "to_class": 0,
+          "image": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "from_class": 2,
+          "unit": [
+            0,
+            -1
+          ],
+          "to_class": 1,
+          "image": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "from_class": 3,
+          "unit": [
+            0,
+            1
+          ],
+          "to_class": 0,
+          "image": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "from_class": 3,
+          "unit": [
+            -1,
+            0
+          ],
+          "to_class": 1,
+          "image": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "from_class": 3,
+          "unit": [
+            0,
+            -1
+          ],
+          "to_class": 2,
+          "image": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        }
+      ],
+      "products": [
+        {
+          "input": [
+            1,
+            0
+          ],
+          "integer_product": [
+            1,
+            1
+          ],
+          "reduced_product": [
+            1,
+            1
+          ],
+          "class": 2
+        },
+        {
+          "input": [
+            -1,
+            -1
+          ],
+          "integer_product": [
+            0,
+            -2
+          ],
+          "reduced_product": [
+            0,
+            1
+          ],
+          "class": 1
+        }
+      ],
+      "counts": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "literal_N": 2
+    }
+  },
+  "native_reading_receipt": [
+    {
+      "image": "II325_article11_left.png",
+      "SHA-256": "f23b6e19b29b172f9a17ec54fc8da5968a143b087822213114b2d98bc07404b2",
+      "read by": "ii_figures",
+      "actual reading": "Opened both halves of all twelve native crops; Articles 11, 13 and 14 definitions, class relations, count table and final two-prime expression."
+    },
+    {
+      "image": "II325_article11_right.png",
+      "SHA-256": "02b1ab829f1636f3f02043b429660b799c09f14723d140eaa9ac7e544a8d0463",
+      "read by": "ii_figures",
+      "actual reading": "Opened both halves of all twelve native crops; Articles 11, 13 and 14 definitions, class relations, count table and final two-prime expression."
+    },
+    {
+      "image": "II326_article11_left.png",
+      "SHA-256": "1216f0252a97224e1e158f428c374df42dbfbb8ae174105015dfd8c051015253",
+      "read by": "ii_figures",
+      "actual reading": "Opened both halves of all twelve native crops; Articles 11, 13 and 14 definitions, class relations, count table and final two-prime expression."
+    },
+    {
+      "image": "II326_article11_right.png",
+      "SHA-256": "e1bc6b47930a0cbd454104d57f0dd878190561d724e332941a6a0067d123cfe8",
+      "read by": "ii_figures",
+      "actual reading": "Opened both halves of all twelve native crops; Articles 11, 13 and 14 definitions, class relations, count table and final two-prime expression."
+    },
+    {
+      "image": "II326_article13_1_left.png",
+      "SHA-256": "ae182f75351a670336eef93128f95ebccabe20747f431094a5e07b56f8453568",
+      "read by": "ii_figures",
+      "actual reading": "Opened both halves of all twelve native crops; Articles 11, 13 and 14 definitions, class relations, count table and final two-prime expression."
+    },
+    {
+      "image": "II326_article13_1_right.png",
+      "SHA-256": "545c33c144ad8d5bc089deca9aaf8216ef2fa1a10dd5c1a1dfa17ebe316e7e0d",
+      "read by": "ii_figures",
+      "actual reading": "Opened both halves of all twelve native crops; Articles 11, 13 and 14 definitions, class relations, count table and final two-prime expression."
+    },
+    {
+      "image": "II326_article13_2_left.png",
+      "SHA-256": "3f28a75d0328687c6e05b21b6ec15ad8dc08457438e5d7e7e63dc56c2744fac5",
+      "read by": "ii_figures",
+      "actual reading": "Opened both halves of all twelve native crops; Articles 11, 13 and 14 definitions, class relations, count table and final two-prime expression."
+    },
+    {
+      "image": "II326_article13_2_right.png",
+      "SHA-256": "a5216b6c209ac613b886224cb9a1692b5e4f2f63de9493fb6d45c8716f618d6d",
+      "read by": "ii_figures",
+      "actual reading": "Opened both halves of all twelve native crops; Articles 11, 13 and 14 definitions, class relations, count table and final two-prime expression."
+    },
+    {
+      "image": "II327_article14_1_left.png",
+      "SHA-256": "5784a99794b51d4ef781b935f09283a3100f524694b44c0550f4570f3af0bdb0",
+      "read by": "ii_figures",
+      "actual reading": "Opened both halves of all twelve native crops; Articles 11, 13 and 14 definitions, class relations, count table and final two-prime expression."
+    },
+    {
+      "image": "II327_article14_1_right.png",
+      "SHA-256": "c45060b3fb550a1592d8dc83795baff8f14694bb067a92dbb3a002504a2a0cb9",
+      "read by": "ii_figures",
+      "actual reading": "Opened both halves of all twelve native crops; Articles 11, 13 and 14 definitions, class relations, count table and final two-prime expression."
+    },
+    {
+      "image": "II327_article14_2_left.png",
+      "SHA-256": "40729844d348f9e395df4a3f35bf80636c2db2b1b9e3a8655b0fe1dc93a9f3d6",
+      "read by": "ii_figures",
+      "actual reading": "Opened both halves of all twelve native crops; Articles 11, 13 and 14 definitions, class relations, count table and final two-prime expression."
+    },
+    {
+      "image": "II327_article14_2_right.png",
+      "SHA-256": "a8eea5a75f62aa79e9224b9eedf8dc8a23ed966b4ea6644b9e1ed89909fc21c0",
+      "read by": "ii_figures",
+      "actual reading": "Opened both halves of all twelve native crops; Articles 11, 13 and 14 definitions, class relations, count table and final two-prime expression."
+    }
+  ]
+}

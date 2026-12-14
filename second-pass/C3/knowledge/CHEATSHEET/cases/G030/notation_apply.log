@@ -1,0 +1,253 @@
+{
+  "status": "exact preview; no edition mutation",
+  "unique changed files": 756,
+  "pending actual reading associations": 0,
+  "actual edition totals": {
+    "original": {
+      "initial physical candidates": 7372,
+      "removed selected apostrophe characters": 8894,
+      "added explicit prime atoms": 8894,
+      "combined superscript occurrences": 12,
+      "current residual raised atoms": {
+        "zero-retained": 333,
+        "ring-retained": 1315
+      }
+    },
+    "english": {
+      "initial physical candidates": 7479,
+      "removed selected apostrophe characters": 9015,
+      "added explicit prime atoms": 9015,
+      "combined superscript occurrences": 12,
+      "current residual raised atoms": {
+        "zero-retained": 334,
+        "ring-retained": 1346
+      }
+    },
+    "german": {
+      "initial physical candidates": 7479,
+      "removed selected apostrophe characters": 9015,
+      "added explicit prime atoms": 9015,
+      "combined superscript occurrences": 12,
+      "current residual raised atoms": {
+        "zero-retained": 334,
+        "ring-retained": 1346
+      }
+    }
+  },
+  "phases": [
+    {
+      "family": "zero-retained",
+      "physical occurrences": {
+        "original": 60,
+        "english": 61,
+        "german": 61
+      },
+      "changed occurrences": {
+        "original": 0,
+        "english": 0,
+        "german": 0
+      },
+      "exact fragments": {
+        "original": 0,
+        "english": 0,
+        "german": 0
+      }
+    },
+    {
+      "family": "ring-retained",
+      "physical occurrences": {
+        "original": 57,
+        "english": 57,
+        "german": 57
+      },
+      "changed occurrences": {
+        "original": 0,
+        "english": 0,
+        "german": 0
+      },
+      "exact fragments": {
+        "original": 0,
+        "english": 0,
+        "german": 0
+      }
+    },
+    {
+      "family": "p1-note",
+      "physical occurrences": {
+        "original": 11,
+        "english": 11,
+        "german": 11
+      },
+      "changed occurrences": {
+        "original": 11,
+        "english": 11,
+        "german": 11
+      },
+      "exact fragments": {
+        "original": 8,
+        "english": 8,
+        "german": 8
+      }
+    },
+    {
+      "family": "p1-body",
+      "physical occurrences": {
+        "original": 2661,
+        "english": 2690,
+        "german": 2690
+      },
+      "changed occurrences": {
+        "original": 2661,
+        "english": 2690,
+        "german": 2690
+      },
+      "exact fragments": {
+        "original": 1939,
+        "english": 1967,
+        "german": 1966
+      }
+    },
+    {
+      "family": "p2-note",
+      "physical occurrences": {
+        "original": 15,
+        "english": 15,
+        "german": 15
+      },
+      "changed occurrences": {
+        "original": 15,
+        "english": 15,
+        "german": 15
+      },
+      "exact fragments": {
+        "original": 10,
+        "english": 10,
+        "german": 10
+      }
+    },
+    {
+      "family": "p2-body",
+      "physical occurrences": {
+        "original": 2919,
+        "english": 2965,
+        "german": 2965
+      },
+      "changed occurrences": {
+        "original": 2919,
+        "english": 2965,
+        "german": 2965
+      },
+      "exact fragments": {
+        "original": 2299,
+        "english": 2316,
+        "german": 2315
+      }
+    },
+    {
+      "family": "p3-body",
+      "physical occurrences": {
+        "original": 118,
+        "english": 118,
+        "german": 118
+      },
+      "changed occurrences": {
+        "original": 118,
+        "english": 118,
+        "german": 118
+      },
+      "exact fragments": {
+        "original": 61,
+        "english": 61,
+        "german": 61
+      }
+    },
+    {
+      "family": "zero-note",
+      "physical occurrences": {
+        "original": 3,
+        "english": 3,
+        "german": 3
+      },
+      "changed occurrences": {
+        "original": 3,
+        "english": 3,
+        "german": 3
+      },
+      "exact fragments": {
+        "original": 3,
+        "english": 3,
+        "german": 3
+      }
+    },
+    {
+      "family": "zero-body",
+      "physical occurrences": {
+        "original": 469,
+        "english": 469,
+        "german": 469
+      },
+      "changed occurrences": {
+        "original": 469,
+        "english": 469,
+        "german": 469
+      },
+      "exact fragments": {
+        "original": 430,
+        "english": 429,
+        "german": 428
+      }
+    },
+    {
+      "family": "ring-note",
+      "physical occurrences": {
+        "original": 2,
+        "english": 2,
+        "german": 2
+      },
+      "changed occurrences": {
+        "original": 2,
+        "english": 2,
+        "german": 2
+      },
+      "exact fragments": {
+        "original": 2,
+        "english": 2,
+        "german": 2
+      }
+    },
+    {
+      "family": "ring-body",
+      "physical occurrences": {
+        "original": 1057,
+        "english": 1088,
+        "german": 1088
+      },
+      "changed occurrences": {
+        "original": 1057,
+        "english": 1088,
+        "german": 1088
+      },
+      "exact fragments": {
+        "original": 1037,
+        "english": 1069,
+        "german": 1069
+      }
+    }
+  ]
+}
+APPLIED zero-retained
+APPLIED ring-retained
+APPLIED p1-note
+Traceback (most recent call last):
+  File "/workspace/scratch/fb4c0b56a585/work/out/scripts/c3_vi_apply_notation.py", line 234, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/fb4c0b56a585/work/out/scripts/c3_vi_apply_notation.py", line 233, in main
+    if args.apply:apply(plan)
+                  ^^^^^^^^^^^
+  File "/workspace/scratch/fb4c0b56a585/work/out/scripts/c3_vi_apply_notation.py", line 201, in apply
+    record_changed(p['file'],'C3 VI exact prime and raised-sign mappings with article and quoted-source provenance')
+  File "/workspace/scratch/fb4c0b56a585/work/out/scripts/c3_i_notation.py", line 298, in record_changed
+    if len(hit) > 1: raise ValueError('Duplicate changed path: ' + rel)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Duplicate changed path: original-language/volume-VI/edition-20261114/sections/review_seeberg_503b_504.tex

@@ -13,22 +13,22 @@ edited by Baron \textsc{von Zach}. September 1809.\par}
 Determining the orbit of a celestial body from a short series of observations without assuming a circle or a parabola rests on two requirements. I. One must have a means of finding the orbit that fits three given complete observations. II. One must be able to refine the orbit thus found so that the differences between the calculated positions and the full set of observations are as small as possible.
 
 \SourceLeaf{154}%
-The easiest way to meet the II\textsuperscript{nd} requirement seems to be to reduce it to the I\textsuperscript{st}. At times $t$, $t'$, $t''$, and so on, let the observed positions be $m$, $m'$, $m''$ (each of which will have two components). Let the positions calculated from the known elements $e$ (which are to be regarded as six in number) be $p$, $p'$, $p''$, and so on. Finally, let the positions calculated from the elements $f$ (which are still to be regarded as undetermined) be $q$, $q'$, $q''$, and so on. The differences for the elements $e$ are thus
+The easiest way to meet the II\textsuperscript{nd} requirement seems to be to reduce it to the I\textsuperscript{st}. At times $t$, $t^{\prime}$, $t^{\prime\prime}$, and so on, let the observed positions be $m$, $m^{\prime}$, $m^{\prime\prime}$ (each of which will have two components). Let the positions calculated from the known elements $e$ (which are to be regarded as six in number) be $p$, $p^{\prime}$, $p^{\prime\prime}$, and so on. Finally, let the positions calculated from the elements $f$ (which are still to be regarded as undetermined) be $q$, $q^{\prime}$, $q^{\prime\prime}$, and so on. The differences for the elements $e$ are thus
 \[
-p-m,\quad p'-m',\quad p''-m''\ \text{and so on}
+p-m,\quad p^{\prime}-m^{\prime},\quad p^{\prime\prime}-m^{\prime\prime}\ \text{and so on}
 \]
 For the elements $f$, however, the differences are
 \[
-(p-m)+(q-p),\quad(p'-m')+(q'-p'),\quad(p''-m'')+(q''-p'')\ \text{and so on}
+(p-m)+(q-p),\quad(p^{\prime}-m^{\prime})+(q^{\prime}-p^{\prime}),\quad(p^{\prime\prime}-m^{\prime\prime})+(q^{\prime\prime}-p^{\prime\prime})\ \text{and so on}
 \]
 The latter are to be made as small as possible, with no regular pattern left.
 
-The differences $q-p$, $q'-p'$, and so on are functions of time insofar as the elements $f$ are treated as constant. Since by the nature of the problem these differences will themselves be small, given the short span of the observations one may assume that, if the differences are given for two outer times and one middle time, interpolation will give them accurately enough for the intervening times. Denote them at those three times by $x$, $y$, $z$ (each with two components). By familiar principles of interpolation theory they will then have the linear form $\alpha x+\beta y+\gamma z$, where the coefficients $\alpha$, $\beta$, $\gamma$ depend on time. Thus the differences for the elements $f$ will have the following form at times $t$, $t'$, $t''$, and so on.
+The differences $q-p$, $q^{\prime}-p^{\prime}$, and so on are functions of time insofar as the elements $f$ are treated as constant. Since by the nature of the problem these differences will themselves be small, given the short span of the observations one may assume that, if the differences are given for two outer times and one middle time, interpolation will give them accurately enough for the intervening times. Denote them at those three times by $x$, $y$, $z$ (each with two components). By familiar principles of interpolation theory they will then have the linear form $\alpha x+\varbeta y+\gamma z$, where the coefficients $\alpha$, $\varbeta$, $\gamma$ depend on time. Thus the differences for the elements $f$ will have the following form at times $t$, $t^{\prime}$, $t^{\prime\prime}$, and so on.
 \[
 \begin{gathered}
-p-m+\alpha x+\beta y+\gamma z\\
-p'-m'+\alpha'x+\beta'y+\gamma'z\\
-p''-m''+\alpha''x+\beta''y+\gamma''z\ \text{and so on}
+p-m+\alpha x+\varbeta y+\gamma z\\
+p^{\prime}-m^{\prime}+\alpha^{\prime}x+\varbeta^{\prime}y+\gamma^{\prime}z\\
+p^{\prime\prime}-m^{\prime\prime}+\alpha^{\prime\prime}x+\varbeta^{\prime\prime}y+\gamma^{\prime\prime}z\ \text{and so on}
 \end{gathered}
 \]
 Here everything except $x$, $y$, $z$ is known. It will then be easy to judge which values of $x$, $y$, $z$ are most suitable. \emph{A fully systematic procedure can indeed be given for calculating these values.} But a certain feel for the problem will always guide one just as surely.
@@ -50,19 +50,19 @@ First stage.\par\smallskip
 \emph{Finding approximate distances from the Earth at the two outer observations.}
 \end{center}
 \begin{center}3.\end{center}
-To make it easier to keep track of the many symbols needed in the following investigation, the same letters will be used for corresponding quantities of the Earth $P$ and the observed planet $p$ throughout, with capitals for the Earth and lowercase letters for the planet. If a letter occurs unprimed as well as with one and two primes, the second and third forms are to be understood as referring to the second and third observations at times $\tau'$, $\tau''$ in the same way as the first form refers to the observation at time $\tau$. The time $\tau'$ need not in itself fall between $\tau$ and $\tau''$. It is most advantageous, however, to use the following rules when $\tau'$ is approximately midway between $\tau$ and $\tau''$.
+To make it easier to keep track of the many symbols needed in the following investigation, the same letters will be used for corresponding quantities of the Earth $P$ and the observed planet $p$ throughout, with capitals for the Earth and lowercase letters for the planet. If a letter occurs unprimed as well as with one and two primes, the second and third forms are to be understood as referring to the second and third observations at times $\tau^{\prime}$, $\tau^{\prime\prime}$ in the same way as the first form refers to the observation at time $\tau$. The time $\tau^{\prime}$ need not in itself fall between $\tau$ and $\tau^{\prime\prime}$. It is most advantageous, however, to use the following rules when $\tau^{\prime}$ is approximately midway between $\tau$ and $\tau^{\prime\prime}$.
 
-$S$ is the position of the Sun (in space), regarded as fixed. $p$ is the position of the planet $p$ at time $\tau$. This explains $p'$, $p''$, $P$, $P'$, $P''$.
+$S$ is the position of the Sun (in space), regarded as fixed. $p$ is the position of the planet $p$ at time $\tau$. This explains $p^{\prime}$, $p^{\prime\prime}$, $P$, $P^{\prime}$, $P^{\prime\prime}$.
 
 $\mathfrak{X}$, $\mathfrak{Y}$, $\mathfrak{Z}$ are three arbitrary fixed planes that intersect one another at right angles at the centre of the Sun.
 
-$x$, $y$, $z$ are the perpendicular distances of the planet $p$ from these three planes at time $\tau$. Hence $x'$, $y'$, $z'$; $x''$, $y''$, $z''$; $X$, $Y$, $Z$; $X'$, $Y'$, $Z'$; $X''$, $Y''$, $Z''$.
+$x$, $y$, $z$ are the perpendicular distances of the planet $p$ from these three planes at time $\tau$. Hence $x^{\prime}$, $y^{\prime}$, $z^{\prime}$; $x^{\prime\prime}$, $y^{\prime\prime}$, $z^{\prime\prime}$; $X$, $Y$, $Z$; $X^{\prime}$, $Y^{\prime}$, $Z^{\prime}$; $X^{\prime\prime}$, $Y^{\prime\prime}$, $Z^{\prime\prime}$.
 \[
 \left.\begin{aligned}
 \xi&=x-X\\
 \eta&=y-Y\\
 \zeta&=z-Z
-\end{aligned}\right|\quad\text{Hence }\xi',\ \eta',\ \zeta';\ \xi'',\ \eta'',\ \zeta''
+\end{aligned}\right|\quad\text{Hence }\xi^{\prime},\ \eta^{\prime},\ \zeta^{\prime};\ \xi^{\prime\prime},\ \eta^{\prime\prime},\ \zeta^{\prime\prime}
 \]
 
 Thus $\xi$, $\eta$, $\zeta$ are the perpendicular distances of the planet $p$ from three moving planes drawn parallel to $\mathfrak{X}$, $\mathfrak{Y}$, $\mathfrak{Z}$ through $P$.
@@ -71,7 +71,7 @@ Thus $\xi$, $\eta$, $\zeta$ are the perpendicular distances of the planet $p$ fr
 \[
 \begin{array}{c|c|c|c|c|l}
 r&&\text{of }p&&S&\text{all positive.}\\
-R&\text{distances}&\text{of }P&\text{from}&S&\text{Hence }r'\ \text{and so on}\\
+R&\text{distances}&\text{of }P&\text{from}&S&\text{Hence }r^{\prime}\ \text{and so on}\\
 \rho&&\text{of }p&&P&
 \end{array}
 \]
@@ -79,12 +79,12 @@ R&\text{distances}&\text{of }P&\text{from}&S&\text{Hence }r'\ \text{and so on}\\
 \begin{array}{c|c|c|c|l}
 b&&Sp&&\mathfrak{Z}\\
 B&\text{angle of the line}&SP&\text{with the plane}&\mathfrak{Z}\\
-\beta&&Pp&&\text{parallel to }\mathfrak{Z}
+\varbeta&&Pp&&\text{parallel to }\mathfrak{Z}
 \end{array}
 \]
 \[
 \left.\begin{aligned}
-d&=r\cos b\\D&=R\cos B\\\delta&=\rho\cos\beta
+d&=r\cos b\\D&=R\cos B\\\delta&=\rho\cos\varbeta
 \end{aligned}\right|\quad
 \begin{gathered}\text{that is, distances projected onto the plane }\mathfrak{Z}\\\text{and the plane parallel to it}\end{gathered}
 \]
@@ -95,56 +95,56 @@ L&\text{angle of this projection with the plane}&\mathfrak{Y}\\
 \lambda&&\text{parallel to }\mathfrak{Y}\text{.}
 \end{array}
 \]
-The angles $b$ and $l$ are to be taken as positive on the same sides of $\mathfrak{Z}$ and $\mathfrak{Y}$ on which $z$ and $y$ are taken as positive. One can always keep the angles $b$ between the limits $-90^0$, $+90^0$ (so that the $d$ and so on always remain positive). The angles $l$, on the other hand, can be allowed to increase from $0$ to $360^0$, taking them as $\left\{\begin{smallmatrix}0\\180^0\end{smallmatrix}\right\}$ where the $x$ are $\left\{\begin{smallmatrix}\text{positive}\\\text{negative}\end{smallmatrix}\right\}$. In this way one obtains
+The angles $b$ and $l$ are to be taken as positive on the same sides of $\mathfrak{Z}$ and $\mathfrak{Y}$ on which $z$ and $y$ are taken as positive. One can always keep the angles $b$ between the limits $-90^{0}$, $+90^{0}$ (so that the $d$ and so on always remain positive). The angles $l$, on the other hand, can be allowed to increase from $0$ to $360^{0}$, taking them as $\left\{\begin{smallmatrix}0\\180^{0}\end{smallmatrix}\right\}$ where the $x$ are $\left\{\begin{smallmatrix}\text{positive}\\\text{negative}\end{smallmatrix}\right\}$. In this way one obtains
 \[
 \left.\begin{aligned}
 x&=r\cos b\cos l=d\cos l\\
 y&=r\cos b\sin l=d\sin l\\
 z&=r\sin b\phantom{\cos l}=d\operatorname{tang}b
 \end{aligned}\right|\quad
-\begin{gathered}\text{and similar equations for}\\x'\ \text{and so on}\quad X\ \text{and so on}\quad\xi\ \text{and so on}\end{gathered}
+\begin{gathered}\text{and similar equations for}\\x^{\prime}\ \text{and so on}\quad X\ \text{and so on}\quad\xi\ \text{and so on}\end{gathered}
 \]
 
-We take the orbits of $p$ and $P$ to lie in planes, disregarding the external influences that affect them. We put the longitude of $p$ in its orbit at time $\tau$ $=v$ (hence $v'$, $v''$; $V$, $V'$, $V''$) and put $\frac12r'r''\sin(v''-v')=f$, $\frac12r''r\sin(v-v'')=f'$, $\frac12rr'\sin(v'-v)=f''$. Accordingly $f$, $-f'$, $f''$ are the positive areas of the triangles $p'Sp''$, $pSp''$, $pSp'$ (assuming that $p$ moves prograde and that $\tau'$ lies between $\tau$ and $\tau''$. The signs are easy to assign in other cases). Similarly for $F$, $F'$, $F''$. By $g$, $-g'$, $g''$, $G$, $-G'$, $G''$ we denote the areas of the sectors of the full orbit corresponding to these triangles, and take their signs to agree with those of $f$, $-f'$, $f''$, $F$, $-F'$, $F''$. Thus $g$, $g'$, $g''$ and $G$, $G'$, $G''$ are proportional to the time intervals $\tau''-\tau'$, $\tau-\tau''$, $\tau'-\tau$.
+We take the orbits of $p$ and $P$ to lie in planes, disregarding the external influences that affect them. We put the longitude of $p$ in its orbit at time $\tau$ $=v$ (hence $v^{\prime}$, $v^{\prime\prime}$; $V$, $V^{\prime}$, $V^{\prime\prime}$) and put $\frac12r^{\prime}r^{\prime\prime}\sin(v^{\prime\prime}-v^{\prime})=f$, $\frac12r^{\prime\prime}r\sin(v-v^{\prime\prime})=f^{\prime}$, $\frac12rr^{\prime}\sin(v^{\prime}-v)=f^{\prime\prime}$. Accordingly $f$, $-f^{\prime}$, $f^{\prime\prime}$ are the positive areas of the triangles $p^{\prime}Sp^{\prime\prime}$, $pSp^{\prime\prime}$, $pSp^{\prime}$ (assuming that $p$ moves prograde and that $\tau^{\prime}$ lies between $\tau$ and $\tau^{\prime\prime}$. The signs are easy to assign in other cases). Similarly for $F$, $F^{\prime}$, $F^{\prime\prime}$. By $g$, $-g^{\prime}$, $g^{\prime\prime}$, $G$, $-G^{\prime}$, $G^{\prime\prime}$ we denote the areas of the sectors of the full orbit corresponding to these triangles, and take their signs to agree with those of $f$, $-f^{\prime}$, $f^{\prime\prime}$, $F$, $-F^{\prime}$, $F^{\prime\prime}$. Thus $g$, $g^{\prime}$, $g^{\prime\prime}$ and $G$, $G^{\prime}$, $G^{\prime\prime}$ are proportional to the time intervals $\tau^{\prime\prime}-\tau^{\prime}$, $\tau-\tau^{\prime\prime}$, $\tau^{\prime}-\tau$.
 
 \SourceLeaf{158}%
-The orbits of $p$ and $P$ are conic sections, and we denote their semimajor axes by $a$, $A$. We set the eccentricity of the orbit of $p$ $=e=\sin\varphi$ (for an ellipse), so that $a\cos\varphi^2=k$ is the half parameter. Longitude of the aphelion of $p$ in its orbit $=\pi$. Mean longitude $=m$ (hence $m'$, $m''$, $M$, $M'$, $M''$). Other symbols will be introduced in the course of the investigation.
+The orbits of $p$ and $P$ are conic sections, and we denote their semimajor axes by $a$, $A$. We set the eccentricity of the orbit of $p$ $=e=\sin\varphi$ (for an ellipse), so that $a\cos\varphi^2=k$ is the half parameter. Longitude of the aphelion of $p$ in its orbit $=\pi$. Mean longitude $=m$ (hence $m^{\prime}$, $m^{\prime\prime}$, $M$, $M^{\prime}$, $M^{\prime\prime}$). Other symbols will be introduced in the course of the investigation.
 
 \begin{center}4.\end{center}
-Since $p$, $p'$, $p''$ and $S$ lie in one plane, a familiar theorem gives
+Since $p$, $p^{\prime}$, $p^{\prime\prime}$ and $S$ lie in one plane, a familiar theorem gives
 \[
-0=xy'z''+x'y''z+x''yz'-xy''z'-x'yz''-x''y'z
+0=xy^{\prime}z^{\prime\prime}+x^{\prime}y^{\prime\prime}z+x^{\prime\prime}yz^{\prime}-xy^{\prime\prime}z^{\prime}-x^{\prime}yz^{\prime\prime}-x^{\prime\prime}y^{\prime}z
 \]
 and from this it follows that of the following nine quantities
 \[
 \begin{array}{ccc}
-y'z''-y''z'&y''z-yz''&yz'-y'z\\
-z'x''-z''x'&z''x-zx''&zx'-z'x\\
-x'y''-x''y'&x''y-xy''&xy'-x'y
+y^{\prime}z^{\prime\prime}-y^{\prime\prime}z^{\prime}&y^{\prime\prime}z-yz^{\prime\prime}&yz^{\prime}-y^{\prime}z\\
+z^{\prime}x^{\prime\prime}-z^{\prime\prime}x^{\prime}&z^{\prime\prime}x-zx^{\prime\prime}&zx^{\prime}-z^{\prime}x\\
+x^{\prime}y^{\prime\prime}-x^{\prime\prime}y^{\prime}&x^{\prime\prime}y-xy^{\prime\prime}&xy^{\prime}-x^{\prime}y
 \end{array}
 \]
 the upper three are proportional, respectively, to the middle three and to the lower three. It is easy to see the following.
 
-I. The quantities $f$, $f'$, $f''$ are also proportional to these same quantities. The upper, middle and lower sets of three are simply twice the areas of the projections of the triangles whose areas are $f$, $f'$, $f''$ onto the fundamental planes $\mathfrak{X}$, $\mathfrak{Y}$, $\mathfrak{Z}$. In each case, twice the projected areas thus stand to the original areas as twice the cosine of the inclination of the orbit of $p$ to the corresponding plane stands to unity. (A full treatment would still need some remarks here about the signs, but these can easily be dispensed with by direct calculation.)
+I. The quantities $f$, $f^{\prime}$, $f^{\prime\prime}$ are also proportional to these same quantities. The upper, middle and lower sets of three are simply twice the areas of the projections of the triangles whose areas are $f$, $f^{\prime}$, $f^{\prime\prime}$ onto the fundamental planes $\mathfrak{X}$, $\mathfrak{Y}$, $\mathfrak{Z}$. In each case, twice the projected areas thus stand to the original areas as twice the cosine of the inclination of the orbit of $p$ to the corresponding plane stands to unity. (A full treatment would still need some remarks here about the signs, but these can easily be dispensed with by direct calculation.)
 
-II. If one multiplies the upper three, the middle three or the lower three by $x$, $x'$, $x''$, by $y$, $y'$, $y''$ or by $z$, $z'$, $z''$, respectively, the sum of the products becomes $=0$. From this one readily concludes
+II. If one multiplies the upper three, the middle three or the lower three by $x$, $x^{\prime}$, $x^{\prime\prime}$, by $y$, $y^{\prime}$, $y^{\prime\prime}$ or by $z$, $z^{\prime}$, $z^{\prime\prime}$, respectively, the sum of the products becomes $=0$. From this one readily concludes
 \[
 \begin{array}{r|c|l}
-0=fx+f'x'+f''x''&\text{By exactly}&0=FX+F'X'+F''X''\\
-0=fy+f'y'+f''y''&\text{analogous reasoning}&0=FY+F'Y'+F''Y''\\
-0=fz+f'z'+f''z''&\text{one obtains}&0=FZ+F'Z'+F''Z''
+0=fx+f^{\prime}x^{\prime}+f^{\prime\prime}x^{\prime\prime}&\text{By exactly}&0=FX+F^{\prime}X^{\prime}+F^{\prime\prime}X^{\prime\prime}\\
+0=fy+f^{\prime}y^{\prime}+f^{\prime\prime}y^{\prime\prime}&\text{analogous reasoning}&0=FY+F^{\prime}Y^{\prime}+F^{\prime\prime}Y^{\prime\prime}\\
+0=fz+f^{\prime}z^{\prime}+f^{\prime\prime}z^{\prime\prime}&\text{one obtains}&0=FZ+F^{\prime}Z^{\prime}+F^{\prime\prime}Z^{\prime\prime}
 \end{array}
 \]
 \SourceLeaf{159}%
 From these one can readily derive the following three equations
 \[
 \begin{aligned}
-&(F+F'')(f\xi+f'\xi'+f''\xi'')\\
-&\qquad=(Ff''-F''f)(X-X'')+[F'(f+f'')-(F+F'')f']X'\\
-&(F+F'')(f\eta+f'\eta'+f''\eta'')\\
-&\qquad=(Ff''-F''f)(Y-Y'')+[F'(f+f'')-(F+F'')f']Y'\\
-&(F+F'')(f\zeta+f'\zeta'+f''\zeta'')\\
-&\qquad=(Ff''-F''f)(Z-Z'')+[F'(f+f'')-(F+F'')f']Z'
+&(F+F^{\prime\prime})(f\xi+f^{\prime}\xi^{\prime}+f^{\prime\prime}\xi^{\prime\prime})\\
+&\qquad=(Ff^{\prime\prime}-F^{\prime\prime}f)(X-X^{\prime\prime})+[F^{\prime}(f+f^{\prime\prime})-(F+F^{\prime\prime})f^{\prime}]X^{\prime}\\
+&(F+F^{\prime\prime})(f\eta+f^{\prime}\eta^{\prime}+f^{\prime\prime}\eta^{\prime\prime})\\
+&\qquad=(Ff^{\prime\prime}-F^{\prime\prime}f)(Y-Y^{\prime\prime})+[F^{\prime}(f+f^{\prime\prime})-(F+F^{\prime\prime})f^{\prime}]Y^{\prime}\\
+&(F+F^{\prime\prime})(f\zeta+f^{\prime}\zeta^{\prime}+f^{\prime\prime}\zeta^{\prime\prime})\\
+&\qquad=(Ff^{\prime\prime}-F^{\prime\prime}f)(Z-Z^{\prime\prime})+[F^{\prime}(f+f^{\prime\prime})-(F+F^{\prime\prime})f^{\prime}]Z^{\prime}
 \end{aligned}
 \]
 
@@ -152,9 +152,9 @@ From these three equations we derive four others as follows
 \[
 \begin{array}{c|c|c|c|l}
 \text{first by}&\text{then by}&\text{then by}&\text{finally by}&\text{multiply}\\
-\eta\zeta''-\eta''\zeta&\eta Z'-Y'\zeta&\eta'Z'-Y'\zeta'&\eta''Z'-Y'\zeta''&\text{and}\\
-\zeta\xi''-\zeta''\xi&\zeta X'-Z'\xi&\zeta'X'-Z'\xi'&\zeta''X'-Z'\xi''&\text{add the}\\
-\xi\eta''-\xi''\eta&\xi Y'-X'\eta&\xi'Y'-X'\eta'&\xi''Y'-X'\eta''&\text{products.}
+\eta\zeta^{\prime\prime}-\eta^{\prime\prime}\zeta&\eta Z^{\prime}-Y^{\prime}\zeta&\eta^{\prime}Z^{\prime}-Y^{\prime}\zeta^{\prime}&\eta^{\prime\prime}Z^{\prime}-Y^{\prime}\zeta^{\prime\prime}&\text{and}\\
+\zeta\xi^{\prime\prime}-\zeta^{\prime\prime}\xi&\zeta X^{\prime}-Z^{\prime}\xi&\zeta^{\prime}X^{\prime}-Z^{\prime}\xi^{\prime}&\zeta^{\prime\prime}X^{\prime}-Z^{\prime}\xi^{\prime\prime}&\text{add the}\\
+\xi\eta^{\prime\prime}-\xi^{\prime\prime}\eta&\xi Y^{\prime}-X^{\prime}\eta&\xi^{\prime}Y^{\prime}-X^{\prime}\eta^{\prime}&\xi^{\prime\prime}Y^{\prime}-X^{\prime}\eta^{\prime\prime}&\text{products.}
 \end{array}
 \]
 
@@ -162,91 +162,91 @@ For ease of reference, we denote the sums of products that arise
 \begin{center}\begingroup\fontsize{9}{11}\selectfont\setlength{\tabcolsep}{.8pt}
 \begin{tabular}{c|c|c|c|c|c}
 &&&&&\shortstack{after multiplying\\these factors by}\\\hline
-&$*$&$*$&$\delta'\delta D'[\pi'\pi P']$&$\delta''\delta D'[\pi''\pi P']$&$\xi,\quad\eta,\quad\zeta$\\
-$[\pi\pi'\pi'']$&$\delta\delta'\delta''\times[\pi\pi'\pi'']$&$\delta\delta'D'[\pi\pi'P']$&$*$&$\delta''\delta'D'[\pi''\pi'P']$&$\xi',\quad\eta',\quad\zeta'$\\
-&$*$&$\delta\delta''D'[\pi\pi''P']$&$\delta'\delta''D'[\pi'\pi''P']$&$*$&$\xi'',\quad\eta'',\quad\zeta''$\\
-$[\pi P\pi'']$&$\delta D\delta''[\pi P\pi'']$&$\delta DD'[\pi PP']$&$\delta'DD'[\pi'PP']$&$\delta''DD'[\pi''PP']$&$X,\quad Y,\quad Z$\\
-$[\pi P'\pi'']$&$\delta D'\delta''[\pi P'\pi'']$&$*$&$*$&$*$&$X',\quad Y',\quad Z'$\\
-&$\delta D''\delta''[\pi P''\pi'']$&$\delta D''D'[\pi P''P']$&$\delta'D''D'[\pi'P''P']$&$\delta''D''D'[\pi''P''P']$&$X'',\quad Y'',\quad Z''$
+&$*$&$*$&$\delta^{\prime}\delta D^{\prime}[\pi^{\prime}\pi P^{\prime}]$&$\delta^{\prime\prime}\delta D^{\prime}[\pi^{\prime\prime}\pi P^{\prime}]$&$\xi,\quad\eta,\quad\zeta$\\
+$[\pi\pi^{\prime}\pi^{\prime\prime}]$&$\delta\delta^{\prime}\delta^{\prime\prime}\times[\pi\pi^{\prime}\pi^{\prime\prime}]$&$\delta\delta^{\prime}D^{\prime}[\pi\pi^{\prime}P^{\prime}]$&$*$&$\delta^{\prime\prime}\delta^{\prime}D^{\prime}[\pi^{\prime\prime}\pi^{\prime}P^{\prime}]$&$\xi^{\prime},\quad\eta^{\prime},\quad\zeta^{\prime}$\\
+&$*$&$\delta\delta^{\prime\prime}D^{\prime}[\pi\pi^{\prime\prime}P^{\prime}]$&$\delta^{\prime}\delta^{\prime\prime}D^{\prime}[\pi^{\prime}\pi^{\prime\prime}P^{\prime}]$&$*$&$\xi^{\prime\prime},\quad\eta^{\prime\prime},\quad\zeta^{\prime\prime}$\\
+$[\pi P\pi^{\prime\prime}]$&$\delta D\delta^{\prime\prime}[\pi P\pi^{\prime\prime}]$&$\delta DD^{\prime}[\pi PP^{\prime}]$&$\delta^{\prime}DD^{\prime}[\pi^{\prime}PP^{\prime}]$&$\delta^{\prime\prime}DD^{\prime}[\pi^{\prime\prime}PP^{\prime}]$&$X,\quad Y,\quad Z$\\
+$[\pi P^{\prime}\pi^{\prime\prime}]$&$\delta D^{\prime}\delta^{\prime\prime}[\pi P^{\prime}\pi^{\prime\prime}]$&$*$&$*$&$*$&$X^{\prime},\quad Y^{\prime},\quad Z^{\prime}$\\
+&$\delta D^{\prime\prime}\delta^{\prime\prime}[\pi P^{\prime\prime}\pi^{\prime\prime}]$&$\delta D^{\prime\prime}D^{\prime}[\pi P^{\prime\prime}P^{\prime}]$&$\delta^{\prime}D^{\prime\prime}D^{\prime}[\pi^{\prime}P^{\prime\prime}P^{\prime}]$&$\delta^{\prime\prime}D^{\prime\prime}D^{\prime}[\pi^{\prime\prime}P^{\prime\prime}P^{\prime}]$&$X^{\prime\prime},\quad Y^{\prime\prime},\quad Z^{\prime\prime}$
 \end{tabular}\endgroup\end{center}
 It is clear that the places marked here with $*$ must be filled with $0$, and that all the quantities denoted by bracketed symbols are \emph{given}. Specifically,
 \[
 \begin{aligned}\relax
-[\pi\pi'\pi'']&=\operatorname{tang}\beta\sin(\lambda'-\lambda'')+\operatorname{tang}\beta'\sin(\lambda''-\lambda)+\operatorname{tang}\beta''\sin(\lambda-\lambda')\\
-[\pi P\pi'']&=\operatorname{tang}\beta\sin(L-\lambda'')+\operatorname{tang}B\sin(\lambda''-\lambda)+\operatorname{tang}\beta''\sin(\lambda-L)\\
+[\pi\pi^{\prime}\pi^{\prime\prime}]&=\operatorname{tang}\varbeta\sin(\lambda^{\prime}-\lambda^{\prime\prime})+\operatorname{tang}\varbeta^{\prime}\sin(\lambda^{\prime\prime}-\lambda)+\operatorname{tang}\varbeta^{\prime\prime}\sin(\lambda-\lambda^{\prime})\\
+[\pi P\pi^{\prime\prime}]&=\operatorname{tang}\varbeta\sin(L-\lambda^{\prime\prime})+\operatorname{tang}B\sin(\lambda^{\prime\prime}-\lambda)+\operatorname{tang}\varbeta^{\prime\prime}\sin(\lambda-L)\\
 &\text{and so on}
 \end{aligned}
 \]
 
-There is no need to write down all 16 equations, since they can all be derived from the first in the same way simply by replacing $\beta$ by
+There is no need to write down all 16 equations, since they can all be derived from the first in the same way simply by replacing $\varbeta$ by
 \expandafter\def\csname HistoricalNoteText9\endcsname{For brevity I take the liberty of using this readily understood expression. The positive pole of $\mathfrak{X}$ lies on the side of this plane on which the $x$ are counted as positive, and so on.}%
 \SourceLeaf{160}%
-$\beta'$, $\beta''$, $B$, $B'$, $B''$ and $\lambda$ by $\lambda'$, $\lambda''$, $L$, $L'$, $L''$ when $\pi$ is replaced by $\pi'$, $\pi''$, $P$, $P'$, $P''$, respectively, and so on. At the same time, one sees that the 16 quantities reduce to 12, since
+$\varbeta^{\prime}$, $\varbeta^{\prime\prime}$, $B$, $B^{\prime}$, $B^{\prime\prime}$ and $\lambda$ by $\lambda^{\prime}$, $\lambda^{\prime\prime}$, $L$, $L^{\prime}$, $L^{\prime\prime}$ when $\pi$ is replaced by $\pi^{\prime}$, $\pi^{\prime\prime}$, $P$, $P^{\prime}$, $P^{\prime\prime}$, respectively, and so on. At the same time, one sees that the 16 quantities reduce to 12, since
 \[
 \begin{aligned}
-+[\pi P'\pi'']&=-[\pi\pi''P']=+[\pi''\pi P']\\
-[\pi\pi'P']&=-[\pi'\pi P']\\
-[\pi''\pi'P']&=-[\pi'\pi''P']
++[\pi P^{\prime}\pi^{\prime\prime}]&=-[\pi\pi^{\prime\prime}P^{\prime}]=+[\pi^{\prime\prime}\pi P^{\prime}]\\
+[\pi\pi^{\prime}P^{\prime}]&=-[\pi^{\prime}\pi P^{\prime}]\\
+[\pi^{\prime\prime}\pi^{\prime}P^{\prime}]&=-[\pi^{\prime}\pi^{\prime\prime}P^{\prime}]
 \end{aligned}
 \]
 
-Furthermore, it is easy to see that the expression $[\pi\pi'\pi'']$, multiplied by the product of the three cosines of the latitudes occurring in it, is six times the volume of a pyramid whose apex lies at the centre of a sphere of radius $1$ and whose three base vertices lie on its surface so as to correspond to the three geocentric positions of $p$. That symbol gives six times the volume with a positive or negative sign according as the three geocentric positions on the sphere lie in the opposite or the same order (sens) as the positive\HistoricalNote{9} poles of the planes $\mathfrak{X}$, $\mathfrak{Y}$, $\mathfrak{Z}$, respectively. The other symbols express entirely analogous quantities.
+Furthermore, it is easy to see that the expression $[\pi\pi^{\prime}\pi^{\prime\prime}]$, multiplied by the product of the three cosines of the latitudes occurring in it, is six times the volume of a pyramid whose apex lies at the centre of a sphere of radius $1$ and whose three base vertices lie on its surface so as to correspond to the three geocentric positions of $p$. That symbol gives six times the volume with a positive or negative sign according as the three geocentric positions on the sphere lie in the opposite or the same order (sens) as the positive\HistoricalNote{9} poles of the planes $\mathfrak{X}$, $\mathfrak{Y}$, $\mathfrak{Z}$, respectively. The other symbols express entirely analogous quantities.
 
 In this way we obtain the following four equations:
 \[
 \begin{aligned}
-1)\quad &(F+F'')f'\delta'[\pi\pi'\pi'']\\
-&=(Ff''-F''f)(D[\pi P\pi'']-D''[\pi P''\pi''])\\
-&\qquad+(F'(f+f'')-(F+F'')f')D'[\pi P'\pi'']\\
-2)\quad &(F+F'')(f'\delta'[\pi\pi'P']+f''\delta''[\pi\pi''P'])\\
-&=(Ff''-F''f)(D[\pi PP']-D''[\pi P''P'])\\
-3)\quad &(F+F'')(f\delta[\pi'\pi P']+f''\delta''[\pi'\pi''P'])\\
-&=(Ff''-F''f)(D[\pi'PP']-D''[\pi'P''P'])\\
-4)\quad &(F+F'')(f\delta[\pi''\pi P']+f'\delta'[\pi''\pi'P'])\\
-&=(Ff''-F''f)(D[\pi''PP']-D''[\pi''P''P'])
+1)\quad &(F+F^{\prime\prime})f^{\prime}\delta^{\prime}[\pi\pi^{\prime}\pi^{\prime\prime}]\\
+&=(Ff^{\prime\prime}-F^{\prime\prime}f)(D[\pi P\pi^{\prime\prime}]-D^{\prime\prime}[\pi P^{\prime\prime}\pi^{\prime\prime}])\\
+&\qquad+(F^{\prime}(f+f^{\prime\prime})-(F+F^{\prime\prime})f^{\prime})D^{\prime}[\pi P^{\prime}\pi^{\prime\prime}]\\
+2)\quad &(F+F^{\prime\prime})(f^{\prime}\delta^{\prime}[\pi\pi^{\prime}P^{\prime}]+f^{\prime\prime}\delta^{\prime\prime}[\pi\pi^{\prime\prime}P^{\prime}])\\
+&=(Ff^{\prime\prime}-F^{\prime\prime}f)(D[\pi PP^{\prime}]-D^{\prime\prime}[\pi P^{\prime\prime}P^{\prime}])\\
+3)\quad &(F+F^{\prime\prime})(f\delta[\pi^{\prime}\pi P^{\prime}]+f^{\prime\prime}\delta^{\prime\prime}[\pi^{\prime}\pi^{\prime\prime}P^{\prime}])\\
+&=(Ff^{\prime\prime}-F^{\prime\prime}f)(D[\pi^{\prime}PP^{\prime}]-D^{\prime\prime}[\pi^{\prime}P^{\prime\prime}P^{\prime}])\\
+4)\quad &(F+F^{\prime\prime})(f\delta[\pi^{\prime\prime}\pi P^{\prime}]+f^{\prime}\delta^{\prime}[\pi^{\prime\prime}\pi^{\prime}P^{\prime}])\\
+&=(Ff^{\prime\prime}-F^{\prime\prime}f)(D[\pi^{\prime\prime}PP^{\prime}]-D^{\prime\prime}[\pi^{\prime\prime}P^{\prime\prime}P^{\prime}])
 \end{aligned}
 \]
 
 \begin{center}5.\end{center}
-We shall now examine these four equations, which are strictly correct, more closely so as to base the first approximation on them. If we regard the intervals between observations as infinitesimal quantities of the first order, then $f$, $f'$, $f''$, $G$, $G'$, $G''$ and all the bracketed quantities are of that same first order, except for $[\pi\pi'\pi'']$, which is of the third order. I omit the proofs and the readily suggested remarks on particular excep%
+We shall now examine these four equations, which are strictly correct, more closely so as to base the first approximation on them. If we regard the intervals between observations as infinitesimal quantities of the first order, then $f$, $f^{\prime}$, $f^{\prime\prime}$, $G$, $G^{\prime}$, $G^{\prime\prime}$ and all the bracketed quantities are of that same first order, except for $[\pi\pi^{\prime}\pi^{\prime\prime}]$, which is of the third order. I omit the proofs and the readily suggested remarks on particular excep%
 \SourceLeaf{161}%
 tions. If the mutual inclination of the orbits of $p$ and $P$ had to be regarded as a quantity of the first order, all the bracketed quantities would be one order higher. Furthermore,
 \[
-Ff''-F''f=\frac FG.\frac{f''}{g''}Gg''-\frac{F''}{G''}.\frac fg G''g
+Ff^{\prime\prime}-F^{\prime\prime}f=\frac FG.\frac{f^{\prime\prime}}{g^{\prime\prime}}Gg^{\prime\prime}-\frac{F^{\prime\prime}}{G^{\prime\prime}}.\frac fg G^{\prime\prime}g
 \]
-or (since $Gg''=G''g$)
+or (since $Gg^{\prime\prime}=G^{\prime\prime}g$)
 \[
-=\left(\frac FG.\frac{f''}{g''}-\frac{F''}{G''}.\frac fg\right)Gg''
+=\left(\frac FG.\frac{f^{\prime\prime}}{g^{\prime\prime}}-\frac{F^{\prime\prime}}{G^{\prime\prime}}.\frac fg\right)Gg^{\prime\prime}
 \]
-Now $G-F$ is a quantity of the third order, so $1-\frac FG$ is of the second order, and so on. Consequently $\frac FG.\frac{f''}{g''}-\frac{F''}{G''}.\frac fg$ is also of the second order, and hence $Ff''-F''f$ is of the fourth order (it would even be of the fifth order if $\tau'$ fell midway between $\tau$ and $\tau''$). Thus the right-hand side of the second, third and fourth equations above is of the fifth order, while the first and second parts on the left-hand side are each of the third order. For a first approximation, one can therefore set
+Now $G-F$ is a quantity of the third order, so $1-\frac FG$ is of the second order, and so on. Consequently $\frac FG.\frac{f^{\prime\prime}}{g^{\prime\prime}}-\frac{F^{\prime\prime}}{G^{\prime\prime}}.\frac fg$ is also of the second order, and hence $Ff^{\prime\prime}-F^{\prime\prime}f$ is of the fourth order (it would even be of the fifth order if $\tau^{\prime}$ fell midway between $\tau$ and $\tau^{\prime\prime}$). Thus the right-hand side of the second, third and fourth equations above is of the fifth order, while the first and second parts on the left-hand side are each of the third order. For a first approximation, one can therefore set
 \[
 \begin{array}{ll}
-\text{from 2)}&f'\delta'[\pi\pi'P']=-f''\delta''[\pi\pi''P']\\
-\text{from 4)}&f\delta[\pi\pi''P']=-f'\delta'[\pi'\pi''P']
+\text{from 2)}&f^{\prime}\delta^{\prime}[\pi\pi^{\prime}P^{\prime}]=-f^{\prime\prime}\delta^{\prime\prime}[\pi\pi^{\prime\prime}P^{\prime}]\\
+\text{from 4)}&f\delta[\pi\pi^{\prime\prime}P^{\prime}]=-f^{\prime}\delta^{\prime}[\pi^{\prime}\pi^{\prime\prime}P^{\prime}]
 \end{array}
 \]
-What follows from 3) is identical with these results. To shorten the calculation further, we can also put $\frac fg=\frac{f''}{g''}$ here. Both quantities differ from unity only by a quantity of the second order and differ from each other by the same order (if $\tau'$ falls midway between $\tau$ and $\tau''$, the difference is only of the third order). Since $g:-g':g''=\tau''-\tau':\tau''-\tau:\tau'-\tau$, we obtain
+What follows from 3) is identical with these results. To shorten the calculation further, we can also put $\frac fg=\frac{f^{\prime\prime}}{g^{\prime\prime}}$ here. Both quantities differ from unity only by a quantity of the second order and differ from each other by the same order (if $\tau^{\prime}$ falls midway between $\tau$ and $\tau^{\prime\prime}$, the difference is only of the third order). Since $g:-g^{\prime}:g^{\prime\prime}=\tau^{\prime\prime}-\tau^{\prime}:\tau^{\prime\prime}-\tau:\tau^{\prime}-\tau$, we obtain
 \[
 \begin{aligned}
-5)\qquad\delta&=\frac gf.\frac{f'}{g'}.\frac{\tau''-\tau}{\tau''-\tau'}.\frac{[\pi'\pi''P']}{[\pi\pi''P']}.\delta'\\
-6)\qquad\delta''&=\frac{g''}{f''}.\frac{f'}{g'}.\frac{\tau''-\tau}{\tau'-\tau}.\frac{[\pi\pi'P']}{[\pi\pi''P']}.\delta'
+5)\qquad\delta&=\frac gf.\frac{f^{\prime}}{g^{\prime}}.\frac{\tau^{\prime\prime}-\tau}{\tau^{\prime\prime}-\tau^{\prime}}.\frac{[\pi^{\prime}\pi^{\prime\prime}P^{\prime}]}{[\pi\pi^{\prime\prime}P^{\prime}]}.\delta^{\prime}\\
+6)\qquad\delta^{\prime\prime}&=\frac{g^{\prime\prime}}{f^{\prime\prime}}.\frac{f^{\prime}}{g^{\prime}}.\frac{\tau^{\prime\prime}-\tau}{\tau^{\prime}-\tau}.\frac{[\pi\pi^{\prime}P^{\prime}]}{[\pi\pi^{\prime\prime}P^{\prime}]}.\delta^{\prime}
 \end{aligned}
 \]
 
-These formulas give $\delta$ and $\delta''$ from $\delta'$ correctly up to and including the second order if $\tau'$ lies midway between $\tau$ and $\tau''$, and up to but excluding the second order otherwise. In the latter case one can put $\frac{f'}{g'}=1$, since the difference is only of the second order. In the former case, however, it is worth setting
+These formulas give $\delta$ and $\delta^{\prime\prime}$ from $\delta^{\prime}$ correctly up to and including the second order if $\tau^{\prime}$ lies midway between $\tau$ and $\tau^{\prime\prime}$, and up to but excluding the second order otherwise. In the latter case one can put $\frac{f^{\prime}}{g^{\prime}}=1$, since the difference is only of the second order. In the former case, however, it is worth setting
 \[
-f'=g'+\tfrac43(f+f'+f'')\quad\text{or}\quad\frac{f'}{g'}=1+\tfrac43\frac{f+f'+f''}{f'}
+f^{\prime}=g^{\prime}+\tfrac43(f+f^{\prime}+f^{\prime\prime})\quad\text{or}\quad\frac{f^{\prime}}{g^{\prime}}=1+\tfrac43\frac{f+f^{\prime}+f^{\prime\prime}}{f^{\prime}}
 \]
-which will soon be specified more precisely and is accurate to 1 order higher. (It is easy to see that $f+f'+f''$ equals the area of the triangle between the three positions
+which will soon be specified more precisely and is accurate to 1 order higher. (It is easy to see that $f+f^{\prime}+f^{\prime\prime}$ equals the area of the triangle between the three positions
 \SourceLeaf{162}%
 \expandafter\def\csname HistoricalNoteText10\endcsname{Abhandlung über die leichteste Methode u.\ s.\ w., p.\ 45.}%
-$p$, $p'$, $p''$, so by a familiar approximation it is $=\frac34\times$ the area of the segment bounded by the chord $pp''$ and the arc.) The formulas above also give
+$p$, $p^{\prime}$, $p^{\prime\prime}$, so by a familiar approximation it is $=\frac34\times$ the area of the segment bounded by the chord $pp^{\prime\prime}$ and the arc.) The formulas above also give
 \[
-\frac{\delta''}{\delta}=\frac{[\pi\pi'P']}{[\pi'\pi''P']}.\frac{\tau''-\tau'}{\tau'-\tau}
+\frac{\delta^{\prime\prime}}{\delta}=\frac{[\pi\pi^{\prime}P^{\prime}]}{[\pi^{\prime}\pi^{\prime\prime}P^{\prime}]}.\frac{\tau^{\prime\prime}-\tau^{\prime}}{\tau^{\prime}-\tau}
 \]
-which, if one takes the ecliptic for $\mathfrak{Z}$ or sets $B$, $B'$, $B''=0$, reduces to
+which, if one takes the ecliptic for $\mathfrak{Z}$ or sets $B$, $B^{\prime}$, $B^{\prime\prime}=0$, reduces to
 \[
-\frac{\delta''}{\delta}=\frac{\operatorname{tang}\beta\sin(\lambda'-L')-\operatorname{tang}\beta'\sin(\lambda-L')}{\operatorname{tang}\beta'\sin(\lambda''-L')-\operatorname{tang}\beta''\sin(\lambda'-L')}.\frac{\tau''-\tau'}{\tau'-\tau}
+\frac{\delta^{\prime\prime}}{\delta}=\frac{\operatorname{tang}\varbeta\sin(\lambda^{\prime}-L^{\prime})-\operatorname{tang}\varbeta^{\prime}\sin(\lambda-L^{\prime})}{\operatorname{tang}\varbeta^{\prime}\sin(\lambda^{\prime\prime}-L^{\prime})-\operatorname{tang}\varbeta^{\prime\prime}\sin(\lambda^{\prime}-L^{\prime})}.\frac{\tau^{\prime\prime}-\tau^{\prime}}{\tau^{\prime}-\tau}
 \]
 that is, to the familiar \textsc{Olbers} formula\HistoricalNote{10}.
 
@@ -255,21 +255,21 @@ Having derived convenient approximations from formulas 2.\ 3.\ 4., we now turn t
 \[
 \begin{aligned}
 \frac1r&=\frac1k(1-e\cos(v-\pi))\\
-\frac1{r'}&=\frac1k(1-e\cos(v'-\pi))\\
-\frac1{r''}&=\frac1k(1-e\cos(v''-\pi))
+\frac1{r^{\prime}}&=\frac1k(1-e\cos(v^{\prime}-\pi))\\
+\frac1{r^{\prime\prime}}&=\frac1k(1-e\cos(v^{\prime\prime}-\pi))
 \end{aligned}
 \]
 
-Multiplying by $\sin(v''-v')$, $\sin(v-v'')$, $\sin(v'-v)$ and adding the results gives
+Multiplying by $\sin(v^{\prime\prime}-v^{\prime})$, $\sin(v-v^{\prime\prime})$, $\sin(v^{\prime}-v)$ and adding the results gives
 \[
 \begin{aligned}
-\frac{f+f'+f''}{rr'r''}&=\frac1k(\sin(v''-v')+\sin(v-v'')+\sin(v'-v))\\
-&=-\frac4k\sin\tfrac12(v''-v')\sin\tfrac12(v-v'')\sin\tfrac12(v'-v)
+\frac{f+f^{\prime}+f^{\prime\prime}}{rr^{\prime}r^{\prime\prime}}&=\frac1k(\sin(v^{\prime\prime}-v^{\prime})+\sin(v-v^{\prime\prime})+\sin(v^{\prime}-v))\\
+&=-\frac4k\sin\tfrac12(v^{\prime\prime}-v^{\prime})\sin\tfrac12(v-v^{\prime\prime})\sin\tfrac12(v^{\prime}-v)
 \end{aligned}
 \]
 or
 \[
-\frac{f+f'+f''}{f'}=-\frac{2r'}k.\frac{\sin\tfrac12(v''-v')\sin\tfrac12(v'-v)}{\cos\tfrac12(v''-v)}
+\frac{f+f^{\prime}+f^{\prime\prime}}{f^{\prime}}=-\frac{2r^{\prime}}k.\frac{\sin\tfrac12(v^{\prime\prime}-v^{\prime})\sin\tfrac12(v^{\prime}-v)}{\cos\tfrac12(v^{\prime\prime}-v)}
 \]
 By a familiar theorem of theoretical astronomy,
 \[
@@ -277,74 +277,74 @@ By a familiar theorem of theoretical astronomy,
 \]
 Consequently,
 \[
-k=\frac{4gg''}{a^3(m'-m)(m''-m')}=\frac{4gg''}{A^3(M'-M)(M''-M')}
+k=\frac{4gg^{\prime\prime}}{a^3(m^{\prime}-m)(m^{\prime\prime}-m^{\prime})}=\frac{4gg^{\prime\prime}}{A^3(M^{\prime}-M)(M^{\prime\prime}-M^{\prime})}
 \]
 \SourceLeaf{163}%
-\expandafter\def\csname HistoricalNoteText11\endcsname{This really is subtraction, since $[\pi P\pi'']$, $[\pi P''\pi'']$ have the same sign. By contrast, the terms in the coefficients of $Ff''-F''f$ in equations 2.\ 3.\ 4.\ are in effect added. A more detailed investigation would take us too far here.}%
+\expandafter\def\csname HistoricalNoteText11\endcsname{This really is subtraction, since $[\pi P\pi^{\prime\prime}]$, $[\pi P^{\prime\prime}\pi^{\prime\prime}]$ have the same sign. By contrast, the terms in the coefficients of $Ff^{\prime\prime}-F^{\prime\prime}f$ in equations 2.\ 3.\ 4.\ are in effect added. A more detailed investigation would take us too far here.}%
 Thus,
 \[
 \begin{aligned}
-\frac{f+f'+f''}{f'}&=-\frac{A^3(M'-M)(M''-M)}{2\cos^2\tfrac12(v''-v)}.\frac1{r'^3}.\frac{r'r'}{rr''}\\&\quad.\frac{r'r''\sin\tfrac12(v''-v')}{g}.\frac{rr'\sin\tfrac12(v'-v)}{g''}\\
-\frac{f+f'+f''}{g'}&=-\frac{r'r''\sin\tfrac12(v''-v')}{g}.\frac{rr''\sin\tfrac12(v''-v)}{g'}.\frac{rr'\sin\tfrac12(v'-v)}{g''}\\&\quad.\frac{A^3(M'-M)(M''-M)}{2r'^3}.\frac{r'r'}{rr''}
+\frac{f+f^{\prime}+f^{\prime\prime}}{f^{\prime}}&=-\frac{A^3(M^{\prime}-M)(M^{\prime\prime}-M)}{2\cos^2\tfrac12(v^{\prime\prime}-v)}.\frac1{r^{\prime3}}.\frac{r^{\prime}r^{\prime}}{rr^{\prime\prime}}\\&\quad.\frac{r^{\prime}r^{\prime\prime}\sin\tfrac12(v^{\prime\prime}-v^{\prime})}{g}.\frac{rr^{\prime}\sin\tfrac12(v^{\prime}-v)}{g^{\prime\prime}}\\
+\frac{f+f^{\prime}+f^{\prime\prime}}{g^{\prime}}&=-\frac{r^{\prime}r^{\prime\prime}\sin\tfrac12(v^{\prime\prime}-v^{\prime})}{g}.\frac{rr^{\prime\prime}\sin\tfrac12(v^{\prime\prime}-v)}{g^{\prime}}.\frac{rr^{\prime}\sin\tfrac12(v^{\prime}-v)}{g^{\prime\prime}}\\&\quad.\frac{A^3(M^{\prime}-M)(M^{\prime\prime}-M)}{2r^{\prime3}}.\frac{r^{\prime}r^{\prime}}{rr^{\prime\prime}}
 \end{aligned}
 \]
 It follows readily from this that the quantities
 \[
-\frac1{\cos\tfrac12(v''-v)},\qquad\frac{r'r''\sin\tfrac12(v''-v')}{g},\qquad\frac{rr'\sin\tfrac12(v'-v)}{g'}
+\frac1{\cos\tfrac12(v^{\prime\prime}-v)},\qquad\frac{r^{\prime}r^{\prime\prime}\sin\tfrac12(v^{\prime\prime}-v^{\prime})}{g},\qquad\frac{rr^{\prime}\sin\tfrac12(v^{\prime}-v)}{g^{\prime}}
 \]
-and also, if either $\tau'$ falls midway between $\tau$ and $\tau''$ or the departure of the orbit of $p$ from a circle can be regarded as being of the first order, $\frac{r'r'}{rr''}$ differ from unity only by quantities of the second order. One may therefore put, approximately,
+and also, if either $\tau^{\prime}$ falls midway between $\tau$ and $\tau^{\prime\prime}$ or the departure of the orbit of $p$ from a circle can be regarded as being of the first order, $\frac{r^{\prime}r^{\prime}}{rr^{\prime\prime}}$ differ from unity only by quantities of the second order. One may therefore put, approximately,
 \[
-\frac{f+f'+f''}{f'}=-\frac{A^3}{2r'^3}(M'-M)(M''-M')
+\frac{f+f^{\prime}+f^{\prime\prime}}{f^{\prime}}=-\frac{A^3}{2r^{\prime3}}(M^{\prime}-M)(M^{\prime\prime}-M^{\prime})
 \]
 Similarly, one has approximately
 \[
-\frac{F+F'+F''}{F'}=-\frac{A^3}{2R'^3}(M'-M)(M''-M')
+\frac{F+F^{\prime}+F^{\prime\prime}}{F^{\prime}}=-\frac{A^3}{2R^{\prime3}}(M^{\prime}-M)(M^{\prime\prime}-M^{\prime})
 \]
 
 The latter quantity may also be calculated exactly if desired, since everything needed for it is given. Both are of the second order and are determined up to but excluding the fourth order. We therefore have
 \[
 \begin{aligned}
-F'(f+f'')-(F+F'')f'&=F'(f+f'+f'')-(F+F'+F'')f'\\
-&=F'f'\tfrac12A^3(M'-M)(M''-M')\left(\frac1{R'^3}-\frac1{r'^3}\right)
+F^{\prime}(f+f^{\prime\prime})-(F+F^{\prime\prime})f^{\prime}&=F^{\prime}(f+f^{\prime}+f^{\prime\prime})-(F+F^{\prime}+F^{\prime\prime})f^{\prime}\\
+&=F^{\prime}f^{\prime}\tfrac12A^3(M^{\prime}-M)(M^{\prime\prime}-M^{\prime})\left(\frac1{R^{\prime3}}-\frac1{r^{\prime3}}\right)
 \end{aligned}
 \]
-This quantity is of the fourth order and is determined up to but excluding the sixth. In equation 1 above, the left-hand side is of the fifth order. On the right-hand side, the first term is of the sixth or seventh order, since $Ff''-F''f$ is of the fourth or fifth order and $D[\pi P\pi'']-D''[\pi P''\pi'']$ is of the second\HistoricalNote{11}. The second term is of the fifth order. We therefore drop the first term and obtain
+This quantity is of the fourth order and is determined up to but excluding the sixth. In equation 1 above, the left-hand side is of the fifth order. On the right-hand side, the first term is of the sixth or seventh order, since $Ff^{\prime\prime}-F^{\prime\prime}f$ is of the fourth or fifth order and $D[\pi P\pi^{\prime\prime}]-D^{\prime\prime}[\pi P^{\prime\prime}\pi^{\prime\prime}]$ is of the second\HistoricalNote{11}. The second term is of the fifth order. We therefore drop the first term and obtain
 \[
-7)\qquad\frac{[\pi\pi'\pi'']}{[\pi P'\pi'']}.\frac2{A^3(M'-M)(M''-M')}=\left(\frac1{R'^3}-\frac1{r'^3}\right)\frac R{\delta'}
+7)\qquad\frac{[\pi\pi^{\prime}\pi^{\prime\prime}]}{[\pi P^{\prime}\pi^{\prime\prime}]}.\frac2{A^3(M^{\prime}-M)(M^{\prime\prime}-M^{\prime})}=\left(\frac1{R^{\prime3}}-\frac1{r^{\prime3}}\right)\frac R{\delta^{\prime}}
 \]
 \SourceLeaf{164}%
-with accuracy up to but excluding the second order if $\tau'$ falls midway between $\tau$ and $\tau''$. Otherwise the error is only of the first order. This formula, which takes the following form if we take the ecliptic for $\mathfrak{Z}$, is the most important part of the whole method and its first foundation.
+with accuracy up to but excluding the second order if $\tau^{\prime}$ falls midway between $\tau$ and $\tau^{\prime\prime}$. Otherwise the error is only of the first order. This formula, which takes the following form if we take the ecliptic for $\mathfrak{Z}$, is the most important part of the whole method and its first foundation.
 \[
 \begin{aligned}
-\left\{1-\left(\frac{R'}{r'}\right)^3\right\}.\frac{R'}{\delta'}&=\frac2{A^3.(M'-M)(M''-M')}\\
-&\quad.\frac{\operatorname{tg}\beta'\sin(\lambda''-\lambda)-\operatorname{tg}\beta\sin(\lambda''-\lambda')-\operatorname{tg}\beta''\sin(\lambda'-\lambda)}{\operatorname{tg}\beta\sin(L'-\lambda'')-\operatorname{tg}\beta''\sin(L'-\lambda)}
+\left\{1-\left(\frac{R^{\prime}}{r^{\prime}}\right)^3\right\}.\frac{R^{\prime}}{\delta^{\prime}}&=\frac2{A^3.(M^{\prime}-M)(M^{\prime\prime}-M^{\prime})}\\
+&\quad.\frac{\operatorname{tg}\varbeta^{\prime}\sin(\lambda^{\prime\prime}-\lambda)-\operatorname{tg}\varbeta\sin(\lambda^{\prime\prime}-\lambda^{\prime})-\operatorname{tg}\varbeta^{\prime\prime}\sin(\lambda^{\prime}-\lambda)}{\operatorname{tg}\varbeta\sin(L^{\prime}-\lambda^{\prime\prime})-\operatorname{tg}\varbeta^{\prime\prime}\sin(L^{\prime}-\lambda)}
 \end{aligned}
 \]
-$L'$ is the longitude of the Sun $+180^0$.
+$L^{\prime}$ is the longitude of the Sun $+180^{0}$.
 
 Since the right-hand side is given, one can see that combining this equation with the following one
 \[
-\frac{\frac{R'}{\delta'}}{\frac{R'}{r'}}=\BareRoot{(1+\operatorname{tang}\beta'^2+\frac{R'R'}{\delta'\delta'}+2\frac{R'}{\delta'}\cos(\lambda'-L'))}
+\frac{\frac{R^{\prime}}{\delta^{\prime}}}{\frac{R^{\prime}}{r^{\prime}}}=\BareRoot{(1+\operatorname{tang}\varbeta^{\prime2}+\frac{R^{\prime}R^{\prime}}{\delta^{\prime}\delta^{\prime}}+2\frac{R^{\prime}}{\delta^{\prime}}\cos(\lambda^{\prime}-L^{\prime}))}
 \]
-will make it easy to find $r'$. The indirect method is by far the most convenient here. A few trials, for which suitable rules are easy to give, lead very quickly to the result. One can also always see whether there is more than one value of $r'$ and hence more than one orbit that represents the observations, as can indeed sometimes happen. —
+will make it easy to find $r^{\prime}$. The indirect method is by far the most convenient here. A few trials, for which suitable rules are easy to give, lead very quickly to the result. One can also always see whether there is more than one value of $r^{\prime}$ and hence more than one orbit that represents the observations, as can indeed sometimes happen. —
 
 One should also note that the longitudes ought properly to be measured from a fixed point in place of the moving equinoctial points. In practice, however, the difference is immaterial. If time is expressed in days, one has
 \[
-\log(M'-M)(M''-M')=\log(\tau'-\tau)+\log(\tau''-\tau')+6.4711352(-10)
+\log(M^{\prime}-M)(M^{\prime\prime}-M^{\prime})=\log(\tau^{\prime}-\tau)+\log(\tau^{\prime\prime}-\tau^{\prime})+6.4711352(-10)
 \]
 (The quantities $M$ and so on must be expressed in parts of the radius in place of degrees.)
 
-Once $\delta'$ and $r'$ are known, one can also determine $\frac{f+f'+f''}{f'}$, and hence $\delta$ and $\delta''$. Examination of formula 7) also yields further interesting consequences, which must be passed over here.
+Once $\delta^{\prime}$ and $r^{\prime}$ are known, one can also determine $\frac{f+f^{\prime}+f^{\prime\prime}}{f^{\prime}}$, and hence $\delta$ and $\delta^{\prime\prime}$. Examination of formula 7) also yields further interesting consequences, which must be passed over here.
 
 \begin{center}Second stage.\\\emph{Finding approximate orbital elements.}\end{center}
 \begin{center}7.\end{center}
-We now leave out the middle observation at time $\tau'$ altogether and use the distances $\delta$, $\delta''$ found approximately in the previous stage in its place. %
+We now leave out the middle observation at time $\tau^{\prime}$ altogether and use the distances $\delta$, $\delta^{\prime\prime}$ found approximately in the previous stage in its place. %
 \SourceLeaf{165}%
 Clearly, from these we can now derive the heliocentric longitudes, latitudes and distances, and from these in turn the longitude of $\AscendingNode$, the inclination of the orbit and the longitudes in the orbit. This leaves the task of determining
 \begin{center}\begin{tabular}{ll}
-from two longitudes in the orbit $\quad.\quad.$&$v,\ v''$\\
-\quad the distances from the Sun $\quad.$&$r,\ r''$\\
-\quad the corresponding times $\quad.\quad.\quad.$&$\tau,\ \tau''$
+from two longitudes in the orbit $\quad.\quad.$&$v,\ v^{\prime\prime}$\\
+\quad the distances from the Sun $\quad.$&$r,\ r^{\prime\prime}$\\
+\quad the corresponding times $\quad.\quad.\quad.$&$\tau,\ \tau^{\prime\prime}$
 \end{tabular}\end{center}
 the remaining elements, namely $a$, $e$, $\pi$ and the epoch. Since the relations of these quantities to the given ones are transcendental, one must again turn to indirect methods. We shall consider three here.
 
@@ -353,15 +353,15 @@ Assume $\pi$ is given.
 
 Set
 \[
-\frac{r''+r}{r''-r}\operatorname{tang}\tfrac12(v''-v)=\operatorname{tang}\zeta
+\frac{r^{\prime\prime}+r}{r^{\prime\prime}-r}\operatorname{tang}\tfrac12(v^{\prime\prime}-v)=\operatorname{tang}\zeta
 \]
 Then
 \[
-e=\frac{\cos\zeta}{\cos\tfrac12(v''-v)\cos[\pi-\tfrac12(v+v'')-\zeta]}
+e=\frac{\cos\zeta}{\cos\tfrac12(v^{\prime\prime}-v)\cos[\pi-\tfrac12(v+v^{\prime\prime})-\zeta]}
 \]
 It is then best to calculate $k$ in two ways
 \[
-k=r[1-e\cos(v-\pi)]=r''[1-e\cos(v''-\pi)]
+k=r[1-e\cos(v-\pi)]=r^{\prime\prime}[1-e\cos(v^{\prime\prime}-\pi)]
 \]
 This also serves to check the calculation. If we set $e=\sin\varphi$, then $a=\frac{k}{\cos\varphi^2}$. The eccentric and mean anomalies and longitudes can then be calculated from the true anomalies by the usual methods or, more conveniently, by indirect methods. From these and the mean motion given by $a$, one obtains two determinations of the mean longitude for any chosen epoch. If they agree, one has found the correct value of $\pi$. Otherwise the calculation must be repeated with a slightly different value of $\pi$ and the true value found by interpolation. ‘It is advisable here to calculate the remaining elements afresh from the corrected values of $\pi$, \emph{without} interpolation, and to continue until the two values for the epoch agree completely.’
 \SourceLeaf{166}%
@@ -370,7 +370,7 @@ Assume $e$ is given.
 
 The calculation here is exactly the same, except that because $\pi$ must be found from the equation
 \[
-\cos[\pi-\tfrac12(v+v'')-\zeta]=\frac{\cos\zeta}{e\cos\tfrac12(v''-v)}
+\cos[\pi-\tfrac12(v+v^{\prime\prime})-\zeta]=\frac{\cos\zeta}{e\cos\tfrac12(v^{\prime\prime}-v)}
 \]
 one must already know the true value approximately, since two different values correspond to the cosine.
 
@@ -382,69 +382,69 @@ Assume $k$ is given.
 Here one has
 \[
 \begin{aligned}
-\frac{\frac1{r''}-\frac1r}{2\sin\tfrac12(v''-v)}&=\frac ek\sin(\tfrac12(v+v'')-\pi)\\
-\frac{\frac2k-\frac1{r''}-\frac1r}{2\cos\tfrac12(v''-v)}&=\frac ek\cos(\tfrac12(v+v'')-\pi)
+\frac{\frac1{r^{\prime\prime}}-\frac1r}{2\sin\tfrac12(v^{\prime\prime}-v)}&=\frac ek\sin(\tfrac12(v+v^{\prime\prime})-\pi)\\
+\frac{\frac2k-\frac1{r^{\prime\prime}}-\frac1r}{2\cos\tfrac12(v^{\prime\prime}-v)}&=\frac ek\cos(\tfrac12(v+v^{\prime\prime})-\pi)
 \end{aligned}
 \]
-Division thus gives $\operatorname{tang}[\tfrac12(v+v'')-\pi]$, from this $\pi$, and then $e$ from either equation. The rest is exactly as in the preceding methods.
+Division thus gives $\operatorname{tang}[\tfrac12(v+v^{\prime\prime})-\pi]$, from this $\pi$, and then $e$ from either equation. The rest is exactly as in the preceding methods.
 
-The advantage of the third method is that one can find a close approximation for $k$ immediately when the arc $v''-v$ is not too large. Indeed, the sector between the two radius vectors is given by
+The advantage of the third method is that one can find a close approximation for $k$ immediately when the arc $v^{\prime\prime}-v$ is not too large. Indeed, the sector between the two radius vectors is given by
 \[
-g'=\frac{a^{\frac32}\BareRoot{k}}2(m''-m)=\tfrac12A^{\frac32}(M''-M)\BareRoot{k}
+g^{\prime}=\frac{a^{\frac32}\BareRoot{k}}2(m^{\prime\prime}-m)=\tfrac12A^{\frac32}(M^{\prime\prime}-M)\BareRoot{k}
 \]
-Now $2g'=\int rr\,\mathrm{d}w$ from $w=v$ to $w=v''$.
+Now $2g^{\prime}=\int rr\,\mathrm{d}w$ from $w=v$ to $w=v^{\prime\prime}$.
 
-By the familiar \textsc{Cotes} formula for approximate integration, $\int\varphi w.\mathrm{d}w$ from $w=v$ to $w=v''$ is
+By the familiar \textsc{Cotes} formula for approximate integration, $\int\varphi w.\mathrm{d}w$ from $w=v$ to $w=v^{\prime\prime}$ is
 \[
-=(\tfrac12\varphi v+\tfrac12\varphi v'')(v''-v)
+=(\tfrac12\varphi v+\tfrac12\varphi v^{\prime\prime})(v^{\prime\prime}-v)
 \]
 \SourceLeaf{167}%
 and more accurately
 \[
-=(\tfrac16\varphi v+\tfrac23\varphi\tfrac12(v+v'')+\tfrac16\varphi v'')(v''-v)
+=(\tfrac16\varphi v+\tfrac23\varphi\tfrac12(v+v^{\prime\prime})+\tfrac16\varphi v^{\prime\prime})(v^{\prime\prime}-v)
 \]
 more accurately still
 \[
-=(\tfrac18\varphi v+\tfrac38\varphi(\tfrac23v+\tfrac13v'')+\tfrac38\varphi(\tfrac13v+\tfrac23v'')+\tfrac18\varphi v'')(v''-v)\quad\text{and so on}
+=(\tfrac18\varphi v+\tfrac38\varphi(\tfrac23v+\tfrac13v^{\prime\prime})+\tfrac38\varphi(\tfrac13v+\tfrac23v^{\prime\prime})+\tfrac18\varphi v^{\prime\prime})(v^{\prime\prime}-v)\quad\text{and so on}
 \]
 It is always enough, however, to stop at the first two.
 
 The first therefore gives
 \[
-2g'=\tfrac12(rr+r''r'')(v''-v)\quad\text{and}\quad\BareRoot{k}=\frac{\tfrac12(rr+r''r'')}{A^{\frac32}}.\frac{v''-v}{M''-M}
+2g^{\prime}=\tfrac12(rr+r^{\prime\prime}r^{\prime\prime})(v^{\prime\prime}-v)\quad\text{and}\quad\BareRoot{k}=\frac{\tfrac12(rr+r^{\prime\prime}r^{\prime\prime})}{A^{\frac32}}.\frac{v^{\prime\prime}-v}{M^{\prime\prime}-M}
 \]
-One usually sets $A$ $=1$. With $v''-v$ and $M''-M$ expressed in seconds of arc, one has $\log(M''-M)=\log(\tau''-\tau)+3.5500073$. To shorten the calculation one puts $\frac{r'}r=\operatorname{tang}(45^0\pm\psi)$, giving $\tfrac12(rr+r''r'')=\frac1{\cos2\psi}$.
+One usually sets $A$ $=1$. With $v^{\prime\prime}-v$ and $M^{\prime\prime}-M$ expressed in seconds of arc, one has $\log(M^{\prime\prime}-M)=\log(\tau^{\prime\prime}-\tau)+3.5500073$. To shorten the calculation one puts $\frac{r^{\prime}}r=\operatorname{tang}(45^{0}\pm\psi)$, giving $\tfrac12(rr+r^{\prime\prime}r^{\prime\prime})=\frac1{\cos2\psi}$.
 
-To use the second integration formula, set the radius vector corresponding to longitude $\tfrac12(v''+v)$ to $=r^*$. Then
+To use the second integration formula, set the radius vector corresponding to longitude $\tfrac12(v^{\prime\prime}+v)$ to $=r^*$. Then
 \[
-\frac1{r^*}=\tfrac12\left(\frac1r+\frac1{r''}\right)+\left[\tfrac12\left(\frac1r+\frac1{r''}\right)-\frac1k\right]\frac{2\sin\tfrac14(v''-v)^2}{\cos\tfrac12(v''-v)}
+\frac1{r^*}=\tfrac12\left(\frac1r+\frac1{r^{\prime\prime}}\right)+\left[\tfrac12\left(\frac1r+\frac1{r^{\prime\prime}}\right)-\frac1k\right]\frac{2\sin\tfrac14(v^{\prime\prime}-v)^2}{\cos\tfrac12(v^{\prime\prime}-v)}
 \]
 From this one can determine $r^*$ using the first value of $k$. One then has
 \[
-2g'=\tfrac16(rr+r''r'')+\tfrac23r^*r^*
+2g^{\prime}=\tfrac16(rr+r^{\prime\prime}r^{\prime\prime})+\tfrac23r^*r^*
 \]
 so the new value of $k$ is
 \[
-=k\left\{1+\frac{\tfrac23(r^*r^*-\tfrac12(rr+r''r''))}{rr+r''r''}\right\}^2
+=k\left\{1+\frac{\tfrac23(r^*r^*-\tfrac12(rr+r^{\prime\prime}r^{\prime\prime}))}{rr+r^{\prime\prime}r^{\prime\prime}}\right\}^2
 \]
 
-In practice it is usually accurate enough and more convenient to find the logarithm of the new value of $k$ by increasing the logarithm of the first value by $\tfrac43\log\frac{r^*r^*}{\tfrac12(rr+r''r'')}$. If one uses this new value of $k$ to determine $\frac1{r^*}$ more accurately once again by the formula above and then corrects $k$ once more, the two resulting determinations of the epoch will nearly always agree so closely that no fresh assumption will be needed. For $\text{\AstroSymbols ⚳}$ and $\text{\AstroSymbols ⚴}$, even though $\tau''-\tau$ was 41 and 42 days, the two determinations always agreed to within a couple of hundredths of a second.
+In practice it is usually accurate enough and more convenient to find the logarithm of the new value of $k$ by increasing the logarithm of the first value by $\tfrac43\log\frac{r^*r^*}{\tfrac12(rr+r^{\prime\prime}r^{\prime\prime})}$. If one uses this new value of $k$ to determine $\frac1{r^*}$ more accurately once again by the formula above and then corrects $k$ once more, the two resulting determinations of the epoch will nearly always agree so closely that no fresh assumption will be needed. For $\Ceres$ and $\Pallas$, even though $\tau^{\prime\prime}-\tau$ was 41 and 42 days, the two determinations always agreed to within a couple of hundredths of a second.
 \SourceLeaf{168}%
 \Needspace{8\baselineskip}
 \begin{center}\emph{Refinement methods.}\end{center}
 \begin{center}8.\end{center}
-If one calculates the position at time $\tau'$ from the approximate elements found by the preceding methods and finds it agrees with the observation, the work is finished. The agreement will usually be very close (in my calculations the difference was often only a few seconds of arc), though it will rarely be perfect, partly because some of the underlying assumptions are approximate and partly \emph{because even the solar positions used in the calculation depart from an ellipse and include the small perturbations}. One could use the approximate elements to determine very closely the values of the small higher-order quantities omitted above and refine the above formulas and the values of $\delta$, $\delta''$ accordingly. In my view, however, this calculation would be far more laborious than one of the following methods.
+If one calculates the position at time $\tau^{\prime}$ from the approximate elements found by the preceding methods and finds it agrees with the observation, the work is finished. The agreement will usually be very close (in my calculations the difference was often only a few seconds of arc), though it will rarely be perfect, partly because some of the underlying assumptions are approximate and partly \emph{because even the solar positions used in the calculation depart from an ellipse and include the small perturbations}. One could use the approximate elements to determine very closely the values of the small higher-order quantities omitted above and refine the above formulas and the values of $\delta$, $\delta^{\prime\prime}$ accordingly. In my view, however, this calculation would be far more laborious than one of the following methods.
 
-The easiest method of all for a first refinement is the following. It only occurred to me while working on $\text{\AstroSymbols ⚴}$, and I applied it there with the greatest success, since the intervals were still short.
+The easiest method of all for a first refinement is the following. It only occurred to me while working on $\Pallas$, and I applied it there with the greatest success, since the intervals were still short.
 
-Suppose that, from the approximate elements \emph{found in the way described above}, the position calculated for time $\tau$ is in longitude $=\lambda'+\mathfrak{L}$ and in latitude $=\beta'+\mathfrak{B}$, whereas the observed values are $\lambda'$ and $\beta'$. All the small inaccuracies in the assumptions thus conspire to make the longitude too large by $\mathfrak{L}$ and the latitude by $\mathfrak{B}$. One should then calculate the orbit all over again and \emph{in exactly the same way}, using the following observations as the basis
+Suppose that, from the approximate elements \emph{found in the way described above}, the position calculated for time $\tau$ is in longitude $=\lambda^{\prime}+\mathfrak{L}$ and in latitude $=\varbeta^{\prime}+\mathfrak{B}$, whereas the observed values are $\lambda^{\prime}$ and $\varbeta^{\prime}$. All the small inaccuracies in the assumptions thus conspire to make the longitude too large by $\mathfrak{L}$ and the latitude by $\mathfrak{B}$. One should then calculate the orbit all over again and \emph{in exactly the same way}, using the following observations as the basis
 \[
 \begin{array}{ccc}
-\lambda,&\lambda'-\mathfrak{L},&\lambda''\\
-\beta,&\beta'-\mathfrak{B},&\beta''
+\lambda,&\lambda^{\prime}-\mathfrak{L},&\lambda^{\prime\prime}\\
+\varbeta,&\varbeta^{\prime}-\mathfrak{B},&\varbeta^{\prime\prime}
 \end{array}
 \]
-The position calculated from the resulting new elements will differ so little from $\lambda'$, $\beta'$ (in my experience only by fractions of a second of arc) that no further refinement is needed.
+The position calculated from the resulting new elements will differ so little from $\lambda^{\prime}$, $\varbeta^{\prime}$ (in my experience only by fractions of a second of arc) that no further refinement is needed.
 
 \begin{center}9.\end{center}
 The procedure just described applies only when the orbit is to be determined from the \emph{same} observations that were used for the first approx%

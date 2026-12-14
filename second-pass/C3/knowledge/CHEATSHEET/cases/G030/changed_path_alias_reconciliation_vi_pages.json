@@ -1,0 +1,133 @@
+{
+  "volume": "VI",
+  "worker": "vi_pages",
+  "scope": "Only duplicate bare/repo-prefixed CHANGED_FILES aliases; no edition mutation.",
+  "before SHA-256": "0dfb6b68cf31ea66f831ad8a574739ce112c6a1637ab58a26c18d619f0090ae1",
+  "after SHA-256": "d8cbaefa24441305559514b6630e2e224023f0536d6f78ee61726ab16acda59e",
+  "original rows": 1659,
+  "current rows": 1654,
+  "duplicate groups merged": 5,
+  "changes": [
+    {
+      "canonical path": "repo/original-language/volume-VI/edition-20261114/sections/review_seeberg_503b_504.tex",
+      "original rows": [
+        {
+          "data row": 1384,
+          "path": "repo/original-language/volume-VI/edition-20261114/sections/review_seeberg_503b_504.tex",
+          "new or changed": "changed",
+          "why": "C3 VI bounded native/grey qualified-reading decision A0011"
+        },
+        {
+          "data row": 1438,
+          "path": "original-language/volume-VI/edition-20261114/sections/review_seeberg_503b_504.tex",
+          "new or changed": "changed",
+          "why": "C3 VI G031 native glyph standard, scoped beta/reflected-Ceres corrections and free font bindings"
+        }
+      ],
+      "merged row": {
+        "path": "repo/original-language/volume-VI/edition-20261114/sections/review_seeberg_503b_504.tex",
+        "new or changed": "changed",
+        "why": "C3 VI bounded native/grey qualified-reading decision A0011; C3 VI G031 native glyph standard, scoped beta/reflected-Ceres corrections and free font bindings"
+      },
+      "status preserved": "changed",
+      "every original reason preserved verbatim": true
+    },
+    {
+      "canonical path": "repo/translations/volume_VI/english/sections/review_seeberg_503b_504.tex",
+      "original rows": [
+        {
+          "data row": 1385,
+          "path": "repo/translations/volume_VI/english/sections/review_seeberg_503b_504.tex",
+          "new or changed": "changed",
+          "why": "C3 VI bounded native/grey qualified-reading decision A0011"
+        },
+        {
+          "data row": 1493,
+          "path": "translations/volume_VI/english/sections/review_seeberg_503b_504.tex",
+          "new or changed": "changed",
+          "why": "C3 VI G031 native glyph standard, scoped beta/reflected-Ceres corrections and free font bindings"
+        }
+      ],
+      "merged row": {
+        "path": "repo/translations/volume_VI/english/sections/review_seeberg_503b_504.tex",
+        "new or changed": "changed",
+        "why": "C3 VI bounded native/grey qualified-reading decision A0011; C3 VI G031 native glyph standard, scoped beta/reflected-Ceres corrections and free font bindings"
+      },
+      "status preserved": "changed",
+      "every original reason preserved verbatim": true
+    },
+    {
+      "canonical path": "repo/translations/volume_VI/german/sections/review_seeberg_503b_504.tex",
+      "original rows": [
+        {
+          "data row": 1386,
+          "path": "repo/translations/volume_VI/german/sections/review_seeberg_503b_504.tex",
+          "new or changed": "changed",
+          "why": "C3 VI bounded native/grey qualified-reading decision A0011"
+        },
+        {
+          "data row": 1549,
+          "path": "translations/volume_VI/german/sections/review_seeberg_503b_504.tex",
+          "new or changed": "changed",
+          "why": "C3 VI G031 native glyph standard, scoped beta/reflected-Ceres corrections and free font bindings"
+        }
+      ],
+      "merged row": {
+        "path": "repo/translations/volume_VI/german/sections/review_seeberg_503b_504.tex",
+        "new or changed": "changed",
+        "why": "C3 VI bounded native/grey qualified-reading decision A0011; C3 VI G031 native glyph standard, scoped beta/reflected-Ceres corrections and free font bindings"
+      },
+      "status preserved": "changed",
+      "every original reason preserved verbatim": true
+    },
+    {
+      "canonical path": "repo/translations/volume_VI/english/main.tex",
+      "original rows": [
+        {
+          "data row": 1495,
+          "path": "translations/volume_VI/english/main.tex",
+          "new or changed": "changed",
+          "why": "C3 VI G031 native glyph standard, scoped beta/reflected-Ceres corrections and free font bindings"
+        },
+        {
+          "data row": 1557,
+          "path": "repo/translations/volume_VI/english/main.tex",
+          "new or changed": "changed",
+          "why": "A0017: independently read missing 1827 notice restoration and exact counterpart/minus correction"
+        }
+      ],
+      "merged row": {
+        "path": "repo/translations/volume_VI/english/main.tex",
+        "new or changed": "changed",
+        "why": "C3 VI G031 native glyph standard, scoped beta/reflected-Ceres corrections and free font bindings; A0017: independently read missing 1827 notice restoration and exact counterpart/minus correction"
+      },
+      "status preserved": "changed",
+      "every original reason preserved verbatim": true
+    },
+    {
+      "canonical path": "repo/translations/volume_VI/german/main.tex",
+      "original rows": [
+        {
+          "data row": 1551,
+          "path": "translations/volume_VI/german/main.tex",
+          "new or changed": "changed",
+          "why": "C3 VI G031 native glyph standard, scoped beta/reflected-Ceres corrections and free font bindings"
+        },
+        {
+          "data row": 1559,
+          "path": "repo/translations/volume_VI/german/main.tex",
+          "new or changed": "changed",
+          "why": "A0017: independently read missing 1827 notice restoration and exact counterpart/minus correction"
+        }
+      ],
+      "merged row": {
+        "path": "repo/translations/volume_VI/german/main.tex",
+        "new or changed": "changed",
+        "why": "C3 VI G031 native glyph standard, scoped beta/reflected-Ceres corrections and free font bindings; A0017: independently read missing 1827 notice restoration and exact counterpart/minus correction"
+      },
+      "status preserved": "changed",
+      "every original reason preserved verbatim": true
+    }
+  ],
+  "nonduplicate row values preserved": true
+}

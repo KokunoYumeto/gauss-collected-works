@@ -1,0 +1,4329 @@
+{
+  "worker": "iv_notation",
+  "volume": "IV",
+  "scope": "Only explicitly named images actually opened; stable original candidate ordinals. Phantom arguments receive no printed-glyph reading credit.",
+  "leaves": [
+    {
+      "leaf": 42,
+      "finding": "All eight selected raised contours are narrow upright closed ovals: the first displayed numerator pair and denominator, the following divisor and function labels, the later repeated divisor/function labels, and the zero-index equation. The separate one-, two-, and three-prime runs were independently counted in the same actual crops.",
+      "actual images": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV042-lower-left-root.png",
+          "SHA-256": "f5f412f78e4bd33a8f27ddebeb3669bfec87173ccde926fbe0bff6090bbce4e9"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV042-lower-right-root.png",
+          "SHA-256": "ee09da197098d04e871f91a3d90a64702b812719ed73848dccdcd83c1002ef14"
+        }
+      ],
+      "decisions": [
+        {
+          "ordinal": 1,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            1624,
+            1626
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\frac{u^0u^0}{\\mathfrak{A}^0}+\\frac{u'u'}{\\mathfrak{B}'}+\\frac{u''u''}{\\mathfrak{C}''}+\\frac{u'''u'''}{\\mathfrak{D}'''}+\\text{etc.}+M\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 2,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            1627,
+            1629
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\frac{u^0u^0}{\\mathfrak{A}^0}+\\frac{u'u'}{\\mathfrak{B}'}+\\frac{u''u''}{\\mathfrak{C}''}+\\frac{u'''u'''}{\\mathfrak{D}'''}+\\text{etc.}+M\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 3,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            1643,
+            1645
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\frac{u^0u^0}{\\mathfrak{A}^0}+\\frac{u'u'}{\\mathfrak{B}'}+\\frac{u''u''}{\\mathfrak{C}''}+\\frac{u'''u'''}{\\mathfrak{D}'''}+\\text{etc.}+M\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 4,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            1784,
+            1786
+          ],
+          "old": "^0",
+          "math span": "\\(\\mathfrak{A}^0,\\mathfrak{B}',\\mathfrak{C}'',\\mathfrak{D}'''\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 5,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            1873,
+            1875
+          ],
+          "old": "^0",
+          "math span": "\\(u^0,u',u'',u'''\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 6,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            2255,
+            2257
+          ],
+          "old": "^0",
+          "math span": "\\(u^0,u',u''\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 7,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            2313,
+            2315
+          ],
+          "old": "^0",
+          "math span": "\\(\\mathfrak{A}^0,\\mathfrak{B}',\\mathfrak{C}''\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 8,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            2388,
+            2390
+          ],
+          "old": "^0",
+          "math span": "\\(u^0=0,\\allowbreak u'=0,\\allowbreak u''=0,\\allowbreak u'''=0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        }
+      ],
+      "bounded beta scope": []
+    },
+    {
+      "leaf": 43,
+      "finding": "The opening divisor label, five signs in systemI, three signs in the differential fraction, five in its expanded first term, and seven in systemII total21 visible narrow upright zero ovals. Fraction-size signs retain an elongated closed contour; no ring mapping is selected.",
+      "actual images": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV043-zero-locator-1-left.png",
+          "SHA-256": "0e6d4cb78f3048d1c86ca06f040bbc1eb015b185f1f1aa51ff6ca6b995179a8c"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV043-zero-locator-1-right.png",
+          "SHA-256": "caf53b53a1ea27394af0060c74e2a3e40df949d2e9fdebbb5ea8ff8dc97afbd3"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV043-zero-locator-2-left.png",
+          "SHA-256": "1cb380c0c94d418fd4fbfcbcdcae3e6f866ca3f50dd1f8b854bd0a4155934f47"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV043-zero-locator-2-right.png",
+          "SHA-256": "49bc66e4d00a5146f837f284968b5c34016eb9d323776d08529cbbabd89dca99"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV043-zero-locator-3-left.png",
+          "SHA-256": "157ed4def734b1566ec7571a334ad323e575038878f7248d462358267c9c5ee4"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV043-zero-locator-3-right.png",
+          "SHA-256": "9548a68025c9877c8868fe67c9a71b449cb8c4ebcf32782ef0bce8e7e2554f30"
+        }
+      ],
+      "decisions": [
+        {
+          "ordinal": 1,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            3053,
+            3055
+          ],
+          "old": "^0",
+          "math span": "\\(\\mathfrak{A}^0,\\mathfrak{B}',\\mathfrak{C}''\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 2,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            3637,
+            3639
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{array}{rclllll}\r\nu^0&=&\\mathfrak{A}^0x&+\\mathfrak{B}^0y&+\\mathfrak{C}^0z&+\\text{etc.}&+\\mathfrak{L}^0\\\\\r\nu'&=&&\\mathfrak{B}'y&+\\mathfrak{C}'z&+\\text{etc.}&+\\mathfrak{L}'\\\\\r\nu''&=&&&\\mathfrak{C}''z&+\\text{etc.}&+\\mathfrak{L}''\\\\\r\n\\text{etc.}\r\n\\end{array}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 3,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            3654,
+            3656
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{array}{rclllll}\r\nu^0&=&\\mathfrak{A}^0x&+\\mathfrak{B}^0y&+\\mathfrak{C}^0z&+\\text{etc.}&+\\mathfrak{L}^0\\\\\r\nu'&=&&\\mathfrak{B}'y&+\\mathfrak{C}'z&+\\text{etc.}&+\\mathfrak{L}'\\\\\r\nu''&=&&&\\mathfrak{C}''z&+\\text{etc.}&+\\mathfrak{L}''\\\\\r\n\\text{etc.}\r\n\\end{array}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 4,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            3671,
+            3673
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{array}{rclllll}\r\nu^0&=&\\mathfrak{A}^0x&+\\mathfrak{B}^0y&+\\mathfrak{C}^0z&+\\text{etc.}&+\\mathfrak{L}^0\\\\\r\nu'&=&&\\mathfrak{B}'y&+\\mathfrak{C}'z&+\\text{etc.}&+\\mathfrak{L}'\\\\\r\nu''&=&&&\\mathfrak{C}''z&+\\text{etc.}&+\\mathfrak{L}''\\\\\r\n\\text{etc.}\r\n\\end{array}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 5,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            3688,
+            3690
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{array}{rclllll}\r\nu^0&=&\\mathfrak{A}^0x&+\\mathfrak{B}^0y&+\\mathfrak{C}^0z&+\\text{etc.}&+\\mathfrak{L}^0\\\\\r\nu'&=&&\\mathfrak{B}'y&+\\mathfrak{C}'z&+\\text{etc.}&+\\mathfrak{L}'\\\\\r\nu''&=&&&\\mathfrak{C}''z&+\\text{etc.}&+\\mathfrak{L}''\\\\\r\n\\text{etc.}\r\n\\end{array}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 6,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            3718,
+            3720
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{array}{rclllll}\r\nu^0&=&\\mathfrak{A}^0x&+\\mathfrak{B}^0y&+\\mathfrak{C}^0z&+\\text{etc.}&+\\mathfrak{L}^0\\\\\r\nu'&=&&\\mathfrak{B}'y&+\\mathfrak{C}'z&+\\text{etc.}&+\\mathfrak{L}'\\\\\r\nu''&=&&&\\mathfrak{C}''z&+\\text{etc.}&+\\mathfrak{L}''\\\\\r\n\\text{etc.}\r\n\\end{array}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 7,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            3994,
+            3996
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\tfrac12d\\Omega&=\\xi\\,dx+\\eta\\,dy+\\zeta\\,dz+\\text{etc.}\\\\[3pt]\r\n&=\\frac{u^0du^0}{\\mathfrak{A}^0}+\\frac{u'du'}{\\mathfrak{B}'}+\\frac{u''du''}{\\mathfrak{C}''}+\\text{etc.}\\\\[3pt]\r\n&=u^0\\left(dx+\\frac{\\mathfrak{B}^0}{\\mathfrak{A}^0}dy+\\frac{\\mathfrak{C}^0}{\\mathfrak{A}^0}dz+\\text{etc.}\\right)\\\\\r\n&\\qquad+u'\\left(dy+\\frac{\\mathfrak{C}'}{\\mathfrak{B}'}dz+\\text{etc.}\\right)+u''(dz+\\text{etc.})+\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 8,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            3998,
+            4000
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\tfrac12d\\Omega&=\\xi\\,dx+\\eta\\,dy+\\zeta\\,dz+\\text{etc.}\\\\[3pt]\r\n&=\\frac{u^0du^0}{\\mathfrak{A}^0}+\\frac{u'du'}{\\mathfrak{B}'}+\\frac{u''du''}{\\mathfrak{C}''}+\\text{etc.}\\\\[3pt]\r\n&=u^0\\left(dx+\\frac{\\mathfrak{B}^0}{\\mathfrak{A}^0}dy+\\frac{\\mathfrak{C}^0}{\\mathfrak{A}^0}dz+\\text{etc.}\\right)\\\\\r\n&\\qquad+u'\\left(dy+\\frac{\\mathfrak{C}'}{\\mathfrak{B}'}dz+\\text{etc.}\\right)+u''(dz+\\text{etc.})+\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 9,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            4014,
+            4016
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\tfrac12d\\Omega&=\\xi\\,dx+\\eta\\,dy+\\zeta\\,dz+\\text{etc.}\\\\[3pt]\r\n&=\\frac{u^0du^0}{\\mathfrak{A}^0}+\\frac{u'du'}{\\mathfrak{B}'}+\\frac{u''du''}{\\mathfrak{C}''}+\\text{etc.}\\\\[3pt]\r\n&=u^0\\left(dx+\\frac{\\mathfrak{B}^0}{\\mathfrak{A}^0}dy+\\frac{\\mathfrak{C}^0}{\\mathfrak{A}^0}dz+\\text{etc.}\\right)\\\\\r\n&\\qquad+u'\\left(dy+\\frac{\\mathfrak{C}'}{\\mathfrak{B}'}dz+\\text{etc.}\\right)+u''(dz+\\text{etc.})+\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 10,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            4100,
+            4102
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\tfrac12d\\Omega&=\\xi\\,dx+\\eta\\,dy+\\zeta\\,dz+\\text{etc.}\\\\[3pt]\r\n&=\\frac{u^0du^0}{\\mathfrak{A}^0}+\\frac{u'du'}{\\mathfrak{B}'}+\\frac{u''du''}{\\mathfrak{C}''}+\\text{etc.}\\\\[3pt]\r\n&=u^0\\left(dx+\\frac{\\mathfrak{B}^0}{\\mathfrak{A}^0}dy+\\frac{\\mathfrak{C}^0}{\\mathfrak{A}^0}dz+\\text{etc.}\\right)\\\\\r\n&\\qquad+u'\\left(dy+\\frac{\\mathfrak{C}'}{\\mathfrak{B}'}dz+\\text{etc.}\\right)+u''(dz+\\text{etc.})+\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 11,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            4129,
+            4131
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\tfrac12d\\Omega&=\\xi\\,dx+\\eta\\,dy+\\zeta\\,dz+\\text{etc.}\\\\[3pt]\r\n&=\\frac{u^0du^0}{\\mathfrak{A}^0}+\\frac{u'du'}{\\mathfrak{B}'}+\\frac{u''du''}{\\mathfrak{C}''}+\\text{etc.}\\\\[3pt]\r\n&=u^0\\left(dx+\\frac{\\mathfrak{B}^0}{\\mathfrak{A}^0}dy+\\frac{\\mathfrak{C}^0}{\\mathfrak{A}^0}dz+\\text{etc.}\\right)\\\\\r\n&\\qquad+u'\\left(dy+\\frac{\\mathfrak{C}'}{\\mathfrak{B}'}dz+\\text{etc.}\\right)+u''(dz+\\text{etc.})+\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 12,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            4145,
+            4147
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\tfrac12d\\Omega&=\\xi\\,dx+\\eta\\,dy+\\zeta\\,dz+\\text{etc.}\\\\[3pt]\r\n&=\\frac{u^0du^0}{\\mathfrak{A}^0}+\\frac{u'du'}{\\mathfrak{B}'}+\\frac{u''du''}{\\mathfrak{C}''}+\\text{etc.}\\\\[3pt]\r\n&=u^0\\left(dx+\\frac{\\mathfrak{B}^0}{\\mathfrak{A}^0}dy+\\frac{\\mathfrak{C}^0}{\\mathfrak{A}^0}dz+\\text{etc.}\\right)\\\\\r\n&\\qquad+u'\\left(dy+\\frac{\\mathfrak{C}'}{\\mathfrak{B}'}dz+\\text{etc.}\\right)+u''(dz+\\text{etc.})+\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 13,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            4169,
+            4171
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\tfrac12d\\Omega&=\\xi\\,dx+\\eta\\,dy+\\zeta\\,dz+\\text{etc.}\\\\[3pt]\r\n&=\\frac{u^0du^0}{\\mathfrak{A}^0}+\\frac{u'du'}{\\mathfrak{B}'}+\\frac{u''du''}{\\mathfrak{C}''}+\\text{etc.}\\\\[3pt]\r\n&=u^0\\left(dx+\\frac{\\mathfrak{B}^0}{\\mathfrak{A}^0}dy+\\frac{\\mathfrak{C}^0}{\\mathfrak{A}^0}dz+\\text{etc.}\\right)\\\\\r\n&\\qquad+u'\\left(dy+\\frac{\\mathfrak{C}'}{\\mathfrak{B}'}dz+\\text{etc.}\\right)+u''(dz+\\text{etc.})+\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 14,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            4185,
+            4187
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\tfrac12d\\Omega&=\\xi\\,dx+\\eta\\,dy+\\zeta\\,dz+\\text{etc.}\\\\[3pt]\r\n&=\\frac{u^0du^0}{\\mathfrak{A}^0}+\\frac{u'du'}{\\mathfrak{B}'}+\\frac{u''du''}{\\mathfrak{C}''}+\\text{etc.}\\\\[3pt]\r\n&=u^0\\left(dx+\\frac{\\mathfrak{B}^0}{\\mathfrak{A}^0}dy+\\frac{\\mathfrak{C}^0}{\\mathfrak{A}^0}dz+\\text{etc.}\\right)\\\\\r\n&\\qquad+u'\\left(dy+\\frac{\\mathfrak{C}'}{\\mathfrak{B}'}dz+\\text{etc.}\\right)+u''(dz+\\text{etc.})+\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 15,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            4390,
+            4392
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\xi&=u^0\\\\\r\n\\eta&=\\frac{\\mathfrak{B}^0}{\\mathfrak{A}^0}u^0+u'\\\\\r\n\\zeta&=\\frac{\\mathfrak{C}^0}{\\mathfrak{A}^0}u^0+\\frac{\\mathfrak{C}'}{\\mathfrak{B}'}u'+u''\\\\\r\n&\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 16,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            4420,
+            4422
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\xi&=u^0\\\\\r\n\\eta&=\\frac{\\mathfrak{B}^0}{\\mathfrak{A}^0}u^0+u'\\\\\r\n\\zeta&=\\frac{\\mathfrak{C}^0}{\\mathfrak{A}^0}u^0+\\frac{\\mathfrak{C}'}{\\mathfrak{B}'}u'+u''\\\\\r\n&\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 17,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            4436,
+            4438
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\xi&=u^0\\\\\r\n\\eta&=\\frac{\\mathfrak{B}^0}{\\mathfrak{A}^0}u^0+u'\\\\\r\n\\zeta&=\\frac{\\mathfrak{C}^0}{\\mathfrak{A}^0}u^0+\\frac{\\mathfrak{C}'}{\\mathfrak{B}'}u'+u''\\\\\r\n&\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 18,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            4440,
+            4442
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\xi&=u^0\\\\\r\n\\eta&=\\frac{\\mathfrak{B}^0}{\\mathfrak{A}^0}u^0+u'\\\\\r\n\\zeta&=\\frac{\\mathfrak{C}^0}{\\mathfrak{A}^0}u^0+\\frac{\\mathfrak{C}'}{\\mathfrak{B}'}u'+u''\\\\\r\n&\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 19,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            4474,
+            4476
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\xi&=u^0\\\\\r\n\\eta&=\\frac{\\mathfrak{B}^0}{\\mathfrak{A}^0}u^0+u'\\\\\r\n\\zeta&=\\frac{\\mathfrak{C}^0}{\\mathfrak{A}^0}u^0+\\frac{\\mathfrak{C}'}{\\mathfrak{B}'}u'+u''\\\\\r\n&\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 20,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            4490,
+            4492
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\xi&=u^0\\\\\r\n\\eta&=\\frac{\\mathfrak{B}^0}{\\mathfrak{A}^0}u^0+u'\\\\\r\n\\zeta&=\\frac{\\mathfrak{C}^0}{\\mathfrak{A}^0}u^0+\\frac{\\mathfrak{C}'}{\\mathfrak{B}'}u'+u''\\\\\r\n&\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 21,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            4494,
+            4496
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\xi&=u^0\\\\\r\n\\eta&=\\frac{\\mathfrak{B}^0}{\\mathfrak{A}^0}u^0+u'\\\\\r\n\\zeta&=\\frac{\\mathfrak{C}^0}{\\mathfrak{A}^0}u^0+\\frac{\\mathfrak{C}'}{\\mathfrak{B}'}u'+u''\\\\\r\n&\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        }
+      ],
+      "bounded beta scope": []
+    },
+    {
+      "leaf": 44,
+      "finding": "The seven emitted zero signs are narrow upright closed ovals: opening u label; numerator/denominator pairs in the middle fraction and x formula; prose u label; first denominator in systemV. Stable source ordinals8/9 occur only inside phantom arguments and receive no native-glyph credit.",
+      "actual images": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV044-zero-locator-1-left.png",
+          "SHA-256": "84bba42493650f69b3b7ea9160c8db50e03e246ead20e44697e1f318497f9d33"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV044-zero-locator-1-right.png",
+          "SHA-256": "1efe9fc8956c8be3928cda252df85314cfd4d1ca0bec2813c789415399bf885a"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV044-zero-locator-2-left.png",
+          "SHA-256": "d875a4e4e03805cfaac29a0c410a6a2e72e65149eaaaeb1a76235589768817be"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV044-zero-locator-2-right.png",
+          "SHA-256": "4f3a616377d35feb7c02c0c1ae784663a04e8eb95c34b16965e4df21e5176aa5"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV044-zero-locator-3-left.png",
+          "SHA-256": "34acc7dec65bc5944b55c1526020e5f8411fc0915041229aefc46f4d1eeedf81"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV044-zero-locator-3-right.png",
+          "SHA-256": "09aecb28ac29b0f9b3d474d089a313eeaed05d8f984cef9d9470032b4e32b65f"
+        }
+      ],
+      "decisions": [
+        {
+          "ordinal": 1,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            4667,
+            4669
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\nu^0&=\\xi\\\\\r\nu'&=A'\\xi+\\eta\\\\\r\nu''&=A''\\xi+B''\\eta+\\zeta\\\\\r\n&\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 2,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            5117,
+            5119
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n&\\frac{u^0}{\\mathfrak{A}^0}.d\\xi+\\frac{u'}{\\mathfrak{B}'}(A'd\\xi+d\\eta)\\\\\r\n&\\qquad+\\frac{u''}{\\mathfrak{C}''}(A''d\\xi+B''d\\eta+d\\zeta)+\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 3,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            5133,
+            5135
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n&\\frac{u^0}{\\mathfrak{A}^0}.d\\xi+\\frac{u'}{\\mathfrak{B}'}(A'd\\xi+d\\eta)\\\\\r\n&\\qquad+\\frac{u''}{\\mathfrak{C}''}(A''d\\xi+B''d\\eta+d\\zeta)+\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 4,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            5337,
+            5339
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{array}{rcllll}\r\nx&=&\\dfrac{u^0}{\\mathfrak{A}^0}&+A'.\\dfrac{u'}{\\mathfrak{B}'}&+A''.\\dfrac{u''}{\\mathfrak{C}''}&+\\text{etc.}+A\\\\[7pt]\r\ny&=&&\\dfrac{u'}{\\mathfrak{B}'}&+B''.\\dfrac{u''}{\\mathfrak{C}''}&+\\text{etc.}+B\\\\[7pt]\r\nz&=&&&\\dfrac{u''}{\\mathfrak{C}''}&+\\text{etc.}+C\\\\[4pt]\r\n\\text{etc.}\r\n\\end{array}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 5,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            5353,
+            5355
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{array}{rcllll}\r\nx&=&\\dfrac{u^0}{\\mathfrak{A}^0}&+A'.\\dfrac{u'}{\\mathfrak{B}'}&+A''.\\dfrac{u''}{\\mathfrak{C}''}&+\\text{etc.}+A\\\\[7pt]\r\ny&=&&\\dfrac{u'}{\\mathfrak{B}'}&+B''.\\dfrac{u''}{\\mathfrak{C}''}&+\\text{etc.}+B\\\\[7pt]\r\nz&=&&&\\dfrac{u''}{\\mathfrak{C}''}&+\\text{etc.}+C\\\\[4pt]\r\n\\text{etc.}\r\n\\end{array}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 6,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            5659,
+            5661
+          ],
+          "old": "^0",
+          "math span": "\\(u^0,u',u''\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 7,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            5855,
+            5857
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\relax[\\alpha\\alpha]&=\\frac1{\\mathfrak{A}^0}+\\frac{A'A'}{\\mathfrak{B}'}+\\frac{A''A''}{\\mathfrak{C}''}+\\frac{A'''A'''}{\\mathfrak{D}'''}+\\text{etc.}\\\\[4pt]\r\n[\\beta\\beta]&=\\phantom{\\frac1{\\mathfrak{A}^0}+{}}\\frac1{\\mathfrak{B}'}+\\frac{B''B''}{\\mathfrak{C}''}+\\frac{B'''B'''}{\\mathfrak{D}'''}+\\text{etc.}\\\\[4pt]\r\n[\\gamma\\gamma]&=\\phantom{\\frac1{\\mathfrak{A}^0}+\\frac1{\\mathfrak{B}'}+{}}\\frac1{\\mathfrak{C}''}+\\frac{C'''C'''}{\\mathfrak{D}'''}+\\text{etc.}\\\\\r\n&\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 8,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            6011,
+            6013
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\relax[\\alpha\\alpha]&=\\frac1{\\mathfrak{A}^0}+\\frac{A'A'}{\\mathfrak{B}'}+\\frac{A''A''}{\\mathfrak{C}''}+\\frac{A'''A'''}{\\mathfrak{D}'''}+\\text{etc.}\\\\[4pt]\r\n[\\beta\\beta]&=\\phantom{\\frac1{\\mathfrak{A}^0}+{}}\\frac1{\\mathfrak{B}'}+\\frac{B''B''}{\\mathfrak{C}''}+\\frac{B'''B'''}{\\mathfrak{D}'''}+\\text{etc.}\\\\[4pt]\r\n[\\gamma\\gamma]&=\\phantom{\\frac1{\\mathfrak{A}^0}+\\frac1{\\mathfrak{B}'}+{}}\\frac1{\\mathfrak{C}''}+\\frac{C'''C'''}{\\mathfrak{D}'''}+\\text{etc.}\\\\\r\n&\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": false,
+          "selected LaTeX": "^{0}",
+          "printed sign": "no printed glyph; phantom spacing atom",
+          "native credit": false
+        },
+        {
+          "ordinal": 9,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            6167,
+            6169
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\relax[\\alpha\\alpha]&=\\frac1{\\mathfrak{A}^0}+\\frac{A'A'}{\\mathfrak{B}'}+\\frac{A''A''}{\\mathfrak{C}''}+\\frac{A'''A'''}{\\mathfrak{D}'''}+\\text{etc.}\\\\[4pt]\r\n[\\beta\\beta]&=\\phantom{\\frac1{\\mathfrak{A}^0}+{}}\\frac1{\\mathfrak{B}'}+\\frac{B''B''}{\\mathfrak{C}''}+\\frac{B'''B'''}{\\mathfrak{D}'''}+\\text{etc.}\\\\[4pt]\r\n[\\gamma\\gamma]&=\\phantom{\\frac1{\\mathfrak{A}^0}+\\frac1{\\mathfrak{B}'}+{}}\\frac1{\\mathfrak{C}''}+\\frac{C'''C'''}{\\mathfrak{D}'''}+\\text{etc.}\\\\\r\n&\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": false,
+          "selected LaTeX": "^{0}",
+          "printed sign": "no printed glyph; phantom spacing atom",
+          "native credit": false
+        }
+      ],
+      "bounded beta scope": [
+        {
+          "count": 2,
+          "native context": "The two beta glyphs in the systemV row label [beta beta] have looped heads and closed lower bodies.",
+          "images": [
+            "IV044-zero-locator-3-left.png"
+          ]
+        }
+      ]
+    },
+    {
+      "leaf": 45,
+      "finding": "Twelve actual selected contours are upright zero ovals: the prose u label; six numerator/denominator signs in the first coefficient system; two signs in the first lower equation; three in its following equation. The small fraction contours and full-size contours share the visible vertical oval form.",
+      "actual images": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV045-zero-locator-1-left.png",
+          "SHA-256": "2eeecff3a0e0891c3a3a8c9ede33caa82bf97bdadbc613b4abbba1b9027f2002"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV045-zero-locator-1-right.png",
+          "SHA-256": "adb757163fb81a87fef73b778c2fc62c618768a307abb76bd78438c45bd0964d"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV045-zero-locator-2-left.png",
+          "SHA-256": "44f6febbcda72fbcfca1a0aac3db7a18fb268a13dd29ac93cb3ae2b3a6af52e4"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV045-zero-locator-2-right.png",
+          "SHA-256": "a271ef7cb8fcef5e1a02e52563f63e1450881858de0264ffce169f8ca4297c80"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV045-zero-locator-3-left.png",
+          "SHA-256": "21c0a3dd27966b433e40f60a654551ce3be3264a75b155e13d254913c57d8c1d"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV045-zero-locator-3-right.png",
+          "SHA-256": "d557361f119f8929a8b0a9ba211db7e60d9c90a2eb4c3725fd731b2595b99a51"
+        }
+      ],
+      "decisions": [
+        {
+          "ordinal": 1,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            6901,
+            6903
+          ],
+          "old": "^0",
+          "math span": "\\(u^0,u',u''\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 2,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            7122,
+            7124
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\frac{\\mathfrak{B}^0}{\\mathfrak{A}^0}+A'&=0\\\\[4pt]\r\n\\frac{\\mathfrak{C}^0}{\\mathfrak{A}^0}+\\frac{\\mathfrak{C}'}{\\mathfrak{B}'}.A'+A''&=0\\\\[4pt]\r\n\\frac{\\mathfrak{D}^0}{\\mathfrak{A}^0}+\\frac{\\mathfrak{D}'}{\\mathfrak{B}'}.A'+\\frac{\\mathfrak{D}''}{\\mathfrak{C}''}.A''+A'''&=0\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 3,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            7138,
+            7140
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\frac{\\mathfrak{B}^0}{\\mathfrak{A}^0}+A'&=0\\\\[4pt]\r\n\\frac{\\mathfrak{C}^0}{\\mathfrak{A}^0}+\\frac{\\mathfrak{C}'}{\\mathfrak{B}'}.A'+A''&=0\\\\[4pt]\r\n\\frac{\\mathfrak{D}^0}{\\mathfrak{A}^0}+\\frac{\\mathfrak{D}'}{\\mathfrak{B}'}.A'+\\frac{\\mathfrak{D}''}{\\mathfrak{C}''}.A''+A'''&=0\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 4,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            7174,
+            7176
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\frac{\\mathfrak{B}^0}{\\mathfrak{A}^0}+A'&=0\\\\[4pt]\r\n\\frac{\\mathfrak{C}^0}{\\mathfrak{A}^0}+\\frac{\\mathfrak{C}'}{\\mathfrak{B}'}.A'+A''&=0\\\\[4pt]\r\n\\frac{\\mathfrak{D}^0}{\\mathfrak{A}^0}+\\frac{\\mathfrak{D}'}{\\mathfrak{B}'}.A'+\\frac{\\mathfrak{D}''}{\\mathfrak{C}''}.A''+A'''&=0\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 5,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            7190,
+            7192
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\frac{\\mathfrak{B}^0}{\\mathfrak{A}^0}+A'&=0\\\\[4pt]\r\n\\frac{\\mathfrak{C}^0}{\\mathfrak{A}^0}+\\frac{\\mathfrak{C}'}{\\mathfrak{B}'}.A'+A''&=0\\\\[4pt]\r\n\\frac{\\mathfrak{D}^0}{\\mathfrak{A}^0}+\\frac{\\mathfrak{D}'}{\\mathfrak{B}'}.A'+\\frac{\\mathfrak{D}''}{\\mathfrak{C}''}.A''+A'''&=0\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 6,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            7266,
+            7268
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\frac{\\mathfrak{B}^0}{\\mathfrak{A}^0}+A'&=0\\\\[4pt]\r\n\\frac{\\mathfrak{C}^0}{\\mathfrak{A}^0}+\\frac{\\mathfrak{C}'}{\\mathfrak{B}'}.A'+A''&=0\\\\[4pt]\r\n\\frac{\\mathfrak{D}^0}{\\mathfrak{A}^0}+\\frac{\\mathfrak{D}'}{\\mathfrak{B}'}.A'+\\frac{\\mathfrak{D}''}{\\mathfrak{C}''}.A''+A'''&=0\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 7,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            7282,
+            7284
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\frac{\\mathfrak{B}^0}{\\mathfrak{A}^0}+A'&=0\\\\[4pt]\r\n\\frac{\\mathfrak{C}^0}{\\mathfrak{A}^0}+\\frac{\\mathfrak{C}'}{\\mathfrak{B}'}.A'+A''&=0\\\\[4pt]\r\n\\frac{\\mathfrak{D}^0}{\\mathfrak{A}^0}+\\frac{\\mathfrak{D}'}{\\mathfrak{B}'}.A'+\\frac{\\mathfrak{D}''}{\\mathfrak{C}''}.A''+A'''&=0\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 8,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            7817,
+            7819
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\mathfrak{A}^0A'+\\mathfrak{B}^0=0\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 9,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            7834,
+            7836
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\mathfrak{A}^0A'+\\mathfrak{B}^0=0\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 10,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            7904,
+            7906
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{array}{rllll}\r\n\\mathfrak{A}^0A''&+\\mathfrak{B}^0B''&+\\mathfrak{C}^0&=0\\\\\r\n&\\mathfrak{B}'B''&+\\mathfrak{C}'&=0\r\n\\end{array}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 11,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            7923,
+            7925
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{array}{rllll}\r\n\\mathfrak{A}^0A''&+\\mathfrak{B}^0B''&+\\mathfrak{C}^0&=0\\\\\r\n&\\mathfrak{B}'B''&+\\mathfrak{C}'&=0\r\n\\end{array}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 12,
+          "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+          "range": [
+            7942,
+            7944
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{array}{rllll}\r\n\\mathfrak{A}^0A''&+\\mathfrak{B}^0B''&+\\mathfrak{C}^0&=0\\\\\r\n&\\mathfrak{B}'B''&+\\mathfrak{C}'&=0\r\n\\end{array}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        }
+      ],
+      "bounded beta scope": [
+        {
+          "count": 2,
+          "native context": "Opening coefficient list has one looped beta in [alpha beta] and one in [beta gamma].",
+          "images": [
+            "IV045-zero-locator-1-left.png"
+          ]
+        }
+      ]
+    },
+    {
+      "leaf": 46,
+      "finding": "All14 emitted selected signs have upright oval zero contours: four in the opening coefficient equation, two in the first solved fraction, the equation u index, and seven across the theorem statement, its transformed function, weight denominator, and proof equation.",
+      "actual images": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV046-zero-locator-1-left.png",
+          "SHA-256": "285f7160fae4c6f195949ba710c01ad15f48e576f7d5800ea92d261efd66a77b"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV046-zero-locator-1-right.png",
+          "SHA-256": "c7ec58fc4dbda92cf08c2ae428e44d778191cd25cffae79496aa94b7f6e8aef1"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV046-zero-locator-2-left.png",
+          "SHA-256": "696c92758775f0676fb48ecd83bed0f2ff979871ea6b3eb40e791db0c6fc1b83"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV046-zero-locator-2-right.png",
+          "SHA-256": "31782583ba65fc065429c8edcea53fdbcf565be9a09c097b329aad04cd44b0ed"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV046-zero-locator-3-left.png",
+          "SHA-256": "3e19bc11a2c0e8e44780183e4dfb006591f3cbaac2efcfbcc85d74a98ecfd482"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV046-zero-locator-3-right.png",
+          "SHA-256": "6a7a66ace56951b8fe6576d99671156c1180c35769734891c81252b86afa8bd9"
+        }
+      ],
+      "decisions": [
+        {
+          "ordinal": 1,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            57,
+            59
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{array}{rlllll}\r\n\\mathfrak{A}^0A'''&+\\mathfrak{B}^0B'''&+\\mathfrak{C}^0C'''&+\\mathfrak{D}^0&=0\\\\\r\n&\\mathfrak{B}'B'''&+\\mathfrak{C}'C'''&+\\mathfrak{D}'&=0\\\\\r\n&&\\mathfrak{C}''C'''&+\\mathfrak{D}''&=0\r\n\\end{array}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 2,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            77,
+            79
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{array}{rlllll}\r\n\\mathfrak{A}^0A'''&+\\mathfrak{B}^0B'''&+\\mathfrak{C}^0C'''&+\\mathfrak{D}^0&=0\\\\\r\n&\\mathfrak{B}'B'''&+\\mathfrak{C}'C'''&+\\mathfrak{D}'&=0\\\\\r\n&&\\mathfrak{C}''C'''&+\\mathfrak{D}''&=0\r\n\\end{array}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 3,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            97,
+            99
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{array}{rlllll}\r\n\\mathfrak{A}^0A'''&+\\mathfrak{B}^0B'''&+\\mathfrak{C}^0C'''&+\\mathfrak{D}^0&=0\\\\\r\n&\\mathfrak{B}'B'''&+\\mathfrak{C}'C'''&+\\mathfrak{D}'&=0\\\\\r\n&&\\mathfrak{C}''C'''&+\\mathfrak{D}''&=0\r\n\\end{array}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 4,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            117,
+            119
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{array}{rlllll}\r\n\\mathfrak{A}^0A'''&+\\mathfrak{B}^0B'''&+\\mathfrak{C}^0C'''&+\\mathfrak{D}^0&=0\\\\\r\n&\\mathfrak{B}'B'''&+\\mathfrak{C}'C'''&+\\mathfrak{D}'&=0\\\\\r\n&&\\mathfrak{C}''C'''&+\\mathfrak{D}''&=0\r\n\\end{array}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 5,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            825,
+            827
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\nA&=-\\frac{\\mathfrak{L}^0}{\\mathfrak{A}^0}-A'\\frac{\\mathfrak{L}'}{\\mathfrak{B}'}-A''\\frac{\\mathfrak{L}''}{\\mathfrak{C}''}-A'''\\frac{\\mathfrak{L}'''}{\\mathfrak{D}'''}-\\text{etc.}\\\\[4pt]\r\nB&=-\\frac{\\mathfrak{L}'}{\\mathfrak{B}'}-B''\\frac{\\mathfrak{L}''}{\\mathfrak{C}''}-B'''\\frac{\\mathfrak{L}'''}{\\mathfrak{D}'''}-\\text{etc.}\\\\[4pt]\r\nC&=-\\frac{\\mathfrak{L}''}{\\mathfrak{C}''}-C'''\\frac{\\mathfrak{L}'''}{\\mathfrak{D}'''}-\\text{etc.}\\\\\r\n&\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 6,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            841,
+            843
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\nA&=-\\frac{\\mathfrak{L}^0}{\\mathfrak{A}^0}-A'\\frac{\\mathfrak{L}'}{\\mathfrak{B}'}-A''\\frac{\\mathfrak{L}''}{\\mathfrak{C}''}-A'''\\frac{\\mathfrak{L}'''}{\\mathfrak{D}'''}-\\text{etc.}\\\\[4pt]\r\nB&=-\\frac{\\mathfrak{L}'}{\\mathfrak{B}'}-B''\\frac{\\mathfrak{L}''}{\\mathfrak{C}''}-B'''\\frac{\\mathfrak{L}'''}{\\mathfrak{D}'''}-\\text{etc.}\\\\[4pt]\r\nC&=-\\frac{\\mathfrak{L}''}{\\mathfrak{C}''}-C'''\\frac{\\mathfrak{L}'''}{\\mathfrak{D}'''}-\\text{etc.}\\\\\r\n&\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 7,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            1326,
+            1328
+          ],
+          "old": "^0",
+          "math span": "\\(u^0=0,\\allowbreak u'=0,\\allowbreak u''=0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 8,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            1693,
+            1695
+          ],
+          "old": "^0",
+          "math span": "\\(u^0,u',u''\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 9,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            1724,
+            1726
+          ],
+          "old": "^0",
+          "math span": "\\[\r\nt=k^0u^0+k'u'+k''u''+\\text{etc.}+K\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 10,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            1727,
+            1729
+          ],
+          "old": "^0",
+          "math span": "\\[\r\nt=k^0u^0+k'u'+k''u''+\\text{etc.}+K\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 11,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            1905,
+            1907
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n=\\frac1{\\mathfrak{A}^0k^0k^0+\\mathfrak{B}'k'k'+\\mathfrak{C}''k''k''+\\text{etc.}}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 12,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            1908,
+            1910
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n=\\frac1{\\mathfrak{A}^0k^0k^0+\\mathfrak{B}'k'k'+\\mathfrak{C}''k''k''+\\text{etc.}}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 13,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            1911,
+            1913
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n=\\frac1{\\mathfrak{A}^0k^0k^0+\\mathfrak{B}'k'k'+\\mathfrak{C}''k''k''+\\text{etc.}}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 14,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            2076,
+            2078
+          ],
+          "old": "^0",
+          "math span": "\\(u^0=0,\\allowbreak u'=0,\\allowbreak u''=0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        }
+      ],
+      "bounded beta scope": [
+        {
+          "count": 2,
+          "native context": "The prose bracket [beta beta] in the upper-right tile has two looped beta contours.",
+          "images": [
+            "IV046-zero-locator-1-right.png"
+          ]
+        }
+      ]
+    },
+    {
+      "leaf": 47,
+      "finding": "The21 selected signs were read across the differential identity, differential list, solved u relation, Omega formula, f/g/h system, coefficient list, and final K expression. All are visibly narrow upright closed zero contours; neighbouring prime runs are separate oblique strokes.",
+      "actual images": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV047-zero-locator-1-left.png",
+          "SHA-256": "2307489c75984cead6a6306e488d2c8ea5128b9652c3363a0ce39eced61ef018"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV047-zero-locator-1-right.png",
+          "SHA-256": "281b49da2368fd28010e18a4e79a9a364f956ea0f7a34071a3d9f2b3fbeb3227"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV047-zero-locator-2-left.png",
+          "SHA-256": "718b6655004ab4ccac541658422622c92d491dbf7a4d02269f02206fb45d511f"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV047-zero-locator-2-right.png",
+          "SHA-256": "4cbbfb610821f2f77a80bd56ee1fca1a77f900651d8a74d128a2c1aea5a11e34"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV047-zero-locator-3-left.png",
+          "SHA-256": "8df2d0c2461c755fbc3a9cc8684ad7127de8331189f248ad9983fdf0dfb15ebb"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV047-zero-locator-3-right.png",
+          "SHA-256": "7b729ca6da1e9904bb626e56bb4c4f4dbb09c9dffb4a2f55c0c9eea46833c88a"
+        }
+      ],
+      "decisions": [
+        {
+          "ordinal": 1,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            2582,
+            2584
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n&\\frac{u^0}{\\mathfrak{A}^0}du^0+\\frac{u'}{\\mathfrak{B}'}du'+\\frac{u''}{\\mathfrak{C}''}.du''+\\text{etc.}\\\\\r\n&\\qquad=k^0du^0+k'du'+k''du''+\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 2,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            2598,
+            2600
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n&\\frac{u^0}{\\mathfrak{A}^0}du^0+\\frac{u'}{\\mathfrak{B}'}du'+\\frac{u''}{\\mathfrak{C}''}.du''+\\text{etc.}\\\\\r\n&\\qquad=k^0du^0+k'du'+k''du''+\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 3,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            2603,
+            2605
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n&\\frac{u^0}{\\mathfrak{A}^0}du^0+\\frac{u'}{\\mathfrak{B}'}du'+\\frac{u''}{\\mathfrak{C}''}.du''+\\text{etc.}\\\\\r\n&\\qquad=k^0du^0+k'du'+k''du''+\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 4,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            2690,
+            2692
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n&\\frac{u^0}{\\mathfrak{A}^0}du^0+\\frac{u'}{\\mathfrak{B}'}du'+\\frac{u''}{\\mathfrak{C}''}.du''+\\text{etc.}\\\\\r\n&\\qquad=k^0du^0+k'du'+k''du''+\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 5,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            2694,
+            2696
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n&\\frac{u^0}{\\mathfrak{A}^0}du^0+\\frac{u'}{\\mathfrak{B}'}du'+\\frac{u''}{\\mathfrak{C}''}.du''+\\text{etc.}\\\\\r\n&\\qquad=k^0du^0+k'du'+k''du''+\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 6,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            2829,
+            2831
+          ],
+          "old": "^0",
+          "math span": "\\(du^0,du',du''\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 7,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            2964,
+            2966
+          ],
+          "old": "^0",
+          "math span": "\\[\r\nu^0=\\mathfrak{A}^0k^0,\\quad u'=\\mathfrak{B}'k',\\quad u''=\\mathfrak{C}''k''\\quad\\text{etc.}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 8,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            2979,
+            2981
+          ],
+          "old": "^0",
+          "math span": "\\[\r\nu^0=\\mathfrak{A}^0k^0,\\quad u'=\\mathfrak{B}'k',\\quad u''=\\mathfrak{C}''k''\\quad\\text{etc.}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 9,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            2982,
+            2984
+          ],
+          "old": "^0",
+          "math span": "\\[\r\nu^0=\\mathfrak{A}^0k^0,\\quad u'=\\mathfrak{B}'k',\\quad u''=\\mathfrak{C}''k''\\quad\\text{etc.}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 10,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            3145,
+            3147
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n=\\mathfrak{A}^0k^0k^0+\\mathfrak{B}'k'k'+\\mathfrak{C}''k''k''+\\text{etc.}+M\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 11,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            3148,
+            3150
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n=\\mathfrak{A}^0k^0k^0+\\mathfrak{B}'k'k'+\\mathfrak{C}''k''k''+\\text{etc.}+M\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 12,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            3151,
+            3153
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n=\\mathfrak{A}^0k^0k^0+\\mathfrak{B}'k'k'+\\mathfrak{C}''k''k''+\\text{etc.}+M\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 13,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            3467,
+            3469
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\nf&=\\mathfrak{A}^0k^0\\\\\r\ng&=\\mathfrak{B}^0k^0+\\mathfrak{B}'k'\\\\\r\nh&=\\mathfrak{C}^0k^0+\\mathfrak{C}'k'+\\mathfrak{C}''k''\\quad\\text{etc.,}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 14,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            3470,
+            3472
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\nf&=\\mathfrak{A}^0k^0\\\\\r\ng&=\\mathfrak{B}^0k^0+\\mathfrak{B}'k'\\\\\r\nh&=\\mathfrak{C}^0k^0+\\mathfrak{C}'k'+\\mathfrak{C}''k''\\quad\\text{etc.,}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 15,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            3491,
+            3493
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\nf&=\\mathfrak{A}^0k^0\\\\\r\ng&=\\mathfrak{B}^0k^0+\\mathfrak{B}'k'\\\\\r\nh&=\\mathfrak{C}^0k^0+\\mathfrak{C}'k'+\\mathfrak{C}''k''\\quad\\text{etc.,}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 16,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            3494,
+            3496
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\nf&=\\mathfrak{A}^0k^0\\\\\r\ng&=\\mathfrak{B}^0k^0+\\mathfrak{B}'k'\\\\\r\nh&=\\mathfrak{C}^0k^0+\\mathfrak{C}'k'+\\mathfrak{C}''k''\\quad\\text{etc.,}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 17,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            3531,
+            3533
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\nf&=\\mathfrak{A}^0k^0\\\\\r\ng&=\\mathfrak{B}^0k^0+\\mathfrak{B}'k'\\\\\r\nh&=\\mathfrak{C}^0k^0+\\mathfrak{C}'k'+\\mathfrak{C}''k''\\quad\\text{etc.,}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 18,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            3534,
+            3536
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\nf&=\\mathfrak{A}^0k^0\\\\\r\ng&=\\mathfrak{B}^0k^0+\\mathfrak{B}'k'\\\\\r\nh&=\\mathfrak{C}^0k^0+\\mathfrak{C}'k'+\\mathfrak{C}''k''\\quad\\text{etc.,}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 19,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            3630,
+            3632
+          ],
+          "old": "^0",
+          "math span": "\\(k^0,k',k''\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 20,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            3714,
+            3716
+          ],
+          "old": "^0",
+          "math span": "\\[\r\nK=k-\\mathfrak{L}^0k^0-\\mathfrak{L}'k'-\\mathfrak{L}''k''-\\text{etc.}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 21,
+          "file": "original-language/volume-IV/sections/theoria_posterior_046_048.tex",
+          "range": [
+            3717,
+            3719
+          ],
+          "old": "^0",
+          "math span": "\\[\r\nK=k-\\mathfrak{L}^0k^0-\\mathfrak{L}'k'-\\mathfrak{L}''k''-\\text{etc.}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        }
+      ],
+      "bounded beta scope": []
+    },
+    {
+      "leaf": 53,
+      "finding": "The24 selected signs in the initial value lists, two three-row systems, Omega definition/prose, M expansion, and final prose terms all have narrow upright zero contours. The x/y/z and xi/eta/zeta positions were individually followed through the displayed rows.",
+      "actual images": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV053-zero-locator-1-left.png",
+          "SHA-256": "eb1fdf06194f316bab43e28681cb6d7369b9d22f7798d53189dffc3bb4aaf288"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV053-zero-locator-1-right.png",
+          "SHA-256": "1b70c96b8afaae9809f4de6ebd6006d28b24746002cdfd16c1ec2da9c3397664"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV053-zero-locator-2-left.png",
+          "SHA-256": "447a3374753c0a7d6ba7239d13949f8ae37ef72eb8f619c65588158f6d645784"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV053-zero-locator-2-right.png",
+          "SHA-256": "42eec39ad3d41a774d4a58e9948777e80698264189d8b59af01da9352a2059ee"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV053-zero-locator-3-left.png",
+          "SHA-256": "17bd16706ef52d6f57adbdc9bcc2e0b7a6df3be14edcbe00347efb61d7674b94"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV053-zero-locator-3-right.png",
+          "SHA-256": "9cf6f245a3e08f2573ec83166f3b1e9bd37dfd3bc2aae854fcc0a02007b22b27"
+        }
+      ],
+      "decisions": [
+        {
+          "ordinal": 1,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            2825,
+            2827
+          ],
+          "old": "^0",
+          "math span": "\\(A-x^0,\\allowbreak B-y^0,\\allowbreak C-z^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 2,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            2843,
+            2845
+          ],
+          "old": "^0",
+          "math span": "\\(A-x^0,\\allowbreak B-y^0,\\allowbreak C-z^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 3,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            2861,
+            2863
+          ],
+          "old": "^0",
+          "math span": "\\(A-x^0,\\allowbreak B-y^0,\\allowbreak C-z^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 4,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            2940,
+            2942
+          ],
+          "old": "^0",
+          "math span": "\\(-\\xi^0,-\\eta^0,-\\zeta^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 5,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            2948,
+            2950
+          ],
+          "old": "^0",
+          "math span": "\\(-\\xi^0,-\\eta^0,-\\zeta^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 6,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            2957,
+            2959
+          ],
+          "old": "^0",
+          "math span": "\\(-\\xi^0,-\\eta^0,-\\zeta^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 7,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            3127,
+            3129
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\xi^0&=a\\varepsilon+a'\\varepsilon'+a''\\varepsilon''+\\text{etc.}\\\\\r\n\\eta^0&=b\\varepsilon+b'\\varepsilon'+b''\\varepsilon''+\\text{etc.}\\\\\r\n\\zeta^0&=c\\varepsilon+c'\\varepsilon'+c''\\varepsilon''+\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 8,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            3195,
+            3197
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\xi^0&=a\\varepsilon+a'\\varepsilon'+a''\\varepsilon''+\\text{etc.}\\\\\r\n\\eta^0&=b\\varepsilon+b'\\varepsilon'+b''\\varepsilon''+\\text{etc.}\\\\\r\n\\zeta^0&=c\\varepsilon+c'\\varepsilon'+c''\\varepsilon''+\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 9,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            3264,
+            3266
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\xi^0&=a\\varepsilon+a'\\varepsilon'+a''\\varepsilon''+\\text{etc.}\\\\\r\n\\eta^0&=b\\varepsilon+b'\\varepsilon'+b''\\varepsilon''+\\text{etc.}\\\\\r\n\\zeta^0&=c\\varepsilon+c'\\varepsilon'+c''\\varepsilon''+\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 10,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            3381,
+            3383
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\nx^0&=\\alpha\\varepsilon+\\alpha'\\varepsilon'+\\alpha''\\varepsilon''+\\text{etc.}\\\\\r\ny^0&=\\beta\\varepsilon+\\beta'\\varepsilon'+\\beta''\\varepsilon''+\\text{etc.}\\\\\r\nz^0&=\\gamma\\varepsilon+\\gamma'\\varepsilon'+\\gamma''\\varepsilon''+\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 11,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            3461,
+            3463
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\nx^0&=\\alpha\\varepsilon+\\alpha'\\varepsilon'+\\alpha''\\varepsilon''+\\text{etc.}\\\\\r\ny^0&=\\beta\\varepsilon+\\beta'\\varepsilon'+\\beta''\\varepsilon''+\\text{etc.}\\\\\r\nz^0&=\\gamma\\varepsilon+\\gamma'\\varepsilon'+\\gamma''\\varepsilon''+\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 12,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            3538,
+            3540
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\nx^0&=\\alpha\\varepsilon+\\alpha'\\varepsilon'+\\alpha''\\varepsilon''+\\text{etc.}\\\\\r\ny^0&=\\beta\\varepsilon+\\beta'\\varepsilon'+\\beta''\\varepsilon''+\\text{etc.}\\\\\r\nz^0&=\\gamma\\varepsilon+\\gamma'\\varepsilon'+\\gamma''\\varepsilon''+\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 13,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            3663,
+            3665
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\Omega^0=\\varepsilon\\varepsilon+\\varepsilon'\\varepsilon'+\\varepsilon''\\varepsilon''+\\text{etc.}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 14,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            3777,
+            3779
+          ],
+          "old": "^0",
+          "math span": "\\(\\Omega^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 15,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            3988,
+            3990
+          ],
+          "old": "^0",
+          "math span": "\\[\r\nM=\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 16,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            3992,
+            3994
+          ],
+          "old": "^0",
+          "math span": "\\[\r\nM=\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 17,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            3997,
+            3999
+          ],
+          "old": "^0",
+          "math span": "\\[\r\nM=\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 18,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            4001,
+            4003
+          ],
+          "old": "^0",
+          "math span": "\\[\r\nM=\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 19,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            4007,
+            4009
+          ],
+          "old": "^0",
+          "math span": "\\[\r\nM=\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 20,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            4011,
+            4013
+          ],
+          "old": "^0",
+          "math span": "\\[\r\nM=\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 21,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            4018,
+            4020
+          ],
+          "old": "^0",
+          "math span": "\\[\r\nM=\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 22,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            4858,
+            4860
+          ],
+          "old": "^0",
+          "math span": "\\(\\Omega^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 23,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            4910,
+            4912
+          ],
+          "old": "^0",
+          "math span": "\\(-x^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 24,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            4915,
+            4917
+          ],
+          "old": "^0",
+          "math span": "\\(-x^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        }
+      ],
+      "bounded beta scope": [
+        {
+          "count": 3,
+          "native context": "The y-index-zero display has looped beta, looped beta with one prime, and looped beta with two primes.",
+          "images": [
+            "IV053-zero-locator-2-left.png",
+            "IV053-zero-locator-2-right.png"
+          ]
+        }
+      ]
+    },
+    {
+      "leaf": 54,
+      "finding": "The28 selected signs occur in four repeated seven-sign Omega/x/xi/y/eta/z/zeta expressions. Each has an upright oval contour, including the reduced fraction numerator signs. The two lower enumerator contours are short and round; their existing literal upright-o encoding lies outside this zero-token census and is separately retained.",
+      "actual images": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV054-zero-locator-1-left.png",
+          "SHA-256": "59a4bd546c8e0d58e7fffaea01202553d77388822aef98bc76d3c78bd2b045ee"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV054-zero-locator-1-right.png",
+          "SHA-256": "b46497849560f315b907bcb894b16ae3d90fe5dc25293497595f99ae352f374f"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV054-zero-locator-2-left.png",
+          "SHA-256": "f6f6abe8a216db1523f2c2712d21f71b0179f8ce8054b2c03bc0ff10ec95fd90"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV054-zero-locator-2-right.png",
+          "SHA-256": "0040b3a58655d3483b396b2dacc81903c3cfd3e1115c2010d41fbff28e5c83f7"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV054-zero-locator-3-left.png",
+          "SHA-256": "70847eabe45efe5eacd3fccdd0cad7aa3f4d79a98bfcb684a1f65d0970152791"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV054-zero-locator-3-right.png",
+          "SHA-256": "e792869def011080ac76782c04a756b822031fd03c2c9617568c043defa47ceb"
+        }
+      ],
+      "decisions": [
+        {
+          "ordinal": 1,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            5978,
+            5980
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left(\\frac{\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}-(\\pi-\\rho)\\mu\\mu}{\\pi-\\rho}\\right)^2\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 2,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            5982,
+            5984
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left(\\frac{\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}-(\\pi-\\rho)\\mu\\mu}{\\pi-\\rho}\\right)^2\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 3,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            5987,
+            5989
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left(\\frac{\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}-(\\pi-\\rho)\\mu\\mu}{\\pi-\\rho}\\right)^2\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 4,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            5991,
+            5993
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left(\\frac{\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}-(\\pi-\\rho)\\mu\\mu}{\\pi-\\rho}\\right)^2\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 5,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            5997,
+            5999
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left(\\frac{\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}-(\\pi-\\rho)\\mu\\mu}{\\pi-\\rho}\\right)^2\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 6,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            6001,
+            6003
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left(\\frac{\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}-(\\pi-\\rho)\\mu\\mu}{\\pi-\\rho}\\right)^2\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 7,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            6008,
+            6010
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left(\\frac{\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}-(\\pi-\\rho)\\mu\\mu}{\\pi-\\rho}\\right)^2\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 8,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            6127,
+            6129
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n&\\left(\\frac{\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}}{\\pi-\\rho}\\right)^2\\\\[4pt]\r\n&\\quad-\\frac{2\\mu\\mu}{\\pi-\\rho}(\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}-(\\pi-\\rho)\\mu\\mu)-\\mu^4\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 9,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            6131,
+            6133
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n&\\left(\\frac{\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}}{\\pi-\\rho}\\right)^2\\\\[4pt]\r\n&\\quad-\\frac{2\\mu\\mu}{\\pi-\\rho}(\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}-(\\pi-\\rho)\\mu\\mu)-\\mu^4\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 10,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            6136,
+            6138
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n&\\left(\\frac{\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}}{\\pi-\\rho}\\right)^2\\\\[4pt]\r\n&\\quad-\\frac{2\\mu\\mu}{\\pi-\\rho}(\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}-(\\pi-\\rho)\\mu\\mu)-\\mu^4\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 11,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            6140,
+            6142
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n&\\left(\\frac{\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}}{\\pi-\\rho}\\right)^2\\\\[4pt]\r\n&\\quad-\\frac{2\\mu\\mu}{\\pi-\\rho}(\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}-(\\pi-\\rho)\\mu\\mu)-\\mu^4\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 12,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            6146,
+            6148
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n&\\left(\\frac{\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}}{\\pi-\\rho}\\right)^2\\\\[4pt]\r\n&\\quad-\\frac{2\\mu\\mu}{\\pi-\\rho}(\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}-(\\pi-\\rho)\\mu\\mu)-\\mu^4\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 13,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            6150,
+            6152
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n&\\left(\\frac{\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}}{\\pi-\\rho}\\right)^2\\\\[4pt]\r\n&\\quad-\\frac{2\\mu\\mu}{\\pi-\\rho}(\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}-(\\pi-\\rho)\\mu\\mu)-\\mu^4\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 14,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            6157,
+            6159
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n&\\left(\\frac{\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}}{\\pi-\\rho}\\right)^2\\\\[4pt]\r\n&\\quad-\\frac{2\\mu\\mu}{\\pi-\\rho}(\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}-(\\pi-\\rho)\\mu\\mu)-\\mu^4\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 15,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            6238,
+            6240
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n&\\left(\\frac{\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}}{\\pi-\\rho}\\right)^2\\\\[4pt]\r\n&\\quad-\\frac{2\\mu\\mu}{\\pi-\\rho}(\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}-(\\pi-\\rho)\\mu\\mu)-\\mu^4\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 16,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            6242,
+            6244
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n&\\left(\\frac{\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}}{\\pi-\\rho}\\right)^2\\\\[4pt]\r\n&\\quad-\\frac{2\\mu\\mu}{\\pi-\\rho}(\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}-(\\pi-\\rho)\\mu\\mu)-\\mu^4\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 17,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            6247,
+            6249
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n&\\left(\\frac{\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}}{\\pi-\\rho}\\right)^2\\\\[4pt]\r\n&\\quad-\\frac{2\\mu\\mu}{\\pi-\\rho}(\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}-(\\pi-\\rho)\\mu\\mu)-\\mu^4\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 18,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            6251,
+            6253
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n&\\left(\\frac{\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}}{\\pi-\\rho}\\right)^2\\\\[4pt]\r\n&\\quad-\\frac{2\\mu\\mu}{\\pi-\\rho}(\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}-(\\pi-\\rho)\\mu\\mu)-\\mu^4\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 19,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            6257,
+            6259
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n&\\left(\\frac{\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}}{\\pi-\\rho}\\right)^2\\\\[4pt]\r\n&\\quad-\\frac{2\\mu\\mu}{\\pi-\\rho}(\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}-(\\pi-\\rho)\\mu\\mu)-\\mu^4\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 20,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            6261,
+            6263
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n&\\left(\\frac{\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}}{\\pi-\\rho}\\right)^2\\\\[4pt]\r\n&\\quad-\\frac{2\\mu\\mu}{\\pi-\\rho}(\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}-(\\pi-\\rho)\\mu\\mu)-\\mu^4\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 21,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            6268,
+            6270
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n&\\left(\\frac{\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}}{\\pi-\\rho}\\right)^2\\\\[4pt]\r\n&\\quad-\\frac{2\\mu\\mu}{\\pi-\\rho}(\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.}-(\\pi-\\rho)\\mu\\mu)-\\mu^4\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 22,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            6463,
+            6465
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\Psi=(\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.})^2\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 23,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            6467,
+            6469
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\Psi=(\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.})^2\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 24,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            6472,
+            6474
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\Psi=(\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.})^2\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 25,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            6476,
+            6478
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\Psi=(\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.})^2\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 26,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            6482,
+            6484
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\Psi=(\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.})^2\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 27,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            6486,
+            6488
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\Psi=(\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.})^2\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 28,
+          "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+          "range": [
+            6493,
+            6495
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\Psi=(\\Omega^0-x^0\\xi^0-y^0\\eta^0-z^0\\zeta^0-\\text{etc.})^2\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        }
+      ],
+      "bounded beta scope": []
+    },
+    {
+      "leaf": 55,
+      "finding": "The35 selected index signs in conclusionsI/II and the opening expansion ofIII are narrow upright closed zero ovals. I followed every repeated x/xi and Omega/y/eta/z/zeta occurrence, including the final four-factor product and its two xi signs. The opening ordinal3 has a short round contour and retains its separate existing upright-o encoding.",
+      "actual images": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV055-zero-locator-1-left.png",
+          "SHA-256": "8fc32102889c1eb163f4be3e44734001dbb0be75b53d68b5af8d2b9288e988ca"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV055-zero-locator-1-right.png",
+          "SHA-256": "b425fee82bc9a53459040b6cb88618b94cb35551468183a3762931ff296715f6"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV055-zero-locator-2-left.png",
+          "SHA-256": "57f1b1656e5da57111f23a2b52e39a4f68877f7bd0857cbde8ad4f2b382664ee"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV055-zero-locator-2-right.png",
+          "SHA-256": "decea7a8f3ac138b1d84be1b73e0fc0fbf9db34dd4cf490127092dcf8f8ce149"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV055-zero-locator-3-left.png",
+          "SHA-256": "08cac98bd5da3fd0e73a3c9b7cc0a4d1a3d6f22ea07343ba582cfa7b16dd5d2d"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV055-zero-locator-3-right.png",
+          "SHA-256": "d0f5355fc3de6c8deae7eb62310c84b64c12f957d04746f5574622b0f53e2e39"
+        }
+      ],
+      "decisions": [
+        {
+          "ordinal": 1,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            1216,
+            1218
+          ],
+          "old": "^0",
+          "math span": "\\(\\Omega^0\\Omega^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 2,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            1224,
+            1226
+          ],
+          "old": "^0",
+          "math span": "\\(\\Omega^0\\Omega^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 3,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            1320,
+            1322
+          ],
+          "old": "^0",
+          "math span": "\\(\\varepsilon\\varepsilon x^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 4,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            1325,
+            1327
+          ],
+          "old": "^0",
+          "math span": "\\(\\varepsilon\\varepsilon x^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 5,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            1559,
+            1561
+          ],
+          "old": "^0",
+          "math span": "\\(\\varepsilon'\\varepsilon'x^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 6,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            1564,
+            1566
+          ],
+          "old": "^0",
+          "math span": "\\(\\varepsilon'\\varepsilon'x^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 7,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            1660,
+            1662
+          ],
+          "old": "^0",
+          "math span": "\\(\\varepsilon''\\varepsilon''x^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 8,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            1665,
+            1667
+          ],
+          "old": "^0",
+          "math span": "\\(\\varepsilon''\\varepsilon''x^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 9,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            1848,
+            1850
+          ],
+          "old": "^0",
+          "math span": "\\((\\varepsilon\\varepsilon+\\varepsilon'\\varepsilon'+\\varepsilon''\\varepsilon''+\\text{etc.})x^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 10,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            1853,
+            1855
+          ],
+          "old": "^0",
+          "math span": "\\((\\varepsilon\\varepsilon+\\varepsilon'\\varepsilon'+\\varepsilon''\\varepsilon''+\\text{etc.})x^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 11,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            1871,
+            1873
+          ],
+          "old": "^0",
+          "math span": "\\(\\Omega^0x^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 12,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            1874,
+            1876
+          ],
+          "old": "^0",
+          "math span": "\\(\\Omega^0x^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 13,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            1879,
+            1881
+          ],
+          "old": "^0",
+          "math span": "\\(\\Omega^0x^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 14,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            2026,
+            2028
+          ],
+          "old": "^0",
+          "math span": "\\(\\Omega^0y^0\\eta^0,\\allowbreak\\Omega^0z^0\\zeta^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 15,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            2029,
+            2031
+          ],
+          "old": "^0",
+          "math span": "\\(\\Omega^0y^0\\eta^0,\\allowbreak\\Omega^0z^0\\zeta^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 16,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            2035,
+            2037
+          ],
+          "old": "^0",
+          "math span": "\\(\\Omega^0y^0\\eta^0,\\allowbreak\\Omega^0z^0\\zeta^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 17,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            2055,
+            2057
+          ],
+          "old": "^0",
+          "math span": "\\(\\Omega^0y^0\\eta^0,\\allowbreak\\Omega^0z^0\\zeta^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 18,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            2058,
+            2060
+          ],
+          "old": "^0",
+          "math span": "\\(\\Omega^0y^0\\eta^0,\\allowbreak\\Omega^0z^0\\zeta^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 19,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            2065,
+            2067
+          ],
+          "old": "^0",
+          "math span": "\\(\\Omega^0y^0\\eta^0,\\allowbreak\\Omega^0z^0\\zeta^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 20,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            2116,
+            2118
+          ],
+          "old": "^0",
+          "math span": "\\(\\Omega^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 21,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            2120,
+            2122
+          ],
+          "old": "^0",
+          "math span": "\\(\\Omega^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 22,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            2125,
+            2127
+          ],
+          "old": "^0",
+          "math span": "\\(\\Omega^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 23,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            2129,
+            2131
+          ],
+          "old": "^0",
+          "math span": "\\(\\Omega^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 24,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            2135,
+            2137
+          ],
+          "old": "^0",
+          "math span": "\\(\\Omega^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 25,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            2139,
+            2141
+          ],
+          "old": "^0",
+          "math span": "\\(\\Omega^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 26,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            2146,
+            2148
+          ],
+          "old": "^0",
+          "math span": "\\(\\Omega^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 27,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            2580,
+            2582
+          ],
+          "old": "^0",
+          "math span": "\\(x^0=\\Sigma\\alpha\\varepsilon\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 28,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            2613,
+            2615
+          ],
+          "old": "^0",
+          "math span": "\\(x^0x^0=\\Sigma\\alpha\\alpha\\varepsilon\\varepsilon+2\\Sigma\\alpha\\alpha'\\varepsilon\\varepsilon'\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 29,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            2616,
+            2618
+          ],
+          "old": "^0",
+          "math span": "\\(x^0x^0=\\Sigma\\alpha\\alpha\\varepsilon\\varepsilon+2\\Sigma\\alpha\\alpha'\\varepsilon\\varepsilon'\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 30,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            2752,
+            2754
+          ],
+          "old": "^0",
+          "math span": "\\(x^0x^0\\xi^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 31,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            2755,
+            2757
+          ],
+          "old": "^0",
+          "math span": "\\(x^0x^0\\xi^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 32,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            2760,
+            2762
+          ],
+          "old": "^0",
+          "math span": "\\(x^0x^0\\xi^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 33,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            2765,
+            2767
+          ],
+          "old": "^0",
+          "math span": "\\(x^0x^0\\xi^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 34,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            2859,
+            2861
+          ],
+          "old": "^0",
+          "math span": "\\(\\alpha\\alpha\\varepsilon\\varepsilon\\xi^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 35,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            2864,
+            2866
+          ],
+          "old": "^0",
+          "math span": "\\(\\alpha\\alpha\\varepsilon\\varepsilon\\xi^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        }
+      ],
+      "bounded beta scope": []
+    },
+    {
+      "leaf": 56,
+      "finding": "The five upper pairs of raised xi indices and the following four-factor product give fourteen narrow oval zeros; the IV and V product headings give four each; the two lower product expressions give eight each: all thirty-eight selected positions are vertically elongated zero contours.",
+      "actual images": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV056-zero-locator-1-left.png",
+          "SHA-256": "44192a41594606bd0283689504879d76e577437216534b11dc86a2db3326b784"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV056-zero-locator-1-right.png",
+          "SHA-256": "c44ecc605dca6ce3d732480a80fd210f104a1cd8b11ee91f44780c4419ef5cb2"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV056-zero-locator-2-left.png",
+          "SHA-256": "35e95fa62755965a3e48cc184055032090e7ca9ab2676b8013c43672f56cc518"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV056-zero-locator-2-right.png",
+          "SHA-256": "e2050b140fb93b882c369254d5242dc7c77431aee8d84a2c9cbae9b378cf7ddb"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV056-zero-locator-3-left.png",
+          "SHA-256": "1c4d2b75f2c971a2496bc4ab4fd48119597b7b56b4518ce3f3f7be06fc51282f"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV056-zero-locator-3-right.png",
+          "SHA-256": "df44ecb0e6ac61f49cbf79b2282f3d3db55cee9e0be1e417db2586b98da6ad4e"
+        }
+      ],
+      "decisions": [
+        {
+          "ordinal": 1,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            3127,
+            3129
+          ],
+          "old": "^0",
+          "math span": "\\(\\alpha'\\alpha'\\varepsilon'\\varepsilon'\\xi^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 2,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            3132,
+            3134
+          ],
+          "old": "^0",
+          "math span": "\\(\\alpha'\\alpha'\\varepsilon'\\varepsilon'\\xi^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 3,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            3256,
+            3258
+          ],
+          "old": "^0",
+          "math span": "\\(\\xi^0\\xi^0\\Sigma\\alpha\\alpha\\varepsilon\\varepsilon\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 4,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            3261,
+            3263
+          ],
+          "old": "^0",
+          "math span": "\\(\\xi^0\\xi^0\\Sigma\\alpha\\alpha\\varepsilon\\varepsilon\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 5,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            3455,
+            3457
+          ],
+          "old": "^0",
+          "math span": "\\(\\alpha\\alpha'\\varepsilon\\varepsilon'\\xi^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 6,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            3460,
+            3462
+          ],
+          "old": "^0",
+          "math span": "\\(\\alpha\\alpha'\\varepsilon\\varepsilon'\\xi^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 7,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            3563,
+            3565
+          ],
+          "old": "^0",
+          "math span": "\\(\\alpha\\alpha''\\varepsilon\\varepsilon''\\xi^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 8,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            3568,
+            3570
+          ],
+          "old": "^0",
+          "math span": "\\(\\alpha\\alpha''\\varepsilon\\varepsilon''\\xi^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 9,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            3671,
+            3673
+          ],
+          "old": "^0",
+          "math span": "\\(\\xi^0\\xi^0\\Sigma\\alpha\\alpha'\\varepsilon\\varepsilon'\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 10,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            3676,
+            3678
+          ],
+          "old": "^0",
+          "math span": "\\(\\xi^0\\xi^0\\Sigma\\alpha\\alpha'\\varepsilon\\varepsilon'\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 11,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            3937,
+            3939
+          ],
+          "old": "^0",
+          "math span": "\\(x^0x^0\\xi^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 12,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            3940,
+            3942
+          ],
+          "old": "^0",
+          "math span": "\\(x^0x^0\\xi^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 13,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            3945,
+            3947
+          ],
+          "old": "^0",
+          "math span": "\\(x^0x^0\\xi^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 14,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            3950,
+            3952
+          ],
+          "old": "^0",
+          "math span": "\\(x^0x^0\\xi^0\\xi^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 15,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            4103,
+            4105
+          ],
+          "old": "^0",
+          "math span": "\\(x^0y^0\\xi^0\\eta^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 16,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            4106,
+            4108
+          ],
+          "old": "^0",
+          "math span": "\\(x^0y^0\\xi^0\\eta^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 17,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            4111,
+            4113
+          ],
+          "old": "^0",
+          "math span": "\\(x^0y^0\\xi^0\\eta^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 18,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            4117,
+            4119
+          ],
+          "old": "^0",
+          "math span": "\\(x^0y^0\\xi^0\\eta^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 19,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            4850,
+            4852
+          ],
+          "old": "^0",
+          "math span": "\\(x^0z^0\\xi^0\\zeta^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 20,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            4853,
+            4855
+          ],
+          "old": "^0",
+          "math span": "\\(x^0z^0\\xi^0\\zeta^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 21,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            4858,
+            4860
+          ],
+          "old": "^0",
+          "math span": "\\(x^0z^0\\xi^0\\zeta^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 22,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            4865,
+            4867
+          ],
+          "old": "^0",
+          "math span": "\\(x^0z^0\\xi^0\\zeta^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 23,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5009,
+            5011
+          ],
+          "old": "^0",
+          "math span": "\\(x^0\\xi^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 24,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5014,
+            5016
+          ],
+          "old": "^0",
+          "math span": "\\(x^0\\xi^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 25,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5018,
+            5020
+          ],
+          "old": "^0",
+          "math span": "\\(x^0\\xi^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 26,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5023,
+            5025
+          ],
+          "old": "^0",
+          "math span": "\\(x^0\\xi^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 27,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5027,
+            5029
+          ],
+          "old": "^0",
+          "math span": "\\(x^0\\xi^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 28,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5033,
+            5035
+          ],
+          "old": "^0",
+          "math span": "\\(x^0\\xi^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 29,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5037,
+            5039
+          ],
+          "old": "^0",
+          "math span": "\\(x^0\\xi^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 30,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5044,
+            5046
+          ],
+          "old": "^0",
+          "math span": "\\(x^0\\xi^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 31,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5447,
+            5449
+          ],
+          "old": "^0",
+          "math span": "\\(y^0\\eta^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 32,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5453,
+            5455
+          ],
+          "old": "^0",
+          "math span": "\\(y^0\\eta^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 33,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5457,
+            5459
+          ],
+          "old": "^0",
+          "math span": "\\(y^0\\eta^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 34,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5462,
+            5464
+          ],
+          "old": "^0",
+          "math span": "\\(y^0\\eta^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 35,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5466,
+            5468
+          ],
+          "old": "^0",
+          "math span": "\\(y^0\\eta^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 36,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5472,
+            5474
+          ],
+          "old": "^0",
+          "math span": "\\(y^0\\eta^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 37,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5476,
+            5478
+          ],
+          "old": "^0",
+          "math span": "\\(y^0\\eta^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 38,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5483,
+            5485
+          ],
+          "old": "^0",
+          "math span": "\\(y^0\\eta^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        }
+      ],
+      "bounded beta scope": [
+        {
+          "count": 20,
+          "scope": "IV mean expansion four; three following identities nine; following equalities two; final IV formula two; lower V formulas three. Each beta has a looped head and rounded lower contour.",
+          "images": [
+            "IV056-zero-locator-2-left.png",
+            "IV056-zero-locator-2-right.png",
+            "IV056-zero-locator-3-left.png",
+            "IV056-zero-locator-3-right.png"
+          ]
+        }
+      ]
+    },
+    {
+      "leaf": 57,
+      "finding": "The upper product has eight raised index zeros and the following squared sum has six; all fourteen show narrow vertical oval contours.",
+      "actual images": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV057-zero-locator-1-left.png",
+          "SHA-256": "8de7b1ebe9650e412fc18d194049e921565cd7de8f4327d38ea8c6589160e2dc"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV057-zero-locator-1-right.png",
+          "SHA-256": "c629711c58748092c5756bb96167572e4a603ab6619b973a9777e3742ab36e2c"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV057-zero-locator-2-left.png",
+          "SHA-256": "0321ca2abf2240938eba8498ad21c219543b092209128b83f7ab3ba6c6d716c3"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV057-zero-locator-2-right.png",
+          "SHA-256": "99da9fea2bd8f1cd41b479adf512762e3c8f26ebbd09138bbc3b9c664b5c9a2a"
+        }
+      ],
+      "decisions": [
+        {
+          "ordinal": 1,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5647,
+            5649
+          ],
+          "old": "^0",
+          "math span": "\\(z^0\\zeta^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 2,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5654,
+            5656
+          ],
+          "old": "^0",
+          "math span": "\\(z^0\\zeta^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 3,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5658,
+            5660
+          ],
+          "old": "^0",
+          "math span": "\\(z^0\\zeta^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 4,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5663,
+            5665
+          ],
+          "old": "^0",
+          "math span": "\\(z^0\\zeta^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 5,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5667,
+            5669
+          ],
+          "old": "^0",
+          "math span": "\\(z^0\\zeta^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 6,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5673,
+            5675
+          ],
+          "old": "^0",
+          "math span": "\\(z^0\\zeta^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 7,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5677,
+            5679
+          ],
+          "old": "^0",
+          "math span": "\\(z^0\\zeta^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 8,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5684,
+            5686
+          ],
+          "old": "^0",
+          "math span": "\\(z^0\\zeta^0(x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 9,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5860,
+            5862
+          ],
+          "old": "^0",
+          "math span": "\\((x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})^2\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 10,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5865,
+            5867
+          ],
+          "old": "^0",
+          "math span": "\\((x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})^2\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 11,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5869,
+            5871
+          ],
+          "old": "^0",
+          "math span": "\\((x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})^2\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 12,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5875,
+            5877
+          ],
+          "old": "^0",
+          "math span": "\\((x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})^2\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 13,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5879,
+            5881
+          ],
+          "old": "^0",
+          "math span": "\\((x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})^2\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 14,
+          "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+          "range": [
+            5886,
+            5888
+          ],
+          "old": "^0",
+          "math span": "\\((x^0\\xi^0+y^0\\eta^0+z^0\\zeta^0+\\text{etc.})^2\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        }
+      ],
+      "bounded beta scope": [
+        {
+          "count": 8,
+          "scope": "First three formulas four betas; the two N display rows two; following square-root formula one; Article40 opening one. All eight have the looped printed contour. No beta scope below the middle crop pair is claimed.",
+          "images": [
+            "IV057-zero-locator-1-left.png",
+            "IV057-zero-locator-1-right.png",
+            "IV057-zero-locator-2-left.png",
+            "IV057-zero-locator-2-right.png"
+          ]
+        }
+      ]
+    },
+    {
+      "leaf": 66,
+      "finding": "The three raised signs on x, y and z are vertically elongated closed zero ovals.",
+      "actual images": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV066-zero-line-root.png",
+          "SHA-256": "08cbb760011777af788e4c098a017070daffbb58df0d424b4fb311b06306dd07"
+        }
+      ],
+      "decisions": [
+        {
+          "ordinal": 1,
+          "file": "original-language/volume-IV/sections/supplementum_065_067.tex",
+          "range": [
+            3881,
+            3883
+          ],
+          "old": "^0",
+          "math span": "\\(x^0,y^0,z^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 2,
+          "file": "original-language/volume-IV/sections/supplementum_065_067.tex",
+          "range": [
+            3885,
+            3887
+          ],
+          "old": "^0",
+          "math span": "\\(x^0,y^0,z^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 3,
+          "file": "original-language/volume-IV/sections/supplementum_065_067.tex",
+          "range": [
+            3889,
+            3891
+          ],
+          "old": "^0",
+          "math span": "\\(x^0,y^0,z^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        }
+      ],
+      "bounded beta scope": []
+    },
+    {
+      "leaf": 67,
+      "finding": "The three-row minimum condition gives nine raised zeros, the following prose list gives three, and the lower three-row residual system gives nine. All twenty-one contours are narrow upright ovals; the upper coefficient table is context only.",
+      "actual images": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV067-zero-locator-1-left.png",
+          "SHA-256": "6b7c4436f79bd75b8d4df3e578877aec97a623feae702423bfc94db0ebce7dda"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV067-zero-locator-1-right.png",
+          "SHA-256": "9f77442a3c098adfd6f6ccdce52de490c7e83a3662c99e6574a2b8498c94ffeb"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV067-zero-locator-2-left.png",
+          "SHA-256": "baf08aa020b176b57b20256b3dacb4c41238f910449d4393c0f2c70a68927b1a"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV067-zero-locator-2-right.png",
+          "SHA-256": "e41e1bfa73c7d01a27489d62c72f8ab6810beac97ea55392ae971f06a4467e8b"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV067-zero-locator-3-left.png",
+          "SHA-256": "ae5f90b2ed57814820fcb6b8d6b69b0050611d78d9ca776a18074d8ff431ef74"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV067-zero-locator-3-right.png",
+          "SHA-256": "39f13ebde371ae63b0ca3a9193769008128a435cc6837c71a48e96f0e1e62229"
+        }
+      ],
+      "decisions": [
+        {
+          "ordinal": 1,
+          "file": "original-language/volume-IV/sections/supplementum_065_067.tex",
+          "range": [
+            4841,
+            4843
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left.\\begin{aligned}\r\n0&=[aa]x^0+[ab]y^0+[ac]z^0+\\text{etc.}+[al]\\\\\r\n0&=[ab]x^0+[bb]y^0+[bc]z^0+\\text{etc.}+[bl]\\\\\r\n0&=[ac]x^0+[bc]y^0+[cc]z^0+\\text{etc.}+[cl]\\\\\r\n&\\text{etc.}\r\n\\end{aligned}\\right\\}\\ (1)\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 2,
+          "file": "original-language/volume-IV/sections/supplementum_065_067.tex",
+          "range": [
+            4849,
+            4851
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left.\\begin{aligned}\r\n0&=[aa]x^0+[ab]y^0+[ac]z^0+\\text{etc.}+[al]\\\\\r\n0&=[ab]x^0+[bb]y^0+[bc]z^0+\\text{etc.}+[bl]\\\\\r\n0&=[ac]x^0+[bc]y^0+[cc]z^0+\\text{etc.}+[cl]\\\\\r\n&\\text{etc.}\r\n\\end{aligned}\\right\\}\\ (1)\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 3,
+          "file": "original-language/volume-IV/sections/supplementum_065_067.tex",
+          "range": [
+            4857,
+            4859
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left.\\begin{aligned}\r\n0&=[aa]x^0+[ab]y^0+[ac]z^0+\\text{etc.}+[al]\\\\\r\n0&=[ab]x^0+[bb]y^0+[bc]z^0+\\text{etc.}+[bl]\\\\\r\n0&=[ac]x^0+[bc]y^0+[cc]z^0+\\text{etc.}+[cl]\\\\\r\n&\\text{etc.}\r\n\\end{aligned}\\right\\}\\ (1)\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 4,
+          "file": "original-language/volume-IV/sections/supplementum_065_067.tex",
+          "range": [
+            4888,
+            4890
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left.\\begin{aligned}\r\n0&=[aa]x^0+[ab]y^0+[ac]z^0+\\text{etc.}+[al]\\\\\r\n0&=[ab]x^0+[bb]y^0+[bc]z^0+\\text{etc.}+[bl]\\\\\r\n0&=[ac]x^0+[bc]y^0+[cc]z^0+\\text{etc.}+[cl]\\\\\r\n&\\text{etc.}\r\n\\end{aligned}\\right\\}\\ (1)\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 5,
+          "file": "original-language/volume-IV/sections/supplementum_065_067.tex",
+          "range": [
+            4896,
+            4898
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left.\\begin{aligned}\r\n0&=[aa]x^0+[ab]y^0+[ac]z^0+\\text{etc.}+[al]\\\\\r\n0&=[ab]x^0+[bb]y^0+[bc]z^0+\\text{etc.}+[bl]\\\\\r\n0&=[ac]x^0+[bc]y^0+[cc]z^0+\\text{etc.}+[cl]\\\\\r\n&\\text{etc.}\r\n\\end{aligned}\\right\\}\\ (1)\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 6,
+          "file": "original-language/volume-IV/sections/supplementum_065_067.tex",
+          "range": [
+            4904,
+            4906
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left.\\begin{aligned}\r\n0&=[aa]x^0+[ab]y^0+[ac]z^0+\\text{etc.}+[al]\\\\\r\n0&=[ab]x^0+[bb]y^0+[bc]z^0+\\text{etc.}+[bl]\\\\\r\n0&=[ac]x^0+[bc]y^0+[cc]z^0+\\text{etc.}+[cl]\\\\\r\n&\\text{etc.}\r\n\\end{aligned}\\right\\}\\ (1)\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 7,
+          "file": "original-language/volume-IV/sections/supplementum_065_067.tex",
+          "range": [
+            4935,
+            4937
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left.\\begin{aligned}\r\n0&=[aa]x^0+[ab]y^0+[ac]z^0+\\text{etc.}+[al]\\\\\r\n0&=[ab]x^0+[bb]y^0+[bc]z^0+\\text{etc.}+[bl]\\\\\r\n0&=[ac]x^0+[bc]y^0+[cc]z^0+\\text{etc.}+[cl]\\\\\r\n&\\text{etc.}\r\n\\end{aligned}\\right\\}\\ (1)\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 8,
+          "file": "original-language/volume-IV/sections/supplementum_065_067.tex",
+          "range": [
+            4943,
+            4945
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left.\\begin{aligned}\r\n0&=[aa]x^0+[ab]y^0+[ac]z^0+\\text{etc.}+[al]\\\\\r\n0&=[ab]x^0+[bb]y^0+[bc]z^0+\\text{etc.}+[bl]\\\\\r\n0&=[ac]x^0+[bc]y^0+[cc]z^0+\\text{etc.}+[cl]\\\\\r\n&\\text{etc.}\r\n\\end{aligned}\\right\\}\\ (1)\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 9,
+          "file": "original-language/volume-IV/sections/supplementum_065_067.tex",
+          "range": [
+            4951,
+            4953
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left.\\begin{aligned}\r\n0&=[aa]x^0+[ab]y^0+[ac]z^0+\\text{etc.}+[al]\\\\\r\n0&=[ab]x^0+[bb]y^0+[bc]z^0+\\text{etc.}+[bl]\\\\\r\n0&=[ac]x^0+[bc]y^0+[cc]z^0+\\text{etc.}+[cl]\\\\\r\n&\\text{etc.}\r\n\\end{aligned}\\right\\}\\ (1)\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 10,
+          "file": "original-language/volume-IV/sections/supplementum_065_067.tex",
+          "range": [
+            5044,
+            5046
+          ],
+          "old": "^0",
+          "math span": "\\(x^0,y^0,z^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 11,
+          "file": "original-language/volume-IV/sections/supplementum_065_067.tex",
+          "range": [
+            5048,
+            5050
+          ],
+          "old": "^0",
+          "math span": "\\(x^0,y^0,z^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 12,
+          "file": "original-language/volume-IV/sections/supplementum_065_067.tex",
+          "range": [
+            5052,
+            5054
+          ],
+          "old": "^0",
+          "math span": "\\(x^0,y^0,z^0\\)",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 13,
+          "file": "original-language/volume-IV/sections/supplementum_065_067.tex",
+          "range": [
+            5141,
+            5143
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left.\\begin{aligned}\r\nax^0+by^0+cz^0+\\text{etc.}+l&=L\\\\\r\na'x^0+b'y^0+c'z^0+\\text{etc.}+l'&=L'\\\\\r\na''x^0+b''y^0+c''z^0+\\text{etc.}+l''&=L''\\\\\r\n\\text{etc.}\\quad&\r\n\\end{aligned}\\right\\}\\ (2)\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 14,
+          "file": "original-language/volume-IV/sections/supplementum_065_067.tex",
+          "range": [
+            5146,
+            5148
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left.\\begin{aligned}\r\nax^0+by^0+cz^0+\\text{etc.}+l&=L\\\\\r\na'x^0+b'y^0+c'z^0+\\text{etc.}+l'&=L'\\\\\r\na''x^0+b''y^0+c''z^0+\\text{etc.}+l''&=L''\\\\\r\n\\text{etc.}\\quad&\r\n\\end{aligned}\\right\\}\\ (2)\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 15,
+          "file": "original-language/volume-IV/sections/supplementum_065_067.tex",
+          "range": [
+            5151,
+            5153
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left.\\begin{aligned}\r\nax^0+by^0+cz^0+\\text{etc.}+l&=L\\\\\r\na'x^0+b'y^0+c'z^0+\\text{etc.}+l'&=L'\\\\\r\na''x^0+b''y^0+c''z^0+\\text{etc.}+l''&=L''\\\\\r\n\\text{etc.}\\quad&\r\n\\end{aligned}\\right\\}\\ (2)\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 16,
+          "file": "original-language/volume-IV/sections/supplementum_065_067.tex",
+          "range": [
+            5177,
+            5179
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left.\\begin{aligned}\r\nax^0+by^0+cz^0+\\text{etc.}+l&=L\\\\\r\na'x^0+b'y^0+c'z^0+\\text{etc.}+l'&=L'\\\\\r\na''x^0+b''y^0+c''z^0+\\text{etc.}+l''&=L''\\\\\r\n\\text{etc.}\\quad&\r\n\\end{aligned}\\right\\}\\ (2)\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 17,
+          "file": "original-language/volume-IV/sections/supplementum_065_067.tex",
+          "range": [
+            5183,
+            5185
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left.\\begin{aligned}\r\nax^0+by^0+cz^0+\\text{etc.}+l&=L\\\\\r\na'x^0+b'y^0+c'z^0+\\text{etc.}+l'&=L'\\\\\r\na''x^0+b''y^0+c''z^0+\\text{etc.}+l''&=L''\\\\\r\n\\text{etc.}\\quad&\r\n\\end{aligned}\\right\\}\\ (2)\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 18,
+          "file": "original-language/volume-IV/sections/supplementum_065_067.tex",
+          "range": [
+            5189,
+            5191
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left.\\begin{aligned}\r\nax^0+by^0+cz^0+\\text{etc.}+l&=L\\\\\r\na'x^0+b'y^0+c'z^0+\\text{etc.}+l'&=L'\\\\\r\na''x^0+b''y^0+c''z^0+\\text{etc.}+l''&=L''\\\\\r\n\\text{etc.}\\quad&\r\n\\end{aligned}\\right\\}\\ (2)\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 19,
+          "file": "original-language/volume-IV/sections/supplementum_065_067.tex",
+          "range": [
+            5218,
+            5220
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left.\\begin{aligned}\r\nax^0+by^0+cz^0+\\text{etc.}+l&=L\\\\\r\na'x^0+b'y^0+c'z^0+\\text{etc.}+l'&=L'\\\\\r\na''x^0+b''y^0+c''z^0+\\text{etc.}+l''&=L''\\\\\r\n\\text{etc.}\\quad&\r\n\\end{aligned}\\right\\}\\ (2)\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 20,
+          "file": "original-language/volume-IV/sections/supplementum_065_067.tex",
+          "range": [
+            5225,
+            5227
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left.\\begin{aligned}\r\nax^0+by^0+cz^0+\\text{etc.}+l&=L\\\\\r\na'x^0+b'y^0+c'z^0+\\text{etc.}+l'&=L'\\\\\r\na''x^0+b''y^0+c''z^0+\\text{etc.}+l''&=L''\\\\\r\n\\text{etc.}\\quad&\r\n\\end{aligned}\\right\\}\\ (2)\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 21,
+          "file": "original-language/volume-IV/sections/supplementum_065_067.tex",
+          "range": [
+            5232,
+            5234
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left.\\begin{aligned}\r\nax^0+by^0+cz^0+\\text{etc.}+l&=L\\\\\r\na'x^0+b'y^0+c'z^0+\\text{etc.}+l'&=L'\\\\\r\na''x^0+b''y^0+c''z^0+\\text{etc.}+l''&=L''\\\\\r\n\\text{etc.}\\quad&\r\n\\end{aligned}\\right\\}\\ (2)\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        }
+      ],
+      "bounded beta scope": []
+    },
+    {
+      "leaf": 68,
+      "finding": "All three raised signs in the K expression, on x, y and z, are upright narrow zero ovals.",
+      "actual images": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV068-zero-line-root.png",
+          "SHA-256": "4d97ba4a5c59a6e7f6842f308d96b2e7a8cc47b62d5cdb18fdddf548c6e320bd"
+        }
+      ],
+      "decisions": [
+        {
+          "ordinal": 1,
+          "file": "original-language/volume-IV/sections/supplementum_068_069.tex",
+          "range": [
+            1344,
+            1346
+          ],
+          "old": "^0",
+          "math span": "\\[\r\nK=k+\\mathfrak A x^0+\\mathfrak B y^0+\\mathfrak C z^0\\ \\text{etc.}\\qquad(5)\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 2,
+          "file": "original-language/volume-IV/sections/supplementum_068_069.tex",
+          "range": [
+            1360,
+            1362
+          ],
+          "old": "^0",
+          "math span": "\\[\r\nK=k+\\mathfrak A x^0+\\mathfrak B y^0+\\mathfrak C z^0\\ \\text{etc.}\\qquad(5)\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 3,
+          "file": "original-language/volume-IV/sections/supplementum_068_069.tex",
+          "range": [
+            1376,
+            1378
+          ],
+          "old": "^0",
+          "math span": "\\[\r\nK=k+\\mathfrak A x^0+\\mathfrak B y^0+\\mathfrak C z^0\\ \\text{etc.}\\qquad(5)\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        }
+      ],
+      "bounded beta scope": []
+    },
+    {
+      "leaf": 69,
+      "finding": "The opening weighted sum has three raised zeros, the later reciprocal denominator has three, and the final two-row quadratic expression has twelve. All eighteen show vertically elongated closed contours, including the smaller denominator symbols.",
+      "actual images": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV069-zero-locator-1-left.png",
+          "SHA-256": "18e06a64a14e120dd36734c768a6e45b235a0cfd61766732a9c05e8611070a63"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV069-zero-locator-1-right.png",
+          "SHA-256": "b481d428dfdbe25f72f305e3f190369c162012255577fd9099795e5cb552140d"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV069-zero-locator-2-left.png",
+          "SHA-256": "968c91d7f40c88da864bb9775974a16932afe5fea416d1c16e177dc7e4dc0006"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV069-zero-locator-2-right.png",
+          "SHA-256": "e8c8c8e5774aac541dbc22b483ad10da059f4f352c79c417755fb6c0804ae1d9"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV069-zero-locator-3-left.png",
+          "SHA-256": "1dc5a6d2ae852ab12993e8566b40ae9c6413346f82d004e5a2041290e050233a"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV069-zero-locator-3-right.png",
+          "SHA-256": "cb68ae0ff04e9449662c7b0f11193c4dcde5264b836665e21c745dfa73cae3c8"
+        }
+      ],
+      "decisions": [
+        {
+          "ordinal": 1,
+          "file": "original-language/volume-IV/sections/supplementum_068_069.tex",
+          "range": [
+            2404,
+            2406
+          ],
+          "old": "^0",
+          "math span": "\\[\\relax\r\n[aa]x^0+[ab]y^0+[ac]z^0+\\text{etc.}=\\frac{aL}{p}+\\frac{a'L'}{p'}+\\frac{a''L''}{p''}+\\text{etc.}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 2,
+          "file": "original-language/volume-IV/sections/supplementum_068_069.tex",
+          "range": [
+            2412,
+            2414
+          ],
+          "old": "^0",
+          "math span": "\\[\\relax\r\n[aa]x^0+[ab]y^0+[ac]z^0+\\text{etc.}=\\frac{aL}{p}+\\frac{a'L'}{p'}+\\frac{a''L''}{p''}+\\text{etc.}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 3,
+          "file": "original-language/volume-IV/sections/supplementum_068_069.tex",
+          "range": [
+            2420,
+            2422
+          ],
+          "old": "^0",
+          "math span": "\\[\\relax\r\n[aa]x^0+[ab]y^0+[ac]z^0+\\text{etc.}=\\frac{aL}{p}+\\frac{a'L'}{p'}+\\frac{a''L''}{p''}+\\text{etc.}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 4,
+          "file": "original-language/volume-IV/sections/supplementum_068_069.tex",
+          "range": [
+            3279,
+            3281
+          ],
+          "old": "^0",
+          "math span": "\\[\r\nP=\\frac{1}{[al]x^0+[bl]y^0+[cl]z^0+\\text{etc.}+[ll]}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 5,
+          "file": "original-language/volume-IV/sections/supplementum_068_069.tex",
+          "range": [
+            3287,
+            3289
+          ],
+          "old": "^0",
+          "math span": "\\[\r\nP=\\frac{1}{[al]x^0+[bl]y^0+[cl]z^0+\\text{etc.}+[ll]}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 6,
+          "file": "original-language/volume-IV/sections/supplementum_068_069.tex",
+          "range": [
+            3295,
+            3297
+          ],
+          "old": "^0",
+          "math span": "\\[\r\nP=\\frac{1}{[al]x^0+[bl]y^0+[cl]z^0+\\text{etc.}+[ll]}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 7,
+          "file": "original-language/volume-IV/sections/supplementum_068_069.tex",
+          "range": [
+            3590,
+            3592
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\frac1P=[ll]&-[aa]x^0x^0-[bb]y^0y^0-[cc]z^0z^0-\\text{etc.}\\\\\r\n&-2[ab]x^0y^0-2[ac]x^0z^0-2[bc]y^0z^0-\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 8,
+          "file": "original-language/volume-IV/sections/supplementum_068_069.tex",
+          "range": [
+            3593,
+            3595
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\frac1P=[ll]&-[aa]x^0x^0-[bb]y^0y^0-[cc]z^0z^0-\\text{etc.}\\\\\r\n&-2[ab]x^0y^0-2[ac]x^0z^0-2[bc]y^0z^0-\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 9,
+          "file": "original-language/volume-IV/sections/supplementum_068_069.tex",
+          "range": [
+            3601,
+            3603
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\frac1P=[ll]&-[aa]x^0x^0-[bb]y^0y^0-[cc]z^0z^0-\\text{etc.}\\\\\r\n&-2[ab]x^0y^0-2[ac]x^0z^0-2[bc]y^0z^0-\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 10,
+          "file": "original-language/volume-IV/sections/supplementum_068_069.tex",
+          "range": [
+            3604,
+            3606
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\frac1P=[ll]&-[aa]x^0x^0-[bb]y^0y^0-[cc]z^0z^0-\\text{etc.}\\\\\r\n&-2[ab]x^0y^0-2[ac]x^0z^0-2[bc]y^0z^0-\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 11,
+          "file": "original-language/volume-IV/sections/supplementum_068_069.tex",
+          "range": [
+            3612,
+            3614
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\frac1P=[ll]&-[aa]x^0x^0-[bb]y^0y^0-[cc]z^0z^0-\\text{etc.}\\\\\r\n&-2[ab]x^0y^0-2[ac]x^0z^0-2[bc]y^0z^0-\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 12,
+          "file": "original-language/volume-IV/sections/supplementum_068_069.tex",
+          "range": [
+            3615,
+            3617
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\frac1P=[ll]&-[aa]x^0x^0-[bb]y^0y^0-[cc]z^0z^0-\\text{etc.}\\\\\r\n&-2[ab]x^0y^0-2[ac]x^0z^0-2[bc]y^0z^0-\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 13,
+          "file": "original-language/volume-IV/sections/supplementum_068_069.tex",
+          "range": [
+            3641,
+            3643
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\frac1P=[ll]&-[aa]x^0x^0-[bb]y^0y^0-[cc]z^0z^0-\\text{etc.}\\\\\r\n&-2[ab]x^0y^0-2[ac]x^0z^0-2[bc]y^0z^0-\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 14,
+          "file": "original-language/volume-IV/sections/supplementum_068_069.tex",
+          "range": [
+            3644,
+            3646
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\frac1P=[ll]&-[aa]x^0x^0-[bb]y^0y^0-[cc]z^0z^0-\\text{etc.}\\\\\r\n&-2[ab]x^0y^0-2[ac]x^0z^0-2[bc]y^0z^0-\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 15,
+          "file": "original-language/volume-IV/sections/supplementum_068_069.tex",
+          "range": [
+            3653,
+            3655
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\frac1P=[ll]&-[aa]x^0x^0-[bb]y^0y^0-[cc]z^0z^0-\\text{etc.}\\\\\r\n&-2[ab]x^0y^0-2[ac]x^0z^0-2[bc]y^0z^0-\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 16,
+          "file": "original-language/volume-IV/sections/supplementum_068_069.tex",
+          "range": [
+            3656,
+            3658
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\frac1P=[ll]&-[aa]x^0x^0-[bb]y^0y^0-[cc]z^0z^0-\\text{etc.}\\\\\r\n&-2[ab]x^0y^0-2[ac]x^0z^0-2[bc]y^0z^0-\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 17,
+          "file": "original-language/volume-IV/sections/supplementum_068_069.tex",
+          "range": [
+            3665,
+            3667
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\frac1P=[ll]&-[aa]x^0x^0-[bb]y^0y^0-[cc]z^0z^0-\\text{etc.}\\\\\r\n&-2[ab]x^0y^0-2[ac]x^0z^0-2[bc]y^0z^0-\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 18,
+          "file": "original-language/volume-IV/sections/supplementum_068_069.tex",
+          "range": [
+            3668,
+            3670
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\begin{aligned}\r\n\\frac1P=[ll]&-[aa]x^0x^0-[bb]y^0y^0-[cc]z^0z^0-\\text{etc.}\\\\\r\n&-2[ab]x^0y^0-2[ac]x^0z^0-2[bc]y^0z^0-\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        }
+      ],
+      "bounded beta scope": []
+    },
+    {
+      "leaf": 70,
+      "finding": "The three left-side indices on x, y and z are vertically elongated raised zeros. The six beta glyphs in the bracket coefficients have the looped head and rounded lower contour.",
+      "actual images": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV070-zero-formula-left-root.png",
+          "SHA-256": "de90b29678c33dc5a314e602661b91b6dfb86946e1fd18d575a6ab848ba538e7"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G028/IV070-zero-formula-right-root.png",
+          "SHA-256": "fc60c0dbb2f6ffded960dfd46acd249163ebd1fa7956318bda53a93ca0c53e3c"
+        }
+      ],
+      "decisions": [
+        {
+          "ordinal": 1,
+          "file": "original-language/volume-IV/sections/supplementum_070_071.tex",
+          "range": [
+            1523,
+            1525
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left.\\begin{aligned}\r\nx^0&=-[\\alpha\\alpha].[al]-[\\alpha\\beta].[bl]-[\\alpha\\gamma].[cl]-\\text{etc.}\\\\\r\ny^0&=-[\\alpha\\beta].[al]-[\\beta\\beta].[bl]-[\\beta\\gamma].[cl]-\\text{etc.}\\\\\r\nz^0&=-[\\alpha\\gamma].[al]-[\\beta\\gamma].[bl]-[\\gamma\\gamma].[cl]-\\text{etc.}\r\n\\end{aligned}\\right\\}\\ (8)\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 2,
+          "file": "original-language/volume-IV/sections/supplementum_070_071.tex",
+          "range": [
+            1603,
+            1605
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left.\\begin{aligned}\r\nx^0&=-[\\alpha\\alpha].[al]-[\\alpha\\beta].[bl]-[\\alpha\\gamma].[cl]-\\text{etc.}\\\\\r\ny^0&=-[\\alpha\\beta].[al]-[\\beta\\beta].[bl]-[\\beta\\gamma].[cl]-\\text{etc.}\\\\\r\nz^0&=-[\\alpha\\gamma].[al]-[\\beta\\gamma].[bl]-[\\gamma\\gamma].[cl]-\\text{etc.}\r\n\\end{aligned}\\right\\}\\ (8)\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        },
+        {
+          "ordinal": 3,
+          "file": "original-language/volume-IV/sections/supplementum_070_071.tex",
+          "range": [
+            1680,
+            1682
+          ],
+          "old": "^0",
+          "math span": "\\[\r\n\\left.\\begin{aligned}\r\nx^0&=-[\\alpha\\alpha].[al]-[\\alpha\\beta].[bl]-[\\alpha\\gamma].[cl]-\\text{etc.}\\\\\r\ny^0&=-[\\alpha\\beta].[al]-[\\beta\\beta].[bl]-[\\beta\\gamma].[cl]-\\text{etc.}\\\\\r\nz^0&=-[\\alpha\\gamma].[al]-[\\beta\\gamma].[bl]-[\\gamma\\gamma].[cl]-\\text{etc.}\r\n\\end{aligned}\\right\\}\\ (8)\r\n\\]",
+          "emits its glyphs": true,
+          "selected LaTeX": "^{0}",
+          "printed sign": "vertically elongated raised zero",
+          "native credit": true
+        }
+      ],
+      "bounded beta scope": [
+        {
+          "count": 6,
+          "scope": "Three-row system (8): first row one beta; second row four; third row one. Exact pair of native formula halves actually opened.",
+          "images": [
+            "IV070-zero-formula-left-root.png",
+            "IV070-zero-formula-right-root.png"
+          ]
+        }
+      ]
+    }
+  ],
+  "physical candidates associated": 272,
+  "emitting candidates actually read": 270
+}

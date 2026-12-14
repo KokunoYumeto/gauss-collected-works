@@ -1,0 +1,1016 @@
+{
+  "cause": "The first application completed retained families and p1-note, then stopped during original p1-body after writing the named file because CHANGED_FILES contained two path aliases. No p1-body ledger or census row had been appended.",
+  "failure file": "original-language/volume-VI/edition-20261114/sections/review_seeberg_503b_504.tex",
+  "changed-path alias receipt": "changed_path_alias_reconciliation_vi_pages.json",
+  "reconstruction": "Every reached file is either the exact saved preimage or an independently previewed p1-note/p1-body state. Selected original token offsets reconstruct the exact initial bytes in memory; no edition rollback or before/after copy is made.",
+  "files": [
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/palladis_008_011.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "2bf18f25f3e0355cc44a21085c31a454a2892644e02f2bc14f9bac56677b9ed6",
+      "reconstructed actual preimage SHA-256": "8ae39d56e9f06877612f604f4693b622385ce69b1894c24ab43d3ccc958b6354",
+      "exact inverted selected tokens": 26
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/palladis_012_021.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "9b5231a4f9ef43a4785e6978b925583794d45b6bda610620d1ec0c0b24aab00e",
+      "reconstructed actual preimage SHA-256": "e1fb826753865abc76994603b7e78093f948e8d74c263ec6bb1324c3877ad162",
+      "exact inverted selected tokens": 113
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/palladis_022_029.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "18f0cd46d781582ae1d0c92ec038497abf137daf46699b7e6b4ad30005908232",
+      "reconstructed actual preimage SHA-256": "e6e821c9831f1ac1510f61dc62a445b0e1ea54337a20d37c58b873735e8fe0e1",
+      "exact inverted selected tokens": 48
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/cometae_032_041.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "7d186ec16bcb4512f56db1b8eef7350f0bcc8e1d84cfef10fe98f7a128d395d2",
+      "reconstructed actual preimage SHA-256": "baf3d19117c689c0a7cfc58b50092eecdda49bbb6bb4f3b27dc82299b014c954",
+      "exact inverted selected tokens": 41
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/poli_044_051.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "c69347357064efce99ba686852661e0d0f91c04f857c3cddd0e76a9e2bd75a27",
+      "reconstructed actual preimage SHA-256": "b447fa1426a7c79ed0a84d7211b325482e0a82c7727b4387a320e8bf5150af49",
+      "exact inverted selected tokens": 59
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/poli_052_054.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "7fb07a114d3efb35449f21019ee00b7098bb811cfc7ff76398235a25ee9f2ea3",
+      "reconstructed actual preimage SHA-256": "5dac759fd7b3419538799a44717e88390678ad5a4ddb585c84713a348f9840a8",
+      "exact inverted selected tokens": 27
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/anzeigen_066_069.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "251a5b22dbe69c956ec9989589c4ee1aedfa9e282f7ee9c484cc50a202d7ca95",
+      "reconstructed actual preimage SHA-256": "122668d580f18af89c3d3a58b6218e875e44b7f5a5209745bb64451f815f2115",
+      "exact inverted selected tokens": 10
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/anzeigen_070_071.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "74d5012267df7a21c2249c63c1d6f25c1f28fe8b80f52262488d4a70ccd1c204",
+      "reconstructed actual preimage SHA-256": "369143f207054a386a3ca16a147bcebabb2eccb81086cc26a84e986f4495b12f",
+      "exact inverted selected tokens": 1
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/vorschriften_092_098.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "8b3753527cd3f8517ee6fbc2410dfa86c68e3ee74917a82f51237b831fc897ea",
+      "reconstructed actual preimage SHA-256": "175a4ba30c47a1bba14d800aada2708b36e06d93086d06b5f403c9f8d192068b",
+      "exact inverted selected tokens": 17
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/bemerkungen_099_110.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "28d5ab5156bf4fbef290063f11985736d4398936d8cba6127cf2f6ef9a8db477",
+      "reconstructed actual preimage SHA-256": "b4e0f11cc2c1b3377d2b46da77af2bfac82a8bca0f06671f1826a4b4b6b4849b",
+      "exact inverted selected tokens": 11
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/grenzen_111_123.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "3d8c4750e08a193123d60092e5c2b1ec5486d4d39e95f36d46a09918c5c7ecfc",
+      "reconstructed actual preimage SHA-256": "ff9f6e1536deb41ab3cc4b864f755f93b1e2e56a85dcd84dc4e832d10c9dc8fb",
+      "exact inverted selected tokens": 216
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/zodiacus_124_126.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "6ea983ae5ce782d11f6f0689bb1f0ff1b0fbb3aa6f4811fd63f77ebc2fbd0d2e",
+      "reconstructed actual preimage SHA-256": "2fd01985988757cd2a56564de3ec4e8b687af96fa7cd9553056a288c98c4384a",
+      "exact inverted selected tokens": 24
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/aberration_128_133.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "d627ebada16a287fabb1606c01c36e07a86261aa99dca5bef45f26d7a0ebd446",
+      "reconstructed actual preimage SHA-256": "8005523112fe9dbd6b4aa83bc242c5e5b7b865857745b10289de4dfdea5e7211",
+      "exact inverted selected tokens": 19
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/sphaerisch_134_145.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "4e14f57f87cb8cda186d1c76b448bf5d67610fdadbbbde3c332a5facc19bf1f4",
+      "reconstructed actual preimage SHA-256": "1dde4e7bfd00b7e0d932aa7f6b586e56c02ce2c57384afb59c6f6d416367d8bc",
+      "exact inverted selected tokens": 121
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/lindenau_nov_146_150.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "38a117605de1c1c761d56a38a011886b7a116b18bd4cb2f280199ab55fc349de",
+      "reconstructed actual preimage SHA-256": "6b38f518f5551e36365f45d11800ffac6b96764b0d6bc01f467f7a526f50dc6d",
+      "exact inverted selected tokens": 42
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/lindenau_aug_151_152.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "406e27b77a11ed7d3f6691b793142b999e50a209cf596f9a7a11e7e96844c06a",
+      "reconstructed actual preimage SHA-256": "12d295d7e866f563b12e5ac6679b522c304591fe54a44f795dc68733108373b1",
+      "exact inverted selected tokens": 4
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/summarische_153_170.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "f5a68d300e634d4fcbb313fa94730176d076fd03c59485e3084e6b822c7a8703",
+      "reconstructed actual preimage SHA-256": "4e9342f9fb06a0e5f837388806fe23651a69d485fa1e7bae2cb8bdafb236f47e",
+      "exact inverted selected tokens": 420
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/mittags_171_176.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "b82fe406851acca9ab2b95b5697d8ec9c7e573300ef934432f07b2ae906dac96",
+      "reconstructed actual preimage SHA-256": "64fa84549bcff17ee0a24f46bbf00e52794c6eb23529e030bab224df1405cb20",
+      "exact inverted selected tokens": 3
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/sonnen_177_185.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "19df927f2fa8f55afa93b271bb73d4a6b9cb8db29a42a1959ccaa96cd2f21f0f",
+      "reconstructed actual preimage SHA-256": "8b4cb032094f9450b791a0cfcf67ea6bb9a6b875ef27bdb0922dd375085c57e2",
+      "exact inverted selected tokens": 1
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/refraction_190_195.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "df449936e500515ee963dc5a98b0dfc7a624f86ab212c7d4299a67afc8a70655",
+      "reconstructed actual preimage SHA-256": "03c210c4835e827ea9894f542b0f228ca761cc6c932c75f727bc1994400646de",
+      "exact inverted selected tokens": 1
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/schumacher_196_198.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "0eb0f09064b9a652a5efe6023331f2b7a7c5e86729c4ac8468c7ae767c879a8e",
+      "reconstructed actual preimage SHA-256": "fdbe9e5f9cd920a1660939f6bc421014c496f6f174b9ef51a2278ad036ac5410",
+      "exact inverted selected tokens": 6
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/ceres_204_211.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "71ef6c41c92b9eef7d8e8dc80ad4525d83050e727f5df5b27fc822a2ddb2b95b",
+      "reconstructed actual preimage SHA-256": "6019babbc364601260751a61eb3d4d4cf089385d8fe7946db89c83b99edec18a",
+      "exact inverted selected tokens": 41
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/ceres_pallas_212_221.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "36a3e7669b5ecfc4cef3c3a166477281487b2050b72ba38b9f3271cb4037acec",
+      "reconstructed actual preimage SHA-256": "654e3f4dd8ddfd3f99db295989dded02f64cb9790369368486884fec0321d839",
+      "exact inverted selected tokens": 44
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/ceres_pallas_222_231.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "0c79790db326673829b3f61f4ac32755772dc92ea253bdc1e7d271a31fe61784",
+      "reconstructed actual preimage SHA-256": "4b0b953f5624ba687c9da782ad68925fafe1185d8ce208bffe07f38010a5f6c7",
+      "exact inverted selected tokens": 33
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/ceres_pallas_232_241.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "a17fcb6fa4fca919d15c11557074d0d826454c02f1e19225cf29deabb1c9b5b7",
+      "reconstructed actual preimage SHA-256": "29132ae2283e7c2716578cbcf4b22b3875a06bfa6236328a7afb72a831cc0fda",
+      "exact inverted selected tokens": 54
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/ceres_tables_242_248.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "dfcd3bb92e16e557d156af9d4b2216b3c737ca3c1fdcf9fa1a383c547294509a",
+      "reconstructed actual preimage SHA-256": "ca3050e9afd575bc57f69082f40fd1ada07fecf37d37be4320cf279ab9c2ba04",
+      "exact inverted selected tokens": 36
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/ceres_pallas_comet_juno_249_255a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "ddf3ac7542d04357ac50726231fa99e610b9b7b3190f962d1e56b26b41e40441",
+      "reconstructed actual preimage SHA-256": "5b7c8e871d753ebd7bd7184f220d110603bc5d53bbb93660cbe1067df543efd7",
+      "exact inverted selected tokens": 40
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/juno_wandelstern_255b_258a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "1966bcf5977e36568912873a914aa85afdd765f5059ccf3baf28e59cadeff71c",
+      "reconstructed actual preimage SHA-256": "a59b95d37d7c4d7e91ea71786a56313cc8ec58d43a71fd21fe2674547dc2ce8a",
+      "exact inverted selected tokens": 23
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/juno_ii_occultation_261b_263b.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "91c4fe4b7977c670129151bb938d588a11b90d2f385c653ca0917bfcf469edb7",
+      "reconstructed actual preimage SHA-256": "afc47c77d062d56acb25ce00a4ec59189618b4ddb2dbdd7aaa74850ca4df484d",
+      "exact inverted selected tokens": 8
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/juno_iii_263c_265a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "8edd4ed88559a4db3882a628c1e1feec23dfd92e18bc6acf3e2c5ba7d4a21b77",
+      "reconstructed actual preimage SHA-256": "4f9a010352357ab38c3e88cadefb0da22847bb493429e4700ce9a1d3a0938ec0",
+      "exact inverted selected tokens": 13
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/juno_ceres_265b_267a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "60dbfb1a81c9500cc749becc3066b61619cbacfb049f067904d76694a07daaa9",
+      "reconstructed actual preimage SHA-256": "f4a3bf437e89364d1f7385236d667c54e1c1928a90938eb1c1b488160b4f8b60",
+      "exact inverted selected tokens": 12
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/pallas_viii_267b_268a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "431669a39c51da4f6e2688adba92e83f3ebd71f7ec085d5842f1026518dd5a10",
+      "reconstructed actual preimage SHA-256": "ee6ec9c631a2d1917788d7fb79480e60e87529fe6902e8a168c8deb5d295cdc8",
+      "exact inverted selected tokens": 6
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/juno_comets_268b_271.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "69c588c22335b86b19c6380b434c8ad66674f413c2a8a28e680dfd45c6508595",
+      "reconstructed actual preimage SHA-256": "b3cbc32f8dfffdc6fc1193e5b41b5b5c8172fd09f2007e91a09d71256375dab3",
+      "exact inverted selected tokens": 17
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/gauss_bode_272_274a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "9898b0c17077aa1e9d6028487a2611d9feedc57a5d1f907933a1f170757bb037",
+      "reconstructed actual preimage SHA-256": "2b9bdffa8b0f1315db046d86025d39a8136f200e3edbcb756b6b748a136e34e4",
+      "exact inverted selected tokens": 21
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet_letter_275b_280a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "b5ed658d9729bcb7090537dfe900134122ab2a8e04713bfc23f7139473c90bc2",
+      "reconstructed actual preimage SHA-256": "8ca2e58bfa2683d11e8f8c99f2ab25611942b968e6cf2ffe8d94b4f0a77616cd",
+      "exact inverted selected tokens": 13
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet_pallas_letters_280b_283a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "afab04fde44b49b5b986a22dcca1d3208da6cc2aad600f1a820ba1aa2752d3b3",
+      "reconstructed actual preimage SHA-256": "df660ca282355113ecb4979a3797eda55d584cd954f0c24e8a5a020b0a90906d",
+      "exact inverted selected tokens": 16
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/letters_bode_zach_283b_286a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "543fc5c2ab4b581afb21a3f017b4738f34ed73cc1ce9fcd00fee426d965058b5",
+      "reconstructed actual preimage SHA-256": "dea9d5298ec9f766a4d84700063e64f1822cf94d37987c4c01013f9fe51a48ad",
+      "exact inverted selected tokens": 14
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/pallas_vesta_286b_289a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "1272c692e518981f34ff7462732540f58eb1ebebc8bf32f3cf7a21f692c0fb44",
+      "reconstructed actual preimage SHA-256": "ccb1f4284df7c9b6f620a93bfd9cd99a48749bf1d78cf144e708f5f0ff469feb",
+      "exact inverted selected tokens": 11
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/vesta_289b_293a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "f034a588251ebef117464463cdeb9b425aa7a8bd2c26e65da5d5d11402573ab2",
+      "reconstructed actual preimage SHA-256": "c54b5e939a3479ae846bfd24748bde5b90a7c2fb706e8c92d2fc0a969173171d",
+      "exact inverted selected tokens": 13
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/vesta_293b_295a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "4b73f3786e67868d52d1b3fecc861e03508813dc16c777c7c3f470995a2e33b0",
+      "reconstructed actual preimage SHA-256": "1079caa0986349781c29a2410528fd0d697e1e9a269e5dc85a1791744fafe7dd",
+      "exact inverted selected tokens": 5
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/vesta_comet_juno_295b_298a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "daf34d1551dd9ac706e9caccb2e87e3219c9fe2f21ff81164b24549d89f6a351",
+      "reconstructed actual preimage SHA-256": "851c607a3124b78ce46e4d7c093fe6b419652b26e8eb3b03462000505c194581",
+      "exact inverted selected tokens": 10
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/letters_bode_298b_301a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "dae81fdd3159d4ba173d47f69a13475da14561f4f3058084ed3bfd7986488740",
+      "reconstructed actual preimage SHA-256": "ba071d680aa92aa797c6d65e0741c8d22bb414b1c8f49520509c28845a918dd4",
+      "exact inverted selected tokens": 16
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/lindenau_comet_301b_304a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "e7f9b67cc335d288951e154d2bf96ab2a38f1fe3787fe3677d2e671be92f3d92",
+      "reconstructed actual preimage SHA-256": "97472753b7d32795c700edfe23ec9c6c3cad9c8c8ac7a926be6f1015dfa2b2da",
+      "exact inverted selected tokens": 10
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/ceres_comet_304b_306a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "2d2e26e1ad87ebf90ba3fc771ff40fe26f4a799d2d4d225577600fa94c01cdd4",
+      "reconstructed actual preimage SHA-256": "367cb912ec26d710f598de959b3652c7e69640335b1d019df204e6eafc919ab5",
+      "exact inverted selected tokens": 11
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/lindenau_planets_306b_309.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "319f6343d4979e401a5b70dff04acf8c897f661033e7307a18ff5dfe9f2602e1",
+      "reconstructed actual preimage SHA-256": "3d1ec7408604498edeeeb862f7b02729629ca05aa6eabbd1deff8d90342688d6",
+      "exact inverted selected tokens": 29
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/lindenau_juno_310_312.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "b8c62a42424267e95f348154dac64540e2a83e96622d9f5b0983b7474b33eda3",
+      "reconstructed actual preimage SHA-256": "6fe15163106f194bce9a530529273d353dc8cbe8c582b8a959ce3f801b664ba7",
+      "exact inverted selected tokens": 19
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/vesta_ceres_comet_313_316a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "4366e160f45c51299062852bf4394f8115adc8c0aa3c0d687d87ee61303481e9",
+      "reconstructed actual preimage SHA-256": "b96e43366c04932bf6f980fff7918b0d7a3b05d2a8e72189207849303b186735",
+      "exact inverted selected tokens": 18
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/lindenau_316b_317a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "7ee425a787a4e2c8a48541b7dfa0ff247b61a737d0fca7c5fe9bdcd733810e11",
+      "reconstructed actual preimage SHA-256": "365a199ed9825a53a0ad336583ed638cb04d423634fba71e6b772276af3488d1",
+      "exact inverted selected tokens": 1
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/ceres_lindenau_planets_317b_320.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "8a4756d47d16ef77741f86794722c90ce35752bbfd024ed30bedabcde729c0b1",
+      "reconstructed actual preimage SHA-256": "61f1bb3c859067b4fca8e1e4b062af22ae5d57646fe065911ee4dfc47fcc140e",
+      "exact inverted selected tokens": 10
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/lindenau_pallas_321_323a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "5d192205db114d657708dcab961e12e6cb220ceb18d1df7ac2a8bebd7022696f",
+      "reconstructed actual preimage SHA-256": "e30bebe03f72765ea77ad8f7c5b1f263f5b306c75a53a536e17ef47649e38f69",
+      "exact inverted selected tokens": 9
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/excerpt_bode_pallas_323b_325a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "4f1a953ae382b1c78babc35f1651153a2ea44634fdd313d73b0d329d83693130",
+      "reconstructed actual preimage SHA-256": "ef52bfab5fa72d5527e42d4812db0a440f5c4fdc66778bd6cc58caf864b99c16",
+      "exact inverted selected tokens": 5
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/pallas_dec1810_325b_327a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "8f4e8c53744bc58fa4a39bb641183c8dc18380e2b2f36b2bd7a55522cd54fb9e",
+      "reconstructed actual preimage SHA-256": "36f6975f7257f1e6e953d60300e5e644561171f057f2f103b4f31df86c54cf3b",
+      "exact inverted selected tokens": 20
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/pallas_lindenau_jan1811_327b_330a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "99517a11e7c9581536f2f2c18711a38b96e7fae3e5aeafb4d8f5b80f4d4d2ecb",
+      "reconstructed actual preimage SHA-256": "da9af8434634975f6da92d65850e3df619bf5b31f0e7fc4302788470b5d1d789",
+      "exact inverted selected tokens": 10
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/juno_comet_letter1811_330b_332a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "3bff0c1356f11157a6646ec061bdd830ccbb0d4165d1583edcd6e60527784bca",
+      "reconstructed actual preimage SHA-256": "68d59ab4df65ae53403edba54913efd2e289332a48b9fc52fcbfeb60328f310f",
+      "exact inverted selected tokens": 12
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/pallas_comet1811_332b_335a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "8ecb52a951777bf1e839ea3846bbc161dfd52f76b00b2ce3cdcb9a9678114018",
+      "reconstructed actual preimage SHA-256": "678471464042947bf8015fd8e2e3668cc4531efb27374e15758956005163eaf5",
+      "exact inverted selected tokens": 15
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/juno_pallas1811_335b_338a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "80c68b05319c8e0c69e6a7092686c9c085a12c2fab862433d467d3868d58a14e",
+      "reconstructed actual preimage SHA-256": "6cf504b9ada54cb5763935065c64a603fb5cdcef0070df6389703d542963d9ae",
+      "exact inverted selected tokens": 27
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet_theoria1811_338b_340a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "ac3b34674cf6bda6d5d32e724bfc1a1363ad402e2cd7cdf73a3c0722b5fdcae6",
+      "reconstructed actual preimage SHA-256": "ef397eebb0783d62a7e97aeb846eee9625052b55f1064fff310cd3a700a82bb7",
+      "exact inverted selected tokens": 5
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet_september1811_340b_342a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "0cb163dee1aa0d923095f314d854855983b8dd2768481c066e685a8ba3ef4ded",
+      "reconstructed actual preimage SHA-256": "af9fed579369b02b13bd71d3bf21e2b77d0a066c1244c0f59066b1dd8375d273",
+      "exact inverted selected tokens": 7
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet_sept21_1811_342b_343a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "c46703a23fd9d11826c822199f7b40e741432255918faaaa789266f4cb13915d",
+      "reconstructed actual preimage SHA-256": "5db17f1554e474bfed0cd931087fdb7fe6ca39760ed920223c8aa793c8d0a23f",
+      "exact inverted selected tokens": 8
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet_oct1811_343b_345.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "344b6a02e9a928719518bfbcced0fe5e5fdcbd9a70fa4de0b4fff6bddba2d952",
+      "reconstructed actual preimage SHA-256": "4671282192f9f63b3011b9fa439ff12a2f46788cf6d845d5c7b75716a64f4d10",
+      "exact inverted selected tokens": 5
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet_nov1811_346_347a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "8460f9450a0f20258e2c3bce1dd0d8d22d9407a5c455c097993ba4d730963a44",
+      "reconstructed actual preimage SHA-256": "296f223a9e9f3fdcbec7901f48ddb9de3b6ce5c86b712cbfd0a711d5b55f7933",
+      "exact inverted selected tokens": 5
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet_dec19_1811_347b_348a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "3915c66b30fb2a11ebb4705cea155adc284c4aca47a5833d2a89c9d31a27d174",
+      "reconstructed actual preimage SHA-256": "47b6098cda1d848d7eea2906ee227cd79842de3a96aac7f8a54af2465b7dd26a",
+      "exact inverted selected tokens": 10
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet_dec1811_348b_349.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "722989ece18d70b12ef5c8c91c449d9a7f854227bf500cd4598de43e135c67cb",
+      "reconstructed actual preimage SHA-256": "bc24d71f8086e9c9722d71c8f41dca39bd90a8899ab3d781b8fabeceeb71002f",
+      "exact inverted selected tokens": 5
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet_jan25_1812_350b_352a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "a604a6678678db37135bbd5abb0661785f83763dd58dd8a5cc0c5c9bda6267e0",
+      "reconstructed actual preimage SHA-256": "516c378fe5149ac10ca5df3ed483dced7441eeff5579ec088fb42afc49e9e6ae",
+      "exact inverted selected tokens": 4
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet_mar1_1812_352b_353a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "087ae5d76ae44a84f622d71def4501d51ddc6c3dc3fcc689b5dc1c5a56ac6f1a",
+      "reconstructed actual preimage SHA-256": "41342f2134f7d10c1fda1c9f47684206b3cbc7e0a4b5e00d5b94365a2a3747f3",
+      "exact inverted selected tokens": 2
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/pallas_apr15_1812_354a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "8ba5c3e8ce139d73fc194c375bf1f1f130196b7fa1b417b18edd2df9434b5bb2",
+      "reconstructed actual preimage SHA-256": "dc9a0b84e35b8b52191600be8d0a1c1d72408fd827e6e3ec7025bc826b0eb6cd",
+      "exact inverted selected tokens": 2
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/pallas_apr25_1812_354b_356a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "bc43b7d6fa05d2e2a3d23383d1d7f100b4893c09c64166a1d2b0c09436ce5644",
+      "reconstructed actual preimage SHA-256": "d48a7c7d41894267e80ce9559af6dab1653c780d3b27965b926789ae1a993abc",
+      "exact inverted selected tokens": 7
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/bode_may5_1812_356b_359a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "13b8bb8506e3ba23bebb2ed17fcf399cb7f7118c7aeb9b5b789a84ae309168af",
+      "reconstructed actual preimage SHA-256": "2179d0c4effc0e86729031e690e4a368998de84ac773e9a5ee9a613de2c856bb",
+      "exact inverted selected tokens": 8
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/pallas_aug4_1812_359b_361a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "dd5351f2dbc1df3320318dac70b8ef018a9d83a273c98a0beb6fcaa2dc618971",
+      "reconstructed actual preimage SHA-256": "31d1f33f6085ff8ff4fc76611b5ea2946a276077ea59dd2bf951004b494c74cc",
+      "exact inverted selected tokens": 8
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/pallas_aug8_1812_361b_362a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "2e6461617d980602ca466cb1907db2136f389db290ef75c3ea15c98819294ab8",
+      "reconstructed actual preimage SHA-256": "22f6af36acdd40fd8421c3b1d59b3e144206b4db1e259b37070b6081511f4fc5",
+      "exact inverted selected tokens": 7
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/gauss_bode_aug22_1812_362b_365a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "3f959a9e9ad6640e3c83b8eb140e35cfb3403207db43c898769e2e6fd5c21877",
+      "reconstructed actual preimage SHA-256": "c89c8b6bc2c192fcdb4efbef09708a2ad971ffec94bce93a5ab410f3980004da",
+      "exact inverted selected tokens": 10
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/juno_sept9_1812_365b_366a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "a42c73644ed91ec7c1371c8eda1c3689e6400e52f170f3ee28b2ebb786c754dc",
+      "reconstructed actual preimage SHA-256": "d15c73ea7a92d8c13846b0129e005e9c856012174c26d36056bfd731e7b385a0",
+      "exact inverted selected tokens": 5
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/vesta_dec24_1812_366b_369a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "2b63445785fd71695c6e015119a794974efbccddcd8fae16910eedaa1eb2b193",
+      "reconstructed actual preimage SHA-256": "81faddc66450fd3f052692b22159eb4e7dc287a247f1285cfa312e7d183e06cb",
+      "exact inverted selected tokens": 14
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet_april1813_369b_370a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "eb1fa6df9c6c703b2ba454498366f270b286b32f9d58c81bf56ef5e6ae7f962f",
+      "reconstructed actual preimage SHA-256": "fe8608b2d45c0eea401089059baad893f1f6e5588dd03263b2d1e516d300dbb8",
+      "exact inverted selected tokens": 9
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/instrumente_may10_1813_370b_372.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "e081a58252c417c173f59c68ed1a764b33185e18155bc15687360d2330881282",
+      "reconstructed actual preimage SHA-256": "9c0a2055f71e567c0811ab1796231c0e31a8d4d06854443782dede764ffdb57c",
+      "exact inverted selected tokens": 3
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet_july1813_373a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "47e2d59aa38e89a21cee83b289747090998e3546c9d5aca04d21516fb6f24313",
+      "reconstructed actual preimage SHA-256": "34b18b0303288a71ea43ee15133ec919445ca9dac007b1a5fdc27445aca36161",
+      "exact inverted selected tokens": 3
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/pallas_august1813_373b_374a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "27dda9b57e95175dea4c94e03c4a2aa39c89793d72c7e7fb15db18206e34c87b",
+      "reconstructed actual preimage SHA-256": "a76d11d32325c71fafe295626c00d1faae5d357182fce6c2ebe187629e9140c0",
+      "exact inverted selected tokens": 2
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/pallas_november1813_374b_375a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "84e1e4199d5ea63f7b17c0eb342d217a442c98f23c026e996739c5262550d442",
+      "reconstructed actual preimage SHA-256": "86417c35e5f47716a4cc524bcb07e601cd35f0bb5a34dea926dd752cd8e01e68",
+      "exact inverted selected tokens": 6
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/juno_december1813_375b_377a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "fcc2dd31c7abec1574f0f3b638f16af07de1195ef7da08adfa87479edaee8948",
+      "reconstructed actual preimage SHA-256": "a154cefc8f4b697fb7beded003642c0be6ad8fa60c9e40186ae802c2daf416fe",
+      "exact inverted selected tokens": 11
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/juno_december23_1813_377b_378a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "63ce9c4f66e06793949b7107bd59e1af33ccfe550a1d01bc7d5a6c7fbc7d0678",
+      "reconstructed actual preimage SHA-256": "0ef5c7b758f212fe11ea6512d4166a9603aeef4a4be4d32675b70a04ca1af75d",
+      "exact inverted selected tokens": 5
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet_january1814_378b_380a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "63af2737ba4e59b7a46cb406c1b530cc49688c79a71162737594b74d9b47d33c",
+      "reconstructed actual preimage SHA-256": "bde8fd67f8b32be338ec75d2d8dece28bf27665f8b4b7da2da0b09c8294670f2",
+      "exact inverted selected tokens": 9
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/juno_january1814_380b.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "a4fc417c6e5c9a85ebec19b68d6b54d13feb5f546bd66bec432cdd6f3d63a7c0",
+      "reconstructed actual preimage SHA-256": "45b106ad40a47b3f1d94b269236eebc713993dcb5cd578c8058052d910a42775",
+      "exact inverted selected tokens": 2
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/pallas_may1814_381_382a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "5e9917312f5f6e2723bfd2edb4d8403b88095eb3acd7d82dbceaec3a57d15b82",
+      "reconstructed actual preimage SHA-256": "78ea24351d28f8e1d2f13b00678498736c0ab9fbc230976fb466844c9a37bcff",
+      "exact inverted selected tokens": 6
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/vesta_august1814_382b_384a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "83e6180b5d15b452bbe6829caa920f127f8c1195a8c0da266f1a5226b4f788d1",
+      "reconstructed actual preimage SHA-256": "d8a52e408884c83c2e92ea23fe29eaeab6cd04982b8bf2673056f4c35482378c",
+      "exact inverted selected tokens": 10
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/pallas_december1814_384b_386.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "cd93342e5cfcffec539ec4599d067bb4cd611206cd76f7a23b4db11621391ade",
+      "reconstructed actual preimage SHA-256": "aecdc99c68f2efcd695d516ae7b41a11ca04f53c00e3d93ad3a478a19071ab5c",
+      "exact inverted selected tokens": 9
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet_march1815_387a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "0a4a479009089ecc07b45f08aa2eac13afc12ae4f4ac444eca20e1c8cab8fca7",
+      "reconstructed actual preimage SHA-256": "ee63ded092b58423d3a429f199bb7fea6efbe6e5480c616e239016eb26b766cf",
+      "exact inverted selected tokens": 4
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet_april1815_387b_388a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "4866ff30cefa96c8752a670d426afd7d2a484fd95ca0d6196c43fb8e71fcd058",
+      "reconstructed actual preimage SHA-256": "37973f9fec06c8cb584a5da7ed874217331de4e952b9f70a77fbf4ec328e3548",
+      "exact inverted selected tokens": 4
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/pallas_correspondence1815_388b_390a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "03e015c222c1ce40e05ab8c82f9b0186630bf5381856c8ec682e151012012369",
+      "reconstructed actual preimage SHA-256": "90882014c1401f830f4eeccdf183413e2601b5af95a732d29e3c9776bcdb01ee",
+      "exact inverted selected tokens": 11
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet_july1815_390b_392a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "d6195d97f589829aa63a7cfcd15f596124247e4bb3ec30ab61e251c41b01efe5",
+      "reconstructed actual preimage SHA-256": "be13a952916e8b8a97ecbd0d14e2d319ea6b3b16367fda6bba5175d904301ad3",
+      "exact inverted selected tokens": 9
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/gauss_bode_august1815_392b_394a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "4b7a754d95af8738df0302b1992bbd55fe1cad6a7f4afb6659d59996f30f4390",
+      "reconstructed actual preimage SHA-256": "42b80688652025f30cd722578e7c552b2ad25ebbc41715880e5b67549a0bf9fc",
+      "exact inverted selected tokens": 8
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet_september1815_394b_396.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "99b322a1569b99cd4e143c0061b48dcbb323ded334d374a79f33355460ff7c80",
+      "reconstructed actual preimage SHA-256": "60ea00589482da564ce96c23698ed12a3ce1735af71e7279cd21e2db63ccf778",
+      "exact inverted selected tokens": 10
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/gauss_bode_august1816_397_398a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "8dca4e84e6d562cd302e9f21f71b62530507b09ee05631d675c8f78d2703b6ba",
+      "reconstructed actual preimage SHA-256": "c52c6826da85dfeefab594e607e69408620155da70e4e1c50d9ef64491fc0dc8",
+      "exact inverted selected tokens": 9
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/polarstern_sonne_juli1817_398b_404a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "559bd06c0358eaceeb7506f1dd68d58d12acc749545144a452729154c93be2e0",
+      "reconstructed actual preimage SHA-256": "fd87d0bdc22271b113ce06f85634731d20de5c247f0ff75eb919ca213444703c",
+      "exact inverted selected tokens": 31
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/gauss_bode_maerz_august1817_404b_407a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "23e43a2f6f22bcc29d9f0631128aa74c8035de792f1e545f457abaf246352b55",
+      "reconstructed actual preimage SHA-256": "e1ee0db3d9d12096b8698bc56a4606974cb8cf83d368728985c156bfc6da54b7",
+      "exact inverted selected tokens": 11
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/sternbedeckungen_cometen1818_407b_409a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "06dfede167a62191b4c92f077cc33773dcca55665732adeb3c39b1f8de78b86a",
+      "reconstructed actual preimage SHA-256": "23521797113b7d6fff48677b2440b915b91c35b1016a56ad978ba0b2adec23a7",
+      "exact inverted selected tokens": 7
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/borda_kreis1818_409b_414.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "ea63af3c5636edd450642c5bfb7c869b0c1f8ebd8adca20ee8fc61a4e9019bc9",
+      "reconstructed actual preimage SHA-256": "141d0b00afd069e8cf9386adea1e8530e5edbd0878810debe9e6f6e90d8214bf",
+      "exact inverted selected tokens": 15
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/instrumente1818_415_419a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "c42ce38708d15f0f673a9f808b6f19dc1a124f7f2904459b732551558ebf8b35",
+      "reconstructed actual preimage SHA-256": "6ec72857922e2f1b88a8dbe947494208f69519a39948bed2fdec49bdb3a14906",
+      "exact inverted selected tokens": 3
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/bode1818_419b_421.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "bca923d1e569fefe19e5a21ce8ec7b362392de030b2dd440d97463e12f388fba",
+      "reconstructed actual preimage SHA-256": "090dde2ca344c8bdcf06d6eb8bddf1a591e59a04f7994a3351435baa4e02dfd9",
+      "exact inverted selected tokens": 9
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet1819_422_424.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "308d366730ff5517c004bbe1882fcbab4f4482e4298deebb8a001d146b54ca0d",
+      "reconstructed actual preimage SHA-256": "81cb836b531b736660f63d710f589adb98e7bdc1928296803ed14857517063ae",
+      "exact inverted selected tokens": 17
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet1819_425_427a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "798783c3a4f1da5d2fd7b4f19845bea45850a3984ade3f7ebb3b7d19e54c2a64",
+      "reconstructed actual preimage SHA-256": "b6756a2207deb9cffc66ef4626976f42114eb79cda010761243c7d125acda52e",
+      "exact inverted selected tokens": 5
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/instrumente1819_427b_429a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "4ab1c17877791a311679434a9a254c098a1a8d070f67da8708a52f1f0dddd6ad",
+      "reconstructed actual preimage SHA-256": "0f38adb2a72353ef3b0cd8c9c0ad9e1bf8eb035e333d49e1cfda49a4f23fced7",
+      "exact inverted selected tokens": 9
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/instrumente1819_429b_433a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "ca3018cf63ca061002cd68e66f86c1d53da2d6cc2a48ee48a794441b5b8bcbfb",
+      "reconstructed actual preimage SHA-256": "ea0994411b0783f7cb46dcbfda3a58dcc91e57c4a8fbfc80f098ddfd806a1883",
+      "exact inverted selected tokens": 7
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/gauss_bode_maerz1820_433b_434a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "b45c6e618e05bbd8b211968b4490bb67470ff23e916cd8e6c970e3299f7411c4",
+      "reconstructed actual preimage SHA-256": "005a073ca5a0293faf97e64fefc7ddee1519d64650f44e84263f08720888cbcb",
+      "exact inverted selected tokens": 8
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/meridiankreis1820_434b_438a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "2beff3d6f83d57d6592e5cc31dc2cfd19c2db6792f97a7a0425f80144d17aecc",
+      "reconstructed actual preimage SHA-256": "6239cedf364072b2fb50ac13c65de80b6d6d0299e5c9c6849c082dcd58bdda27",
+      "exact inverted selected tokens": 10
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/gauss_bode18200903_438b_439.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "9aa02792ee5f3dc680f5b5f7ee30f9fea5701fefe25f79a3aa8d66bb08fd10da",
+      "reconstructed actual preimage SHA-256": "45d0e5f42211267d8b65898475be80ed3800545f77c1a9d84bd5d1081c5d6616",
+      "exact inverted selected tokens": 10
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/gauss_instrumente_comet_440.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "52229212fdbc25213fb91cc643b2c210af49deaa17b14c25576cf3304641728c",
+      "reconstructed actual preimage SHA-256": "0c0e67113ebece95b6094413455d174e4c762a2fb60f5c1da7ea44e37db6fa7d",
+      "exact inverted selected tokens": 1
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/gauss_comet18210517_442b_444a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "411871eb98d8f608976dc4ea3d00426180a3b8a8195b430e79fa963b84cce282",
+      "reconstructed actual preimage SHA-256": "6fb6139808a01409af214dca83da19493d6fe9a11cc6e08c657edae592a425c1",
+      "exact inverted selected tokens": 3
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/gauss_bode18211226_444b_445.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "f91c0c77bde6c9b7869ab059d1d3efc861b49027fd2a4122abe70b4d636054e4",
+      "reconstructed actual preimage SHA-256": "93250dabe0a158a5009b516beb5c5817f8b724731e26f9602c4c72830faf0a35",
+      "exact inverted selected tokens": 4
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/gauss_comet18230215_447_448a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "f275a8e93096c13fd1347d77c8540c29c47d1343d7b09409d4afeb2ba1e6c8b5",
+      "reconstructed actual preimage SHA-256": "dc6ea6c46d8fc3406c2f18e5a2ce906c8045f17503bf1b61ced6121d3e2557f8",
+      "exact inverted selected tokens": 3
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/nicolai_mondsterne1823_448b_450a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "7aea9a19ea9f1382ee1166e058cada949366fc70f715d5f80e46c0acda62c039",
+      "reconstructed actual preimage SHA-256": "139571728730a3a2a39945fad5aeedfb2bc3405ae6b40a09f739c93a9e2e4f67",
+      "exact inverted selected tokens": 14
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/fadenintervalle1823_450b_453a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "ad0182f1c3b004a2898aea8d39161e35f97e6c57c5f6128a1654ad40fe8a2d1b",
+      "reconstructed actual preimage SHA-256": "2e8f6cfd3fb799c3f2403ef5d935727629b4fbe23fc016f1e6ab50dc71246f0e",
+      "exact inverted selected tokens": 12
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/sternbedeckung1824_bode1824_453b_455a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "708907f8e432c5aafe476f9aa1adb6caac233c65ebd2463c23c42da31545901a",
+      "reconstructed actual preimage SHA-256": "32817a7930c758a0af2847ee685b3c5e54a49b6dc58222dacc15581b3fe866a8",
+      "exact inverted selected tokens": 3
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet1824_bode1825_455b_456a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "e26989582f54c6ca7d9f28217927261e9c1f96d69c35270cb5d6bd0e031d5189",
+      "reconstructed actual preimage SHA-256": "f82c5e984f6d54b38be2d7ad042d60d3573679bb8edb58f1bf94df8bb3bfd707",
+      "exact inverted selected tokens": 6
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet1826_456b_458a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "f61072abe18532121db0ecee02d38f0d088c2f18c288af871a3f06730f3c0fdc",
+      "reconstructed actual preimage SHA-256": "8225815e472141dc028015fa8ef77730cc7bf022c896f134d0ea3f97e2edce90",
+      "exact inverted selected tokens": 3
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/hardy_bode1826_458b_460a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "adbdcd4ebd00260b41910c21ac4ef55c73a60eabe666560fd3ca7cd4f2b5eb42",
+      "reconstructed actual preimage SHA-256": "bccff94e54baf1f8bbdf79a4c872189c4a7903c53785dba06b8067b8f4dca947",
+      "exact inverted selected tokens": 4
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/chronometric1826_460b_464a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "82a6f7ceb3cd00a4e11a373abf41dd506fdaac2ddf349e051219cf616b184b29",
+      "reconstructed actual preimage SHA-256": "c2d60d14db6028397720b5b3b45df13df32f6753926bb1e781087599c1c83f92",
+      "exact inverted selected tokens": 54
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet_pallas_sun1827_464b_466a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "ab529f27e961da872dd6f2ad5b5ed14aba4929996a4247294e287f86b86094be",
+      "reconstructed actual preimage SHA-256": "54faff17c2411775b422f56222d781e8468401d5ce22b9abdc525a009bf3c046",
+      "exact inverted selected tokens": 5
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/observations1827_1830_466b_467.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "2932fa534eecc3a574980b04e011d2b300d2d0c96a490d7f0fd27477bbe1ce51",
+      "reconstructed actual preimage SHA-256": "4b8516c06802e41f865e0dd3813c4c345f083e57e0c1b84a7d320b575ce69717",
+      "exact inverted selected tokens": 11
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/observations1832_1838_468.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "7894c78bbbd8ebdd3bce118c8bb448b68d752a82c828803dfee4815af5023bad",
+      "reconstructed actual preimage SHA-256": "e869a0457f5217c5c7b9fe61b9e1856f07c1dae8e12972cc3b8b33da33ddf36c",
+      "exact inverted selected tokens": 2
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/observations1838_1844_469_470.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "e9131077e06cf047db4d38e6427134763732ae29b8cf9b58d18d223e1061982e",
+      "reconstructed actual preimage SHA-256": "882d68ed03e8743f20989370af5da987326d9a4b3568f0ca613702a715fc892a",
+      "exact inverted selected tokens": 11
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet1844_471b_472a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "00afbdf43275516ac8886e0f11ec3f8fb40f3939c6791dc7e09e41071003cbf8",
+      "reconstructed actual preimage SHA-256": "20cbb4462da25480265dbca7b64255c26db72dc9e46c9a324de4d0a06b6e66bf",
+      "exact inverted selected tokens": 3
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet1844_472b_474a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "3223f70f25183b838bc6d1278c34989a64e4c823e320270729892940ab71d140",
+      "reconstructed actual preimage SHA-256": "a072155a23d4e7306aa59755891a8283bcb54322fff191a39ecdb9a07d7767c3",
+      "exact inverted selected tokens": 11
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet1844_474b_476a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "ca24f2d063f07d3a704762a95c912d46902ad6008f221e7ae9115ec36833d016",
+      "reconstructed actual preimage SHA-256": "858d735b7eaa93056f40a93267b22dfe846477a17a24ea02e866ee44ed56104f",
+      "exact inverted selected tokens": 13
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/comet_planet_476b.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "7758f22319f8de7bdd834dc9e98e5feb8a7be87979443a1501402c69a14d9186",
+      "reconstructed actual preimage SHA-256": "b73e4a5a389c88baaea018815632d41a3222e4d75631aa4e18e7ab3c096ffbb1",
+      "exact inverted selected tokens": 6
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/neptun_iris_477b_478.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "98aa621dff88ef6721b1fcd75baef2df1c4f9f71ab76b167714a858ca8ce91c2",
+      "reconstructed actual preimage SHA-256": "d9d1223070e4d34ca28075fc9e2803bf2094d0b67589fbd9f059fd747e07266b",
+      "exact inverted selected tokens": 6
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/iris_neptun_479.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "f111b110307de18c754ab7a16b311d16e64ae47117f0764877109519f8ff7540",
+      "reconstructed actual preimage SHA-256": "c2bfb1f23fa3df7b9b85c7afe3946e0f2050f4c8b09a82323c3359b33eb800fd",
+      "exact inverted selected tokens": 10
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/iris_letters_480.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "cad3b85ccc415e99ac2cfb5bb22e79139360a169b202a01539532498909fe6d8",
+      "reconstructed actual preimage SHA-256": "b4c77486667bae1545e3aa167c7b1baabe3e2670fd11dc3be41720b6ea4c6871",
+      "exact inverted selected tokens": 6
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/flora_481.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "4811b3cc0a87e629752a909044348bd11fef0a161cc3ceb421cd1d86b164c0d4",
+      "reconstructed actual preimage SHA-256": "eadf056c422d3f6d849acf0b434bf9c6aef636cedc2b88ce3cd5c4fbdff532e9",
+      "exact inverted selected tokens": 6
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/graham_482.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "4021af178faa1652980703d167acc935a1331cf71bed2e7c1ad4d4dba3ac2704",
+      "reconstructed actual preimage SHA-256": "09bcdb56bafa50a10ad7d6825f4fab97effc5c248b695c5cb4a0a5274cd7efa2",
+      "exact inverted selected tokens": 5
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/observations_483.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "dc02c1b3959df586c63e170b406295a8a266ee54ce792184bec425dc240143e8",
+      "reconstructed actual preimage SHA-256": "e3772c35c8cb62f595d865a5fd1aeb914aaed25722c380b7c52b425c83a114e4",
+      "exact inverted selected tokens": 8
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/eclipse_psyche_484_485.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "b220f40a89cafde544efeee8e0f067f6ebc1fbf98b3c01606785ad0a14a822bc",
+      "reconstructed actual preimage SHA-256": "5f3ba5ee6d91335b40a8857ca1734c42c845ea45ebb4455f4988176266dcc5f5",
+      "exact inverted selected tokens": 1
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/review_guessmann_491b_494a.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "bc103bf0b283df075345c97c9a4492a940df53d061c35d26b70263288401a7b8",
+      "reconstructed actual preimage SHA-256": "0b23468a3286aa7f9365bd8c1bb542c3f214448ba0cc5e30495fc63e81bb16fa",
+      "exact inverted selected tokens": 12
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/review_seeberg_503b_504.tex",
+      "observed partial phase": "p1-body",
+      "observed current SHA-256": "9aa03c32c2a0339c27c3c2aac2a6660024c2a67f34d4389ea0d9829b63f416d9",
+      "reconstructed actual preimage SHA-256": "491dde04d9c05f2d647139b7ef4c98ff88d2ca821958410a5d9a4030ac272abd",
+      "exact inverted selected tokens": 3
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/ehrenrettung_639b_643a.tex",
+      "observed partial phase": "p1-note",
+      "observed current SHA-256": "5f0844328654cb6379d2541030d8a9b24e1105b345d1344f99fa1de67244f29f",
+      "reconstructed actual preimage SHA-256": "52fb445267765d7f5d2fd79d4fb85fd1b5334af65f717c5deaf1a06668a33135",
+      "exact inverted selected tokens": 2
+    },
+    {
+      "file": "translations/volume_VI/english/sections/lindenau_nov_146_150.tex",
+      "observed partial phase": "p1-note",
+      "observed current SHA-256": "f30c09b42ae9d84bb904f4f1e24213c3593e598685a1f935cc27991038d5c10c",
+      "reconstructed actual preimage SHA-256": "a0004f17c6418f04239391fc280f8bd05aae4463ee205429fc2f535340f0e2a4",
+      "exact inverted selected tokens": 4
+    },
+    {
+      "file": "translations/volume_VI/english/sections/lindenau_aug_151_152.tex",
+      "observed partial phase": "p1-note",
+      "observed current SHA-256": "541c40f7ffafbad3ddf652b0a68b4487c92e3919365b55d4bf447639de95e7b2",
+      "reconstructed actual preimage SHA-256": "aa1dc8ccaa96a2f131555fdd4f97aa0430c3ad198a45170af6d11656a11b2ae7",
+      "exact inverted selected tokens": 1
+    },
+    {
+      "file": "translations/volume_VI/english/sections/ceres_204_209.tex",
+      "observed partial phase": "p1-note",
+      "observed current SHA-256": "0d8128379f63d39160fe4363e21106b457b78f7dba029765e3d648368779ca00",
+      "reconstructed actual preimage SHA-256": "03551e11002e080e95d3ae54b8217ce32d6e195fd73fefd185c67129377f3a89",
+      "exact inverted selected tokens": 1
+    },
+    {
+      "file": "translations/volume_VI/english/sections/bode_sep_228.tex",
+      "observed partial phase": "p1-note",
+      "observed current SHA-256": "4d97fd4f36c1717272c927fb6e54c2c9e28f56a540f9eceb9436c05539c5a3a8",
+      "reconstructed actual preimage SHA-256": "04080905c47aaf7ba0e20b87c1ec92b991ae1088b223cf167399befe30cc3a27",
+      "exact inverted selected tokens": 3
+    },
+    {
+      "file": "translations/volume_VI/english/sections/ehrenrettung_639b_643a.tex",
+      "observed partial phase": "p1-note",
+      "observed current SHA-256": "0a09cb953b76021047bf3d93ba13a6158c2fd1dc6d8112a5cddaee94ec698310",
+      "reconstructed actual preimage SHA-256": "96d532cfe8ec3b2ac97fa92bcc2aac1c0b3e7f0745f285e4ee9661c565f92b90",
+      "exact inverted selected tokens": 2
+    },
+    {
+      "file": "translations/volume_VI/german/sections/lindenau_nov_146_150.tex",
+      "observed partial phase": "p1-note",
+      "observed current SHA-256": "a0c02db63d51fab56da38c2bb7bf9bcda54df755459726f2dec7565ed8deaccd",
+      "reconstructed actual preimage SHA-256": "0028b2b5577472b77015fb93d72ec228fa93f0f64535a5d8452647a837e3d2de",
+      "exact inverted selected tokens": 4
+    },
+    {
+      "file": "translations/volume_VI/german/sections/lindenau_aug_151_152.tex",
+      "observed partial phase": "p1-note",
+      "observed current SHA-256": "b87d308de7b7110f9dd622d22790b9969f13eae938187373cbc11c009621a3ec",
+      "reconstructed actual preimage SHA-256": "0da38a685e5dae6791a43d5ccea64a35dcdb3ea604742ad287e944b646a0a7aa",
+      "exact inverted selected tokens": 1
+    },
+    {
+      "file": "translations/volume_VI/german/sections/ceres_204_209.tex",
+      "observed partial phase": "p1-note",
+      "observed current SHA-256": "fd5cf41f8e0f09416f5fec879cc827c04ead498b614e8b147fafec1f64162870",
+      "reconstructed actual preimage SHA-256": "f7ad61e8b39f08b95b4135f54f085f1832003b9f22e66e5050f51ba61143c17f",
+      "exact inverted selected tokens": 1
+    },
+    {
+      "file": "translations/volume_VI/german/sections/bode_sep_228.tex",
+      "observed partial phase": "p1-note",
+      "observed current SHA-256": "63b300ba1426b469ff486a45d8307d6dbff9818e8db793120808946bc77c350a",
+      "reconstructed actual preimage SHA-256": "e2332a5b732d2718119af44ff2131256b3ee8ee45f9ac4c6423f4b0c25631fb2",
+      "exact inverted selected tokens": 3
+    },
+    {
+      "file": "translations/volume_VI/german/sections/ehrenrettung_639b_643a.tex",
+      "observed partial phase": "p1-note",
+      "observed current SHA-256": "a1c01934a7d01b853d95c0a4a7d5494e8297201f766334dee78e408b5e9515a9",
+      "reconstructed actual preimage SHA-256": "f36072dc4c1dfcee2ddb8b58fc0d3d3a90be5089ce6be99f7ac1237c44f5a633",
+      "exact inverted selected tokens": 2
+    }
+  ]
+}

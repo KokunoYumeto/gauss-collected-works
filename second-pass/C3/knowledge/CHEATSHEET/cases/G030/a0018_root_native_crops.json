@@ -1,0 +1,26 @@
+[
+  {
+    "source": "scans/VI/VI_s0302.png",
+    "source SHA-256": "1f034cd955d002f0b8efc8e6bb01dd9759c9687d839e122f7267f5e79d39bc5b",
+    "crop": "out/knowledge/CHEATSHEET/cases/G030/VI302-motion-primary-native.png",
+    "native box": [
+      1790,
+      1000,
+      2320,
+      1240
+    ],
+    "crop SHA-256": "8262d44c0c54d4ba88c70690c974858fd0e19b1fccc8ce607ea84e39e209871a"
+  },
+  {
+    "source": "scans_second/VI/VI_grey_leaf0307_p297.jpg",
+    "source SHA-256": "dd389ffe5d5890af0db28fc9c3f200b88142fd8a5502b76d18e3def7ecb33e88",
+    "crop": "out/knowledge/CHEATSHEET/cases/G030/VI302-motion-grey-native.png",
+    "native box": [
+      1800,
+      850,
+      2350,
+      1080
+    ],
+    "crop SHA-256": "ff2bbfa21785a4034b0b613e8e9b2e1b17ab675e10b73ec116a9568bcf75fab7"
+  }
+]

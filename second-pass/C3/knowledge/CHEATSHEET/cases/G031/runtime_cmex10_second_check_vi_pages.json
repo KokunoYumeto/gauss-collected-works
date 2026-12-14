@@ -1,0 +1,42 @@
+{
+  "worker": "vi_pages",
+  "scope": "Independent diagnosis/map verification only; no edition mutation, PDF comparison, or successful-conversion claim.",
+  "observed failure": "The verbose driver found the cmex10 TFM, reported no valid font mapping, attempted an unavailable mf.base fallback, and terminated without a PDF.",
+  "official installed map line": "cmex10   CMEX10   <cmex10.pfb",
+  "current local map": "lcircle10 LCIRCLE10 <lcircle1.pfb\ncmex10   CMEX10   <cmex10.pfb\n",
+  "lookup": "kpsewhich under c3_tex_env resolves the local pdftex.map and the installed physical cmex10.pfb.",
+  "files": [
+    {
+      "file": "scratch/VI_runtime_font_diagnostic/xdvipdfmx_before.txt",
+      "SHA-256": "1aaecf1f6a06bde09dbcc7de5485ef1e22fd0204bea4d6ee5b296ff51ec1a060"
+    },
+    {
+      "file": "/usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmex10.tfm",
+      "SHA-256": "0890bccea1dd4d27f001ac30e86c63af35bc803e0557c35aafb1903c8d208e92"
+    },
+    {
+      "file": "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb",
+      "SHA-256": "791b31aa1db8608d0144b3a40fc0fe53383a60f6b00d0e8fd9f06ac4a11df8cb"
+    },
+    {
+      "file": "/usr/share/texlive/texmf-dist/fonts/map/dvips/amsfonts/cm.map",
+      "SHA-256": "fe2bdcbf7d33fd3e63443c3ee19d84abaaf2d9cff88593799b0f354e53c06df8"
+    },
+    {
+      "file": "texmf-c3/fonts/map/pdftex/c3/pdftex.map",
+      "SHA-256": "0fe2552a851fce7d1e4931d3319abdf93087008112f3f282752ad9c93d87bc7c"
+    }
+  ],
+  "follow-up certificate inspection": {
+    "receipt": "analysis/VI/runtime_font_diagnostic/receipt.json",
+    "receipt SHA-256": "222ba72889ecef77bd10ea9fba270371fc6644c4d0f8e86679487ee2d4a52151",
+    "all9 diagnostic hashes independently matched": true,
+    "exact map byte operation": "after = before + b\"cmex10   CMEX10   <cmex10.pfb\\n\"",
+    "same XDV SHA-256": "c04b7b3156ebe1fd3281f0d60538aa152f7e362d6e2e45357515b0778bc73d4c",
+    "recorded converter exit codes": [
+      1,
+      0
+    ],
+    "helper read": "The complete _ensure_runtime_font_map implementation was read: two exact entries, exclusive lock, preserve other bytes, reject conflicting/duplicate binding, atomic rename."
+  }
+}

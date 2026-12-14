@@ -1,0 +1,507 @@
+{
+  "worker": "root",
+  "volume": "VI",
+  "live current preambles": {
+    "original": {
+      "common path": "out/repo/original-language/volume-VI/edition-20261114/common.tex",
+      "common SHA-256": "cb48514cfc48419282b6709206e4a45c346b9a7b82fa70adedb116c52b165424",
+      "bindings": [
+        "prime=\\mathchar\"230",
+        "active@math@prime=macro:->^\\bgroup \\prim@s ",
+        "prim@s=macro:->\\prime \\futurelet \\@let@token \\pr@m@s ",
+        "pr@@@t=macro:#1#2->#2\\egroup ",
+        "phantom=macro:->\\protect \\phantom  ",
+        "ph@nt=macro:->\\ifmmode \\expandafter \\mathpalette \\expandafter \\mathph@nt \\else \\expandafter \\makeph@nt \\fi ",
+        "mathph@nt=macro:#1#2->\\setbox \\z@ \\hbox {$\\m@th #1{#2}$}\\finph@nt ",
+        "finph@nt=macro:->\\setbox \\tw@ \\null \\ifv@ \\ht \\tw@ \\ht \\z@ \\dp \\tw@ \\dp \\z@ \\fi \\ifh@ \\wd \\tw@ \\wd \\z@ \\fi \\leavevmode@ifvmode \\box \\tw@ ",
+        "apostrophe-mathcode=32768",
+        "apostrophe-catcode=12",
+        "textfont0=\"[lmroman10-regular.otf]/OT:script=latn;language=dflt;mapping=tex-text;\" at 10.95pt",
+        "textfont1=cmmi10 at 10.95pt",
+        "textfont2=cmsy10 at 10.95pt",
+        "scriptfont0=\"[lmroman10-regular.otf]/OT:script=latn;language=dflt;mapping=tex-text;\" at 8.0pt",
+        "scriptfont1=cmmi8",
+        "scriptfont2=cmsy8"
+      ],
+      "exact context occurrences": {
+        "h-square": [
+          {
+            "file": "original-language/volume-VI/edition-20261114/sections/poli_052_054.tex",
+            "count": 2
+          }
+        ],
+        "r-cube": [
+          {
+            "file": "original-language/volume-VI/edition-20261114/sections/summarische_153_170.tex",
+            "count": 5
+          }
+        ],
+        "R-cube": [
+          {
+            "file": "original-language/volume-VI/edition-20261114/sections/summarische_153_170.tex",
+            "count": 3
+          }
+        ],
+        "beta-square": [
+          {
+            "file": "original-language/volume-VI/edition-20261114/sections/summarische_153_170.tex",
+            "count": 1
+          }
+        ],
+        "theta-cube": [
+          {
+            "file": "original-language/volume-VI/edition-20261114/sections/chronometric1826_460b_464a.tex",
+            "count": 1
+          }
+        ],
+        "phantom476-ring": [
+          {
+            "file": "original-language/volume-VI/edition-20261114/sections/comet_planet_476b.tex",
+            "count": 2
+          }
+        ]
+      },
+      "combined occurrences": [
+        {
+          "file": "original-language/volume-VI/edition-20261114/sections/poli_052_054.tex",
+          "page": 54,
+          "line": 75,
+          "old": "'^2"
+        },
+        {
+          "file": "original-language/volume-VI/edition-20261114/sections/poli_052_054.tex",
+          "page": 54,
+          "line": 75,
+          "old": "'^2"
+        },
+        {
+          "file": "original-language/volume-VI/edition-20261114/sections/summarische_153_170.tex",
+          "page": 163,
+          "line": 390,
+          "old": "'^3"
+        },
+        {
+          "file": "original-language/volume-VI/edition-20261114/sections/summarische_153_170.tex",
+          "page": 163,
+          "line": 391,
+          "old": "'^3"
+        },
+        {
+          "file": "original-language/volume-VI/edition-20261114/sections/summarische_153_170.tex",
+          "page": 163,
+          "line": 400,
+          "old": "'^3"
+        },
+        {
+          "file": "original-language/volume-VI/edition-20261114/sections/summarische_153_170.tex",
+          "page": 163,
+          "line": 404,
+          "old": "'^3"
+        },
+        {
+          "file": "original-language/volume-VI/edition-20261114/sections/summarische_153_170.tex",
+          "page": 163,
+          "line": 411,
+          "old": "'^3"
+        },
+        {
+          "file": "original-language/volume-VI/edition-20261114/sections/summarische_153_170.tex",
+          "page": 163,
+          "line": 411,
+          "old": "'^3"
+        },
+        {
+          "file": "original-language/volume-VI/edition-20261114/sections/summarische_153_170.tex",
+          "page": 163,
+          "line": 418,
+          "old": "'^3"
+        },
+        {
+          "file": "original-language/volume-VI/edition-20261114/sections/summarische_153_170.tex",
+          "page": 163,
+          "line": 418,
+          "old": "'^3"
+        },
+        {
+          "file": "original-language/volume-VI/edition-20261114/sections/summarische_153_170.tex",
+          "page": 164,
+          "line": 442,
+          "old": "'^2"
+        },
+        {
+          "file": "original-language/volume-VI/edition-20261114/sections/chronometric1826_460b_464a.tex",
+          "page": 461,
+          "line": 123,
+          "old": "'^3"
+        }
+      ],
+      "active source override hits": [],
+      "artifacts": {
+        "root_vi_bindings_original.tex": "a783034f966500f9dc59870240fb4177e2a467e0c4a623512ed7cd417f54399c",
+        "root_vi_bindings_original.log": "41453b9eec63d319e22a56ed874c46378a6a881731f20b7dfc7beb880b4cd3b0",
+        "root_vi_bindings_original.pdf": "70a3955227ce09960bfb730343daa1bcd781ff5cb2514468c5f0e23fecf66a66"
+      }
+    },
+    "english": {
+      "common path": "out/repo/translations/volume_VI/english/common.tex",
+      "common SHA-256": "543e3384826f1ef56c56679d7261686451cebd0fef811974504d6d86b36e1503",
+      "bindings": [
+        "prime=\\mathchar\"230",
+        "active@math@prime=macro:->^\\bgroup \\prim@s ",
+        "prim@s=macro:->\\prime \\futurelet \\@let@token \\pr@m@s ",
+        "pr@@@t=macro:#1#2->#2\\egroup ",
+        "phantom=macro:->\\protect \\phantom  ",
+        "ph@nt=macro:->\\ifmmode \\expandafter \\mathpalette \\expandafter \\mathph@nt \\else \\expandafter \\makeph@nt \\fi ",
+        "mathph@nt=macro:#1#2->\\setbox \\z@ \\hbox {$\\m@th #1{#2}$}\\finph@nt ",
+        "finph@nt=macro:->\\setbox \\tw@ \\null \\ifv@ \\ht \\tw@ \\ht \\z@ \\dp \\tw@ \\dp \\z@ \\fi \\ifh@ \\wd \\tw@ \\wd \\z@ \\fi \\leavevmode@ifvmode \\box \\tw@ ",
+        "apostrophe-mathcode=32768",
+        "apostrophe-catcode=12",
+        "textfont0=\"[lmroman10-regular.otf]/OT:script=latn;language=dflt;mapping=tex-text;\" at 10.95pt",
+        "textfont1=cmmi10 at 10.95pt",
+        "textfont2=cmsy10 at 10.95pt",
+        "scriptfont0=\"[lmroman10-regular.otf]/OT:script=latn;language=dflt;mapping=tex-text;\" at 8.0pt",
+        "scriptfont1=cmmi8",
+        "scriptfont2=cmsy8"
+      ],
+      "exact context occurrences": {
+        "h-square": [
+          {
+            "file": "translations/volume_VI/english/sections/poli_052_054.tex",
+            "count": 2
+          }
+        ],
+        "r-cube": [
+          {
+            "file": "translations/volume_VI/english/sections/summarische_153_170.tex",
+            "count": 5
+          }
+        ],
+        "R-cube": [
+          {
+            "file": "translations/volume_VI/english/sections/summarische_153_170.tex",
+            "count": 3
+          }
+        ],
+        "beta-square": [
+          {
+            "file": "translations/volume_VI/english/sections/summarische_153_170.tex",
+            "count": 1
+          }
+        ],
+        "theta-cube": [
+          {
+            "file": "translations/volume_VI/english/sections/chronometric1826_460b_464a.tex",
+            "count": 1
+          }
+        ],
+        "phantom476-ring": [
+          {
+            "file": "translations/volume_VI/english/sections/leverrierfirst_476c.tex",
+            "count": 2
+          }
+        ]
+      },
+      "combined occurrences": [
+        {
+          "file": "translations/volume_VI/english/sections/poli_052_054.tex",
+          "page": 54,
+          "line": 60,
+          "old": "'^2"
+        },
+        {
+          "file": "translations/volume_VI/english/sections/poli_052_054.tex",
+          "page": 54,
+          "line": 60,
+          "old": "'^2"
+        },
+        {
+          "file": "translations/volume_VI/english/sections/summarische_153_170.tex",
+          "page": 163,
+          "line": 287,
+          "old": "'^3"
+        },
+        {
+          "file": "translations/volume_VI/english/sections/summarische_153_170.tex",
+          "page": 163,
+          "line": 288,
+          "old": "'^3"
+        },
+        {
+          "file": "translations/volume_VI/english/sections/summarische_153_170.tex",
+          "page": 163,
+          "line": 297,
+          "old": "'^3"
+        },
+        {
+          "file": "translations/volume_VI/english/sections/summarische_153_170.tex",
+          "page": 163,
+          "line": 301,
+          "old": "'^3"
+        },
+        {
+          "file": "translations/volume_VI/english/sections/summarische_153_170.tex",
+          "page": 163,
+          "line": 308,
+          "old": "'^3"
+        },
+        {
+          "file": "translations/volume_VI/english/sections/summarische_153_170.tex",
+          "page": 163,
+          "line": 308,
+          "old": "'^3"
+        },
+        {
+          "file": "translations/volume_VI/english/sections/summarische_153_170.tex",
+          "page": 163,
+          "line": 313,
+          "old": "'^3"
+        },
+        {
+          "file": "translations/volume_VI/english/sections/summarische_153_170.tex",
+          "page": 163,
+          "line": 313,
+          "old": "'^3"
+        },
+        {
+          "file": "translations/volume_VI/english/sections/summarische_153_170.tex",
+          "page": 164,
+          "line": 327,
+          "old": "'^2"
+        },
+        {
+          "file": "translations/volume_VI/english/sections/chronometric1826_460b_464a.tex",
+          "page": 461,
+          "line": 75,
+          "old": "'^3"
+        }
+      ],
+      "active source override hits": [],
+      "artifacts": {
+        "root_vi_bindings_english.tex": "b403547bd6b69b2a9d40985001d209fe613d855bc351cd77bc62d9a88e524f46",
+        "root_vi_bindings_english.log": "03a2d51275c74d8c52d46d4e2552adaee527db32389c0b77b1571835a2390c92",
+        "root_vi_bindings_english.pdf": "580ed10e44f6dc3019b4094efc81b0e0f368366074c6520bb40139befe22488c"
+      }
+    },
+    "german": {
+      "common path": "out/repo/translations/volume_VI/german/common.tex",
+      "common SHA-256": "f5c965c96ffd93635d71a2cfc5c9722af2541d7f64bc3f30006d8cae01f4fcf9",
+      "bindings": [
+        "prime=\\mathchar\"230",
+        "active@math@prime=macro:->^\\bgroup \\prim@s ",
+        "prim@s=macro:->\\prime \\futurelet \\@let@token \\pr@m@s ",
+        "pr@@@t=macro:#1#2->#2\\egroup ",
+        "phantom=macro:->\\protect \\phantom  ",
+        "ph@nt=macro:->\\ifmmode \\expandafter \\mathpalette \\expandafter \\mathph@nt \\else \\expandafter \\makeph@nt \\fi ",
+        "mathph@nt=macro:#1#2->\\setbox \\z@ \\hbox {$\\m@th #1{#2}$}\\finph@nt ",
+        "finph@nt=macro:->\\setbox \\tw@ \\null \\ifv@ \\ht \\tw@ \\ht \\z@ \\dp \\tw@ \\dp \\z@ \\fi \\ifh@ \\wd \\tw@ \\wd \\z@ \\fi \\leavevmode@ifvmode \\box \\tw@ ",
+        "apostrophe-mathcode=32768",
+        "apostrophe-catcode=12",
+        "textfont0=\"[lmroman10-regular.otf]/OT:script=latn;language=dflt;mapping=tex-text;\" at 10.95pt",
+        "textfont1=cmmi10 at 10.95pt",
+        "textfont2=cmsy10 at 10.95pt",
+        "scriptfont0=\"[lmroman10-regular.otf]/OT:script=latn;language=dflt;mapping=tex-text;\" at 8.0pt",
+        "scriptfont1=cmmi8",
+        "scriptfont2=cmsy8"
+      ],
+      "exact context occurrences": {
+        "h-square": [
+          {
+            "file": "translations/volume_VI/german/sections/poli_052_054.tex",
+            "count": 2
+          }
+        ],
+        "r-cube": [
+          {
+            "file": "translations/volume_VI/german/sections/summarische_153_170.tex",
+            "count": 5
+          }
+        ],
+        "R-cube": [
+          {
+            "file": "translations/volume_VI/german/sections/summarische_153_170.tex",
+            "count": 3
+          }
+        ],
+        "beta-square": [
+          {
+            "file": "translations/volume_VI/german/sections/summarische_153_170.tex",
+            "count": 1
+          }
+        ],
+        "theta-cube": [
+          {
+            "file": "translations/volume_VI/german/sections/chronometric1826_460b_464a.tex",
+            "count": 1
+          }
+        ],
+        "phantom476-ring": [
+          {
+            "file": "translations/volume_VI/german/sections/leverrierfirst_476c.tex",
+            "count": 2
+          }
+        ]
+      },
+      "combined occurrences": [
+        {
+          "file": "translations/volume_VI/german/sections/poli_052_054.tex",
+          "page": 54,
+          "line": 56,
+          "old": "'^2"
+        },
+        {
+          "file": "translations/volume_VI/german/sections/poli_052_054.tex",
+          "page": 54,
+          "line": 56,
+          "old": "'^2"
+        },
+        {
+          "file": "translations/volume_VI/german/sections/summarische_153_170.tex",
+          "page": 163,
+          "line": 287,
+          "old": "'^3"
+        },
+        {
+          "file": "translations/volume_VI/german/sections/summarische_153_170.tex",
+          "page": 163,
+          "line": 288,
+          "old": "'^3"
+        },
+        {
+          "file": "translations/volume_VI/german/sections/summarische_153_170.tex",
+          "page": 163,
+          "line": 297,
+          "old": "'^3"
+        },
+        {
+          "file": "translations/volume_VI/german/sections/summarische_153_170.tex",
+          "page": 163,
+          "line": 301,
+          "old": "'^3"
+        },
+        {
+          "file": "translations/volume_VI/german/sections/summarische_153_170.tex",
+          "page": 163,
+          "line": 308,
+          "old": "'^3"
+        },
+        {
+          "file": "translations/volume_VI/german/sections/summarische_153_170.tex",
+          "page": 163,
+          "line": 308,
+          "old": "'^3"
+        },
+        {
+          "file": "translations/volume_VI/german/sections/summarische_153_170.tex",
+          "page": 163,
+          "line": 313,
+          "old": "'^3"
+        },
+        {
+          "file": "translations/volume_VI/german/sections/summarische_153_170.tex",
+          "page": 163,
+          "line": 313,
+          "old": "'^3"
+        },
+        {
+          "file": "translations/volume_VI/german/sections/summarische_153_170.tex",
+          "page": 164,
+          "line": 327,
+          "old": "'^2"
+        },
+        {
+          "file": "translations/volume_VI/german/sections/chronometric1826_460b_464a.tex",
+          "page": 461,
+          "line": 77,
+          "old": "'^3"
+        }
+      ],
+      "active source override hits": [],
+      "artifacts": {
+        "root_vi_bindings_german.tex": "0112d7fffa40da3de336330cde4889f22edc898855857456a02110a8beb5f37a",
+        "root_vi_bindings_german.log": "c461119c93437f2948b6b316ef9c531b2a058e4fa9923a4aa0de7c39db01858b",
+        "root_vi_bindings_german.pdf": "a718c13900b0c2dce6dc2513a49c7723b0c273fce648975b0e936a0f3f916e15"
+      }
+    }
+  },
+  "pairs": [
+    {
+      "id": "h-square",
+      "old": "h'^2",
+      "new": "h^{\\prime2}",
+      "identical actual inner node lines": [
+        "....\\OML/cmm/m/it/10.95 h",
+        "....\\hbox(5.15556+0.0)x7.05562, shifted -3.97366",
+        ".....\\OMS/cmsy/m/n/8 0",
+        ".....\\OT1/cmr/m/n/8 2"
+      ],
+      "identical dimensions": "wd=13.36455pt; ht=9.12923pt; dp=0.0pt"
+    },
+    {
+      "id": "r-cube",
+      "old": "r'^3",
+      "new": "r^{\\prime3}",
+      "identical actual inner node lines": [
+        "....\\OML/cmm/m/it/10.95 r",
+        "....\\kern0.30417",
+        "....\\hbox(5.15556+0.0)x7.05562, shifted -3.97366",
+        ".....\\OMS/cmsy/m/n/8 0",
+        ".....\\OT1/cmr/m/n/8 3"
+      ],
+      "identical dimensions": "wd=12.29997pt; ht=9.12923pt; dp=0.0pt"
+    },
+    {
+      "id": "R-cube",
+      "old": "R'^3",
+      "new": "R^{\\prime3}",
+      "identical actual inner node lines": [
+        "....\\OML/cmm/m/it/10.95 R",
+        "....\\kern0.0846",
+        "....\\hbox(5.15556+0.0)x7.05562, shifted -3.97366",
+        ".....\\OMS/cmsy/m/n/8 0",
+        ".....\\OT1/cmr/m/n/8 3"
+      ],
+      "identical dimensions": "wd=15.45442pt; ht=9.12923pt; dp=0.0pt"
+    },
+    {
+      "id": "beta-square",
+      "old": "\\beta'^2",
+      "new": "\\beta^{\\prime2}",
+      "identical actual inner node lines": [
+        "....\\OML/cmm/m/it/10.95 ^^L",
+        "....\\kern0.57791",
+        "....\\hbox(5.15556+0.0)x7.05562, shifted -3.97366",
+        ".....\\OMS/cmsy/m/n/8 0",
+        ".....\\OT1/cmr/m/n/8 2"
+      ],
+      "identical dimensions": "wd=13.82713pt; ht=9.12923pt; dp=2.12917pt"
+    },
+    {
+      "id": "theta-cube",
+      "old": "\\theta'^3",
+      "new": "\\theta^{\\prime3}",
+      "identical actual inner node lines": [
+        "....\\OML/cmm/m/it/10.95 ^^R",
+        "....\\kern0.30417",
+        "....\\hbox(5.15556+0.0)x7.05562, shifted -3.97366",
+        ".....\\OMS/cmsy/m/n/8 0",
+        ".....\\OT1/cmr/m/n/8 3"
+      ],
+      "identical dimensions": "wd=12.5002pt; ht=9.12923pt; dp=0.0pt"
+    },
+    {
+      "id": "phantom476-ring",
+      "old": "\\phantom{13^\\circ\\ }",
+      "new": "\\phantom{13^{\\circ}\\ }",
+      "identical actual inner node lines": [
+        "....\\hbox(7.62646+0.0)x19.34642"
+      ],
+      "identical dimensions": "wd=19.34642pt; ht=7.62646pt; dp=0.0pt"
+    }
+  ],
+  "prior G028 receipt SHA-256": "798b5e7346fe4fa57a007f0fb1327c550f2fb605944a2f79bfe710e1bfcf805a",
+  "kernel SHA-256": "8420904f06764a8cc2ec81e13215c22fec8e599c269160dcc02ad84507851f32",
+  "atom map": "The active apostrophe opens one superscript group. prim@s adds one prime atom per apostrophe; pr@@@t appends the immediately following explicit superscript argument to that same group. The five concrete VI combined forms here have identical math node lines and dimensions before and after the established mapper.",
+  "phantom map": "The actual VI 476 wrapper produces one empty hbox with the same width, height and depth for the two spellings. Neither hidden ring receives native-ink reading credit.",
+  "prior concrete forms reused": "G025 records one through six primes, empty-base primes, an explicit prime, zero and ring braces, prime followed by 2, 3, 4 and ti, scriptstyle and subscript cases. The sixteen actual VI bindings equal the checked G028 bindings, whose kernel hash is unchanged.",
+  "scope": "Three live VI preambles and six concrete node pairs. No native-image, whole-page, or edition-build credit."
+}

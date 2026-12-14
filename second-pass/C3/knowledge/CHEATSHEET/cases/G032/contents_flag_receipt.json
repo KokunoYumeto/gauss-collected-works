@@ -1,0 +1,113 @@
+{
+  "worker": "vi_pages",
+  "places": {
+    "P0173": [
+      "english",
+      666,
+      "corrected",
+      "The first seven observed-planet/star entries and the following review titles were read on all six native crops. Native first Grahm differs from the next Graham; the first original name is corrected to the target spelling. French/Latin titles remain quoted titles. The final Voyage title uses the plain grey Magnetisme reading, already present in both targets."
+    ],
+    "P0187": [
+      "german",
+      666,
+      "right as it stands",
+      "The German counterpart contains the seven short observation entries, the review heading and every following title/date reference. It already distinguishes Grahm from Graham and already has Magnetisme. The two original repairs are recorded once under P0173; this counterpart has no additional edit."
+    ],
+    "P0174": [
+      "english",
+      667,
+      "corrected",
+      "The opening Connoissance title, Latin review titles, Pasquich two-part title, and the final De Zach title opening are present in English. Native Decbr. 14 replaces the original r4, and the grey plain theoretica replaces the original accented c; English and German already give both selected readings. The printed Connoissance 1811 reference 327 is retained."
+    ],
+    "P0188": [
+      "german",
+      667,
+      "right as it stands",
+      "The German counterpart retains the quoted French Connoissance, de Rossel and Nouet titles and the Latin Seyffer/Pasquich titles. It already has date 14 and plain theoretica. Its De Zach entry continues across SourceLeaf668 without dropping the native quatorze cent/quatre étoiles boundary; source repairs belong to P0174."
+    ],
+    "P0175": [
+      "english",
+      668,
+      "right as it stands",
+      "The flagged quatre étoiles phrase completes the De Zach title begun on native 667. The English entry joins both printed portions in order and carries its 1812 December 7/page546 reference. Native Carlini/Brioschi astronomische, Pond Jear and Mollweide 1813 followed by a raised apostrophe are retained in the corresponding title text; French, Italian and Latin quotations account for the language flag."
+    ],
+    "P0189": [
+      "german",
+      668,
+      "right as it stands",
+      "All six native contents crops were compared with the German entries, including the De Zach continuation, Carlini titles and final Carlini entry for1817/page601. The native quoted French astronomical-table wording is present intact; German descriptive entries and date words are translated. The paired English result introduces no edition change."
+    ],
+    "P0176": [
+      "english",
+      669,
+      "right as it stands",
+      "The six native crops contain 26 entries, from Delambre through Bemerkungen von Schering, and the Göttingen/Dieterich/W. Fr. Kaestner imprint. The English file has exactly26 ordered GaussContentsEntry arguments and all25 page references in matching order. The exact original-to-English-to-German entry map and argument-emitting macro definitions are recorded; no title or entry is missing."
+    ],
+    "P0190": [
+      "german",
+      669,
+      "right as it stands",
+      "Delambre’s Tables écliptiques des satellites de Jupiter and Prosperin’s Nova acta regiae societatis scientiarum Upsaliensis are quoted titles on the native leaf. German retains these, alongside Piazzi, Hallaschka, French Connaissance and the quoted English Herschel/South and Tobias Mayer titles. Its descriptive Gerling, Pasquich and final Schering entries and printer imprint are present."
+    ],
+    "P0191": [
+      "german",
+      669,
+      "right as it stands",
+      "The German file supplies all26 ordered entry arguments, all25 page-reference arguments, and the three-line printer imprint seen in the six native crops. Entry23 is the Beer/Mädler title without its own date/reference, followed by entry24 Fragments and its1841 August30/page652 reference, exactly preserving that association. The short-count flag does not identify a missing entry."
+    ]
+  },
+  "original changes": [
+    {
+      "place": "P0173",
+      "scan page": 666,
+      "file": "original-language/volume-VI/edition-20261114/sections/contents666.tex",
+      "line": 8,
+      "before": "[\\textsc{Graham}'s Planet beobachtet]",
+      "after": "[\\textsc{Grahm}'s Planet beobachtet]",
+      "finding": "The first native entry has G R A H M; the following entry separately has G R A H A M. Both targets already distinguish these names."
+    },
+    {
+      "place": "P0173",
+      "scan page": 666,
+      "file": "original-language/volume-VI/edition-20261114/sections/contents666.tex",
+      "line": 32,
+      "before": "Mag,netisme",
+      "after": "Magnetisme",
+      "finding": "The principal has a detached low comma-like trace immediately before the line-opening netisme. The matched grey witness has clear unmarked space before n and plain netisme. The unpunctuated grey reading is selected; the visible witness difference is retained in VARIANTS."
+    },
+    {
+      "place": "P0174",
+      "scan page": 667,
+      "file": "original-language/volume-VI/edition-20261114/sections/contents667_668.tex",
+      "line": 19,
+      "before": "theoretića",
+      "after": "theoretica",
+      "finding": "The principal has a detached rising trace above c. The matched grey witness has plain c and clear space above it. The plain grey reading is selected; the visible witness difference is retained in VARIANTS."
+    },
+    {
+      "place": "P0174",
+      "scan page": 667,
+      "file": "original-language/volume-VI/edition-20261114/sections/contents667_668.tex",
+      "line": 21,
+      "before": "1811 Decbr. r4",
+      "after": "1811 Decbr. 14",
+      "finding": "Native scan 667 beside Connoissance for 1812 prints a numeral 1 followed by 4, agreeing with the existing date 14 in both targets."
+    }
+  ],
+  "edition file hashes": [
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/contents666.tex",
+      "before SHA-256": "8e3e3b9e02f431edc39d544a80889c7cb86c289c6ed9d410341bfaa5c198fb4c",
+      "after SHA-256": "c1d2c76401ff4b51310f8b1a58d7305af8e3c5bc4fa08dfc4216759f8fb98faa"
+    },
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/contents667_668.tex",
+      "before SHA-256": "109c62487df15f2fb70f7c81a14bb8e60d2167750efe7cb6e310b72194bd7f08",
+      "after SHA-256": "55f646a9a8e11fc2433cb7afc3e33868760776eb06f8c1d9df8de41e4e55017c"
+    }
+  ],
+  "native images actually opened": 24,
+  "tight principal/grey images actually opened": 4,
+  "independent reading": "Root opened the Grahm and date14 contexts and all four tight trace images; each exact original edit was approved from those actual views.",
+  "target mutations": 0
+}

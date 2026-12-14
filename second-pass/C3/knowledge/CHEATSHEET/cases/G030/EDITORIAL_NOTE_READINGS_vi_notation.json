@@ -1,0 +1,139 @@
+{
+  "volume": "VI",
+  "worker": "vi_notation",
+  "scope": "The complete English and German bode1812may5_sources and bode1815aug_sources note files, four complete files. All prose, links, attributions and candidate math spans actually read. No cited first-print image was opened in this textual mapping task.",
+  "files": [
+    {
+      "file": "translations/volume_VI/english/sections/bode1812may5_sources.tex",
+      "edition": "english",
+      "file sha256": "6e03aa18950a47cf7a3d26de41e4101c9a1732211c11e774a3cd1cc313d76c8e",
+      "bytes": 1742,
+      "whole file actually read by": "vi_notation",
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "exact note math": "$+5''4$",
+          "attribution": "Astronomisches Jahrbuch1815 (Berlin1812), printed193, as explicitly attributed by this note; no first-print image reading claimed.",
+          "candidate math ordinal": 1,
+          "note start": 1515,
+          "note end": 1522,
+          "note line": 5,
+          "native reading claimed": false,
+          "source scan": null,
+          "propagation": "Preserve the quoted atom and numerals; only the separately proved identical TeX encoding may change. No preceding SourceLeaf contour is inherited."
+        },
+        {
+          "role": "collected source quotation",
+          "exact note math": "$+3''4$",
+          "source file": "original-language/volume-VI/edition-20261114/sections/bode_may5_1812_356b_359a.tex",
+          "source line": 86,
+          "source scan": 358,
+          "exact source component": "+3''4",
+          "candidate math ordinal": 2,
+          "note start": 1624,
+          "note end": 1631,
+          "note line": 5,
+          "native reading claimed": false,
+          "source file sha256": "2179d0c4effc0e86729031e690e4a368998de84ac773e9a5ee9a613de2c856bb",
+          "source line exact": "Dec. 9 & $-5''0$ & $+3''4$ & Jan. 3 & $-6''5$ & $+0''3$ \\\\",
+          "source component count on line": 1,
+          "mapping scope": "Same literal numeral and selected sign positions; explicit spacing differences remain in their exact raw spans. Actual collected-source contour evidence is separately linked."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/english/sections/bode1815aug_sources.tex",
+      "edition": "english",
+      "file sha256": "6a0920b291cb39fb90d5f283390528213e6722a05057f28c29f641ee02385887",
+      "bytes": 2108,
+      "whole file actually read by": "vi_notation",
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "collected source quotation",
+          "exact note math": "$83^\\circ\\,26'\\,21''$",
+          "source file": "original-language/volume-VI/edition-20261114/sections/gauss_bode_august1815_392b_394a.tex",
+          "source line": 96,
+          "source scan": 394,
+          "exact source component": "83^\\circ\\;26'\\;21''",
+          "candidate math ordinal": 1,
+          "note start": 1890,
+          "note end": 1911,
+          "note line": 6,
+          "native reading claimed": false,
+          "source file sha256": "42b80688652025f30cd722578e7c552b2ad25ebbc41715880e5b67549a0bf9fc",
+          "source line exact": "Aufsteigender Knoten & $.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.$ & $83^\\circ\\;26'\\;21''$\\\\",
+          "source component count on line": 1,
+          "mapping scope": "Same literal numeral and selected sign positions; explicit spacing differences remain in their exact raw spans. Actual collected-source contour evidence is separately linked."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/bode1812may5_sources.tex",
+      "edition": "german",
+      "file sha256": "80d5bff621f711f41a8b1b39f9328840e61fade06b6bbecb49549d6c76c84774",
+      "bytes": 1809,
+      "whole file actually read by": "vi_notation",
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "exact note math": "$+5''4$",
+          "attribution": "Astronomisches Jahrbuch1815 (Berlin1812), printed193, as explicitly attributed by this note; no first-print image reading claimed.",
+          "candidate math ordinal": 1,
+          "note start": 1635,
+          "note end": 1642,
+          "note line": 5,
+          "native reading claimed": false,
+          "source scan": null,
+          "propagation": "Preserve the quoted atom and numerals; only the separately proved identical TeX encoding may change. No preceding SourceLeaf contour is inherited."
+        },
+        {
+          "role": "collected source quotation",
+          "exact note math": "$+3''4$",
+          "source file": "original-language/volume-VI/edition-20261114/sections/bode_may5_1812_356b_359a.tex",
+          "source line": 86,
+          "source scan": 358,
+          "exact source component": "+3''4",
+          "candidate math ordinal": 2,
+          "note start": 1709,
+          "note end": 1716,
+          "note line": 5,
+          "native reading claimed": false,
+          "source file sha256": "2179d0c4effc0e86729031e690e4a368998de84ac773e9a5ee9a613de2c856bb",
+          "source line exact": "Dec. 9 & $-5''0$ & $+3''4$ & Jan. 3 & $-6''5$ & $+0''3$ \\\\",
+          "source component count on line": 1,
+          "mapping scope": "Same literal numeral and selected sign positions; explicit spacing differences remain in their exact raw spans. Actual collected-source contour evidence is separately linked."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/bode1815aug_sources.tex",
+      "edition": "german",
+      "file sha256": "4d3fd0928102e2b1d40f0667a6fa4f99dc6bda2fdac78c9d3f31d1a9ff6c7d68",
+      "bytes": 2139,
+      "whole file actually read by": "vi_notation",
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "collected source quotation",
+          "exact note math": "$83^\\circ\\,26'\\,21''$",
+          "source file": "original-language/volume-VI/edition-20261114/sections/gauss_bode_august1815_392b_394a.tex",
+          "source line": 96,
+          "source scan": 394,
+          "exact source component": "83^\\circ\\;26'\\;21''",
+          "candidate math ordinal": 1,
+          "note start": 1925,
+          "note end": 1946,
+          "note line": 6,
+          "native reading claimed": false,
+          "source file sha256": "42b80688652025f30cd722578e7c552b2ad25ebbc41715880e5b67549a0bf9fc",
+          "source line exact": "Aufsteigender Knoten & $.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.$ & $83^\\circ\\;26'\\;21''$\\\\",
+          "source component count on line": 1,
+          "mapping scope": "Same literal numeral and selected sign positions; explicit spacing differences remain in their exact raw spans. Actual collected-source contour evidence is separately linked."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "volume": "VI",
+  "worker": "vi_notation",
+  "observed failure file": "original-language/volume-VI/edition-20261114/sections/juno_comets_268b_271.tex",
+  "line": 66,
+  "exact failing line": "\\multicolumn{2}{l}{$\\left.\\begin{array}{lr}\\text{\\AscendingNode\\ 1805 . . . . . . . . . . . . . .}&171\\ 4\\ 15.6\\\\\\text{Sonnenferne . . . . . . . . . . . . .}&233\\ 11\\ 39\\end{array}\\right\\}\\begin{array}{l}\\text{siderisch ruhend}\\\\\\text{vorausgesetzt}\\end{array}$} \\\\",
+  "line identical to supplied original": true,
+  "notation token map touches failing line": false,
+  "common path": "out/repo/original-language/volume-VI/edition-20261114/common.tex",
+  "common SHA-256 before source repair": "cb48514cfc48419282b6709206e4a45c346b9a7b82fa70adedb116c52b165424",
+  "current exact definition": "\\newcommand{\\AscendingNode}{\\mathord{\\text{\\mdseries\\AstroSymbols\\symbol{\"260A}}}}",
+  "proposed exact local definition": "\\newcommand{\\AscendingNode}{\\ensuremath{\\mathord{\\text{\\mdseries\\AstroSymbols\\symbol{\"260A}}}}}",
+  "actual failed current text-mode specimen": {
+    "return code": 1,
+    "artifacts": {
+      "vi_ascending_textmode_failure.tex": "5f4ff4aea25b26af1071722220a1f4b601fdfecb9ab4007ce2cff6427d3a37d6",
+      "vi_ascending_textmode_failure.log": "0cf91101b5621040917efa39295c09b4ac693091d366dd6b29f16918c46e271f"
+    }
+  },
+  "actual successful mode-safe specimen": {
+    "return code": 0,
+    "artifacts": {
+      "vi_ascending_ensuremath_proof.tex": "a55733b4849218e1e4eb5f4da99432a5db64cbb9d4ec3a98d496ee8ca4f91eee",
+      "vi_ascending_ensuremath_proof.log": "9b721b9744f1638bd2e5da8bc5924e694a3c198000967b2eb8f3ce22cfea0344",
+      "vi_ascending_ensuremath_proof.pdf": "a87e4dfea577ff984452a0183f38fda608ff2326429c48b9252d6100777740ad"
+    }
+  },
+  "actual identical math inner nodes": [
+    "....\\hbox(7.9612+0.0)x9.7256",
+    ".....\\hbox(7.9612+0.0)x9.7256",
+    "......\\TU/DejaVuSans.ttf(0)/m/n/10.95 ☊"
+  ],
+  "actual identical dimensions": "wd=9.7256pt; ht=7.9612pt; dp=0.0pt",
+  "concrete text-box call sites": [
+    {
+      "edition": "original",
+      "file": "original-language/volume-VI/edition-20261114/sections/juno_comets_268b_271.tex",
+      "line": 66,
+      "macro": "AscendingNode",
+      "exact enclosing text box": "\\text{\\AscendingNode\\ 1805 . . . . . . . . . . . . . .}",
+      "file SHA-256": "2f3929b5a089c295372a1d608f8b0ae81e7119ec3e7cf685e3acbed48c52e9e1"
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_VI/english/sections/juno_v_268b_270a.tex",
+      "line": 59,
+      "macro": "AscendingNode",
+      "exact enclosing text box": "\\text{\\AscendingNode\\ 1805 . . . . . . . . . . . . . .}",
+      "file SHA-256": "2ce22c40b2b4d3b88b6435fadb81ffcdf68e02b3f5b7104098b8234977aaa607"
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_VI/german/sections/juno_v_268b_270a.tex",
+      "line": 59,
+      "macro": "AscendingNode",
+      "exact enclosing text box": "\\text{\\AscendingNode\\ 1805 . . . . . . . . . . . . . .}",
+      "file SHA-256": "0f34999c3fa670422932896d3b14a44a74a9ab1d303882d38be997910c1d6c51"
+    }
+  ],
+  "text-box call counts by macro": {
+    "AscendingNode": 3
+  },
+  "scope": "One actual macro boundary repair. Exact text-box calls in the active VI input graphs were inspected mechanically; the entries supply concrete call sites. This diagnostic does not change an edition file or assert a new native reading.",
+  "outer-call audit": {
+    "method": "Exact TeX control-token scan consumes control symbols such as double backslash before matching names. Declared alias-definition bodies and explicit math regions are separate. The concrete nested text-box calls remain listed above.",
+    "canonical macro names": [
+      "Aquarius",
+      "AscendingNode",
+      "Ceres",
+      "CeresReversed",
+      "DescendingNode",
+      "Earth",
+      "Juno",
+      "Jupiter",
+      "Mercury",
+      "MoonLeft",
+      "Opposition",
+      "Pallas",
+      "Taurus",
+      "Virgo",
+      "varbeta"
+    ],
+    "canonical tokens in noncommon alias definition bodies": 87,
+    "nondefinition canonical calls outside explicit math": []
+  }
+}

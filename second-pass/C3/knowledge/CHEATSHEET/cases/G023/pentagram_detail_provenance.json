@@ -1,0 +1,53 @@
+[
+  {
+    "file": "III490_top_band_native.png",
+    "source": "scans/III/III_s0490.png",
+    "source SHA-256": "f83e3deac62c2cc114bd9d5fa4d39afae9f2209108f1675fdff8df57e171bcca",
+    "box": [
+      730,
+      1600,
+      2000,
+      2220
+    ],
+    "nearest scale": 1,
+    "SHA-256": "3cb78b1311ead9faa889f49466d45a186b065005f36cd34ab629aa06f0713e71",
+    "dimensions": [
+      1270,
+      620
+    ]
+  },
+  {
+    "file": "III490_Rgap5_native4x.png",
+    "source": "scans/III/III_s0490.png",
+    "source SHA-256": "f83e3deac62c2cc114bd9d5fa4d39afae9f2209108f1675fdff8df57e171bcca",
+    "box": [
+      1010,
+      2220,
+      1120,
+      2350
+    ],
+    "nearest scale": 4,
+    "SHA-256": "4d9fe82ee0dd273da53bd4d52b554ae948fcc4b0e6386c06b3c4cfd0997c8873",
+    "dimensions": [
+      440,
+      520
+    ]
+  },
+  {
+    "file": "III490_Rminus5_grey4x.png",
+    "source": "scans_second/III/III_grey_leaf0495_p481.jpg",
+    "source SHA-256": "35a56cead7d4b2abf57bdb82a4e61af452e03dc891119366f310f510e3a79474",
+    "box": [
+      790,
+      2350,
+      930,
+      2540
+    ],
+    "nearest scale": 4,
+    "SHA-256": "c1c2e5ef3bd634966a79c8ad8a857e7d18d6bf5eb59b0847e23c1eb093f1c7a0",
+    "dimensions": [
+      560,
+      760
+    ]
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "primary reader": "ii_pages",
+  "second reader": "root",
+  "source leaf": 353,
+  "native image": "knowledge/CHEATSHEET/cases/G021/II353-top-left-second.png",
+  "native SHA-256": "acf37c7797546d8ea4edf6c06bd460bc3f3f2e2e9d84903bb63f8b3aac497845",
+  "reading": "The two leading signs before \\(\\xi\\) and \\(\\eta\\) have a curled upper head and closed lower bowl. Their exact mapping is \\(\\beta\\xi\\mapsto\\varbeta\\xi\\) and \\(\\beta\\eta\\mapsto\\varbeta\\eta\\), retaining every other atom in the aligned display.",
+  "scope": "Only the two complete leading beta signs in the four-identity display on native353.",
+  "files": [
+    {
+      "edition": "original",
+      "file": "original-language/volume-II/sections/biquadratic_351_355.tex",
+      "line": 112,
+      "before SHA-256": "53b6092c74c7aa205f9d9f65c5de46df7d3f6ab437feafc6be0d834aceab0a77",
+      "after SHA-256": "502074669324a94e048a76951dcc404f65aac35d01f2a8270a9cb5d3a0f4ebc8",
+      "before": "\\[\r\n\\begin{aligned}\r\n\\beta\\xi&=-Bx+bX=Ay-aY\\\\\r\n\\beta\\eta&=-Ax+aX=-By+bY\\\\\r\n\\alpha\\xi&=Ax+aY=By+aX\\\\\r\n\\alpha\\eta&=-Bx+aY=Ay-bX\r\n\\end{aligned}\r\n\\]",
+      "after": "\\[\r\n\\begin{aligned}\r\n\\varbeta\\xi&=-Bx+bX=Ay-aY\\\\\r\n\\varbeta\\eta&=-Ax+aX=-By+bY\\\\\r\n\\alpha\\xi&=Ax+aY=By+aX\\\\\r\n\\alpha\\eta&=-Bx+aY=Ay-bX\r\n\\end{aligned}\r\n\\]",
+      "glyph changes": 2,
+      "math fragments": 1,
+      "inverse exact": true
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_II/english/sections/postbiquad_IV_1_5.tex",
+      "line": 28,
+      "before SHA-256": "578cb7815674e931021198cf74d4c916c91242369316d95e1f767e690b1c8bc3",
+      "after SHA-256": "a0569fadce2336ab5695f6ec2e593f852a2726f493bd53186d064d0b2ea4a2b0",
+      "before": "\\[\r\n\\begin{aligned}\r\n\\beta\\xi&=-Bx+bX=Ay-aY\\\\\r\n\\beta\\eta&=-Ax+aX=-By+bY\\\\\r\n\\alpha\\xi&=Ax+aY=By+aX\\\\\r\n\\alpha\\eta&=-Bx+aY=Ay-bX\r\n\\end{aligned}\r\n\\]",
+      "after": "\\[\r\n\\begin{aligned}\r\n\\varbeta\\xi&=-Bx+bX=Ay-aY\\\\\r\n\\varbeta\\eta&=-Ax+aX=-By+bY\\\\\r\n\\alpha\\xi&=Ax+aY=By+aX\\\\\r\n\\alpha\\eta&=-Bx+aY=Ay-bX\r\n\\end{aligned}\r\n\\]",
+      "glyph changes": 2,
+      "math fragments": 1,
+      "inverse exact": true
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_II/german/sections/postbiquad_IV_1_5.tex",
+      "line": 28,
+      "before SHA-256": "4832405e30668592bcfedd50038c620992191b78d98b91aa07032852ec422c84",
+      "after SHA-256": "0d6d3104227986a4be759a567e8bcc38f4aad6237799ececa909067ada14c410",
+      "before": "\\[\r\n\\begin{aligned}\r\n\\beta\\xi&=-Bx+bX=Ay-aY\\\\\r\n\\beta\\eta&=-Ax+aX=-By+bY\\\\\r\n\\alpha\\xi&=Ax+aY=By+aX\\\\\r\n\\alpha\\eta&=-Bx+aY=Ay-bX\r\n\\end{aligned}\r\n\\]",
+      "after": "\\[\r\n\\begin{aligned}\r\n\\varbeta\\xi&=-Bx+bX=Ay-aY\\\\\r\n\\varbeta\\eta&=-Ax+aX=-By+bY\\\\\r\n\\alpha\\xi&=Ax+aY=By+aX\\\\\r\n\\alpha\\eta&=-Bx+aY=Ay-bX\r\n\\end{aligned}\r\n\\]",
+      "glyph changes": 2,
+      "math fragments": 1,
+      "inverse exact": true
+    }
+  ]
+}

@@ -19,12 +19,28 @@
 \widowpenalty=10000\clubpenalty=10000\displaywidowpenalty=10000
 \raggedbottom
 
-\newfontfamily\AstroSymbols{Segoe UI Symbol}
-\newcommand{\AscendingNode}{\text{\mdseries\AstroSymbols ☊}}
+\newfontfamily\AstroSymbols{DejaVuSans.ttf}
+\newcommand{\AscendingNode}{\ensuremath{\mathord{\text{\mdseries\AstroSymbols\symbol{"260A}}}}}
 \newcommand{\MeanMotionGlyph}{\mathord{7}}
 
-\newfontfamily\LatitudeSymbols{Times New Roman}
-\newcommand{\ApproxBeta}{\text{\mdseries\LatitudeSymbols β}}
-\newcommand{\ObservedBeta}{\text{\mdseries\LatitudeSymbols ϐ}}
+\newfontfamily\LatitudeSymbols{FreeSerif}
+\newcommand{\ApproxBeta}{\beta}
+\newcommand{\ObservedBeta}{\varbeta}
 
-\newcommand{\DescendingNode}{\text{\mdseries\AstroSymbols ☋}}
+\newcommand{\DescendingNode}{\mathord{\text{\mdseries\AstroSymbols\symbol{"260B}}}}
+
+% C3 G031: glyph identities read on the native pages; free vector fonts.
+\newcommand{\varbeta}{\mathord{\text{\mdseries\LatitudeSymbols\symbol{"03D0}}}}
+\newcommand{\Opposition}{\mathord{\text{\mdseries\AstroSymbols\symbol{"260D}}}}
+\newcommand{\MoonLeft}{\mathord{\text{\mdseries\AstroSymbols\symbol{"263D}}}}
+\newcommand{\Mercury}{\mathord{\text{\mdseries\AstroSymbols\symbol{"263F}}}}
+\newcommand{\Earth}{\mathord{\text{\mdseries\AstroSymbols\symbol{"2641}}}}
+\newcommand{\Jupiter}{\mathord{\text{\mdseries\AstroSymbols\symbol{"2643}}}}
+\newcommand{\Taurus}{\mathord{\text{\mdseries\AstroSymbols\symbol{"2649}}}}
+\newcommand{\Virgo}{\mathord{\text{\mdseries\AstroSymbols\symbol{"264D}}}}
+\newcommand{\Aquarius}{\mathord{\text{\mdseries\AstroSymbols\symbol{"2652}}}}
+\newcommand{\Ceres}{\mathord{\text{\mdseries\AstroSymbols\symbol{"26B3}}}}
+\newcommand{\Pallas}{\mathord{\text{\mdseries\AstroSymbols\symbol{"26B4}}}}
+\newcommand{\Juno}{\mathord{\text{\mdseries\AstroSymbols\symbol{"26B5}}}}
+\newcommand{\CeresReversed}{\mathord{\text{\mdseries\AstroSymbols\reflectbox{\symbol{"26B3}}}}}
+\newcommand{\SourceUncertain}[2]{#1}

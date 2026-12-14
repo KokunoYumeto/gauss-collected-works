@@ -1,0 +1,32 @@
+{
+  "worker": "root",
+  "actual log SHA-256": "9b721b9744f1638bd2e5da8bc5924e694a3c198000967b2eb8f3ce22cfea0344",
+  "actual extracted equal inner nodes": [
+    "....\\hbox(7.9612+0.0)x9.7256",
+    ".....\\hbox(7.9612+0.0)x9.7256",
+    "......\\TU/DejaVuSans.ttf(0)/m/n/10.95 ☊"
+  ],
+  "actual opened images": [
+    {
+      "file": "out/knowledge/CHEATSHEET/cases/G030/ascending_node_textmode_render.png",
+      "SHA-256": "9b2a78dbc143f025e73df91256484d42552645f7f8eb64c22ad32dddbf1529b6"
+    },
+    {
+      "file": "out/knowledge/CHEATSHEET/cases/G031/VI269-section-1-left-native.png",
+      "SHA-256": "37c843eb5d798e7da223b81bc4fa3a83c15b4e784875ba80f38bae2a556f859e"
+    },
+    {
+      "file": "out/knowledge/CHEATSHEET/cases/G031/VI269-section-1-right-native.png",
+      "SHA-256": "55945325594f8b1808375a63820d0372e509647252ffe4fe4a70bfd7dbe9de57"
+    },
+    {
+      "file": "out/knowledge/CHEATSHEET/cases/G031/VI269-section-2-left-native.png",
+      "SHA-256": "f7745474679270be825af9435742d4cc31ec9c862a8ee5efe9b1e888e6f446cb"
+    },
+    {
+      "file": "out/knowledge/CHEATSHEET/cases/G031/VI269-section-2-right-native.png",
+      "SHA-256": "33971f75ea4d8ce4dd0007e5b247cefbdf86b787e7c3670d6fbd6a8db36d8ff0"
+    }
+  ],
+  "reading": "The native table node has an upper arch and two lower loops before1805. The bounded corrected render shows the same contour at the left of the two-row grouped expression, with171 4 15.6 and233 11 39 retained and the right brace visible. The exact added ensuremath wrapper leaves the observed math-mode node list and dimensions unchanged. This is a bounded render/source check; the full builds and leaf269 final renders remain pending."
+}

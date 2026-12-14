@@ -1,0 +1,22 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=8in,paperheight=5in,margin=.4in]{geometry}
+\usepackage{fontspec,amsmath,graphicx}
+\setmainfont{lmroman10-regular.otf}
+\newfontfamily\AstroSymbols{DejaVuSans.ttf}
+\newfontfamily\LatitudeSymbols{FreeSerif}
+\newcommand{\varbeta}{\mathord{\text{\mdseries\LatitudeSymbols\symbol{"03D0}}}}
+\newcommand{\Ceres}{\mathord{\text{\mdseries\AstroSymbols\symbol{"26B3}}}}
+\newcommand{\CeresReversed}{\mathord{\text{\mdseries\AstroSymbols\reflectbox{\symbol{"26B3}}}}}
+\pagestyle{empty}
+\begin{document}
+\noindent Actual canonical glyph specimen; no further native reading claim.\par\medskip
+\noindent Existing math beta, FreeSerif ordinary beta, FreeSerif variant beta:\par
+{\Huge $\beta\qquad\text{\LatitudeSymbols\symbol{"03B2}}\qquad\varbeta$}\par\medskip
+\noindent Existing math beta and selected variant at body size:\par
+$\beta\qquad\varbeta\qquad\sin\beta=\beta\qquad\cos\varbeta\qquad x=\sin(90^0-\beta)\,r$\par\medskip
+\noindent DejaVu Sans Ceres and exact horizontal reflection:\par
+{\Huge $\Ceres\qquad\CeresReversed$}\par\medskip
+$\Ceres\quad\CeresReversed\quad\sin(2\CeresReversed-5\Ceres)\quad\CeresReversed^{\prime}\quad\Ceres^{\prime}$\par\medskip
+\noindent In a width-$w$ box the reflected outline is $(x,y)\mapsto(w-x,y)$.
+Applying this map twice returns $(x,y)$, with the same width, height and depth.
+\end{document}

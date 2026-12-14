@@ -1,0 +1,112 @@
+{
+  "place id": "A0021",
+  "reader": "vi_pages",
+  "scope": "Native scan 53, equations 17–19 and the detached trace to the right of the second numerator A. No edition mutation.",
+  "actual images": [
+    {
+      "image": "knowledge/CHEATSHEET/cases/G030/VI053-native-locator-1-left.png",
+      "SHA-256": "bbe20e9fb3e38c55ff6444f37b90e59c9e716a4a80ccd0a7b1dd05bb0d70f640"
+    },
+    {
+      "image": "knowledge/CHEATSHEET/cases/G030/VI053-native-locator-1-right.png",
+      "SHA-256": "004acb1d205eab6d35eb1531402c5717ea536618fa6994d4013f2f2dbbf4fbd5"
+    },
+    {
+      "image": "knowledge/CHEATSHEET/cases/G030/VI053-native-locator-2-left.png",
+      "SHA-256": "f4a9a6dbba4b98ff85309d94aac586c0b4d7c24ce16d1ed3a1476cd8fd3eeadf"
+    },
+    {
+      "image": "knowledge/CHEATSHEET/cases/G030/VI053-native-locator-2-right.png",
+      "SHA-256": "48bf1dffeb5d948e53d5c5c327c9549d1a5bd71363f09f1a1775f32185166557"
+    },
+    {
+      "image": "knowledge/CHEATSHEET/cases/G030/VI053-grey-formula-region.png",
+      "SHA-256": "191c5da406ecd64b88b8491887ec249f0ba62624f43d121bd6876fd22fd07f54"
+    }
+  ],
+  "native finding": "Both principal and grey images show a small detached high oblique trace well to the right of A in the second numerator. It is shorter and more remote than the complete adjacent primes. Grey surrounding speckling remains visible. The observed trace is retained as visual evidence; its identity is unresolved by these images.",
+  "source equations": [
+    {
+      "file": "repo/original-language/volume-VI/edition-20261114/sections/poli_052_054.tex",
+      "SHA-256": "e421992a0ef755e2e1acb5bd304986bb944696e69c563d07655253243f2c3a1d",
+      "equations": [
+        {
+          "line": 62,
+          "exact text": "\\GaussVIPoliEquation{17}{\\mathrm dh}{-\\cos A\\,\\mathrm d\\varphi-\\cos\\varphi\\sin A\\,\\mathrm d\\lambda}"
+        },
+        {
+          "line": 64,
+          "exact text": "\\GaussVIPoliEquation{18}{\\mathrm dh^{\\prime}}{-\\cos A^{\\prime}\\,\\mathrm d\\varphi-\\cos\\varphi\\sin A^{\\prime}\\,\\mathrm d\\lambda}"
+        },
+        {
+          "line": 66,
+          "exact text": "\\GaussVIPoliEquation{19}{\\mathrm d\\varphi}{-\\frac{\\sin A^{\\prime}}{\\sin(A^{\\prime}-A)}\\mathrm dh+\\frac{\\sin A\\;{}^{\\prime}}{\\sin(A^{\\prime}-A)}\\mathrm dh^{\\prime}}"
+        }
+      ]
+    },
+    {
+      "file": "repo/translations/volume_VI/english/sections/poli_052_054.tex",
+      "SHA-256": "1ea5a16f06e502856b9aa2fd4e43ea3b8bddd72f0bf3f20246aefc766c733a5b",
+      "equations": [
+        {
+          "line": 51,
+          "exact text": "\\GaussVIPoliDifferential{17}{\\mathrm dh}{-\\cos A\\,\\mathrm d\\varphi-\\cos\\varphi\\sin A\\,\\mathrm d\\lambda}"
+        },
+        {
+          "line": 53,
+          "exact text": "\\GaussVIPoliDifferential{18}{\\mathrm dh^{\\prime}}{-\\cos A^{\\prime}\\,\\mathrm d\\varphi-\\cos\\varphi\\sin A^{\\prime}\\,\\mathrm d\\lambda}"
+        },
+        {
+          "line": 55,
+          "exact text": "\\GaussVIPoliDifferential{19}{\\mathrm d\\varphi}{-\\frac{\\sin A^{\\prime}}{\\sin(A^{\\prime}-A)}\\mathrm dh+\\frac{\\sin A\\;{}^{\\prime}}{\\sin(A^{\\prime}-A)}\\mathrm dh^{\\prime}}"
+        }
+      ]
+    },
+    {
+      "file": "repo/translations/volume_VI/german/sections/poli_052_054.tex",
+      "SHA-256": "25b701cb1432395071e5959e4bcdaa7fff278406dd8aa55673fc7188a5af5778",
+      "equations": [
+        {
+          "line": 47,
+          "exact text": "\\GaussVIPoliDifferential{17}{\\mathrm dh}{-\\cos A\\,\\mathrm d\\varphi-\\cos\\varphi\\sin A\\,\\mathrm d\\lambda}"
+        },
+        {
+          "line": 49,
+          "exact text": "\\GaussVIPoliDifferential{18}{\\mathrm dh^{\\prime}}{-\\cos A^{\\prime}\\,\\mathrm d\\varphi-\\cos\\varphi\\sin A^{\\prime}\\,\\mathrm d\\lambda}"
+        },
+        {
+          "line": 51,
+          "exact text": "\\GaussVIPoliDifferential{19}{\\mathrm d\\varphi}{-\\frac{\\sin A^{\\prime}}{\\sin(A^{\\prime}-A)}\\mathrm dh+\\frac{\\sin A\\;{}^{\\prime}}{\\sin(A^{\\prime}-A)}\\mathrm dh^{\\prime}}"
+        }
+      ]
+    }
+  ],
+  "exact finite assignment": {
+    "A": "0",
+    "A'": "pi/2",
+    "phi": "0",
+    "dphi": "0",
+    "dlambda": "-1"
+  },
+  "exact values": {
+    "sin A": "0",
+    "cos A": "1",
+    "sin A'": "1",
+    "cos A'": "0",
+    "cos phi": "1",
+    "sin(A'-A)": "1",
+    "dh from equation17": "0",
+    "dh' from equation18": "1",
+    "equation19 RHS under trace-as-A-prime reading": "1",
+    "equation19 RHS under unprimed-A reading": "0",
+    "assigned dphi": "0"
+  },
+  "semantic mapping": {
+    "current exact numerator": "\\sin A\\;{}^{\\prime}",
+    "trace-as-A-prime evaluation": "The empty-base raised prime is assigned to the adjacent A, so the evaluated numerator is sin(A′). This explicit interpretation gives RHS 1.",
+    "unprimed-A evaluation": "Only sin(A) is evaluated as the numerator and the detached mark is not assigned a variable-changing role. This explicit interpretation gives RHS 0."
+  },
+  "limit": "This finite witness evaluates the two stated readings of the detached mark. It does not determine the historical intent or justify erasing the trace. No general theorem or repaired formula is asserted.",
+  "prior record check": "The carried C2 body files already contain the spaced apostrophe form. The exact prior searches and carried excerpts are retained in resolved_appearance_54_vi_pages.json; no place-specific prior doubt was located in those searched records.",
+  "recorded UTC": "2026-12-13T22:45:03+00:00"
+}

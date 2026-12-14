@@ -1,0 +1,276 @@
+{
+  "modulus": [
+    3,
+    0
+  ],
+  "multiplier": [
+    1,
+    1
+  ],
+  "exact Bezout result": [
+    1,
+    0
+  ],
+  "residue-ring arithmetic pairs checked": 81,
+  "partitions": [
+    {
+      "partition": "A",
+      "classes as integer pairs": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            -1,
+            1
+          ]
+        ],
+        [
+          [
+            -1,
+            0
+          ],
+          [
+            -1,
+            -1
+          ]
+        ],
+        [
+          [
+            0,
+            -1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "classes after pi": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "images of base class": [
+        {
+          "base point": [
+            1,
+            0
+          ],
+          "exact product by 1+i": [
+            1,
+            1
+          ],
+          "residue pair": [
+            1,
+            1
+          ],
+          "target class exponent": 0
+        },
+        {
+          "base point": [
+            1,
+            1
+          ],
+          "exact product by 1+i": [
+            0,
+            2
+          ],
+          "residue pair": [
+            0,
+            2
+          ],
+          "target class exponent": 3
+        }
+      ],
+      "counts n,n1,n2,n3": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "printed expression before reduction": 0,
+      "printed expression mod4": 0,
+      "three-prime comparison before reduction": 3,
+      "three-prime comparison mod4": 3
+    },
+    {
+      "partition": "B",
+      "classes as integer pairs": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            -1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        [
+          [
+            -1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            -1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      ],
+      "classes after pi": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "images of base class": [
+        {
+          "base point": [
+            1,
+            0
+          ],
+          "exact product by 1+i": [
+            1,
+            1
+          ],
+          "residue pair": [
+            1,
+            1
+          ],
+          "target class exponent": 2
+        },
+        {
+          "base point": [
+            -1,
+            -1
+          ],
+          "exact product by 1+i": [
+            0,
+            -2
+          ],
+          "residue pair": [
+            0,
+            1
+          ],
+          "target class exponent": 1
+        }
+      ],
+      "counts n,n1,n2,n3": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "printed expression before reduction": 6,
+      "printed expression mod4": 2,
+      "three-prime comparison before reduction": 3,
+      "three-prime comparison mod4": 3
+    }
+  ],
+  "verdict": "The literal printed quantity gives0 and2 for the two valid partitions."
+}

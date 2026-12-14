@@ -1,0 +1,649 @@
+{
+  "status": "prepared; no edition mutation",
+  "place": "P0758",
+  "groups": [
+    {
+      "page": 306,
+      "source": "nachlass_interpolation_302_311.tex",
+      "target": "interpolation20_21_304_307.tex",
+      "expected": 1,
+      "crops": [
+        "III306-middle-left-iii-pages.png",
+        "III306-middle-right-iii-pages.png"
+      ],
+      "selectors": [
+        [
+          "\\alpha^m\\cos mx+\\beta^m\\sin mx",
+          1,
+          "the coefficient in the post-terminos paragraph"
+        ]
+      ]
+    },
+    {
+      "page": 308,
+      "source": "nachlass_interpolation_302_311.tex",
+      "target": "interpolation22_23_307_310.tex",
+      "expected": 3,
+      "crops": [
+        "III308-middle-left-iii-pages.png",
+        "III308-middle-right-iii-pages.png"
+      ],
+      "selectors": [
+        [
+          "&2^{2m-1}i^{2m}",
+          1,
+          "the coefficient in the first product expression"
+        ],
+        [
+          "&=-i^{2m}\\sin m(t-a)",
+          2,
+          "the two following transformation coefficients"
+        ]
+      ]
+    },
+    {
+      "page": 333,
+      "source": "nachlass_interpolation_332_341.tex",
+      "target": "interpolation39_40_331_334.tex",
+      "expected": 4,
+      "crops": [
+        "III333-middle-left-iii-pages.png",
+        "III333-middle-right-iii-pages.png",
+        "III333-middle-grey-iii-pages.png"
+      ],
+      "selectors": [
+        [
+          "\\delta^m=\\beta^m-\\beta^{3m}",
+          4,
+          "the four beta powers in the delta-m expression"
+        ]
+      ]
+    },
+    {
+      "page": 369,
+      "source": "attraction_agm_362_371.tex",
+      "target": "attraction_review_366_369.tex",
+      "expected": 2,
+      "crops": [
+        "III369-top-left-iii-pages.png",
+        "III369-top-right-iii-pages.png"
+      ],
+      "selectors": [
+        [
+          "m=\\surd(\\alpha+\\beta)",
+          1,
+          "the beta in the definition of m"
+        ],
+        [
+          "n=\\surd(\\alpha-\\beta)",
+          1,
+          "the beta in the definition of n"
+        ]
+      ]
+    },
+    {
+      "page": 424,
+      "source": "lemn_422_431.tex",
+      "target": "CURVA_TITLE1_3_422_424.tex",
+      "expected": 6,
+      "crops": [
+        "III424-case1-left-iii-pages.png",
+        "III424-case1-right-iii-pages.png",
+        "III424-case2-left-iii-pages.png",
+        "III424-case2-right-iii-pages.png"
+      ],
+      "selectors": [
+        [
+          "\\alpha+\\beta+\\gamma=180",
+          1,
+          "the beta in the first case heading"
+        ],
+        [
+          "\\sin\\operatorname{lemn}\\beta=\\operatorname{tang}b",
+          2,
+          "the two beta arguments in the first case definitions"
+        ],
+        [
+          "\\alpha+\\beta+\\gamma=90",
+          1,
+          "the beta in the second case heading"
+        ],
+        [
+          "\\sin\\operatorname{lemn}\\beta=\\cos b",
+          2,
+          "the two beta arguments in the second case definitions"
+        ]
+      ]
+    }
+  ],
+  "files": [
+    {
+      "edition": "original",
+      "file": "original-language/volume-III/sections/nachlass_interpolation_302_311.tex",
+      "pages": {
+        "306": 1,
+        "308": 3
+      },
+      "math_spans": 3,
+      "before_sha256": "ef6121317a6c9e8126cd0958ab07a9206a6500ed7175c3382e64d915ef837f96",
+      "after_sha256": "18bd855f6354f323ea34c56a9cca806daf2eb602cdc4aec5758339261a23585b",
+      "raw_CRLF_before": 461,
+      "raw_CRLF_after": 461,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "306",
+          "file": "original-language/volume-III/sections/nachlass_interpolation_302_311.tex",
+          "line": "228",
+          "before": "\\(\\alpha^m\\cos mx+\\beta^m\\sin mx\\)",
+          "after": "\\(\\alpha^m\\cos mx+\\varbeta^m\\sin mx\\)",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "what the scan shows": "Native scan 306, the coefficient in the post-terminos paragraph: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III306-middle-left-iii-pages.png, III306-middle-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "308",
+          "file": "original-language/volume-III/sections/nachlass_interpolation_302_311.tex",
+          "line": "300",
+          "before": "\\[\r\n\\begin{aligned}\r\n&2^{2m-1}i^{2m}\\sin\\frac12(t-a)\\sin\\frac12(t-b)\\sin\\frac12(t-c)\\sin\\frac12(t-d)\\mathinner{.\\,.\\,.}\\\\[5pt]&\\qquad\\times\\{\\alpha^m\\cos\\frac12s+\\beta^m\\sin\\frac12s\\}\r\n\\end{aligned}\r\n\\]",
+          "after": "\\[\r\n\\begin{aligned}\r\n&2^{2m-1}i^{2m}\\sin\\frac12(t-a)\\sin\\frac12(t-b)\\sin\\frac12(t-c)\\sin\\frac12(t-d)\\mathinner{.\\,.\\,.}\\\\[5pt]&\\qquad\\times\\{\\alpha^m\\cos\\frac12s+\\varbeta^m\\sin\\frac12s\\}\r\n\\end{aligned}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "what the scan shows": "Native scan 308, the coefficient in the first product expression: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III308-middle-left-iii-pages.png, III308-middle-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "308",
+          "file": "original-language/volume-III/sections/nachlass_interpolation_302_311.tex",
+          "line": "306",
+          "before": "\\[\r\n\\begin{aligned}\r\n&=-i^{2m}\\sin m(t-a)\\{\\alpha^m\\cos(ma+(2m-1)90^{0})\\\\[5pt]&\\qquad{}+\\beta^m\\sin(ma+(2m-1)90^{0})\\}\\\\[5pt]\r\n&=-\\sin m(t-a)(\\alpha^m\\sin ma-\\beta^m\\cos ma)\r\n\\end{aligned}\r\n\\]",
+          "after": "\\[\r\n\\begin{aligned}\r\n&=-i^{2m}\\sin m(t-a)\\{\\alpha^m\\cos(ma+(2m-1)90^{0})\\\\[5pt]&\\qquad{}+\\varbeta^m\\sin(ma+(2m-1)90^{0})\\}\\\\[5pt]\r\n&=-\\sin m(t-a)(\\alpha^m\\sin ma-\\varbeta^m\\cos ma)\r\n\\end{aligned}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "what the scan shows": "Native scan 308, the two following transformation coefficients: 2 looped beta glyph(s), independently read by iii_pages and iii_notation in III308-middle-left-iii-pages.png, III308-middle-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "original",
+      "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+      "pages": {
+        "333": 4
+      },
+      "math_spans": 1,
+      "before_sha256": "e2f19056c330a97bf8700e6230b6256103798f78d13efb63ac76927367962fe4",
+      "after_sha256": "bab274a19f3fd56a5dcbe6f7326e7097e58fac31b46a139f455d435e9e00ba0a",
+      "raw_CRLF_before": 432,
+      "raw_CRLF_after": 432,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "333",
+          "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+          "line": "81",
+          "before": "$\\delta^m=\\beta^m-\\beta^{3m}+\\beta^{5m}-\\beta^{7m}+\\text{etc.}$",
+          "after": "$\\delta^m=\\varbeta^m-\\varbeta^{3m}+\\varbeta^{5m}-\\varbeta^{7m}+\\text{etc.}$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "what the scan shows": "Native scan 333, the four beta powers in the delta-m expression: 4 looped beta glyph(s), independently read by iii_pages and iii_notation in III333-middle-left-iii-pages.png, III333-middle-right-iii-pages.png, III333-middle-grey-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "original",
+      "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+      "pages": {
+        "369": 2
+      },
+      "math_spans": 2,
+      "before_sha256": "ed63ef11aa6db3585d0ee5a0e32874a785c037e394d53f96188711ade5b5dbb4",
+      "after_sha256": "93a889735f000e93fefafa17673848106c374651aae69980387afb2f72c60532",
+      "raw_CRLF_before": 322,
+      "raw_CRLF_after": 322,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "369",
+          "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+          "line": "226",
+          "before": "$m=\\surd(\\alpha+\\beta)$",
+          "after": "$m=\\surd(\\alpha+\\varbeta)$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "what the scan shows": "Native scan 369, the beta in the definition of m: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III369-top-left-iii-pages.png, III369-top-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "369",
+          "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+          "line": "226",
+          "before": "$n=\\surd(\\alpha-\\beta)$",
+          "after": "$n=\\surd(\\alpha-\\varbeta)$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "what the scan shows": "Native scan 369, the beta in the definition of n: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III369-top-left-iii-pages.png, III369-top-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "original",
+      "file": "original-language/volume-III/sections/lemn_422_431.tex",
+      "pages": {
+        "424": 6
+      },
+      "math_spans": 4,
+      "before_sha256": "a2dc15b70da62bf5bdbc578627c71b0043aaeddcf64dc48532e69d1047f91d49",
+      "after_sha256": "ef5e79862f48f1943b90b18802cf751ede16225dc944b656d297b071750eaa44",
+      "raw_CRLF_before": 614,
+      "raw_CRLF_after": 614,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "424",
+          "file": "original-language/volume-III/sections/lemn_422_431.tex",
+          "line": "85",
+          "before": "$\\alpha+\\beta+\\gamma=180^0\\;[=\\varpi]$",
+          "after": "$\\alpha+\\varbeta+\\gamma=180^0\\;[=\\varpi]$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "what the scan shows": "Native scan 424, the beta in the first case heading: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III424-case1-left-iii-pages.png, III424-case1-right-iii-pages.png, III424-case2-left-iii-pages.png, III424-case2-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "424",
+          "file": "original-language/volume-III/sections/lemn_422_431.tex",
+          "line": "88",
+          "before": "\\[\r\n\\begin{array}{ll}\r\n\\sin\\operatorname{lemn}\\alpha=\\operatorname{tang}a,&\\cos\\operatorname{lemn}\\alpha=\\cos A\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\beta=\\operatorname{tang}b,&\\cos\\operatorname{lemn}\\beta=\\cos B\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\gamma=\\operatorname{tang}c,&\\cos\\operatorname{lemn}\\gamma=\\cos C\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{ll}\r\n\\sin\\operatorname{lemn}\\alpha=\\operatorname{tang}a,&\\cos\\operatorname{lemn}\\alpha=\\cos A\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\varbeta=\\operatorname{tang}b,&\\cos\\operatorname{lemn}\\varbeta=\\cos B\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\gamma=\\operatorname{tang}c,&\\cos\\operatorname{lemn}\\gamma=\\cos C\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "what the scan shows": "Native scan 424, the two beta arguments in the first case definitions: 2 looped beta glyph(s), independently read by iii_pages and iii_notation in III424-case1-left-iii-pages.png, III424-case1-right-iii-pages.png, III424-case2-left-iii-pages.png, III424-case2-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "424",
+          "file": "original-language/volume-III/sections/lemn_422_431.tex",
+          "line": "100",
+          "before": "$\\alpha+\\beta+\\gamma=90^0\\;[=\\tfrac12\\varpi]$",
+          "after": "$\\alpha+\\varbeta+\\gamma=90^0\\;[=\\tfrac12\\varpi]$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "what the scan shows": "Native scan 424, the beta in the second case heading: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III424-case1-left-iii-pages.png, III424-case1-right-iii-pages.png, III424-case2-left-iii-pages.png, III424-case2-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "424",
+          "file": "original-language/volume-III/sections/lemn_422_431.tex",
+          "line": "103",
+          "before": "\\[\r\n\\begin{array}{ll}\r\n\\sin\\operatorname{lemn}\\alpha=\\cos a,&\\cos\\operatorname{lemn}\\alpha=-\\operatorname{tang}A\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\beta=\\cos b,&\\cos\\operatorname{lemn}\\beta=-\\operatorname{tang}B\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\gamma=\\cos c,&\\cos\\operatorname{lemn}\\gamma=-\\operatorname{tang}C\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{ll}\r\n\\sin\\operatorname{lemn}\\alpha=\\cos a,&\\cos\\operatorname{lemn}\\alpha=-\\operatorname{tang}A\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\varbeta=\\cos b,&\\cos\\operatorname{lemn}\\varbeta=-\\operatorname{tang}B\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\gamma=\\cos c,&\\cos\\operatorname{lemn}\\gamma=-\\operatorname{tang}C\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "what the scan shows": "Native scan 424, the two beta arguments in the second case definitions: 2 looped beta glyph(s), independently read by iii_pages and iii_notation in III424-case1-left-iii-pages.png, III424-case1-right-iii-pages.png, III424-case2-left-iii-pages.png, III424-case2-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_III/english/sections/interpolation20_21_304_307.tex",
+      "pages": {
+        "306": 1
+      },
+      "math_spans": 1,
+      "before_sha256": "2c791619d6eed272d45d4eafefa181d95679522d78d60941cb6170878d357e2c",
+      "after_sha256": "4adc8bd3eb9f29d1e650f5b42167a6bddacd74a3c87a8055836f2c442f9cc5b4",
+      "raw_CRLF_before": 168,
+      "raw_CRLF_after": 168,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "306",
+          "file": "translations/volume_III/english/sections/interpolation20_21_304_307.tex",
+          "line": "117",
+          "before": "\\(\\alpha^m\\cos mx+\\beta^m\\sin mx\\)",
+          "after": "\\(\\alpha^m\\cos mx+\\varbeta^m\\sin mx\\)",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 306, the coefficient in the post-terminos paragraph: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III306-middle-left-iii-pages.png, III306-middle-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_III/english/sections/interpolation22_23_307_310.tex",
+      "pages": {
+        "308": 3
+      },
+      "math_spans": 2,
+      "before_sha256": "18b0fff2a92e94726e0d0b8ab883f7297e3ef41f056978e0d360f88e5345227c",
+      "after_sha256": "cf59d53081904451d359064fe3cb93dd8cdd26e355700b7b606f20ba26e3e9af",
+      "raw_CRLF_before": 113,
+      "raw_CRLF_after": 113,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "308",
+          "file": "translations/volume_III/english/sections/interpolation22_23_307_310.tex",
+          "line": "24",
+          "before": "\\[\r\n\\begin{aligned}\r\n&2^{2m-1}i^{2m}\\sin\\frac12(t-a)\\sin\\frac12(t-b)\\sin\\frac12(t-c)\\sin\\frac12(t-d)\\mathinner{.\\,.\\,.}\\\\[5pt]&\\qquad\\times\\{\\alpha^m\\cos\\frac12s+\\beta^m\\sin\\frac12s\\}\r\n\\end{aligned}\r\n\\]",
+          "after": "\\[\r\n\\begin{aligned}\r\n&2^{2m-1}i^{2m}\\sin\\frac12(t-a)\\sin\\frac12(t-b)\\sin\\frac12(t-c)\\sin\\frac12(t-d)\\mathinner{.\\,.\\,.}\\\\[5pt]&\\qquad\\times\\{\\alpha^m\\cos\\frac12s+\\varbeta^m\\sin\\frac12s\\}\r\n\\end{aligned}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 308, the coefficient in the first product expression: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III308-middle-left-iii-pages.png, III308-middle-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "308",
+          "file": "translations/volume_III/english/sections/interpolation22_23_307_310.tex",
+          "line": "30",
+          "before": "\\[\r\n\\begin{aligned}\r\n&=-i^{2m}\\sin m(t-a)\\{\\alpha^m\\cos(ma+(2m-1)90^{0})\\\\[5pt]&\\qquad{}+\\beta^m\\sin(ma+(2m-1)90^{0})\\}\\\\[5pt]\r\n&=-\\sin m(t-a)(\\alpha^m\\sin ma-\\beta^m\\cos ma)\r\n\\end{aligned}\r\n\\]",
+          "after": "\\[\r\n\\begin{aligned}\r\n&=-i^{2m}\\sin m(t-a)\\{\\alpha^m\\cos(ma+(2m-1)90^{0})\\\\[5pt]&\\qquad{}+\\varbeta^m\\sin(ma+(2m-1)90^{0})\\}\\\\[5pt]\r\n&=-\\sin m(t-a)(\\alpha^m\\sin ma-\\varbeta^m\\cos ma)\r\n\\end{aligned}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 308, the two following transformation coefficients: 2 looped beta glyph(s), independently read by iii_pages and iii_notation in III308-middle-left-iii-pages.png, III308-middle-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+      "pages": {
+        "333": 4
+      },
+      "math_spans": 1,
+      "before_sha256": "8b6d25a5d6fea397b07588b3cefe1ffed132e22f607c7ec1df27eedb0d3b9a3a",
+      "after_sha256": "286df48ed90f151ab5722d9019586c4cda7d16267618434967cabd2c55dc2644",
+      "raw_CRLF_before": 94,
+      "raw_CRLF_after": 94,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "333",
+          "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+          "line": "77",
+          "before": "$\\delta^m=\\beta^m-\\beta^{3m}+\\beta^{5m}-\\beta^{7m}+\\text{etc.}$",
+          "after": "$\\delta^m=\\varbeta^m-\\varbeta^{3m}+\\varbeta^{5m}-\\varbeta^{7m}+\\text{etc.}$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 333, the four beta powers in the delta-m expression: 4 looped beta glyph(s), independently read by iii_pages and iii_notation in III333-middle-left-iii-pages.png, III333-middle-right-iii-pages.png, III333-middle-grey-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_III/english/sections/attraction_review_366_369.tex",
+      "pages": {
+        "369": 2
+      },
+      "math_spans": 2,
+      "before_sha256": "4c3dc4d592e7bd69ebc140202da28dff9b3ad3cfa9e500fc6883a1ffc90d6ac9",
+      "after_sha256": "c54b9f5e4f6733b3c341f9070bc2bffbd6a67b0237d9d8fab44e8535477e2d88",
+      "raw_CRLF_before": 96,
+      "raw_CRLF_after": 96,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "369",
+          "file": "translations/volume_III/english/sections/attraction_review_366_369.tex",
+          "line": "79",
+          "before": "$m=\\surd(\\alpha+\\beta)$",
+          "after": "$m=\\surd(\\alpha+\\varbeta)$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 369, the beta in the definition of m: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III369-top-left-iii-pages.png, III369-top-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "369",
+          "file": "translations/volume_III/english/sections/attraction_review_366_369.tex",
+          "line": "79",
+          "before": "$n=\\surd(\\alpha-\\beta)$",
+          "after": "$n=\\surd(\\alpha-\\varbeta)$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 369, the beta in the definition of n: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III369-top-left-iii-pages.png, III369-top-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_III/english/sections/CURVA_TITLE1_3_422_424.tex",
+      "pages": {
+        "424": 6
+      },
+      "math_spans": 4,
+      "before_sha256": "074930591c3fadfe461f4301c06fd5f3e441dd58c77b2d7d59f5eb8b59f2ee3a",
+      "after_sha256": "4f4e0da39c4ec1f628f6f22cbd41228200f95b151c0980d316a64b14b3866f4c",
+      "raw_CRLF_before": 140,
+      "raw_CRLF_after": 140,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "424",
+          "file": "translations/volume_III/english/sections/CURVA_TITLE1_3_422_424.tex",
+          "line": "104",
+          "before": "$\\alpha+\\beta+\\gamma=180^0\\;[=\\varpi]$",
+          "after": "$\\alpha+\\varbeta+\\gamma=180^0\\;[=\\varpi]$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 424, the beta in the first case heading: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III424-case1-left-iii-pages.png, III424-case1-right-iii-pages.png, III424-case2-left-iii-pages.png, III424-case2-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "424",
+          "file": "translations/volume_III/english/sections/CURVA_TITLE1_3_422_424.tex",
+          "line": "108",
+          "before": "\\[\r\n\\begin{array}{ll}\r\n\\sin\\operatorname{lemn}\\alpha=\\operatorname{tang}a,&\\cos\\operatorname{lemn}\\alpha=\\cos A\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\beta=\\operatorname{tang}b,&\\cos\\operatorname{lemn}\\beta=\\cos B\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\gamma=\\operatorname{tang}c,&\\cos\\operatorname{lemn}\\gamma=\\cos C\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{ll}\r\n\\sin\\operatorname{lemn}\\alpha=\\operatorname{tang}a,&\\cos\\operatorname{lemn}\\alpha=\\cos A\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\varbeta=\\operatorname{tang}b,&\\cos\\operatorname{lemn}\\varbeta=\\cos B\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\gamma=\\operatorname{tang}c,&\\cos\\operatorname{lemn}\\gamma=\\cos C\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 424, the two beta arguments in the first case definitions: 2 looped beta glyph(s), independently read by iii_pages and iii_notation in III424-case1-left-iii-pages.png, III424-case1-right-iii-pages.png, III424-case2-left-iii-pages.png, III424-case2-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "424",
+          "file": "translations/volume_III/english/sections/CURVA_TITLE1_3_422_424.tex",
+          "line": "122",
+          "before": "$\\alpha+\\beta+\\gamma=90^0\\;[=\\tfrac12\\varpi]$",
+          "after": "$\\alpha+\\varbeta+\\gamma=90^0\\;[=\\tfrac12\\varpi]$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 424, the beta in the second case heading: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III424-case1-left-iii-pages.png, III424-case1-right-iii-pages.png, III424-case2-left-iii-pages.png, III424-case2-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "424",
+          "file": "translations/volume_III/english/sections/CURVA_TITLE1_3_422_424.tex",
+          "line": "126",
+          "before": "\\[\r\n\\begin{array}{ll}\r\n\\sin\\operatorname{lemn}\\alpha=\\cos a,&\\cos\\operatorname{lemn}\\alpha=-\\operatorname{tang}A\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\beta=\\cos b,&\\cos\\operatorname{lemn}\\beta=-\\operatorname{tang}B\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\gamma=\\cos c,&\\cos\\operatorname{lemn}\\gamma=-\\operatorname{tang}C\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{ll}\r\n\\sin\\operatorname{lemn}\\alpha=\\cos a,&\\cos\\operatorname{lemn}\\alpha=-\\operatorname{tang}A\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\varbeta=\\cos b,&\\cos\\operatorname{lemn}\\varbeta=-\\operatorname{tang}B\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\gamma=\\cos c,&\\cos\\operatorname{lemn}\\gamma=-\\operatorname{tang}C\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 424, the two beta arguments in the second case definitions: 2 looped beta glyph(s), independently read by iii_pages and iii_notation in III424-case1-left-iii-pages.png, III424-case1-right-iii-pages.png, III424-case2-left-iii-pages.png, III424-case2-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_III/german/sections/interpolation20_21_304_307.tex",
+      "pages": {
+        "306": 1
+      },
+      "math_spans": 1,
+      "before_sha256": "53ef7127e9c5e5c086bcbe3636f1fedb4c991275aa706bdc423496a16f11de49",
+      "after_sha256": "4e03c331c72b6b7dc6b54689343eee5e346d0d8e8e956c6f74812e55ae6aa623",
+      "raw_CRLF_before": 168,
+      "raw_CRLF_after": 168,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "306",
+          "file": "translations/volume_III/german/sections/interpolation20_21_304_307.tex",
+          "line": "117",
+          "before": "\\(\\alpha^m\\cos mx+\\beta^m\\sin mx\\)",
+          "after": "\\(\\alpha^m\\cos mx+\\varbeta^m\\sin mx\\)",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 306, the coefficient in the post-terminos paragraph: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III306-middle-left-iii-pages.png, III306-middle-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_III/german/sections/interpolation22_23_307_310.tex",
+      "pages": {
+        "308": 3
+      },
+      "math_spans": 2,
+      "before_sha256": "5ced544f37368344bcee6ad4aaec43f3c2865a4fc17a1ca053bb6c8d4bc1ae23",
+      "after_sha256": "43cfb3fdfbf6f72218a592d9b89c4fcba7285836c4f1e22b07dd5609b4baeb9b",
+      "raw_CRLF_before": 113,
+      "raw_CRLF_after": 113,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "308",
+          "file": "translations/volume_III/german/sections/interpolation22_23_307_310.tex",
+          "line": "24",
+          "before": "\\[\r\n\\begin{aligned}\r\n&2^{2m-1}i^{2m}\\sin\\frac12(t-a)\\sin\\frac12(t-b)\\sin\\frac12(t-c)\\sin\\frac12(t-d)\\mathinner{.\\,.\\,.}\\\\[5pt]&\\qquad\\times\\{\\alpha^m\\cos\\frac12s+\\beta^m\\sin\\frac12s\\}\r\n\\end{aligned}\r\n\\]",
+          "after": "\\[\r\n\\begin{aligned}\r\n&2^{2m-1}i^{2m}\\sin\\frac12(t-a)\\sin\\frac12(t-b)\\sin\\frac12(t-c)\\sin\\frac12(t-d)\\mathinner{.\\,.\\,.}\\\\[5pt]&\\qquad\\times\\{\\alpha^m\\cos\\frac12s+\\varbeta^m\\sin\\frac12s\\}\r\n\\end{aligned}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 308, the coefficient in the first product expression: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III308-middle-left-iii-pages.png, III308-middle-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "308",
+          "file": "translations/volume_III/german/sections/interpolation22_23_307_310.tex",
+          "line": "30",
+          "before": "\\[\r\n\\begin{aligned}\r\n&=-i^{2m}\\sin m(t-a)\\{\\alpha^m\\cos(ma+(2m-1)90^{0})\\\\[5pt]&\\qquad{}+\\beta^m\\sin(ma+(2m-1)90^{0})\\}\\\\[5pt]\r\n&=-\\sin m(t-a)(\\alpha^m\\sin ma-\\beta^m\\cos ma)\r\n\\end{aligned}\r\n\\]",
+          "after": "\\[\r\n\\begin{aligned}\r\n&=-i^{2m}\\sin m(t-a)\\{\\alpha^m\\cos(ma+(2m-1)90^{0})\\\\[5pt]&\\qquad{}+\\varbeta^m\\sin(ma+(2m-1)90^{0})\\}\\\\[5pt]\r\n&=-\\sin m(t-a)(\\alpha^m\\sin ma-\\varbeta^m\\cos ma)\r\n\\end{aligned}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 308, the two following transformation coefficients: 2 looped beta glyph(s), independently read by iii_pages and iii_notation in III308-middle-left-iii-pages.png, III308-middle-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+      "pages": {
+        "333": 4
+      },
+      "math_spans": 1,
+      "before_sha256": "f831b22904b8b41870207882252d57a71ad5b49bd1a6f55006653add17c9ab68",
+      "after_sha256": "8e0353a5be25c2c9fc99c8f6a3586efd1449868397060162d5d4c6db739146e5",
+      "raw_CRLF_before": 94,
+      "raw_CRLF_after": 94,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "333",
+          "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+          "line": "77",
+          "before": "$\\delta^m=\\beta^m-\\beta^{3m}+\\beta^{5m}-\\beta^{7m}+\\text{usw.}$",
+          "after": "$\\delta^m=\\varbeta^m-\\varbeta^{3m}+\\varbeta^{5m}-\\varbeta^{7m}+\\text{usw.}$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 333, the four beta powers in the delta-m expression: 4 looped beta glyph(s), independently read by iii_pages and iii_notation in III333-middle-left-iii-pages.png, III333-middle-right-iii-pages.png, III333-middle-grey-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_III/german/sections/attraction_review_366_369.tex",
+      "pages": {
+        "369": 2
+      },
+      "math_spans": 2,
+      "before_sha256": "aca173c669712277269a192d4e210f2d281e3fa7b518566efc889ee251f65991",
+      "after_sha256": "2398690f1dfe21a7b47022544037bdc3a9056db7caddea6b573bc0a9170a7ed5",
+      "raw_CRLF_before": 96,
+      "raw_CRLF_after": 96,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "369",
+          "file": "translations/volume_III/german/sections/attraction_review_366_369.tex",
+          "line": "79",
+          "before": "$m=\\surd(\\alpha+\\beta)$",
+          "after": "$m=\\surd(\\alpha+\\varbeta)$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 369, the beta in the definition of m: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III369-top-left-iii-pages.png, III369-top-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "369",
+          "file": "translations/volume_III/german/sections/attraction_review_366_369.tex",
+          "line": "79",
+          "before": "$n=\\surd(\\alpha-\\beta)$",
+          "after": "$n=\\surd(\\alpha-\\varbeta)$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 369, the beta in the definition of n: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III369-top-left-iii-pages.png, III369-top-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_III/german/sections/CURVA_TITLE1_3_422_424.tex",
+      "pages": {
+        "424": 6
+      },
+      "math_spans": 4,
+      "before_sha256": "b0a7892e3ceae8b6e380f8c412453d73a8267d584f8e3006989f85f8fae9ec9d",
+      "after_sha256": "682f61e332fd348de19aa6a9e6eea413de24cb989c1ad4d86dc5a0166f57864c",
+      "raw_CRLF_before": 139,
+      "raw_CRLF_after": 139,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "424",
+          "file": "translations/volume_III/german/sections/CURVA_TITLE1_3_422_424.tex",
+          "line": "103",
+          "before": "$\\alpha+\\beta+\\gamma=180^0\\;[=\\varpi]$",
+          "after": "$\\alpha+\\varbeta+\\gamma=180^0\\;[=\\varpi]$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 424, the beta in the first case heading: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III424-case1-left-iii-pages.png, III424-case1-right-iii-pages.png, III424-case2-left-iii-pages.png, III424-case2-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "424",
+          "file": "translations/volume_III/german/sections/CURVA_TITLE1_3_422_424.tex",
+          "line": "107",
+          "before": "\\[\r\n\\begin{array}{ll}\r\n\\sin\\operatorname{lemn}\\alpha=\\operatorname{tang}a,&\\cos\\operatorname{lemn}\\alpha=\\cos A\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\beta=\\operatorname{tang}b,&\\cos\\operatorname{lemn}\\beta=\\cos B\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\gamma=\\operatorname{tang}c,&\\cos\\operatorname{lemn}\\gamma=\\cos C\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{ll}\r\n\\sin\\operatorname{lemn}\\alpha=\\operatorname{tang}a,&\\cos\\operatorname{lemn}\\alpha=\\cos A\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\varbeta=\\operatorname{tang}b,&\\cos\\operatorname{lemn}\\varbeta=\\cos B\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\gamma=\\operatorname{tang}c,&\\cos\\operatorname{lemn}\\gamma=\\cos C\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 424, the two beta arguments in the first case definitions: 2 looped beta glyph(s), independently read by iii_pages and iii_notation in III424-case1-left-iii-pages.png, III424-case1-right-iii-pages.png, III424-case2-left-iii-pages.png, III424-case2-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "424",
+          "file": "translations/volume_III/german/sections/CURVA_TITLE1_3_422_424.tex",
+          "line": "121",
+          "before": "$\\alpha+\\beta+\\gamma=90^0\\;[=\\tfrac12\\varpi]$",
+          "after": "$\\alpha+\\varbeta+\\gamma=90^0\\;[=\\tfrac12\\varpi]$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 424, the beta in the second case heading: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III424-case1-left-iii-pages.png, III424-case1-right-iii-pages.png, III424-case2-left-iii-pages.png, III424-case2-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "424",
+          "file": "translations/volume_III/german/sections/CURVA_TITLE1_3_422_424.tex",
+          "line": "125",
+          "before": "\\[\r\n\\begin{array}{ll}\r\n\\sin\\operatorname{lemn}\\alpha=\\cos a,&\\cos\\operatorname{lemn}\\alpha=-\\operatorname{tang}A\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\beta=\\cos b,&\\cos\\operatorname{lemn}\\beta=-\\operatorname{tang}B\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\gamma=\\cos c,&\\cos\\operatorname{lemn}\\gamma=-\\operatorname{tang}C\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{ll}\r\n\\sin\\operatorname{lemn}\\alpha=\\cos a,&\\cos\\operatorname{lemn}\\alpha=-\\operatorname{tang}A\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\varbeta=\\cos b,&\\cos\\operatorname{lemn}\\varbeta=-\\operatorname{tang}B\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\gamma=\\cos c,&\\cos\\operatorname{lemn}\\gamma=-\\operatorname{tang}C\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 424, the two beta arguments in the second case definitions: 2 looped beta glyph(s), independently read by iii_pages and iii_notation in III424-case1-left-iii-pages.png, III424-case1-right-iii-pages.png, III424-case2-left-iii-pages.png, III424-case2-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved.",
+          "place": "P0758"
+        }
+      ]
+    }
+  ],
+  "exact_map": "\\beta -> \\varbeta; existing mathord macro, all other bytes fixed"
+}

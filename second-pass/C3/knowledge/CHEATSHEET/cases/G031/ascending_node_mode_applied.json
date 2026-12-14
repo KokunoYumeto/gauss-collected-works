@@ -1,0 +1,47 @@
+{
+  "volume": "VI",
+  "worker": "vi_glyphs",
+  "independent checker": "root",
+  "scope": "Only the AscendingNode definition in three common.tex files.",
+  "proof": "knowledge/CHEATSHEET/cases/G030/ascending_node_mode_receipt.json",
+  "proof SHA-256": "56d1e434d013e2f562a02ecbe02b09f12969ce7f7a6776c56dec8a105da66858",
+  "root second proof": "knowledge/CHEATSHEET/cases/G030/ascending_node_mode_root_second.json",
+  "root second proof SHA-256": "68eaa3a99fee0691498e0f99f165ee551b2bf0ea19b3e2c3e03e934c2155b917",
+  "actually opened by vi_glyphs": "knowledge/CHEATSHEET/cases/G030/ascending_node_textmode_render.png",
+  "specimen SHA-256": "9b2a78dbc143f025e73df91256484d42552645f7f8eb64c22ad32dddbf1529b6",
+  "changes": [
+    {
+      "edition": "original",
+      "file": "original-language/volume-VI/edition-20261114/common.tex",
+      "byte offset": 1554,
+      "line": 23,
+      "before": "\\newcommand{\\AscendingNode}{\\mathord{\\text{\\mdseries\\AstroSymbols\\symbol{\"260A}}}}",
+      "after": "\\newcommand{\\AscendingNode}{\\ensuremath{\\mathord{\\text{\\mdseries\\AstroSymbols\\symbol{\"260A}}}}}",
+      "before SHA-256": "cb48514cfc48419282b6709206e4a45c346b9a7b82fa70adedb116c52b165424",
+      "after SHA-256": "a17ebfd94124b35d6fd124094b7ed8cf75f88d90f5bab23192e7b272a16002dd",
+      "exact inverse reconstructs whole-file preimage": true
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_VI/english/common.tex",
+      "byte offset": 1752,
+      "line": 24,
+      "before": "\\newcommand{\\AscendingNode}{\\mathord{\\text{\\mdseries\\AstroSymbols\\symbol{\"260A}}}}",
+      "after": "\\newcommand{\\AscendingNode}{\\ensuremath{\\mathord{\\text{\\mdseries\\AstroSymbols\\symbol{\"260A}}}}}",
+      "before SHA-256": "543e3384826f1ef56c56679d7261686451cebd0fef811974504d6d86b36e1503",
+      "after SHA-256": "28e8593b42384d9d2c633cc58571c32fcd504dc7db465c34524767a42f552612",
+      "exact inverse reconstructs whole-file preimage": true
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_VI/german/common.tex",
+      "byte offset": 1758,
+      "line": 24,
+      "before": "\\newcommand{\\AscendingNode}{\\mathord{\\text{\\mdseries\\AstroSymbols\\symbol{\"260A}}}}",
+      "after": "\\newcommand{\\AscendingNode}{\\ensuremath{\\mathord{\\text{\\mdseries\\AstroSymbols\\symbol{\"260A}}}}}",
+      "before SHA-256": "f5c965c96ffd93635d71a2cfc5c9722af2541d7f64bc3f30006d8cae01f4fcf9",
+      "after SHA-256": "38f2407848abe08ecdf85a6cf9df46234e2a012423d5a0cf7f1384809adb9283",
+      "exact inverse reconstructs whole-file preimage": true
+    }
+  ]
+}

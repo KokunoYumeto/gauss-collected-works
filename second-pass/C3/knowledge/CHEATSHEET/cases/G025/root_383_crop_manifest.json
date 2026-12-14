@@ -1,0 +1,41 @@
+{
+  "source": "scans/III/III_s0383.png",
+  "source SHA-256": "4ae1e3e5360977959d83b56b063a840c31f975d27e3e05309cf336722dd3ae06",
+  "dimensions": [
+    2768,
+    3824
+  ],
+  "regions": [
+    {
+      "image": "III383-article10-first-table.png",
+      "rectangle": [
+        540,
+        1530,
+        2290,
+        2000
+      ],
+      "SHA-256": "1e4835426cc676df7e30ef139419e9b1b5208ea5d1b285e7f50e35f637d6c3a0"
+    },
+    {
+      "image": "III383-article10-second-table-left.png",
+      "rectangle": [
+        340,
+        2650,
+        1710,
+        3160
+      ],
+      "SHA-256": "afa84c9de63716b31711e8957d06f2565aac66f6235a91d67906dd53d6d5b8d7"
+    },
+    {
+      "image": "III383-article10-second-table-right.png",
+      "rectangle": [
+        1670,
+        2650,
+        2520,
+        3160
+      ],
+      "SHA-256": "a92ce6f59220596ac64247e47aabfa92bd0094a6f0faf0e28afdd88bf65e5d83"
+    }
+  ],
+  "note": "Cropped from the native image after a reduced locator; no reading credit until each crop is actually opened."
+}

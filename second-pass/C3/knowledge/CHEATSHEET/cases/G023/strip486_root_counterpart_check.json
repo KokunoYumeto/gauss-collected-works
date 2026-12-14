@@ -1,0 +1,24 @@
+{
+  "worker": "root",
+  "files": [
+    {
+      "file": "original-language/volume-III/diagrams/native486_strip.tex",
+      "forward and inverse": true,
+      "before SHA-256": "3893f0de982c8fb73570742a927d7481c8b568d9e0f975c7f8f5efbefd8e0d59",
+      "after SHA-256": "4084804c617022aa2ce31a7e0e395cd08136bc772ff20b5fc34d3f7f6bf29a4b"
+    },
+    {
+      "file": "translations/volume_III/english/diagrams/native486_strip.tex",
+      "forward and inverse": true,
+      "before SHA-256": "6f30df50308acfa818d45bda5c10c717ba2e0403e1cafafec16acb430a9d2829",
+      "after SHA-256": "740db20f4fc492c6b4c8aea1e4e37aff990cc046feb1b7519f54414cbd27cc53"
+    },
+    {
+      "file": "translations/volume_III/german/diagrams/native486_strip.tex",
+      "forward and inverse": true,
+      "before SHA-256": "52da41ddb6f6d022912644b5c211b4d442a9f9e97c97bd88f76c1870680ad1eb",
+      "after SHA-256": "201ebcea9a4e0d1552a528921799987cb7c555f30baa85647bfa99873e264fa9"
+    }
+  ],
+  "scope": "One physical two-segment-to-one-segment substitution per edition. Entire-file forward/inverse comparison proves all remaining bytes retained."
+}

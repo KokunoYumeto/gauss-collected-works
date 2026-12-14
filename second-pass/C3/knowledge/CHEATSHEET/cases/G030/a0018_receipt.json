@@ -1,0 +1,74 @@
+{
+  "place": "A0018",
+  "volume": "VI",
+  "source leaf": 302,
+  "primary reader": "root",
+  "independent reader and author": "vi_notation",
+  "witness finding": "Principal has a small detached high trace; matched grey has two separate oblique strokes. The two-prime reading is selected from the clearer grey witness, with the principal ambiguity retained explicitly.",
+  "native images": [
+    {
+      "file": "knowledge/CHEATSHEET/cases/G030/VI302-motion-primary-native.png",
+      "SHA-256": "8262d44c0c54d4ba88c70690c974858fd0e19b1fccc8ce607ea84e39e209871a"
+    },
+    {
+      "file": "knowledge/CHEATSHEET/cases/G030/VI302-motion-grey-native.png",
+      "SHA-256": "ff2bbfa21785a4034b0b613e8e9b2e1b17ab675e10b73ec116a9568bcf75fab7"
+    }
+  ],
+  "root crop map": "knowledge/CHEATSHEET/cases/G030/a0018_root_native_crops.json",
+  "original unchanged source": "original-language/volume-VI/edition-20261114/sections/lindenau_comet_301b_304a.tex",
+  "original SHA-256": "97472753b7d32795c700edfe23ec9c6c3cad9c8c8ac7a926be6f1015dfa2b2da",
+  "original exact existing cell": "$770''2143$",
+  "files": [
+    {
+      "edition": "english",
+      "file": "translations/volume_VI/english/sections/lindenau_301b_303a.tex",
+      "ledger": "CHANGES_EN.tsv",
+      "line": 60,
+      "before SHA-256": "428e00292d9ccf10ddd682e6dc4f683738d18ccc208664f67b50727b95aa4f2c",
+      "after SHA-256": "17e67477370aa2d98805b251b536146fae233d609af92c9511eb5aecef3454a9",
+      "character offset": 4073,
+      "byte offset": 4076,
+      "exact fragment": {
+        "volume": "VI",
+        "scan page": "302",
+        "file": "translations/volume_VI/english/sections/lindenau_301b_303a.tex",
+        "line": "60",
+        "before": "$770^{.}2143$",
+        "after": "$770^{\\prime\\prime}2143$",
+        "kind": "local transcription",
+        "why": "A0018: principal source302 has only a small detached high trace after770; matched grey shows two separated oblique strokes before2143. Root and vi_notation independently opened both witnesses. Restore the exact two-prime atom list \\(770^{\\prime\\prime}2143\\) in this english cell. The original source already carries two apostrophes. G030/a0018_receipt.json records the bounded fragment and whole-file inverse.",
+        "place": "A0018"
+      },
+      "inverse recovers preimage": true,
+      "forward recovers after bytes": true,
+      "SourceLeaf sequence unchanged": true,
+      "line endings unchanged": true
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_VI/german/sections/lindenau_301b_303a.tex",
+      "ledger": "CHANGES_DE.tsv",
+      "line": 60,
+      "before SHA-256": "cd0ae89ce288d8a45457260b63f17084206a9c52a4db0c810c921adcfa55216e",
+      "after SHA-256": "236a33bcc4ba751a78ad34f15bfed96e57fcd992d81590ffb02ea7cda282cfbe",
+      "character offset": 4266,
+      "byte offset": 4295,
+      "exact fragment": {
+        "volume": "VI",
+        "scan page": "302",
+        "file": "translations/volume_VI/german/sections/lindenau_301b_303a.tex",
+        "line": "60",
+        "before": "$770^{.}2143$",
+        "after": "$770^{\\prime\\prime}2143$",
+        "kind": "local transcription",
+        "why": "A0018: principal source302 has only a small detached high trace after770; matched grey shows two separated oblique strokes before2143. Root and vi_notation independently opened both witnesses. Restore the exact two-prime atom list \\(770^{\\prime\\prime}2143\\) in this german cell. The original source already carries two apostrophes. G030/a0018_receipt.json records the bounded fragment and whole-file inverse.",
+        "place": "A0018"
+      },
+      "inverse recovers preimage": true,
+      "forward recovers after bytes": true,
+      "SourceLeaf sequence unchanged": true,
+      "line endings unchanged": true
+    }
+  ]
+}

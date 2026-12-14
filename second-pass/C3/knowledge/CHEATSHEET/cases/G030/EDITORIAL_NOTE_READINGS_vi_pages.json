@@ -1,0 +1,2357 @@
+{
+  "volume": "VI",
+  "worker": "vi_pages",
+  "scope": "50 complete editorial note files, 25 basenames in both target editions. The two other basenames were assigned to vi_notation.",
+  "classification basis": "Complete note prose and exact current collected-source fragments. First-print references are recorded as the notes’ attributions; no first-print image reading or verification is claimed.",
+  "no edition mutation": true,
+  "files": [
+    {
+      "file": "translations/volume_VI/english/sections/bode1816aug_sources.tex",
+      "edition": "english",
+      "file sha256": "01702844e0d00077c1ddd54ec08ac10eaa83cd9fc50cbcd62408dc4fe88a8c1b",
+      "bytes": 1947,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        396
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Astronomisches Jahrbuch 1819, pp. 219–221: June 12 time mark",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "$27''{,}5$",
+          "note start": 1722,
+          "note end": 1732,
+          "note line": 6
+        },
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Same first printing: daily tropical motion",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 2,
+          "exact note math": "$812''{,}40187$",
+          "note start": 1764,
+          "note end": 1779,
+          "note line": 6
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/gauss_bode_august1816_397_398a.tex",
+          "source line": 66,
+          "source scan": 398,
+          "exact source component": "812''40187",
+          "candidate math ordinal": 3,
+          "exact note math": "$812''40187$",
+          "note start": 1858,
+          "note end": 1870,
+          "note line": 6,
+          "source file sha256": "c52c6826da85dfeefab594e607e69408620155da70e4e1c50d9ef64491fc0dc8",
+          "source line exact": "Tägliche mittlere tropische Bewegung & $.\\;.\\;.\\;.$ & $812''40187$\\\\",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/english/sections/bodemaraug1817_sources.tex",
+      "edition": "english",
+      "file sha256": "d7f88818b3a3f54c4e5098714b4c9164a8ac140a339d8d36534a60f0f082598b",
+      "bytes": 2165,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        404
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Astronomisches Jahrbuch 1820, p. 202: eastward offset",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "$1''{,}90$",
+          "note start": 1578,
+          "note end": 1588,
+          "note line": 6
+        },
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Same first printing, p. 204: latitude",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 2,
+          "exact note math": "$51^\\circ\\,31'\\,45''{,}21$",
+          "note start": 1844,
+          "note end": 1870,
+          "note line": 6
+        },
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Same first printing, p. 204: two stated differences",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 3,
+          "exact note math": "$4''{,}1$",
+          "note start": 1881,
+          "note end": 1890,
+          "note line": 6
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/english/sections/bodesep1818_sources.tex",
+      "edition": "english",
+      "file sha256": "2eea77c9decfb00b14bb9925575c255bed15cf5e7d53d3e3976cf1ff2bef7045",
+      "bytes": 2547,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        419
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Astronomisches Jahrbuch 1821, pp. 212–216: June 3 Uranus declination",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "$41'',5$",
+          "note start": 2285,
+          "note end": 2293,
+          "note line": 6
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/bode1818_419b_421.tex",
+          "source line": 93,
+          "source scan": 421,
+          "exact source component": "41''6",
+          "candidate math ordinal": 2,
+          "exact note math": "$41''6$",
+          "note start": 2320,
+          "note end": 2327,
+          "note line": 6,
+          "source file sha256": "090dde2ca344c8bdcf06d6eb8bddf1a591e59a04f7994a3351435baa4e02dfd9",
+          "source line exact": "Juni 3 & $12^{\\mathrm u}$ & $22^{\\mathrm m}$ & $17^{\\mathrm s}5$ & $257^\\circ$ & $23'$ & $28''3$ & $23^\\circ$ & $1'$ & $41''6$ Südl. \\\\ ",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/english/sections/burckhardt1813_sources.tex",
+      "edition": "english",
+      "file sha256": "a453f74e95d9d19f94f1ab1a9d3a2dcce38959c0ebc624f09d82a3de69d31968",
+      "bytes": 2304,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        557
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "collected source quotation",
+          "attribution": "Gauss collected review; Burckhardt introduction is a separately cited comparator",
+          "source file": "original-language/volume-VI/edition-20261114/sections/review_burckhardt_558_559a.tex",
+          "source line": 20,
+          "source scan": 558,
+          "exact source component": "4182''",
+          "candidate math ordinal": 1,
+          "exact note math": "\\(4182''\\)",
+          "note start": 1144,
+          "note end": 1154,
+          "note line": 5,
+          "source file sha256": "762c73b242628fd048ef62acff30d96f712d9821efa89f3a77ce06ed4be08bc8",
+          "source line exact": "Der Verfasser hatte bei seiner Unternehmung einen doppelten Zweck. Zunächst nemlich wollte er den Tafeln eine etwas veränderte, bequemere und einfachere \\emph{Form} geben: allein um diesen Zweck zu erreichen, begnügte er sich nicht damit, blos die Elemente der \\textsc{Bürg}'schen Mondstafeln umzuschmelzen, sondern er gründete vielmehr die seinigen auf die eigene neue Bearbeitung von mehr als vier tausend Beobachtungen, so dass diese Tafeln als wahres alleiniges Eigenthum des Herrn \\textsc{Burckhardt} anzusehen sind. Mit Recht konnte er hoffen, dass auf diese Weise die neuen Tafeln auch in Rücksicht auf \\emph{Genauigkeit} noch einigen Vorzug erhalten würden, und in der That bestätigt dies die Vergleichung von drei hundert Beobachtungen, welche das Französische Büreau der Meereslänge sowohl mit den \\textsc{Burckhardt}'schen, als mit den \\textsc{Bürg}'schen Tafeln anstellen liess. 167 zu Greenwich und auf der kaiserlichen Sternwarte zu Paris beobachtete Längen gaben die Summe der Quadrate der Fehler nach den \\textsc{Burckhardt}'schen Tafeln $= 4602''$, nach den \\textsc{Bürg}'schen hingegen $= 7083''$; 137 andere in Paris auf der kaiserl. Sternwarte und auf der Militairschule beobachtete Längen gaben die Summe der Quadrate der Fehler nach \\textsc{Burckhardt}'s Tafeln $4182''$, nach \\textsc{Bürg}'s Tafeln $6439''$. Auch die Breiten stimmten, wie der Verfasser versichert, besser mit seinen eigenen Tafeln, als mit den \\textsc{Bürg}'schen: die Grösse der Abweichung ist aber hier nicht angegeben. Wir hätten gewünscht, die Resultate dieser sämmtlichen Vergleichungen hier einzeln abgedruckt zu finden; theils wäre dadurch die Ueberzeugung von der hohen gegenwärtigen Vollkommenheit der Mondstafeln noch anschaulicher geworden, theils würde dadurch die künftige Prüfung, ob diese Vollkommenheit durch Hinzufügung einer oder der andern neuen Gleichung noch Etwas gewinnt, ungemein erleichtert sein. Ueberhaupt hätten wir in der Einleitung vor diesen Tafeln etwas mehr Ausführlichkeit gewünscht; wir sind zwar übrigens keineswegs für die weitläufigen Anweisungen, in welchen manche Verfasser von Tafeln allbekannte Dinge zum Ueberdruss wiederholen: aber das, was neuen Tafeln eigenthümlich ist, in der Kürze, aber doch vollständig und ausdrücklich, angezeigt zu finden, scheint uns doch ein billiger Wunsch, wenn es gleich nicht schwer ist, dies durch Analysirung der Tafeln selbst heraus zu finden.",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/english/sections/carlini1814_sources.tex",
+      "edition": "english",
+      "file sha256": "adc1d848466b499ede7ae8ba6e065d2b946378c78f7fd62eb526f7b86bcad4c7",
+      "bytes": 2510,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        571
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected review; Cesaris table is separately quoted as +25,4",
+          "source file": "original-language/volume-VI/edition-20261114/sections/review_carlini1814_571b_572a.tex",
+          "source line": 24,
+          "source scan": 572,
+          "exact source component": "25^\\circ\\,4",
+          "candidate math ordinal": 1,
+          "exact note math": "$25^\\circ\\,4$",
+          "note start": 1273,
+          "note end": 1286,
+          "note line": 9,
+          "source file sha256": "fa2cfbce3fafe2d7405c8adde786f342847041e7c380782f4981efcfc4080509",
+          "source line exact": "\\noindent Sternbedeckungen in den Jahren 1812 und 1813 und Sonnenfinsterniss vom 31. Januar 1813, beobachtet von \\textsc{Oriani}, nebst einer ausführlichen Berechnung der Bedeckung von $\\alpha$ Stier 22. October 1812, um die Fehler der neuen \\textsc{Burckhardt}'schen Mondstafeln zu bestimmen. Es wird manchem lieb sein, hier die nöthigen Vorschriften in zierlicher Form zusammengestellt und practisch erläutert zu sehen; vielleicht wäre indess für manche Leser die Bemerkung nicht ganz überflüssig gewesen, dass eben in dem gegenwärtigen Fall das Resultat für den Breitenfehler der Tafeln nicht sehr scharf ausfallen konnte. --- Ein Brief des Hrn. \\textsc{Joseph Piazzi} an \\textsc{Oriani} vom 4. Juli 1812, welcher noch einige Verbesserungen seines grossen Sterncatalogs und des kleinern im Libro Sesto della specola astronomica, und ausserdem die angenehme Nachricht enthält, dass jener berühmte Beobachter eine ganz neue Bearbeitung des grossen Catalogs der Vollendung schon ganz nahe gebracht hat, die die Astronomen nicht anders als mit Ungeduld erwarten können. --- Betrachtungen über die astronomischen Uhren von \\textsc{Angelo Cesaris} enthalten neben dem Bekannten einige nicht uninteressante Bemerkungen über verschiedene von Italienischen Künstlern versuchte Abänderungen des Echappements und anderer Theile, welchen Bemerkungen man nur etwas mehr Ausführlichkeit wünschen möchte. --- Noch einige beobachtete und berechnete Oppositionen der neuen Planeten von \\textsc{Francesco Carlini}, nemlich Beobachtungen der Ceres 1811 und 1812 und der Pallas 1811, und Berechnung der Oppositionen der Ceres von 1809, 1811 und 1812, der Vesta 1810, der Juno 1810 und der Pallas 1811. Alle diese Resultate, so wie die oben angeführten, sind, da sie von sehr geübten Beobachtern herrühren und sich auf Beobachtungen mit vortrefflichen Werkzeugen gründen, für die Planetentheorie von sehr hohem Werthe. --- Den Schluss machen die dreijährigen von \\textsc{Cesaris} auf der Mailänder Sternwarte angestellten meteorologischen Beobachtungen (1810---1812), worüber wir hier uns nur die einzige Bemerkung erlauben, dass der in den nördlichen Gegenden von Europa so ungewöhnlich heisse Sommer von 1811 es in Mailand in bei weitem geringerm Grade war; während der letzten Hälfte des Juli war der höchste Thermometerstand nur $25^\\circ\\,4$, und plötzliche Abänderungen hatten gar nicht statt, da hingegen z. B. in Göttingen das Thermometer im Schatten den 19. Juli auf $27^\\circ$, und den 20. sogar auf $29^\\circ$ stieg, und dann auf einmal sehr tief herunter ging: eine niederschlagende Bemerkung für die Liebhaber allgemeiner Wettertheorien!",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/english/sections/ceres180210_note.tex",
+      "edition": "english",
+      "file sha256": "a99ea7ae016e7f4964f9e997624c26b581734cdc208cbb4f31f8c3300b9fffa1",
+      "bytes": 1828,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        229
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Monatliche Correspondenz VI, p. 388: longitude argument",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "\\(11^\\circ\\ 24'\\ 1'\\)",
+          "note start": 1415,
+          "note end": 1436,
+          "note line": 6
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/ceres_pallas_222_231.tex",
+          "source line": 422,
+          "source scan": 230,
+          "exact source component": "11\\quad24\\quad1''",
+          "candidate math ordinal": 2,
+          "exact note math": "\\(11\\ 24\\ 1''\\)",
+          "note start": 1487,
+          "note end": 1502,
+          "note line": 6,
+          "source file sha256": "e9ba687d322a54bf768d122c06edf0c46e0c6392dbf24d91daec097c410ad5b1",
+          "source line exact": "+56.69\\sin(3\\CeresSymbol-4\\JupiterSymbol-11\\quad24\\quad1'')\\\\",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        },
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Same journal, p. 388: radius-vector argument",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 3,
+          "exact note math": "\\(23^\\circ\\ 42'\\ 43''\\)",
+          "note start": 1522,
+          "note end": 1545,
+          "note line": 6
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/ceres_pallas_222_231.tex",
+          "source line": 447,
+          "source scan": 230,
+          "exact source component": "23\\quad42\\quad53''",
+          "candidate math ordinal": 4,
+          "exact note math": "\\(23\\ 42\\ 53''\\)",
+          "note start": 1620,
+          "note end": 1636,
+          "note line": 6,
+          "source file sha256": "e9ba687d322a54bf768d122c06edf0c46e0c6392dbf24d91daec097c410ad5b1",
+          "source line exact": "+0.0002469\\cos(\\JupiterSymbol+23\\quad42\\quad53'')",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/english/sections/ceres180211_note.tex",
+      "edition": "english",
+      "file sha256": "92ef4865d141d9b38607364e8b60f834cf31fb68e625d3025000a61cff56484f",
+      "bytes": 2251,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        232
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Monatliche Correspondenz VI, November, p. 496: first longitude coefficient",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "\\(-230''00\\)",
+          "note start": 1886,
+          "note end": 1898,
+          "note line": 6
+        },
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Same first printing: unsigned annual inclination decrease",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 2,
+          "exact note math": "\\(0''38\\)",
+          "note start": 1938,
+          "note end": 1947,
+          "note line": 6
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/ceres_pallas_232_241.tex",
+          "source line": 123,
+          "source scan": 233,
+          "exact source component": "-231''00",
+          "candidate math ordinal": 3,
+          "exact note math": "\\(-231''00\\)",
+          "note start": 2031,
+          "note end": 2043,
+          "note line": 6,
+          "source file sha256": "24f04ab046b2fcf9f824259259db6817965aa3ce84cc5e23b9fb057ad78005da",
+          "source line exact": "$-231''00\\sin(\\CeresSymbol-\\JupiterSymbol)$&$+54''90\\sin(3\\CeresSymbol-4\\JupiterSymbol-10^0\\ 32'\\ 23'')$\\\\",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/ceres_pallas_232_241.tex",
+          "source line": 114,
+          "source scan": 233,
+          "exact source component": "+0''38",
+          "candidate math ordinal": 4,
+          "exact note math": "\\(+0''38\\)",
+          "note start": 2048,
+          "note end": 2058,
+          "note line": 6,
+          "source file sha256": "24f04ab046b2fcf9f824259259db6817965aa3ce84cc5e23b9fb057ad78005da",
+          "source line exact": "Jährl. Abnahme der Neigung der Bahn $\\ .\\ .\\ .\\ .\\ .\\ .\\ .$&$+0''38$",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/english/sections/comet1815apr_sources.tex",
+      "edition": "english",
+      "file sha256": "37c98755575b5e2bec4be437c79eae25123b74cdaf9b739e4eb58be4ca9aca2a",
+      "bytes": 1152,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        387
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/comet_april1815_387b_388a.tex",
+          "source line": 33,
+          "source scan": 387,
+          "exact source component": "246^\\circ\\;7'\\;2''",
+          "candidate math ordinal": 1,
+          "exact note math": "$246^\\circ\\,7'\\,2''$",
+          "note start": 823,
+          "note end": 843,
+          "note line": 5,
+          "source file sha256": "37973f9fec06c8cb584a5da7ed874217331de4e952b9f70a77fbf4ec328e3548",
+          "source line exact": "Länge der Sonnennähe\\dotfill $246^\\circ\\;7'\\;2''$ & Bewegung rechtläufig. \\\\",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        },
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Göttingische gelehrte Anzeigen, 8 April 1815, pp. 537–538: perihelion longitude",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 2,
+          "exact note math": "$146^\\circ\\,7'\\,2''$",
+          "note start": 870,
+          "note end": 890,
+          "note line": 5
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/english/sections/comet1815jul_sources.tex",
+      "edition": "english",
+      "file sha256": "34ba3d2fbd43a786cf0b41097f7077f8dc9e26f1e24e63e6f1eea081a7cf4a58",
+      "bytes": 1498,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        390
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/comet_july1815_390b_392a.tex",
+          "source line": 68,
+          "source scan": 391,
+          "exact source component": "82^\\circ\\;43'\\;6''",
+          "candidate math ordinal": 1,
+          "exact note math": "$82^\\circ\\,43'\\,6''$",
+          "note start": 971,
+          "note end": 991,
+          "note line": 5,
+          "source file sha256": "be13a952916e8b8a97ecbd0d14e2d319ea6b3b16367fda6bba5175d904301ad3",
+          "source line exact": "Aufsteigender Knoten & $.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.$ & $82^\\circ\\;43'\\;6''$\\\\",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/english/sections/comet1815sep_sources.tex",
+      "edition": "english",
+      "file sha256": "942271b8d2f872d5819fc8c32b7d0fa51546cf99790d8fd96283d1931d108b18",
+      "bytes": 2106,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        394
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Göttingische gelehrte Anzeigen, 18 September 1815, pp. 1473–1476: inclination with unit signs; the collected inclination has unmarked components",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "$13^\\circ\\,14'\\,0''1$",
+          "note start": 1769,
+          "note end": 1790,
+          "note line": 6
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/english/sections/comet1818zaa_sources.tex",
+      "edition": "english",
+      "file sha256": "085841ee825e46fe1e02cab21623f3054b27e743971009db19819a6736ec4cd6",
+      "bytes": 1381,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        407
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Zeitschrift für Astronomie V, pp. 276–277: comparison-star declination",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "$45^\\circ\\,9'$",
+          "note start": 1043,
+          "note end": 1057,
+          "note line": 5
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/sternbedeckungen_cometen1818_407b_409a.tex",
+          "source line": 92,
+          "source scan": 408,
+          "exact source component": "15^\\circ\\,9'",
+          "candidate math ordinal": 2,
+          "exact note math": "$15^\\circ\\,9'$",
+          "note start": 1097,
+          "note end": 1111,
+          "note line": 5,
+          "source file sha256": "3fb35bb45b60cbbe16487bdb6511ca6056cd05c70c0e28933ab7dae297eecc0d",
+          "source line exact": "$300^\\circ\\,3'$ AR., $15^\\circ\\,9'$ Declination haben.",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/sternbedeckungen_cometen1818_407b_409a.tex",
+          "source line": 95,
+          "source scan": 408,
+          "exact source component": "14''98",
+          "candidate math ordinal": 3,
+          "exact note math": "$14''98$",
+          "note start": 1155,
+          "note end": 1163,
+          "note line": 5,
+          "source file sha256": "3fb35bb45b60cbbe16487bdb6511ca6056cd05c70c0e28933ab7dae297eecc0d",
+          "source line exact": "April 1. & $15^{\\mathrm u}$ & $45^{\\mathrm m}$ & $28^{\\mathrm s}$ & Sternzeit, & \\shortstack[l]{der Comet folgt dem Stern\\\\$14''98$ in Zeit}\\\\",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        },
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Same first printing: comet time offset with decimal comma",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 4,
+          "exact note math": "$14''{,}98$",
+          "note start": 1196,
+          "note end": 1207,
+          "note line": 5
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/english/sections/cometreportfeb1844_sources.tex",
+      "edition": "english",
+      "file sha256": "b145499150f2713683b4ff6a4521e610e55b7aa7a45b6bee52859d41e5c89551",
+      "bytes": 1080,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        470
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/observations1838_1844_469_470.tex",
+          "source line": 128,
+          "source scan": 470,
+          "exact source component": "3'34''18",
+          "candidate math ordinal": 1,
+          "exact note math": "$3'34''18$",
+          "note start": 786,
+          "note end": 796,
+          "note line": 5,
+          "source file sha256": "882d68ed03e8743f20989370af5da987326d9a4b3568f0ca613702a715fc892a",
+          "source line exact": "Der Comet ging einem Sterne, dessen Position für diesen Tag Dr. \\textsc{Goldschmidt} zu $78^\\circ17'2''3$ $+3^\\circ51'2''9$ berechnet hatte um $8^{\\rm u}18^{\\rm m}17^{\\rm s}8$ vor $3'34''18$, und war um $8^{\\rm u}10^{\\rm m}44^{\\rm s}5$ m. Z. $1'15''6$ südlicher. Herr Hofrath \\textsc{Gauss} hält diese Beobachtung für so gut, als er sie bei der grossen Lichtschwäche des Cometen mit dem Kreismicrometer machen konnte, wenn, wie es sich von selbst versteht, der Stern gut bestimmt ist.",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        },
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Astronomische Nachrichten XXI, no. 496, cols. 247–248: comet-star difference",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 2,
+          "exact note math": "$3'44''18$",
+          "note start": 872,
+          "note end": 882,
+          "note line": 5
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/english/sections/connaissance1813_sources.tex",
+      "edition": "english",
+      "file sha256": "c4f17bbf62439f9ba85c84bc999f6623bf53da59b4cb08f8d588490fec687b38",
+      "bytes": 2933,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        559
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Laplace, Connaissance des tems 1813, p. 225: lunar coefficient, a work reviewed by Gauss",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "$-13''{,}92$",
+          "note start": 1702,
+          "note end": 1714,
+          "note line": 7
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/review_connaissance_559b_560.tex",
+          "source line": 23,
+          "source scan": 560,
+          "exact source component": "-13''96",
+          "candidate math ordinal": 2,
+          "exact note math": "$-13''96$",
+          "note start": 1847,
+          "note end": 1856,
+          "note line": 7,
+          "source file sha256": "fe4b57171edd6a4874584bde1a38a0a6434b511c115366ccc484e057d45a0b77",
+          "source line exact": "\\noindent geschlossen hat, ohne sie bisher ganz befriedigend in der Theorie nachweisen zu können. In den \\textsc{Bürg}schen Mondstafeln war sie dem Producte des Sinus der doppelten Länge des Mondsknoten plus der Länge des Mondsperigeum weniger der dreifachen Länge des Sonnenperigeum proportional, und ihr Coëfficient $= -14''$ angenommen worden. \\textsc{Laplace} kündigt jetzt an, dass er überwiegende Gründe habe (über welche er sich aber nicht näher erklärt), sie dem Cosinus der doppelten Länge des Mondsknoten plus der Länge des Mondsperigeum proportional zu setzen, und bestimmt ihren Coëfficienten $= -13''96$. (\\textsc{Burckhardt} hat in seinen neuen Mondstafeln, wie wir bereits bei deren Anzeige bemerkten. dieselbe Form zum Grunde gelegt und den Coëfficienten $= -12''5$ angenommen.) Wir sehen mit Verlangen der ausführlicheren Darstellung der theoretischen Untersuchungen des Verf. über diese delicate Frage entgegen.",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/english/sections/pallas180206_note.tex",
+      "edition": "english",
+      "file sha256": "e0d3525b9a76ae8351b054875c94390974d38435607a0af56538110786e8b935",
+      "bytes": 2450,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        216
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/ceres_pallas_212_221.tex",
+          "source line": 375,
+          "source scan": 219,
+          "exact source component": "7^0\\ 26'",
+          "candidate math ordinal": 1,
+          "exact note math": "\\(7^\\circ 26'\\)",
+          "note start": 1745,
+          "note end": 1760,
+          "note line": 6,
+          "source file sha256": "569661887b761b594ca874d0deb689ff749d36e8bc64951a46f8152845a76611",
+          "source line exact": "\\noindent solches nicht schon längst allgemein eingeführt und befolgt worden ist. In Ansehung der Mühe ist es gleich viel, ob man mit der Beobachtung der Rechnung einen Schritt entgegen geht, oder die Rechnung ganz bis zur Beobachtung hinführt. Nach einem dem Dr.\\ \\textsc{Gauss} eigenen Verfahren wird diese Parallaxen-Rechnung vielmehr noch etwas einfachen. Man gewinnt aber dadurch hauptsächlich den Vortheil, das Gute von dem etwa weniger Zuverlässigen zu scheiden; sonst kann es leicht kommen, dass eine gute gerade Aufsteigung durch eine unrichtige Declination verdorben wird, und so nicht blos eine fehlerhafte Breite, sondern auch eine schlechte Länge herauskommt. Da bei dem obigen Vergleich der Beobachtungen mit den Elementen der Bahn die Unterschiede gegen Ende immer zunehmend werden, so liess sich voraussehen, dass bei der kurzen Dauer der Beobachtungen ein Unterschied von $25''$ noch einen sehr starken Einfluss auf die Bestimmung dieser Elemente haben müsse. Eine fortgesetzte Untersuchung, die Dr.\\ \\textsc{Gauss} nach dieser Vergleichung sogleich wieder vornahm, hatte ihm auch gezeigt, dass die 15tägigen Beobachtungen, auf welche sich seine vorigen Elemente gründeten, zwar nicht hinlänglich waren, eine schon genaue Bahn-Bestimmung zu liefern, aber doch die Natur des Gestirns schon ziemlich kenntlich anzeigten. Er hat nun sofort aus der ganzen Reihe unserer \\textit{Seeberger} Beobachtungen neue Elemente bestimmt, die sich, so gut sichs thun liess, an diese Beobachtungen vom 4. April bis 1. Mai anschliessen, und da der auf der Bahn durchlaufene Bogen bereits $7^0\\ 26'$ beträgt, so dürfte man zum wenigsten über den Planetismus des \\textsc{Olbers}'schen Gestirns wol keinen Zweifel mehr hegen. Die neue Ellipse dieses planetarischen Weltkörpers ist demnach folgende:",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        },
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Monatliche Correspondenz V, June 1802, p. 595: orbital arc",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 2,
+          "exact note math": "\\(7^\\circ 23'\\)",
+          "note start": 1790,
+          "note end": 1805,
+          "note line": 6
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/english/sections/pallas180210_note.tex",
+      "edition": "english",
+      "file sha256": "fe8a08c4c67b62de1d4ffa6317c9cb2026eac0bec7fd0690454e8775e83e3b8c",
+      "bytes": 2095,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        230
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Monatliche Correspondenz VI, October 1802, p. 394: daily motion",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "\\(769{,}''726\\)",
+          "note start": 1665,
+          "note end": 1680,
+          "note line": 6
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Quoted September letter to Bode, collected earlier than the report at pp. 226–227",
+          "source file": "original-language/volume-VI/edition-20261114/sections/ceres_pallas_222_231.tex",
+          "source line": 302,
+          "source scan": 228,
+          "exact source component": "769''7263",
+          "candidate math ordinal": 2,
+          "exact note math": "\\(769''7263\\)",
+          "note start": 1762,
+          "note end": 1775,
+          "note line": 6,
+          "source file sha256": "e9ba687d322a54bf768d122c06edf0c46e0c6392dbf24d91daec097c410ad5b1",
+          "source line exact": "Tägliche tropische Bewegung $\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .$&$769''7263$\\\\",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Terminal seconds of the aphelion entry in that separately cited collected September letter",
+          "source file": "original-language/volume-VI/edition-20261114/sections/ceres_pallas_222_231.tex",
+          "source line": 304,
+          "source scan": 228,
+          "exact source component": "42''",
+          "candidate math ordinal": 3,
+          "exact note math": "\\(42''\\)",
+          "note start": 1809,
+          "note end": 1817,
+          "note line": 6,
+          "source file sha256": "e9ba687d322a54bf768d122c06edf0c46e0c6392dbf24d91daec097c410ad5b1",
+          "source line exact": "Sonnenferne $\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .$&$301^0\\ 38'\\ 42''$\\\\",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/english/sections/pallas1810dec_sources.tex",
+      "edition": "english",
+      "file sha256": "5f637d1329670e6ff0410d7607c91f8520982d32164454eb9ca3efa0fd16e47b",
+      "bytes": 1629,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        325
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Monatliche Correspondenz XXII, December 1810, p. 594: declination",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "$21^\\circ\\;58''7$",
+          "note start": 1322,
+          "note end": 1339,
+          "note line": 5
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/pallas_dec1810_325b_327a.tex",
+          "source line": 84,
+          "source scan": 327,
+          "exact source component": "22^\\circ\\;58''7",
+          "candidate math ordinal": 2,
+          "exact note math": "$22^\\circ\\;58''7$",
+          "note start": 1378,
+          "note end": 1395,
+          "note line": 5,
+          "source file sha256": "039fe55c9d6cbf8846122f436034e5469da7a65f0ed32a01b49dcb8312b87a5b",
+          "source line exact": "December 19 & $16^{\\text{u}}\\;9^{\\text{m}}\\;7^{\\text{s}}3$ & $150^\\circ\\;20'\\;13''5$ & $22^\\circ\\;58''7$\\\\",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/english/sections/pallas1811jan_sources.tex",
+      "edition": "english",
+      "file sha256": "11026ad93769c980003d9b442b4c1feaca30ecf07fdcbeaff109069fe85d8b86",
+      "bytes": 1703,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        327
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/pallas_lindenau_jan1811_327b_330a.tex",
+          "source line": 60,
+          "source scan": 329,
+          "exact source component": "20^\\circ\\;58'",
+          "candidate math ordinal": 1,
+          "exact note math": "$20^\\circ\\;58'$",
+          "note start": 1395,
+          "note end": 1410,
+          "note line": 5,
+          "source file sha256": "da9af8434634975f6da92d65850e3df619bf5b31f0e7fc4302788470b5d1d789",
+          "source line exact": "\\[\\begin{gathered}16^{\\text{u}}\\;9^{\\text{m}}\\;7^{\\text{s}}1\\ \\text{M. Z.}\\quad\\text{Ger. Aufst. }150^\\circ\\;20'\\;12''45\\\\\\text{geschätzte Declination }20^\\circ\\;58'\\text{ südl.}\\end{gathered}\\]",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        },
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Göttingische gelehrte Anzeigen, 14 January 1811, p. 76: estimated southern declination",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 2,
+          "exact note math": "$21^\\circ\\;58'$",
+          "note start": 1440,
+          "note end": 1455,
+          "note line": 5
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/english/sections/pallas1812aug8_sources.tex",
+      "edition": "english",
+      "file sha256": "21142f9e046ddee62e12e9c3a0b1e8eaea6d6a9384fc34ea99254f48955f457e",
+      "bytes": 1206,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        361
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Göttingische gelehrte Anzeigen, 8 August 1812, p. 1258: opposition longitude",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "$259^\\circ\\;27'\\;51''7$",
+          "note start": 951,
+          "note end": 974,
+          "note line": 5
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/pallas_aug8_1812_361b_362a.tex",
+          "source line": 85,
+          "source scan": 362,
+          "exact source component": "259^\\circ\\;37'\\;51''7",
+          "candidate math ordinal": 2,
+          "exact note math": "$259^\\circ\\;37'\\;51''7$",
+          "note start": 1003,
+          "note end": 1026,
+          "note line": 5,
+          "source file sha256": "22f6af36acdd40fd8421c3b1d59b3e144206b4db1e259b37070b6081511f4fc5",
+          "source line exact": "Wahre Länge & $.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.$ & $259^\\circ\\;37'\\;51''7$\\\\",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/english/sections/pallas1814dec_sources.tex",
+      "edition": "english",
+      "file sha256": "f37580e2c0d935fe62f3c192a8ed792389c76096d1aea51147ef782866b4ce70",
+      "bytes": 2038,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        384
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "First-print footnote, Göttingische gelehrte Anzeigen, 12 December 1814, p. 1988, reports a printing error in no. 129",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "$54^\\circ\\,17'\\,50''3$",
+          "note start": 1831,
+          "note end": 1853,
+          "note line": 6
+        },
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Same first-print footnote: corrected latitude; this note explicitly belongs to the first printing",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 2,
+          "exact note math": "$54^\\circ\\,42'\\,50''3$",
+          "note start": 1865,
+          "note end": 1887,
+          "note line": 6
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/english/sections/pallascorr1815_sources.tex",
+      "edition": "english",
+      "file sha256": "6c235972633c40b7ccc6c9bea5ca34ac7ddccd2e9a707f0f8cafe78dc2a8a87e",
+      "bytes": 2034,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        388
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Astronomisches Jahrbuch 1818, pp. 167–173: letter perihelion longitude",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "$146^\\circ\\,7'\\,2''$",
+          "note start": 1828,
+          "note end": 1848,
+          "note line": 6
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/pallas_correspondence1815_388b_390a.tex",
+          "source line": 109,
+          "source scan": 390,
+          "exact source component": "146^\\circ\\;7\\;2",
+          "candidate math ordinal": 2,
+          "exact note math": "$146^\\circ\\,7\\,2$",
+          "note start": 1881,
+          "note end": 1898,
+          "note line": 6,
+          "source file sha256": "90882014c1401f830f4eeccdf183413e2601b5af95a732d29e3c9776bcdb01ee",
+          "source line exact": "\\text{Länge} & .\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;. & 146^\\circ\\;7\\;2\\\\",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "A separate collected report of 8 April; different passage from the two collected letters",
+          "source file": "original-language/volume-VI/edition-20261114/sections/comet_april1815_387b_388a.tex",
+          "source line": 33,
+          "source scan": 387,
+          "exact source component": "246^\\circ\\;7'\\;2''",
+          "candidate math ordinal": 3,
+          "exact note math": "$246^\\circ\\,7'\\,2''$",
+          "note start": 1947,
+          "note end": 1967,
+          "note line": 6,
+          "source file sha256": "37973f9fec06c8cb584a5da7ed874217331de4e952b9f70a77fbf4ec328e3548",
+          "source line exact": "Länge der Sonnennähe\\dotfill $246^\\circ\\;7'\\;2''$ & Bewegung rechtläufig. \\\\",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/english/sections/polaris1817jul_sources.tex",
+      "edition": "english",
+      "file sha256": "60b9f4ac19f532b61c0a615397161fb5e5d0285a6fd900c55e6fbc69a1d4f8b5",
+      "bytes": 2871,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        398
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Zeitschrift für Astronomie IV, p. 119: eastward offset",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "$1''{,}90$",
+          "note start": 1135,
+          "note end": 1145,
+          "note line": 5
+        },
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Same first printing, p. 130: solar result",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 2,
+          "exact note math": "$51^\\circ\\,31'\\,45''{,}21$",
+          "note start": 2288,
+          "note end": 2314,
+          "note line": 6
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/polarstern_sonne_juli1817_398b_404a.tex",
+          "source line": 285,
+          "source scan": 404,
+          "exact source component": "50^\\circ\\,31'\\,45''21",
+          "candidate math ordinal": 3,
+          "exact note math": "$50^\\circ\\,31'\\,45''21$",
+          "note start": 2407,
+          "note end": 2430,
+          "note line": 6,
+          "source file sha256": "fd87d0bdc22271b113ce06f85634731d20de5c247f0ff75eb919ca213444703c",
+          "source line exact": "\\begin{center}\\fontsize{10}{12}\\selectfont $50^\\circ\\,31'\\,45''21$ [$+0.472\\,Q$ Handschriftliche Aufzeichnung.]\\end{center}",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/english/sections/vesta1812dec24_sources.tex",
+      "edition": "english",
+      "file sha256": "03cab3bc59f5dadd4668f3b4ba77f1c198be9e8662d92c539fac237444b83444",
+      "bytes": 1645,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        366
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/vesta_dec24_1812_366b_369a.tex",
+          "source line": 167,
+          "source scan": 368,
+          "exact source component": "249^\\circ\\;38'\\;31.4",
+          "candidate math ordinal": 1,
+          "exact note math": "$249^\\circ\\;38^{\\prime}\\;31.4$",
+          "note start": 1479,
+          "note end": 1509,
+          "note line": 5,
+          "source file sha256": "81faddc66450fd3f052692b22159eb4e7dc287a247f1285cfa312e7d183e06cb",
+          "source line exact": "Länge der Sonnennähe & $.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.$ & $249^\\circ\\;38'\\;31.4$\\\\",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/english/sections/vesta1814aug_sources.tex",
+      "edition": "english",
+      "file sha256": "87b36b66857ed79368c4b19da840b99f855918481a76b1ab9d4976aa5afcc537",
+      "bytes": 1734,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        382
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/vesta_august1814_382b_384a.tex",
+          "source line": 59,
+          "source scan": 383,
+          "exact source component": "54^{\\circ}\\,42'\\,50''31",
+          "candidate math ordinal": 1,
+          "exact note math": "$54^\\circ\\,42'\\,50''31$",
+          "note start": 1148,
+          "note end": 1171,
+          "note line": 5,
+          "source file sha256": "d8a52e408884c83c2e92ea23fe29eaeab6cd04982b8bf2673056f4c35482378c",
+          "source line exact": "$54^{\\circ}\\,42'\\,50''31$ bestimmt.",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        },
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Göttingische gelehrte Anzeigen, 13 August 1814, p. 1282: observatory latitude; later first-print footnote corrects its minutes",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 2,
+          "exact note math": "$54^\\circ\\,17'\\,50''31$",
+          "note start": 1302,
+          "note end": 1325,
+          "note line": 5
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/english/sections/vorschriften1802_note.tex",
+      "edition": "english",
+      "file sha256": "bc953e85d6e186df5f5e8bb8caf4040a5dd1d7b00d1d249e4de91c004a68bf1d",
+      "bytes": 1649,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        91
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "collected source quotation",
+          "attribution": "Editorial cross-reference to worked calculation 6 in collected p. 91, not the inherited preceding emission leaf; the note also discusses the journal",
+          "source file": "original-language/volume-VI/edition-20261114/sections/vorschriften_092_098.tex",
+          "source line": 272,
+          "source scan": 96,
+          "exact source component": "6^{0}",
+          "candidate math ordinal": 1,
+          "exact note math": "\\(6^{0}\\)",
+          "note start": 865,
+          "note end": 874,
+          "note line": 5,
+          "source file sha256": "40656c2b89e776809de4c008441747e14b3f141911a2b5ae21a8adc075690d6f",
+          "source line exact": "{\\centering $6^{0}$.\\par}",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/english/sections/zach18070310_note.tex",
+      "edition": "english",
+      "file sha256": "e17334006efba45e11766cf5ff215ff31a7c22b2a528c1cbd8343bf3014af6b1",
+      "bytes": 1594,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        286
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Monatliche Correspondenz XV, February 1807, p. 159: Carlini observation quoted by Oriani",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "$29^\\circ\\,20'\\,29''3$",
+          "note start": 1067,
+          "note end": 1089,
+          "note line": 6
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Gauss letter of 10 March 1807 in the collected volume",
+          "source file": "original-language/volume-VI/edition-20261114/sections/pallas_vesta_286b_289a.tex",
+          "source line": 67,
+          "source scan": 287,
+          "exact source component": "29^\\circ\\;21'\\;29''3",
+          "candidate math ordinal": 2,
+          "exact note math": "$29^\\circ\\,21'\\,29''3$",
+          "note start": 1103,
+          "note end": 1125,
+          "note line": 6,
+          "source file sha256": "36fd8478d3d41a3366924beab5c5616c768fba5bb1486f62cf85d4004f4ca23a",
+          "source line exact": "der \\emph{Ceres} von 1806 danke ich verbindlichst; ich habe dadurch nun auch diese Opposition in gewünschter Schärfe. Nur finde ich, dass die Declination am 4. Januar um 1 Min. zu klein ist und $29^\\circ\\;21'\\;29''3$",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/bode1816aug_sources.tex",
+      "edition": "german",
+      "file sha256": "b6962944cb5367f19983a3753819060184ba6f50377a9bbd381e9752d930c518",
+      "bytes": 2048,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        396
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Astronomisches Jahrbuch 1819, pp. 219–221: June 12 time mark",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "$27''{,}5$",
+          "note start": 1846,
+          "note end": 1856,
+          "note line": 6
+        },
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Same first printing: daily tropical motion",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 2,
+          "exact note math": "$812''{,}40187$",
+          "note start": 1900,
+          "note end": 1915,
+          "note line": 6
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/gauss_bode_august1816_397_398a.tex",
+          "source line": 66,
+          "source scan": 398,
+          "exact source component": "812''40187",
+          "candidate math ordinal": 3,
+          "exact note math": "$812''40187$",
+          "note start": 1965,
+          "note end": 1977,
+          "note line": 6,
+          "source file sha256": "c52c6826da85dfeefab594e607e69408620155da70e4e1c50d9ef64491fc0dc8",
+          "source line exact": "Tägliche mittlere tropische Bewegung & $.\\;.\\;.\\;.$ & $812''40187$\\\\",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/bodemaraug1817_sources.tex",
+      "edition": "german",
+      "file sha256": "f92e8c9177e6a7f85663a0fbebed3753be6f93fd917453eb0eb9e3a3d91cff87",
+      "bytes": 2316,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        404
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Astronomisches Jahrbuch 1820, p. 202: eastward offset",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "$1''{,}90$",
+          "note start": 1676,
+          "note end": 1686,
+          "note line": 6
+        },
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Same first printing, p. 204: latitude",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 2,
+          "exact note math": "$51^\\circ\\,31'\\,45''{,}21$",
+          "note start": 1977,
+          "note end": 2003,
+          "note line": 6
+        },
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Same first printing, p. 204: two stated differences",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 3,
+          "exact note math": "$4''{,}1$",
+          "note start": 2036,
+          "note end": 2045,
+          "note line": 6
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/bodesep1818_sources.tex",
+      "edition": "german",
+      "file sha256": "0e2f4fb206c193835de33d2e822f1329bd7e5e34b5e65b17ac8706531684a5fa",
+      "bytes": 2637,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        419
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Astronomisches Jahrbuch 1821, pp. 212–216: June 3 Uranus declination",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "$41'',5$",
+          "note start": 2398,
+          "note end": 2406,
+          "note line": 6
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/bode1818_419b_421.tex",
+          "source line": 93,
+          "source scan": 421,
+          "exact source component": "41''6",
+          "candidate math ordinal": 2,
+          "exact note math": "$41''6$",
+          "note start": 2440,
+          "note end": 2447,
+          "note line": 6,
+          "source file sha256": "090dde2ca344c8bdcf06d6eb8bddf1a591e59a04f7994a3351435baa4e02dfd9",
+          "source line exact": "Juni 3 & $12^{\\mathrm u}$ & $22^{\\mathrm m}$ & $17^{\\mathrm s}5$ & $257^\\circ$ & $23'$ & $28''3$ & $23^\\circ$ & $1'$ & $41''6$ Südl. \\\\ ",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/burckhardt1813_sources.tex",
+      "edition": "german",
+      "file sha256": "8a7a752861e752a216a8bb0ae93058dba2f681a1b21b759c80b281d6230a619c",
+      "bytes": 2342,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        557
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "collected source quotation",
+          "attribution": "Gauss collected review; Burckhardt introduction is a separately cited comparator",
+          "source file": "original-language/volume-VI/edition-20261114/sections/review_burckhardt_558_559a.tex",
+          "source line": 20,
+          "source scan": 558,
+          "exact source component": "4182''",
+          "candidate math ordinal": 1,
+          "exact note math": "\\(4182''\\)",
+          "note start": 1159,
+          "note end": 1169,
+          "note line": 5,
+          "source file sha256": "762c73b242628fd048ef62acff30d96f712d9821efa89f3a77ce06ed4be08bc8",
+          "source line exact": "Der Verfasser hatte bei seiner Unternehmung einen doppelten Zweck. Zunächst nemlich wollte er den Tafeln eine etwas veränderte, bequemere und einfachere \\emph{Form} geben: allein um diesen Zweck zu erreichen, begnügte er sich nicht damit, blos die Elemente der \\textsc{Bürg}'schen Mondstafeln umzuschmelzen, sondern er gründete vielmehr die seinigen auf die eigene neue Bearbeitung von mehr als vier tausend Beobachtungen, so dass diese Tafeln als wahres alleiniges Eigenthum des Herrn \\textsc{Burckhardt} anzusehen sind. Mit Recht konnte er hoffen, dass auf diese Weise die neuen Tafeln auch in Rücksicht auf \\emph{Genauigkeit} noch einigen Vorzug erhalten würden, und in der That bestätigt dies die Vergleichung von drei hundert Beobachtungen, welche das Französische Büreau der Meereslänge sowohl mit den \\textsc{Burckhardt}'schen, als mit den \\textsc{Bürg}'schen Tafeln anstellen liess. 167 zu Greenwich und auf der kaiserlichen Sternwarte zu Paris beobachtete Längen gaben die Summe der Quadrate der Fehler nach den \\textsc{Burckhardt}'schen Tafeln $= 4602''$, nach den \\textsc{Bürg}'schen hingegen $= 7083''$; 137 andere in Paris auf der kaiserl. Sternwarte und auf der Militairschule beobachtete Längen gaben die Summe der Quadrate der Fehler nach \\textsc{Burckhardt}'s Tafeln $4182''$, nach \\textsc{Bürg}'s Tafeln $6439''$. Auch die Breiten stimmten, wie der Verfasser versichert, besser mit seinen eigenen Tafeln, als mit den \\textsc{Bürg}'schen: die Grösse der Abweichung ist aber hier nicht angegeben. Wir hätten gewünscht, die Resultate dieser sämmtlichen Vergleichungen hier einzeln abgedruckt zu finden; theils wäre dadurch die Ueberzeugung von der hohen gegenwärtigen Vollkommenheit der Mondstafeln noch anschaulicher geworden, theils würde dadurch die künftige Prüfung, ob diese Vollkommenheit durch Hinzufügung einer oder der andern neuen Gleichung noch Etwas gewinnt, ungemein erleichtert sein. Ueberhaupt hätten wir in der Einleitung vor diesen Tafeln etwas mehr Ausführlichkeit gewünscht; wir sind zwar übrigens keineswegs für die weitläufigen Anweisungen, in welchen manche Verfasser von Tafeln allbekannte Dinge zum Ueberdruss wiederholen: aber das, was neuen Tafeln eigenthümlich ist, in der Kürze, aber doch vollständig und ausdrücklich, angezeigt zu finden, scheint uns doch ein billiger Wunsch, wenn es gleich nicht schwer ist, dies durch Analysirung der Tafeln selbst heraus zu finden.",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/carlini1814_sources.tex",
+      "edition": "german",
+      "file sha256": "f9e1c8d1d0af5390bee006c700752aa6ab524b28905d4279c6756423979c10d2",
+      "bytes": 2669,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        571
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected review; Cesaris table is separately quoted as +25,4",
+          "source file": "original-language/volume-VI/edition-20261114/sections/review_carlini1814_571b_572a.tex",
+          "source line": 24,
+          "source scan": 572,
+          "exact source component": "25^\\circ\\,4",
+          "candidate math ordinal": 1,
+          "exact note math": "$25^\\circ\\,4$",
+          "note start": 1344,
+          "note end": 1357,
+          "note line": 9,
+          "source file sha256": "fa2cfbce3fafe2d7405c8adde786f342847041e7c380782f4981efcfc4080509",
+          "source line exact": "\\noindent Sternbedeckungen in den Jahren 1812 und 1813 und Sonnenfinsterniss vom 31. Januar 1813, beobachtet von \\textsc{Oriani}, nebst einer ausführlichen Berechnung der Bedeckung von $\\alpha$ Stier 22. October 1812, um die Fehler der neuen \\textsc{Burckhardt}'schen Mondstafeln zu bestimmen. Es wird manchem lieb sein, hier die nöthigen Vorschriften in zierlicher Form zusammengestellt und practisch erläutert zu sehen; vielleicht wäre indess für manche Leser die Bemerkung nicht ganz überflüssig gewesen, dass eben in dem gegenwärtigen Fall das Resultat für den Breitenfehler der Tafeln nicht sehr scharf ausfallen konnte. --- Ein Brief des Hrn. \\textsc{Joseph Piazzi} an \\textsc{Oriani} vom 4. Juli 1812, welcher noch einige Verbesserungen seines grossen Sterncatalogs und des kleinern im Libro Sesto della specola astronomica, und ausserdem die angenehme Nachricht enthält, dass jener berühmte Beobachter eine ganz neue Bearbeitung des grossen Catalogs der Vollendung schon ganz nahe gebracht hat, die die Astronomen nicht anders als mit Ungeduld erwarten können. --- Betrachtungen über die astronomischen Uhren von \\textsc{Angelo Cesaris} enthalten neben dem Bekannten einige nicht uninteressante Bemerkungen über verschiedene von Italienischen Künstlern versuchte Abänderungen des Echappements und anderer Theile, welchen Bemerkungen man nur etwas mehr Ausführlichkeit wünschen möchte. --- Noch einige beobachtete und berechnete Oppositionen der neuen Planeten von \\textsc{Francesco Carlini}, nemlich Beobachtungen der Ceres 1811 und 1812 und der Pallas 1811, und Berechnung der Oppositionen der Ceres von 1809, 1811 und 1812, der Vesta 1810, der Juno 1810 und der Pallas 1811. Alle diese Resultate, so wie die oben angeführten, sind, da sie von sehr geübten Beobachtern herrühren und sich auf Beobachtungen mit vortrefflichen Werkzeugen gründen, für die Planetentheorie von sehr hohem Werthe. --- Den Schluss machen die dreijährigen von \\textsc{Cesaris} auf der Mailänder Sternwarte angestellten meteorologischen Beobachtungen (1810---1812), worüber wir hier uns nur die einzige Bemerkung erlauben, dass der in den nördlichen Gegenden von Europa so ungewöhnlich heisse Sommer von 1811 es in Mailand in bei weitem geringerm Grade war; während der letzten Hälfte des Juli war der höchste Thermometerstand nur $25^\\circ\\,4$, und plötzliche Abänderungen hatten gar nicht statt, da hingegen z. B. in Göttingen das Thermometer im Schatten den 19. Juli auf $27^\\circ$, und den 20. sogar auf $29^\\circ$ stieg, und dann auf einmal sehr tief herunter ging: eine niederschlagende Bemerkung für die Liebhaber allgemeiner Wettertheorien!",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/ceres180210_note.tex",
+      "edition": "german",
+      "file sha256": "d50601c4361bbed531b47ee91bf6b076c40b09cadd43e60b0eca5388690fd0c9",
+      "bytes": 1925,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        229
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Monatliche Correspondenz VI, p. 388: longitude argument",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "\\(11^\\circ\\ 24'\\ 1'\\)",
+          "note start": 1467,
+          "note end": 1488,
+          "note line": 6
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/ceres_pallas_222_231.tex",
+          "source line": 422,
+          "source scan": 230,
+          "exact source component": "11\\quad24\\quad1''",
+          "candidate math ordinal": 2,
+          "exact note math": "\\(11\\ 24\\ 1''\\)",
+          "note start": 1545,
+          "note end": 1560,
+          "note line": 6,
+          "source file sha256": "e9ba687d322a54bf768d122c06edf0c46e0c6392dbf24d91daec097c410ad5b1",
+          "source line exact": "+56.69\\sin(3\\CeresSymbol-4\\JupiterSymbol-11\\quad24\\quad1'')\\\\",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        },
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Same journal, p. 388: radius-vector argument",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 3,
+          "exact note math": "\\(23^\\circ\\ 42'\\ 43''\\)",
+          "note start": 1632,
+          "note end": 1655,
+          "note line": 6
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/ceres_pallas_222_231.tex",
+          "source line": 447,
+          "source scan": 230,
+          "exact source component": "23\\quad42\\quad53''",
+          "candidate math ordinal": 4,
+          "exact note math": "\\(23\\ 42\\ 53''\\)",
+          "note start": 1680,
+          "note end": 1696,
+          "note line": 6,
+          "source file sha256": "e9ba687d322a54bf768d122c06edf0c46e0c6392dbf24d91daec097c410ad5b1",
+          "source line exact": "+0.0002469\\cos(\\JupiterSymbol+23\\quad42\\quad53'')",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/ceres180211_note.tex",
+      "edition": "german",
+      "file sha256": "27626777f7f70fa656803065a4c400549ec965efc502c9fc17a9c3baac96529d",
+      "bytes": 2388,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        232
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Monatliche Correspondenz VI, November, p. 496: first longitude coefficient",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "\\(-230''00\\)",
+          "note start": 1976,
+          "note end": 1988,
+          "note line": 6
+        },
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Same first printing: unsigned annual inclination decrease",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 2,
+          "exact note math": "\\(0''38\\)",
+          "note start": 2028,
+          "note end": 2037,
+          "note line": 6
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/ceres_pallas_232_241.tex",
+          "source line": 123,
+          "source scan": 233,
+          "exact source component": "-231''00",
+          "candidate math ordinal": 3,
+          "exact note math": "\\(-231''00\\)",
+          "note start": 2123,
+          "note end": 2135,
+          "note line": 6,
+          "source file sha256": "24f04ab046b2fcf9f824259259db6817965aa3ce84cc5e23b9fb057ad78005da",
+          "source line exact": "$-231''00\\sin(\\CeresSymbol-\\JupiterSymbol)$&$+54''90\\sin(3\\CeresSymbol-4\\JupiterSymbol-10^0\\ 32'\\ 23'')$\\\\",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/ceres_pallas_232_241.tex",
+          "source line": 114,
+          "source scan": 233,
+          "exact source component": "+0''38",
+          "candidate math ordinal": 4,
+          "exact note math": "\\(+0''38\\)",
+          "note start": 2140,
+          "note end": 2150,
+          "note line": 6,
+          "source file sha256": "24f04ab046b2fcf9f824259259db6817965aa3ce84cc5e23b9fb057ad78005da",
+          "source line exact": "Jährl. Abnahme der Neigung der Bahn $\\ .\\ .\\ .\\ .\\ .\\ .\\ .$&$+0''38$",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/comet1815apr_sources.tex",
+      "edition": "german",
+      "file sha256": "46c57d02bc39bbd66d5099e4ea2e6b740fd8d94a6f244fe40264dd7ca51c5a65",
+      "bytes": 1145,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        387
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/comet_april1815_387b_388a.tex",
+          "source line": 33,
+          "source scan": 387,
+          "exact source component": "246^\\circ\\;7'\\;2''",
+          "candidate math ordinal": 1,
+          "exact note math": "$246^\\circ\\,7'\\,2''$",
+          "note start": 867,
+          "note end": 887,
+          "note line": 5,
+          "source file sha256": "37973f9fec06c8cb584a5da7ed874217331de4e952b9f70a77fbf4ec328e3548",
+          "source line exact": "Länge der Sonnennähe\\dotfill $246^\\circ\\;7'\\;2''$ & Bewegung rechtläufig. \\\\",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        },
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Göttingische gelehrte Anzeigen, 8 April 1815, pp. 537–538: perihelion longitude",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 2,
+          "exact note math": "$146^\\circ\\,7'\\,2''$",
+          "note start": 906,
+          "note end": 926,
+          "note line": 5
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/comet1815jul_sources.tex",
+      "edition": "german",
+      "file sha256": "8a375c3b0ef8eef9a4900cace4e204c8f19a44c8a2c89a7164c139f463243c44",
+      "bytes": 1516,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        390
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/comet_july1815_390b_392a.tex",
+          "source line": 68,
+          "source scan": 391,
+          "exact source component": "82^\\circ\\;43'\\;6''",
+          "candidate math ordinal": 1,
+          "exact note math": "$82^\\circ\\,43'\\,6''$",
+          "note start": 1007,
+          "note end": 1027,
+          "note line": 5,
+          "source file sha256": "be13a952916e8b8a97ecbd0d14e2d319ea6b3b16367fda6bba5175d904301ad3",
+          "source line exact": "Aufsteigender Knoten & $.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.$ & $82^\\circ\\;43'\\;6''$\\\\",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/comet1815sep_sources.tex",
+      "edition": "german",
+      "file sha256": "de052cdbb7a9926721a39d307facc90bd768fc944411df0c6032cd5d5e6c07c6",
+      "bytes": 2211,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        394
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Göttingische gelehrte Anzeigen, 18 September 1815, pp. 1473–1476: inclination with unit signs; the collected inclination has unmarked components",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "$13^\\circ\\,14'\\,0''1$",
+          "note start": 1875,
+          "note end": 1896,
+          "note line": 6
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/comet1818zaa_sources.tex",
+      "edition": "german",
+      "file sha256": "5eacfac7c2e250d15dfae376281644b9e70ba9147ba7418bef83a0a170e8ae52",
+      "bytes": 1441,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        407
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Zeitschrift für Astronomie V, pp. 276–277: comparison-star declination",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "$45^\\circ\\,9'$",
+          "note start": 1113,
+          "note end": 1127,
+          "note line": 5
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/sternbedeckungen_cometen1818_407b_409a.tex",
+          "source line": 92,
+          "source scan": 408,
+          "exact source component": "15^\\circ\\,9'",
+          "candidate math ordinal": 2,
+          "exact note math": "$15^\\circ\\,9'$",
+          "note start": 1170,
+          "note end": 1184,
+          "note line": 5,
+          "source file sha256": "3fb35bb45b60cbbe16487bdb6511ca6056cd05c70c0e28933ab7dae297eecc0d",
+          "source line exact": "$300^\\circ\\,3'$ AR., $15^\\circ\\,9'$ Declination haben.",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/sternbedeckungen_cometen1818_407b_409a.tex",
+          "source line": 95,
+          "source scan": 408,
+          "exact source component": "14''98",
+          "candidate math ordinal": 3,
+          "exact note math": "$14''98$",
+          "note start": 1229,
+          "note end": 1237,
+          "note line": 5,
+          "source file sha256": "3fb35bb45b60cbbe16487bdb6511ca6056cd05c70c0e28933ab7dae297eecc0d",
+          "source line exact": "April 1. & $15^{\\mathrm u}$ & $45^{\\mathrm m}$ & $28^{\\mathrm s}$ & Sternzeit, & \\shortstack[l]{der Comet folgt dem Stern\\\\$14''98$ in Zeit}\\\\",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        },
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Same first printing: comet time offset with decimal comma",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 4,
+          "exact note math": "$14''{,}98$",
+          "note start": 1258,
+          "note end": 1269,
+          "note line": 5
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/cometreportfeb1844_sources.tex",
+      "edition": "german",
+      "file sha256": "dba8d9c391f8d0e51e2ebab926d6fb2d0c940e6633ede13e6e356eea6f3fb8e6",
+      "bytes": 1157,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        470
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/observations1838_1844_469_470.tex",
+          "source line": 128,
+          "source scan": 470,
+          "exact source component": "3'34''18",
+          "candidate math ordinal": 1,
+          "exact note math": "$3'34''18$",
+          "note start": 852,
+          "note end": 862,
+          "note line": 5,
+          "source file sha256": "882d68ed03e8743f20989370af5da987326d9a4b3568f0ca613702a715fc892a",
+          "source line exact": "Der Comet ging einem Sterne, dessen Position für diesen Tag Dr. \\textsc{Goldschmidt} zu $78^\\circ17'2''3$ $+3^\\circ51'2''9$ berechnet hatte um $8^{\\rm u}18^{\\rm m}17^{\\rm s}8$ vor $3'34''18$, und war um $8^{\\rm u}10^{\\rm m}44^{\\rm s}5$ m. Z. $1'15''6$ südlicher. Herr Hofrath \\textsc{Gauss} hält diese Beobachtung für so gut, als er sie bei der grossen Lichtschwäche des Cometen mit dem Kreismicrometer machen konnte, wenn, wie es sich von selbst versteht, der Stern gut bestimmt ist.",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        },
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Astronomische Nachrichten XXI, no. 496, cols. 247–248: comet-star difference",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 2,
+          "exact note math": "$3'44''18$",
+          "note start": 941,
+          "note end": 951,
+          "note line": 5
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/connaissance1813_sources.tex",
+      "edition": "german",
+      "file sha256": "9cac95c6807fb54baf2f7c84580981646797d208cac19f2b09f20cbbca48d82c",
+      "bytes": 3134,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        559
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Laplace, Connaissance des tems 1813, p. 225: lunar coefficient, a work reviewed by Gauss",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "$-13''{,}92$",
+          "note start": 1803,
+          "note end": 1815,
+          "note line": 7
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/review_connaissance_559b_560.tex",
+          "source line": 23,
+          "source scan": 560,
+          "exact source component": "-13''96",
+          "candidate math ordinal": 2,
+          "exact note math": "$-13''96$",
+          "note start": 1954,
+          "note end": 1963,
+          "note line": 7,
+          "source file sha256": "fe4b57171edd6a4874584bde1a38a0a6434b511c115366ccc484e057d45a0b77",
+          "source line exact": "\\noindent geschlossen hat, ohne sie bisher ganz befriedigend in der Theorie nachweisen zu können. In den \\textsc{Bürg}schen Mondstafeln war sie dem Producte des Sinus der doppelten Länge des Mondsknoten plus der Länge des Mondsperigeum weniger der dreifachen Länge des Sonnenperigeum proportional, und ihr Coëfficient $= -14''$ angenommen worden. \\textsc{Laplace} kündigt jetzt an, dass er überwiegende Gründe habe (über welche er sich aber nicht näher erklärt), sie dem Cosinus der doppelten Länge des Mondsknoten plus der Länge des Mondsperigeum proportional zu setzen, und bestimmt ihren Coëfficienten $= -13''96$. (\\textsc{Burckhardt} hat in seinen neuen Mondstafeln, wie wir bereits bei deren Anzeige bemerkten. dieselbe Form zum Grunde gelegt und den Coëfficienten $= -12''5$ angenommen.) Wir sehen mit Verlangen der ausführlicheren Darstellung der theoretischen Untersuchungen des Verf. über diese delicate Frage entgegen.",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/pallas180206_note.tex",
+      "edition": "german",
+      "file sha256": "0a35b18331d1dba5ed33e31e2ab5938c0696db7f57defc8a6d799d068130b735",
+      "bytes": 2511,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        216
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/ceres_pallas_212_221.tex",
+          "source line": 375,
+          "source scan": 219,
+          "exact source component": "7^0\\ 26'",
+          "candidate math ordinal": 1,
+          "exact note math": "\\(7^\\circ 26'\\)",
+          "note start": 1848,
+          "note end": 1863,
+          "note line": 6,
+          "source file sha256": "569661887b761b594ca874d0deb689ff749d36e8bc64951a46f8152845a76611",
+          "source line exact": "\\noindent solches nicht schon längst allgemein eingeführt und befolgt worden ist. In Ansehung der Mühe ist es gleich viel, ob man mit der Beobachtung der Rechnung einen Schritt entgegen geht, oder die Rechnung ganz bis zur Beobachtung hinführt. Nach einem dem Dr.\\ \\textsc{Gauss} eigenen Verfahren wird diese Parallaxen-Rechnung vielmehr noch etwas einfachen. Man gewinnt aber dadurch hauptsächlich den Vortheil, das Gute von dem etwa weniger Zuverlässigen zu scheiden; sonst kann es leicht kommen, dass eine gute gerade Aufsteigung durch eine unrichtige Declination verdorben wird, und so nicht blos eine fehlerhafte Breite, sondern auch eine schlechte Länge herauskommt. Da bei dem obigen Vergleich der Beobachtungen mit den Elementen der Bahn die Unterschiede gegen Ende immer zunehmend werden, so liess sich voraussehen, dass bei der kurzen Dauer der Beobachtungen ein Unterschied von $25''$ noch einen sehr starken Einfluss auf die Bestimmung dieser Elemente haben müsse. Eine fortgesetzte Untersuchung, die Dr.\\ \\textsc{Gauss} nach dieser Vergleichung sogleich wieder vornahm, hatte ihm auch gezeigt, dass die 15tägigen Beobachtungen, auf welche sich seine vorigen Elemente gründeten, zwar nicht hinlänglich waren, eine schon genaue Bahn-Bestimmung zu liefern, aber doch die Natur des Gestirns schon ziemlich kenntlich anzeigten. Er hat nun sofort aus der ganzen Reihe unserer \\textit{Seeberger} Beobachtungen neue Elemente bestimmt, die sich, so gut sichs thun liess, an diese Beobachtungen vom 4. April bis 1. Mai anschliessen, und da der auf der Bahn durchlaufene Bogen bereits $7^0\\ 26'$ beträgt, so dürfte man zum wenigsten über den Planetismus des \\textsc{Olbers}'schen Gestirns wol keinen Zweifel mehr hegen. Die neue Ellipse dieses planetarischen Weltkörpers ist demnach folgende:",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        },
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Monatliche Correspondenz V, June 1802, p. 595: orbital arc",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 2,
+          "exact note math": "\\(7^\\circ 23'\\)",
+          "note start": 1987,
+          "note end": 2002,
+          "note line": 6
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/pallas180210_note.tex",
+      "edition": "german",
+      "file sha256": "236a48a402748782c11cfa211cf5c2dcae605857ce9245fede8992c7cefb5636",
+      "bytes": 2222,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        230
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Monatliche Correspondenz VI, October 1802, p. 394: daily motion",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "\\(769{,}''726\\)",
+          "note start": 1748,
+          "note end": 1763,
+          "note line": 6
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Quoted September letter to Bode, collected earlier than the report at pp. 226–227",
+          "source file": "original-language/volume-VI/edition-20261114/sections/ceres_pallas_222_231.tex",
+          "source line": 302,
+          "source scan": 228,
+          "exact source component": "769''7263",
+          "candidate math ordinal": 2,
+          "exact note math": "\\(769''7263\\)",
+          "note start": 1836,
+          "note end": 1849,
+          "note line": 6,
+          "source file sha256": "e9ba687d322a54bf768d122c06edf0c46e0c6392dbf24d91daec097c410ad5b1",
+          "source line exact": "Tägliche tropische Bewegung $\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .$&$769''7263$\\\\",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Terminal seconds of the aphelion entry in that separately cited collected September letter",
+          "source file": "original-language/volume-VI/edition-20261114/sections/ceres_pallas_222_231.tex",
+          "source line": 304,
+          "source scan": 228,
+          "exact source component": "42''",
+          "candidate math ordinal": 3,
+          "exact note math": "\\(42''\\)",
+          "note start": 1883,
+          "note end": 1891,
+          "note line": 6,
+          "source file sha256": "e9ba687d322a54bf768d122c06edf0c46e0c6392dbf24d91daec097c410ad5b1",
+          "source line exact": "Sonnenferne $\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .$&$301^0\\ 38'\\ 42''$\\\\",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/pallas1810dec_sources.tex",
+      "edition": "german",
+      "file sha256": "db860bfd5242903ea6b0d083716c0e498b75477759565fec07f03dc79970f0d5",
+      "bytes": 1702,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        325
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Monatliche Correspondenz XXII, December 1810, p. 594: declination",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "$21^\\circ\\;58''7$",
+          "note start": 1396,
+          "note end": 1413,
+          "note line": 5
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/pallas_dec1810_325b_327a.tex",
+          "source line": 84,
+          "source scan": 327,
+          "exact source component": "22^\\circ\\;58''7",
+          "candidate math ordinal": 2,
+          "exact note math": "$22^\\circ\\;58''7$",
+          "note start": 1445,
+          "note end": 1462,
+          "note line": 5,
+          "source file sha256": "039fe55c9d6cbf8846122f436034e5469da7a65f0ed32a01b49dcb8312b87a5b",
+          "source line exact": "December 19 & $16^{\\text{u}}\\;9^{\\text{m}}\\;7^{\\text{s}}3$ & $150^\\circ\\;20'\\;13''5$ & $22^\\circ\\;58''7$\\\\",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/pallas1811jan_sources.tex",
+      "edition": "german",
+      "file sha256": "27625511850f6fec91749dcb3ac34556e7e1d185616dbb68f43826724a517c13",
+      "bytes": 1821,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        327
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/pallas_lindenau_jan1811_327b_330a.tex",
+          "source line": 60,
+          "source scan": 329,
+          "exact source component": "20^\\circ\\;58'",
+          "candidate math ordinal": 1,
+          "exact note math": "$20^\\circ\\;58'$",
+          "note start": 1518,
+          "note end": 1533,
+          "note line": 5,
+          "source file sha256": "da9af8434634975f6da92d65850e3df619bf5b31f0e7fc4302788470b5d1d789",
+          "source line exact": "\\[\\begin{gathered}16^{\\text{u}}\\;9^{\\text{m}}\\;7^{\\text{s}}1\\ \\text{M. Z.}\\quad\\text{Ger. Aufst. }150^\\circ\\;20'\\;12''45\\\\\\text{geschätzte Declination }20^\\circ\\;58'\\text{ südl.}\\end{gathered}\\]",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        },
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Göttingische gelehrte Anzeigen, 14 January 1811, p. 76: estimated southern declination",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 2,
+          "exact note math": "$21^\\circ\\;58'$",
+          "note start": 1561,
+          "note end": 1576,
+          "note line": 5
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/pallas1812aug8_sources.tex",
+      "edition": "german",
+      "file sha256": "751faaaf4cba1cda0d837ceb9befe71d04ebc711460639af83be0aaa5422eab0",
+      "bytes": 1268,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        361
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Göttingische gelehrte Anzeigen, 8 August 1812, p. 1258: opposition longitude",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "$259^\\circ\\;27'\\;51''7$",
+          "note start": 1019,
+          "note end": 1042,
+          "note line": 5
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/pallas_aug8_1812_361b_362a.tex",
+          "source line": 85,
+          "source scan": 362,
+          "exact source component": "259^\\circ\\;37'\\;51''7",
+          "candidate math ordinal": 2,
+          "exact note math": "$259^\\circ\\;37'\\;51''7$",
+          "note start": 1066,
+          "note end": 1089,
+          "note line": 5,
+          "source file sha256": "22f6af36acdd40fd8421c3b1d59b3e144206b4db1e259b37070b6081511f4fc5",
+          "source line exact": "Wahre Länge & $.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.$ & $259^\\circ\\;37'\\;51''7$\\\\",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/pallas1814dec_sources.tex",
+      "edition": "german",
+      "file sha256": "7ab423de78f60d6204386ec34e8416ab5c9c9045d9ab46a1ce78619dfd30e044",
+      "bytes": 2154,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        384
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "First-print footnote, Göttingische gelehrte Anzeigen, 12 December 1814, p. 1988, reports a printing error in no. 129",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "$54^\\circ\\,17'\\,50''3$",
+          "note start": 1934,
+          "note end": 1956,
+          "note line": 6
+        },
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Same first-print footnote: corrected latitude; this note explicitly belongs to the first printing",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 2,
+          "exact note math": "$54^\\circ\\,42'\\,50''3$",
+          "note start": 1967,
+          "note end": 1989,
+          "note line": 6
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/pallascorr1815_sources.tex",
+      "edition": "german",
+      "file sha256": "d805045c22e86e104f9c97bed04097ea21958b10adcb1f3e49672bc1ad3f93f7",
+      "bytes": 2041,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        388
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Astronomisches Jahrbuch 1818, pp. 167–173: letter perihelion longitude",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "$146^\\circ\\,7'\\,2''$",
+          "note start": 1821,
+          "note end": 1841,
+          "note line": 6
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/pallas_correspondence1815_388b_390a.tex",
+          "source line": 109,
+          "source scan": 390,
+          "exact source component": "146^\\circ\\;7\\;2",
+          "candidate math ordinal": 2,
+          "exact note math": "$146^\\circ\\,7\\,2$",
+          "note start": 1877,
+          "note end": 1894,
+          "note line": 6,
+          "source file sha256": "90882014c1401f830f4eeccdf183413e2601b5af95a732d29e3c9776bcdb01ee",
+          "source line exact": "\\text{Länge} & .\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;. & 146^\\circ\\;7\\;2\\\\",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "A separate collected report of 8 April; different passage from the two collected letters",
+          "source file": "original-language/volume-VI/edition-20261114/sections/comet_april1815_387b_388a.tex",
+          "source line": 33,
+          "source scan": 387,
+          "exact source component": "246^\\circ\\;7'\\;2''",
+          "candidate math ordinal": 3,
+          "exact note math": "$246^\\circ\\,7'\\,2''$",
+          "note start": 1957,
+          "note end": 1977,
+          "note line": 6,
+          "source file sha256": "37973f9fec06c8cb584a5da7ed874217331de4e952b9f70a77fbf4ec328e3548",
+          "source line exact": "Länge der Sonnennähe\\dotfill $246^\\circ\\;7'\\;2''$ & Bewegung rechtläufig. \\\\",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/polaris1817jul_sources.tex",
+      "edition": "german",
+      "file sha256": "4dea14cdd5bec8f4010f9f065867b3e67a4e2e451841680feaa0f8a103ee482e",
+      "bytes": 2852,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        398
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Zeitschrift für Astronomie IV, p. 119: eastward offset",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "$1''{,}90$",
+          "note start": 1220,
+          "note end": 1230,
+          "note line": 5
+        },
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Same first printing, p. 130: solar result",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 2,
+          "exact note math": "$51^\\circ\\,31'\\,45''{,}21$",
+          "note start": 2366,
+          "note end": 2392,
+          "note line": 6
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/polarstern_sonne_juli1817_398b_404a.tex",
+          "source line": 285,
+          "source scan": 404,
+          "exact source component": "50^\\circ\\,31'\\,45''21",
+          "candidate math ordinal": 3,
+          "exact note math": "$50^\\circ\\,31'\\,45''21$",
+          "note start": 2417,
+          "note end": 2440,
+          "note line": 6,
+          "source file sha256": "fd87d0bdc22271b113ce06f85634731d20de5c247f0ff75eb919ca213444703c",
+          "source line exact": "\\begin{center}\\fontsize{10}{12}\\selectfont $50^\\circ\\,31'\\,45''21$ [$+0.472\\,Q$ Handschriftliche Aufzeichnung.]\\end{center}",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/vesta1812dec24_sources.tex",
+      "edition": "german",
+      "file sha256": "d0868987ae994923f10f167c913f64e0bdf4f30666fcfece2ce978556485040d",
+      "bytes": 1677,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        366
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/vesta_dec24_1812_366b_369a.tex",
+          "source line": 167,
+          "source scan": 368,
+          "exact source component": "249^\\circ\\;38'\\;31.4",
+          "candidate math ordinal": 1,
+          "exact note math": "$249^\\circ\\;38^{\\prime}\\;31.4$",
+          "note start": 1545,
+          "note end": 1575,
+          "note line": 5,
+          "source file sha256": "81faddc66450fd3f052692b22159eb4e7dc287a247f1285cfa312e7d183e06cb",
+          "source line exact": "Länge der Sonnennähe & $.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.\\;.$ & $249^\\circ\\;38'\\;31.4$\\\\",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/vesta1814aug_sources.tex",
+      "edition": "german",
+      "file sha256": "9f5477969061be39037e0ebd9912106f6493a3535b40afe3d3974c021833aa4e",
+      "bytes": 1827,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        382
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "collected source quotation",
+          "attribution": "Collected-volume quotation",
+          "source file": "original-language/volume-VI/edition-20261114/sections/vesta_august1814_382b_384a.tex",
+          "source line": 59,
+          "source scan": 383,
+          "exact source component": "54^{\\circ}\\,42'\\,50''31",
+          "candidate math ordinal": 1,
+          "exact note math": "$54^\\circ\\,42'\\,50''31$",
+          "note start": 1214,
+          "note end": 1237,
+          "note line": 5,
+          "source file sha256": "d8a52e408884c83c2e92ea23fe29eaeab6cd04982b8bf2673056f4c35482378c",
+          "source line exact": "$54^{\\circ}\\,42'\\,50''31$ bestimmt.",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        },
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Göttingische gelehrte Anzeigen, 13 August 1814, p. 1282: observatory latitude; later first-print footnote corrects its minutes",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 2,
+          "exact note math": "$54^\\circ\\,17'\\,50''31$",
+          "note start": 1408,
+          "note end": 1431,
+          "note line": 5
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/vorschriften1802_note.tex",
+      "edition": "german",
+      "file sha256": "36e9b5c6db33f98fedceb51ab436571cb01c100a582415d4fbbf9c56c3de9cb0",
+      "bytes": 1751,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        91
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "collected source quotation",
+          "attribution": "Editorial cross-reference to worked calculation 6 in collected p. 91, not the inherited preceding emission leaf; the note also discusses the journal",
+          "source file": "original-language/volume-VI/edition-20261114/sections/vorschriften_092_098.tex",
+          "source line": 272,
+          "source scan": 96,
+          "exact source component": "6^{0}",
+          "candidate math ordinal": 1,
+          "exact note math": "\\(6^{0}\\)",
+          "note start": 924,
+          "note end": 933,
+          "note line": 5,
+          "source file sha256": "40656c2b89e776809de4c008441747e14b3f141911a2b5ae21a8adc075690d6f",
+          "source line exact": "{\\centering $6^{0}$.\\par}",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    },
+    {
+      "file": "translations/volume_VI/german/sections/zach18070310_note.tex",
+      "edition": "german",
+      "file sha256": "8ed00d55291b3d7469e85ab024acbdbae68a5dc3f070267fc2b1d1cdb75f9b8d",
+      "bytes": 1646,
+      "whole file actually read by": "vi_pages",
+      "inherited source leaf at emission": [
+        286
+      ],
+      "native images opened in this note-mapping task": [],
+      "spans": [
+        {
+          "role": "separate first-print or comparator quotation",
+          "attribution": "Monatliche Correspondenz XV, February 1807, p. 159: Carlini observation quoted by Oriani",
+          "source scan": null,
+          "native reading claimed": false,
+          "propagation": "Preserve this independently attributed quote; do not inherit a preceding collected SourceLeaf glyph decision.",
+          "candidate math ordinal": 1,
+          "exact note math": "$29^\\circ\\,20'\\,29''3$",
+          "note start": 1106,
+          "note end": 1128,
+          "note line": 6
+        },
+        {
+          "role": "collected source quotation",
+          "attribution": "Gauss letter of 10 March 1807 in the collected volume",
+          "source file": "original-language/volume-VI/edition-20261114/sections/pallas_vesta_286b_289a.tex",
+          "source line": 67,
+          "source scan": 287,
+          "exact source component": "29^\\circ\\;21'\\;29''3",
+          "candidate math ordinal": 2,
+          "exact note math": "$29^\\circ\\,21'\\,29''3$",
+          "note start": 1160,
+          "note end": 1182,
+          "note line": 6,
+          "source file sha256": "36fd8478d3d41a3366924beab5c5616c768fba5bb1486f62cf85d4004f4ca23a",
+          "source line exact": "der \\emph{Ceres} von 1806 danke ich verbindlichst; ich habe dadurch nun auch diese Opposition in gewünschter Schärfe. Nur finde ich, dass die Declination am 4. Januar um 1 Min. zu klein ist und $29^\\circ\\;21'\\;29''3$",
+          "source component count on line": 1,
+          "mapping scope": "Numeral/sign cluster position correspondence only. Exact delimiters, spaces and script grouping are recorded; no claim of equal TeX spacing or visual equivalence is made.",
+          "native reading claimed": false,
+          "propagation": "Requires the actual source-leaf glyph decision; apply only the corresponding verified glyph atoms, preserving this note’s quoted numbers and punctuation."
+        }
+      ]
+    }
+  ]
+}

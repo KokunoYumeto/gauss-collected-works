@@ -1,0 +1,2483 @@
+{
+  "status": "Applied; root independently opened both native halves and checked all three current exact spans. Rebuilt-PDF comparison pending.",
+  "place": "P0758",
+  "source leaf": 333,
+  "glyphs per edition": 15,
+  "exact mathematical spans per edition": 1,
+  "display rows per edition": 3,
+  "native images actually opened by both readers": [
+    {
+      "image": "reviews/III/original/detail_iii_figures_s0333_prime_context_left.png",
+      "SHA-256": "15e25826e21e072302caab12d701e170955159fc4c45a37b2fdd3b67e7d8d9c3",
+      "primary reader": "iii_figures",
+      "independent native reader": "root"
+    },
+    {
+      "image": "reviews/III/original/detail_iii_figures_s0333_prime_context_right.png",
+      "SHA-256": "1dda143ea654597ed0f50b3393b251c3cf648715a5eb9f69477c43bd8eb98668",
+      "primary reader": "iii_figures",
+      "independent native reader": "root"
+    }
+  ],
+  "files": [
+    {
+      "edition": "original",
+      "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+      "line": 70,
+      "character start": 3016,
+      "character end before": 3431,
+      "before": "\\[\r\n\\begin{aligned}\r\n&\\delta^{\\prime}=\\beta^{\\prime}\\mp\\beta^{\\mu-1}\\pm\\beta^{\\mu+1}-\\beta^{2\\mu-1}+\\beta^{2\\mu+1}\\mp\\text{etc.}\\\\[6pt]\r\n&\\delta^{\\prime\\prime}=\\beta^{\\prime\\prime}\\mp\\beta^{\\mu-2}\\pm\\beta^{\\mu+2}-\\beta^{2\\mu-2}+\\beta^{2\\mu+2}\\mp\\text{etc.}\\\\[6pt]\r\n&\\delta^{\\prime\\prime\\prime}=\\beta^{\\prime\\prime\\prime}\\mp\\beta^{\\mu-3}\\pm\\beta^{\\mu+3}-\\beta^{2\\mu-3}+\\beta^{2\\mu+3}\\mp\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+      "after": "\\[\r\n\\begin{aligned}\r\n&\\delta^{\\prime}=\\varbeta^{\\prime}\\mp\\varbeta^{\\mu-1}\\pm\\varbeta^{\\mu+1}-\\varbeta^{2\\mu-1}+\\varbeta^{2\\mu+1}\\mp\\text{etc.}\\\\[6pt]\r\n&\\delta^{\\prime\\prime}=\\varbeta^{\\prime\\prime}\\mp\\varbeta^{\\mu-2}\\pm\\varbeta^{\\mu+2}-\\varbeta^{2\\mu-2}+\\varbeta^{2\\mu+2}\\mp\\text{etc.}\\\\[6pt]\r\n&\\delta^{\\prime\\prime\\prime}=\\varbeta^{\\prime\\prime\\prime}\\mp\\varbeta^{\\mu-3}\\pm\\varbeta^{\\mu+3}-\\varbeta^{2\\mu-3}+\\varbeta^{2\\mu+3}\\mp\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+      "before file SHA-256": "c93f0b968abdbca4dd6b5e697947af149e3ca08dfd1498ec54c1c3c299821e97",
+      "after file SHA-256": "578000d58d93d62dfa38c6d3b5e7916eb059277bd0022916102c89cf28566991",
+      "raw CRLF before": 432,
+      "raw CRLF after": 432,
+      "prime atoms retained in selected span": 12,
+      "exact token map": [
+        {
+          "relative character start": 38,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 55,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 71,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 85,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 100,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 160,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 183,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 199,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 213,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 228,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 294,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 323,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 339,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 353,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 368,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        }
+      ],
+      "exact inverse restores entire preimage": true,
+      "physical graph before": {
+        "uses": 60,
+        "declarations excluded": [
+          {
+            "file": "original-language/volume-III/common.tex",
+            "character start": 250,
+            "line": 5
+          }
+        ],
+        "deferred note uses": [
+          {
+            "note": 26,
+            "file": "original-language/volume-III/sections/note_native352.tex",
+            "count": 6
+          }
+        ],
+        "occurrences": [
+          {
+            "file": "original-language/volume-III/sections/note_native352.tex",
+            "character start": 576,
+            "line": 2
+          },
+          {
+            "file": "original-language/volume-III/sections/note_native352.tex",
+            "character start": 594,
+            "line": 2
+          },
+          {
+            "file": "original-language/volume-III/sections/note_native352.tex",
+            "character start": 669,
+            "line": 3
+          },
+          {
+            "file": "original-language/volume-III/sections/note_native352.tex",
+            "character start": 686,
+            "line": 3
+          },
+          {
+            "file": "original-language/volume-III/sections/note_native352.tex",
+            "character start": 803,
+            "line": 3
+          },
+          {
+            "file": "original-language/volume-III/sections/note_native352.tex",
+            "character start": 820,
+            "line": 3
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeige_1816_116_121.tex",
+            "character start": 12253,
+            "line": 287
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeige_1816_116_121.tex",
+            "character start": 12377,
+            "line": 289
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+            "character start": 19165,
+            "line": 483
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+            "character start": 19237,
+            "line": 488
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+            "character start": 19318,
+            "line": 493
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+            "character start": 19407,
+            "line": 498
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+            "character start": 19504,
+            "line": 503
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+            "character start": 19607,
+            "line": 508
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+            "character start": 19716,
+            "line": 513
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+            "character start": 19947,
+            "line": 519
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+            "character start": 19967,
+            "line": 519
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+            "character start": 20419,
+            "line": 534
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+            "character start": 20458,
+            "line": 534
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+            "character start": 94,
+            "line": 3
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+            "character start": 235,
+            "line": 7
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+            "character start": 487,
+            "line": 11
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+            "character start": 697,
+            "line": 15
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+            "character start": 749,
+            "line": 15
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+            "character start": 6690,
+            "line": 77
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+            "character start": 6708,
+            "line": 77
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+            "character start": 6720,
+            "line": 77
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+            "character start": 6744,
+            "line": 77
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+            "character start": 6856,
+            "line": 77
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+            "character start": 6896,
+            "line": 77
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+            "character start": 6960,
+            "line": 77
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_212_215.tex",
+            "character start": 3179,
+            "line": 49
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_212_215.tex",
+            "character start": 3188,
+            "line": 49
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_212_215.tex",
+            "character start": 3207,
+            "line": 49
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_212_215.tex",
+            "character start": 3233,
+            "line": 49
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_242_251.tex",
+            "character start": 10864,
+            "line": 180
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_242_251.tex",
+            "character start": 11050,
+            "line": 181
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_242_251.tex",
+            "character start": 11266,
+            "line": 182
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_302_311.tex",
+            "character start": 10992,
+            "line": 228
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_302_311.tex",
+            "character start": 15769,
+            "line": 302
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_302_311.tex",
+            "character start": 15908,
+            "line": 308
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_302_311.tex",
+            "character start": 15981,
+            "line": 309
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+            "character start": 3705,
+            "line": 81
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+            "character start": 3716,
+            "line": 81
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+            "character start": 3730,
+            "line": 81
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+            "character start": 3744,
+            "line": 81
+          },
+          {
+            "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+            "character start": 13336,
+            "line": 226
+          },
+          {
+            "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+            "character start": 13364,
+            "line": 226
+          },
+          {
+            "file": "original-language/volume-III/sections/lemn_422_431.tex",
+            "character start": 3984,
+            "line": 85
+          },
+          {
+            "file": "original-language/volume-III/sections/lemn_422_431.tex",
+            "character start": 4186,
+            "line": 91
+          },
+          {
+            "file": "original-language/volume-III/sections/lemn_422_431.tex",
+            "character start": 4240,
+            "line": 91
+          },
+          {
+            "file": "original-language/volume-III/sections/lemn_422_431.tex",
+            "character start": 4598,
+            "line": 100
+          },
+          {
+            "file": "original-language/volume-III/sections/lemn_422_431.tex",
+            "character start": 4808,
+            "line": 106
+          },
+          {
+            "file": "original-language/volume-III/sections/lemn_422_431.tex",
+            "character start": 4848,
+            "line": 106
+          },
+          {
+            "file": "original-language/volume-III/sections/pentagramma_bemerkungen_492_501.tex",
+            "character start": 223,
+            "line": 8
+          },
+          {
+            "file": "original-language/volume-III/diagrams/native492_pentagon.tex",
+            "character start": 1493,
+            "line": 18
+          },
+          {
+            "file": "original-language/volume-III/diagrams/native492_pentagon.tex",
+            "character start": 1609,
+            "line": 19
+          },
+          {
+            "file": "original-language/volume-III/diagrams/native492_pentagon.tex",
+            "character start": 1725,
+            "line": 20
+          },
+          {
+            "file": "original-language/volume-III/diagrams/native492_pentagon.tex",
+            "character start": 1841,
+            "line": 21
+          },
+          {
+            "file": "original-language/volume-III/diagrams/native492_pentagon.tex",
+            "character start": 1957,
+            "line": 22
+          }
+        ],
+        "physical input files": 118
+      },
+      "physical graph after": {
+        "uses": 75,
+        "declarations excluded": [
+          {
+            "file": "original-language/volume-III/common.tex",
+            "character start": 250,
+            "line": 5
+          }
+        ],
+        "deferred note uses": [
+          {
+            "note": 26,
+            "file": "original-language/volume-III/sections/note_native352.tex",
+            "count": 6
+          }
+        ],
+        "occurrences": [
+          {
+            "file": "original-language/volume-III/sections/note_native352.tex",
+            "character start": 576,
+            "line": 2
+          },
+          {
+            "file": "original-language/volume-III/sections/note_native352.tex",
+            "character start": 594,
+            "line": 2
+          },
+          {
+            "file": "original-language/volume-III/sections/note_native352.tex",
+            "character start": 669,
+            "line": 3
+          },
+          {
+            "file": "original-language/volume-III/sections/note_native352.tex",
+            "character start": 686,
+            "line": 3
+          },
+          {
+            "file": "original-language/volume-III/sections/note_native352.tex",
+            "character start": 803,
+            "line": 3
+          },
+          {
+            "file": "original-language/volume-III/sections/note_native352.tex",
+            "character start": 820,
+            "line": 3
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeige_1816_116_121.tex",
+            "character start": 12253,
+            "line": 287
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeige_1816_116_121.tex",
+            "character start": 12377,
+            "line": 289
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+            "character start": 19165,
+            "line": 483
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+            "character start": 19237,
+            "line": 488
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+            "character start": 19318,
+            "line": 493
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+            "character start": 19407,
+            "line": 498
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+            "character start": 19504,
+            "line": 503
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+            "character start": 19607,
+            "line": 508
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+            "character start": 19716,
+            "line": 513
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+            "character start": 19947,
+            "line": 519
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+            "character start": 19967,
+            "line": 519
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+            "character start": 20419,
+            "line": 534
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+            "character start": 20458,
+            "line": 534
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+            "character start": 94,
+            "line": 3
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+            "character start": 235,
+            "line": 7
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+            "character start": 487,
+            "line": 11
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+            "character start": 697,
+            "line": 15
+          },
+          {
+            "file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+            "character start": 749,
+            "line": 15
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+            "character start": 6690,
+            "line": 77
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+            "character start": 6708,
+            "line": 77
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+            "character start": 6720,
+            "line": 77
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+            "character start": 6744,
+            "line": 77
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+            "character start": 6856,
+            "line": 77
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+            "character start": 6896,
+            "line": 77
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+            "character start": 6960,
+            "line": 77
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_212_215.tex",
+            "character start": 3179,
+            "line": 49
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_212_215.tex",
+            "character start": 3188,
+            "line": 49
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_212_215.tex",
+            "character start": 3207,
+            "line": 49
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_212_215.tex",
+            "character start": 3233,
+            "line": 49
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_242_251.tex",
+            "character start": 10864,
+            "line": 180
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_242_251.tex",
+            "character start": 11050,
+            "line": 181
+          },
+          {
+            "file": "original-language/volume-III/sections/anzeigen_242_251.tex",
+            "character start": 11266,
+            "line": 182
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_302_311.tex",
+            "character start": 10992,
+            "line": 228
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_302_311.tex",
+            "character start": 15769,
+            "line": 302
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_302_311.tex",
+            "character start": 15908,
+            "line": 308
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_302_311.tex",
+            "character start": 15981,
+            "line": 309
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+            "character start": 3054,
+            "line": 72
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+            "character start": 3074,
+            "line": 72
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+            "character start": 3093,
+            "line": 72
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+            "character start": 3110,
+            "line": 72
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+            "character start": 3128,
+            "line": 72
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+            "character start": 3191,
+            "line": 73
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+            "character start": 3217,
+            "line": 73
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+            "character start": 3236,
+            "line": 73
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+            "character start": 3253,
+            "line": 73
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+            "character start": 3271,
+            "line": 73
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+            "character start": 3340,
+            "line": 74
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+            "character start": 3372,
+            "line": 74
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+            "character start": 3391,
+            "line": 74
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+            "character start": 3408,
+            "line": 74
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+            "character start": 3426,
+            "line": 74
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+            "character start": 3750,
+            "line": 81
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+            "character start": 3761,
+            "line": 81
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+            "character start": 3775,
+            "line": 81
+          },
+          {
+            "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+            "character start": 3789,
+            "line": 81
+          },
+          {
+            "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+            "character start": 13336,
+            "line": 226
+          },
+          {
+            "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+            "character start": 13364,
+            "line": 226
+          },
+          {
+            "file": "original-language/volume-III/sections/lemn_422_431.tex",
+            "character start": 3984,
+            "line": 85
+          },
+          {
+            "file": "original-language/volume-III/sections/lemn_422_431.tex",
+            "character start": 4186,
+            "line": 91
+          },
+          {
+            "file": "original-language/volume-III/sections/lemn_422_431.tex",
+            "character start": 4240,
+            "line": 91
+          },
+          {
+            "file": "original-language/volume-III/sections/lemn_422_431.tex",
+            "character start": 4598,
+            "line": 100
+          },
+          {
+            "file": "original-language/volume-III/sections/lemn_422_431.tex",
+            "character start": 4808,
+            "line": 106
+          },
+          {
+            "file": "original-language/volume-III/sections/lemn_422_431.tex",
+            "character start": 4848,
+            "line": 106
+          },
+          {
+            "file": "original-language/volume-III/sections/pentagramma_bemerkungen_492_501.tex",
+            "character start": 223,
+            "line": 8
+          },
+          {
+            "file": "original-language/volume-III/diagrams/native492_pentagon.tex",
+            "character start": 1493,
+            "line": 18
+          },
+          {
+            "file": "original-language/volume-III/diagrams/native492_pentagon.tex",
+            "character start": 1609,
+            "line": 19
+          },
+          {
+            "file": "original-language/volume-III/diagrams/native492_pentagon.tex",
+            "character start": 1725,
+            "line": 20
+          },
+          {
+            "file": "original-language/volume-III/diagrams/native492_pentagon.tex",
+            "character start": 1841,
+            "line": 21
+          },
+          {
+            "file": "original-language/volume-III/diagrams/native492_pentagon.tex",
+            "character start": 1957,
+            "line": 22
+          }
+        ],
+        "physical input files": 118
+      },
+      "counterpart language map": []
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+      "line": 69,
+      "character start": 3680,
+      "character end before": 4095,
+      "before": "\\[\r\n\\begin{aligned}\r\n&\\delta^{\\prime}=\\beta^{\\prime}\\mp\\beta^{\\mu-1}\\pm\\beta^{\\mu+1}-\\beta^{2\\mu-1}+\\beta^{2\\mu+1}\\mp\\text{etc.}\\\\[6pt]\r\n&\\delta^{\\prime\\prime}=\\beta^{\\prime\\prime}\\mp\\beta^{\\mu-2}\\pm\\beta^{\\mu+2}-\\beta^{2\\mu-2}+\\beta^{2\\mu+2}\\mp\\text{etc.}\\\\[6pt]\r\n&\\delta^{\\prime\\prime\\prime}=\\beta^{\\prime\\prime\\prime}\\mp\\beta^{\\mu-3}\\pm\\beta^{\\mu+3}-\\beta^{2\\mu-3}+\\beta^{2\\mu+3}\\mp\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+      "after": "\\[\r\n\\begin{aligned}\r\n&\\delta^{\\prime}=\\varbeta^{\\prime}\\mp\\varbeta^{\\mu-1}\\pm\\varbeta^{\\mu+1}-\\varbeta^{2\\mu-1}+\\varbeta^{2\\mu+1}\\mp\\text{etc.}\\\\[6pt]\r\n&\\delta^{\\prime\\prime}=\\varbeta^{\\prime\\prime}\\mp\\varbeta^{\\mu-2}\\pm\\varbeta^{\\mu+2}-\\varbeta^{2\\mu-2}+\\varbeta^{2\\mu+2}\\mp\\text{etc.}\\\\[6pt]\r\n&\\delta^{\\prime\\prime\\prime}=\\varbeta^{\\prime\\prime\\prime}\\mp\\varbeta^{\\mu-3}\\pm\\varbeta^{\\mu+3}-\\varbeta^{2\\mu-3}+\\varbeta^{2\\mu+3}\\mp\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+      "before file SHA-256": "5d9726304f9438570efbd0fcf4bd5aaff336405f67caae0065da8c742bd4e8fe",
+      "after file SHA-256": "dda51205f542eb814ac460b7fcf71d5bd4a0eda159e0d6a0fd68b3641edb177b",
+      "raw CRLF before": 94,
+      "raw CRLF after": 94,
+      "prime atoms retained in selected span": 12,
+      "exact token map": [
+        {
+          "relative character start": 38,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 55,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 71,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 85,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 100,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 160,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 183,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 199,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 213,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 228,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 294,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 323,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 339,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 353,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 368,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        }
+      ],
+      "exact inverse restores entire preimage": true,
+      "physical graph before": {
+        "uses": 60,
+        "declarations excluded": [
+          {
+            "file": "translations/volume_III/english/common.tex",
+            "character start": 250,
+            "line": 5
+          }
+        ],
+        "deferred note uses": [
+          {
+            "note": 26,
+            "file": "translations/volume_III/english/sections/note_native352.tex",
+            "count": 6
+          }
+        ],
+        "occurrences": [
+          {
+            "file": "translations/volume_III/english/sections/note_native352.tex",
+            "character start": 612,
+            "line": 1
+          },
+          {
+            "file": "translations/volume_III/english/sections/note_native352.tex",
+            "character start": 630,
+            "line": 1
+          },
+          {
+            "file": "translations/volume_III/english/sections/note_native352.tex",
+            "character start": 706,
+            "line": 2
+          },
+          {
+            "file": "translations/volume_III/english/sections/note_native352.tex",
+            "character start": 723,
+            "line": 2
+          },
+          {
+            "file": "translations/volume_III/english/sections/note_native352.tex",
+            "character start": 840,
+            "line": 2
+          },
+          {
+            "file": "translations/volume_III/english/sections/note_native352.tex",
+            "character start": 857,
+            "line": 2
+          },
+          {
+            "file": "translations/volume_III/english/sections/anzeige_1816_116_121.tex",
+            "character start": 11490,
+            "line": 194
+          },
+          {
+            "file": "translations/volume_III/english/sections/anzeige_1816_116_121.tex",
+            "character start": 11614,
+            "line": 196
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 7354,
+            "line": 130
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 7426,
+            "line": 135
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 7507,
+            "line": 140
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 7596,
+            "line": 145
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 7693,
+            "line": 150
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 7796,
+            "line": 155
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 7905,
+            "line": 160
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 8136,
+            "line": 166
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 8156,
+            "line": 166
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 8608,
+            "line": 181
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 8647,
+            "line": 181
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 9063,
+            "line": 193
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 9210,
+            "line": 197
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 9471,
+            "line": 201
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 9686,
+            "line": 205
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 9738,
+            "line": 205
+          },
+          {
+            "file": "translations/volume_III/english/sections/review1812_206_211.tex",
+            "character start": 6045,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/english/sections/review1812_206_211.tex",
+            "character start": 6063,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/english/sections/review1812_206_211.tex",
+            "character start": 6075,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/english/sections/review1812_206_211.tex",
+            "character start": 6099,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/english/sections/review1812_206_211.tex",
+            "character start": 6231,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/english/sections/review1812_206_211.tex",
+            "character start": 6271,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/english/sections/review1812_206_211.tex",
+            "character start": 6335,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/english/sections/review1814_211_215.tex",
+            "character start": 4486,
+            "line": 27
+          },
+          {
+            "file": "translations/volume_III/english/sections/review1814_211_215.tex",
+            "character start": 4495,
+            "line": 27
+          },
+          {
+            "file": "translations/volume_III/english/sections/review1814_211_215.tex",
+            "character start": 4514,
+            "line": 27
+          },
+          {
+            "file": "translations/volume_III/english/sections/review1814_211_215.tex",
+            "character start": 4540,
+            "line": 27
+          },
+          {
+            "file": "translations/volume_III/english/sections/pfaff1815_method_closing_240_250.tex",
+            "character start": 616,
+            "line": 6
+          },
+          {
+            "file": "translations/volume_III/english/sections/pfaff1815_method_closing_240_250.tex",
+            "character start": 802,
+            "line": 7
+          },
+          {
+            "file": "translations/volume_III/english/sections/pfaff1815_method_closing_240_250.tex",
+            "character start": 1018,
+            "line": 8
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation20_21_304_307.tex",
+            "character start": 5054,
+            "line": 117
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation22_23_307_310.tex",
+            "character start": 1429,
+            "line": 26
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation22_23_307_310.tex",
+            "character start": 1572,
+            "line": 32
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation22_23_307_310.tex",
+            "character start": 1645,
+            "line": 33
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+            "character start": 4397,
+            "line": 77
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+            "character start": 4408,
+            "line": 77
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+            "character start": 4422,
+            "line": 77
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+            "character start": 4436,
+            "line": 77
+          },
+          {
+            "file": "translations/volume_III/english/sections/attraction_review_366_369.tex",
+            "character start": 6628,
+            "line": 79
+          },
+          {
+            "file": "translations/volume_III/english/sections/attraction_review_366_369.tex",
+            "character start": 6656,
+            "line": 79
+          },
+          {
+            "file": "translations/volume_III/english/sections/CURVA_TITLE1_3_422_424.tex",
+            "character start": 4565,
+            "line": 104
+          },
+          {
+            "file": "translations/volume_III/english/sections/CURVA_TITLE1_3_422_424.tex",
+            "character start": 4802,
+            "line": 111
+          },
+          {
+            "file": "translations/volume_III/english/sections/CURVA_TITLE1_3_422_424.tex",
+            "character start": 4856,
+            "line": 111
+          },
+          {
+            "file": "translations/volume_III/english/sections/CURVA_TITLE1_3_422_424.tex",
+            "character start": 5277,
+            "line": 122
+          },
+          {
+            "file": "translations/volume_III/english/sections/CURVA_TITLE1_3_422_424.tex",
+            "character start": 5522,
+            "line": 129
+          },
+          {
+            "file": "translations/volume_III/english/sections/CURVA_TITLE1_3_422_424.tex",
+            "character start": 5562,
+            "line": 129
+          },
+          {
+            "file": "translations/volume_III/english/sections/PENTAGRAMMA491_493_ARTICLE2.tex",
+            "character start": 848,
+            "line": 17
+          },
+          {
+            "file": "translations/volume_III/english/diagrams/native492_pentagon.tex",
+            "character start": 1493,
+            "line": 18
+          },
+          {
+            "file": "translations/volume_III/english/diagrams/native492_pentagon.tex",
+            "character start": 1609,
+            "line": 19
+          },
+          {
+            "file": "translations/volume_III/english/diagrams/native492_pentagon.tex",
+            "character start": 1725,
+            "line": 20
+          },
+          {
+            "file": "translations/volume_III/english/diagrams/native492_pentagon.tex",
+            "character start": 1841,
+            "line": 21
+          },
+          {
+            "file": "translations/volume_III/english/diagrams/native492_pentagon.tex",
+            "character start": 1957,
+            "line": 22
+          }
+        ],
+        "physical input files": 220
+      },
+      "physical graph after": {
+        "uses": 75,
+        "declarations excluded": [
+          {
+            "file": "translations/volume_III/english/common.tex",
+            "character start": 250,
+            "line": 5
+          }
+        ],
+        "deferred note uses": [
+          {
+            "note": 26,
+            "file": "translations/volume_III/english/sections/note_native352.tex",
+            "count": 6
+          }
+        ],
+        "occurrences": [
+          {
+            "file": "translations/volume_III/english/sections/note_native352.tex",
+            "character start": 612,
+            "line": 1
+          },
+          {
+            "file": "translations/volume_III/english/sections/note_native352.tex",
+            "character start": 630,
+            "line": 1
+          },
+          {
+            "file": "translations/volume_III/english/sections/note_native352.tex",
+            "character start": 706,
+            "line": 2
+          },
+          {
+            "file": "translations/volume_III/english/sections/note_native352.tex",
+            "character start": 723,
+            "line": 2
+          },
+          {
+            "file": "translations/volume_III/english/sections/note_native352.tex",
+            "character start": 840,
+            "line": 2
+          },
+          {
+            "file": "translations/volume_III/english/sections/note_native352.tex",
+            "character start": 857,
+            "line": 2
+          },
+          {
+            "file": "translations/volume_III/english/sections/anzeige_1816_116_121.tex",
+            "character start": 11490,
+            "line": 194
+          },
+          {
+            "file": "translations/volume_III/english/sections/anzeige_1816_116_121.tex",
+            "character start": 11614,
+            "line": 196
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 7354,
+            "line": 130
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 7426,
+            "line": 135
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 7507,
+            "line": 140
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 7596,
+            "line": 145
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 7693,
+            "line": 150
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 7796,
+            "line": 155
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 7905,
+            "line": 160
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 8136,
+            "line": 166
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 8156,
+            "line": 166
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 8608,
+            "line": 181
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 8647,
+            "line": 181
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 9063,
+            "line": 193
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 9210,
+            "line": 197
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 9471,
+            "line": 201
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 9686,
+            "line": 205
+          },
+          {
+            "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+            "character start": 9738,
+            "line": 205
+          },
+          {
+            "file": "translations/volume_III/english/sections/review1812_206_211.tex",
+            "character start": 6045,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/english/sections/review1812_206_211.tex",
+            "character start": 6063,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/english/sections/review1812_206_211.tex",
+            "character start": 6075,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/english/sections/review1812_206_211.tex",
+            "character start": 6099,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/english/sections/review1812_206_211.tex",
+            "character start": 6231,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/english/sections/review1812_206_211.tex",
+            "character start": 6271,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/english/sections/review1812_206_211.tex",
+            "character start": 6335,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/english/sections/review1814_211_215.tex",
+            "character start": 4486,
+            "line": 27
+          },
+          {
+            "file": "translations/volume_III/english/sections/review1814_211_215.tex",
+            "character start": 4495,
+            "line": 27
+          },
+          {
+            "file": "translations/volume_III/english/sections/review1814_211_215.tex",
+            "character start": 4514,
+            "line": 27
+          },
+          {
+            "file": "translations/volume_III/english/sections/review1814_211_215.tex",
+            "character start": 4540,
+            "line": 27
+          },
+          {
+            "file": "translations/volume_III/english/sections/pfaff1815_method_closing_240_250.tex",
+            "character start": 616,
+            "line": 6
+          },
+          {
+            "file": "translations/volume_III/english/sections/pfaff1815_method_closing_240_250.tex",
+            "character start": 802,
+            "line": 7
+          },
+          {
+            "file": "translations/volume_III/english/sections/pfaff1815_method_closing_240_250.tex",
+            "character start": 1018,
+            "line": 8
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation20_21_304_307.tex",
+            "character start": 5054,
+            "line": 117
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation22_23_307_310.tex",
+            "character start": 1429,
+            "line": 26
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation22_23_307_310.tex",
+            "character start": 1572,
+            "line": 32
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation22_23_307_310.tex",
+            "character start": 1645,
+            "line": 33
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+            "character start": 3718,
+            "line": 71
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+            "character start": 3738,
+            "line": 71
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+            "character start": 3757,
+            "line": 71
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+            "character start": 3774,
+            "line": 71
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+            "character start": 3792,
+            "line": 71
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+            "character start": 3855,
+            "line": 72
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+            "character start": 3881,
+            "line": 72
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+            "character start": 3900,
+            "line": 72
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+            "character start": 3917,
+            "line": 72
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+            "character start": 3935,
+            "line": 72
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+            "character start": 4004,
+            "line": 73
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+            "character start": 4036,
+            "line": 73
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+            "character start": 4055,
+            "line": 73
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+            "character start": 4072,
+            "line": 73
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+            "character start": 4090,
+            "line": 73
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+            "character start": 4442,
+            "line": 77
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+            "character start": 4453,
+            "line": 77
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+            "character start": 4467,
+            "line": 77
+          },
+          {
+            "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+            "character start": 4481,
+            "line": 77
+          },
+          {
+            "file": "translations/volume_III/english/sections/attraction_review_366_369.tex",
+            "character start": 6628,
+            "line": 79
+          },
+          {
+            "file": "translations/volume_III/english/sections/attraction_review_366_369.tex",
+            "character start": 6656,
+            "line": 79
+          },
+          {
+            "file": "translations/volume_III/english/sections/CURVA_TITLE1_3_422_424.tex",
+            "character start": 4565,
+            "line": 104
+          },
+          {
+            "file": "translations/volume_III/english/sections/CURVA_TITLE1_3_422_424.tex",
+            "character start": 4802,
+            "line": 111
+          },
+          {
+            "file": "translations/volume_III/english/sections/CURVA_TITLE1_3_422_424.tex",
+            "character start": 4856,
+            "line": 111
+          },
+          {
+            "file": "translations/volume_III/english/sections/CURVA_TITLE1_3_422_424.tex",
+            "character start": 5277,
+            "line": 122
+          },
+          {
+            "file": "translations/volume_III/english/sections/CURVA_TITLE1_3_422_424.tex",
+            "character start": 5522,
+            "line": 129
+          },
+          {
+            "file": "translations/volume_III/english/sections/CURVA_TITLE1_3_422_424.tex",
+            "character start": 5562,
+            "line": 129
+          },
+          {
+            "file": "translations/volume_III/english/sections/PENTAGRAMMA491_493_ARTICLE2.tex",
+            "character start": 848,
+            "line": 17
+          },
+          {
+            "file": "translations/volume_III/english/diagrams/native492_pentagon.tex",
+            "character start": 1493,
+            "line": 18
+          },
+          {
+            "file": "translations/volume_III/english/diagrams/native492_pentagon.tex",
+            "character start": 1609,
+            "line": 19
+          },
+          {
+            "file": "translations/volume_III/english/diagrams/native492_pentagon.tex",
+            "character start": 1725,
+            "line": 20
+          },
+          {
+            "file": "translations/volume_III/english/diagrams/native492_pentagon.tex",
+            "character start": 1841,
+            "line": 21
+          },
+          {
+            "file": "translations/volume_III/english/diagrams/native492_pentagon.tex",
+            "character start": 1957,
+            "line": 22
+          }
+        ],
+        "physical input files": 220
+      },
+      "counterpart language map": []
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+      "line": 69,
+      "character start": 3704,
+      "character end before": 4119,
+      "before": "\\[\r\n\\begin{aligned}\r\n&\\delta^{\\prime}=\\beta^{\\prime}\\mp\\beta^{\\mu-1}\\pm\\beta^{\\mu+1}-\\beta^{2\\mu-1}+\\beta^{2\\mu+1}\\mp\\text{usw.}\\\\[6pt]\r\n&\\delta^{\\prime\\prime}=\\beta^{\\prime\\prime}\\mp\\beta^{\\mu-2}\\pm\\beta^{\\mu+2}-\\beta^{2\\mu-2}+\\beta^{2\\mu+2}\\mp\\text{usw.}\\\\[6pt]\r\n&\\delta^{\\prime\\prime\\prime}=\\beta^{\\prime\\prime\\prime}\\mp\\beta^{\\mu-3}\\pm\\beta^{\\mu+3}-\\beta^{2\\mu-3}+\\beta^{2\\mu+3}\\mp\\text{usw.}\r\n\\end{aligned}\r\n\\]",
+      "after": "\\[\r\n\\begin{aligned}\r\n&\\delta^{\\prime}=\\varbeta^{\\prime}\\mp\\varbeta^{\\mu-1}\\pm\\varbeta^{\\mu+1}-\\varbeta^{2\\mu-1}+\\varbeta^{2\\mu+1}\\mp\\text{usw.}\\\\[6pt]\r\n&\\delta^{\\prime\\prime}=\\varbeta^{\\prime\\prime}\\mp\\varbeta^{\\mu-2}\\pm\\varbeta^{\\mu+2}-\\varbeta^{2\\mu-2}+\\varbeta^{2\\mu+2}\\mp\\text{usw.}\\\\[6pt]\r\n&\\delta^{\\prime\\prime\\prime}=\\varbeta^{\\prime\\prime\\prime}\\mp\\varbeta^{\\mu-3}\\pm\\varbeta^{\\mu+3}-\\varbeta^{2\\mu-3}+\\varbeta^{2\\mu+3}\\mp\\text{usw.}\r\n\\end{aligned}\r\n\\]",
+      "before file SHA-256": "40b7048d563698a27178e530b4b4e65960dcbb09251f3e06b2ef33dda841faee",
+      "after file SHA-256": "3b7776c53222de7c62361205c4ebddbdcce94818eadd48fafc3f7a6fda918820",
+      "raw CRLF before": 94,
+      "raw CRLF after": 94,
+      "prime atoms retained in selected span": 12,
+      "exact token map": [
+        {
+          "relative character start": 38,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 55,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 71,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 85,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 100,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 160,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 183,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 199,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 213,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 228,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 294,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 323,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 339,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 353,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        },
+        {
+          "relative character start": 368,
+          "before": "\\beta",
+          "after": "\\varbeta"
+        }
+      ],
+      "exact inverse restores entire preimage": true,
+      "physical graph before": {
+        "uses": 60,
+        "declarations excluded": [
+          {
+            "file": "translations/volume_III/german/common.tex",
+            "character start": 250,
+            "line": 5
+          }
+        ],
+        "deferred note uses": [
+          {
+            "note": 26,
+            "file": "translations/volume_III/german/sections/note_native352.tex",
+            "count": 6
+          }
+        ],
+        "occurrences": [
+          {
+            "file": "translations/volume_III/german/sections/note_native352.tex",
+            "character start": 650,
+            "line": 1
+          },
+          {
+            "file": "translations/volume_III/german/sections/note_native352.tex",
+            "character start": 668,
+            "line": 1
+          },
+          {
+            "file": "translations/volume_III/german/sections/note_native352.tex",
+            "character start": 746,
+            "line": 2
+          },
+          {
+            "file": "translations/volume_III/german/sections/note_native352.tex",
+            "character start": 763,
+            "line": 2
+          },
+          {
+            "file": "translations/volume_III/german/sections/note_native352.tex",
+            "character start": 880,
+            "line": 2
+          },
+          {
+            "file": "translations/volume_III/german/sections/note_native352.tex",
+            "character start": 897,
+            "line": 2
+          },
+          {
+            "file": "translations/volume_III/german/sections/anzeige_1816_116_121.tex",
+            "character start": 11766,
+            "line": 194
+          },
+          {
+            "file": "translations/volume_III/german/sections/anzeige_1816_116_121.tex",
+            "character start": 11890,
+            "line": 196
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 7755,
+            "line": 130
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 7827,
+            "line": 135
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 7908,
+            "line": 140
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 7997,
+            "line": 145
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 8094,
+            "line": 150
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 8197,
+            "line": 155
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 8306,
+            "line": 160
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 8547,
+            "line": 166
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 8567,
+            "line": 166
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 9019,
+            "line": 181
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 9058,
+            "line": 181
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 9489,
+            "line": 193
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 9654,
+            "line": 197
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 9928,
+            "line": 201
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 10161,
+            "line": 205
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 10213,
+            "line": 205
+          },
+          {
+            "file": "translations/volume_III/german/sections/review1812_206_211.tex",
+            "character start": 6524,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/german/sections/review1812_206_211.tex",
+            "character start": 6542,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/german/sections/review1812_206_211.tex",
+            "character start": 6554,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/german/sections/review1812_206_211.tex",
+            "character start": 6578,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/german/sections/review1812_206_211.tex",
+            "character start": 6689,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/german/sections/review1812_206_211.tex",
+            "character start": 6729,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/german/sections/review1812_206_211.tex",
+            "character start": 6793,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/german/sections/review1814_211_215.tex",
+            "character start": 4848,
+            "line": 27
+          },
+          {
+            "file": "translations/volume_III/german/sections/review1814_211_215.tex",
+            "character start": 4857,
+            "line": 27
+          },
+          {
+            "file": "translations/volume_III/german/sections/review1814_211_215.tex",
+            "character start": 4876,
+            "line": 27
+          },
+          {
+            "file": "translations/volume_III/german/sections/review1814_211_215.tex",
+            "character start": 4902,
+            "line": 27
+          },
+          {
+            "file": "translations/volume_III/german/sections/pfaff1815_method_closing_240_250.tex",
+            "character start": 617,
+            "line": 5
+          },
+          {
+            "file": "translations/volume_III/german/sections/pfaff1815_method_closing_240_250.tex",
+            "character start": 803,
+            "line": 6
+          },
+          {
+            "file": "translations/volume_III/german/sections/pfaff1815_method_closing_240_250.tex",
+            "character start": 1019,
+            "line": 7
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation20_21_304_307.tex",
+            "character start": 5154,
+            "line": 117
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation22_23_307_310.tex",
+            "character start": 1453,
+            "line": 26
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation22_23_307_310.tex",
+            "character start": 1591,
+            "line": 32
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation22_23_307_310.tex",
+            "character start": 1664,
+            "line": 33
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+            "character start": 4456,
+            "line": 77
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+            "character start": 4467,
+            "line": 77
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+            "character start": 4481,
+            "line": 77
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+            "character start": 4495,
+            "line": 77
+          },
+          {
+            "file": "translations/volume_III/german/sections/attraction_review_366_369.tex",
+            "character start": 6878,
+            "line": 79
+          },
+          {
+            "file": "translations/volume_III/german/sections/attraction_review_366_369.tex",
+            "character start": 6906,
+            "line": 79
+          },
+          {
+            "file": "translations/volume_III/german/sections/CURVA_TITLE1_3_422_424.tex",
+            "character start": 4610,
+            "line": 103
+          },
+          {
+            "file": "translations/volume_III/german/sections/CURVA_TITLE1_3_422_424.tex",
+            "character start": 4845,
+            "line": 110
+          },
+          {
+            "file": "translations/volume_III/german/sections/CURVA_TITLE1_3_422_424.tex",
+            "character start": 4899,
+            "line": 110
+          },
+          {
+            "file": "translations/volume_III/german/sections/CURVA_TITLE1_3_422_424.tex",
+            "character start": 5318,
+            "line": 121
+          },
+          {
+            "file": "translations/volume_III/german/sections/CURVA_TITLE1_3_422_424.tex",
+            "character start": 5561,
+            "line": 128
+          },
+          {
+            "file": "translations/volume_III/german/sections/CURVA_TITLE1_3_422_424.tex",
+            "character start": 5601,
+            "line": 128
+          },
+          {
+            "file": "translations/volume_III/german/sections/PENTAGRAMMA491_493_ARTICLE2.tex",
+            "character start": 877,
+            "line": 17
+          },
+          {
+            "file": "translations/volume_III/german/diagrams/native492_pentagon.tex",
+            "character start": 1493,
+            "line": 18
+          },
+          {
+            "file": "translations/volume_III/german/diagrams/native492_pentagon.tex",
+            "character start": 1609,
+            "line": 19
+          },
+          {
+            "file": "translations/volume_III/german/diagrams/native492_pentagon.tex",
+            "character start": 1725,
+            "line": 20
+          },
+          {
+            "file": "translations/volume_III/german/diagrams/native492_pentagon.tex",
+            "character start": 1841,
+            "line": 21
+          },
+          {
+            "file": "translations/volume_III/german/diagrams/native492_pentagon.tex",
+            "character start": 1957,
+            "line": 22
+          }
+        ],
+        "physical input files": 220
+      },
+      "physical graph after": {
+        "uses": 75,
+        "declarations excluded": [
+          {
+            "file": "translations/volume_III/german/common.tex",
+            "character start": 250,
+            "line": 5
+          }
+        ],
+        "deferred note uses": [
+          {
+            "note": 26,
+            "file": "translations/volume_III/german/sections/note_native352.tex",
+            "count": 6
+          }
+        ],
+        "occurrences": [
+          {
+            "file": "translations/volume_III/german/sections/note_native352.tex",
+            "character start": 650,
+            "line": 1
+          },
+          {
+            "file": "translations/volume_III/german/sections/note_native352.tex",
+            "character start": 668,
+            "line": 1
+          },
+          {
+            "file": "translations/volume_III/german/sections/note_native352.tex",
+            "character start": 746,
+            "line": 2
+          },
+          {
+            "file": "translations/volume_III/german/sections/note_native352.tex",
+            "character start": 763,
+            "line": 2
+          },
+          {
+            "file": "translations/volume_III/german/sections/note_native352.tex",
+            "character start": 880,
+            "line": 2
+          },
+          {
+            "file": "translations/volume_III/german/sections/note_native352.tex",
+            "character start": 897,
+            "line": 2
+          },
+          {
+            "file": "translations/volume_III/german/sections/anzeige_1816_116_121.tex",
+            "character start": 11766,
+            "line": 194
+          },
+          {
+            "file": "translations/volume_III/german/sections/anzeige_1816_116_121.tex",
+            "character start": 11890,
+            "line": 196
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 7755,
+            "line": 130
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 7827,
+            "line": 135
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 7908,
+            "line": 140
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 7997,
+            "line": 145
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 8094,
+            "line": 150
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 8197,
+            "line": 155
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 8306,
+            "line": 160
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 8547,
+            "line": 166
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 8567,
+            "line": 166
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 9019,
+            "line": 181
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 9058,
+            "line": 181
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 9489,
+            "line": 193
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 9654,
+            "line": 197
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 9928,
+            "line": 201
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 10161,
+            "line": 205
+          },
+          {
+            "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+            "character start": 10213,
+            "line": 205
+          },
+          {
+            "file": "translations/volume_III/german/sections/review1812_206_211.tex",
+            "character start": 6524,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/german/sections/review1812_206_211.tex",
+            "character start": 6542,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/german/sections/review1812_206_211.tex",
+            "character start": 6554,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/german/sections/review1812_206_211.tex",
+            "character start": 6578,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/german/sections/review1812_206_211.tex",
+            "character start": 6689,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/german/sections/review1812_206_211.tex",
+            "character start": 6729,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/german/sections/review1812_206_211.tex",
+            "character start": 6793,
+            "line": 28
+          },
+          {
+            "file": "translations/volume_III/german/sections/review1814_211_215.tex",
+            "character start": 4848,
+            "line": 27
+          },
+          {
+            "file": "translations/volume_III/german/sections/review1814_211_215.tex",
+            "character start": 4857,
+            "line": 27
+          },
+          {
+            "file": "translations/volume_III/german/sections/review1814_211_215.tex",
+            "character start": 4876,
+            "line": 27
+          },
+          {
+            "file": "translations/volume_III/german/sections/review1814_211_215.tex",
+            "character start": 4902,
+            "line": 27
+          },
+          {
+            "file": "translations/volume_III/german/sections/pfaff1815_method_closing_240_250.tex",
+            "character start": 617,
+            "line": 5
+          },
+          {
+            "file": "translations/volume_III/german/sections/pfaff1815_method_closing_240_250.tex",
+            "character start": 803,
+            "line": 6
+          },
+          {
+            "file": "translations/volume_III/german/sections/pfaff1815_method_closing_240_250.tex",
+            "character start": 1019,
+            "line": 7
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation20_21_304_307.tex",
+            "character start": 5154,
+            "line": 117
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation22_23_307_310.tex",
+            "character start": 1453,
+            "line": 26
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation22_23_307_310.tex",
+            "character start": 1591,
+            "line": 32
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation22_23_307_310.tex",
+            "character start": 1664,
+            "line": 33
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+            "character start": 3742,
+            "line": 71
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+            "character start": 3762,
+            "line": 71
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+            "character start": 3781,
+            "line": 71
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+            "character start": 3798,
+            "line": 71
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+            "character start": 3816,
+            "line": 71
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+            "character start": 3879,
+            "line": 72
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+            "character start": 3905,
+            "line": 72
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+            "character start": 3924,
+            "line": 72
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+            "character start": 3941,
+            "line": 72
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+            "character start": 3959,
+            "line": 72
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+            "character start": 4028,
+            "line": 73
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+            "character start": 4060,
+            "line": 73
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+            "character start": 4079,
+            "line": 73
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+            "character start": 4096,
+            "line": 73
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+            "character start": 4114,
+            "line": 73
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+            "character start": 4501,
+            "line": 77
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+            "character start": 4512,
+            "line": 77
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+            "character start": 4526,
+            "line": 77
+          },
+          {
+            "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+            "character start": 4540,
+            "line": 77
+          },
+          {
+            "file": "translations/volume_III/german/sections/attraction_review_366_369.tex",
+            "character start": 6878,
+            "line": 79
+          },
+          {
+            "file": "translations/volume_III/german/sections/attraction_review_366_369.tex",
+            "character start": 6906,
+            "line": 79
+          },
+          {
+            "file": "translations/volume_III/german/sections/CURVA_TITLE1_3_422_424.tex",
+            "character start": 4610,
+            "line": 103
+          },
+          {
+            "file": "translations/volume_III/german/sections/CURVA_TITLE1_3_422_424.tex",
+            "character start": 4845,
+            "line": 110
+          },
+          {
+            "file": "translations/volume_III/german/sections/CURVA_TITLE1_3_422_424.tex",
+            "character start": 4899,
+            "line": 110
+          },
+          {
+            "file": "translations/volume_III/german/sections/CURVA_TITLE1_3_422_424.tex",
+            "character start": 5318,
+            "line": 121
+          },
+          {
+            "file": "translations/volume_III/german/sections/CURVA_TITLE1_3_422_424.tex",
+            "character start": 5561,
+            "line": 128
+          },
+          {
+            "file": "translations/volume_III/german/sections/CURVA_TITLE1_3_422_424.tex",
+            "character start": 5601,
+            "line": 128
+          },
+          {
+            "file": "translations/volume_III/german/sections/PENTAGRAMMA491_493_ARTICLE2.tex",
+            "character start": 877,
+            "line": 17
+          },
+          {
+            "file": "translations/volume_III/german/diagrams/native492_pentagon.tex",
+            "character start": 1493,
+            "line": 18
+          },
+          {
+            "file": "translations/volume_III/german/diagrams/native492_pentagon.tex",
+            "character start": 1609,
+            "line": 19
+          },
+          {
+            "file": "translations/volume_III/german/diagrams/native492_pentagon.tex",
+            "character start": 1725,
+            "line": 20
+          },
+          {
+            "file": "translations/volume_III/german/diagrams/native492_pentagon.tex",
+            "character start": 1841,
+            "line": 21
+          },
+          {
+            "file": "translations/volume_III/german/diagrams/native492_pentagon.tex",
+            "character start": 1957,
+            "line": 22
+          }
+        ],
+        "physical input files": 220
+      },
+      "counterpart language map": [
+        {
+          "original text": "\\text{etc.}",
+          "existing target text": "\\text{usw.}",
+          "occurrences": 3
+        }
+      ]
+    }
+  ],
+  "scope": "Only the fifteen beta control sequences in the three Article 40 coefficient rows. Each maps to the already defined varbeta mathord. Every other byte is preserved.",
+  "resolved suspicion": "The first exponent in the later \\(\\delta^m\\) formula is \\(m\\) in both native and PDF. Tight actual detail views resolved the initial misreading; no exponent is changed.",
+  "prior PDF reading receipt": "reviews/III/original/original_iii_figures_notation_review.json",
+  "root current-fragment verification": [
+    {
+      "edition": "original",
+      "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+      "current SHA-256": "578000d58d93d62dfa38c6d3b5e7916eb059277bd0022916102c89cf28566991",
+      "exact inverse matches recorded preimage": true,
+      "changed tokens": 15,
+      "unchanged prime atoms": 12
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+      "current SHA-256": "dda51205f542eb814ac460b7fcf71d5bd4a0eda159e0d6a0fd68b3641edb177b",
+      "exact inverse matches recorded preimage": true,
+      "changed tokens": 15,
+      "unchanged prime atoms": 12
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+      "current SHA-256": "3b7776c53222de7c62361205c4ebddbdcce94818eadd48fafc3f7a6fda918820",
+      "exact inverse matches recorded preimage": true,
+      "changed tokens": 15,
+      "unchanged prime atoms": 12
+    }
+  ]
+}

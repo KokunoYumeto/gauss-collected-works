@@ -1,0 +1,48 @@
+\input{/workspace/scratch/fb4c0b56a585/work/out/repo/original-language/volume-VI/edition-20261114/common.tex}
+\pagestyle{empty}
+
+\newbox\OldMath
+\newbox\NewMath
+\showboxbreadth=10000
+\showboxdepth=1000
+\tracingoutput=1
+\newcommand{\CompareMath}[3]{%
+\setbox\OldMath=\hbox{$#2$}%
+\setbox\NewMath=\hbox{$#3$}%
+\typeout{C3BOX #1 OLD wd=\the\wd\OldMath; ht=\the\ht\OldMath; dp=\the\dp\OldMath}%
+\typeout{C3BOX #1 NEW wd=\the\wd\NewMath; ht=\the\ht\NewMath; dp=\the\dp\NewMath}%
+\typeout{C3NODES #1 OLD}%
+\shipout\vbox{\hbox{\box\OldMath}}%
+\typeout{C3NODES #1 NEW}%
+\shipout\vbox{\hbox{\box\NewMath}}%
+}
+\begin{document}
+
+\makeatletter
+\newbox\ProbeMath
+\setbox\ProbeMath=\hbox{$x'^4$}
+\typeout{C3BIND prime=\meaning\prime}
+\typeout{C3BIND active@math@prime=\meaning\active@math@prime}
+\typeout{C3BIND prim@s=\meaning\prim@s}
+\typeout{C3BIND pr@@@t=\meaning\pr@@@t}
+\typeout{C3BIND phantom=\meaning\phantom}
+\typeout{C3BIND ph@nt=\meaning\ph@nt}
+\typeout{C3BIND mathph@nt=\meaning\mathph@nt}
+\typeout{C3BIND finph@nt=\meaning\finph@nt}
+\typeout{C3BIND apostrophe-mathcode=\the\mathcode`\'}
+\typeout{C3BIND apostrophe-catcode=\the\catcode`\'}
+\typeout{C3BIND textfont0=\fontname\textfont0}
+\typeout{C3BIND textfont1=\fontname\textfont1}
+\typeout{C3BIND textfont2=\fontname\textfont2}
+\typeout{C3BIND scriptfont0=\fontname\scriptfont0}
+\typeout{C3BIND scriptfont1=\fontname\scriptfont1}
+\typeout{C3BIND scriptfont2=\fontname\scriptfont2}
+\makeatother
+
+\CompareMath{h-square}{h'^2}{h^{\prime2}}
+\CompareMath{r-cube}{r'^3}{r^{\prime3}}
+\CompareMath{R-cube}{R'^3}{R^{\prime3}}
+\CompareMath{beta-square}{\beta'^2}{\beta^{\prime2}}
+\CompareMath{theta-cube}{\theta'^3}{\theta^{\prime3}}
+\CompareMath{phantom476-ring}{\phantom{13^\circ\ }}{\phantom{13^{\circ}\ }}
+\end{document}

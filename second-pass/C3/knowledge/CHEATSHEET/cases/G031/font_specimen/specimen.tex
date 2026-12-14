@@ -1,0 +1,27 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=8.5in,paperheight=7in,margin=.35in]{geometry}
+\usepackage{fontspec,amsmath}
+\setmainfont{lmroman10-regular.otf}
+\newfontfamily\AstroSymbols{DejaVuSans.ttf}
+\newfontfamily\LatitudeSymbols{FreeSerif}
+\pagestyle{empty}
+\begin{document}
+\noindent Actual XeLaTeX font specimen; font shapes only, no native reading claim.\par\medskip
+\noindent DejaVu Sans, enlarged\par
+\begin{tabular}{lllllll}
+{\fontsize{28}{34}\selectfont\AstroSymbols\symbol{"260A}} & {\fontsize{28}{34}\selectfont\AstroSymbols\symbol{"260B}} & {\fontsize{28}{34}\selectfont\AstroSymbols\symbol{"260D}} & {\fontsize{28}{34}\selectfont\AstroSymbols\symbol{"263D}} & {\fontsize{28}{34}\selectfont\AstroSymbols\symbol{"263F}} & {\fontsize{28}{34}\selectfont\AstroSymbols\symbol{"2641}} & {\fontsize{28}{34}\selectfont\AstroSymbols\symbol{"2643}}\\[3pt]
+U+260A & U+260B & U+260D & U+263D & U+263F & U+2641 & U+2643\\[10pt]
+{\fontsize{28}{34}\selectfont\AstroSymbols\symbol{"2649}} & {\fontsize{28}{34}\selectfont\AstroSymbols\symbol{"264D}} & {\fontsize{28}{34}\selectfont\AstroSymbols\symbol{"2652}} & {\fontsize{28}{34}\selectfont\AstroSymbols\symbol{"26B3}} & {\fontsize{28}{34}\selectfont\AstroSymbols\symbol{"26B4}} & {\fontsize{28}{34}\selectfont\AstroSymbols\symbol{"26B5}}\\[3pt]
+U+2649 & U+264D & U+2652 & U+26B3 & U+26B4 & U+26B5\\[10pt]
+\end{tabular}
+\par\noindent Same thirteen signs at edition body size:\quad
+$\text{\mdseries\AstroSymbols\symbol{"260A}}$\quad $\text{\mdseries\AstroSymbols\symbol{"260B}}$\quad $\text{\mdseries\AstroSymbols\symbol{"260D}}$\quad $\text{\mdseries\AstroSymbols\symbol{"263D}}$\quad $\text{\mdseries\AstroSymbols\symbol{"263F}}$\quad $\text{\mdseries\AstroSymbols\symbol{"2641}}$\quad $\text{\mdseries\AstroSymbols\symbol{"2643}}$\quad $\text{\mdseries\AstroSymbols\symbol{"2649}}$\quad $\text{\mdseries\AstroSymbols\symbol{"264D}}$\quad $\text{\mdseries\AstroSymbols\symbol{"2652}}$\quad $\text{\mdseries\AstroSymbols\symbol{"26B3}}$\quad $\text{\mdseries\AstroSymbols\symbol{"26B4}}$\quad $\text{\mdseries\AstroSymbols\symbol{"26B5}}$\quad 
+\par\medskip\noindent FreeSerif beta forms, enlarged then edition body size:\par
+{\fontsize{34}{42}\selectfont\LatitudeSymbols\symbol{"03B2}\quad\symbol{"03D0}}\quad
+$\text{\mdseries\LatitudeSymbols\symbol{"03B2}}\quad\text{\mdseries\LatitudeSymbols\symbol{"03D0}}$
+\par\medskip\noindent Source definition pattern, same body-size wrappers:\par
+$\text{\mdseries\LatitudeSymbols\symbol{"03B2}}$\ latitudo geocentrica\par
+$\text{\mdseries\LatitudeSymbols\symbol{"03D0}}$\ latitudinem geocentricam\par\medskip
+\noindent Textual Greek font coverage:\par
+{\LatitudeSymbols οὐ τύχης ἀλλ' ἀρετῆς εὐτυχούσης ἔργον}
+\end{document}

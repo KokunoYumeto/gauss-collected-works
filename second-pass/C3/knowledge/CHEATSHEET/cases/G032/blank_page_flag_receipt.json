@@ -1,0 +1,168 @@
+{
+  "worker": "vi_pages",
+  "scope": "18 no-text flags; 54 actual native tile views; no PAGE_RECORD credit",
+  "places": [
+    {
+      "id": "P0159",
+      "edition": "original",
+      "scan page": 3,
+      "file": "original-language/volume-VI/edition-20261114/sections/title_002.tex",
+      "line": 13,
+      "sha256": "47da5270ab4575687b863b9e867bc1b091c27c96c45579377f281fb7c7a29afb",
+      "finding": "P0159: All six native regions are blank of printed words or figures. The original section title_002.tex:13 retains the exact empty emission \\SourceLeaf{3}\\null\\par. Native evidence: G032/VI003-pageflag-r1c1 through r3c2, all actually opened."
+    },
+    {
+      "id": "P0166",
+      "edition": "english",
+      "scan page": 3,
+      "file": "translations/volume_VI/english/sections/title_002.tex",
+      "line": 13,
+      "sha256": "383ddcf6eac9a2f171cd872e862501dd423ab8677efb2875d8feda364b4f37f3",
+      "finding": "P0166: All six native regions are blank of printed words or figures. The english section title_002.tex:13 retains the exact empty emission \\SourceLeaf{3}\\null\\par. Native evidence: G032/VI003-pageflag-r1c1 through r3c2, all actually opened."
+    },
+    {
+      "id": "P0177",
+      "edition": "german",
+      "scan page": 3,
+      "file": "translations/volume_VI/german/sections/title_002.tex",
+      "line": 13,
+      "sha256": "e5eef149447ffa627717835457918ec31e7dd1a3f3f841d21fd9e3df2e5d89dc",
+      "finding": "P0177: All six native regions are blank of printed words or figures. The german section title_002.tex:13 retains the exact empty emission \\SourceLeaf{3}\\null\\par. Native evidence: G032/VI003-pageflag-r1c1 through r3c2, all actually opened."
+    },
+    {
+      "id": "P0161",
+      "edition": "original",
+      "scan page": 5,
+      "file": "original-language/volume-VI/edition-20261114/sections/title_004.tex",
+      "line": 35,
+      "sha256": "6b8ee80dd2c079d6468c860080148fbf09987ef69b82c064e635589edddc11dc",
+      "finding": "P0161: The six native regions show only an oval library ownership stamp on an otherwise unprinted verso. The original section title_004.tex:35 retains the exact empty emission \\SourceLeaf{5}\\null\\par. Native evidence: G032/VI005-pageflag-r1c1 through r3c2, all actually opened."
+    },
+    {
+      "id": "P0162",
+      "edition": "original",
+      "scan page": 7,
+      "file": "original-language/volume-VI/edition-20261114/sections/title_006.tex",
+      "line": 45,
+      "sha256": "ec9990654a1e8d94e7ec774a584fb97d07a1d46ff46720436be3e53d1161edd5",
+      "finding": "P0162: The six native regions contain no printed text, figure, heading or page numeral. The original section title_006.tex:45 retains the exact empty emission \\SourceLeaf{7}\\null\\par. Native evidence: G032/VI007-pageflag-r1c1 through r3c2, all actually opened."
+    },
+    {
+      "id": "P0168",
+      "edition": "english",
+      "scan page": 7,
+      "file": "translations/volume_VI/english/sections/title_006.tex",
+      "line": 45,
+      "sha256": "c861da6f176a37a4851895513bd775f6afcf68e3ca644ce6ed671eb850b87999",
+      "finding": "P0168: The six native regions contain no printed text, figure, heading or page numeral. The english section title_006.tex:45 retains the exact empty emission \\SourceLeaf{7}\\null\\par. Native evidence: G032/VI007-pageflag-r1c1 through r3c2, all actually opened."
+    },
+    {
+      "id": "P0179",
+      "edition": "german",
+      "scan page": 7,
+      "file": "translations/volume_VI/german/sections/title_006.tex",
+      "line": 45,
+      "sha256": "9957c6c33b59cebc309341c1500c17c82f80b729c4266dc8fe1f6dcb05b9edce",
+      "finding": "P0179: The six native regions contain no printed text, figure, heading or page numeral. The german section title_006.tex:45 retains the exact empty emission \\SourceLeaf{7}\\null\\par. Native evidence: G032/VI007-pageflag-r1c1 through r3c2, all actually opened."
+    },
+    {
+      "id": "P0169",
+      "edition": "english",
+      "scan page": 31,
+      "file": "translations/volume_VI/english/sections/title_030.tex",
+      "line": 45,
+      "sha256": "aaa0fe3abd745d339a3a4d011e6f313b859b78c763c2403dda072a27ee621289",
+      "finding": "P0169: A handwritten 26 is the only legible marking in the six native regions; there is no printed body text. The english section title_030.tex:45 retains the exact empty emission \\SourceLeaf{31}\\null\\par. Native evidence: G032/VI031-pageflag-r1c1 through r3c2, all actually opened."
+    },
+    {
+      "id": "P0180",
+      "edition": "german",
+      "scan page": 31,
+      "file": "translations/volume_VI/german/sections/title_030.tex",
+      "line": 45,
+      "sha256": "3fd1ed44907412c26a3fca6da978805fa7d68dfbad35580b046feafe16c9a422",
+      "finding": "P0180: A handwritten 26 is the only legible marking in the six native regions; there is no printed body text. The german section title_030.tex:45 retains the exact empty emission \\SourceLeaf{31}\\null\\par. Native evidence: G032/VI031-pageflag-r1c1 through r3c2, all actually opened."
+    },
+    {
+      "id": "P0170",
+      "edition": "english",
+      "scan page": 43,
+      "file": "translations/volume_VI/english/sections/title_042.tex",
+      "line": 28,
+      "sha256": "22ff6a814e6772e1763570783e57330f7bb1884c8840f625142fa6e7f5be5c5e",
+      "finding": "P0170: The adjoining top native regions show handwritten 38, and the remaining regions contain no printed body text. The english section title_042.tex:28 retains the exact empty emission \\SourceLeaf{43}\\null\\par. Native evidence: G032/VI043-pageflag-r1c1 through r3c2, all actually opened."
+    },
+    {
+      "id": "P0181",
+      "edition": "german",
+      "scan page": 43,
+      "file": "translations/volume_VI/german/sections/title_042.tex",
+      "line": 28,
+      "sha256": "4c0eaf32058a6b0281171e061a92129edec8fa1ea02b166cfbe8ca60c9aeffc9",
+      "finding": "P0181: The adjoining top native regions show handwritten 38, and the remaining regions contain no printed body text. The german section title_042.tex:28 retains the exact empty emission \\SourceLeaf{43}\\null\\par. Native evidence: G032/VI043-pageflag-r1c1 through r3c2, all actually opened."
+    },
+    {
+      "id": "P0171",
+      "edition": "english",
+      "scan page": 57,
+      "file": "translations/volume_VI/english/sections/title_056.tex",
+      "line": 27,
+      "sha256": "0493bdeac1e84a86c8e6a6ebcfe14f4f8c063efd644d384d367754eb30e46ef5",
+      "finding": "P0171: Handwritten 52 occupies the upper native regions; the other viewed regions contain no printed passage. The english section title_056.tex:27 retains the exact empty emission \\SourceLeaf{57}\\null\\par. Native evidence: G032/VI057-pageflag-r1c1 through r3c2, all actually opened."
+    },
+    {
+      "id": "P0182",
+      "edition": "german",
+      "scan page": 57,
+      "file": "translations/volume_VI/german/sections/title_056.tex",
+      "line": 27,
+      "sha256": "30d34a5ff6859290d58d50ea02ccbd5e244b2a9f5577d2455470e5d3e32108a9",
+      "finding": "P0182: Handwritten 52 occupies the upper native regions; the other viewed regions contain no printed passage. The german section title_056.tex:27 retains the exact empty emission \\SourceLeaf{57}\\null\\par. Native evidence: G032/VI057-pageflag-r1c1 through r3c2, all actually opened."
+    },
+    {
+      "id": "P0163",
+      "edition": "original",
+      "scan page": 75,
+      "file": "original-language/volume-VI/edition-20261114/sections/title_076.tex",
+      "line": 2,
+      "sha256": "296febcc84265a4f04bf3fbc85cfc09f11300fe51244be197fe1c8a94e75aa6d",
+      "finding": "P0163: The two upper native regions jointly show handwritten 70; all six regions contain no printed body text. The original section title_076.tex:2 retains the exact empty emission \\SourceLeaf{75}\\null\\par. Native evidence: G032/VI075-pageflag-r1c1 through r3c2, all actually opened."
+    },
+    {
+      "id": "P0172",
+      "edition": "english",
+      "scan page": 75,
+      "file": "translations/volume_VI/english/sections/title_076.tex",
+      "line": 2,
+      "sha256": "85b4651a37aba03cdfdc84eed7c576ce7a6dbabd8e1a32f9743a5c288092a6db",
+      "finding": "P0172: The two upper native regions jointly show handwritten 70; all six regions contain no printed body text. The english section title_076.tex:2 retains the exact empty emission \\SourceLeaf{75}\\null\\par. Native evidence: G032/VI075-pageflag-r1c1 through r3c2, all actually opened."
+    },
+    {
+      "id": "P0183",
+      "edition": "german",
+      "scan page": 75,
+      "file": "translations/volume_VI/german/sections/title_076.tex",
+      "line": 2,
+      "sha256": "57cc0991de77e2e38b6007ad721c3ef72301fd6b498afa28a24aba82dafbf377",
+      "finding": "P0183: The two upper native regions jointly show handwritten 70; all six regions contain no printed body text. The german section title_076.tex:2 retains the exact empty emission \\SourceLeaf{75}\\null\\par. Native evidence: G032/VI075-pageflag-r1c1 through r3c2, all actually opened."
+    },
+    {
+      "id": "P0164",
+      "edition": "original",
+      "scan page": 127,
+      "file": "original-language/volume-VI/edition-20261114/sections/zodiacus_124_126.tex",
+      "line": 154,
+      "sha256": "881174cf1c4e4db52c21bdf6893db0969455149734266dfcda6e95bf6a86bfeb",
+      "finding": "P0164: The upper native regions jointly show handwritten 122 on a leaf without printed edition text. The original section zodiacus_124_126.tex:154 retains the exact empty emission \\SourceLeaf{127}\\null\\par. Native evidence: G032/VI127-pageflag-r1c1 through r3c2, all actually opened."
+    },
+    {
+      "id": "P0165",
+      "edition": "original",
+      "scan page": 487,
+      "file": "original-language/volume-VI/edition-20261114/sections/reviews_rohde_486_490a.tex",
+      "line": 16,
+      "sha256": "8f76a9baf0e9716377487f9fc73937ce1dfa76848f888976b901eb6a06e90278",
+      "finding": "P0165: The upper native regions jointly show handwritten 482; no printed edition text appears in any of the six regions. The original section reviews_rohde_486_490a.tex:16 retains the exact empty emission \\SourceLeaf{487}\\null\\par. Native evidence: G032/VI487-pageflag-r1c1 through r3c2, all actually opened."
+    }
+  ]
+}

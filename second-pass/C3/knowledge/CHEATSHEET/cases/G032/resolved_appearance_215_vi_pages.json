@@ -1,0 +1,51 @@
+{
+  "inquiry reservation": "A0022, no added place needed",
+  "reader": "vi_pages",
+  "finding": "The actual tight native and grey crops both read April27 northern declination 17 30. The final digit is a closed zero without a descending tail. Earlier broad-scale impression 17 39 is withdrawn. All three current source counterparts and the actually opened English PDF agree at17 30; no edition mutation.",
+  "actual images": [
+    {
+      "source": "scans/VI/VI_s0215.png",
+      "source SHA-256": "6789e89ab47af3fe41ccda55081f8ab4a42db21ff9d0998abf87304f78d5336e",
+      "box": [
+        300,
+        1730,
+        1350,
+        2090
+      ],
+      "image": "knowledge/CHEATSHEET/cases/G032/A0022-VI215-native.png",
+      "SHA-256": "341a1e5fa2a7d83c662fd14c865fafa1c786da8baafd0787f04ed2682d204aa4"
+    },
+    {
+      "source": "scans_second/VI/VI_grey_leaf0220_p210.jpg",
+      "source SHA-256": "0a8bf1697cf3c481fd07e694997b4f945e2f6813175e5a9fb60651de8e8995f5",
+      "box": [
+        450,
+        1380,
+        1550,
+        1770
+      ],
+      "image": "knowledge/CHEATSHEET/cases/G032/A0022-VI215-grey.png",
+      "SHA-256": "fecb52ef9cf78a8be2d444897552259170aee32c4660863bd66c0f950b476ad6"
+    }
+  ],
+  "current source rows": [
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/ceres_pallas_212_221.tex",
+      "SHA-256": "52be98eeb2c2491a49b6db604775eb3090d1af645117948f9a622d258c196b55",
+      "line": 200,
+      "exact text": "&27&$176\\ 41$&$17\\ 30$&$11\\ 46\\ 44$&Juni&2&$177\\ 57$&$13\\ 21$&$11\\ 51\\ 47$\\\\"
+    },
+    {
+      "file": "translations/volume_VI/english/sections/ceres_apr_214_215.tex",
+      "SHA-256": "b34ee09e5a0d2ec9655bb1fc321349c1a22122b59e6088e548a4472c62da11fe",
+      "line": 52,
+      "exact text": "&27&$176\\ 41$&$17\\ 30$&$11\\ 46\\ 44$&June&2&$177\\ 57$&$13\\ 21$&$11\\ 51\\ 47$\\\\"
+    },
+    {
+      "file": "translations/volume_VI/german/sections/ceres_apr_214_215.tex",
+      "SHA-256": "46a6b8836b2411d2f348e3fe1af8fb8c87a2c3c9f7bf653f6e64b2284c8d8442",
+      "line": 52,
+      "exact text": "&27&$176\\ 41$&$17\\ 30$&$11\\ 46\\ 44$&Juni&2&$177\\ 57$&$13\\ 21$&$11\\ 51\\ 47$\\\\"
+    }
+  ]
+}

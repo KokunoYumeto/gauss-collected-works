@@ -1,0 +1,47 @@
+{
+  "worker": "vi_pages",
+  "scope": "Independent resolved appearance at VI54 and prior-record query at VI53; no edition mutation and no added-place allocation.",
+  "files": [
+    {
+      "file": "original-language/volume-VI/edition-20261114/sections/poli_052_054.tex",
+      "SHA-256": "e421992a0ef755e2e1acb5bd304986bb944696e69c563d07655253243f2c3a1d",
+      "line": 75,
+      "exact equality fragment": "$=90^{0}$",
+      "carried C2 formula19 span": "\\GaussVIPoliEquation{19}{\\mathrm d\\varphi}{-\\frac{\\sin A'}{\\sin(A'-A)}\\mathrm dh+\\frac{\\sin A\\;{}'}{\\sin(A'-A)}\\mathrm dh'}"
+    },
+    {
+      "file": "translations/volume_VI/english/sections/poli_052_054.tex",
+      "SHA-256": "1ea5a16f06e502856b9aa2fd4e43ea3b8bddd72f0bf3f20246aefc766c733a5b",
+      "line": 60,
+      "exact equality fragment": "$=90^{0}$",
+      "carried C2 formula19 span": "\\GaussVIPoliDifferential{19}{\\mathrm d\\varphi}{-\\frac{\\sin A'}{\\sin(A'-A)}\\mathrm dh+\\frac{\\sin A\\;{}'}{\\sin(A'-A)}\\mathrm dh'}"
+    },
+    {
+      "file": "translations/volume_VI/german/sections/poli_052_054.tex",
+      "SHA-256": "25b701cb1432395071e5959e4bcdaa7fff278406dd8aa55673fc7188a5af5778",
+      "line": 56,
+      "exact equality fragment": "$=90^{0}$",
+      "carried C2 formula19 span": "\\GaussVIPoliDifferential{19}{\\mathrm d\\varphi}{-\\frac{\\sin A'}{\\sin(A'-A)}\\mathrm dh+\\frac{\\sin A\\;{}'}{\\sin(A'-A)}\\mathrm dh'}"
+    }
+  ],
+  "actually opened images": [
+    {
+      "image": "knowledge/CHEATSHEET/cases/G030/VI054-native-locator-1-right.png",
+      "SHA-256": "18481cc28f2d4bb37463933df23d47536dd7aa20e7daa95e4ebdf047400dbc87"
+    },
+    {
+      "image": "reviews/VI/original/s0054_pdf0053_band01.png",
+      "SHA-256": "2f7a5656ec1ed58b7fcf393190a887058baacc5b9f3fef0afe6302ff84f2e258"
+    },
+    {
+      "image": "knowledge/CHEATSHEET/cases/G030/VI053-native-locator-2-left.png",
+      "SHA-256": "f4a9a6dbba4b98ff85309d94aac586c0b4d7c24ce16d1ed3a1476cd8fd3eeadf"
+    },
+    {
+      "image": "knowledge/CHEATSHEET/cases/G030/VI053-native-locator-2-right.png",
+      "SHA-256": "48bf1dffeb5d948e53d5c5c327c9549d1a5bd71363f09f1a1775f32185166557"
+    }
+  ],
+  "finding54": "The principal native and current original PDF both visibly show two separate horizontal strokes in the equality immediately before90. All three active sources contain the exact same equality fragment. No repair is warranted. A0021 remains unused.",
+  "finding53": "The principal second numerator in formula19 has a small detached high oblique trace to the right of A. All three carried C2 body files already encode it with an explicitly separated prime, `\\sin A\\;{}'`. Searches of records/DOUBTS_ALL.tsv, records/PLACES_C3.tsv, carried source-finding/doubt/variant records, C2 analysis markdown, and the complete VI README material found no place-specific doubt or source-finding record for this trace. The current G030 token mapping preserves the carried prime as `\\sin A\\;{}^{\\prime}`. This receipt makes no inference from the algebra and no grey-witness reading claim."
+}

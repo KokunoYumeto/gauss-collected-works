@@ -1,0 +1,523 @@
+{
+  "scope": "Volume II actual prime syntax; no glyph identity asserted by this TeX proof",
+  "actual combined occurrences": 39,
+  "unique combined forms": 18,
+  "pair count": 34,
+  "common path": "out/repo/original-language/volume-II/common.tex",
+  "common sha256": "6fc82fbdfa5e6d472171e8809d8307a2453b055310045a16c65569b7cd2c0873",
+  "pairs": [
+    {
+      "id": "right-1",
+      "old": "x'",
+      "new": "x^{\\prime}",
+      "dimensions": "wd=9.06378pt; ht=8.41812pt; dp=0.0pt",
+      "node lines": 3,
+      "identical node lists": true
+    },
+    {
+      "id": "left-1",
+      "old": "{}'f",
+      "new": "{}^{\\prime}f",
+      "dimensions": "wd=9.34517pt; ht=8.41812pt; dp=2.12917pt",
+      "node lines": 5,
+      "identical node lists": true
+    },
+    {
+      "id": "right-2",
+      "old": "x''",
+      "new": "x^{\\prime\\prime}",
+      "dimensions": "wd=11.36934pt; ht=8.41812pt; dp=0.0pt",
+      "node lines": 4,
+      "identical node lists": true
+    },
+    {
+      "id": "left-2",
+      "old": "{}''f",
+      "new": "{}^{\\prime\\prime}f",
+      "dimensions": "wd=11.65073pt; ht=8.41812pt; dp=2.12917pt",
+      "node lines": 6,
+      "identical node lists": true
+    },
+    {
+      "id": "right-3",
+      "old": "x'''",
+      "new": "x^{\\prime\\prime\\prime}",
+      "dimensions": "wd=13.6749pt; ht=8.41812pt; dp=0.0pt",
+      "node lines": 5,
+      "identical node lists": true
+    },
+    {
+      "id": "left-3",
+      "old": "{}'''f",
+      "new": "{}^{\\prime\\prime\\prime}f",
+      "dimensions": "wd=13.95628pt; ht=8.41812pt; dp=2.12917pt",
+      "node lines": 7,
+      "identical node lists": true
+    },
+    {
+      "id": "right-4",
+      "old": "x''''",
+      "new": "x^{\\prime\\prime\\prime\\prime}",
+      "dimensions": "wd=15.98045pt; ht=8.41812pt; dp=0.0pt",
+      "node lines": 6,
+      "identical node lists": true
+    },
+    {
+      "id": "left-4",
+      "old": "{}''''f",
+      "new": "{}^{\\prime\\prime\\prime\\prime}f",
+      "dimensions": "wd=16.26184pt; ht=8.41812pt; dp=2.12917pt",
+      "node lines": 8,
+      "identical node lists": true
+    },
+    {
+      "id": "right-5",
+      "old": "x'''''",
+      "new": "x^{\\prime\\prime\\prime\\prime\\prime}",
+      "dimensions": "wd=18.28601pt; ht=8.41812pt; dp=0.0pt",
+      "node lines": 7,
+      "identical node lists": true
+    },
+    {
+      "id": "left-5",
+      "old": "{}'''''f",
+      "new": "{}^{\\prime\\prime\\prime\\prime\\prime}f",
+      "dimensions": "wd=18.5674pt; ht=8.41812pt; dp=2.12917pt",
+      "node lines": 9,
+      "identical node lists": true
+    },
+    {
+      "id": "right-6",
+      "old": "x''''''",
+      "new": "x^{\\prime\\prime\\prime\\prime\\prime\\prime}",
+      "dimensions": "wd=20.59157pt; ht=8.41812pt; dp=0.0pt",
+      "node lines": 8,
+      "identical node lists": true
+    },
+    {
+      "id": "left-6",
+      "old": "{}''''''f",
+      "new": "{}^{\\prime\\prime\\prime\\prime\\prime\\prime}f",
+      "dimensions": "wd=20.87296pt; ht=8.41812pt; dp=2.12917pt",
+      "node lines": 10,
+      "identical node lists": true
+    },
+    {
+      "id": "zero-brace",
+      "old": "x^0",
+      "new": "x^{0}",
+      "dimensions": "wd=11.00829pt; ht=9.12923pt; dp=0.0pt",
+      "node lines": 3,
+      "identical node lists": true
+    },
+    {
+      "id": "ring-brace",
+      "old": "1^\\circ",
+      "new": "1^{\\circ}",
+      "dimensions": "wd=10.22507pt; ht=7.62646pt; dp=0.0pt",
+      "node lines": 3,
+      "identical node lists": true
+    },
+    {
+      "id": "combined-01",
+      "old": "x'''^{g^{\\alpha k'''}}",
+      "new": "x^{\\prime\\prime\\prime g^{\\alpha k^{\\prime\\prime\\prime}}}",
+      "dimensions": "wd=34.50754pt; ht=12.64815pt; dp=0.0pt",
+      "node lines": 15,
+      "identical node lists": true
+    },
+    {
+      "id": "combined-02",
+      "old": "x'''^{k'''}",
+      "new": "x^{\\prime\\prime\\prime k^{\\prime\\prime\\prime}}",
+      "dimensions": "wd=25.39717pt; ht=10.13034pt; dp=0.0pt",
+      "node lines": 11,
+      "identical node lists": true
+    },
+    {
+      "id": "combined-03",
+      "old": "x''^{\\pi''}",
+      "new": "x^{\\prime\\prime\\pi^{\\prime\\prime}}",
+      "dimensions": "wd=21.42635pt; ht=10.13034pt; dp=0.0pt",
+      "node lines": 9,
+      "identical node lists": true
+    },
+    {
+      "id": "combined-04",
+      "old": "x''^{g^{\\alpha k''}}",
+      "new": "x^{\\prime\\prime g^{\\alpha k^{\\prime\\prime}}}",
+      "dimensions": "wd=30.00754pt; ht=12.64815pt; dp=0.0pt",
+      "node lines": 13,
+      "identical node lists": true
+    },
+    {
+      "id": "combined-05",
+      "old": "x''^{k''}",
+      "new": "x^{\\prime\\prime k^{\\prime\\prime}}",
+      "dimensions": "wd=20.89717pt; ht=10.13034pt; dp=0.0pt",
+      "node lines": 9,
+      "identical node lists": true
+    },
+    {
+      "id": "combined-06",
+      "old": "x'^2",
+      "new": "x^{\\prime2}",
+      "dimensions": "wd=13.31384pt; ht=9.12923pt; dp=0.0pt",
+      "node lines": 4,
+      "identical node lists": true
+    },
+    {
+      "id": "combined-07",
+      "old": "x'^3",
+      "new": "x^{\\prime3}",
+      "dimensions": "wd=13.31384pt; ht=9.12923pt; dp=0.0pt",
+      "node lines": 4,
+      "identical node lists": true
+    },
+    {
+      "id": "combined-08",
+      "old": "x'^4",
+      "new": "x^{\\prime4}",
+      "dimensions": "wd=13.31384pt; ht=9.12923pt; dp=0.0pt",
+      "node lines": 4,
+      "identical node lists": true
+    },
+    {
+      "id": "combined-09",
+      "old": "x'^{\\beta\\gamma-1}",
+      "new": "x^{\\prime\\beta\\gamma-1}",
+      "dimensions": "wd=29.9559pt; ht=9.52922pt; dp=0.0pt",
+      "node lines": 9,
+      "identical node lists": true
+    },
+    {
+      "id": "combined-10",
+      "old": "x'^{\\pi'}",
+      "new": "x^{\\prime\\pi^{\\prime}}",
+      "dimensions": "wd=16.92635pt; ht=10.13034pt; dp=0.0pt",
+      "node lines": 7,
+      "identical node lists": true
+    },
+    {
+      "id": "combined-11",
+      "old": "x'^{\\varbeta\\gamma-1}",
+      "new": "x^{\\prime\\varbeta\\gamma-1}",
+      "dimensions": "wd=29.2073pt; ht=10.07767pt; dp=0.0pt",
+      "node lines": 10,
+      "identical node lists": true
+    },
+    {
+      "id": "combined-12",
+      "old": "x'^{g^\\alpha}",
+      "new": "x^{\\prime g^\\alpha}",
+      "dimensions": "wd=18.72285pt; ht=9.38031pt; dp=0.0pt",
+      "node lines": 7,
+      "identical node lists": true
+    },
+    {
+      "id": "combined-13",
+      "old": "x'^{g^{2\\alpha}}",
+      "new": "x^{\\prime g^{2\\alpha}}",
+      "dimensions": "wd=22.38947pt; ht=10.66365pt; dp=0.0pt",
+      "node lines": 8,
+      "identical node lists": true
+    },
+    {
+      "id": "combined-14",
+      "old": "x'^{g^{3\\alpha}}",
+      "new": "x^{\\prime g^{3\\alpha}}",
+      "dimensions": "wd=22.38947pt; ht=10.66365pt; dp=0.0pt",
+      "node lines": 8,
+      "identical node lists": true
+    },
+    {
+      "id": "combined-15",
+      "old": "x'^{g^{\\alpha k'}}",
+      "new": "x^{\\prime g^{\\alpha k^{\\prime}}}",
+      "dimensions": "wd=25.50754pt; ht=12.64815pt; dp=0.0pt",
+      "node lines": 11,
+      "identical node lists": true
+    },
+    {
+      "id": "combined-16",
+      "old": "x'^{g^{\\alpha\\beta\\gamma-\\alpha}}",
+      "new": "x^{\\prime g^{\\alpha\\beta\\gamma-\\alpha}}",
+      "dimensions": "wd=38.12495pt; ht=10.96367pt; dp=0.0pt",
+      "node lines": 13,
+      "identical node lists": true
+    },
+    {
+      "id": "combined-17",
+      "old": "x'^{g^{\\alpha\\varbeta\\gamma-\\alpha}}",
+      "new": "x^{\\prime g^{\\alpha\\varbeta\\gamma-\\alpha}}",
+      "dimensions": "wd=36.95245pt; ht=11.375pt; dp=0.0pt",
+      "node lines": 14,
+      "identical node lists": true
+    },
+    {
+      "id": "combined-18",
+      "old": "x'^{k'}",
+      "new": "x^{\\prime k^{\\prime}}",
+      "dimensions": "wd=16.39717pt; ht=10.13034pt; dp=0.0pt",
+      "node lines": 7,
+      "identical node lists": true
+    },
+    {
+      "id": "script-three",
+      "old": "\\scriptstyle x'''",
+      "new": "\\scriptstyle x^{\\prime\\prime\\prime}",
+      "dimensions": "wd=11.8681pt; ht=6.15668pt; dp=0.0pt",
+      "node lines": 5,
+      "identical node lists": true
+    },
+    {
+      "id": "subscript-two",
+      "old": "x_i''",
+      "new": "x_i^{\\prime\\prime}",
+      "dimensions": "wd=11.36934pt; ht=8.41812pt; dp=3.06699pt",
+      "node lines": 8,
+      "identical node lists": true
+    }
+  ],
+  "artifacts": {
+    "prime_morphism.tex": "c64c33472d0bff276b853781831bf32de55b86e6cf9bad4eb64d7083946c44b4",
+    "prime_morphism.pdf": "966b914f20a902c249c274bb6832f616bafe0fc88a395767b874fc5d7799f98c",
+    "prime_morphism.log": "a2c152c32d6427117f5b6803243b77e12fbfd1b3f6583ffb633eef2d326b6b4e"
+  },
+  "source occurrences": [
+    {
+      "file": "original-language/volume-II/sections/fourth_paper_077_080.tex",
+      "page": 79,
+      "line": 48,
+      "old": "'^4"
+    },
+    {
+      "file": "original-language/volume-II/sections/fourth_paper_077_080.tex",
+      "page": 79,
+      "line": 48,
+      "old": "'^4"
+    },
+    {
+      "file": "original-language/volume-II/sections/analysis_remarks_and_purae_251_255.tex",
+      "page": 255,
+      "line": 158,
+      "old": "'^{g^\\alpha}"
+    },
+    {
+      "file": "original-language/volume-II/sections/analysis_remarks_and_purae_251_255.tex",
+      "page": 255,
+      "line": 158,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-II/sections/analysis_remarks_and_purae_251_255.tex",
+      "page": 255,
+      "line": 158,
+      "old": "'^{g^{2\\alpha}}"
+    },
+    {
+      "file": "original-language/volume-II/sections/analysis_remarks_and_purae_251_255.tex",
+      "page": 255,
+      "line": 159,
+      "old": "'^3"
+    },
+    {
+      "file": "original-language/volume-II/sections/analysis_remarks_and_purae_251_255.tex",
+      "page": 255,
+      "line": 159,
+      "old": "'^{g^{3\\alpha}}"
+    },
+    {
+      "file": "original-language/volume-II/sections/analysis_remarks_and_purae_251_255.tex",
+      "page": 255,
+      "line": 160,
+      "old": "'^{\\beta\\gamma-1}"
+    },
+    {
+      "file": "original-language/volume-II/sections/analysis_remarks_and_purae_251_255.tex",
+      "page": 255,
+      "line": 160,
+      "old": "'^{g^{\\alpha\\beta\\gamma-\\alpha}}"
+    },
+    {
+      "file": "original-language/volume-II/sections/purae_256_260.tex",
+      "page": 256,
+      "line": 9,
+      "old": "'^{g^\\alpha}"
+    },
+    {
+      "file": "original-language/volume-II/sections/purae_256_260.tex",
+      "page": 256,
+      "line": 9,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-II/sections/purae_256_260.tex",
+      "page": 256,
+      "line": 9,
+      "old": "'^{g^{2\\alpha}}"
+    },
+    {
+      "file": "original-language/volume-II/sections/purae_256_260.tex",
+      "page": 256,
+      "line": 10,
+      "old": "'^3"
+    },
+    {
+      "file": "original-language/volume-II/sections/purae_256_260.tex",
+      "page": 256,
+      "line": 10,
+      "old": "'^{g^{3\\alpha}}"
+    },
+    {
+      "file": "original-language/volume-II/sections/purae_256_260.tex",
+      "page": 256,
+      "line": 10,
+      "old": "'^{\\varbeta\\gamma-1}"
+    },
+    {
+      "file": "original-language/volume-II/sections/purae_256_260.tex",
+      "page": 256,
+      "line": 10,
+      "old": "'^{g^{\\alpha\\varbeta\\gamma-\\alpha}}"
+    },
+    {
+      "file": "original-language/volume-II/sections/purae_256_260.tex",
+      "page": 256,
+      "line": 18,
+      "old": "'^{k'}"
+    },
+    {
+      "file": "original-language/volume-II/sections/purae_256_260.tex",
+      "page": 256,
+      "line": 18,
+      "old": "''^{k''}"
+    },
+    {
+      "file": "original-language/volume-II/sections/purae_256_260.tex",
+      "page": 256,
+      "line": 18,
+      "old": "'''^{k'''}"
+    },
+    {
+      "file": "original-language/volume-II/sections/purae_256_260.tex",
+      "page": 256,
+      "line": 19,
+      "old": "'^{g^{\\alpha k'}}"
+    },
+    {
+      "file": "original-language/volume-II/sections/purae_256_260.tex",
+      "page": 256,
+      "line": 19,
+      "old": "''^{g^{\\alpha k''}}"
+    },
+    {
+      "file": "original-language/volume-II/sections/purae_256_260.tex",
+      "page": 256,
+      "line": 19,
+      "old": "'''^{g^{\\alpha k'''}}"
+    },
+    {
+      "file": "original-language/volume-II/sections/nexus_301_305.tex",
+      "page": 303,
+      "line": 99,
+      "old": "'^{\\pi'}"
+    },
+    {
+      "file": "original-language/volume-II/sections/nexus_301_305.tex",
+      "page": 303,
+      "line": 99,
+      "old": "''^{\\pi''}"
+    },
+    {
+      "file": "original-language/volume-II/sections/nexus_301_305.tex",
+      "page": 303,
+      "line": 99,
+      "old": "'^{\\pi'}"
+    },
+    {
+      "file": "original-language/volume-II/sections/nexus_301_305.tex",
+      "page": 303,
+      "line": 99,
+      "old": "''^{\\pi''}"
+    },
+    {
+      "file": "original-language/volume-II/sections/nexus_301_305.tex",
+      "page": 303,
+      "line": 104,
+      "old": "'^{\\pi'}"
+    },
+    {
+      "file": "original-language/volume-II/sections/nexus_301_305.tex",
+      "page": 303,
+      "line": 104,
+      "old": "''^{\\pi''}"
+    },
+    {
+      "file": "original-language/volume-II/sections/nexus_301_305.tex",
+      "page": 303,
+      "line": 104,
+      "old": "'^{\\pi'}"
+    },
+    {
+      "file": "original-language/volume-II/sections/nexus_301_305.tex",
+      "page": 303,
+      "line": 104,
+      "old": "''^{\\pi''}"
+    },
+    {
+      "file": "original-language/volume-II/sections/complexe_396_400.tex",
+      "page": 398,
+      "line": 72,
+      "old": "'^3"
+    },
+    {
+      "file": "original-language/volume-II/sections/complexe_396_400.tex",
+      "page": 398,
+      "line": 72,
+      "old": "'^3"
+    },
+    {
+      "file": "original-language/volume-II/sections/complexe_396_400.tex",
+      "page": 398,
+      "line": 72,
+      "old": "'^3"
+    },
+    {
+      "file": "original-language/volume-II/sections/complexe_396_400.tex",
+      "page": 399,
+      "line": 120,
+      "old": "'^3"
+    },
+    {
+      "file": "original-language/volume-II/sections/complexe_396_400.tex",
+      "page": 399,
+      "line": 121,
+      "old": "'^3"
+    },
+    {
+      "file": "original-language/volume-II/sections/complexe_396_400.tex",
+      "page": 399,
+      "line": 122,
+      "old": "'^3"
+    },
+    {
+      "file": "original-language/volume-II/sections/complexe_396_400.tex",
+      "page": 400,
+      "line": 145,
+      "old": "'^3"
+    },
+    {
+      "file": "original-language/volume-II/sections/complexe_396_400.tex",
+      "page": 400,
+      "line": 145,
+      "old": "'^3"
+    },
+    {
+      "file": "original-language/volume-II/sections/complexe_396_400.tex",
+      "page": 400,
+      "line": 145,
+      "old": "'^3"
+    }
+  ]
+}

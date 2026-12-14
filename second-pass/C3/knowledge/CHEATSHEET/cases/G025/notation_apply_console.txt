@@ -1,0 +1,249 @@
+{
+  "status": "complete dry-run; no notation edition write",
+  "unique changed files": 321,
+  "residual after planned operations": {
+    "original": {
+      "zero-retained": 328
+    },
+    "english": {
+      "zero-retained": 328
+    },
+    "german": {
+      "zero-retained": 328
+    }
+  },
+  "families": [
+    {
+      "family": "body-zero-retained",
+      "selected per edition": 117,
+      "changed per edition": {
+        "original": 0,
+        "english": 0,
+        "german": 0
+      },
+      "fragments per edition": {
+        "original": 0,
+        "english": 0,
+        "german": 0
+      }
+    },
+    {
+      "family": "note-zero-retained",
+      "selected per edition": 1,
+      "changed per edition": {
+        "original": 0,
+        "english": 0,
+        "german": 0
+      },
+      "fragments per edition": {
+        "original": 0,
+        "english": 0,
+        "german": 0
+      }
+    },
+    {
+      "family": "body-p1",
+      "selected per edition": 2973,
+      "changed per edition": {
+        "original": 2973,
+        "english": 2973,
+        "german": 2973
+      },
+      "fragments per edition": {
+        "original": 1413,
+        "english": 1413,
+        "german": 1413
+      }
+    },
+    {
+      "family": "body-p2",
+      "selected per edition": 1955,
+      "changed per edition": {
+        "original": 1955,
+        "english": 1955,
+        "german": 1955
+      },
+      "fragments per edition": {
+        "original": 1002,
+        "english": 1002,
+        "german": 1002
+      }
+    },
+    {
+      "family": "body-p3",
+      "selected per edition": 785,
+      "changed per edition": {
+        "original": 785,
+        "english": 785,
+        "german": 785
+      },
+      "fragments per edition": {
+        "original": 472,
+        "english": 472,
+        "german": 472
+      }
+    },
+    {
+      "family": "body-p4",
+      "selected per edition": 177,
+      "changed per edition": {
+        "original": 177,
+        "english": 177,
+        "german": 177
+      },
+      "fragments per edition": {
+        "original": 113,
+        "english": 113,
+        "german": 113
+      }
+    },
+    {
+      "family": "body-p5",
+      "selected per edition": 15,
+      "changed per edition": {
+        "original": 15,
+        "english": 15,
+        "german": 15
+      },
+      "fragments per edition": {
+        "original": 15,
+        "english": 15,
+        "german": 15
+      }
+    },
+    {
+      "family": "body-p6",
+      "selected per edition": 6,
+      "changed per edition": {
+        "original": 6,
+        "english": 6,
+        "german": 6
+      },
+      "fragments per edition": {
+        "original": 6,
+        "english": 6,
+        "german": 6
+      }
+    },
+    {
+      "family": "note-p1",
+      "selected per edition": 22,
+      "changed per edition": {
+        "original": 22,
+        "english": 22,
+        "german": 22
+      },
+      "fragments per edition": {
+        "original": 10,
+        "english": 10,
+        "german": 10
+      }
+    },
+    {
+      "family": "note-p2",
+      "selected per edition": 22,
+      "changed per edition": {
+        "original": 22,
+        "english": 22,
+        "german": 22
+      },
+      "fragments per edition": {
+        "original": 10,
+        "english": 10,
+        "german": 10
+      }
+    },
+    {
+      "family": "note-p3",
+      "selected per edition": 6,
+      "changed per edition": {
+        "original": 6,
+        "english": 6,
+        "german": 6
+      },
+      "fragments per edition": {
+        "original": 1,
+        "english": 1,
+        "german": 1
+      }
+    },
+    {
+      "family": "body-ring",
+      "selected per edition": 53,
+      "changed per edition": {
+        "original": 53,
+        "english": 53,
+        "german": 53
+      },
+      "fragments per edition": {
+        "original": 21,
+        "english": 21,
+        "german": 21
+      }
+    },
+    {
+      "family": "note-ring",
+      "selected per edition": 4,
+      "changed per edition": {
+        "original": 4,
+        "english": 4,
+        "german": 4
+      },
+      "fragments per edition": {
+        "original": 4,
+        "english": 4,
+        "german": 4
+      }
+    },
+    {
+      "family": "body-ring-retained",
+      "selected per edition": 11,
+      "changed per edition": {
+        "original": 11,
+        "english": 11,
+        "german": 11
+      },
+      "fragments per edition": {
+        "original": 11,
+        "english": 11,
+        "german": 11
+      }
+    },
+    {
+      "family": "body-zero",
+      "selected per edition": 142,
+      "changed per edition": {
+        "original": 142,
+        "english": 142,
+        "german": 142
+      },
+      "fragments per edition": {
+        "original": 78,
+        "english": 78,
+        "german": 78
+      }
+    }
+  ]
+}
+APPLIED body-zero-retained
+APPLIED note-zero-retained
+APPLIED body-p1
+APPLIED body-p2
+APPLIED body-p3
+APPLIED body-p4
+APPLIED body-p5
+APPLIED body-p6
+Traceback (most recent call last):
+  File "/workspace/scratch/fb4c0b56a585/work/out/scripts/c3_iii_apply_notation.py", line 215, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/fb4c0b56a585/work/out/scripts/c3_iii_apply_notation.py", line 214, in main
+    if args.apply:apply(initial,final,phases,residual)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/fb4c0b56a585/work/out/scripts/c3_iii_apply_notation.py", line 187, in apply
+    append_tsv('NOTATION_APPLIED.tsv',phase['notation']);settle_primary(family)
+                                                         ^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/fb4c0b56a585/work/out/scripts/c3_iii_apply_notation.py", line 151, in settle_primary
+    form=plain_form(family) if prime_family(family) else '^{0}';assert form in line,(pid,line,form)
+                                                                       ^^^^^^^^^^^^
+AssertionError: ('P0522', '', '^{\\prime}')

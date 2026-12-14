@@ -1,0 +1,28 @@
+\input{/workspace/scratch/fb4c0b56a585/work/out/repo/original-language/volume-VI/edition-20261114/common.tex}
+\pagestyle{empty}
+
+\newbox\OldMath
+\newbox\NewMath
+\showboxbreadth=10000
+\showboxdepth=1000
+\tracingoutput=1
+\newcommand{\CompareMath}[3]{%
+\setbox\OldMath=\hbox{$#2$}%
+\setbox\NewMath=\hbox{$#3$}%
+\typeout{C3BOX #1 OLD wd=\the\wd\OldMath; ht=\the\ht\OldMath; dp=\the\dp\OldMath}%
+\typeout{C3BOX #1 NEW wd=\the\wd\NewMath; ht=\the\ht\NewMath; dp=\the\dp\NewMath}%
+\typeout{C3NODES #1 OLD}%
+\shipout\vbox{\hbox{\box\OldMath}}%
+\typeout{C3NODES #1 NEW}%
+\shipout\vbox{\hbox{\box\NewMath}}%
+}
+
+\let\AscendingNodeBefore\AscendingNode
+\renewcommand{\AscendingNode}{\ensuremath{\mathord{\text{\mdseries\AstroSymbols\symbol{"260A}}}}}
+\begin{document}
+\CompareMath{ascending-node}{\AscendingNodeBefore}{\AscendingNode}
+
+\begin{center}\begin{tabular}{lr}
+\multicolumn{2}{l}{$\left.\begin{array}{lr}\text{\AscendingNode\ 1805 . . . . . . . . . . . . . .}&171\ 4\ 15.6\\\text{Sonnenferne . . . . . . . . . . . . .}&233\ 11\ 39\end{array}\right\}\begin{array}{l}\text{siderisch ruhend}\\\text{vorausgesetzt}\end{array}$} \\
+\end{tabular}\end{center}
+\end{document}

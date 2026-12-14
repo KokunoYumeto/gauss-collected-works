@@ -1,0 +1,1257 @@
+{
+  "worker": "vi_glyphs",
+  "place": "A0020",
+  "applied receipt": "knowledge/CHEATSHEET/cases/G031/A0020_applied_receipt.json",
+  "applied receipt SHA-256": "7e336f6e539fcb1a431a2f56a25c447c1cddeef46bd0657b1884de1e9e2055b8",
+  "independent native receipt": "knowledge/CHEATSHEET/cases/G031/A0020_independent_beta_native_vi_glyphs.json",
+  "independent native receipt SHA-256": "2a4fe0217afb344cc9daf319df7d6a473e49a823de782befc77382725ccd8cfb",
+  "status": "independent actual-after source check complete; final rendered comparison pending",
+  "finding": "All 31 native mappings per edition are present in the actual current sources as \\(\\beta\\mapsto\\varbeta\\). The inverse reproduces the independently captured whole-file preimage hashes for each of the three files; the forward replay reproduces the actual current bytes. Every superscript string and every byte outside these 93 bounded substitutions is retained.",
+  "files": [
+    {
+      "edition": "original",
+      "file": "original-language/volume-VI/edition-20261114/sections/summarische_153_170.tex",
+      "actual after SHA-256": "2c0360e3fd92106fee5fe63f14559bd12522dc7b8e12ae604b773d1188ba4d63",
+      "independently reconstructed before SHA-256": "6640bb51dec83883dadda0afcc83e295a209f6539c2525ad2257944b8b162df8",
+      "own before snapshot SHA-256": "6640bb51dec83883dadda0afcc83e295a209f6539c2525ad2257944b8b162df8",
+      "forward bytes equal current": true,
+      "exact inverse whole-file equality": true,
+      "all superscript strings unchanged": true,
+      "31 occurrence mappings": [
+        {
+          "source leaf": 154,
+          "leaf ordinal": 1,
+          "actual after byte range": [
+            5047,
+            5055
+          ],
+          "old byte range": [
+            5047,
+            5052
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 154,
+          "leaf ordinal": 2,
+          "actual after byte range": [
+            5102,
+            5110
+          ],
+          "old byte range": [
+            5099,
+            5104
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 154,
+          "leaf ordinal": 3,
+          "actual after byte range": [
+            5314,
+            5322
+          ],
+          "old byte range": [
+            5308,
+            5313
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 154,
+          "leaf ordinal": 4,
+          "actual after byte range": [
+            5376,
+            5384
+          ],
+          "old byte range": [
+            5367,
+            5372
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 154,
+          "leaf ordinal": 5,
+          "actual after byte range": [
+            5472,
+            5480
+          ],
+          "old byte range": [
+            5460,
+            5465
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 157,
+          "leaf ordinal": 1,
+          "actual after byte range": [
+            12366,
+            12374
+          ],
+          "old byte range": [
+            12351,
+            12356
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 157,
+          "leaf ordinal": 2,
+          "actual after byte range": [
+            12509,
+            12517
+          ],
+          "old byte range": [
+            12491,
+            12496
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 159,
+          "leaf ordinal": 1,
+          "actual after byte range": [
+            22798,
+            22806
+          ],
+          "old byte range": [
+            22777,
+            22782
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 159,
+          "leaf ordinal": 2,
+          "actual after byte range": [
+            22871,
+            22879
+          ],
+          "old byte range": [
+            22847,
+            22852
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 159,
+          "leaf ordinal": 3,
+          "actual after byte range": [
+            22944,
+            22952
+          ],
+          "old byte range": [
+            22917,
+            22922
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 159,
+          "leaf ordinal": 4,
+          "actual after byte range": [
+            23053,
+            23061
+          ],
+          "old byte range": [
+            23023,
+            23028
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 159,
+          "leaf ordinal": 5,
+          "actual after byte range": [
+            23168,
+            23176
+          ],
+          "old byte range": [
+            23135,
+            23140
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 159,
+          "leaf ordinal": 6,
+          "actual after byte range": [
+            23390,
+            23398
+          ],
+          "old byte range": [
+            23354,
+            23359
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 160,
+          "leaf ordinal": 1,
+          "actual after byte range": [
+            23956,
+            23964
+          ],
+          "old byte range": [
+            23917,
+            23922
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 160,
+          "leaf ordinal": 2,
+          "actual after byte range": [
+            23977,
+            23985
+          ],
+          "old byte range": [
+            23935,
+            23940
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 162,
+          "leaf ordinal": 1,
+          "actual after byte range": [
+            32428,
+            32436
+          ],
+          "old byte range": [
+            32383,
+            32388
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 162,
+          "leaf ordinal": 2,
+          "actual after byte range": [
+            32489,
+            32497
+          ],
+          "old byte range": [
+            32441,
+            32446
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 162,
+          "leaf ordinal": 3,
+          "actual after byte range": [
+            32551,
+            32559
+          ],
+          "old byte range": [
+            32500,
+            32505
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 162,
+          "leaf ordinal": 4,
+          "actual after byte range": [
+            32627,
+            32635
+          ],
+          "old byte range": [
+            32573,
+            32578
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 164,
+          "leaf ordinal": 1,
+          "actual after byte range": [
+            39098,
+            39106
+          ],
+          "old byte range": [
+            39041,
+            39046
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 164,
+          "leaf ordinal": 2,
+          "actual after byte range": [
+            39169,
+            39177
+          ],
+          "old byte range": [
+            39109,
+            39114
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 164,
+          "leaf ordinal": 3,
+          "actual after byte range": [
+            39240,
+            39248
+          ],
+          "old byte range": [
+            39177,
+            39182
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 164,
+          "leaf ordinal": 4,
+          "actual after byte range": [
+            39312,
+            39320
+          ],
+          "old byte range": [
+            39246,
+            39251
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 164,
+          "leaf ordinal": 5,
+          "actual after byte range": [
+            39377,
+            39385
+          ],
+          "old byte range": [
+            39308,
+            39313
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 164,
+          "leaf ordinal": 6,
+          "actual after byte range": [
+            39718,
+            39726
+          ],
+          "old byte range": [
+            39646,
+            39651
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 168,
+          "leaf ordinal": 1,
+          "actual after byte range": [
+            51038,
+            51046
+          ],
+          "old byte range": [
+            50963,
+            50968
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 168,
+          "leaf ordinal": 2,
+          "actual after byte range": [
+            51114,
+            51122
+          ],
+          "old byte range": [
+            51036,
+            51041
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 168,
+          "leaf ordinal": 3,
+          "actual after byte range": [
+            51490,
+            51498
+          ],
+          "old byte range": [
+            51409,
+            51414
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 168,
+          "leaf ordinal": 4,
+          "actual after byte range": [
+            51500,
+            51508
+          ],
+          "old byte range": [
+            51416,
+            51421
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 168,
+          "leaf ordinal": 5,
+          "actual after byte range": [
+            51532,
+            51540
+          ],
+          "old byte range": [
+            51445,
+            51450
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 168,
+          "leaf ordinal": 6,
+          "actual after byte range": [
+            51704,
+            51712
+          ],
+          "old byte range": [
+            51614,
+            51619
+          ],
+          "exact replacement verified": true
+        }
+      ]
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_VI/english/sections/summarische_153_170.tex",
+      "actual after SHA-256": "65c08c121af8c57035aac15138aea414d035a5569abb414990e55b0b5b5a3c56",
+      "independently reconstructed before SHA-256": "280b544e84e8649376274152733cab39ab2e3963d64e065a9e5c93b6ecad60c9",
+      "own before snapshot SHA-256": "280b544e84e8649376274152733cab39ab2e3963d64e065a9e5c93b6ecad60c9",
+      "forward bytes equal current": true,
+      "exact inverse whole-file equality": true,
+      "all superscript strings unchanged": true,
+      "31 occurrence mappings": [
+        {
+          "source leaf": 154,
+          "leaf ordinal": 1,
+          "actual after byte range": [
+            4083,
+            4091
+          ],
+          "old byte range": [
+            4083,
+            4088
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 154,
+          "leaf ordinal": 2,
+          "actual after byte range": [
+            4139,
+            4147
+          ],
+          "old byte range": [
+            4136,
+            4141
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 154,
+          "leaf ordinal": 3,
+          "actual after byte range": [
+            4341,
+            4349
+          ],
+          "old byte range": [
+            4335,
+            4340
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 154,
+          "leaf ordinal": 4,
+          "actual after byte range": [
+            4403,
+            4411
+          ],
+          "old byte range": [
+            4394,
+            4399
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 154,
+          "leaf ordinal": 5,
+          "actual after byte range": [
+            4499,
+            4507
+          ],
+          "old byte range": [
+            4487,
+            4492
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 157,
+          "leaf ordinal": 1,
+          "actual after byte range": [
+            10202,
+            10210
+          ],
+          "old byte range": [
+            10187,
+            10192
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 157,
+          "leaf ordinal": 2,
+          "actual after byte range": [
+            10333,
+            10341
+          ],
+          "old byte range": [
+            10315,
+            10320
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 159,
+          "leaf ordinal": 1,
+          "actual after byte range": [
+            19408,
+            19416
+          ],
+          "old byte range": [
+            19387,
+            19392
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 159,
+          "leaf ordinal": 2,
+          "actual after byte range": [
+            19481,
+            19489
+          ],
+          "old byte range": [
+            19457,
+            19462
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 159,
+          "leaf ordinal": 3,
+          "actual after byte range": [
+            19554,
+            19562
+          ],
+          "old byte range": [
+            19527,
+            19532
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 159,
+          "leaf ordinal": 4,
+          "actual after byte range": [
+            19657,
+            19665
+          ],
+          "old byte range": [
+            19627,
+            19632
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 159,
+          "leaf ordinal": 5,
+          "actual after byte range": [
+            19772,
+            19780
+          ],
+          "old byte range": [
+            19739,
+            19744
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 159,
+          "leaf ordinal": 6,
+          "actual after byte range": [
+            19985,
+            19993
+          ],
+          "old byte range": [
+            19949,
+            19954
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 160,
+          "leaf ordinal": 1,
+          "actual after byte range": [
+            20272,
+            20280
+          ],
+          "old byte range": [
+            20233,
+            20238
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 160,
+          "leaf ordinal": 2,
+          "actual after byte range": [
+            20293,
+            20301
+          ],
+          "old byte range": [
+            20251,
+            20256
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 162,
+          "leaf ordinal": 1,
+          "actual after byte range": [
+            27584,
+            27592
+          ],
+          "old byte range": [
+            27539,
+            27544
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 162,
+          "leaf ordinal": 2,
+          "actual after byte range": [
+            27645,
+            27653
+          ],
+          "old byte range": [
+            27597,
+            27602
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 162,
+          "leaf ordinal": 3,
+          "actual after byte range": [
+            27707,
+            27715
+          ],
+          "old byte range": [
+            27656,
+            27661
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 162,
+          "leaf ordinal": 4,
+          "actual after byte range": [
+            27783,
+            27791
+          ],
+          "old byte range": [
+            27729,
+            27734
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 164,
+          "leaf ordinal": 1,
+          "actual after byte range": [
+            33146,
+            33154
+          ],
+          "old byte range": [
+            33089,
+            33094
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 164,
+          "leaf ordinal": 2,
+          "actual after byte range": [
+            33217,
+            33225
+          ],
+          "old byte range": [
+            33157,
+            33162
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 164,
+          "leaf ordinal": 3,
+          "actual after byte range": [
+            33288,
+            33296
+          ],
+          "old byte range": [
+            33225,
+            33230
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 164,
+          "leaf ordinal": 4,
+          "actual after byte range": [
+            33360,
+            33368
+          ],
+          "old byte range": [
+            33294,
+            33299
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 164,
+          "leaf ordinal": 5,
+          "actual after byte range": [
+            33425,
+            33433
+          ],
+          "old byte range": [
+            33356,
+            33361
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 164,
+          "leaf ordinal": 6,
+          "actual after byte range": [
+            33760,
+            33768
+          ],
+          "old byte range": [
+            33688,
+            33693
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 168,
+          "leaf ordinal": 1,
+          "actual after byte range": [
+            42991,
+            42999
+          ],
+          "old byte range": [
+            42916,
+            42921
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 168,
+          "leaf ordinal": 2,
+          "actual after byte range": [
+            43080,
+            43088
+          ],
+          "old byte range": [
+            43002,
+            43007
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 168,
+          "leaf ordinal": 3,
+          "actual after byte range": [
+            43470,
+            43478
+          ],
+          "old byte range": [
+            43389,
+            43394
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 168,
+          "leaf ordinal": 4,
+          "actual after byte range": [
+            43480,
+            43488
+          ],
+          "old byte range": [
+            43396,
+            43401
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 168,
+          "leaf ordinal": 5,
+          "actual after byte range": [
+            43512,
+            43520
+          ],
+          "old byte range": [
+            43425,
+            43430
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 168,
+          "leaf ordinal": 6,
+          "actual after byte range": [
+            43658,
+            43666
+          ],
+          "old byte range": [
+            43568,
+            43573
+          ],
+          "exact replacement verified": true
+        }
+      ]
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_VI/german/sections/summarische_153_170.tex",
+      "actual after SHA-256": "2ee8f672a9ff74ff8154ef477a6887a53d7eee3a84303dfac2be8735f713f5ab",
+      "independently reconstructed before SHA-256": "1ce84db3fbe2de7b2edd3b6f680c14c05a1935100e1b464a1b1dcd06c7ddf4de",
+      "own before snapshot SHA-256": "1ce84db3fbe2de7b2edd3b6f680c14c05a1935100e1b464a1b1dcd06c7ddf4de",
+      "forward bytes equal current": true,
+      "exact inverse whole-file equality": true,
+      "all superscript strings unchanged": true,
+      "31 occurrence mappings": [
+        {
+          "source leaf": 154,
+          "leaf ordinal": 1,
+          "actual after byte range": [
+            4305,
+            4313
+          ],
+          "old byte range": [
+            4305,
+            4310
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 154,
+          "leaf ordinal": 2,
+          "actual after byte range": [
+            4362,
+            4370
+          ],
+          "old byte range": [
+            4359,
+            4364
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 154,
+          "leaf ordinal": 3,
+          "actual after byte range": [
+            4574,
+            4582
+          ],
+          "old byte range": [
+            4568,
+            4573
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 154,
+          "leaf ordinal": 4,
+          "actual after byte range": [
+            4636,
+            4644
+          ],
+          "old byte range": [
+            4627,
+            4632
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 154,
+          "leaf ordinal": 5,
+          "actual after byte range": [
+            4732,
+            4740
+          ],
+          "old byte range": [
+            4720,
+            4725
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 157,
+          "leaf ordinal": 1,
+          "actual after byte range": [
+            10730,
+            10738
+          ],
+          "old byte range": [
+            10715,
+            10720
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 157,
+          "leaf ordinal": 2,
+          "actual after byte range": [
+            10873,
+            10881
+          ],
+          "old byte range": [
+            10855,
+            10860
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 159,
+          "leaf ordinal": 1,
+          "actual after byte range": [
+            20213,
+            20221
+          ],
+          "old byte range": [
+            20192,
+            20197
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 159,
+          "leaf ordinal": 2,
+          "actual after byte range": [
+            20286,
+            20294
+          ],
+          "old byte range": [
+            20262,
+            20267
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 159,
+          "leaf ordinal": 3,
+          "actual after byte range": [
+            20359,
+            20367
+          ],
+          "old byte range": [
+            20332,
+            20337
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 159,
+          "leaf ordinal": 4,
+          "actual after byte range": [
+            20462,
+            20470
+          ],
+          "old byte range": [
+            20432,
+            20437
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 159,
+          "leaf ordinal": 5,
+          "actual after byte range": [
+            20577,
+            20585
+          ],
+          "old byte range": [
+            20544,
+            20549
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 159,
+          "leaf ordinal": 6,
+          "actual after byte range": [
+            20788,
+            20796
+          ],
+          "old byte range": [
+            20752,
+            20757
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 160,
+          "leaf ordinal": 1,
+          "actual after byte range": [
+            21080,
+            21088
+          ],
+          "old byte range": [
+            21041,
+            21046
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 160,
+          "leaf ordinal": 2,
+          "actual after byte range": [
+            21101,
+            21109
+          ],
+          "old byte range": [
+            21059,
+            21064
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 162,
+          "leaf ordinal": 1,
+          "actual after byte range": [
+            28617,
+            28625
+          ],
+          "old byte range": [
+            28572,
+            28577
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 162,
+          "leaf ordinal": 2,
+          "actual after byte range": [
+            28678,
+            28686
+          ],
+          "old byte range": [
+            28630,
+            28635
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 162,
+          "leaf ordinal": 3,
+          "actual after byte range": [
+            28740,
+            28748
+          ],
+          "old byte range": [
+            28689,
+            28694
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 162,
+          "leaf ordinal": 4,
+          "actual after byte range": [
+            28816,
+            28824
+          ],
+          "old byte range": [
+            28762,
+            28767
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 164,
+          "leaf ordinal": 1,
+          "actual after byte range": [
+            34339,
+            34347
+          ],
+          "old byte range": [
+            34282,
+            34287
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 164,
+          "leaf ordinal": 2,
+          "actual after byte range": [
+            34410,
+            34418
+          ],
+          "old byte range": [
+            34350,
+            34355
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 164,
+          "leaf ordinal": 3,
+          "actual after byte range": [
+            34481,
+            34489
+          ],
+          "old byte range": [
+            34418,
+            34423
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 164,
+          "leaf ordinal": 4,
+          "actual after byte range": [
+            34553,
+            34561
+          ],
+          "old byte range": [
+            34487,
+            34492
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 164,
+          "leaf ordinal": 5,
+          "actual after byte range": [
+            34618,
+            34626
+          ],
+          "old byte range": [
+            34549,
+            34554
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 164,
+          "leaf ordinal": 6,
+          "actual after byte range": [
+            34960,
+            34968
+          ],
+          "old byte range": [
+            34888,
+            34893
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 168,
+          "leaf ordinal": 1,
+          "actual after byte range": [
+            44734,
+            44742
+          ],
+          "old byte range": [
+            44659,
+            44664
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 168,
+          "leaf ordinal": 2,
+          "actual after byte range": [
+            44823,
+            44831
+          ],
+          "old byte range": [
+            44745,
+            44750
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 168,
+          "leaf ordinal": 3,
+          "actual after byte range": [
+            45205,
+            45213
+          ],
+          "old byte range": [
+            45124,
+            45129
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 168,
+          "leaf ordinal": 4,
+          "actual after byte range": [
+            45215,
+            45223
+          ],
+          "old byte range": [
+            45131,
+            45136
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 168,
+          "leaf ordinal": 5,
+          "actual after byte range": [
+            45247,
+            45255
+          ],
+          "old byte range": [
+            45160,
+            45165
+          ],
+          "exact replacement verified": true
+        },
+        {
+          "source leaf": 168,
+          "leaf ordinal": 6,
+          "actual after byte range": [
+            45392,
+            45400
+          ],
+          "old byte range": [
+            45302,
+            45307
+          ],
+          "exact replacement verified": true
+        }
+      ]
+    }
+  ]
+}

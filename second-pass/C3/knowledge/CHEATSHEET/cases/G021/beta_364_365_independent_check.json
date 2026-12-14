@@ -1,0 +1,284 @@
+[
+  {
+    "edition": "original",
+    "file": "original-language/volume-II/sections/biquadratic_361_365.tex",
+    "before sha256": "ed8a6c6e3bd5462a91d3c2f6ec064d2f3966a0842f32c92eb9bd2e50928b2a94",
+    "after sha256": "24786faf95c92af6b532cc894707991b55ba8512b3e4a73814b345484f12de06",
+    "fragments": [
+      {
+        "leaf": 364,
+        "line": 251,
+        "beta count": 4,
+        "before": "\\[\r\n\\begin{aligned}\r\n\\beta\\xi&=-Bx+bX\\\\\r\n\\beta\\eta&=-Ax+aX\\\\\r\n\\beta y&=-\\alpha x+dX\\\\\r\n\\beta Y&=-Dx+\\alpha X\r\n\\end{aligned}\r\n\\]",
+        "after": "\\[\r\n\\begin{aligned}\r\n\\varbeta\\xi&=-Bx+bX\\\\\r\n\\varbeta\\eta&=-Ax+aX\\\\\r\n\\varbeta y&=-\\alpha x+dX\\\\\r\n\\varbeta Y&=-Dx+\\alpha X\r\n\\end{aligned}\r\n\\]"
+      },
+      {
+        "leaf": 364,
+        "line": 261,
+        "beta count": 1,
+        "before": "$\\beta$",
+        "after": "$\\varbeta$"
+      },
+      {
+        "leaf": 364,
+        "line": 261,
+        "beta count": 2,
+        "before": "$\\beta y=\\beta y'+y^0$",
+        "after": "$\\varbeta y=\\varbeta y'+y^0$"
+      },
+      {
+        "leaf": 364,
+        "line": 261,
+        "beta count": 2,
+        "before": "$\\beta Y=\\beta Y'+Y^0$",
+        "after": "$\\varbeta Y=\\varbeta Y'+Y^0$"
+      },
+      {
+        "leaf": 364,
+        "line": 262,
+        "beta count": 2,
+        "before": "\\[\r\n\\begin{alignedat}{2}\r\n\\beta u&=-By^0+bY^0\\qquad&y^0&=+au-bt\\\\\r\n\\beta t&=-Ay^0+aY^0&Y^0&=+Au-Bt\r\n\\end{alignedat}\r\n\\]",
+        "after": "\\[\r\n\\begin{alignedat}{2}\r\n\\varbeta u&=-By^0+bY^0\\qquad&y^0&=+au-bt\\\\\r\n\\varbeta t&=-Ay^0+aY^0&Y^0&=+Au-Bt\r\n\\end{alignedat}\r\n\\]"
+      },
+      {
+        "leaf": 364,
+        "line": 278,
+        "beta count": 1,
+        "before": "$\\beta,y^0,Y^0$",
+        "after": "$\\varbeta,y^0,Y^0$"
+      },
+      {
+        "leaf": 364,
+        "line": 296,
+        "beta count": 1,
+        "before": "$\\beta$",
+        "after": "$\\varbeta$"
+      },
+      {
+        "leaf": 364,
+        "line": 297,
+        "beta count": 1,
+        "before": "$\\beta$",
+        "after": "$\\varbeta$"
+      },
+      {
+        "leaf": 365,
+        "line": 316,
+        "beta count": 2,
+        "before": "\\[\r\nx-x'=\\frac{x^0}{\\beta},\\quad X-X'=\\frac{X^0}{\\beta}\r\n\\]",
+        "after": "\\[\r\nx-x'=\\frac{x^0}{\\varbeta},\\quad X-X'=\\frac{X^0}{\\varbeta}\r\n\\]"
+      },
+      {
+        "leaf": 365,
+        "line": 320,
+        "beta count": 1,
+        "before": "\\[\r\n\\begin{gathered}\r\n\\beta(t+ui)=-Mx^0+mX^0=-Mp^0+mP^0,\\\\\r\nt+ui=Mp'-mP'\r\n\\end{gathered}\r\n\\]",
+        "after": "\\[\r\n\\begin{gathered}\r\n\\varbeta(t+ui)=-Mx^0+mX^0=-Mp^0+mP^0,\\\\\r\nt+ui=Mp'-mP'\r\n\\end{gathered}\r\n\\]"
+      },
+      {
+        "leaf": 365,
+        "line": 327,
+        "beta count": 2,
+        "before": "\\[\r\n\\begin{alignedat}{2}\r\n\\beta t&=-Ax^0+aX^0\\qquad&x^0&=-bt+au\\\\\r\n\\beta u&=-Bx^0+bX^0&X^0&=-Bt+Au\r\n\\end{alignedat}\r\n\\]",
+        "after": "\\[\r\n\\begin{alignedat}{2}\r\n\\varbeta t&=-Ax^0+aX^0\\qquad&x^0&=-bt+au\\\\\r\n\\varbeta u&=-Bx^0+bX^0&X^0&=-Bt+Au\r\n\\end{alignedat}\r\n\\]"
+      },
+      {
+        "leaf": 365,
+        "line": 336,
+        "beta count": 1,
+        "before": "\\[\r\n\\begin{aligned}\r\n\\varepsilon=-1,&\\text{ wenn }\\beta\\text{ positiv, }x^0\\text{ positiv, }X^0\\text{ positiv, }t+u\\text{ gerade}\\\\\r\n&\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+        "after": "\\[\r\n\\begin{aligned}\r\n\\varepsilon=-1,&\\text{ wenn }\\varbeta\\text{ positiv, }x^0\\text{ positiv, }X^0\\text{ positiv, }t+u\\text{ gerade}\\\\\r\n&\\text{etc.}\r\n\\end{aligned}\r\n\\]"
+      }
+    ],
+    "checker": "ii_notation",
+    "basis": "Native top/middle/lower/bottom strip pairs opened personally for both leaves; actual current math spans matched each exact ledger after-fragment, inverse recovered declared preimage."
+  },
+  {
+    "edition": "english",
+    "file": "translations/volume_II/english/sections/postbiquad_V_7_12.tex",
+    "before sha256": "95af25f1de80d54accd5c222eb1d8a3c751794bb9e4d9b5af5b4396cfd89f219",
+    "after sha256": "3ab0a075aae964cabe8e5ef4c221c9ccb6419fd77b664317c23087a9471529b6",
+    "fragments": [
+      {
+        "leaf": 364,
+        "line": 188,
+        "beta count": 4,
+        "before": "\\[\r\n\\begin{aligned}\r\n\\beta\\xi&=-Bx+bX\\\\\r\n\\beta\\eta&=-Ax+aX\\\\\r\n\\beta y&=-\\alpha x+dX\\\\\r\n\\beta Y&=-Dx+\\alpha X\r\n\\end{aligned}\r\n\\]",
+        "after": "\\[\r\n\\begin{aligned}\r\n\\varbeta\\xi&=-Bx+bX\\\\\r\n\\varbeta\\eta&=-Ax+aX\\\\\r\n\\varbeta y&=-\\alpha x+dX\\\\\r\n\\varbeta Y&=-Dx+\\alpha X\r\n\\end{aligned}\r\n\\]"
+      },
+      {
+        "leaf": 364,
+        "line": 198,
+        "beta count": 1,
+        "before": "$\\beta$",
+        "after": "$\\varbeta$"
+      },
+      {
+        "leaf": 364,
+        "line": 198,
+        "beta count": 2,
+        "before": "$\\beta y=\\beta y'+y^0$",
+        "after": "$\\varbeta y=\\varbeta y'+y^0$"
+      },
+      {
+        "leaf": 364,
+        "line": 198,
+        "beta count": 2,
+        "before": "$\\beta Y=\\beta Y'+Y^0$",
+        "after": "$\\varbeta Y=\\varbeta Y'+Y^0$"
+      },
+      {
+        "leaf": 364,
+        "line": 199,
+        "beta count": 2,
+        "before": "\\[\r\n\\begin{alignedat}{2}\r\n\\beta u&=-By^0+bY^0\\qquad&y^0&=+au-bt\\\\\r\n\\beta t&=-Ay^0+aY^0&Y^0&=+Au-Bt\r\n\\end{alignedat}\r\n\\]",
+        "after": "\\[\r\n\\begin{alignedat}{2}\r\n\\varbeta u&=-By^0+bY^0\\qquad&y^0&=+au-bt\\\\\r\n\\varbeta t&=-Ay^0+aY^0&Y^0&=+Au-Bt\r\n\\end{alignedat}\r\n\\]"
+      },
+      {
+        "leaf": 364,
+        "line": 214,
+        "beta count": 1,
+        "before": "$\\beta,y^0,Y^0$",
+        "after": "$\\varbeta,y^0,Y^0$"
+      },
+      {
+        "leaf": 364,
+        "line": 233,
+        "beta count": 1,
+        "before": "$\\beta$",
+        "after": "$\\varbeta$"
+      },
+      {
+        "leaf": 364,
+        "line": 234,
+        "beta count": 1,
+        "before": "$\\beta$",
+        "after": "$\\varbeta$"
+      },
+      {
+        "leaf": 365,
+        "line": 251,
+        "beta count": 2,
+        "before": "\\[\r\nx-x'=\\frac{x^0}{\\beta},\\quad X-X'=\\frac{X^0}{\\beta}\r\n\\]",
+        "after": "\\[\r\nx-x'=\\frac{x^0}{\\varbeta},\\quad X-X'=\\frac{X^0}{\\varbeta}\r\n\\]"
+      },
+      {
+        "leaf": 365,
+        "line": 255,
+        "beta count": 1,
+        "before": "\\[\r\n\\begin{gathered}\r\n\\beta(t+ui)=-Mx^0+mX^0=-Mp^0+mP^0,\\\\\r\nt+ui=Mp'-mP'\r\n\\end{gathered}\r\n\\]",
+        "after": "\\[\r\n\\begin{gathered}\r\n\\varbeta(t+ui)=-Mx^0+mX^0=-Mp^0+mP^0,\\\\\r\nt+ui=Mp'-mP'\r\n\\end{gathered}\r\n\\]"
+      },
+      {
+        "leaf": 365,
+        "line": 262,
+        "beta count": 2,
+        "before": "\\[\r\n\\begin{alignedat}{2}\r\n\\beta t&=-Ax^0+aX^0\\qquad&x^0&=-bt+au\\\\\r\n\\beta u&=-Bx^0+bX^0&X^0&=-Bt+Au\r\n\\end{alignedat}\r\n\\]",
+        "after": "\\[\r\n\\begin{alignedat}{2}\r\n\\varbeta t&=-Ax^0+aX^0\\qquad&x^0&=-bt+au\\\\\r\n\\varbeta u&=-Bx^0+bX^0&X^0&=-Bt+Au\r\n\\end{alignedat}\r\n\\]"
+      },
+      {
+        "leaf": 365,
+        "line": 270,
+        "beta count": 1,
+        "before": "\\[\r\n\\begin{aligned}\r\n\\varepsilon=-1,&\\text{ when }\\beta\\text{ positive, }x^0\\text{ positive, }X^0\\text{ positive, }t+u\\text{ even}\\\\\r\n&\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+        "after": "\\[\r\n\\begin{aligned}\r\n\\varepsilon=-1,&\\text{ when }\\varbeta\\text{ positive, }x^0\\text{ positive, }X^0\\text{ positive, }t+u\\text{ even}\\\\\r\n&\\text{etc.}\r\n\\end{aligned}\r\n\\]"
+      }
+    ],
+    "checker": "ii_notation",
+    "basis": "Native top/middle/lower/bottom strip pairs opened personally for both leaves; actual current math spans matched each exact ledger after-fragment, inverse recovered declared preimage."
+  },
+  {
+    "edition": "german",
+    "file": "translations/volume_II/german/sections/postbiquad_V_7_12.tex",
+    "before sha256": "f907122b6f172a6cb6ac4ecef93a26694449f0731b8bd940eedfc83ca4f5d0b2",
+    "after sha256": "89937beae84fec727d90ab72d50ede17cc9c282b46766b8762b462136d318efe",
+    "fragments": [
+      {
+        "leaf": 364,
+        "line": 188,
+        "beta count": 4,
+        "before": "\\[\r\n\\begin{aligned}\r\n\\beta\\xi&=-Bx+bX\\\\\r\n\\beta\\eta&=-Ax+aX\\\\\r\n\\beta y&=-\\alpha x+dX\\\\\r\n\\beta Y&=-Dx+\\alpha X\r\n\\end{aligned}\r\n\\]",
+        "after": "\\[\r\n\\begin{aligned}\r\n\\varbeta\\xi&=-Bx+bX\\\\\r\n\\varbeta\\eta&=-Ax+aX\\\\\r\n\\varbeta y&=-\\alpha x+dX\\\\\r\n\\varbeta Y&=-Dx+\\alpha X\r\n\\end{aligned}\r\n\\]"
+      },
+      {
+        "leaf": 364,
+        "line": 198,
+        "beta count": 1,
+        "before": "$\\beta$",
+        "after": "$\\varbeta$"
+      },
+      {
+        "leaf": 364,
+        "line": 198,
+        "beta count": 2,
+        "before": "$\\beta y=\\beta y'+y^0$",
+        "after": "$\\varbeta y=\\varbeta y'+y^0$"
+      },
+      {
+        "leaf": 364,
+        "line": 198,
+        "beta count": 2,
+        "before": "$\\beta Y=\\beta Y'+Y^0$",
+        "after": "$\\varbeta Y=\\varbeta Y'+Y^0$"
+      },
+      {
+        "leaf": 364,
+        "line": 199,
+        "beta count": 2,
+        "before": "\\[\r\n\\begin{alignedat}{2}\r\n\\beta u&=-By^0+bY^0\\qquad&y^0&=+au-bt\\\\\r\n\\beta t&=-Ay^0+aY^0&Y^0&=+Au-Bt\r\n\\end{alignedat}\r\n\\]",
+        "after": "\\[\r\n\\begin{alignedat}{2}\r\n\\varbeta u&=-By^0+bY^0\\qquad&y^0&=+au-bt\\\\\r\n\\varbeta t&=-Ay^0+aY^0&Y^0&=+Au-Bt\r\n\\end{alignedat}\r\n\\]"
+      },
+      {
+        "leaf": 364,
+        "line": 214,
+        "beta count": 1,
+        "before": "$\\beta,y^0,Y^0$",
+        "after": "$\\varbeta,y^0,Y^0$"
+      },
+      {
+        "leaf": 364,
+        "line": 233,
+        "beta count": 1,
+        "before": "$\\beta$",
+        "after": "$\\varbeta$"
+      },
+      {
+        "leaf": 364,
+        "line": 234,
+        "beta count": 1,
+        "before": "$\\beta$",
+        "after": "$\\varbeta$"
+      },
+      {
+        "leaf": 365,
+        "line": 251,
+        "beta count": 2,
+        "before": "\\[\r\nx-x'=\\frac{x^0}{\\beta},\\quad X-X'=\\frac{X^0}{\\beta}\r\n\\]",
+        "after": "\\[\r\nx-x'=\\frac{x^0}{\\varbeta},\\quad X-X'=\\frac{X^0}{\\varbeta}\r\n\\]"
+      },
+      {
+        "leaf": 365,
+        "line": 255,
+        "beta count": 1,
+        "before": "\\[\r\n\\begin{gathered}\r\n\\beta(t+ui)=-Mx^0+mX^0=-Mp^0+mP^0,\\\\\r\nt+ui=Mp'-mP'\r\n\\end{gathered}\r\n\\]",
+        "after": "\\[\r\n\\begin{gathered}\r\n\\varbeta(t+ui)=-Mx^0+mX^0=-Mp^0+mP^0,\\\\\r\nt+ui=Mp'-mP'\r\n\\end{gathered}\r\n\\]"
+      },
+      {
+        "leaf": 365,
+        "line": 262,
+        "beta count": 2,
+        "before": "\\[\r\n\\begin{alignedat}{2}\r\n\\beta t&=-Ax^0+aX^0\\qquad&x^0&=-bt+au\\\\\r\n\\beta u&=-Bx^0+bX^0&X^0&=-Bt+Au\r\n\\end{alignedat}\r\n\\]",
+        "after": "\\[\r\n\\begin{alignedat}{2}\r\n\\varbeta t&=-Ax^0+aX^0\\qquad&x^0&=-bt+au\\\\\r\n\\varbeta u&=-Bx^0+bX^0&X^0&=-Bt+Au\r\n\\end{alignedat}\r\n\\]"
+      },
+      {
+        "leaf": 365,
+        "line": 270,
+        "beta count": 1,
+        "before": "\\[\r\n\\begin{aligned}\r\n\\varepsilon=-1,&\\text{ wenn }\\beta\\text{ positiv, }x^0\\text{ positiv, }X^0\\text{ positiv, }t+u\\text{ gerade}\\\\\r\n&\\text{usw.}\r\n\\end{aligned}\r\n\\]",
+        "after": "\\[\r\n\\begin{aligned}\r\n\\varepsilon=-1,&\\text{ wenn }\\varbeta\\text{ positiv, }x^0\\text{ positiv, }X^0\\text{ positiv, }t+u\\text{ gerade}\\\\\r\n&\\text{usw.}\r\n\\end{aligned}\r\n\\]"
+      }
+    ],
+    "checker": "ii_notation",
+    "basis": "Native top/middle/lower/bottom strip pairs opened personally for both leaves; actual current math spans matched each exact ledger after-fragment, inverse recovered declared preimage."
+  }
+]

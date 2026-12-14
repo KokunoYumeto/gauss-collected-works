@@ -1,0 +1,51 @@
+{
+  "worker": "vi_pages",
+  "places": [
+    {
+      "id": "P0184",
+      "scan page": 407,
+      "finding": "P0184: Native scan 407 has COMET and the Lindenau/Bohnenberger journal citation for March and April 1818; the German body has KOMET and a modern German opening. The flagged Hofrath occurs in the editorial note’s explicitly attributed first-print title, not in that body passage. Both complete editorial-note files were read; each preserves the exact quoted string `Auszug aus einem Briefe des Herrn Hofrath Ritter Gauß`. Actual native views: VI407-titleflag-left.png; VI407-titleflag-right.png.",
+      "whole note files": [
+        {
+          "file": "translations/volume_VI/english/sections/comet1818zaa_sources.tex",
+          "sha256": "085841ee825e46fe1e02cab21623f3054b27e743971009db19819a6736ec4cd6"
+        },
+        {
+          "file": "translations/volume_VI/german/sections/comet1818zaa_sources.tex",
+          "sha256": "5eacfac7c2e250d15dfae376281644b9e70ba9147ba7418bef83a0a170e8ae52"
+        }
+      ]
+    },
+    {
+      "id": "P0185",
+      "scan page": 450,
+      "finding": "P0185: Native scan 450 has FADENINTERVALLE, the November 1823 Astronomische Nachrichten citation and the method subtitle. The German body retains the heading and gives Meridianfernrohren in the subtitle. Hofrath und Ritter is quoted in the editorial note as the first printing’s attribution of Gauss; its historical wording is deliberate. Both complete editorial-note files were read; each preserves the exact quoted string `Hofrath und Ritter`. Actual native views: VI450-titleflag-left.png; VI450-titleflag-right.png.",
+      "whole note files": [
+        {
+          "file": "translations/volume_VI/english/sections/wire1823_sources.tex",
+          "sha256": "b0f143e16ddf09b32065a37f4de6d44f74b0ead4069ff6fa5bc03a0c966d85eb"
+        },
+        {
+          "file": "translations/volume_VI/german/sections/wire1823_sources.tex",
+          "sha256": "e8db93f92acc8f76ad4f528600fbe25516e54ba8f1b0b421514ddbabef7c2f40"
+        }
+      ]
+    },
+    {
+      "id": "P0186",
+      "scan page": 455,
+      "finding": "P0186: The note is emitted after the scan 455 material, but the cited letter begins on native scan 456 with GAUSS AN BODE and Göttingen, den 5. August 1825. That heading/date and the following modern German opening are present in gauss_bode1825_456a.tex. Hofrath belongs to the editorial note’s attributed Yearbook title, not to the translated letter prose. Both complete editorial-note files were read; each preserves the exact quoted string `Meridian-Beobachtungen der Pallas und Ceres im Jahr 1825 vom Herrn Hofrath Ritter Gauss in Göttingen`. Actual native views: VI455-titleflag-left.png; VI455-titleflag-right.png; VI456-titleflag-left.png; VI456-titleflag-right.png.",
+      "whole note files": [
+        {
+          "file": "translations/volume_VI/english/sections/bodeaug1825_sources.tex",
+          "sha256": "389e92f696db5677b70dfefe304150fe73f4a9556ed9738eb70066dafbed5573"
+        },
+        {
+          "file": "translations/volume_VI/german/sections/bodeaug1825_sources.tex",
+          "sha256": "5693ecf4a770179a84bc39c68df7705cdd4e6ab51381045045e1eee317df747d"
+        }
+      ]
+    }
+  ],
+  "first-print reading claimed": false
+}

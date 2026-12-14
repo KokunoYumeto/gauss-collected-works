@@ -1,0 +1,309 @@
+{
+  "scope": "Seven actual IV old/new syntax pairs: four combined-power contexts and three hidden phantom contexts. No native-glyph conclusion follows from this TeX atom proof.",
+  "pair count": 7,
+  "pairs": [
+    {
+      "id": "combined-e-list",
+      "old": "e^4,e'^4,e''^4",
+      "new": "e^4,e^{\\prime4},e^{\\prime\\prime4}",
+      "dimensions": "wd=46.19594pt; ht=9.12923pt; dp=2.12917pt",
+      "node lines": 16,
+      "identical node lists": true
+    },
+    {
+      "id": "combined-e-breaks",
+      "old": "e^4,\\allowbreak e'^4,\\allowbreak e''^4",
+      "new": "e^4,\\allowbreak e^{\\prime4},\\allowbreak e^{\\prime\\prime4}",
+      "dimensions": "wd=46.19594pt; ht=9.12923pt; dp=2.12917pt",
+      "node lines": 18,
+      "identical node lists": true
+    },
+    {
+      "id": "combined-m-breaks",
+      "old": "m^4,\\allowbreak m'^4,\\allowbreak m''^4",
+      "new": "m^4,\\allowbreak m^{\\prime4},\\allowbreak m^{\\prime\\prime4}",
+      "dimensions": "wd=59.74286pt; ht=9.12923pt; dp=2.12917pt",
+      "node lines": 18,
+      "identical node lists": true
+    },
+    {
+      "id": "combined-epsilon",
+      "old": "\\varepsilon^4,\\varepsilon'^4,\\varepsilon''^4",
+      "new": "\\varepsilon^4,\\varepsilon^{\\prime4},\\varepsilon^{\\prime\\prime4}",
+      "dimensions": "wd=46.21864pt; ht=9.12923pt; dp=2.12917pt",
+      "node lines": 16,
+      "identical node lists": true
+    },
+    {
+      "id": "phantom44-zero",
+      "old": "\\phantom{\\frac1{\\mathfrak{A}^0}+{}}",
+      "new": "\\phantom{\\frac1{\\mathfrak{A}^{0}}+{}}",
+      "dimensions": "wd=25.6907pt; ht=9.46692pt; dp=4.06392pt",
+      "node lines": 1,
+      "identical node lists": true
+    },
+    {
+      "id": "phantom44-zero-prime",
+      "old": "\\phantom{\\frac1{\\mathfrak{A}^0}+\\frac1{\\mathfrak{B}'}+{}}",
+      "new": "\\phantom{\\frac1{\\mathfrak{A}^{0}}+\\frac1{\\mathfrak{B}^{\\prime}}+{}}",
+      "dimensions": "wd=51.2402pt; ht=9.46692pt; dp=4.06392pt",
+      "node lines": 1,
+      "identical node lists": true
+    },
+    {
+      "id": "phantom256-zero",
+      "old": "\\phantom{+g^0q^3}",
+      "new": "\\phantom{+g^{0}q^3}",
+      "dimensions": "wd=28.91357pt; ht=9.12923pt; dp=2.12917pt",
+      "node lines": 1,
+      "identical node lists": true
+    }
+  ],
+  "actual combined occurrences": 16,
+  "source occurrences": [
+    {
+      "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+      "page": 54,
+      "line": 80,
+      "old": "'^4"
+    },
+    {
+      "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+      "page": 54,
+      "line": 80,
+      "old": "''^4"
+    },
+    {
+      "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+      "page": 55,
+      "line": 4,
+      "old": "'^4"
+    },
+    {
+      "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+      "page": 55,
+      "line": 4,
+      "old": "''^4"
+    },
+    {
+      "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+      "page": 55,
+      "line": 4,
+      "old": "'^4"
+    },
+    {
+      "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+      "page": 55,
+      "line": 4,
+      "old": "''^4"
+    },
+    {
+      "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+      "page": 55,
+      "line": 4,
+      "old": "'^4"
+    },
+    {
+      "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+      "page": 55,
+      "line": 4,
+      "old": "''^4"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_242.tex",
+      "page": 242,
+      "line": 4,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_242.tex",
+      "page": 242,
+      "line": 4,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_242.tex",
+      "page": 242,
+      "line": 4,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_251.tex",
+      "page": 251,
+      "line": 10,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_251.tex",
+      "page": 251,
+      "line": 10,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_253.tex",
+      "page": 253,
+      "line": 26,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_253.tex",
+      "page": 253,
+      "line": 26,
+      "old": "'^2"
+    },
+    {
+      "file": "original-language/volume-IV/sections/superficies_259.tex",
+      "page": 259,
+      "line": 27,
+      "old": "'^3"
+    }
+  ],
+  "live current preambles": {
+    "original": {
+      "common path": "repo/original-language/volume-IV/common.tex",
+      "common sha256": "9c34538bb28d06696ba66dba00c6592b10b4551ab0a1236263554385061b1db0",
+      "bindings": [
+        "prime=\\mathchar\"230",
+        "active@math@prime=macro:->^\\bgroup \\prim@s ",
+        "prim@s=macro:->\\prime \\futurelet \\@let@token \\pr@m@s ",
+        "pr@@@t=macro:#1#2->#2\\egroup ",
+        "phantom=macro:->\\protect \\phantom  ",
+        "ph@nt=macro:->\\ifmmode \\expandafter \\mathpalette \\expandafter \\mathph@nt \\else \\expandafter \\makeph@nt \\fi ",
+        "mathph@nt=macro:#1#2->\\setbox \\z@ \\hbox {$\\m@th #1{#2}$}\\finph@nt ",
+        "finph@nt=macro:->\\setbox \\tw@ \\null \\ifv@ \\ht \\tw@ \\ht \\z@ \\dp \\tw@ \\dp \\z@ \\fi \\ifh@ \\wd \\tw@ \\wd \\z@ \\fi \\leavevmode@ifvmode \\box \\tw@ ",
+        "apostrophe-mathcode=32768",
+        "apostrophe-catcode=12",
+        "textfont0=\"[lmroman10-regular.otf]/OT:script=latn;language=dflt;mapping=tex-text;\" at 10.95pt",
+        "textfont1=cmmi10 at 10.95pt",
+        "textfont2=cmsy10 at 10.95pt",
+        "scriptfont0=\"[lmroman10-regular.otf]/OT:script=latn;language=dflt;mapping=tex-text;\" at 8.0pt",
+        "scriptfont1=cmmi8",
+        "scriptfont2=cmsy8"
+      ],
+      "artifacts": {
+        "prime_morphism.tex": "065041a1330be396a5a75b429670ee0473867556a36ba2b0073f6fda89832bdf",
+        "prime_morphism.log": "27de15bbed7a2cd486dbb9916f7f6388b224c285a6756ff3c2ec895294cfd931",
+        "prime_morphism.pdf": "794b9a4ac21652a34ab142b9c2511926087b97f2f20267f1eccc8044e502be14"
+      }
+    },
+    "english": {
+      "common path": "repo/translations/volume_IV/english/common.tex",
+      "common sha256": "5011cc6a14caad392f2ba5c7b0e385e3badb4d6c8edaddad40754d8a37fd5fde",
+      "bindings": [
+        "prime=\\mathchar\"230",
+        "active@math@prime=macro:->^\\bgroup \\prim@s ",
+        "prim@s=macro:->\\prime \\futurelet \\@let@token \\pr@m@s ",
+        "pr@@@t=macro:#1#2->#2\\egroup ",
+        "phantom=macro:->\\protect \\phantom  ",
+        "ph@nt=macro:->\\ifmmode \\expandafter \\mathpalette \\expandafter \\mathph@nt \\else \\expandafter \\makeph@nt \\fi ",
+        "mathph@nt=macro:#1#2->\\setbox \\z@ \\hbox {$\\m@th #1{#2}$}\\finph@nt ",
+        "finph@nt=macro:->\\setbox \\tw@ \\null \\ifv@ \\ht \\tw@ \\ht \\z@ \\dp \\tw@ \\dp \\z@ \\fi \\ifh@ \\wd \\tw@ \\wd \\z@ \\fi \\leavevmode@ifvmode \\box \\tw@ ",
+        "apostrophe-mathcode=32768",
+        "apostrophe-catcode=12",
+        "textfont0=\"[lmroman10-regular.otf]/OT:script=latn;language=dflt;mapping=tex-text;\" at 10.95pt",
+        "textfont1=cmmi10 at 10.95pt",
+        "textfont2=cmsy10 at 10.95pt",
+        "scriptfont0=\"[lmroman10-regular.otf]/OT:script=latn;language=dflt;mapping=tex-text;\" at 8.0pt",
+        "scriptfont1=cmmi8",
+        "scriptfont2=cmsy8"
+      ],
+      "artifacts": {
+        "prime_bindings_english.tex": "90b3e63439e076e3d13e09654f0ea27d17d785c5fb0842ceee024b52c5bd8a3a",
+        "prime_bindings_english.log": "5c64348721c2d209b1f920ec70e6a449c1aaaee8800982fe6402441fda20c4aa",
+        "prime_bindings_english.pdf": "ebd4a916766b3daef15bf972f3fff1226c9fa32d5890a1541ce421e5cbf05f29"
+      }
+    },
+    "german": {
+      "common path": "repo/translations/volume_IV/german/common.tex",
+      "common sha256": "80185ed4dfbeb5ad760c5f2837a517638e57caabee144ecc645ab6fb2d4db891",
+      "bindings": [
+        "prime=\\mathchar\"230",
+        "active@math@prime=macro:->^\\bgroup \\prim@s ",
+        "prim@s=macro:->\\prime \\futurelet \\@let@token \\pr@m@s ",
+        "pr@@@t=macro:#1#2->#2\\egroup ",
+        "phantom=macro:->\\protect \\phantom  ",
+        "ph@nt=macro:->\\ifmmode \\expandafter \\mathpalette \\expandafter \\mathph@nt \\else \\expandafter \\makeph@nt \\fi ",
+        "mathph@nt=macro:#1#2->\\setbox \\z@ \\hbox {$\\m@th #1{#2}$}\\finph@nt ",
+        "finph@nt=macro:->\\setbox \\tw@ \\null \\ifv@ \\ht \\tw@ \\ht \\z@ \\dp \\tw@ \\dp \\z@ \\fi \\ifh@ \\wd \\tw@ \\wd \\z@ \\fi \\leavevmode@ifvmode \\box \\tw@ ",
+        "apostrophe-mathcode=32768",
+        "apostrophe-catcode=12",
+        "textfont0=\"[lmroman10-regular.otf]/OT:script=latn;language=dflt;mapping=tex-text;\" at 10.95pt",
+        "textfont1=cmmi10 at 10.95pt",
+        "textfont2=cmsy10 at 10.95pt",
+        "scriptfont0=\"[lmroman10-regular.otf]/OT:script=latn;language=dflt;mapping=tex-text;\" at 8.0pt",
+        "scriptfont1=cmmi8",
+        "scriptfont2=cmsy8"
+      ],
+      "artifacts": {
+        "prime_bindings_german.tex": "759a793a52a62a3e725b029a675dd5a5a49da2015ff2a21e88cc2c634d0075fc",
+        "prime_bindings_german.log": "b7cecea7a5490e3567f38f9c34a55fc743098c7895574c11075280a2d02ae237",
+        "prime_bindings_german.pdf": "2e004b03a118d3df9830b8a062648ec2a84aab29f5f3a82c938381c2e724b031"
+      }
+    }
+  },
+  "current active source override hits": [],
+  "reused simple atom proof": "G025/prime_morphism_receipt.json; identical live IV prime/phantom bindings, apostrophe mathcode/catcode, and math fonts across all three editions are recorded here. Active apostrophe gives one prime atom per stroke and appends any following superscript argument to that same superscript list.",
+  "kernel": {
+    "path": "/usr/share/texlive/texmf-dist/tex/latex/base/latex.ltx",
+    "SHA-256": "8420904f06764a8cc2ec81e13215c22fec8e599c269160dcc02ad84507851f32",
+    "prime lines": "14063–14078",
+    "phantom lines": "13981–13997"
+  },
+  "phantom scope": "44 zero ordinals8/9 and prime ordinal44;256 zero ordinal6. The actual phantom call emits a null box with copied dimensions, proven unchanged in the three exact wrappers; none receives native ink credit.",
+  "artifacts": {
+    "prime_morphism.tex": "065041a1330be396a5a75b429670ee0473867556a36ba2b0073f6fda89832bdf",
+    "prime_morphism.log": "27de15bbed7a2cd486dbb9916f7f6388b224c285a6756ff3c2ec895294cfd931",
+    "prime_morphism.pdf": "794b9a4ac21652a34ab142b9c2511926087b97f2f20267f1eccc8044e502be14"
+  },
+  "exact current source contexts": [
+    {
+      "id": "combined-e-list",
+      "old": "e^4,e'^4,e''^4",
+      "file": "original-language/volume-IV/sections/theoria_posterior_052_054.tex",
+      "start": 6875,
+      "line": 80
+    },
+    {
+      "id": "combined-e-breaks",
+      "old": "e^4,\\allowbreak e'^4,\\allowbreak e''^4",
+      "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+      "start": 185,
+      "line": 4
+    },
+    {
+      "id": "combined-m-breaks",
+      "old": "m^4,\\allowbreak m'^4,\\allowbreak m''^4",
+      "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+      "start": 251,
+      "line": 4
+    },
+    {
+      "id": "combined-epsilon",
+      "old": "\\varepsilon^4,\\varepsilon'^4,\\varepsilon''^4",
+      "file": "original-language/volume-IV/sections/theoria_posterior_055_057.tex",
+      "start": 578,
+      "line": 4
+    },
+    {
+      "id": "phantom44-zero",
+      "old": "\\phantom{\\frac1{\\mathfrak{A}^0}+{}}",
+      "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+      "start": 5983,
+      "line": 90
+    },
+    {
+      "id": "phantom44-zero-prime",
+      "old": "\\phantom{\\frac1{\\mathfrak{A}^0}+\\frac1{\\mathfrak{B}'}+{}}",
+      "file": "original-language/volume-IV/sections/theoria_posterior_042_045.tex",
+      "start": 6139,
+      "line": 91
+    },
+    {
+      "id": "phantom256-zero",
+      "old": "\\phantom{+g^0q^3}",
+      "file": "original-language/volume-IV/sections/superficies_256.tex",
+      "start": 257,
+      "line": 14
+    }
+  ]
+}

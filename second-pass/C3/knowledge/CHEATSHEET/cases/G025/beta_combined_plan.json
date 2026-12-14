@@ -1,0 +1,2565 @@
+{
+  "status": "prepared; no edition mutation",
+  "glyphs_per_edition": 54,
+  "math_spans_per_edition": 33,
+  "edition_files": 33,
+  "files": [
+    {
+      "edition": "original",
+      "file": "original-language/volume-III/sections/nachlass_interpolation_302_311.tex",
+      "pages": {
+        "306": 1,
+        "308": 3
+      },
+      "math_spans": 3,
+      "before_sha256": "ef6121317a6c9e8126cd0958ab07a9206a6500ed7175c3382e64d915ef837f96",
+      "after_sha256": "18bd855f6354f323ea34c56a9cca806daf2eb602cdc4aec5758339261a23585b",
+      "raw_CRLF_before": 461,
+      "raw_CRLF_after": 461,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "306",
+          "file": "original-language/volume-III/sections/nachlass_interpolation_302_311.tex",
+          "line": "228",
+          "before": "\\(\\alpha^m\\cos mx+\\beta^m\\sin mx\\)",
+          "after": "\\(\\alpha^m\\cos mx+\\varbeta^m\\sin mx\\)",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "what the scan shows": "Native scan 306, the coefficient in the post-terminos paragraph: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III306-middle-left-iii-pages.png, III306-middle-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "308",
+          "file": "original-language/volume-III/sections/nachlass_interpolation_302_311.tex",
+          "line": "300",
+          "before": "\\[\r\n\\begin{aligned}\r\n&2^{2m-1}i^{2m}\\sin\\frac12(t-a)\\sin\\frac12(t-b)\\sin\\frac12(t-c)\\sin\\frac12(t-d)\\mathinner{.\\,.\\,.}\\\\[5pt]&\\qquad\\times\\{\\alpha^m\\cos\\frac12s+\\beta^m\\sin\\frac12s\\}\r\n\\end{aligned}\r\n\\]",
+          "after": "\\[\r\n\\begin{aligned}\r\n&2^{2m-1}i^{2m}\\sin\\frac12(t-a)\\sin\\frac12(t-b)\\sin\\frac12(t-c)\\sin\\frac12(t-d)\\mathinner{.\\,.\\,.}\\\\[5pt]&\\qquad\\times\\{\\alpha^m\\cos\\frac12s+\\varbeta^m\\sin\\frac12s\\}\r\n\\end{aligned}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "what the scan shows": "Native scan 308, the coefficient in the first product expression: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III308-middle-left-iii-pages.png, III308-middle-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "308",
+          "file": "original-language/volume-III/sections/nachlass_interpolation_302_311.tex",
+          "line": "306",
+          "before": "\\[\r\n\\begin{aligned}\r\n&=-i^{2m}\\sin m(t-a)\\{\\alpha^m\\cos(ma+(2m-1)90^{0})\\\\[5pt]&\\qquad{}+\\beta^m\\sin(ma+(2m-1)90^{0})\\}\\\\[5pt]\r\n&=-\\sin m(t-a)(\\alpha^m\\sin ma-\\beta^m\\cos ma)\r\n\\end{aligned}\r\n\\]",
+          "after": "\\[\r\n\\begin{aligned}\r\n&=-i^{2m}\\sin m(t-a)\\{\\alpha^m\\cos(ma+(2m-1)90^{0})\\\\[5pt]&\\qquad{}+\\varbeta^m\\sin(ma+(2m-1)90^{0})\\}\\\\[5pt]\r\n&=-\\sin m(t-a)(\\alpha^m\\sin ma-\\varbeta^m\\cos ma)\r\n\\end{aligned}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "what the scan shows": "Native scan 308, the two following transformation coefficients: 2 looped beta glyph(s), independently read by iii_pages and iii_notation in III308-middle-left-iii-pages.png, III308-middle-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "original",
+      "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+      "pages": {
+        "333": 4
+      },
+      "math_spans": 1,
+      "before_sha256": "e2f19056c330a97bf8700e6230b6256103798f78d13efb63ac76927367962fe4",
+      "after_sha256": "bab274a19f3fd56a5dcbe6f7326e7097e58fac31b46a139f455d435e9e00ba0a",
+      "raw_CRLF_before": 432,
+      "raw_CRLF_after": 432,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "333",
+          "file": "original-language/volume-III/sections/nachlass_interpolation_332_341.tex",
+          "line": "81",
+          "before": "$\\delta^m=\\beta^m-\\beta^{3m}+\\beta^{5m}-\\beta^{7m}+\\text{etc.}$",
+          "after": "$\\delta^m=\\varbeta^m-\\varbeta^{3m}+\\varbeta^{5m}-\\varbeta^{7m}+\\text{etc.}$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "what the scan shows": "Native scan 333, the four beta powers in the delta-m expression: 4 looped beta glyph(s), independently read by iii_pages and iii_notation in III333-middle-left-iii-pages.png, III333-middle-right-iii-pages.png, III333-middle-grey-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "original",
+      "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+      "pages": {
+        "369": 2
+      },
+      "math_spans": 2,
+      "before_sha256": "ed63ef11aa6db3585d0ee5a0e32874a785c037e394d53f96188711ade5b5dbb4",
+      "after_sha256": "93a889735f000e93fefafa17673848106c374651aae69980387afb2f72c60532",
+      "raw_CRLF_before": 322,
+      "raw_CRLF_after": 322,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "369",
+          "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+          "line": "226",
+          "before": "$m=\\surd(\\alpha+\\beta)$",
+          "after": "$m=\\surd(\\alpha+\\varbeta)$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "what the scan shows": "Native scan 369, the beta in the definition of m: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III369-top-left-iii-pages.png, III369-top-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "369",
+          "file": "original-language/volume-III/sections/attraction_agm_362_371.tex",
+          "line": "226",
+          "before": "$n=\\surd(\\alpha-\\beta)$",
+          "after": "$n=\\surd(\\alpha-\\varbeta)$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "what the scan shows": "Native scan 369, the beta in the definition of n: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III369-top-left-iii-pages.png, III369-top-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "original",
+      "file": "original-language/volume-III/sections/lemn_422_431.tex",
+      "pages": {
+        "424": 6
+      },
+      "math_spans": 4,
+      "before_sha256": "a2dc15b70da62bf5bdbc578627c71b0043aaeddcf64dc48532e69d1047f91d49",
+      "after_sha256": "ef5e79862f48f1943b90b18802cf751ede16225dc944b656d297b071750eaa44",
+      "raw_CRLF_before": 614,
+      "raw_CRLF_after": 614,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "424",
+          "file": "original-language/volume-III/sections/lemn_422_431.tex",
+          "line": "85",
+          "before": "$\\alpha+\\beta+\\gamma=180^0\\;[=\\varpi]$",
+          "after": "$\\alpha+\\varbeta+\\gamma=180^0\\;[=\\varpi]$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "what the scan shows": "Native scan 424, the beta in the first case heading: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III424-case1-left-iii-pages.png, III424-case1-right-iii-pages.png, III424-case2-left-iii-pages.png, III424-case2-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "424",
+          "file": "original-language/volume-III/sections/lemn_422_431.tex",
+          "line": "88",
+          "before": "\\[\r\n\\begin{array}{ll}\r\n\\sin\\operatorname{lemn}\\alpha=\\operatorname{tang}a,&\\cos\\operatorname{lemn}\\alpha=\\cos A\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\beta=\\operatorname{tang}b,&\\cos\\operatorname{lemn}\\beta=\\cos B\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\gamma=\\operatorname{tang}c,&\\cos\\operatorname{lemn}\\gamma=\\cos C\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{ll}\r\n\\sin\\operatorname{lemn}\\alpha=\\operatorname{tang}a,&\\cos\\operatorname{lemn}\\alpha=\\cos A\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\varbeta=\\operatorname{tang}b,&\\cos\\operatorname{lemn}\\varbeta=\\cos B\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\gamma=\\operatorname{tang}c,&\\cos\\operatorname{lemn}\\gamma=\\cos C\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "what the scan shows": "Native scan 424, the two beta arguments in the first case definitions: 2 looped beta glyph(s), independently read by iii_pages and iii_notation in III424-case1-left-iii-pages.png, III424-case1-right-iii-pages.png, III424-case2-left-iii-pages.png, III424-case2-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "424",
+          "file": "original-language/volume-III/sections/lemn_422_431.tex",
+          "line": "100",
+          "before": "$\\alpha+\\beta+\\gamma=90^0\\;[=\\tfrac12\\varpi]$",
+          "after": "$\\alpha+\\varbeta+\\gamma=90^0\\;[=\\tfrac12\\varpi]$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "what the scan shows": "Native scan 424, the beta in the second case heading: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III424-case1-left-iii-pages.png, III424-case1-right-iii-pages.png, III424-case2-left-iii-pages.png, III424-case2-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "424",
+          "file": "original-language/volume-III/sections/lemn_422_431.tex",
+          "line": "103",
+          "before": "\\[\r\n\\begin{array}{ll}\r\n\\sin\\operatorname{lemn}\\alpha=\\cos a,&\\cos\\operatorname{lemn}\\alpha=-\\operatorname{tang}A\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\beta=\\cos b,&\\cos\\operatorname{lemn}\\beta=-\\operatorname{tang}B\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\gamma=\\cos c,&\\cos\\operatorname{lemn}\\gamma=-\\operatorname{tang}C\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{ll}\r\n\\sin\\operatorname{lemn}\\alpha=\\cos a,&\\cos\\operatorname{lemn}\\alpha=-\\operatorname{tang}A\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\varbeta=\\cos b,&\\cos\\operatorname{lemn}\\varbeta=-\\operatorname{tang}B\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\gamma=\\cos c,&\\cos\\operatorname{lemn}\\gamma=-\\operatorname{tang}C\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "what the scan shows": "Native scan 424, the two beta arguments in the second case definitions: 2 looped beta glyph(s), independently read by iii_pages and iii_notation in III424-case1-left-iii-pages.png, III424-case1-right-iii-pages.png, III424-case2-left-iii-pages.png, III424-case2-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_III/english/sections/interpolation20_21_304_307.tex",
+      "pages": {
+        "306": 1
+      },
+      "math_spans": 1,
+      "before_sha256": "2c791619d6eed272d45d4eafefa181d95679522d78d60941cb6170878d357e2c",
+      "after_sha256": "4adc8bd3eb9f29d1e650f5b42167a6bddacd74a3c87a8055836f2c442f9cc5b4",
+      "raw_CRLF_before": 168,
+      "raw_CRLF_after": 168,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "306",
+          "file": "translations/volume_III/english/sections/interpolation20_21_304_307.tex",
+          "line": "117",
+          "before": "\\(\\alpha^m\\cos mx+\\beta^m\\sin mx\\)",
+          "after": "\\(\\alpha^m\\cos mx+\\varbeta^m\\sin mx\\)",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 306, the coefficient in the post-terminos paragraph: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III306-middle-left-iii-pages.png, III306-middle-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_III/english/sections/interpolation22_23_307_310.tex",
+      "pages": {
+        "308": 3
+      },
+      "math_spans": 2,
+      "before_sha256": "18b0fff2a92e94726e0d0b8ab883f7297e3ef41f056978e0d360f88e5345227c",
+      "after_sha256": "cf59d53081904451d359064fe3cb93dd8cdd26e355700b7b606f20ba26e3e9af",
+      "raw_CRLF_before": 113,
+      "raw_CRLF_after": 113,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "308",
+          "file": "translations/volume_III/english/sections/interpolation22_23_307_310.tex",
+          "line": "24",
+          "before": "\\[\r\n\\begin{aligned}\r\n&2^{2m-1}i^{2m}\\sin\\frac12(t-a)\\sin\\frac12(t-b)\\sin\\frac12(t-c)\\sin\\frac12(t-d)\\mathinner{.\\,.\\,.}\\\\[5pt]&\\qquad\\times\\{\\alpha^m\\cos\\frac12s+\\beta^m\\sin\\frac12s\\}\r\n\\end{aligned}\r\n\\]",
+          "after": "\\[\r\n\\begin{aligned}\r\n&2^{2m-1}i^{2m}\\sin\\frac12(t-a)\\sin\\frac12(t-b)\\sin\\frac12(t-c)\\sin\\frac12(t-d)\\mathinner{.\\,.\\,.}\\\\[5pt]&\\qquad\\times\\{\\alpha^m\\cos\\frac12s+\\varbeta^m\\sin\\frac12s\\}\r\n\\end{aligned}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 308, the coefficient in the first product expression: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III308-middle-left-iii-pages.png, III308-middle-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "308",
+          "file": "translations/volume_III/english/sections/interpolation22_23_307_310.tex",
+          "line": "30",
+          "before": "\\[\r\n\\begin{aligned}\r\n&=-i^{2m}\\sin m(t-a)\\{\\alpha^m\\cos(ma+(2m-1)90^{0})\\\\[5pt]&\\qquad{}+\\beta^m\\sin(ma+(2m-1)90^{0})\\}\\\\[5pt]\r\n&=-\\sin m(t-a)(\\alpha^m\\sin ma-\\beta^m\\cos ma)\r\n\\end{aligned}\r\n\\]",
+          "after": "\\[\r\n\\begin{aligned}\r\n&=-i^{2m}\\sin m(t-a)\\{\\alpha^m\\cos(ma+(2m-1)90^{0})\\\\[5pt]&\\qquad{}+\\varbeta^m\\sin(ma+(2m-1)90^{0})\\}\\\\[5pt]\r\n&=-\\sin m(t-a)(\\alpha^m\\sin ma-\\varbeta^m\\cos ma)\r\n\\end{aligned}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 308, the two following transformation coefficients: 2 looped beta glyph(s), independently read by iii_pages and iii_notation in III308-middle-left-iii-pages.png, III308-middle-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+      "pages": {
+        "333": 4
+      },
+      "math_spans": 1,
+      "before_sha256": "8b6d25a5d6fea397b07588b3cefe1ffed132e22f607c7ec1df27eedb0d3b9a3a",
+      "after_sha256": "286df48ed90f151ab5722d9019586c4cda7d16267618434967cabd2c55dc2644",
+      "raw_CRLF_before": 94,
+      "raw_CRLF_after": 94,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "333",
+          "file": "translations/volume_III/english/sections/interpolation39_40_331_334.tex",
+          "line": "77",
+          "before": "$\\delta^m=\\beta^m-\\beta^{3m}+\\beta^{5m}-\\beta^{7m}+\\text{etc.}$",
+          "after": "$\\delta^m=\\varbeta^m-\\varbeta^{3m}+\\varbeta^{5m}-\\varbeta^{7m}+\\text{etc.}$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 333, the four beta powers in the delta-m expression: 4 looped beta glyph(s), independently read by iii_pages and iii_notation in III333-middle-left-iii-pages.png, III333-middle-right-iii-pages.png, III333-middle-grey-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_III/english/sections/attraction_review_366_369.tex",
+      "pages": {
+        "369": 2
+      },
+      "math_spans": 2,
+      "before_sha256": "4c3dc4d592e7bd69ebc140202da28dff9b3ad3cfa9e500fc6883a1ffc90d6ac9",
+      "after_sha256": "c54b9f5e4f6733b3c341f9070bc2bffbd6a67b0237d9d8fab44e8535477e2d88",
+      "raw_CRLF_before": 96,
+      "raw_CRLF_after": 96,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "369",
+          "file": "translations/volume_III/english/sections/attraction_review_366_369.tex",
+          "line": "79",
+          "before": "$m=\\surd(\\alpha+\\beta)$",
+          "after": "$m=\\surd(\\alpha+\\varbeta)$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 369, the beta in the definition of m: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III369-top-left-iii-pages.png, III369-top-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "369",
+          "file": "translations/volume_III/english/sections/attraction_review_366_369.tex",
+          "line": "79",
+          "before": "$n=\\surd(\\alpha-\\beta)$",
+          "after": "$n=\\surd(\\alpha-\\varbeta)$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 369, the beta in the definition of n: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III369-top-left-iii-pages.png, III369-top-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_III/english/sections/CURVA_TITLE1_3_422_424.tex",
+      "pages": {
+        "424": 6
+      },
+      "math_spans": 4,
+      "before_sha256": "074930591c3fadfe461f4301c06fd5f3e441dd58c77b2d7d59f5eb8b59f2ee3a",
+      "after_sha256": "4f4e0da39c4ec1f628f6f22cbd41228200f95b151c0980d316a64b14b3866f4c",
+      "raw_CRLF_before": 140,
+      "raw_CRLF_after": 140,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "424",
+          "file": "translations/volume_III/english/sections/CURVA_TITLE1_3_422_424.tex",
+          "line": "104",
+          "before": "$\\alpha+\\beta+\\gamma=180^0\\;[=\\varpi]$",
+          "after": "$\\alpha+\\varbeta+\\gamma=180^0\\;[=\\varpi]$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 424, the beta in the first case heading: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III424-case1-left-iii-pages.png, III424-case1-right-iii-pages.png, III424-case2-left-iii-pages.png, III424-case2-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "424",
+          "file": "translations/volume_III/english/sections/CURVA_TITLE1_3_422_424.tex",
+          "line": "108",
+          "before": "\\[\r\n\\begin{array}{ll}\r\n\\sin\\operatorname{lemn}\\alpha=\\operatorname{tang}a,&\\cos\\operatorname{lemn}\\alpha=\\cos A\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\beta=\\operatorname{tang}b,&\\cos\\operatorname{lemn}\\beta=\\cos B\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\gamma=\\operatorname{tang}c,&\\cos\\operatorname{lemn}\\gamma=\\cos C\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{ll}\r\n\\sin\\operatorname{lemn}\\alpha=\\operatorname{tang}a,&\\cos\\operatorname{lemn}\\alpha=\\cos A\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\varbeta=\\operatorname{tang}b,&\\cos\\operatorname{lemn}\\varbeta=\\cos B\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\gamma=\\operatorname{tang}c,&\\cos\\operatorname{lemn}\\gamma=\\cos C\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 424, the two beta arguments in the first case definitions: 2 looped beta glyph(s), independently read by iii_pages and iii_notation in III424-case1-left-iii-pages.png, III424-case1-right-iii-pages.png, III424-case2-left-iii-pages.png, III424-case2-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "424",
+          "file": "translations/volume_III/english/sections/CURVA_TITLE1_3_422_424.tex",
+          "line": "122",
+          "before": "$\\alpha+\\beta+\\gamma=90^0\\;[=\\tfrac12\\varpi]$",
+          "after": "$\\alpha+\\varbeta+\\gamma=90^0\\;[=\\tfrac12\\varpi]$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 424, the beta in the second case heading: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III424-case1-left-iii-pages.png, III424-case1-right-iii-pages.png, III424-case2-left-iii-pages.png, III424-case2-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "424",
+          "file": "translations/volume_III/english/sections/CURVA_TITLE1_3_422_424.tex",
+          "line": "126",
+          "before": "\\[\r\n\\begin{array}{ll}\r\n\\sin\\operatorname{lemn}\\alpha=\\cos a,&\\cos\\operatorname{lemn}\\alpha=-\\operatorname{tang}A\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\beta=\\cos b,&\\cos\\operatorname{lemn}\\beta=-\\operatorname{tang}B\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\gamma=\\cos c,&\\cos\\operatorname{lemn}\\gamma=-\\operatorname{tang}C\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{ll}\r\n\\sin\\operatorname{lemn}\\alpha=\\cos a,&\\cos\\operatorname{lemn}\\alpha=-\\operatorname{tang}A\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\varbeta=\\cos b,&\\cos\\operatorname{lemn}\\varbeta=-\\operatorname{tang}B\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\gamma=\\cos c,&\\cos\\operatorname{lemn}\\gamma=-\\operatorname{tang}C\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 424, the two beta arguments in the second case definitions: 2 looped beta glyph(s), independently read by iii_pages and iii_notation in III424-case1-left-iii-pages.png, III424-case1-right-iii-pages.png, III424-case2-left-iii-pages.png, III424-case2-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_III/german/sections/interpolation20_21_304_307.tex",
+      "pages": {
+        "306": 1
+      },
+      "math_spans": 1,
+      "before_sha256": "53ef7127e9c5e5c086bcbe3636f1fedb4c991275aa706bdc423496a16f11de49",
+      "after_sha256": "4e03c331c72b6b7dc6b54689343eee5e346d0d8e8e956c6f74812e55ae6aa623",
+      "raw_CRLF_before": 168,
+      "raw_CRLF_after": 168,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "306",
+          "file": "translations/volume_III/german/sections/interpolation20_21_304_307.tex",
+          "line": "117",
+          "before": "\\(\\alpha^m\\cos mx+\\beta^m\\sin mx\\)",
+          "after": "\\(\\alpha^m\\cos mx+\\varbeta^m\\sin mx\\)",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 306, the coefficient in the post-terminos paragraph: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III306-middle-left-iii-pages.png, III306-middle-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_III/german/sections/interpolation22_23_307_310.tex",
+      "pages": {
+        "308": 3
+      },
+      "math_spans": 2,
+      "before_sha256": "5ced544f37368344bcee6ad4aaec43f3c2865a4fc17a1ca053bb6c8d4bc1ae23",
+      "after_sha256": "43cfb3fdfbf6f72218a592d9b89c4fcba7285836c4f1e22b07dd5609b4baeb9b",
+      "raw_CRLF_before": 113,
+      "raw_CRLF_after": 113,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "308",
+          "file": "translations/volume_III/german/sections/interpolation22_23_307_310.tex",
+          "line": "24",
+          "before": "\\[\r\n\\begin{aligned}\r\n&2^{2m-1}i^{2m}\\sin\\frac12(t-a)\\sin\\frac12(t-b)\\sin\\frac12(t-c)\\sin\\frac12(t-d)\\mathinner{.\\,.\\,.}\\\\[5pt]&\\qquad\\times\\{\\alpha^m\\cos\\frac12s+\\beta^m\\sin\\frac12s\\}\r\n\\end{aligned}\r\n\\]",
+          "after": "\\[\r\n\\begin{aligned}\r\n&2^{2m-1}i^{2m}\\sin\\frac12(t-a)\\sin\\frac12(t-b)\\sin\\frac12(t-c)\\sin\\frac12(t-d)\\mathinner{.\\,.\\,.}\\\\[5pt]&\\qquad\\times\\{\\alpha^m\\cos\\frac12s+\\varbeta^m\\sin\\frac12s\\}\r\n\\end{aligned}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 308, the coefficient in the first product expression: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III308-middle-left-iii-pages.png, III308-middle-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "308",
+          "file": "translations/volume_III/german/sections/interpolation22_23_307_310.tex",
+          "line": "30",
+          "before": "\\[\r\n\\begin{aligned}\r\n&=-i^{2m}\\sin m(t-a)\\{\\alpha^m\\cos(ma+(2m-1)90^{0})\\\\[5pt]&\\qquad{}+\\beta^m\\sin(ma+(2m-1)90^{0})\\}\\\\[5pt]\r\n&=-\\sin m(t-a)(\\alpha^m\\sin ma-\\beta^m\\cos ma)\r\n\\end{aligned}\r\n\\]",
+          "after": "\\[\r\n\\begin{aligned}\r\n&=-i^{2m}\\sin m(t-a)\\{\\alpha^m\\cos(ma+(2m-1)90^{0})\\\\[5pt]&\\qquad{}+\\varbeta^m\\sin(ma+(2m-1)90^{0})\\}\\\\[5pt]\r\n&=-\\sin m(t-a)(\\alpha^m\\sin ma-\\varbeta^m\\cos ma)\r\n\\end{aligned}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 308, the two following transformation coefficients: 2 looped beta glyph(s), independently read by iii_pages and iii_notation in III308-middle-left-iii-pages.png, III308-middle-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+      "pages": {
+        "333": 4
+      },
+      "math_spans": 1,
+      "before_sha256": "f831b22904b8b41870207882252d57a71ad5b49bd1a6f55006653add17c9ab68",
+      "after_sha256": "8e0353a5be25c2c9fc99c8f6a3586efd1449868397060162d5d4c6db739146e5",
+      "raw_CRLF_before": 94,
+      "raw_CRLF_after": 94,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "333",
+          "file": "translations/volume_III/german/sections/interpolation39_40_331_334.tex",
+          "line": "77",
+          "before": "$\\delta^m=\\beta^m-\\beta^{3m}+\\beta^{5m}-\\beta^{7m}+\\text{usw.}$",
+          "after": "$\\delta^m=\\varbeta^m-\\varbeta^{3m}+\\varbeta^{5m}-\\varbeta^{7m}+\\text{usw.}$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 333, the four beta powers in the delta-m expression: 4 looped beta glyph(s), independently read by iii_pages and iii_notation in III333-middle-left-iii-pages.png, III333-middle-right-iii-pages.png, III333-middle-grey-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_III/german/sections/attraction_review_366_369.tex",
+      "pages": {
+        "369": 2
+      },
+      "math_spans": 2,
+      "before_sha256": "aca173c669712277269a192d4e210f2d281e3fa7b518566efc889ee251f65991",
+      "after_sha256": "2398690f1dfe21a7b47022544037bdc3a9056db7caddea6b573bc0a9170a7ed5",
+      "raw_CRLF_before": 96,
+      "raw_CRLF_after": 96,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "369",
+          "file": "translations/volume_III/german/sections/attraction_review_366_369.tex",
+          "line": "79",
+          "before": "$m=\\surd(\\alpha+\\beta)$",
+          "after": "$m=\\surd(\\alpha+\\varbeta)$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 369, the beta in the definition of m: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III369-top-left-iii-pages.png, III369-top-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "369",
+          "file": "translations/volume_III/german/sections/attraction_review_366_369.tex",
+          "line": "79",
+          "before": "$n=\\surd(\\alpha-\\beta)$",
+          "after": "$n=\\surd(\\alpha-\\varbeta)$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 369, the beta in the definition of n: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III369-top-left-iii-pages.png, III369-top-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_III/german/sections/CURVA_TITLE1_3_422_424.tex",
+      "pages": {
+        "424": 6
+      },
+      "math_spans": 4,
+      "before_sha256": "b0a7892e3ceae8b6e380f8c412453d73a8267d584f8e3006989f85f8fae9ec9d",
+      "after_sha256": "682f61e332fd348de19aa6a9e6eea413de24cb989c1ad4d86dc5a0166f57864c",
+      "raw_CRLF_before": 139,
+      "raw_CRLF_after": 139,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "424",
+          "file": "translations/volume_III/german/sections/CURVA_TITLE1_3_422_424.tex",
+          "line": "103",
+          "before": "$\\alpha+\\beta+\\gamma=180^0\\;[=\\varpi]$",
+          "after": "$\\alpha+\\varbeta+\\gamma=180^0\\;[=\\varpi]$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 424, the beta in the first case heading: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III424-case1-left-iii-pages.png, III424-case1-right-iii-pages.png, III424-case2-left-iii-pages.png, III424-case2-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "424",
+          "file": "translations/volume_III/german/sections/CURVA_TITLE1_3_422_424.tex",
+          "line": "107",
+          "before": "\\[\r\n\\begin{array}{ll}\r\n\\sin\\operatorname{lemn}\\alpha=\\operatorname{tang}a,&\\cos\\operatorname{lemn}\\alpha=\\cos A\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\beta=\\operatorname{tang}b,&\\cos\\operatorname{lemn}\\beta=\\cos B\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\gamma=\\operatorname{tang}c,&\\cos\\operatorname{lemn}\\gamma=\\cos C\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{ll}\r\n\\sin\\operatorname{lemn}\\alpha=\\operatorname{tang}a,&\\cos\\operatorname{lemn}\\alpha=\\cos A\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\varbeta=\\operatorname{tang}b,&\\cos\\operatorname{lemn}\\varbeta=\\cos B\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\gamma=\\operatorname{tang}c,&\\cos\\operatorname{lemn}\\gamma=\\cos C\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 424, the two beta arguments in the first case definitions: 2 looped beta glyph(s), independently read by iii_pages and iii_notation in III424-case1-left-iii-pages.png, III424-case1-right-iii-pages.png, III424-case2-left-iii-pages.png, III424-case2-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "424",
+          "file": "translations/volume_III/german/sections/CURVA_TITLE1_3_422_424.tex",
+          "line": "121",
+          "before": "$\\alpha+\\beta+\\gamma=90^0\\;[=\\tfrac12\\varpi]$",
+          "after": "$\\alpha+\\varbeta+\\gamma=90^0\\;[=\\tfrac12\\varpi]$",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 424, the beta in the second case heading: 1 looped beta glyph(s), independently read by iii_pages and iii_notation in III424-case1-left-iii-pages.png, III424-case1-right-iii-pages.png, III424-case2-left-iii-pages.png, III424-case2-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        },
+        {
+          "volume": "III",
+          "scan page": "424",
+          "file": "translations/volume_III/german/sections/CURVA_TITLE1_3_422_424.tex",
+          "line": "125",
+          "before": "\\[\r\n\\begin{array}{ll}\r\n\\sin\\operatorname{lemn}\\alpha=\\cos a,&\\cos\\operatorname{lemn}\\alpha=-\\operatorname{tang}A\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\beta=\\cos b,&\\cos\\operatorname{lemn}\\beta=-\\operatorname{tang}B\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\gamma=\\cos c,&\\cos\\operatorname{lemn}\\gamma=-\\operatorname{tang}C\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{ll}\r\n\\sin\\operatorname{lemn}\\alpha=\\cos a,&\\cos\\operatorname{lemn}\\alpha=-\\operatorname{tang}A\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\varbeta=\\cos b,&\\cos\\operatorname{lemn}\\varbeta=-\\operatorname{tang}B\\\\[5pt]\r\n\\sin\\operatorname{lemn}\\gamma=\\cos c,&\\cos\\operatorname{lemn}\\gamma=-\\operatorname{tang}C\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in zero/ring witness",
+          "why": "Native scan 424, the two beta arguments in the second case definitions: 2 looped beta glyph(s), independently read by iii_pages and iii_notation in III424-case1-left-iii-pages.png, III424-case1-right-iii-pages.png, III424-case2-left-iii-pages.png, III424-case2-right-iii-pages.png. Replace each selected beta control sequence by the existing varbeta mathord. All other atoms, delimiters, coefficients, operators, prose, and raw line endings are preserved. Native primary: iii_pages; second native reader: iii_notation.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "original",
+      "file": "original-language/volume-III/sections/anzeige_1816_116_121.tex",
+      "pages": {
+        "121": 2
+      },
+      "math_spans": 1,
+      "before_sha256": "033e2b4b88d56192d30df69b59c9dc9a5d2866e1851f451c96e8ab98b5dc6928",
+      "after_sha256": "1d024805c2fded81c9e6cfc2e6c0be4bad641f71c6652f97e140a7521a3068c0",
+      "raw_CRLF_before": 302,
+      "raw_CRLF_after": 302,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "121",
+          "file": "original-language/volume-III/sections/anzeige_1816_116_121.tex",
+          "line": "286",
+          "before": "\\[\r\n\\begin{aligned}&T=R^{m-1}\\cos45^0\\bigl(R-\\surd2.(\\alpha A+\\beta B+\\gamma C+\\mathrm{etc.})\\bigr)\\\\\r\n&\\quad+R^{m-1}\\bigl(\\alpha A+A\\cos(45^0+\\varphi)\\bigr)\\\\\r\n&\\quad+R^{m-2}\\bigl(\\beta BR+B\\cos(45^0+2\\varphi)\\bigr)+\\mathrm{etc.}\r\n\\end{aligned}\r\n\\]",
+          "after": "\\[\r\n\\begin{aligned}&T=R^{m-1}\\cos45^0\\bigl(R-\\surd2.(\\alpha A+\\varbeta B+\\gamma C+\\mathrm{etc.})\\bigr)\\\\\r\n&\\quad+R^{m-1}\\bigl(\\alpha A+A\\cos(45^0+\\varphi)\\bigr)\\\\\r\n&\\quad+R^{m-2}\\bigl(\\varbeta BR+B\\cos(45^0+2\\varphi)\\bigr)+\\mathrm{etc.}\r\n\\end{aligned}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "what the scan shows": "Native scan 121: 2 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_III/english/sections/anzeige_1816_116_121.tex",
+      "pages": {
+        "121": 2
+      },
+      "math_spans": 1,
+      "before_sha256": "197e7a7cb9af952a939ed11b3131a63b659498d54d7879aca46982ffba3ad571",
+      "after_sha256": "be62d8ce84f249a5da7566125cd83a1b2064c9dde586f91d66ce97dad7c232f0",
+      "raw_CRLF_before": 204,
+      "raw_CRLF_after": 204,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "121",
+          "file": "translations/volume_III/english/sections/anzeige_1816_116_121.tex",
+          "line": "193",
+          "before": "\\[\r\n\\begin{aligned}&T=R^{m-1}\\cos45^0\\bigl(R-\\surd2.(\\alpha A+\\beta B+\\gamma C+\\mathrm{etc.})\\bigr)\\\\\r\n&\\quad+R^{m-1}\\bigl(\\alpha A+A\\cos(45^0+\\varphi)\\bigr)\\\\\r\n&\\quad+R^{m-2}\\bigl(\\beta BR+B\\cos(45^0+2\\varphi)\\bigr)+\\mathrm{etc.}\r\n\\end{aligned}\r\n\\]",
+          "after": "\\[\r\n\\begin{aligned}&T=R^{m-1}\\cos45^0\\bigl(R-\\surd2.(\\alpha A+\\varbeta B+\\gamma C+\\mathrm{etc.})\\bigr)\\\\\r\n&\\quad+R^{m-1}\\bigl(\\alpha A+A\\cos(45^0+\\varphi)\\bigr)\\\\\r\n&\\quad+R^{m-2}\\bigl(\\varbeta BR+B\\cos(45^0+2\\varphi)\\bigr)+\\mathrm{etc.}\r\n\\end{aligned}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 121: 2 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_III/german/sections/anzeige_1816_116_121.tex",
+      "pages": {
+        "121": 2
+      },
+      "math_spans": 1,
+      "before_sha256": "8eab73cdf18f04b5dcc76e01f22af1aa41605b0d0f1e07a5023439851f4da92b",
+      "after_sha256": "798c2f0bfe1ed61f7460dd9b13f47a8d0c7bc03ac8d21b11fb517bb664eb3763",
+      "raw_CRLF_before": 204,
+      "raw_CRLF_after": 204,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "121",
+          "file": "translations/volume_III/german/sections/anzeige_1816_116_121.tex",
+          "line": "193",
+          "before": "\\[\r\n\\begin{aligned}&T=R^{m-1}\\cos45^0\\bigl(R-\\surd2.(\\alpha A+\\beta B+\\gamma C+\\mathrm{usw.})\\bigr)\\\\\r\n&\\quad+R^{m-1}\\bigl(\\alpha A+A\\cos(45^0+\\varphi)\\bigr)\\\\\r\n&\\quad+R^{m-2}\\bigl(\\beta BR+B\\cos(45^0+2\\varphi)\\bigr)+\\mathrm{usw.}\r\n\\end{aligned}\r\n\\]",
+          "after": "\\[\r\n\\begin{aligned}&T=R^{m-1}\\cos45^0\\bigl(R-\\surd2.(\\alpha A+\\varbeta B+\\gamma C+\\mathrm{usw.})\\bigr)\\\\\r\n&\\quad+R^{m-1}\\bigl(\\alpha A+A\\cos(45^0+\\varphi)\\bigr)\\\\\r\n&\\quad+R^{m-2}\\bigl(\\varbeta BR+B\\cos(45^0+2\\varphi)\\bigr)+\\mathrm{usw.}\r\n\\end{aligned}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 121: 2 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0758"
+        }
+      ]
+    },
+    {
+      "edition": "original",
+      "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "pages": {
+        "141": 11
+      },
+      "math_spans": 9,
+      "before_sha256": "c58826e6602604c1693781668149cf225ba7f4f6575d3712b95f70a36a5f1bb6",
+      "after_sha256": "75270ea73e38c057f6e6ba5fbe7cc7399594c48e00d749a6f279f40aa2c00708",
+      "raw_CRLF_before": 543,
+      "raw_CRLF_after": 543,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+          "line": "481",
+          "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha,\\beta,\\gamma)&=F\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha,\\varbeta,\\gamma)&=F\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "what the scan shows": "Native scan 141: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+          "line": "486",
+          "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+1,\\beta,\\gamma)&=F'\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+1,\\varbeta,\\gamma)&=F'\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "what the scan shows": "Native scan 141: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+          "line": "491",
+          "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+1,\\beta+1,\\gamma)&=F''\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+1,\\varbeta+1,\\gamma)&=F''\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "what the scan shows": "Native scan 141: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+          "line": "496",
+          "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+1,\\beta+1,\\gamma+1)&=F'''\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+1,\\varbeta+1,\\gamma+1)&=F'''\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "what the scan shows": "Native scan 141: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+          "line": "501",
+          "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+2,\\beta+1,\\gamma+1)&=F''''\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+2,\\varbeta+1,\\gamma+1)&=F''''\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "what the scan shows": "Native scan 141: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+          "line": "506",
+          "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+2,\\beta+2,\\gamma+1)&=F'''''\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+2,\\varbeta+2,\\gamma+1)&=F'''''\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "what the scan shows": "Native scan 141: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+          "line": "511",
+          "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+2,\\beta+2,\\gamma+2)&=F''''''\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+2,\\varbeta+2,\\gamma+2)&=F''''''\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "what the scan shows": "Native scan 141: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+          "line": "517",
+          "before": "\\[\r\n\\begin{array}{rcl}\r\n\\mathrm{I.}&0=&(\\gamma-\\alpha-1)F-(\\gamma-\\alpha-1-\\beta)F'-\\beta(1-x)F''\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rcl}\r\n\\mathrm{I.}&0=&(\\gamma-\\alpha-1)F-(\\gamma-\\alpha-1-\\varbeta)F'-\\varbeta(1-x)F''\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "what the scan shows": "Native scan 141: 2 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+          "line": "532",
+          "before": "\\[\r\n\\begin{array}{rcl}\r\n\\mathrm{IV.}&0=&(\\gamma-\\alpha-1)F'''-(\\gamma-\\alpha-2-\\beta)F''''-(\\beta+1)(1-x)F'''''\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rcl}\r\n\\mathrm{IV.}&0=&(\\gamma-\\alpha-1)F'''-(\\gamma-\\alpha-2-\\varbeta)F''''-(\\varbeta+1)(1-x)F'''''\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "what the scan shows": "Native scan 141: 2 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        }
+      ]
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+      "pages": {
+        "141": 11,
+        "142": 5
+      },
+      "math_spans": 13,
+      "before_sha256": "25284e68e4a8f6cc792b9f932e0423a1c6cd05e59ce9407d7acdf08ba9600ff4",
+      "after_sha256": "fe431f8f09e83953db5e3b56b0860387882fc787b78da6187d157949bce3246d",
+      "raw_CRLF_before": 206,
+      "raw_CRLF_after": 206,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+          "line": "128",
+          "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha,\\beta,\\gamma)&=F\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha,\\varbeta,\\gamma)&=F\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 141: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+          "line": "133",
+          "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+1,\\beta,\\gamma)&=F'\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+1,\\varbeta,\\gamma)&=F'\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 141: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+          "line": "138",
+          "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+1,\\beta+1,\\gamma)&=F''\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+1,\\varbeta+1,\\gamma)&=F''\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 141: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+          "line": "143",
+          "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+1,\\beta+1,\\gamma+1)&=F'''\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+1,\\varbeta+1,\\gamma+1)&=F'''\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 141: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+          "line": "148",
+          "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+2,\\beta+1,\\gamma+1)&=F''''\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+2,\\varbeta+1,\\gamma+1)&=F''''\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 141: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+          "line": "153",
+          "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+2,\\beta+2,\\gamma+1)&=F'''''\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+2,\\varbeta+2,\\gamma+1)&=F'''''\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 141: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+          "line": "158",
+          "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+2,\\beta+2,\\gamma+2)&=F''''''\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+2,\\varbeta+2,\\gamma+2)&=F''''''\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 141: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+          "line": "164",
+          "before": "\\[\r\n\\begin{array}{rcl}\r\n\\mathrm{I.}&0=&(\\gamma-\\alpha-1)F-(\\gamma-\\alpha-1-\\beta)F'-\\beta(1-x)F''\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rcl}\r\n\\mathrm{I.}&0=&(\\gamma-\\alpha-1)F-(\\gamma-\\alpha-1-\\varbeta)F'-\\varbeta(1-x)F''\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 141: 2 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+          "line": "179",
+          "before": "\\[\r\n\\begin{array}{rcl}\r\n\\mathrm{IV.}&0=&(\\gamma-\\alpha-1)F'''-(\\gamma-\\alpha-2-\\beta)F''''-(\\beta+1)(1-x)F'''''\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rcl}\r\n\\mathrm{IV.}&0=&(\\gamma-\\alpha-1)F'''-(\\gamma-\\alpha-2-\\varbeta)F''''-(\\varbeta+1)(1-x)F'''''\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 141: 2 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "142",
+          "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+          "line": "192",
+          "before": "\\[\r\n\\mathrm{VI.}\\quad 0=\\gamma F-\\gamma(1-x)F''-(\\gamma-\\alpha-\\beta-1)xF'''\r\n\\]",
+          "after": "\\[\r\n\\mathrm{VI.}\\quad 0=\\gamma F-\\gamma(1-x)F''-(\\gamma-\\alpha-\\varbeta-1)xF'''\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 142: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "142",
+          "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+          "line": "196",
+          "before": "\\[\r\n\\mathrm{VII.}\\quad 0=\\gamma F-(\\gamma-\\alpha-1-\\beta x)F'''-(\\alpha+1)(1-x)F''''\r\n\\]",
+          "after": "\\[\r\n\\mathrm{VII.}\\quad 0=\\gamma F-(\\gamma-\\alpha-1-\\varbeta x)F'''-(\\alpha+1)(1-x)F''''\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 142: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "142",
+          "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+          "line": "200",
+          "before": "\\[\r\n\\mathrm{VIII.}\\quad 0=(\\gamma+1)F'''-(\\gamma+1)F''''+(\\beta+1)xF''''''\r\n\\]",
+          "after": "\\[\r\n\\mathrm{VIII.}\\quad 0=(\\gamma+1)F'''-(\\gamma+1)F''''+(\\varbeta+1)xF''''''\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 142: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "142",
+          "file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+          "line": "204",
+          "before": "\\[\r\n\\begin{aligned}&\\mathrm{IX.}\\quad 0=\\gamma(\\gamma+1)F\\\\&{}-(\\gamma+1)(\\gamma-(\\alpha+\\beta+1)x)F'''\\\\&{}-(\\alpha+1)(\\beta+1)x(1-x)F''''''\\end{aligned}\r\n\\]",
+          "after": "\\[\r\n\\begin{aligned}&\\mathrm{IX.}\\quad 0=\\gamma(\\gamma+1)F\\\\&{}-(\\gamma+1)(\\gamma-(\\alpha+\\varbeta+1)x)F'''\\\\&{}-(\\alpha+1)(\\varbeta+1)x(1-x)F''''''\\end{aligned}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 142: 2 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        }
+      ]
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+      "pages": {
+        "141": 11,
+        "142": 5
+      },
+      "math_spans": 13,
+      "before_sha256": "760132a01a84bc7e4b68eab723134afb499cb5c8f22e83c731d16c555d706801",
+      "after_sha256": "430442d321efd6d145309f2db8df7344478fbc0a84c18f6a351ef2f954144dd9",
+      "raw_CRLF_before": 206,
+      "raw_CRLF_after": 206,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+          "line": "128",
+          "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha,\\beta,\\gamma)&=F\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha,\\varbeta,\\gamma)&=F\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 141: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+          "line": "133",
+          "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+1,\\beta,\\gamma)&=F'\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+1,\\varbeta,\\gamma)&=F'\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 141: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+          "line": "138",
+          "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+1,\\beta+1,\\gamma)&=F''\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+1,\\varbeta+1,\\gamma)&=F''\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 141: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+          "line": "143",
+          "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+1,\\beta+1,\\gamma+1)&=F'''\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+1,\\varbeta+1,\\gamma+1)&=F'''\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 141: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+          "line": "148",
+          "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+2,\\beta+1,\\gamma+1)&=F''''\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+2,\\varbeta+1,\\gamma+1)&=F''''\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 141: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+          "line": "153",
+          "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+2,\\beta+2,\\gamma+1)&=F'''''\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+2,\\varbeta+2,\\gamma+1)&=F'''''\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 141: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+          "line": "158",
+          "before": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+2,\\beta+2,\\gamma+2)&=F''''''\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rl}\r\nF(\\alpha+2,\\varbeta+2,\\gamma+2)&=F''''''\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 141: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+          "line": "164",
+          "before": "\\[\r\n\\begin{array}{rcl}\r\n\\mathrm{I.}&0=&(\\gamma-\\alpha-1)F-(\\gamma-\\alpha-1-\\beta)F'-\\beta(1-x)F''\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rcl}\r\n\\mathrm{I.}&0=&(\\gamma-\\alpha-1)F-(\\gamma-\\alpha-1-\\varbeta)F'-\\varbeta(1-x)F''\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 141: 2 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "141",
+          "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+          "line": "179",
+          "before": "\\[\r\n\\begin{array}{rcl}\r\n\\mathrm{IV.}&0=&(\\gamma-\\alpha-1)F'''-(\\gamma-\\alpha-2-\\beta)F''''-(\\beta+1)(1-x)F'''''\r\n\\end{array}\r\n\\]",
+          "after": "\\[\r\n\\begin{array}{rcl}\r\n\\mathrm{IV.}&0=&(\\gamma-\\alpha-1)F'''-(\\gamma-\\alpha-2-\\varbeta)F''''-(\\varbeta+1)(1-x)F'''''\r\n\\end{array}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 141: 2 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "142",
+          "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+          "line": "192",
+          "before": "\\[\r\n\\mathrm{VI.}\\quad 0=\\gamma F-\\gamma(1-x)F''-(\\gamma-\\alpha-\\beta-1)xF'''\r\n\\]",
+          "after": "\\[\r\n\\mathrm{VI.}\\quad 0=\\gamma F-\\gamma(1-x)F''-(\\gamma-\\alpha-\\varbeta-1)xF'''\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 142: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "142",
+          "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+          "line": "196",
+          "before": "\\[\r\n\\mathrm{VII.}\\quad 0=\\gamma F-(\\gamma-\\alpha-1-\\beta x)F'''-(\\alpha+1)(1-x)F''''\r\n\\]",
+          "after": "\\[\r\n\\mathrm{VII.}\\quad 0=\\gamma F-(\\gamma-\\alpha-1-\\varbeta x)F'''-(\\alpha+1)(1-x)F''''\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 142: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "142",
+          "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+          "line": "200",
+          "before": "\\[\r\n\\mathrm{VIII.}\\quad 0=(\\gamma+1)F'''-(\\gamma+1)F''''+(\\beta+1)xF''''''\r\n\\]",
+          "after": "\\[\r\n\\mathrm{VIII.}\\quad 0=(\\gamma+1)F'''-(\\gamma+1)F''''+(\\varbeta+1)xF''''''\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 142: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "142",
+          "file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+          "line": "204",
+          "before": "\\[\r\n\\begin{aligned}&\\mathrm{IX.}\\quad 0=\\gamma(\\gamma+1)F\\\\&{}-(\\gamma+1)(\\gamma-(\\alpha+\\beta+1)x)F'''\\\\&{}-(\\alpha+1)(\\beta+1)x(1-x)F''''''\\end{aligned}\r\n\\]",
+          "after": "\\[\r\n\\begin{aligned}&\\mathrm{IX.}\\quad 0=\\gamma(\\gamma+1)F\\\\&{}-(\\gamma+1)(\\gamma-(\\alpha+\\varbeta+1)x)F'''\\\\&{}-(\\alpha+1)(\\varbeta+1)x(1-x)F''''''\\end{aligned}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 142: 2 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        }
+      ]
+    },
+    {
+      "edition": "original",
+      "file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+      "pages": {
+        "142": 5
+      },
+      "math_spans": 4,
+      "before_sha256": "d2c4f085271ca17be88ef5d20bb6f4a6b198fd83036a5250b986a1f3cb07f897",
+      "after_sha256": "7fc5ea0750eb22f4997d67a44a2195c185c5768dd03892eb35013808e5b02e48",
+      "raw_CRLF_before": 323,
+      "raw_CRLF_after": 323,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "142",
+          "file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+          "line": "2",
+          "before": "\\[\r\n\\mathrm{VI.}\\quad 0=\\gamma F-\\gamma(1-x)F''-(\\gamma-\\alpha-\\beta-1)xF'''\r\n\\]",
+          "after": "\\[\r\n\\mathrm{VI.}\\quad 0=\\gamma F-\\gamma(1-x)F''-(\\gamma-\\alpha-\\varbeta-1)xF'''\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "what the scan shows": "Native scan 142: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "142",
+          "file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+          "line": "6",
+          "before": "\\[\r\n\\mathrm{VII.}\\quad 0=\\gamma F-(\\gamma-\\alpha-1-\\beta x)F'''-(\\alpha+1)(1-x)F''''\r\n\\]",
+          "after": "\\[\r\n\\mathrm{VII.}\\quad 0=\\gamma F-(\\gamma-\\alpha-1-\\varbeta x)F'''-(\\alpha+1)(1-x)F''''\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "what the scan shows": "Native scan 142: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "142",
+          "file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+          "line": "10",
+          "before": "\\[\r\n\\mathrm{VIII.}\\quad 0=(\\gamma+1)F'''-(\\gamma+1)F''''+(\\beta+1)xF''''''\r\n\\]",
+          "after": "\\[\r\n\\mathrm{VIII.}\\quad 0=(\\gamma+1)F'''-(\\gamma+1)F''''+(\\varbeta+1)xF''''''\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "what the scan shows": "Native scan 142: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "142",
+          "file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+          "line": "14",
+          "before": "\\[\r\n\\begin{aligned}&\\mathrm{IX.}\\quad 0=\\gamma(\\gamma+1)F\\\\&{}-(\\gamma+1)(\\gamma-(\\alpha+\\beta+1)x)F'''\\\\&{}-(\\alpha+1)(\\beta+1)x(1-x)F''''''\\end{aligned}\r\n\\]",
+          "after": "\\[\r\n\\begin{aligned}&\\mathrm{IX.}\\quad 0=\\gamma(\\gamma+1)F\\\\&{}-(\\gamma+1)(\\gamma-(\\alpha+\\varbeta+1)x)F'''\\\\&{}-(\\alpha+1)(\\varbeta+1)x(1-x)F''''''\\end{aligned}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "what the scan shows": "Native scan 142: 2 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        }
+      ]
+    },
+    {
+      "edition": "original",
+      "file": "original-language/volume-III/sections/anzeigen_212_215.tex",
+      "pages": {
+        "213": 4
+      },
+      "math_spans": 1,
+      "before_sha256": "86e0d0bdba9bd66adea47ffe7487caacdcf8be20fe191eeb6f710c961e9a780f",
+      "after_sha256": "7d50111d4856cc33cacf540e84814eb347a50cf8ca3be1e18f9cde64ba9bd0c4",
+      "raw_CRLF_before": 161,
+      "raw_CRLF_after": 161,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "213",
+          "file": "original-language/volume-III/sections/anzeigen_212_215.tex",
+          "line": "48",
+          "before": "\\[\r\n\\beta+\\beta'u+\\beta''uu+\\beta'''u^3+\\text{etc.}\r\n\\]",
+          "after": "\\[\r\n\\varbeta+\\varbeta'u+\\varbeta''uu+\\varbeta'''u^3+\\text{etc.}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "what the scan shows": "Native scan 213: 4 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        }
+      ]
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_III/english/sections/review1814_211_215.tex",
+      "pages": {
+        "213": 4
+      },
+      "math_spans": 1,
+      "before_sha256": "1f86d8b74747baa206cfea16640f7bbfcd5f0decc367101ad9b929389db89961",
+      "after_sha256": "0fbfb9000c9da85c9235a2e8bb1bb3a5856990199491f31e396f250dd15fefd4",
+      "raw_CRLF_before": 70,
+      "raw_CRLF_after": 70,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "213",
+          "file": "translations/volume_III/english/sections/review1814_211_215.tex",
+          "line": "26",
+          "before": "\\[\r\n\\beta+\\beta'u+\\beta''uu+\\beta'''u^3+\\text{etc.}\r\n\\]",
+          "after": "\\[\r\n\\varbeta+\\varbeta'u+\\varbeta''uu+\\varbeta'''u^3+\\text{etc.}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 213: 4 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        }
+      ]
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_III/german/sections/review1814_211_215.tex",
+      "pages": {
+        "213": 4
+      },
+      "math_spans": 1,
+      "before_sha256": "e1cb299d88d74bdd6e063050f8a7b58e38e110a8b84b03fd1dd6c2e2c655ddb7",
+      "after_sha256": "4cbe9fc5a825b922e2d604dc65b08ffdabfe783b1c740c8c1569777e1a7616f1",
+      "raw_CRLF_before": 70,
+      "raw_CRLF_after": 70,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "213",
+          "file": "translations/volume_III/german/sections/review1814_211_215.tex",
+          "line": "26",
+          "before": "\\[\r\n\\beta+\\beta'u+\\beta''uu+\\beta'''u^3+\\text{usw.}\r\n\\]",
+          "after": "\\[\r\n\\varbeta+\\varbeta'u+\\varbeta''uu+\\varbeta'''u^3+\\text{usw.}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 213: 4 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        }
+      ]
+    },
+    {
+      "edition": "original",
+      "file": "original-language/volume-III/sections/anzeigen_242_251.tex",
+      "pages": {
+        "246": 3
+      },
+      "math_spans": 1,
+      "before_sha256": "bb54f05991ee1a5216d5effd97e52e015e036dba7fdb0c999388c77924e2dbfb",
+      "after_sha256": "96d889182bf4c36081f6fa1893806b9c8955ef6235897cb20e0e58cbc31f06b5",
+      "raw_CRLF_before": 427,
+      "raw_CRLF_after": 427,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "246",
+          "file": "original-language/volume-III/sections/anzeigen_242_251.tex",
+          "line": "178",
+          "before": "\\[\r\n\\begin{aligned}\r\n\\mathrm{d}x'&=\\xi'\\mathrm{d}x+\\alpha'\\mathrm{d}y+\\beta'\\mathrm{d}y'+\\gamma'\\mathrm{d}y''+\\text{etc.}\\\\\r\n\\mathrm{d}x''&=\\xi''\\mathrm{d}x+\\alpha''\\mathrm{d}y+\\beta''\\mathrm{d}y'+\\gamma''\\mathrm{d}y''+\\text{etc.}\\\\\r\n\\mathrm{d}x'''&=\\xi'''\\mathrm{d}x+\\alpha'''\\mathrm{d}y+\\beta'''\\mathrm{d}y'+\\gamma'''\\mathrm{d}y''+\\text{etc.}\\quad\\text{u.\\,s.\\,w.}\r\n\\end{aligned}\r\n\\]",
+          "after": "\\[\r\n\\begin{aligned}\r\n\\mathrm{d}x'&=\\xi'\\mathrm{d}x+\\alpha'\\mathrm{d}y+\\varbeta'\\mathrm{d}y'+\\gamma'\\mathrm{d}y''+\\text{etc.}\\\\\r\n\\mathrm{d}x''&=\\xi''\\mathrm{d}x+\\alpha''\\mathrm{d}y+\\varbeta''\\mathrm{d}y'+\\gamma''\\mathrm{d}y''+\\text{etc.}\\\\\r\n\\mathrm{d}x'''&=\\xi'''\\mathrm{d}x+\\alpha'''\\mathrm{d}y+\\varbeta'''\\mathrm{d}y'+\\gamma'''\\mathrm{d}y''+\\text{etc.}\\quad\\text{u.\\,s.\\,w.}\r\n\\end{aligned}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "what the scan shows": "Native scan 246: 3 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        }
+      ]
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_III/english/sections/pfaff1815_method_closing_240_250.tex",
+      "pages": {
+        "246": 3
+      },
+      "math_spans": 1,
+      "before_sha256": "8c25d6b946996284774c525f5b4c735692fae2bd0543155b5dcedd5ec8856e49",
+      "after_sha256": "7553bc576ee67e83d5ad671e94c64c5768ede7f4499addffc43366a40ade1968",
+      "raw_CRLF_before": 172,
+      "raw_CRLF_after": 172,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "246",
+          "file": "translations/volume_III/english/sections/pfaff1815_method_closing_240_250.tex",
+          "line": "4",
+          "before": "\\[\r\n\\begin{aligned}\r\n\\mathrm{d}x'&=\\xi'\\mathrm{d}x+\\alpha'\\mathrm{d}y+\\beta'\\mathrm{d}y'+\\gamma'\\mathrm{d}y''+\\text{etc.}\\\\\r\n\\mathrm{d}x''&=\\xi''\\mathrm{d}x+\\alpha''\\mathrm{d}y+\\beta''\\mathrm{d}y'+\\gamma''\\mathrm{d}y''+\\text{etc.}\\\\\r\n\\mathrm{d}x'''&=\\xi'''\\mathrm{d}x+\\alpha'''\\mathrm{d}y+\\beta'''\\mathrm{d}y'+\\gamma'''\\mathrm{d}y''+\\text{etc.}\\quad\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "after": "\\[\r\n\\begin{aligned}\r\n\\mathrm{d}x'&=\\xi'\\mathrm{d}x+\\alpha'\\mathrm{d}y+\\varbeta'\\mathrm{d}y'+\\gamma'\\mathrm{d}y''+\\text{etc.}\\\\\r\n\\mathrm{d}x''&=\\xi''\\mathrm{d}x+\\alpha''\\mathrm{d}y+\\varbeta''\\mathrm{d}y'+\\gamma''\\mathrm{d}y''+\\text{etc.}\\\\\r\n\\mathrm{d}x'''&=\\xi'''\\mathrm{d}x+\\alpha'''\\mathrm{d}y+\\varbeta'''\\mathrm{d}y'+\\gamma'''\\mathrm{d}y''+\\text{etc.}\\quad\\text{etc.}\r\n\\end{aligned}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 246: 3 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        }
+      ]
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_III/german/sections/pfaff1815_method_closing_240_250.tex",
+      "pages": {
+        "246": 3
+      },
+      "math_spans": 1,
+      "before_sha256": "0cb9859e6538f183c7eed975894fd526b3d70ea2d7eaaa1b16b5cb6a4c0da58f",
+      "after_sha256": "c1e77c581fe12b708f547b42c9cd2996d35ac19e99ce07378e44949529367b69",
+      "raw_CRLF_before": 172,
+      "raw_CRLF_after": 172,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "246",
+          "file": "translations/volume_III/german/sections/pfaff1815_method_closing_240_250.tex",
+          "line": "3",
+          "before": "\\[\r\n\\begin{aligned}\r\n\\mathrm{d}x'&=\\xi'\\mathrm{d}x+\\alpha'\\mathrm{d}y+\\beta'\\mathrm{d}y'+\\gamma'\\mathrm{d}y''+\\text{usw.}\\\\\r\n\\mathrm{d}x''&=\\xi''\\mathrm{d}x+\\alpha''\\mathrm{d}y+\\beta''\\mathrm{d}y'+\\gamma''\\mathrm{d}y''+\\text{usw.}\\\\\r\n\\mathrm{d}x'''&=\\xi'''\\mathrm{d}x+\\alpha'''\\mathrm{d}y+\\beta'''\\mathrm{d}y'+\\gamma'''\\mathrm{d}y''+\\text{usw.}\\quad\\text{u.\\,s.\\,w.}\r\n\\end{aligned}\r\n\\]",
+          "after": "\\[\r\n\\begin{aligned}\r\n\\mathrm{d}x'&=\\xi'\\mathrm{d}x+\\alpha'\\mathrm{d}y+\\varbeta'\\mathrm{d}y'+\\gamma'\\mathrm{d}y''+\\text{usw.}\\\\\r\n\\mathrm{d}x''&=\\xi''\\mathrm{d}x+\\alpha''\\mathrm{d}y+\\varbeta''\\mathrm{d}y'+\\gamma''\\mathrm{d}y''+\\text{usw.}\\\\\r\n\\mathrm{d}x'''&=\\xi'''\\mathrm{d}x+\\alpha'''\\mathrm{d}y+\\varbeta'''\\mathrm{d}y'+\\gamma'''\\mathrm{d}y''+\\text{usw.}\\quad\\text{u.\\,s.\\,w.}\r\n\\end{aligned}\r\n\\]",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 246: 3 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        }
+      ]
+    },
+    {
+      "edition": "original",
+      "file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+      "pages": {
+        "208": 7
+      },
+      "math_spans": 5,
+      "before_sha256": "2b7264d72be68785a111b0f122afef86418717d36822c23d5f7589e268feaac8",
+      "after_sha256": "a25280796fac2be5b476c449541ad50d54ff3e689b4ba969d851b1ddb6a3c7ff",
+      "raw_CRLF_before": 135,
+      "raw_CRLF_after": 135,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "208",
+          "file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+          "line": "77",
+          "before": "$\\beta'-\\beta$",
+          "after": "$\\varbeta'-\\varbeta$",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "what the scan shows": "Native scan 208: 2 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "208",
+          "file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+          "line": "77",
+          "before": "$\\beta''-\\beta$",
+          "after": "$\\varbeta''-\\varbeta$",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "what the scan shows": "Native scan 208: 2 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "208",
+          "file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+          "line": "77",
+          "before": "$F(\\alpha,\\beta,\\gamma,x)$",
+          "after": "$F(\\alpha,\\varbeta,\\gamma,x)$",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "what the scan shows": "Native scan 208: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "208",
+          "file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+          "line": "77",
+          "before": "$F(\\alpha',\\beta',\\gamma',x)$",
+          "after": "$F(\\alpha',\\varbeta',\\gamma',x)$",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "what the scan shows": "Native scan 208: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "208",
+          "file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+          "line": "77",
+          "before": "$F(\\alpha'',\\beta'',\\gamma'',x)$",
+          "after": "$F(\\alpha'',\\varbeta'',\\gamma'',x)$",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "what the scan shows": "Native scan 208: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        }
+      ]
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_III/english/sections/review1812_206_211.tex",
+      "pages": {
+        "208": 7
+      },
+      "math_spans": 5,
+      "before_sha256": "1626c5e680df8755c46c1114b9ee566c681607865a965a56531c658f57d5ba8f",
+      "after_sha256": "7f86206749f1b22f2ddcba0df3892b83b2220eb92f0b3f4d1f5c1f48def04a81",
+      "raw_CRLF_before": 73,
+      "raw_CRLF_after": 73,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "208",
+          "file": "translations/volume_III/english/sections/review1812_206_211.tex",
+          "line": "28",
+          "before": "$\\beta'-\\beta$",
+          "after": "$\\varbeta'-\\varbeta$",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 208: 2 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "208",
+          "file": "translations/volume_III/english/sections/review1812_206_211.tex",
+          "line": "28",
+          "before": "$\\beta''-\\beta$",
+          "after": "$\\varbeta''-\\varbeta$",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 208: 2 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "208",
+          "file": "translations/volume_III/english/sections/review1812_206_211.tex",
+          "line": "28",
+          "before": "$F(\\alpha,\\beta,\\gamma,x)$",
+          "after": "$F(\\alpha,\\varbeta,\\gamma,x)$",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 208: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "208",
+          "file": "translations/volume_III/english/sections/review1812_206_211.tex",
+          "line": "28",
+          "before": "$F(\\alpha',\\beta',\\gamma',x)$",
+          "after": "$F(\\alpha',\\varbeta',\\gamma',x)$",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 208: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "208",
+          "file": "translations/volume_III/english/sections/review1812_206_211.tex",
+          "line": "28",
+          "before": "$F(\\alpha'',\\beta'',\\gamma'',x)$",
+          "after": "$F(\\alpha'',\\varbeta'',\\gamma'',x)$",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 208: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        }
+      ]
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_III/german/sections/review1812_206_211.tex",
+      "pages": {
+        "208": 7
+      },
+      "math_spans": 5,
+      "before_sha256": "e1a57cb5cb4c71c36ef1029c366d6dcf45595d0a7437c661c596888ef1709623",
+      "after_sha256": "3128512fa0e7187327e636809d100f3319bfda5bc3a9f1098d37e782d50ed748",
+      "raw_CRLF_before": 73,
+      "raw_CRLF_after": 73,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "208",
+          "file": "translations/volume_III/german/sections/review1812_206_211.tex",
+          "line": "28",
+          "before": "$\\beta'-\\beta$",
+          "after": "$\\varbeta'-\\varbeta$",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 208: 2 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "208",
+          "file": "translations/volume_III/german/sections/review1812_206_211.tex",
+          "line": "28",
+          "before": "$\\beta''-\\beta$",
+          "after": "$\\varbeta''-\\varbeta$",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 208: 2 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "208",
+          "file": "translations/volume_III/german/sections/review1812_206_211.tex",
+          "line": "28",
+          "before": "$F(\\alpha,\\beta,\\gamma,x)$",
+          "after": "$F(\\alpha,\\varbeta,\\gamma,x)$",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 208: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "208",
+          "file": "translations/volume_III/german/sections/review1812_206_211.tex",
+          "line": "28",
+          "before": "$F(\\alpha',\\beta',\\gamma',x)$",
+          "after": "$F(\\alpha',\\varbeta',\\gamma',x)$",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 208: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        },
+        {
+          "volume": "III",
+          "scan page": "208",
+          "file": "translations/volume_III/german/sections/review1812_206_211.tex",
+          "line": "28",
+          "before": "$F(\\alpha'',\\beta'',\\gamma'',x)$",
+          "after": "$F(\\alpha'',\\varbeta'',\\gamma'',x)$",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 208: 1 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0523"
+        }
+      ]
+    },
+    {
+      "edition": "original",
+      "file": "original-language/volume-III/sections/note_native352.tex",
+      "pages": {
+        "352": 6
+      },
+      "math_spans": 2,
+      "before_sha256": "ad1bc18c1ea4805e45e6872f9ee0c827ba499eabde3c71aa61fa2b42ac991f3b",
+      "after_sha256": "29117a322d02b0f8f469b15101d7db730b8253e8c26b683408c3df6d5a8537eb",
+      "raw_CRLF_before": 4,
+      "raw_CRLF_after": 4,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "352",
+          "file": "original-language/volume-III/sections/note_native352.tex",
+          "line": "2",
+          "before": "$\\beta'=\\beta''$",
+          "after": "$\\varbeta'=\\varbeta''$",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "what the scan shows": "Native scan 352, deferred note 26: 2 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0522"
+        },
+        {
+          "volume": "III",
+          "scan page": "352",
+          "file": "original-language/volume-III/sections/note_native352.tex",
+          "line": "3",
+          "before": "$-\\alpha'\\alpha''-\\beta'\\beta''+\\allowbreak \\gamma'\\gamma''=\\allowbreak -\\alpha'\\alpha'-\\beta'\\beta'+\\allowbreak \\gamma'\\gamma'=1$",
+          "after": "$-\\alpha'\\alpha''-\\varbeta'\\varbeta''+\\allowbreak \\gamma'\\gamma''=\\allowbreak -\\alpha'\\alpha'-\\varbeta'\\varbeta'+\\allowbreak \\gamma'\\gamma'=1$",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "what the scan shows": "Native scan 352, deferred note 26: 4 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0522"
+        }
+      ]
+    },
+    {
+      "edition": "english",
+      "file": "translations/volume_III/english/sections/note_native352.tex",
+      "pages": {
+        "352": 6
+      },
+      "math_spans": 2,
+      "before_sha256": "46e7092d6164344926f4a1fcb9f519602600e356b9a82261a2257f3a0a06d794",
+      "after_sha256": "f6fa7120e5135e9009944f9c4c1ad3a6cb8318031bc55553579595a97d3e2fff",
+      "raw_CRLF_before": 2,
+      "raw_CRLF_after": 2,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "352",
+          "file": "translations/volume_III/english/sections/note_native352.tex",
+          "line": "1",
+          "before": "$\\beta'=\\beta''$",
+          "after": "$\\varbeta'=\\varbeta''$",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 352, deferred note 26: 2 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0522"
+        },
+        {
+          "volume": "III",
+          "scan page": "352",
+          "file": "translations/volume_III/english/sections/note_native352.tex",
+          "line": "2",
+          "before": "$-\\alpha'\\alpha''-\\beta'\\beta''+\\allowbreak \\gamma'\\gamma''=\\allowbreak -\\alpha'\\alpha'-\\beta'\\beta'+\\allowbreak \\gamma'\\gamma'=1$",
+          "after": "$-\\alpha'\\alpha''-\\varbeta'\\varbeta''+\\allowbreak \\gamma'\\gamma''=\\allowbreak -\\alpha'\\alpha'-\\varbeta'\\varbeta'+\\allowbreak \\gamma'\\gamma'=1$",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 352, deferred note 26: 4 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0522"
+        }
+      ]
+    },
+    {
+      "edition": "german",
+      "file": "translations/volume_III/german/sections/note_native352.tex",
+      "pages": {
+        "352": 6
+      },
+      "math_spans": 2,
+      "before_sha256": "9cd7e9444a0a01f885d63ae0ba14985a5852b35f4e866a9411527208b0eb61b9",
+      "after_sha256": "0dd092a9acd339cea4ec6704394a7af72929205db01f0e8e452b4863ccf0b4c9",
+      "raw_CRLF_before": 2,
+      "raw_CRLF_after": 2,
+      "exact_fragments": [
+        {
+          "volume": "III",
+          "scan page": "352",
+          "file": "translations/volume_III/german/sections/note_native352.tex",
+          "line": "1",
+          "before": "$\\beta'=\\beta''$",
+          "after": "$\\varbeta'=\\varbeta''$",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 352, deferred note 26: 2 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0522"
+        },
+        {
+          "volume": "III",
+          "scan page": "352",
+          "file": "translations/volume_III/german/sections/note_native352.tex",
+          "line": "2",
+          "before": "$-\\alpha'\\alpha''-\\beta'\\beta''+\\allowbreak \\gamma'\\gamma''=\\allowbreak -\\alpha'\\alpha'-\\beta'\\beta'+\\allowbreak \\gamma'\\gamma'=1$",
+          "after": "$-\\alpha'\\alpha''-\\varbeta'\\varbeta''+\\allowbreak \\gamma'\\gamma''=\\allowbreak -\\alpha'\\alpha'-\\varbeta'\\varbeta'+\\allowbreak \\gamma'\\gamma'=1$",
+          "kind": "local printed beta glyph correction encountered in native notation witness",
+          "why": "Native scan 352, deferred note 26: 4 looped beta glyph(s) in the exact math span selected in G025/beta_primary_selection.json. Native primary reader: iii_notation; independent native reader: root. The implementation by iii_pages claims no additional native reading. Each selected beta control sequence maps to the existing varbeta mathord. Prime tokens, all other atoms, and raw line endings remain fixed.",
+          "place": "P0522"
+        }
+      ]
+    }
+  ],
+  "counterpart_mapping": [
+    {
+      "source file": "original-language/volume-III/sections/anzeige_1816_116_121.tex",
+      "source start": 11713,
+      "source line": 286,
+      "edition": "original",
+      "target file": "original-language/volume-III/sections/anzeige_1816_116_121.tex",
+      "target start": 11713,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0758"
+    },
+    {
+      "source file": "original-language/volume-III/sections/anzeige_1816_116_121.tex",
+      "source start": 11713,
+      "source line": 286,
+      "edition": "english",
+      "target file": "translations/volume_III/english/sections/anzeige_1816_116_121.tex",
+      "target start": 10950,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0758"
+    },
+    {
+      "source file": "original-language/volume-III/sections/anzeige_1816_116_121.tex",
+      "source start": 11713,
+      "source line": 286,
+      "edition": "german",
+      "target file": "translations/volume_III/german/sections/anzeige_1816_116_121.tex",
+      "target start": 11226,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [
+        {
+          "before": "\\mathrm{etc.}",
+          "after": "\\mathrm{usw.}"
+        }
+      ],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0758"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 18551,
+      "source line": 481,
+      "edition": "original",
+      "target file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "target start": 18551,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 18551,
+      "source line": 481,
+      "edition": "english",
+      "target file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+      "target start": 7046,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 18551,
+      "source line": 481,
+      "edition": "german",
+      "target file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+      "target start": 7447,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 18618,
+      "source line": 486,
+      "edition": "original",
+      "target file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "target start": 18618,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 18618,
+      "source line": 486,
+      "edition": "english",
+      "target file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+      "target start": 7113,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 18618,
+      "source line": 486,
+      "edition": "german",
+      "target file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+      "target start": 7514,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 18688,
+      "source line": 491,
+      "edition": "original",
+      "target file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "target start": 18688,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 18688,
+      "source line": 491,
+      "edition": "english",
+      "target file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+      "target start": 7183,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 18688,
+      "source line": 491,
+      "edition": "german",
+      "target file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+      "target start": 7584,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 18761,
+      "source line": 496,
+      "edition": "original",
+      "target file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "target start": 18761,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 18761,
+      "source line": 496,
+      "edition": "english",
+      "target file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+      "target start": 7256,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 18761,
+      "source line": 496,
+      "edition": "german",
+      "target file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+      "target start": 7657,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 18837,
+      "source line": 501,
+      "edition": "original",
+      "target file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "target start": 18837,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 18837,
+      "source line": 501,
+      "edition": "english",
+      "target file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+      "target start": 7332,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 18837,
+      "source line": 501,
+      "edition": "german",
+      "target file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+      "target start": 7733,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 18914,
+      "source line": 506,
+      "edition": "original",
+      "target file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "target start": 18914,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 18914,
+      "source line": 506,
+      "edition": "english",
+      "target file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+      "target start": 7409,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 18914,
+      "source line": 506,
+      "edition": "german",
+      "target file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+      "target start": 7810,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 18992,
+      "source line": 511,
+      "edition": "original",
+      "target file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "target start": 18992,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 18992,
+      "source line": 511,
+      "edition": "english",
+      "target file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+      "target start": 7487,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 18992,
+      "source line": 511,
+      "edition": "german",
+      "target file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+      "target start": 7888,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 19146,
+      "source line": 517,
+      "edition": "original",
+      "target file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "target start": 19146,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 19146,
+      "source line": 517,
+      "edition": "english",
+      "target file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+      "target start": 7641,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 19146,
+      "source line": 517,
+      "edition": "german",
+      "target file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+      "target start": 8052,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 19476,
+      "source line": 532,
+      "edition": "original",
+      "target file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "target start": 19476,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 19476,
+      "source line": 532,
+      "edition": "english",
+      "target file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+      "target start": 7971,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_134_141.tex",
+      "source start": 19476,
+      "source line": 532,
+      "edition": "german",
+      "target file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+      "target start": 8382,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+      "source start": 18,
+      "source line": 2,
+      "edition": "original",
+      "target file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+      "target start": 18,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+      "source start": 18,
+      "source line": 2,
+      "edition": "english",
+      "target file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+      "target start": 8280,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+      "source start": 18,
+      "source line": 2,
+      "edition": "german",
+      "target file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+      "target start": 8706,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+      "source start": 137,
+      "source line": 6,
+      "edition": "original",
+      "target file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+      "target start": 137,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+      "source start": 137,
+      "source line": 6,
+      "edition": "english",
+      "target file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+      "target start": 8405,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+      "source start": 137,
+      "source line": 6,
+      "edition": "german",
+      "target file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+      "target start": 8849,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+      "source start": 269,
+      "source line": 10,
+      "edition": "original",
+      "target file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+      "target start": 269,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+      "source start": 269,
+      "source line": 10,
+      "edition": "english",
+      "target file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+      "target start": 8546,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+      "source start": 269,
+      "source line": 10,
+      "edition": "german",
+      "target file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+      "target start": 9003,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+      "source start": 389,
+      "source line": 14,
+      "edition": "original",
+      "target file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+      "target start": 389,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+      "source start": 389,
+      "source line": 14,
+      "edition": "english",
+      "target file": "translations/volume_III/english/sections/sixth_paper7_10_139_142.tex",
+      "target start": 8671,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/sixth_paper_142_151.tex",
+      "source start": 389,
+      "source line": 14,
+      "edition": "german",
+      "target file": "translations/volume_III/german/sections/sixth_paper7_10_139_142.tex",
+      "target start": 9146,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/anzeigen_212_215.tex",
+      "source start": 3136,
+      "source line": 48,
+      "edition": "original",
+      "target file": "original-language/volume-III/sections/anzeigen_212_215.tex",
+      "target start": 3136,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/anzeigen_212_215.tex",
+      "source start": 3136,
+      "source line": 48,
+      "edition": "english",
+      "target file": "translations/volume_III/english/sections/review1814_211_215.tex",
+      "target start": 4443,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/anzeigen_212_215.tex",
+      "source start": 3136,
+      "source line": 48,
+      "edition": "german",
+      "target file": "translations/volume_III/german/sections/review1814_211_215.tex",
+      "target start": 4805,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [
+        {
+          "before": "\\text{etc.}",
+          "after": "\\text{usw.}"
+        }
+      ],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/anzeigen_242_251.tex",
+      "source start": 9154,
+      "source line": 178,
+      "edition": "original",
+      "target file": "original-language/volume-III/sections/anzeigen_242_251.tex",
+      "target start": 9154,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/anzeigen_242_251.tex",
+      "source start": 9154,
+      "source line": 178,
+      "edition": "english",
+      "target file": "translations/volume_III/english/sections/pfaff1815_method_closing_240_250.tex",
+      "target start": 420,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [
+        {
+          "before": "\\text{u.\\,s.\\,w.}",
+          "after": "\\text{etc.}"
+        }
+      ],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/anzeigen_242_251.tex",
+      "source start": 9154,
+      "source line": 178,
+      "edition": "german",
+      "target file": "translations/volume_III/german/sections/pfaff1815_method_closing_240_250.tex",
+      "target start": 421,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [
+        {
+          "before": "\\text{etc.}",
+          "after": "\\text{usw.}"
+        }
+      ],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+      "source start": 6668,
+      "source line": 77,
+      "edition": "original",
+      "target file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+      "target start": 6668,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+      "source start": 6668,
+      "source line": 77,
+      "edition": "english",
+      "target file": "translations/volume_III/english/sections/review1812_206_211.tex",
+      "target start": 6023,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+      "source start": 6668,
+      "source line": 77,
+      "edition": "german",
+      "target file": "translations/volume_III/german/sections/review1812_206_211.tex",
+      "target start": 6502,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+      "source start": 6684,
+      "source line": 77,
+      "edition": "original",
+      "target file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+      "target start": 6684,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+      "source start": 6684,
+      "source line": 77,
+      "edition": "english",
+      "target file": "translations/volume_III/english/sections/review1812_206_211.tex",
+      "target start": 6039,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+      "source start": 6684,
+      "source line": 77,
+      "edition": "german",
+      "target file": "translations/volume_III/german/sections/review1812_206_211.tex",
+      "target start": 6518,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+      "source start": 6771,
+      "source line": 77,
+      "edition": "original",
+      "target file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+      "target start": 6771,
+      "matching occurrence": 2,
+      "matching count": 2,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+      "source start": 6771,
+      "source line": 77,
+      "edition": "english",
+      "target file": "translations/volume_III/english/sections/review1812_206_211.tex",
+      "target start": 6146,
+      "matching occurrence": 2,
+      "matching count": 2,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+      "source start": 6771,
+      "source line": 77,
+      "edition": "german",
+      "target file": "translations/volume_III/german/sections/review1812_206_211.tex",
+      "target start": 6604,
+      "matching occurrence": 2,
+      "matching count": 2,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+      "source start": 6799,
+      "source line": 77,
+      "edition": "original",
+      "target file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+      "target start": 6799,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+      "source start": 6799,
+      "source line": 77,
+      "edition": "english",
+      "target file": "translations/volume_III/english/sections/review1812_206_211.tex",
+      "target start": 6174,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+      "source start": 6799,
+      "source line": 77,
+      "edition": "german",
+      "target file": "translations/volume_III/german/sections/review1812_206_211.tex",
+      "target start": 6632,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+      "source start": 6830,
+      "source line": 77,
+      "edition": "original",
+      "target file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+      "target start": 6830,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+      "source start": 6830,
+      "source line": 77,
+      "edition": "english",
+      "target file": "translations/volume_III/english/sections/review1812_206_211.tex",
+      "target start": 6205,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/anzeigen_206_211.tex",
+      "source start": 6830,
+      "source line": 77,
+      "edition": "german",
+      "target file": "translations/volume_III/german/sections/review1812_206_211.tex",
+      "target start": 6663,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0523"
+    },
+    {
+      "source file": "original-language/volume-III/sections/note_native352.tex",
+      "source start": 470,
+      "source line": 2,
+      "edition": "original",
+      "target file": "original-language/volume-III/sections/note_native352.tex",
+      "target start": 470,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0522"
+    },
+    {
+      "source file": "original-language/volume-III/sections/note_native352.tex",
+      "source start": 470,
+      "source line": 2,
+      "edition": "english",
+      "target file": "translations/volume_III/english/sections/note_native352.tex",
+      "target start": 506,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0522"
+    },
+    {
+      "source file": "original-language/volume-III/sections/note_native352.tex",
+      "source start": 470,
+      "source line": 2,
+      "edition": "german",
+      "target file": "translations/volume_III/german/sections/note_native352.tex",
+      "target start": 544,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0522"
+    },
+    {
+      "source file": "original-language/volume-III/sections/note_native352.tex",
+      "source start": 498,
+      "source line": 3,
+      "edition": "original",
+      "target file": "original-language/volume-III/sections/note_native352.tex",
+      "target start": 498,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0522"
+    },
+    {
+      "source file": "original-language/volume-III/sections/note_native352.tex",
+      "source start": 498,
+      "source line": 3,
+      "edition": "english",
+      "target file": "translations/volume_III/english/sections/note_native352.tex",
+      "target start": 535,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0522"
+    },
+    {
+      "source file": "original-language/volume-III/sections/note_native352.tex",
+      "source start": 498,
+      "source line": 3,
+      "edition": "german",
+      "target file": "translations/volume_III/german/sections/note_native352.tex",
+      "target start": 575,
+      "matching occurrence": 1,
+      "matching count": 1,
+      "exact counterpart text substitutions": [],
+      "primary native reader": "iii_notation",
+      "second native reader": "root",
+      "place": "P0522"
+    }
+  ],
+  "native_reader_scopes": [
+    {
+      "printed positions": 16,
+      "primary": "iii_pages",
+      "second": "iii_notation",
+      "receipt": "SECOND_READ_iii_pages.json"
+    },
+    {
+      "printed positions": 38,
+      "primary": "iii_notation",
+      "second": "root",
+      "receipt": "beta_primary_selection.json"
+    }
+  ],
+  "exact_glyph_map": "\\beta -> \\varbeta; existing single mathord macro, all other bytes fixed"
+}
