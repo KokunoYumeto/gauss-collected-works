@@ -1,0 +1,221 @@
+{
+  "worker": "root",
+  "edition": "english",
+  "volume": "III",
+  "PDF": "builds/III/english/III_english.pdf",
+  "PDF SHA-256": "4542cddab08318b62678f2ffc786996461f0673a0dfa2feffa4295a583087bcb",
+  "PDF pages": 706,
+  "source leaves": [
+    383,
+    388,
+    432,
+    494
+  ],
+  "actual PDF images": [
+    {
+      "source leaf": 383,
+      "PDF page": 448,
+      "clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "image": "reviews/III/english/s0383_pdf0448_band01.png",
+      "SHA-256": "7b9795f14e253a30599dd4c4f2b99a4b1d0944b206bb11c5d8e24e5d5aa67eb3",
+      "width": 1592,
+      "height": 1151
+    },
+    {
+      "source leaf": 383,
+      "PDF page": 448,
+      "clip points": [
+        43.0,
+        304.0,
+        425.0,
+        580.0
+      ],
+      "image": "reviews/III/english/s0383_pdf0448_band02.png",
+      "SHA-256": "dee223df11fe45e2188039b318bdbea9683cdc1142be66e18462ce3a74735d7d",
+      "width": 1592,
+      "height": 1151
+    },
+    {
+      "source leaf": 383,
+      "PDF page": 449,
+      "clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "image": "reviews/III/english/s0383_pdf0449_band01.png",
+      "SHA-256": "47f9ac0314185b888cf7f2512ca3e5dec70d30541f560cf2f7d30a44d9444555",
+      "width": 1592,
+      "height": 1151
+    },
+    {
+      "source leaf": 383,
+      "PDF page": 449,
+      "clip points": [
+        43.0,
+        304.0,
+        425.0,
+        580.0
+      ],
+      "image": "reviews/III/english/s0383_pdf0449_band02.png",
+      "SHA-256": "cc01b3ba2e40628c06dc4e34c1e500cd4212c883db5b4bf2049758de1a3e362a",
+      "width": 1592,
+      "height": 1151
+    },
+    {
+      "source leaf": 388,
+      "PDF page": 458,
+      "clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "image": "reviews/III/english/s0388_pdf0458_band01.png",
+      "SHA-256": "51ed2966bde71516ec89dba98d7464397451285687c1389e51af1e9fe8ce780b",
+      "width": 1592,
+      "height": 1151
+    },
+    {
+      "source leaf": 388,
+      "PDF page": 458,
+      "clip points": [
+        43.0,
+        304.0,
+        425.0,
+        580.0
+      ],
+      "image": "reviews/III/english/s0388_pdf0458_band02.png",
+      "SHA-256": "ccdd05f5d5dafbc89657959bed9912dd120a185c079f642104a22cc90051d0c1",
+      "width": 1592,
+      "height": 1151
+    },
+    {
+      "source leaf": 432,
+      "PDF page": 550,
+      "clip points": [
+        43.0,
+        609.5499877929688,
+        425.0,
+        646.0
+      ],
+      "image": "reviews/III/english/s0432_pdf0550_band02.png",
+      "SHA-256": "6e45b13629963a9510f06d1dd183d310f988b6708480cf20979783e4280c9d75",
+      "width": 1592,
+      "height": 153
+    },
+    {
+      "source leaf": 494,
+      "PDF page": 684,
+      "clip points": [
+        43.0,
+        51.08001708984375,
+        425.0,
+        327.08001708984375
+      ],
+      "image": "reviews/III/english/s0494_pdf0684_band01.png",
+      "SHA-256": "e396d522e3060a2abb9d0b9cca24826e29f700ff8ebd0ef4c54a6d19ff76cb88",
+      "width": 1592,
+      "height": 1151
+    },
+    {
+      "source leaf": 432,
+      "PDF page": 550,
+      "clip points": [
+        43.0,
+        345.54998779296875,
+        425.0,
+        621.5499877929688
+      ],
+      "image": "reviews/III/english/s0432_pdf0550_band01.png",
+      "SHA-256": "c0bfa4395f4972a269196c7e040e237c4f95055dde1b65dbf9a0c8631ed6f312",
+      "width": 1592,
+      "height": 1151
+    },
+    {
+      "source leaf": 494,
+      "PDF page": 684,
+      "clip points": [
+        43.0,
+        315.08001708984375,
+        425.0,
+        591.0800170898438
+      ],
+      "image": "reviews/III/english/s0494_pdf0684_band02.png",
+      "SHA-256": "acdf9981df97e184ac9b737ade047d5c37470846949d46a2086013ba36865c7a",
+      "width": 1592,
+      "height": 1151
+    }
+  ],
+  "actual PDF image count": 10,
+  "native images previously actually opened": [
+    {
+      "image": "knowledge/CHEATSHEET/cases/G025/III388-table-left-iii-pages.png",
+      "SHA-256": "4220ad50c3e797540b90086cdc652e37d565f40749ddb26debbabe485c9ff40a",
+      "actual native reading receipt": "knowledge/CHEATSHEET/cases/G025/root_target_census_readings.json"
+    },
+    {
+      "image": "knowledge/CHEATSHEET/cases/G025/III388-table-right-iii-pages.png",
+      "SHA-256": "4fe8fd4d9da9f13a8a43401714587a55254a9b7b70e4ac624d24a332cff5e606",
+      "actual native reading receipt": "knowledge/CHEATSHEET/cases/G025/root_target_census_readings.json"
+    },
+    {
+      "image": "knowledge/CHEATSHEET/cases/G025/III432-upper-iii-pages.png",
+      "SHA-256": "cd5d889e57dd6e517c117d1bbec80c8c1c679b6d39b82c3bd3a934bea4a308bf",
+      "actual native reading receipt": "knowledge/CHEATSHEET/cases/G025/root_target_census_readings.json"
+    },
+    {
+      "image": "knowledge/CHEATSHEET/cases/G025/III383-article10-first-table.png",
+      "SHA-256": "1e4835426cc676df7e30ef139419e9b1b5208ea5d1b285e7f50e35f637d6c3a0",
+      "actual native reading receipt": "knowledge/CHEATSHEET/cases/G025/root_target_census_readings.json"
+    },
+    {
+      "image": "knowledge/CHEATSHEET/cases/G025/III383-article10-second-table-left.png",
+      "SHA-256": "afa84c9de63716b31711e8957d06f2565aac66f6235a91d67906dd53d6d5b8d7",
+      "actual native reading receipt": "knowledge/CHEATSHEET/cases/G025/root_target_census_readings.json"
+    },
+    {
+      "image": "knowledge/CHEATSHEET/cases/G025/III383-article10-second-table-right.png",
+      "SHA-256": "a92ce6f59220596ac64247e47aabfa92bd0094a6f0faf0e28afdd88bf65e5d83",
+      "actual native reading receipt": "knowledge/CHEATSHEET/cases/G025/root_target_census_readings.json"
+    },
+    {
+      "image": "knowledge/CHEATSHEET/cases/G025/III494-upper-left-iii-pages.png",
+      "SHA-256": "7c904d7ad6cdd08ef3c4a0de9bd5652409e65d64832e79146eeaadd3ede69103",
+      "actual native reading receipt": "knowledge/CHEATSHEET/cases/G025/root_target_census_readings.json"
+    },
+    {
+      "image": "knowledge/CHEATSHEET/cases/G025/III494-upper-right-iii-pages.png",
+      "SHA-256": "d68356f5a1cb9b465137ae558cb795690f2c3f49f31251576b0f11dd66d8614d",
+      "actual native reading receipt": "knowledge/CHEATSHEET/cases/G025/root_target_census_readings.json"
+    },
+    {
+      "image": "knowledge/CHEATSHEET/cases/G025/III494-table-first-iii-pages.png",
+      "SHA-256": "664c7c48e583ab47ee9c69ef4c75fb8f9064300b0287ce0abd0df13df3267b6e",
+      "actual native reading receipt": "knowledge/CHEATSHEET/cases/G025/root_target_census_readings.json"
+    }
+  ],
+  "findings": {
+    "383": "The two displayed Article10 tables retain one through four prime counts on the selected x/y runs. The first fourth middle term remains \\(4(x^{\\prime\\prime\\prime}-y^{\\prime\\prime\\prime})\\); the second first right term remains \\(xx-y^{\\prime}y^{\\prime}=59\\). The printed decimals and omitted squares/blank trailing values remain as the two actual native table crops show.",
+    "388": "The table visibly carries four confirmed raised zeros at360,180,90,85 and the retained tentative \\(71^{0}\\) from the first argument of the explicit doubt. The stored absence alternative adds no displayed text. The principal52-minute entry and the one/two/three/four-prime row labels remain.",
+    "432": "The selected formula displays \\(Fa-\\frac{a}{90^{0}}F90^{0}=Ga\\), with both raised zeros matching the already opened native upper crop.",
+    "494": "The first table angle has \\(71^{0}\\,33^{\\prime}\\,56^{\\prime\\prime}\\); the following prose has \\(360^{0}\\). Both raised zeros and adjacent minute/seconds strokes agree with the previously opened native table and upper halves."
+  },
+  "scope": "Four bounded source-leaf contexts. Blank/overlap bands are actual views with no separate textual finding; generated unopened bands carry no reading credit. No whole-page reading claimed. Other31 nonfigure contexts belong to iii_pages.",
+  "result": "No new discrepancy in these four bounded notation/table comparisons.",
+  "post333 reconciliation": {
+    "old PDF SHA-256": "5d099b3884785d4dab808d76dbd41d154f49529e0c2a5cb8b82333f187496805",
+    "new PDF SHA-256": "4542cddab08318b62678f2ffc786996461f0673a0dfa2feffa4295a583087bcb",
+    "historical actual-reading receipt": "reviews/III/before_333_fix/reviews/english/english_root_review.json",
+    "historical receipt SHA-256": "c2a8d921726ff8b81bfe13288b0fa6f7c68d603bff845a30fb739076f442e805",
+    "byte-identical previously viewed images": 10,
+    "new visual readings claimed": 0,
+    "comparison": "reviews/III/post_333_render_comparison.json"
+  }
+}

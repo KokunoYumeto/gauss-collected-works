@@ -59,7 +59,7 @@ das heißt, $bb-ac$ ist ein quadratischer Rest von $M$.
 Die Zahl $bb-ac$ nennen wir die \textit{Determinante} der Form $(a,b,c)$. Wie wir später zeigen werden, hängen die Eigenschaften einer Form vor allem von der Beschaffenheit dieser Zahl ab.
 
 \begin{center}
-\textit{Werte des Ausdrucks $\surd(bb-ac)(\mathit{mod.}\,M)$, zu denen eine Darstellung der Zahl $M$ durch die Form $(a,b,c)$ gehört.}
+\textit{Werte des Ausdrucks $\BareRoot{(bb-ac)}(\mathit{mod.}\,M)$, zu denen eine Darstellung der Zahl $M$ durch die Form $(a,b,c)$ gehört.}
 \end{center}
 
 \Article{155}
@@ -69,45 +69,45 @@ Damit ist
 \]
 ein Wert des Ausdrucks
 \[
-\surd(bb-ac)\ (\mathrm{mod.}\,M)
+\BareRoot{(bb-ac)}\ (\mathrm{mod.}\,M)
 \]
-Die Zahlen $\mu,\nu$ lassen sich aber auf unendlich viele Arten so bestimmen, dass $\mu m+\nu n=1$ gilt. Daraus ergeben sich immer neue Werte jenes Ausdrucks; untersuchen wir ihren Zusammenhang. Es gelte nicht nur $\mu m+\nu n=1$, sondern auch $\mu'm+\nu'n=1$, und wir setzen
+Die Zahlen $\mu,\nu$ lassen sich aber auf unendlich viele Arten so bestimmen, dass $\mu m+\nu n=1$ gilt. Daraus ergeben sich immer neue Werte jenes Ausdrucks; untersuchen wir ihren Zusammenhang. Es gelte nicht nur $\mu m+\nu n=1$, sondern auch $\mu^{\prime}m+\nu^{\prime}n=1$, und wir setzen
 \[
 \mu(mb+nc)-\nu(ma+nb)=v,\quad
-\mu'(mb+nc)-\nu'(ma+nb)=v'
+\mu^{\prime}(mb+nc)-\nu^{\prime}(ma+nb)=v^{\prime}
 \]
-Multiplizieren wir die Gleichung $\mu m+\nu n=1$ mit $\mu'$, die andere Gleichung $\mu'm+\nu'n=1$ mit $\mu$ und subtrahieren, so ergibt sich $\mu'-\mu=n(\mu'\nu-\mu\nu')$. Multiplizieren wir ebenso die erste mit $\nu'$ und die zweite mit $\nu$, so ergibt die Subtraktion $\nu'-\nu=m(\mu\nu'-\mu'\nu)$. Daraus folgt sofort
+Multiplizieren wir die Gleichung $\mu m+\nu n=1$ mit $\mu^{\prime}$, die andere Gleichung $\mu^{\prime}m+\nu^{\prime}n=1$ mit $\mu$ und subtrahieren, so ergibt sich $\mu^{\prime}-\mu=n(\mu^{\prime}\nu-\mu\nu^{\prime})$. Multiplizieren wir ebenso die erste mit $\nu^{\prime}$ und die zweite mit $\nu$, so ergibt die Subtraktion $\nu^{\prime}-\nu=m(\mu\nu^{\prime}-\mu^{\prime}\nu)$. Daraus folgt sofort
 \[
-v'-v=(\mu'\nu-\mu\nu')(amm+2bmn+cnn)=(\mu'\nu-\mu\nu')M
+v^{\prime}-v=(\mu^{\prime}\nu-\mu\nu^{\prime})(amm+2bmn+cnn)=(\mu^{\prime}\nu-\mu\nu^{\prime})M
 \]
-oder $v'\equiv v\ (\mathrm{mod.}\,M)$. Wie auch immer $\mu,\nu$ bestimmt werden, kann die Formel $\mu(mb+nc)-\nu(ma+nb)$ also keine \textit{verschiedenen}, das heißt inkongruenten, Werte des Ausdrucks $\surd(bb-ac)\ (\mathrm{mod.}\,M)$ liefern. Ist daher $v$ irgendein Wert dieser Formel, so sagen wir, dass die Darstellung der Zahl $M$ durch die Form $axx+2bxy+cyy$, bei der $x=m$, $y=n$ ist, \textit{zum Wert $v$ des Ausdrucks $\surd(bb-ac)(\mathit{mod.}\,M)$ gehört}. Außerdem lässt sich leicht zeigen: Ist ein Wert jener Formel $v$ und gilt $v'\equiv v\ (\mathrm{mod.}\,M)$, so kann man anstelle der Zahlen $\mu,\nu$, die $v$ liefern, andere Zahlen $\mu',\nu'$ wählen, die $v'$ liefern. Setzen wir nämlich
+oder $v^{\prime}\equiv v\ (\mathrm{mod.}\,M)$. Wie auch immer $\mu,\nu$ bestimmt werden, kann die Formel $\mu(mb+nc)-\nu(ma+nb)$ also keine \textit{verschiedenen}, das heißt inkongruenten, Werte des Ausdrucks $\BareRoot{(bb-ac)}\ (\mathrm{mod.}\,M)$ liefern. Ist daher $v$ irgendein Wert dieser Formel, so sagen wir, dass die Darstellung der Zahl $M$ durch die Form $axx+2bxy+cyy$, bei der $x=m$, $y=n$ ist, \textit{zum Wert $v$ des Ausdrucks $\BareRoot{(bb-ac)}(\mathit{mod.}\,M)$ gehört}. Außerdem lässt sich leicht zeigen: Ist ein Wert jener Formel $v$ und gilt $v^{\prime}\equiv v\ (\mathrm{mod.}\,M)$, so kann man anstelle der Zahlen $\mu,\nu$, die $v$ liefern, andere Zahlen $\mu^{\prime},\nu^{\prime}$ wählen, die $v^{\prime}$ liefern. Setzen wir nämlich
 \[
-\mu'=\mu+\frac{n(v'-v)}{M},\quad
-\nu'=\nu-\frac{m(v'-v)}{M}
+\mu^{\prime}=\mu+\frac{n(v^{\prime}-v)}{M},\quad
+\nu^{\prime}=\nu-\frac{m(v^{\prime}-v)}{M}
 \]
 so gilt
 \[
-\mu'm+\nu'n=\mu m+\nu n=1
+\mu^{\prime}m+\nu^{\prime}n=\mu m+\nu n=1
 \]
 \SourceLeaf{128}
-und der aus $\mu',\nu'$ hervorgehende Wert der Formel übertrifft den aus $\mu,\nu$ hervorgehenden um die Größe $(\mu'\nu-\mu\nu')M$. Diese wird $=(\mu m+\nu n)(v'-v)=v'-v$; für den erhaltenen Wert gilt also $=v'$.
+und der aus $\mu^{\prime},\nu^{\prime}$ hervorgehende Wert der Formel übertrifft den aus $\mu,\nu$ hervorgehenden um die Größe $(\mu^{\prime}\nu-\mu\nu^{\prime})M$. Diese wird $=(\mu m+\nu n)(v^{\prime}-v)=v^{\prime}-v$; für den erhaltenen Wert gilt also $=v^{\prime}$.
 
 \Article{156}
 Haben wir zwei Darstellungen derselben Zahl $M$ durch dieselbe Form $(a,b,c)$, bei denen die Werte der Unbestimmten jeweils teilerfremd sind, so können sie entweder zu demselben Wert des Ausdrucks $\surd(bb-ac)\ (\mathrm{mod.}\,M)$ oder zu verschiedenen Werten gehören. Es sei
 \[
-M=amm+2bmn+cnn=am'm'+2bm'n'+cn'n'
+M=amm+2bmn+cnn=am^{\prime}m^{\prime}+2bm^{\prime}n^{\prime}+cn^{\prime}n^{\prime}
 \]
 und
 \[
-\mu m+\nu n=1,\quad \mu'm'+\nu'n'=1
+\mu m+\nu n=1,\quad \mu^{\prime}m^{\prime}+\nu^{\prime}n^{\prime}=1
 \]
 Gilt
 \[
-\mu(mb+nc)-\nu(ma+nb)\equiv\mu'(m'b+n'c)-\nu'(m'a+n'b)\ (\mathrm{mod.}\,M)
+\mu(mb+nc)-\nu(ma+nb)\equiv\mu^{\prime}(m^{\prime}b+n^{\prime}c)-\nu^{\prime}(m^{\prime}a+n^{\prime}b)\ (\mathrm{mod.}\,M)
 \]
-so bleibt die Kongruenz offenbar bestehen, welche anderen geeigneten Werte auch für $\mu,\nu$ und $\mu',\nu'$ gewählt werden. In diesem Fall sagen wir, dass beide Darstellungen zu \textit{demselben} Wert des Ausdrucks $\surd(bb-ac)\ (\mathrm{mod.}\,M)$ gehören. Gilt die Kongruenz dagegen bei irgendeiner Wahl von $\mu,\nu$ und $\mu',\nu'$ nicht, so gilt sie bei keiner, und die Darstellungen gehören zu \textit{verschiedenen} Werten. Ist hingegen
+so bleibt die Kongruenz offenbar bestehen, welche anderen geeigneten Werte auch für $\mu,\nu$ und $\mu^{\prime},\nu^{\prime}$ gewählt werden. In diesem Fall sagen wir, dass beide Darstellungen zu \textit{demselben} Wert des Ausdrucks $\surd(bb-ac)\ (\mathrm{mod.}\,M)$ gehören. Gilt die Kongruenz dagegen bei irgendeiner Wahl von $\mu,\nu$ und $\mu^{\prime},\nu^{\prime}$ nicht, so gilt sie bei keiner, und die Darstellungen gehören zu \textit{verschiedenen} Werten. Ist hingegen
 \[
-\mu(mb+nc)-\nu(ma+nb)\equiv-(\mu'(m'b+n'c)-\nu'(m'a+n'b))
+\mu(mb+nc)-\nu(ma+nb)\equiv-(\mu^{\prime}(m^{\prime}b+n^{\prime}c)-\nu^{\prime}(m^{\prime}a+n^{\prime}b))
 \]
 so sagen wir, dass die Darstellungen zu \textit{entgegengesetzten} Werten des Ausdrucks $\surd(bb-ac)$ gehören. Alle diese Bezeichnungen verwenden wir auch dann, wenn mehrere Darstellungen derselben Zahl durch \textit{verschiedene} Formen mit derselben Determinante betrachtet werden.
 
@@ -130,48 +130,48 @@ Bevor wir weitergehen, bemerken wir, dass Formen mit der Determinante $=0$ aus d
 \end{center}
 
 \Article{157}
-Lässt sich eine Form $F$ mit den Unbestimmten $x,y$ in eine andere Form $F'$ mit den Unbestimmten $x',y'$ durch Substitutionen
+Lässt sich eine Form $F$ mit den Unbestimmten $x,y$ in eine andere Form $F^{\prime}$ mit den Unbestimmten $x^{\prime},y^{\prime}$ durch Substitutionen
 \[
-x=\alpha x'+\beta y',\quad y=\gamma x'+\delta y'
+x=\alpha x^{\prime}+\beta y^{\prime},\quad y=\gamma x^{\prime}+\delta y^{\prime}
 \]
 überführen, bei denen $\alpha,\beta,\gamma,\delta$ ganze Zahlen sind, so sagen wir, dass die erste die zweite \textit{enthält} oder dass die zweite \textit{in der ersten enthalten ist}. Die Form $F$ sei
 \[
 axx+2bxy+cyy
 \]
-und die Form $F'$ sei
+und die Form $F^{\prime}$ sei
 \[
-a'x'x'+2b'x'y'+c'y'y'
+a^{\prime}x^{\prime}x^{\prime}+2b^{\prime}x^{\prime}y^{\prime}+c^{\prime}y^{\prime}y^{\prime}
 \]
 Dann gelten die folgenden drei Gleichungen:
 \[
 \begin{aligned}
-a'&=a\alpha\alpha+2b\alpha\gamma+c\gamma\gamma\\
-b'&=a\alpha\beta+b(\alpha\delta+\beta\gamma)+c\gamma\delta\\
-c'&=a\beta\beta+2b\beta\delta+c\delta\delta
+a^{\prime}&=a\alpha\alpha+2b\alpha\gamma+c\gamma\gamma\\
+b^{\prime}&=a\alpha\beta+b(\alpha\delta+\beta\gamma)+c\gamma\delta\\
+c^{\prime}&=a\beta\beta+2b\beta\delta+c\delta\delta
 \end{aligned}
 \]
 Multipliziert man die zweite Gleichung mit sich selbst und die erste mit der dritten und subtrahiert dann unter Weglassen der sich aufhebenden Glieder, so ergibt sich
 \[
-b'b'-a'c'=(bb-ac)(\alpha\delta-\beta\gamma)^2
+b^{\prime}b^{\prime}-a^{\prime}c^{\prime}=(bb-ac)(\alpha\delta-\beta\gamma)^2
 \]
-Daraus folgt, dass die Determinante der Form $F'$ durch die Determinante der Form $F$ teilbar und der Quotient eine Quadratzahl ist. Diese Determinanten haben also offenbar \textit{dasselbe Vorzeichen}. Lässt sich außerdem die Form $F'$ durch eine ähnliche Substitution in die Form $F$ überführen, ist also sowohl $F'$ in $F$ als auch $F$ in $F'$ enthalten, so sind
+Daraus folgt, dass die Determinante der Form $F^{\prime}$ durch die Determinante der Form $F$ teilbar und der Quotient eine Quadratzahl ist. Diese Determinanten haben also offenbar \textit{dasselbe Vorzeichen}. Lässt sich außerdem die Form $F^{\prime}$ durch eine ähnliche Substitution in die Form $F$ überführen, ist also sowohl $F^{\prime}$ in $F$ als auch $F$ in $F^{\prime}$ enthalten, so sind
 \SourceLeaf{130}
-die Determinanten der Formen gleich\HistoricalNote{*)}{Aus der vorangehenden Rechnung geht klar hervor, dass diese Aussage auch für Formen mit der Determinante $=0$ gilt. Die Gleichung $(\alpha\delta-\beta\gamma)^2=1$ darf aber nicht auf diesen Fall ausgedehnt werden.} und es gilt $(\alpha\delta-\beta\gamma)^2=1$. In diesem Fall nennen wir die Formen \textit{äquivalent}. Die Gleichheit der Determinanten ist also eine notwendige Bedingung für die Äquivalenz von Formen, obwohl diese daraus allein keineswegs folgt. --- Die Substitution $x=\alpha x'+\beta y'$, $y=\gamma x'+\delta y'$ nennen wir eine \textit{eigentliche Transformation}, wenn $\alpha\delta-\beta\gamma$ positiv ist, und eine \textit{uneigentliche}, wenn $\alpha\delta-\beta\gamma$ negativ ist. Wir sagen, dass die Form $F'$ \textit{eigentlich} oder \textit{uneigentlich} in der Form $F$ enthalten ist, wenn $F$ durch eine eigentliche oder uneigentliche Transformation in die Form $F'$ überführt werden kann. Sind also die Formen $F,F'$ äquivalent, so gilt $(\alpha\delta-\beta\gamma)^2=1$ und daher bei einer eigentlichen Transformation $\alpha\delta-\beta\gamma=+1$, bei einer uneigentlichen $=-1$. --- Sind mehrere Transformationen sämtlich eigentlich oder sämtlich uneigentlich, so nennen wir sie \textit{gleichartig}; eine eigentliche und eine uneigentliche dagegen \textit{ungleichartig}.
+die Determinanten der Formen gleich\HistoricalNote{*)}{Aus der vorangehenden Rechnung geht klar hervor, dass diese Aussage auch für Formen mit der Determinante $=0$ gilt. Die Gleichung $(\alpha\delta-\beta\gamma)^2=1$ darf aber nicht auf diesen Fall ausgedehnt werden.} und es gilt $(\alpha\delta-\beta\gamma)^2=1$. In diesem Fall nennen wir die Formen \textit{äquivalent}. Die Gleichheit der Determinanten ist also eine notwendige Bedingung für die Äquivalenz von Formen, obwohl diese daraus allein keineswegs folgt. --- Die Substitution $x=\alpha x^{\prime}+\beta y^{\prime}$, $y=\gamma x^{\prime}+\delta y^{\prime}$ nennen wir eine \textit{eigentliche Transformation}, wenn $\alpha\delta-\beta\gamma$ positiv ist, und eine \textit{uneigentliche}, wenn $\alpha\delta-\beta\gamma$ negativ ist. Wir sagen, dass die Form $F^{\prime}$ \textit{eigentlich} oder \textit{uneigentlich} in der Form $F$ enthalten ist, wenn $F$ durch eine eigentliche oder uneigentliche Transformation in die Form $F^{\prime}$ überführt werden kann. Sind also die Formen $F,F^{\prime}$ äquivalent, so gilt $(\alpha\delta-\beta\gamma)^2=1$ und daher bei einer eigentlichen Transformation $\alpha\delta-\beta\gamma=+1$, bei einer uneigentlichen $=-1$. --- Sind mehrere Transformationen sämtlich eigentlich oder sämtlich uneigentlich, so nennen wir sie \textit{gleichartig}; eine eigentliche und eine uneigentliche dagegen \textit{ungleichartig}.
 
 \begin{center}
 \textit{Eigentliche und uneigentliche Äquivalenz.}
 \end{center}
 
 \Article{158}
-\textit{Haben die Formen $F,F'$ gleiche Determinanten und ist $F'$ in $F$ enthalten, so ist auch $F$ in $F'$ enthalten, und zwar eigentlich oder uneigentlich, je nachdem, ob $F'$ eigentlich oder uneigentlich in $F$ enthalten ist.} Die Form $F$ gehe in $F'$ über, indem wir setzen:
+\textit{Haben die Formen $F,F^{\prime}$ gleiche Determinanten und ist $F^{\prime}$ in $F$ enthalten, so ist auch $F$ in $F^{\prime}$ enthalten, und zwar eigentlich oder uneigentlich, je nachdem, ob $F^{\prime}$ eigentlich oder uneigentlich in $F$ enthalten ist.} Die Form $F$ gehe in $F^{\prime}$ über, indem wir setzen:
 \[
-x=\alpha x'+\beta y',\quad y=\gamma x'+\delta y'
+x=\alpha x^{\prime}+\beta y^{\prime},\quad y=\gamma x^{\prime}+\delta y^{\prime}
 \]
-Dann geht $F'$ in $F$ über, wenn man
+Dann geht $F^{\prime}$ in $F$ über, wenn man
 \[
-x'=\delta x-\beta y,\quad y'=-\gamma x+\alpha y
+x^{\prime}=\delta x-\beta y,\quad y^{\prime}=-\gamma x+\alpha y
 \]
-setzt. Denn diese Substitution liefert aus $F'$ offenbar dasselbe, was aus $F$ durch die Substitution
+setzt. Denn diese Substitution liefert aus $F^{\prime}$ offenbar dasselbe, was aus $F$ durch die Substitution
 \[
 x=\alpha(\delta x-\beta y)+\beta(-\gamma x+\alpha y),\quad
 y=\gamma(\delta x-\beta y)+\delta(-\gamma x+\alpha y)
@@ -182,9 +182,9 @@ x=(\alpha\delta-\beta\gamma)x,\quad y=(\alpha\delta-\beta\gamma)y
 \]
 entsteht. Dadurch wird $F$ offenbar in $(\alpha\delta-\beta\gamma)^2F$, das heißt wieder in $F$ überführt (voriger Artikel). Die zweite Transformation ist offenbar eigentlich oder uneigentlich, je nachdem, ob die erste eigentlich oder uneigentlich ist.
 
-Sind sowohl $F'$ in $F$ als auch $F$ in $F'$ \textit{eigentlich} enthalten, so nennen wir die Formen \textit{eigentlich \SourceLeaf{131}äquivalent}; sind sie jeweils uneigentlich ineinander enthalten, so nennen wir sie \textit{uneigentlich äquivalent}. --- Der Nutzen dieser Unterscheidungen wird sich bald zeigen.
+Sind sowohl $F^{\prime}$ in $F$ als auch $F$ in $F^{\prime}$ \textit{eigentlich} enthalten, so nennen wir die Formen \textit{eigentlich \SourceLeaf{131}äquivalent}; sind sie jeweils uneigentlich ineinander enthalten, so nennen wir sie \textit{uneigentlich äquivalent}. --- Der Nutzen dieser Unterscheidungen wird sich bald zeigen.
 
 \Needspace{6\baselineskip}
-\textit{Beispiel.} Die Form $2xx-8xy+3yy$ geht durch die Substitutionen $x=2x'+y'$, $y=3x'+2y'$ in die Form $-13x'x'-12x'y'-2y'y'$ über, diese wiederum in jene durch die Substitutionen $x'=2x-y$, $y'=-3x+2y$. Die Formen $(2,-4,3)$, $(-13,-6,-2)$ sind also \textit{eigentlich äquivalent}.
+\textit{Beispiel.} Die Form $2xx-8xy+3yy$ geht durch die Substitutionen $x=2x^{\prime}+y^{\prime}$, $y=3x^{\prime}+2y^{\prime}$ in die Form $-13x^{\prime}x^{\prime}-12x^{\prime}y^{\prime}-2y^{\prime}y^{\prime}$ über, diese wiederum in jene durch die Substitutionen $x^{\prime}=2x-y$, $y^{\prime}=-3x+2y$. Die Formen $(2,-4,3)$, $(-13,-6,-2)$ sind also \textit{eigentlich äquivalent}.
 
 Die Probleme, denen wir uns nun zuwenden, sind folgende. I. Für zwei beliebige gegebene Formen mit derselben Determinante ist zu untersuchen, ob sie äquivalent sind oder nicht, und ob eigentlich, uneigentlich oder auf beide Arten, denn auch dies ist möglich. Haben sie verschiedene Determinanten, so ist zu untersuchen, ob wenigstens eine die andere enthält, eigentlich, uneigentlich oder auf beide Arten. Schließlich sind alle Transformationen der einen in die andere zu finden, sowohl die eigentlichen als auch die uneigentlichen. II. Für eine beliebige gegebene Form ist zu ermitteln, ob eine gegebene Zahl durch sie dargestellt werden kann, und es sind alle Darstellungen anzugeben. Da Formen mit negativer Determinante hier aber eine andere Methode verlangen als Formen mit positiver Determinante, werden wir zuerst das behandeln, was beiden gemeinsam ist, und danach die Formen jeder Art gesondert betrachten.

@@ -1,0 +1,51 @@
+{
+  "PDF": "builds/IV/original/IV_original.pdf",
+  "PDF SHA-256": "e7eabbfafffa47af683043dd5a1c51bce341671539428b4cf49ab42dbf5532f6",
+  "PDF page": 545,
+  "clip points": [
+    35.0,
+    93.15819549560547,
+    440.0,
+    124.06729125976562
+  ],
+  "image": "reviews/IV/original/s0485_pdf0545_rows_tight.png",
+  "SHA-256": "d3aaaf3362b06539daaf673835baddd5542682531766433b566db69a02ff95e6",
+  "native image": "knowledge/CHEATSHEET/cases/G028/IV485-right-ordinal5-iv-figures.png",
+  "status": "Independent native/value reading complete; root confirmed direct native 33.087. Source correction belongs to iv_notation.",
+  "native image SHA-256": "5b5d51a4b660729527b900690459e502d5cab0111c8d567bc735150e452fb498",
+  "also actually opened native montage": "knowledge/CHEATSHEET/cases/G028/IV485-review-native01.png",
+  "finding": "The tight original PDF visibly shows \\(8\\mid38\\mid22.087\\), Basdahl Postament; active original and German source line 51 contain the same value. In the actually opened direct native crop the same row reads \\(8\\mid38\\mid33.087\\): the two leading numerals are 3, the first digit after the decimal is a single oval 0, followed by 8 and 7. Root has been asked to confirm the direct native crop before any bounded correction. The previously completed ring review concerned the preceding \\(8^{\\circ}\\) row, not this adjacent plain numerical cell.",
+  "worker": "iv_pages",
+  "source scan": 485,
+  "added place": "A0006",
+  "exact active source cells": [
+    {
+      "edition": "original",
+      "file": "repo/original-language/volume-IV/sections/abrisse_485.tex",
+      "line": 51,
+      "SHA-256 before correction": "071105361b00b2316c30e8ec84b5458c50d7e773e6fb7acb5f2af3bdb3dddda4",
+      "exact current line": "\\(8\\)&\\(38\\)&\\(22.087\\)&\\raggedright Basdahl Postament\\tabularnewline",
+      "exact cell before": "\\(22.087\\)",
+      "exact cell after authorized by root": "\\(33.087\\)"
+    },
+    {
+      "edition": "english",
+      "file": "repo/translations/volume_IV/english/sections/abrisse_485.tex",
+      "line": 51,
+      "SHA-256 before correction": "37d017319f4cf0fe4c91e22b838ab2aa860d8b4e84e2ce26009e3dc60391094e",
+      "exact current line": "\\(8\\)&\\(38\\)&\\(22.087\\)&\\raggedright Basdahl pedestal\\tabularnewline",
+      "exact cell before": "\\(22.087\\)",
+      "exact cell after authorized by root": "\\(33.087\\)"
+    },
+    {
+      "edition": "german",
+      "file": "repo/translations/volume_IV/german/sections/abrisse_485.tex",
+      "line": 51,
+      "SHA-256 before correction": "e64c2d7ecbd594d4e16a989724555e74e3d883a65e1dd7c5214ef18d5b96a5f6",
+      "exact current line": "\\(8\\)&\\(38\\)&\\(22.087\\)&\\raggedright Basdahl Sockel\\tabularnewline",
+      "exact cell before": "\\(22.087\\)",
+      "exact cell after authorized by root": "\\(33.087\\)"
+    }
+  ],
+  "independent conclusion": "The direct native crop unambiguously shows two leading 3 numerals and decimal digits 087. Root independently confirmed \\(33.087\\) after opening that same direct native crop; the earlier broad-montage impression \\(33.887\\) is withdrawn. The bounded required map is the cell \\(22.087\\) to \\(33.087\\), with all adjacent columns and text retained. This worker has made no edition mutation."
+}

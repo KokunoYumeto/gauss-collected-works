@@ -13,11 +13,11 @@ does not change its value when $\alpha,\allowbreak \beta,\allowbreak \gamma,\all
 &=\dfrac{1}{a}\surd{\dfrac{\alpha\delta}{\beta\gamma}}\cdot\mathrm{d}\log\dfrac{\delta}{\alpha}
 \\[7pt]&=\dfrac{1}{b}\surd{\dfrac{\beta\delta}{\alpha\gamma}}\cdot\mathrm{d}\log\dfrac{\delta}{\beta}
 \\[7pt]&=\dfrac{1}{c}\surd{\dfrac{\gamma\delta}{\alpha\beta}}\cdot\mathrm{d}\log\dfrac{\delta}{\gamma}
-\\[7pt]&=\dfrac{1}{c}\surd{\dfrac{\delta'}{\beta'}}\cdot\mathrm{d}\log\dfrac{\delta\delta}{\delta'}
+\\[7pt]&=\dfrac{1}{c}\surd{\dfrac{\delta^{\prime}}{\beta^{\prime}}}\cdot\mathrm{d}\log\dfrac{\delta\delta}{\delta^{\prime}}
 \\[7pt]&=\dfrac{1}{a}\surd{\dfrac{\beta\gamma}{\alpha\delta}}\cdot\mathrm{d}\log\dfrac{\gamma}{\beta}
 \\[7pt]&=\dfrac{1}{b}\surd{\dfrac{\alpha\gamma}{\beta\delta}}\cdot\mathrm{d}\log\dfrac{\gamma}{\alpha}
 \\[7pt]&=\dfrac{1}{c}\surd{\dfrac{\alpha\beta}{\gamma\delta}}\cdot\mathrm{d}\log\dfrac{\alpha}{\beta}
-\\[7pt]&=\dfrac{1}{c}\surd{\dfrac{\beta'}{\delta'}}\cdot\mathrm{d}\log\dfrac{\beta'}{\beta\beta}\end{aligned}
+\\[7pt]&=\dfrac{1}{c}\surd{\dfrac{\beta^{\prime}}{\delta^{\prime}}}\cdot\mathrm{d}\log\dfrac{\beta^{\prime}}{\beta\beta}\end{aligned}
 \]
 \Needspace{16\baselineskip}
 a relation that therefore always holds when the indices of $a,\allowbreak b,\allowbreak c,\allowbreak \alpha,\allowbreak \beta,\allowbreak \gamma,\allowbreak \delta,\allowbreak \eta$ are increased by the same number of units. From this follows the theorem recorded by \textsc{Gauss}:]
@@ -29,14 +29,14 @@ a relation that therefore always holds when the indices of $a,\allowbreak b,\all
 
 \Needspace{22\baselineskip}
 \SourceLeaf{400}
-[With the aid of the equation for $\mathrm{d}\log\frac{\beta'}{\beta\beta}$, repeated application of it immediately gives the series for the differentials of the individual quantities $\alpha,\allowbreak \beta,\allowbreak \gamma,\allowbreak \delta$; for a negative $\delta$, the result is:
+[With the aid of the equation for $\mathrm{d}\log\frac{\beta^{\prime}}{\beta\beta}$, repeated application of it immediately gives the series for the differentials of the individual quantities $\alpha,\allowbreak \beta,\allowbreak \gamma,\allowbreak \delta$; for a negative $\delta$, the result is:
 \Needspace{22\baselineskip}
 \[
-\begin{aligned}\dfrac{k}{2}\dfrac{\mathrm{d}\log\dfrac{\alpha}{x}}{\mathrm{d}u}+2c'\sin 2V'
+\begin{aligned}\dfrac{k}{2}\dfrac{\mathrm{d}\log\dfrac{\alpha}{x}}{\mathrm{d}u}+2c^{\prime}\sin 2V^{\prime}
 &=\dfrac{k}{2}\dfrac{\mathrm{d}\log\dfrac{\beta}{x}}{\mathrm{d}u}
 \\[7pt]&=\dfrac{k}{2}\dfrac{\mathrm{d}\log\dfrac{\gamma}{x}}{\mathrm{d}u}+a\dfrac{\sin V}{\cos U}
 \\[7pt]&=\dfrac{k}{2}\dfrac{\mathrm{d}\log\dfrac{\delta}{x}}{\mathrm{d}u}-b\dfrac{\cos V}{\sin U}
-\\[7pt]&=c'\sin 2V'+c''\sin 2^2V''+c'''\sin 2^3V'''+.\;.\;.\text{]}\end{aligned}
+\\[7pt]&=c^{\prime}\sin 2V^{\prime}+c^{\prime\prime}\sin 2^2V^{\prime\prime}+c^{\prime\prime\prime}\sin 2^3V^{\prime\prime\prime}+.\;.\;.\text{]}\end{aligned}
 \]
 
 \Needspace{24\baselineskip}
@@ -50,11 +50,11 @@ a relation that therefore always holds when the indices of $a,\allowbreak b,\all
 +\tfrac12\dfrac{\mathrm{d}\log\dfrac{\alpha\beta}{\gamma\delta}}{\mathrm{d}\log\eta}
 \cdot\dfrac{\mathrm{d}\log\dfrac{\alpha}{\beta}}{\mathrm{d}\log\eta}
 \]
-vanish for $\alpha,\allowbreak \beta,\allowbreak \gamma,\allowbreak \delta$ bearing any common index, in whatever order $\alpha,\allowbreak \beta,\allowbreak \gamma,\allowbreak \delta$ may be substituted in them. Multiplying the numerator and denominator inside the logarithm to be differentiated twice by $\beta$, replacing $\alpha\beta$ by $b'\beta'$ and the derivatives of the first order by their values gives, for two successive indices:
+vanish for $\alpha,\allowbreak \beta,\allowbreak \gamma,\allowbreak \delta$ bearing any common index, in whatever order $\alpha,\allowbreak \beta,\allowbreak \gamma,\allowbreak \delta$ may be substituted in them. Multiplying the numerator and denominator inside the logarithm to be differentiated twice by $\beta$, replacing $\alpha\beta$ by $b^{\prime}\beta^{\prime}$ and the derivatives of the first order by their values gives, for two successive indices:
 \Needspace{12\baselineskip}
 \[
-\dfrac{\mathrm{dd}\log\dfrac{\beta'}{\beta\beta}}{(\mathrm{d}\log\eta)^2}
-+2\dfrac{a'c'}{kk}\dfrac{\delta'}{\beta'}
+\dfrac{\mathrm{dd}\log\dfrac{\beta^{\prime}}{\beta\beta}}{(\mathrm{d}\log\eta)^2}
++2\dfrac{a^{\prime}c^{\prime}}{kk}\dfrac{\delta^{\prime}}{\beta^{\prime}}
 -2\dfrac{ac}{kk}\dfrac{\delta}{\beta}-\tfrac12\dfrac{cc}{kk}=0
 \]
 \Needspace{24\baselineskip}
@@ -77,8 +77,8 @@ Combining this result with the expansion of $\mathrm{d}\log\frac{\alpha}{x}$ fou
 \begin{aligned}
 \int\surd{(aa\sin U^2+bb\cos U^2)}\,\mathrm{d}U
 \\[7pt]&=\int\dfrac{aabb\,\mathrm{d}V}{(aa\cos V^2+bb\sin V^2)^{\frac32}}\\
-&=\dfrac{u}{k}\{a'a'-2c''c''-4c'''c'''-8c''''c''''-.\;.\}\\
-&\quad+c'\sin 2V'-c''\sin 4V''\\&\quad-c'''\sin 8V'''-c''''\sin 16V''''-.\;.\;.\end{aligned}
+&=\dfrac{u}{k}\{a^{\prime}a^{\prime}-2c^{\prime\prime}c^{\prime\prime}-4c^{\prime\prime\prime}c^{\prime\prime\prime}-8c^{\prime\prime\prime\prime}c^{\prime\prime\prime\prime}-.\;.\}\\
+&\quad+c^{\prime}\sin 2V^{\prime}-c^{\prime\prime}\sin 4V^{\prime\prime}\\&\quad-c^{\prime\prime\prime}\sin 8V^{\prime\prime\prime}-c^{\prime\prime\prime\prime}\sin 16V^{\prime\prime\prime\prime}-.\;.\;.\end{aligned}
 \]
 
 \clearpage

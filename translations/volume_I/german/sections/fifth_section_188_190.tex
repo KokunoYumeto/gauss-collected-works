@@ -4,30 +4,30 @@ Da alle Formen derselben Periode eigentlich äquivalent sind, stellt sich die Fr
 
 Da wir im Folgenden sehr oft mit Transformationen von Formen zu tun haben, verwenden wir von jetzt an stets die folgende abgekürzte Schreibweise, um die Schreibweise möglichst kurz zu halten. Wird eine Form $LXX+2MXY+NYY$ durch die Substitution $X=\alpha x+\beta y$, $Y=\gamma x+\delta y$ in die Form $lxx+2mxy+nyy$ transformiert, so sagen wir einfach, $(L,M,N)$ werde in $(l,m,n)$ durch die Substitution $\alpha,\beta,\gamma,\delta$ transformiert. So brauchen wir die Unbestimmten der einzelnen betrachteten Formen nicht mit eigenen Zeichen zu bezeichnen. --- Dabei muss aber die \textit{erste} Unbestimmte in jeder Form sorgfältig von der \textit{zweiten} unterschieden werden.
 
-Gegeben sei die reduzierte Form $(a,b,-a')\mathinner{\ldotp\ldotp\ldotp} f$ mit Determinante $D$. Wie in Artikel~186 bilde man die nach beiden Seiten unendliche Folge reduzierter Formen $\mathinner{\ldotp\ldotp\ldotp\ldotp} {}''f,{}'f,f,f',f''\mathinner{\ldotp\ldotp\ldotp\ldotp}$, und zwar sei
+Gegeben sei die reduzierte Form $(a,b,-a^{\prime})\mathinner{\ldotp\ldotp\ldotp} f$ mit Determinante $D$. Wie in Artikel~186 bilde man die nach beiden Seiten unendliche Folge reduzierter Formen $\mathinner{\ldotp\ldotp\ldotp\ldotp} {}^{\prime\prime}f,{}^{\prime}f,f,f^{\prime},f^{\prime\prime}\mathinner{\ldotp\ldotp\ldotp\ldotp}$, und zwar sei
 \SourceLeaf{177}
 \[
 \begin{aligned}
-f'&=(-a',b',a''),& f''&=(a'',b'',-a''')\quad\text{usw.}\\
-{}'f&=(-{}'a,{}'b,a),& {}''f&=({}''a,{}''b,-{}'a)\quad\text{usw.}
+f^{\prime}&=(-a^{\prime},b^{\prime},a^{\prime\prime}),& f^{\prime\prime}&=(a^{\prime\prime},b^{\prime\prime},-a^{\prime\prime\prime})\quad\text{usw.}\\
+{}^{\prime}f&=(-{}^{\prime}a,{}^{\prime}b,a),& {}^{\prime\prime}f&=({}^{\prime\prime}a,{}^{\prime\prime}b,-{}^{\prime}a)\quad\text{usw.}
 \end{aligned}
 \]
 Man setze
 \[
 \begin{array}{llll}
-\dfrac{b+b'}{-a'}=h',&\dfrac{b'+b''}{a''}=h'',&\dfrac{b''+b'''}{-a'''}=h'''&\text{usw.}\\[6pt]
-\dfrac{{}'b+b}{a}=h,&\dfrac{{}''b+{}'b}{-{}'a}={}'h,&\dfrac{{}'''b+{}''b}{{}''a}={}''h&\text{usw.}
+\dfrac{b+b^{\prime}}{-a^{\prime}}=h^{\prime},&\dfrac{b^{\prime}+b^{\prime\prime}}{a^{\prime\prime}}=h^{\prime\prime},&\dfrac{b^{\prime\prime}+b^{\prime\prime\prime}}{-a^{\prime\prime\prime}}=h^{\prime\prime\prime}&\text{usw.}\\[6pt]
+\dfrac{{}^{\prime}b+b}{a}=h,&\dfrac{{}^{\prime\prime}b+{}^{\prime}b}{-{}^{\prime}a}={}^{\prime}h,&\dfrac{{}^{\prime\prime\prime}b+{}^{\prime\prime}b}{{}^{\prime\prime}a}={}^{\prime\prime}h&\text{usw.}
 \end{array}
 \]
-Dann wird offenbar, wenn die Zahlen $\alpha',\alpha'',\alpha'''$ usw., $\beta',\beta'',\beta'''$ usw. und so weiter (wie in Artikel~177) nach dem folgenden Algorithmus gebildet werden,
+Dann wird offenbar, wenn die Zahlen $\alpha^{\prime},\alpha^{\prime\prime},\alpha^{\prime\prime\prime}$ usw., $\beta^{\prime},\beta^{\prime\prime},\beta^{\prime\prime\prime}$ usw. und so weiter (wie in Artikel~177) nach dem folgenden Algorithmus gebildet werden,
 {\small
 \setlength{\arraycolsep}{3pt}
 \[
 \begin{array}{llll}
-\alpha'=0&\beta'=-1&\gamma'=1&\delta'=h'\\
-\alpha''=\beta'&\beta''=h''\beta'&\gamma''=\delta&\delta''=h''\delta'-1\\
-\alpha'''=\beta''&\beta'''=h'''\beta''-\beta'&\gamma'''=\delta''&\delta'''=h'''\delta''-\delta'\\
-\alpha''''=\beta'''&\beta''''=h''''\beta'''-\beta''&\gamma''''=\delta'''&\delta''''=h''''\delta'''-\delta''
+\alpha^{\prime}=0&\beta^{\prime}=-1&\gamma^{\prime}=1&\delta^{\prime}=h^{\prime}\\
+\alpha^{\prime\prime}=\beta^{\prime}&\beta^{\prime\prime}=h^{\prime\prime}\beta^{\prime}&\gamma^{\prime\prime}=\delta&\delta^{\prime\prime}=h^{\prime\prime}\delta^{\prime}-1\\
+\alpha^{\prime\prime\prime}=\beta^{\prime\prime}&\beta^{\prime\prime\prime}=h^{\prime\prime\prime}\beta^{\prime\prime}-\beta^{\prime}&\gamma^{\prime\prime\prime}=\delta^{\prime\prime}&\delta^{\prime\prime\prime}=h^{\prime\prime\prime}\delta^{\prime\prime}-\delta^{\prime}\\
+\alpha^{\prime\prime\prime\prime}=\beta^{\prime\prime\prime}&\beta^{\prime\prime\prime\prime}=h^{\prime\prime\prime\prime}\beta^{\prime\prime\prime}-\beta^{\prime\prime}&\gamma^{\prime\prime\prime\prime}=\delta^{\prime\prime\prime}&\delta^{\prime\prime\prime\prime}=h^{\prime\prime\prime\prime}\delta^{\prime\prime\prime}-\delta^{\prime\prime}
 \\
 \multicolumn{4}{c}{\text{usw.}}
 \end{array}
@@ -36,24 +36,24 @@ Dann wird offenbar, wenn die Zahlen $\alpha',\alpha'',\alpha'''$ usw., $\beta',\
 $f$ transformiert
 \[
 \begin{array}{@{}rlll@{}}
-\text{in}&f'&\text{durch die Substitution}&\alpha',\ \beta',\ \gamma',\ \delta'\\
-&f''&\mathinner{\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp}&\alpha'',\ \beta'',\ \gamma'',\ \delta''\\
-&f'''&\mathinner{\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp}&\alpha''',\ \beta''',\ \gamma''',\ \delta'''
+\text{in}&f^{\prime}&\text{durch die Substitution}&\alpha^{\prime},\ \beta^{\prime},\ \gamma^{\prime},\ \delta^{\prime}\\
+&f^{\prime\prime}&\mathinner{\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp}&\alpha^{\prime\prime},\ \beta^{\prime\prime},\ \gamma^{\prime\prime},\ \delta^{\prime\prime}\\
+&f^{\prime\prime\prime}&\mathinner{\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp}&\alpha^{\prime\prime\prime},\ \beta^{\prime\prime\prime},\ \gamma^{\prime\prime\prime},\ \delta^{\prime\prime\prime}
 \end{array}
 \]
 \centerline{usw.}
 und alle diese Transformationen sind eigentlich.
 
 \Needspace{24\baselineskip}
-Da ${}'f$ in $f$ durch die eigentliche Substitution $0,-1,1,h$ übergeht (Artikel~158), geht $f$ in ${}'f$ durch die eigentliche Substitution $h,1,-1,0$ über. Aus ähnlichem Grund geht ${}'f$ in ${}''f$ durch die eigentliche Substitution ${}'h,1,-1,0$ über, ${}''f$ in ${}'''f$ durch die eigentliche Substitution ${}''h,1,-1,0$ usw. Daraus folgt nach Artikel~159 auf dieselbe Weise wie in Artikel~177: Werden die Zahlen ${}'\alpha,{}''\alpha,{}'''\alpha$ usw., ${}'\beta,{}''\beta,{}'''\beta$ usw. und so weiter nach dem folgenden Algorithmus gebildet,
+Da ${}^{\prime}f$ in $f$ durch die eigentliche Substitution $0,-1,1,h$ übergeht (Artikel~158), geht $f$ in ${}^{\prime}f$ durch die eigentliche Substitution $h,1,-1,0$ über. Aus ähnlichem Grund geht ${}^{\prime}f$ in ${}^{\prime\prime}f$ durch die eigentliche Substitution ${}^{\prime}h,1,-1,0$ über, ${}^{\prime\prime}f$ in ${}^{\prime\prime\prime}f$ durch die eigentliche Substitution ${}^{\prime\prime}h,1,-1,0$ usw. Daraus folgt nach Artikel~159 auf dieselbe Weise wie in Artikel~177: Werden die Zahlen ${}^{\prime}\alpha,{}^{\prime\prime}\alpha,{}^{\prime\prime\prime}\alpha$ usw., ${}^{\prime}\beta,{}^{\prime\prime}\beta,{}^{\prime\prime\prime}\beta$ usw. und so weiter nach dem folgenden Algorithmus gebildet,
 {\small
 \setlength{\arraycolsep}{3pt}
 \[
 \begin{array}{llll}
-{}'\alpha=h&{}'\beta=1&{}'\gamma=-1&{}'\delta=0\\
-{}''\alpha={}'h\,{}'\alpha-1&{}''\beta={}'\alpha&{}''\gamma={}'h\,{}'\gamma&{}''\delta={}'\gamma\\
-{}'''\alpha={}''h\,{}''\alpha-{}'\alpha&{}'''\beta={}''\alpha&{}'''\gamma={}''h\,{}''\gamma-{}'\gamma&{}'''\delta={}''\gamma\\
-{}''''\alpha={}'''h\,{}'''\alpha-{}''\alpha&{}''''\beta={}'''\alpha&{}''''\gamma={}'''h\,{}'''\gamma-{}''\gamma&{}''''\delta={}'''\gamma
+{}^{\prime}\alpha=h&{}^{\prime}\beta=1&{}^{\prime}\gamma=-1&{}^{\prime}\delta=0\\
+{}^{\prime\prime}\alpha={}^{\prime}h\,{}^{\prime}\alpha-1&{}^{\prime\prime}\beta={}^{\prime}\alpha&{}^{\prime\prime}\gamma={}^{\prime}h\,{}^{\prime}\gamma&{}^{\prime\prime}\delta={}^{\prime}\gamma\\
+{}^{\prime\prime\prime}\alpha={}^{\prime\prime}h\,{}^{\prime\prime}\alpha-{}^{\prime}\alpha&{}^{\prime\prime\prime}\beta={}^{\prime\prime}\alpha&{}^{\prime\prime\prime}\gamma={}^{\prime\prime}h\,{}^{\prime\prime}\gamma-{}^{\prime}\gamma&{}^{\prime\prime\prime}\delta={}^{\prime\prime}\gamma\\
+{}^{\prime\prime\prime\prime}\alpha={}^{\prime\prime\prime}h\,{}^{\prime\prime\prime}\alpha-{}^{\prime\prime}\alpha&{}^{\prime\prime\prime\prime}\beta={}^{\prime\prime\prime}\alpha&{}^{\prime\prime\prime\prime}\gamma={}^{\prime\prime\prime}h\,{}^{\prime\prime\prime}\gamma-{}^{\prime\prime}\gamma&{}^{\prime\prime\prime\prime}\delta={}^{\prime\prime\prime}\gamma
 \\
 \multicolumn{4}{c}{\text{usw.}}
 \end{array}
@@ -63,34 +63,34 @@ so wird $f$ transformiert
 \SourceLeaf{178}
 \[
 \begin{array}{@{}rlll@{}}
-\text{in}&{}'f&\text{durch die Substitution}&{}'\alpha,\ {}'\beta,\ {}'\gamma,\ {}'\delta\\
-&{}''f&\mathinner{\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp}&{}''\alpha,\ {}''\beta,\ {}''\gamma,\ {}''\delta\\
-&{}'''f&\mathinner{\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp}&{}'''\alpha,\ {}'''\beta,\ {}'''\gamma,\ {}'''\delta
+\text{in}&{}^{\prime}f&\text{durch die Substitution}&{}^{\prime}\alpha,\ {}^{\prime}\beta,\ {}^{\prime}\gamma,\ {}^{\prime}\delta\\
+&{}^{\prime\prime}f&\mathinner{\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp}&{}^{\prime\prime}\alpha,\ {}^{\prime\prime}\beta,\ {}^{\prime\prime}\gamma,\ {}^{\prime\prime}\delta\\
+&{}^{\prime\prime\prime}f&\mathinner{\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp}&{}^{\prime\prime\prime}\alpha,\ {}^{\prime\prime\prime}\beta,\ {}^{\prime\prime\prime}\gamma,\ {}^{\prime\prime\prime}\delta
 \end{array}
 \]
 \centerline{usw.}
 und alle diese Transformationen sind eigentlich.
 
-Setzt man $\alpha=1$, $\beta=0$, $\gamma=0$, $\delta=1$, so stehen diese Zahlen zur Form $f$ in derselben Beziehung wie $\alpha',\beta',\gamma',\delta'$ zu $f'$, $\alpha'',\beta'',\gamma'',\delta''$ zu $f''$ usw., ${}'\alpha,{}'\beta,{}'\gamma,{}'\delta$ zu ${}'f$ usw. Durch die Substitution $\alpha,\beta,\gamma,\delta$ geht nämlich die Form $f$ in $f$ über. Die unendlichen Folgen $\alpha',\alpha'',\alpha'''$ usw., ${}'\alpha,{}''\alpha,{}'''\alpha$ usw. lassen sich dann durch Einschieben des Gliedes $\alpha$ so verbinden, dass man sie als eine einzige zusammenhängende, nach beiden Seiten unendliche Folge auffassen kann, die überall demselben Gesetz folgt: $\mathinner{\ldotp\ldotp\ldotp} {}'''\alpha,{}''\alpha,{}'\alpha,\alpha,\alpha',\alpha'',\alpha'''\mathinner{\ldotp\ldotp\ldotp}$. Dieses Gesetz lautet
+Setzt man $\alpha=1$, $\beta=0$, $\gamma=0$, $\delta=1$, so stehen diese Zahlen zur Form $f$ in derselben Beziehung wie $\alpha^{\prime},\beta^{\prime},\gamma^{\prime},\delta^{\prime}$ zu $f^{\prime}$, $\alpha^{\prime\prime},\beta^{\prime\prime},\gamma^{\prime\prime},\delta^{\prime\prime}$ zu $f^{\prime\prime}$ usw., ${}^{\prime}\alpha,{}^{\prime}\beta,{}^{\prime}\gamma,{}^{\prime}\delta$ zu ${}^{\prime}f$ usw. Durch die Substitution $\alpha,\beta,\gamma,\delta$ geht nämlich die Form $f$ in $f$ über. Die unendlichen Folgen $\alpha^{\prime},\alpha^{\prime\prime},\alpha^{\prime\prime\prime}$ usw., ${}^{\prime}\alpha,{}^{\prime\prime}\alpha,{}^{\prime\prime\prime}\alpha$ usw. lassen sich dann durch Einschieben des Gliedes $\alpha$ so verbinden, dass man sie als eine einzige zusammenhängende, nach beiden Seiten unendliche Folge auffassen kann, die überall demselben Gesetz folgt: $\mathinner{\ldotp\ldotp\ldotp} {}^{\prime\prime\prime}\alpha,{}^{\prime\prime}\alpha,{}^{\prime}\alpha,\alpha,\alpha^{\prime},\alpha^{\prime\prime},\alpha^{\prime\prime\prime}\mathinner{\ldotp\ldotp\ldotp}$. Dieses Gesetz lautet
 \[
 \begin{gathered}
-{}'''\alpha+{}'\alpha={}''h\,{}''\alpha,\quad {}''\alpha+\alpha={}'h\,{}'\alpha,\quad {}'\alpha+\alpha'=h\alpha,\\
-\alpha+\alpha''=h'\alpha',\quad \alpha'+\alpha'''=h''\alpha''\text{ usw.}
+{}^{\prime\prime\prime}\alpha+{}^{\prime}\alpha={}^{\prime\prime}h\,{}^{\prime\prime}\alpha,\quad {}^{\prime\prime}\alpha+\alpha={}^{\prime}h\,{}^{\prime}\alpha,\quad {}^{\prime}\alpha+\alpha^{\prime}=h\alpha,\\
+\alpha+\alpha^{\prime\prime}=h^{\prime}\alpha^{\prime},\quad \alpha^{\prime}+\alpha^{\prime\prime\prime}=h^{\prime\prime}\alpha^{\prime\prime}\text{ usw.}
 \end{gathered}
 \]
 oder allgemein (wenn ein rechts geschriebener negativer Index dasselbe bedeuten soll wie ein links geschriebener positiver)
 \[
 \alpha^{m-1}+\alpha^{m+1}=h^m{\alpha^m}
 \]
-Ebenso ist die Folge $\mathinner{\ldotp\ldotp\ldotp} {}''\beta,{}'\beta,\beta,\beta',\beta''\mathinner{\ldotp\ldotp\ldotp}$ zusammenhängend; ihr Gesetz lautet
+Ebenso ist die Folge $\mathinner{\ldotp\ldotp\ldotp} {}^{\prime\prime}\beta,{}^{\prime}\beta,\beta,\beta^{\prime},\beta^{\prime\prime}\mathinner{\ldotp\ldotp\ldotp}$ zusammenhängend; ihr Gesetz lautet
 \[
 \beta^{m-1}+\beta^{m+1}=h^{m+1}\beta^m
 \]
-und sie ist im Wesentlichen mit der vorigen identisch, wobei alle Glieder um eine Stelle verschoben sind: ${}''\beta={}'\alpha$, ${}'\beta=\alpha$, $\beta=\alpha'$ usw. Das Gesetz der zusammenhängenden Folge $\mathinner{\ldotp\ldotp\ldotp\ldotp} {}''\gamma,\allowbreak {}'\gamma,\allowbreak \gamma,\allowbreak \gamma',\allowbreak \gamma''\mathinner{\ldotp\ldotp\ldotp\ldotp\ldotp}$ lautet
+und sie ist im Wesentlichen mit der vorigen identisch, wobei alle Glieder um eine Stelle verschoben sind: ${}^{\prime\prime}\beta={}^{\prime}\alpha$, ${}^{\prime}\beta=\alpha$, $\beta=\alpha^{\prime}$ usw. Das Gesetz der zusammenhängenden Folge $\mathinner{\ldotp\ldotp\ldotp\ldotp} {}^{\prime\prime}\gamma,\allowbreak {}^{\prime}\gamma,\allowbreak \gamma,\allowbreak \gamma^{\prime},\allowbreak \gamma^{\prime\prime}\mathinner{\ldotp\ldotp\ldotp\ldotp\ldotp}$ lautet
 \[
 \gamma^{m-1}+\gamma^{m+1}=h^m{\gamma^m}
 \]
-und das Gesetz von $\mathinner{\ldotp\ldotp\ldotp} {}''\delta,{}'\delta,\delta,\delta',\delta''\mathinner{\ldotp\ldotp\ldotp}$ lautet
+und das Gesetz von $\mathinner{\ldotp\ldotp\ldotp} {}^{\prime\prime}\delta,{}^{\prime}\delta,\delta,\delta^{\prime},\delta^{\prime\prime}\mathinner{\ldotp\ldotp\ldotp}$ lautet
 \[
 \delta^{m-1}+\delta^{m+1}=h^{m+1}\delta^m
 \]
@@ -102,21 +102,21 @@ außerdem gilt allgemein $\delta^m=\gamma^{m+1}$.
 \setlength{\arraycolsep}{4pt}
 \begin{array}{@{}lll@{}}
 \multicolumn{2}{l}{\text{in die Form}}&\text{durch die Substitution}\\
-{}'''''''f&(-10,7,3)&-805,\ -152,\ +143,\ +27\\
-{}''''''f&(3,8,-5)&-152,\ +45,\ +27,\ -8\\
-{}'''''f&(-5,7,6)&+45,\ +17,\ -8,\ -3\\
-{}''''f&(6,5,-9)&+17,\ -11,\ -3,\ +2\\
-{}'''f&(-9,4,7)&-11,\ -6,\ +2,\ +1\\
-{}''f&(7,3,-10)&-6,\ +5,\ +1,\ -1\\
-{}'f&(-10,7,3)&+5,\ +1,\ -1,\ 0\\
+{}^{\prime\prime\prime\prime\prime\prime\prime}f&(-10,7,3)&-805,\ -152,\ +143,\ +27\\
+{}^{\prime\prime\prime\prime\prime\prime}f&(3,8,-5)&-152,\ +45,\ +27,\ -8\\
+{}^{\prime\prime\prime\prime\prime}f&(-5,7,6)&+45,\ +17,\ -8,\ -3\\
+{}^{\prime\prime\prime\prime}f&(6,5,-9)&+17,\ -11,\ -3,\ +2\\
+{}^{\prime\prime\prime}f&(-9,4,7)&-11,\ -6,\ +2,\ +1\\
+{}^{\prime\prime}f&(7,3,-10)&-6,\ +5,\ +1,\ -1\\
+{}^{\prime}f&(-10,7,3)&+5,\ +1,\ -1,\ 0\\
 f&(3,8,-5)&+1,\ 0,\ 0,\ +1\\
-f'&(-5,7,6)&0,\ -1,\ +1,\ -3\\
-f''&(6,5,-9)&-1,\ -2,\ -3,\ -7\\
-f'''&(-9,4,7)&-2,\ +3,\ -7,\ +10\\
-f''''&(7,3,-10)&+3,\ +5,\ +10,\ +17\\
-f'''''&(-10,7,3)&+5,\ -8,\ +17,\ -27\\
-f''''''&(3,8,-5)&-8,\ -45,\ -27,\ -152\\
-f'''''''&(-5,7,6)&-45,\ +143,\ -152,\ +483
+f^{\prime}&(-5,7,6)&0,\ -1,\ +1,\ -3\\
+f^{\prime\prime}&(6,5,-9)&-1,\ -2,\ -3,\ -7\\
+f^{\prime\prime\prime}&(-9,4,7)&-2,\ +3,\ -7,\ +10\\
+f^{\prime\prime\prime\prime}&(7,3,-10)&+3,\ +5,\ +10,\ +17\\
+f^{\prime\prime\prime\prime\prime}&(-10,7,3)&+5,\ -8,\ +17,\ -27\\
+f^{\prime\prime\prime\prime\prime\prime}&(3,8,-5)&-8,\ -45,\ -27,\ -152\\
+f^{\prime\prime\prime\prime\prime\prime\prime}&(-5,7,6)&-45,\ +143,\ -152,\ +483
 \end{array}
 \]
 \centerline{usw.}
@@ -126,14 +126,14 @@ f'''''''&(-5,7,6)&-45,\ +143,\ -152,\ +483
 
 Zu diesem Algorithmus ist Folgendes anzumerken.
 
-1) Alle $a,a',a''$ usw., ${}'a,{}''a$ usw. haben dasselbe Vorzeichen; alle $b,b',b''$ usw., ${}'b,{}''b$ usw. sind positiv. In der Folge $\mathinner{\ldotp\ldotp\ldotp} {}''h,{}'h,h,h',h''\mathinner{\ldotp\ldotp\ldotp\ldotp}$ wechseln die Vorzeichen ab: Sind alle $a,a'$ usw. positiv, so ist $h^m$ oder ${}^m h$ für gerades $m$ positiv und für ungerades $m$ negativ; sind dagegen $a,a'$ usw. negativ, so ist $h^m$ oder ${}^m h$ für gerades $m$ negativ und für ungerades positiv.
+1) Alle $a,a^{\prime},a^{\prime\prime}$ usw., ${}^{\prime}a,{}^{\prime\prime}a$ usw. haben dasselbe Vorzeichen; alle $b,b^{\prime},b^{\prime\prime}$ usw., ${}^{\prime}b,{}^{\prime\prime}b$ usw. sind positiv. In der Folge $\mathinner{\ldotp\ldotp\ldotp} {}^{\prime\prime}h,{}^{\prime}h,h,h^{\prime},h^{\prime\prime}\mathinner{\ldotp\ldotp\ldotp\ldotp}$ wechseln die Vorzeichen ab: Sind alle $a,a^{\prime}$ usw. positiv, so ist $h^m$ oder ${}^m h$ für gerades $m$ positiv und für ungerades $m$ negativ; sind dagegen $a,a^{\prime}$ usw. negativ, so ist $h^m$ oder ${}^m h$ für gerades $m$ negativ und für ungerades positiv.
 
-2) Ist $a$ positiv und damit $h'$ negativ, $h''$ positiv usw., so ist $\alpha''=-1$ negativ, $\alpha'''=h''\alpha''$ negativ und $>\alpha''$ (oder $=\alpha''$, wenn $h''=1$); $\alpha''''=h'''\alpha'''-\alpha''$ positiv und $>\alpha'''$ (weil $h'''\alpha'''$ positiv und $\alpha''$ negativ ist); $\alpha'''''=h''''\alpha''''-\alpha'''$ positiv und $>\alpha''''$ (weil $h''''\alpha''''$ positiv ist) usw. Daraus folgt leicht, dass die Folge $\alpha',\alpha'',\alpha'''$ usw. ins Unendliche wächst und stets zwei positive Vorzeichen auf zwei negative folgen, sodass $\alpha^m$ das Vorzeichen $+,+,-,-$ hat, je nachdem $m\equiv0,1,2,3\ (\mathrm{mod.}\ 4)$. Ist $a$ negativ, so erhält man durch einen ähnlichen Schluss $\alpha''$ negativ, $\alpha'''$ positiv und entweder $>$ oder $=\alpha''$; $\alpha''''$ positiv und $>\alpha'''$; $\alpha'''''$ negativ und $>\alpha''''$ usw.,
+2) Ist $a$ positiv und damit $h^{\prime}$ negativ, $h^{\prime\prime}$ positiv usw., so ist $\alpha^{\prime\prime}=-1$ negativ, $\alpha^{\prime\prime\prime}=h^{\prime\prime}\alpha^{\prime\prime}$ negativ und $>\alpha^{\prime\prime}$ (oder $=\alpha^{\prime\prime}$, wenn $h^{\prime\prime}=1$); $\alpha^{\prime\prime\prime\prime}=h^{\prime\prime\prime}\alpha^{\prime\prime\prime}-\alpha^{\prime\prime}$ positiv und $>\alpha^{\prime\prime\prime}$ (weil $h^{\prime\prime\prime}\alpha^{\prime\prime\prime}$ positiv und $\alpha^{\prime\prime}$ negativ ist); $\alpha^{\prime\prime\prime\prime\prime}=h^{\prime\prime\prime\prime}\alpha^{\prime\prime\prime\prime}-\alpha^{\prime\prime\prime}$ positiv und $>\alpha^{\prime\prime\prime\prime}$ (weil $h^{\prime\prime\prime\prime}\alpha^{\prime\prime\prime\prime}$ positiv ist) usw. Daraus folgt leicht, dass die Folge $\alpha^{\prime},\alpha^{\prime\prime},\alpha^{\prime\prime\prime}$ usw. ins Unendliche wächst und stets zwei positive Vorzeichen auf zwei negative folgen, sodass $\alpha^m$ das Vorzeichen $+,+,-,-$ hat, je nachdem $m\equiv0,1,2,3\ (\mathrm{mod.}\ 4)$. Ist $a$ negativ, so erhält man durch einen ähnlichen Schluss $\alpha^{\prime\prime}$ negativ, $\alpha^{\prime\prime\prime}$ positiv und entweder $>$ oder $=\alpha^{\prime\prime}$; $\alpha^{\prime\prime\prime\prime}$ positiv und $>\alpha^{\prime\prime\prime}$; $\alpha^{\prime\prime\prime\prime\prime}$ negativ und $>\alpha^{\prime\prime\prime\prime}$ usw.,
 \SourceLeaf{180}
-sodass die Folge $\alpha',\alpha'',\alpha'''$ usw. fortwährend wächst und das Glied $\alpha^m$ das Vorzeichen $+,-,-,+$ hat, je nachdem $m\equiv0,1,2,3\ (\mathrm{mod.}\ 4)$.
+sodass die Folge $\alpha^{\prime},\alpha^{\prime\prime},\alpha^{\prime\prime\prime}$ usw. fortwährend wächst und das Glied $\alpha^m$ das Vorzeichen $+,-,-,+$ hat, je nachdem $m\equiv0,1,2,3\ (\mathrm{mod.}\ 4)$.
 
 \Needspace{32\baselineskip}
-3) Auf diese Weise findet man, dass alle vier unendlichen Folgen $\alpha',\alpha'',\alpha'''$ usw., $\gamma,\gamma',\gamma''$ usw.; $\alpha',\alpha,{}'\alpha,{}''\alpha$ usw.; $\gamma,{}'\gamma,{}''\gamma$ usw. fortwährend wachsen, also auch die folgenden, mit ihnen identischen Folgen: $\beta,\beta',\beta''$ usw.; ${}'\delta,\delta,\delta',\delta''$ usw.; $\beta,{}'\beta,{}''\beta$ usw.; ${}'\delta,{}''\delta$ usw. Je nachdem $m\equiv0,1,2,3\ (\mathrm{mod.}\ 4)$, lauten die Vorzeichen
+3) Auf diese Weise findet man, dass alle vier unendlichen Folgen $\alpha^{\prime},\alpha^{\prime\prime},\alpha^{\prime\prime\prime}$ usw., $\gamma,\gamma^{\prime},\gamma^{\prime\prime}$ usw.; $\alpha^{\prime},\alpha,{}^{\prime}\alpha,{}^{\prime\prime}\alpha$ usw.; $\gamma,{}^{\prime}\gamma,{}^{\prime\prime}\gamma$ usw. fortwährend wachsen, also auch die folgenden, mit ihnen identischen Folgen: $\beta,\beta^{\prime},\beta^{\prime\prime}$ usw.; ${}^{\prime}\delta,\delta,\delta^{\prime},\delta^{\prime\prime}$ usw.; $\beta,{}^{\prime}\beta,{}^{\prime\prime}\beta$ usw.; ${}^{\prime}\delta,{}^{\prime\prime}\delta$ usw. Je nachdem $m\equiv0,1,2,3\ (\mathrm{mod.}\ 4)$, lauten die Vorzeichen
 \[
 \begin{array}{ll}
 \text{von }\alpha^m,\quad +\ \pm\ -\ \mp;&\text{von }\beta^m,\quad \pm\ -\ \mp\ +\\[6pt]
@@ -147,19 +147,19 @@ wobei die oberen Vorzeichen für positives $a$, die unteren für negatives $a$ g
 4) In der Bezeichnung von Artikel~27 lässt sich die Größe von $\alpha^m$ usw. bequem so ausdrücken. Man setze
 \[
 \begin{gathered}
-\mp h'=k',\quad \pm h''=k'',\quad \mp h'''=k'''\text{ usw.}\\
-\pm h=k,\quad \mp{}'h={}'k,\quad \pm{}''h={}''k\text{ usw.}
+\mp h^{\prime}=k^{\prime},\quad \pm h^{\prime\prime}=k^{\prime\prime},\quad \mp h^{\prime\prime\prime}=k^{\prime\prime\prime}\text{ usw.}\\
+\pm h=k,\quad \mp{}^{\prime}h={}^{\prime}k,\quad \pm{}^{\prime\prime}h={}^{\prime\prime}k\text{ usw.}
 \end{gathered}
 \]
-sodass alle $k',k''$ usw., $k,{}'k$ usw. positive Zahlen sind:
+sodass alle $k^{\prime},k^{\prime\prime}$ usw., $k,{}^{\prime}k$ usw. positive Zahlen sind:
 {\small
 \setlength{\arraycolsep}{3pt}
 \[
 \begin{array}{ll}
-\alpha^m=\pm[k'',k''',k''''\mathinner{\ldotp\ldotp\ldotp\ldotp} k^{m-1}];&\beta^m=\pm[k'',k''',k''''\mathinner{\ldotp\ldotp\ldotp} {k^m]}\\[6pt]
-\gamma^m=\pm[k',k'',k'''\mathinner{\ldotp\ldotp\ldotp\ldotp\ldotp} k^{m-1}];&\delta^m=\pm[k',k'',k'''\mathinner{\ldotp\ldotp\ldotp\ldotp} k^m]\\[6pt]
-{}^m\alpha=\pm[k,{}'k,{}''k\mathinner{\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp}{}^{m-1}k];&{}^m\beta=\pm[k,{}'k,{}''k\mathinner{\ldotp\ldotp\ldotp\ldotp}{}^{m-2}k]\\[6pt]
-{}^m\gamma=\pm[{}'k,{}''k\mathinner{\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp}{}^{m-1}k];&{}^m\delta=\pm[{}'k,{}''k\mathinner{\ldotp\ldotp\ldotp\ldotp}{}^{m-2}k]
+\alpha^m=\pm[k^{\prime\prime},k^{\prime\prime\prime},k^{\prime\prime\prime\prime}\mathinner{\ldotp\ldotp\ldotp\ldotp} k^{m-1}];&\beta^m=\pm[k^{\prime\prime},k^{\prime\prime\prime},k^{\prime\prime\prime\prime}\mathinner{\ldotp\ldotp\ldotp} {k^m]}\\[6pt]
+\gamma^m=\pm[k^{\prime},k^{\prime\prime},k^{\prime\prime\prime}\mathinner{\ldotp\ldotp\ldotp\ldotp\ldotp} k^{m-1}];&\delta^m=\pm[k^{\prime},k^{\prime\prime},k^{\prime\prime\prime}\mathinner{\ldotp\ldotp\ldotp\ldotp} k^m]\\[6pt]
+{}^m\alpha=\pm[k,{}^{\prime}k,{}^{\prime\prime}k\mathinner{\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp}{}^{m-1}k];&{}^m\beta=\pm[k,{}^{\prime}k,{}^{\prime\prime}k\mathinner{\ldotp\ldotp\ldotp\ldotp}{}^{m-2}k]\\[6pt]
+{}^m\gamma=\pm[{}^{\prime}k,{}^{\prime\prime}k\mathinner{\ldotp\ldotp\ldotp\ldotp\ldotp\ldotp}{}^{m-1}k];&{}^m\delta=\pm[{}^{\prime}k,{}^{\prime\prime}k\mathinner{\ldotp\ldotp\ldotp\ldotp}{}^{m-2}k]
 \end{array}
 \]
 }
@@ -169,8 +169,8 @@ Die \textit{Vorzeichen} müssen aber nach den gerade angegebenen Regeln bestimmt
 \Needspace{8\baselineskip}
 \Article{190}
 
-\textsc{Hilfssatz.} \textit{Bezeichnen $m,\mu,m',n,\nu,n'$ beliebige ganze Zahlen, von denen aber keine der letzten drei $=0$ ist, so behaupte ich: Liegt $\frac{\mu}{\nu}$ streng zwischen $\frac{m}{n}$ und $\frac{m'}{n'}$ und gilt $mn'-nm'={\mp1}$, so ist der Nenner $\nu$ größer als $n$ und $n'$.}
+\textsc{Hilfssatz.} \textit{Bezeichnen $m,\mu,m^{\prime},n,\nu,n^{\prime}$ beliebige ganze Zahlen, von denen aber keine der letzten drei $=0$ ist, so behaupte ich: Liegt $\frac{\mu}{\nu}$ streng zwischen $\frac{m}{n}$ und $\frac{m^{\prime}}{n^{\prime}}$ und gilt $mn^{\prime}-nm^{\prime}={\mp1}$, so ist der Nenner $\nu$ größer als $n$ und $n^{\prime}$.}
 
-\textit{Beweis.} Offenbar liegt $\mu nn'$ zwischen $\nu mn'$ und $\nu nm'$ und unterscheidet sich daher von jeder Grenze um weniger als die Grenzen voneinander; \textit{das heißt}, es gilt $\nu mn'-\nu nm'>\mu nn'-\nu mn'$ und $>\mu nn'-\nu nm'$, oder $\nu>n'(\mu n-\nu m)$ und $>n(\mu n'-\nu m')$. Da $\mu n-\nu m$ sicher nicht $=0$ ist (sonst wäre $\frac{\mu}{\nu}=\frac{m}{n}$, im Widerspruch zur Voraussetzung), auch nicht $\mu n'-\nu m'=0$ (aus ähnlichem Grund), sondern beide mindestens $=1$ sind, folgt $\nu>n'$ und $>n$. \textit{W.\,z.\,b.\,w.}
+\textit{Beweis.} Offenbar liegt $\mu nn^{\prime}$ zwischen $\nu mn^{\prime}$ und $\nu nm^{\prime}$ und unterscheidet sich daher von jeder Grenze um weniger als die Grenzen voneinander; \textit{das heißt}, es gilt $\nu mn^{\prime}-\nu nm^{\prime}>\mu nn^{\prime}-\nu mn^{\prime}$ und $>\mu nn^{\prime}-\nu nm^{\prime}$, oder $\nu>n^{\prime}(\mu n-\nu m)$ und $>n(\mu n^{\prime}-\nu m^{\prime})$. Da $\mu n-\nu m$ sicher nicht $=0$ ist (sonst wäre $\frac{\mu}{\nu}=\frac{m}{n}$, im Widerspruch zur Voraussetzung), auch nicht $\mu n^{\prime}-\nu m^{\prime}=0$ (aus ähnlichem Grund), sondern beide mindestens $=1$ sind, folgt $\nu>n^{\prime}$ und $>n$. \textit{W.\,z.\,b.\,w.}
 
-Also kann $\nu$ offenbar nicht $=1$ sein; \textit{das heißt}, gilt $mn'-nm'=\pm1$, so kann zwischen den Brüchen $\frac{m}{n}$, $\frac{m'}{n'}$ keine ganze Zahl liegen. Daher kann auch die Null nicht zwischen ihnen liegen, \textit{das heißt}, diese Brüche können keine entgegengesetzten Vorzeichen haben.
+Also kann $\nu$ offenbar nicht $=1$ sein; \textit{das heißt}, gilt $mn^{\prime}-nm^{\prime}=\pm1$, so kann zwischen den Brüchen $\frac{m}{n}$, $\frac{m^{\prime}}{n^{\prime}}$ keine ganze Zahl liegen. Daher kann auch die Null nicht zwischen ihnen liegen, \textit{das heißt}, diese Brüche können keine entgegengesetzten Vorzeichen haben.

@@ -165,33 +165,33 @@ Setzt man diese Werte ein, so geht Gleichung 80 über in
 \[
 \begin{aligned}&0=\alpha\beta P+(1-y)(\gamma+(\alpha+\beta-1-\gamma)y)\frac{\mathrm{d}P}{\mathrm{d}y}\\&+(1-y)(y-yy)\frac{\mathrm{dd}P}{\mathrm{d}y^2}\end{aligned}
 \]
-Um aber eine Gleichung von ähnlicher Form wie 80 zu erhalten, setzen wir $P=(1-y)^\mu P'$. Daraus folgt
+Um aber eine Gleichung von ähnlicher Form wie 80 zu erhalten, setzen wir $P=(1-y)^\mu P^{\prime}$. Daraus folgt
 \[
 \begin{aligned}[c]
 \frac{\mathrm{d}P}{\mathrm{d}y}
-&=-\mu(1-y)^{\mu-1}P'+(1-y)^\mu\frac{\mathrm{d}P'}{\mathrm{d}y}\\
+&=-\mu(1-y)^{\mu-1}P^{\prime}+(1-y)^\mu\frac{\mathrm{d}P^{\prime}}{\mathrm{d}y}\\
 \frac{\mathrm{dd}P}{\mathrm{d}y^2}
-&=(\mu\mu-\mu)(1-y)^{\mu-2}P'-2\mu(1-y)^{\mu-1}\frac{\mathrm{d}P'}{\mathrm{d}y}
-\\&\qquad+(1-y)^\mu\frac{\mathrm{dd}P'}{\mathrm{d}y^2}
+&=(\mu\mu-\mu)(1-y)^{\mu-2}P^{\prime}-2\mu(1-y)^{\mu-1}\frac{\mathrm{d}P^{\prime}}{\mathrm{d}y}
+\\&\qquad+(1-y)^\mu\frac{\mathrm{dd}P^{\prime}}{\mathrm{d}y^2}
 \end{aligned}
 \]
 Nach dem Einsetzen dieser Ausdrücke und der Division durch $(1-y)^\mu$ ergibt sich
 \[
 \begin{aligned}[c]
-&0=P'\{\alpha\beta-\mu(\gamma+(\alpha+\beta-1-\gamma)y+y(\mu\mu-\mu)\}\\
-&+\frac{\mathrm{d}P'}{\mathrm{d}y}\{\gamma+(\alpha+\beta-1-\gamma)y-2\mu y\}(1-y)\\
-&+\frac{\mathrm{dd}P'}{\mathrm{d}y^2}\{y-yy\}(1-y)
+&0=P^{\prime}\{\alpha\beta-\mu(\gamma+(\alpha+\beta-1-\gamma)y+y(\mu\mu-\mu)\}\\
+&+\frac{\mathrm{d}P^{\prime}}{\mathrm{d}y}\{\gamma+(\alpha+\beta-1-\gamma)y-2\mu y\}(1-y)\\
+&+\frac{\mathrm{dd}P^{\prime}}{\mathrm{d}y^2}\{y-yy\}(1-y)
 \end{aligned}
 \]
-Bestimmen wir $\mu$ so, dass der Faktor von $P'$ durch $1-y$ teilbar wird. Dies erreicht man, indem man entweder $\mu=\alpha$ oder $\mu=\beta$ setzt. Der erste Wert verwandelt die vorangehende Gleichung in
+Bestimmen wir $\mu$ so, dass der Faktor von $P^{\prime}$ durch $1-y$ teilbar wird. Dies erreicht man, indem man entweder $\mu=\alpha$ oder $\mu=\beta$ setzt. Der erste Wert verwandelt die vorangehende Gleichung in
 \[
-\begin{aligned}&0=\alpha(\beta-\gamma)P'+(\gamma-(\gamma+\alpha+1-\beta)y)\frac{\mathrm{d}P'}{\mathrm{d}y}\\&+(y-yy)\frac{\mathrm{dd}P'}{\mathrm{d}y^2}\end{aligned}
+\begin{aligned}&0=\alpha(\beta-\gamma)P^{\prime}+(\gamma-(\gamma+\alpha+1-\beta)y)\frac{\mathrm{d}P^{\prime}}{\mathrm{d}y}\\&+(y-yy)\frac{\mathrm{dd}P^{\prime}}{\mathrm{d}y^2}\end{aligned}
 \]
 oder
 \[
-\begin{aligned}&0=\alpha(\gamma-\beta)P'-(\gamma-(\gamma-\beta+\alpha+1)y)\frac{\mathrm{d}P'}{\mathrm{d}y}\\&-(y-yy)\frac{\mathrm{dd}P'}{\mathrm{d}y^2}\end{aligned}
+\begin{aligned}&0=\alpha(\gamma-\beta)P^{\prime}-(\gamma-(\gamma-\beta+\alpha+1)y)\frac{\mathrm{d}P^{\prime}}{\mathrm{d}y}\\&-(y-yy)\frac{\mathrm{dd}P^{\prime}}{\mathrm{d}y^2}\end{aligned}
 \]
-die so zu erfüllen ist, dass für $y=0$ die Gleichungen $P'=1$ und $\frac{\mathrm{d}P'}{\mathrm{d}y}=\frac{\alpha(\gamma-\beta)}{\gamma}$ gelten. Daraus folgt aber $P'=F(\alpha,\gamma-\beta,\gamma,y)$, und somit gilt
+die so zu erfüllen ist, dass für $y=0$ die Gleichungen $P^{\prime}=1$ und $\frac{\mathrm{d}P^{\prime}}{\mathrm{d}y}=\frac{\alpha(\gamma-\beta)}{\gamma}$ gelten. Daraus folgt aber $P^{\prime}=F(\alpha,\gamma-\beta,\gamma,y)$, und somit gilt
 \[
 \begin{aligned}&[91]\quad F(\alpha,\beta,\gamma,x)=(1-y)^\alpha F(\alpha,\gamma-\beta,\gamma,y)\\&=(1-x)^{-\alpha}F(\alpha,\gamma-\beta,\gamma,-\tfrac{x}{1-x})\end{aligned}
 \]

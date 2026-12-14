@@ -14,11 +14,11 @@
 \end{center}
 \AGMArticle{1}
 \Needspace{22\baselineskip}
-Es seien $\left\{\begin{array}{l}a,\allowbreak \ a',\allowbreak \ a'',\allowbreak \ a'''\ .\,\allowbreak .\,\allowbreak .\,\allowbreak .\\ b,\allowbreak \ b',\allowbreak \ b'',\allowbreak \ b'''\ .\,\allowbreak .\,\allowbreak .\,\allowbreak .\end{array}\right\}$ zwei Folgen von Größen, die nach der Regel gebildet werden, dass
+Es seien $\left\{\begin{array}{l}a,\allowbreak \ a^{\prime},\allowbreak \ a^{\prime\prime},\allowbreak \ a^{\prime\prime\prime}\ .\,\allowbreak .\,\allowbreak .\,\allowbreak .\\ b,\allowbreak \ b^{\prime},\allowbreak \ b^{\prime\prime},\allowbreak \ b^{\prime\prime\prime}\ .\,\allowbreak .\,\allowbreak .\,\allowbreak .\end{array}\right\}$ zwei Folgen von Größen, die nach der Regel gebildet werden, dass
 ihre entsprechenden Glieder \textit{Mittel} zwischen den vorhergehenden Gliedern sind,
 und zwar die Glieder der oberen Folge arithmetische, die der unteren geometrische Mittel; also
 \[
-\begin{aligned}&a'=\tfrac12(a+b),\quad b'=\surd ab,\\[6pt]&a''=\tfrac12(a'+b'),\quad b''=\surd a'b',\\[6pt]&a'''=\tfrac12(a''+b''),\quad b'''=\surd a''b''\ \mathrm{usw.}\end{aligned}
+\begin{aligned}&a^{\prime}=\tfrac12(a+b),\quad b^{\prime}=\surd ab,\\[6pt]&a^{\prime\prime}=\tfrac12(a^{\prime}+b^{\prime}),\quad b^{\prime\prime}=\surd a^{\prime}b^{\prime},\\[6pt]&a^{\prime\prime\prime}=\tfrac12(a^{\prime\prime}+b^{\prime\prime}),\quad b^{\prime\prime\prime}=\surd a^{\prime\prime}b^{\prime\prime}\ \mathrm{usw.}\end{aligned}
 \]
 Wir nehmen dabei an, dass $a$, $b$ reell und positiv sind und für die Quadratwurzeln
 überall die positiven Werte genommen werden. So können die Folgen beliebig weit fortgesetzt
@@ -26,20 +26,20 @@ werden; alle ihre Glieder sind vollständig bestimmt und haben positive reelle W
 \par
 I. Ist $a=b$, so sind alle Glieder beider Folgen $=a=b$.
 \par
-II. Sind dagegen $a$, $b$ ungleich, so ist $(a'-b')(a'+b')=\tfrac14(a-b)^2$; daraus
-folgt $b'<a'$, und ebenso ist $b''<a''$, $b'''<a'''$ usw., das heißt, jedes Glied der unteren Folge ist kleiner als das entsprechende Glied der oberen. Daher
+II. Sind dagegen $a$, $b$ ungleich, so ist $(a^{\prime}-b^{\prime})(a^{\prime}+b^{\prime})=\tfrac14(a-b)^2$; daraus
+folgt $b^{\prime}<a^{\prime}$, und ebenso ist $b^{\prime\prime}<a^{\prime\prime}$, $b^{\prime\prime\prime}<a^{\prime\prime\prime}$ usw., das heißt, jedes Glied der unteren Folge ist kleiner als das entsprechende Glied der oberen. Daher
 nehmen wir in diesem Fall auch $b<a$ an.
 \par
 \Needspace{13\baselineskip}
-III. Unter derselben Voraussetzung gilt $a'<a$, $b'>b$; $a''<a'$, $b''>b'$ usw.; die obere
+III. Unter derselben Voraussetzung gilt $a^{\prime}<a$, $b^{\prime}>b$; $a^{\prime\prime}<a^{\prime}$, $b^{\prime\prime}>b^{\prime}$ usw.; die obere
 Folge nimmt also beständig ab, die untere beständig zu. Daraus ist ersichtlich,
 dass beide einen Grenzwert haben; diese Grenzwerte lassen sich zweckmäßig mit $a^{\infty}$, $b^{\infty}$ bezeichnen.
 \par
 \Needspace{19\baselineskip}
-IV. Schließlich folgt aus $\frac{a'-b'}{a-b}=\frac{(a-b)}{4(a'+b')}=\frac{a-b}{2(a+b)+4b'}$ die Ungleichung $a'-\nobreak{}b'<\nobreak{}\tfrac12(a-\nobreak{}b)$;
-ebenso ist $a''-b''<\tfrac12(a'-b')$ usw. Daraus folgt, dass $a-b$, $a'-b'$,
+IV. Schließlich folgt aus $\frac{a^{\prime}-b^{\prime}}{a-b}=\frac{(a-b)}{4(a^{\prime}+b^{\prime})}=\frac{a-b}{2(a+b)+4b^{\prime}}$ die Ungleichung $a^{\prime}-\nobreak{}b^{\prime}<\nobreak{}\tfrac12(a-\nobreak{}b)$;
+ebenso ist $a^{\prime\prime}-b^{\prime\prime}<\tfrac12(a^{\prime}-b^{\prime})$ usw. Daraus folgt, dass $a-b$, $a^{\prime}-b^{\prime}$,
 \SourceLeaf{371}
-$a''-b''$, $a'''-b'''$ usw. eine beständig abnehmende Folge bilden, deren
+$a^{\prime\prime}-b^{\prime\prime}$, $a^{\prime\prime\prime}-b^{\prime\prime\prime}$ usw. eine beständig abnehmende Folge bilden, deren
 Grenzwert $=0$ ist. Somit gilt $a^{\infty}=b^{\infty}$, das heißt, die obere und die untere Folge haben denselben
 Grenzwert, wobei die erste stets größer, die zweite stets kleiner bleibt als dieser.
 \par
@@ -64,8 +64,8 @@ so lassen sich ${}^{\prime}\!a$, ${}^{\prime\prime}\!a$, ${}^{\prime\prime\prime
 liegen nun zwei Folgen vor, die sich in beiden Richtungen ins Unendliche fortsetzen lassen:
 \[
 \begin{array}{@{}ll@{}}
-.\,.\,.\,.\ {}^{\prime\prime\prime\prime}\!a,\;{}^{\prime\prime\prime}\!a,\;{}^{\prime\prime}\!a,\;{}^{\prime}\!a,\; a,\; a',\; a'',\; a''',\; a''''\ .\,.\,.\,.\,.&\mathrm{(I)}\\[6pt]
-.\,.\,.\,.\ {}^{\prime\prime\prime\prime}\!b,\;{}^{\prime\prime\prime}\!b,\;{}^{\prime\prime}\!b,\;{}^{\prime}\!b,\; b,\; b',\; b'',\; b''',\; b''''\ .\,.\,.\,.\,.&\mathrm{(II)}
+.\,.\,.\,.\ {}^{\prime\prime\prime\prime}\!a,\;{}^{\prime\prime\prime}\!a,\;{}^{\prime\prime}\!a,\;{}^{\prime}\!a,\; a,\; a^{\prime},\; a^{\prime\prime},\; a^{\prime\prime\prime},\; a^{\prime\prime\prime\prime}\ .\,.\,.\,.\,.&\mathrm{(I)}\\[6pt]
+.\,.\,.\,.\ {}^{\prime\prime\prime\prime}\!b,\;{}^{\prime\prime\prime}\!b,\;{}^{\prime\prime}\!b,\;{}^{\prime}\!b,\; b,\; b^{\prime},\; b^{\prime\prime},\; b^{\prime\prime\prime},\; b^{\prime\prime\prime\prime}\ .\,.\,.\,.\,.&\mathrm{(II)}
 \end{array}
 \]
 \Needspace{32\baselineskip}

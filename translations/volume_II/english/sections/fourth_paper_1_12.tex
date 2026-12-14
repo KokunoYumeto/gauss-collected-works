@@ -30,7 +30,7 @@ It will be better, however, to establish four classes as follows.
 
 Let $A$ be the collection of all biquadratic residues of $p$ between $1$ and $p-1$, inclusive, and let $e$ be any chosen quadratic nonresidue of $p$. Further, let $B$ be the collection of the least positive residues of the products $eA$ modulo $p$, and let $C,D$ respectively be the collections of the least positive residues of the products $eeA$, $e^3A$ modulo $p$. It is then easy to see that the individual numbers in $B$ are distinct, as are those in $C$ and those in $D$; zero cannot occur among any of these numbers. Also, all numbers in $A$ and $C$ are quadratic residues of $p$, while all those in $B$ and $D$ are quadratic nonresidues. Thus neither of the collections $A,C$ can have a number in common with $B$ or $D$. But neither can $A$ have a number in common with $C$, nor $B$ with $D$. For suppose
 
-I. that some number in $A$, say $a$, also occurs in $C$, where it arises from the congruent product $eea'$, with $a'$ a number in $A$. Put $a\equiv\alpha^4$, $a'\equiv\alpha'^4$, and choose an integer $\Theta$ such that $\Theta\alpha'\equiv1$. We then have $ee\alpha'^4\equiv\alpha^4$, and multiplying by $\Theta^4$ gives
+I. that some number in $A$, say $a$, also occurs in $C$, where it arises from the congruent product $eea^{\prime}$, with $a^{\prime}$ a number in $A$. Put $a\equiv\alpha^4$, $a^{\prime}\equiv\alpha^{\prime4}$, and choose an integer $\Theta$ such that $\Theta\alpha^{\prime}\equiv1$. We then have $ee\alpha^{\prime4}\equiv\alpha^4$, and multiplying by $\Theta^4$ gives
 
 \[
 ee\equiv\alpha^4\Theta^4
@@ -39,7 +39,7 @@ ee\equiv\alpha^4\Theta^4
 That is, $ee$ is a biquadratic residue, and hence $e$ a quadratic residue, contrary to the hypothesis.
 
 \SourceLeaf{80}%
-II. Similarly, suppose that a number belongs to both collections $B,D$, arising from the products $ea$, $e^3a'$, with $a,a'$ numbers in $A$. The congruence $ea\equiv e^3a'$ would imply $a\equiv eea'$. We would thus have a number arising from the product $eea'$ that belonged to both $C$ and $A$, which we have just proved impossible.
+II. Similarly, suppose that a number belongs to both collections $B,D$, arising from the products $ea$, $e^3a^{\prime}$, with $a,a^{\prime}$ numbers in $A$. The congruence $ea\equiv e^3a^{\prime}$ would imply $a\equiv eea^{\prime}$. We would thus have a number arising from the product $eea^{\prime}$ that belonged to both $C$ and $A$, which we have just proved impossible.
 
 It is also easy to prove that \emph{all} quadratic residues of $p$ between $1$ and $p-1$, inclusive, must occur either in $A$ or in $C$, and all quadratic nonresidues of $p$ between those limits must occur either in $B$ or in $D$. For
 
@@ -67,7 +67,7 @@ The product of two biquadratic residues is clearly a biquadratic residue: multip
 
 In $B$ lie the residues of the products $A.B$ and $C.D$; in $C$ those of $A.C$, $B.B$ and $D.D$; and finally in $D$ those of $A.D$ and $B.C$.
 
-The proofs are so evident that it suffices to indicate one. Let, for example, $c$ and $d$ be numbers from $C$ and $D$, and put $c\equiv eea$, $d\equiv e^3a'$, with $a,a'$ numbers from $A$. Then $e^4aa'$ is a biquadratic residue, so its least residue belongs to $A$. For the product we have $cd$\relax$\equiv e.e^4aa'$, so its least residue belongs to $B$.
+The proofs are so evident that it suffices to indicate one. Let, for example, $c$ and $d$ be numbers from $C$ and $D$, and put $c\equiv eea$, $d\equiv e^3a^{\prime}$, with $a,a^{\prime}$ numbers from $A$. Then $e^4aa^{\prime}$ is a biquadratic residue, so its least residue belongs to $A$. For the product we have $cd$\relax$\equiv e.e^4aa^{\prime}$, so its least residue belongs to $B$.
 
 We can now also easily decide which class contains a product of several factors. Assign to the classes $A,B,C,D$ the characters $0,1,2,3$, respectively. The character of a product is then either the sum of the characters of its individual factors or the least residue of that sum modulo $4$.
 

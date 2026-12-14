@@ -23,18 +23,18 @@ for even $n$, with the upper or lower sign according as $\frac12n$ is even or od
 \]
 for odd $n$, with the upper or lower sign according as $\frac12(n+1)$ is even or odd.
 
-The function $U'$ does not admit an equally simple general expression. It is nevertheless easily inferred from the very way the quantities $V,V',V''$, etc., are generated that the last term of $U'$, for even $n$, is
+The function $U^{\prime}$ does not admit an equally simple general expression. It is nevertheless easily inferred from the very way the quantities $V,V^{\prime},V^{\prime\prime}$, etc., are generated that the last term of $U^{\prime}$, for even $n$, is
 \[
 =\pm\frac{2\mathbin{.}2\mathbin{.}4\mathbin{.}4\mathbin{.}6\mathbin{.}6\mathinner{.\,.\,.\,.\,.} n\mathbin{.}n}{3\mathbin{.}5\mathbin{.}7\mathbin{.}9\mathbin{.}11\mathbin{.}13\mathinner{.\,.\,.\,.\,.}(2n-1)(2n+1)}
 \]
 with the upper or lower sign according as $\frac12n$ is even or odd.
 
-The function $U''=\varphi W^{(n+1)}-V^{(n+1)}$, whose first term we have already shown how to determine in the preceding article, can also be expanded by a recurrence algorithm, since in general we evidently have
+The function $U^{\prime\prime}=\varphi W^{(n+1)}-V^{(n+1)}$, whose first term we have already shown how to determine in the preceding article, can also be expanded by a recurrence algorithm, since in general we evidently have
 \[
 \begin{aligned}
-\varphi W''-V''&=w'(\varphi W'-V')+v'(\varphi W-V)\\
-\varphi W'''-V'''&=w''(\varphi W''-V'')+v''(\varphi W'-V')\\
-\varphi W''''-V''''&=w'''(\varphi W'''-V''')+v'''(\varphi W''-V'')
+\varphi W^{\prime\prime}-V^{\prime\prime}&=w^{\prime}(\varphi W^{\prime}-V^{\prime})+v^{\prime}(\varphi W-V)\\
+\varphi W^{\prime\prime\prime}-V^{\prime\prime\prime}&=w^{\prime\prime}(\varphi W^{\prime\prime}-V^{\prime\prime})+v^{\prime\prime}(\varphi W^{\prime}-V^{\prime})\\
+\varphi W^{\prime\prime\prime\prime}-V^{\prime\prime\prime\prime}&=w^{\prime\prime\prime}(\varphi W^{\prime\prime\prime}-V^{\prime\prime\prime})+v^{\prime\prime\prime}(\varphi W^{\prime\prime}-V^{\prime\prime})
 \end{aligned}
 \]
 \SourceLeaf{198}
@@ -46,24 +46,24 @@ Thus we find
 \[
 \begin{aligned}
 \varphi W-V&=u^{-1}+\tfrac13u^{-3}+\tfrac15u^{-5}+\tfrac17u^{-7}+\text{etc.}\\
-\varphi W'-V'&=\tfrac13u^{-2}+\tfrac15u^{-4}+\tfrac17u^{-6}+\tfrac19u^{-8}+\text{etc.}\\
-\varphi W''-V''&=\tfrac4{45}u^{-3}+\tfrac8{105}u^{-5}+\tfrac4{63}u^{-7}+\tfrac{112}{2079}u^{-9}+\text{etc.}\\
-\varphi W'''-V'''&=\tfrac4{175}u^{-4}+\tfrac8{315}u^{-6}+\tfrac4{165}u^{-8}+\tfrac{16}{715}u^{-10}+\text{etc.}
+\varphi W^{\prime}-V^{\prime}&=\tfrac13u^{-2}+\tfrac15u^{-4}+\tfrac17u^{-6}+\tfrac19u^{-8}+\text{etc.}\\
+\varphi W^{\prime\prime}-V^{\prime\prime}&=\tfrac4{45}u^{-3}+\tfrac8{105}u^{-5}+\tfrac4{63}u^{-7}+\tfrac{112}{2079}u^{-9}+\text{etc.}\\
+\varphi W^{\prime\prime\prime}-V^{\prime\prime\prime}&=\tfrac4{175}u^{-4}+\tfrac8{315}u^{-6}+\tfrac4{165}u^{-8}+\tfrac{16}{715}u^{-10}+\text{etc.}
 \end{aligned}
 \]
 etc. These series can also be presented as follows:
 \[
 \begin{aligned}
 \varphi W-V&=u^{-1}\left(1+\frac{1\mathbin{.}2}{2\mathbin{.}3}u^{-2}\right.\\[3pt]&\qquad\left.+\frac{1\mathbin{.}2\mathbin{.}3\mathbin{.}4}{2\mathbin{.}4\mathbin{.}3\mathbin{.}5}u^{-4}+\frac{1\mathbin{.}2\mathbin{.}3\mathbin{.}4\mathbin{.}5\mathbin{.}6}{2\mathbin{.}4\mathbin{.}6\mathbin{.}3\mathbin{.}5\mathbin{.}7}u^{-6}+\text{etc.}\right)\\[4pt]
-\varphi W'-V'&=\tfrac13u^{-2}\left(1+\frac{2\mathbin{.}3}{2\mathbin{.}5}u^{-4}\right.\\[3pt]&\qquad\left.+\frac{2\mathbin{.}3\mathbin{.}4\mathbin{.}5}{2\mathbin{.}4\mathbin{.}5\mathbin{.}7}u^{-4}+\frac{2\mathbin{.}3\mathbin{.}4\mathbin{.}5\mathbin{.}6\mathbin{.}7}{2\mathbin{.}4\mathbin{.}6\mathbin{.}5\mathbin{.}7\mathbin{.}9}u^{-6}+\text{etc.}\right)\\[4pt]
-\varphi W''-V''&=\tfrac4{45}u^{-3}\left(1+\frac{3\mathbin{.}4}{2\mathbin{.}7}u^{-2}\right.\\[3pt]&\qquad\left.+\frac{3\mathbin{.}4\mathbin{.}5\mathbin{.}6}{2\mathbin{.}4\mathbin{.}7\mathbin{.}9}u^{-4}+\frac{3\mathbin{.}4\mathbin{.}5\mathbin{.}6\mathbin{.}7\mathbin{.}8}{2\mathbin{.}4\mathbin{.}6\mathbin{.}7\mathbin{.}9\mathbin{.}11}u^{-6}+\text{etc.}\right)\\[4pt]
-\varphi W'''-V'''&=\tfrac4{175}u^{-4}\left(1+\frac{4\mathbin{.}5}{2\mathbin{.}9}u^{-2}\right.\\[3pt]&\qquad\left.+\frac{4\mathbin{.}5\mathbin{.}6\mathbin{.}7}{2\mathbin{.}4\mathbin{.}9\mathbin{.}11}u^{-4}+\frac{4\mathbin{.}5\mathbin{.}6\mathbin{.}7\mathbin{.}8\mathbin{.}9}{2\mathbin{.}4\mathbin{.}6\mathbin{.}9\mathbin{.}11\mathbin{.}13}u^{-6}+\text{etc.}\right)
+\varphi W^{\prime}-V^{\prime}&=\tfrac13u^{-2}\left(1+\frac{2\mathbin{.}3}{2\mathbin{.}5}u^{-4}\right.\\[3pt]&\qquad\left.+\frac{2\mathbin{.}3\mathbin{.}4\mathbin{.}5}{2\mathbin{.}4\mathbin{.}5\mathbin{.}7}u^{-4}+\frac{2\mathbin{.}3\mathbin{.}4\mathbin{.}5\mathbin{.}6\mathbin{.}7}{2\mathbin{.}4\mathbin{.}6\mathbin{.}5\mathbin{.}7\mathbin{.}9}u^{-6}+\text{etc.}\right)\\[4pt]
+\varphi W^{\prime\prime}-V^{\prime\prime}&=\tfrac4{45}u^{-3}\left(1+\frac{3\mathbin{.}4}{2\mathbin{.}7}u^{-2}\right.\\[3pt]&\qquad\left.+\frac{3\mathbin{.}4\mathbin{.}5\mathbin{.}6}{2\mathbin{.}4\mathbin{.}7\mathbin{.}9}u^{-4}+\frac{3\mathbin{.}4\mathbin{.}5\mathbin{.}6\mathbin{.}7\mathbin{.}8}{2\mathbin{.}4\mathbin{.}6\mathbin{.}7\mathbin{.}9\mathbin{.}11}u^{-6}+\text{etc.}\right)\\[4pt]
+\varphi W^{\prime\prime\prime}-V^{\prime\prime\prime}&=\tfrac4{175}u^{-4}\left(1+\frac{4\mathbin{.}5}{2\mathbin{.}9}u^{-2}\right.\\[3pt]&\qquad\left.+\frac{4\mathbin{.}5\mathbin{.}6\mathbin{.}7}{2\mathbin{.}4\mathbin{.}9\mathbin{.}11}u^{-4}+\frac{4\mathbin{.}5\mathbin{.}6\mathbin{.}7\mathbin{.}8\mathbin{.}9}{2\mathbin{.}4\mathbin{.}6\mathbin{.}9\mathbin{.}11\mathbin{.}13}u^{-6}+\text{etc.}\right)
 \end{aligned}
 \]
 \Needspace{19\baselineskip}
 etc. Following this induction, we shall have in general
 \[
-U''=\varphi W^{(n+1)}-V^{(n+1)}\quad\text{equal to the product of}
+U^{\prime\prime}=\varphi W^{(n+1)}-V^{(n+1)}\quad\text{equal to the product of}
 \]
 \[
 \frac{2\mathbin{.}2\mathbin{.}3\mathbin{.}3\mathbin{.}4\mathbin{.}4\mathinner{.\,.\,.\,.\,.}(n+1)\mathbin{.}(n+1)}{3\mathbin{.}3\mathbin{.}5\mathbin{.}5\mathbin{.}7\mathbin{.}7\mathbin{.}9\mathinner{.\,.\,.\,.\,.}(2n+1)(2n+3)}u^{-(n+2)}

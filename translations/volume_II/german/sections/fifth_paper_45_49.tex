@@ -67,7 +67,7 @@ Werden schließlich absolut kleinste Reste $x+yi$ verlangt, so ändern sich dies
 \]
 }
 
-Der zweite Fall, in dem $a,b$ nicht teilerfremd sind, lässt sich leicht auf den vorigen zurückführen. Es sei $\lambda$ der größte gemeinsame Teiler der Zahlen $a,b$, und es sei $a=\lambda a'$, $b=\lambda b'$. Ferner bezeichne $F$ einen beliebigen kleinsten Rest nach dem Modul $\lambda$, wobei der Modul als komplexe Zahl betrachtet wird: Es stelle also eine beliebige Zahl $x+yi$ dar, für die $x,y$ entweder zwischen den Grenzen $0$ und $\lambda$ oder zwischen $-\frac12\lambda$ und $+\frac12\lambda$ liegen, je nachdem, ob es sich um einfach kleinste oder absolut kleinste Reste handelt. Weiter bezeichne $F'$ einen beliebigen kleinsten Rest nach dem Modul $a'+b'i$. Dann stellt $(a'+b'i)F+F'$ einen beliebigen kleinsten Rest nach dem Modul $a+bi$ dar, und ein vollständiges System dieser Reste entsteht, wenn alle Werte von $F$ mit allen Werten von $F'$ kombiniert werden.
+Der zweite Fall, in dem $a,b$ nicht teilerfremd sind, lässt sich leicht auf den vorigen zurückführen. Es sei $\lambda$ der größte gemeinsame Teiler der Zahlen $a,b$, und es sei $a=\lambda a^{\prime}$, $b=\lambda b^{\prime}$. Ferner bezeichne $F$ einen beliebigen kleinsten Rest nach dem Modul $\lambda$, wobei der Modul als komplexe Zahl betrachtet wird: Es stelle also eine beliebige Zahl $x+yi$ dar, für die $x,y$ entweder zwischen den Grenzen $0$ und $\lambda$ oder zwischen $-\frac12\lambda$ und $+\frac12\lambda$ liegen, je nachdem, ob es sich um einfach kleinste oder absolut kleinste Reste handelt. Weiter bezeichne $F^{\prime}$ einen beliebigen kleinsten Rest nach dem Modul $a^{\prime}+b^{\prime}i$. Dann stellt $(a^{\prime}+b^{\prime}i)F+F^{\prime}$ einen beliebigen kleinsten Rest nach dem Modul $a+bi$ dar, und ein vollständiges System dieser Reste entsteht, wenn alle Werte von $F$ mit allen Werten von $F^{\prime}$ kombiniert werden.
 
 \Article{46}
 Zwei komplexe Zahlen heißen teilerfremd, wenn sie außer den Einheiten keine anderen gemeinsamen Teiler besitzen. Sind solche gemeinsamen Teiler vorhanden, so heißen diejenigen größte gemeinsame Teiler, deren Norm am größten ist.
@@ -76,12 +76,12 @@ Liegt die Zerlegung zweier gegebener Zahlen in Primfaktoren vor, so wird der gr�
 \SourceLeaf{128}%
 mehr geben, die größte gemeinsame Teiler zu nennen sind; ihre Norm ist ein Vielfaches der Norm jedes anderen gemeinsamen Teilers.
 
-Liegt die Zerlegung zweier gegebener Zahlen in einfache Faktoren nicht vor, so findet man den größten gemeinsamen Teiler mithilfe eines ähnlichen Algorithmus wie bei reellen Zahlen. Es seien $m,m'$ die beiden gegebenen Zahlen, und durch wiederholte Division bilde man die Folge $m'',m'''$ usw., sodass $m''$ der absolut kleinste Rest von $m$ nach dem Modul $m'$, dann $m'''$ der absolut kleinste Rest von $m'$ nach dem Modul $m''$ ist, und so fort. Bezeichnet man die Normen der Zahlen $m,m',m'',m'''$ usw. der Reihe nach mit $p,p',p'',p'''$ usw., so ist $\frac{p''}{p'}$ die Norm des Quotienten $\frac{m''}{m'}$ und daher nach der Definition eines absolut kleinsten Restes gewiss nicht größer als $\frac12$; dasselbe gilt für $\frac{p'''}{p''}$ usw. Die positiven reellen ganzen Zahlen $p',p'',p'''$ usw. bilden also eine stetig abnehmende Folge, sodass man schließlich notwendig zum Glied $0$ gelangt. Oder, was dasselbe ist: In der Folge $m,m',m'',m'''$ usw. gelangen wir schließlich zu einem Glied, das das vorhergehende ohne Rest teilt. Es sei dies $m^{(n+1)}$, und wir setzen
+Liegt die Zerlegung zweier gegebener Zahlen in einfache Faktoren nicht vor, so findet man den größten gemeinsamen Teiler mithilfe eines ähnlichen Algorithmus wie bei reellen Zahlen. Es seien $m,m^{\prime}$ die beiden gegebenen Zahlen, und durch wiederholte Division bilde man die Folge $m^{\prime\prime},m^{\prime\prime\prime}$ usw., sodass $m^{\prime\prime}$ der absolut kleinste Rest von $m$ nach dem Modul $m^{\prime}$, dann $m^{\prime\prime\prime}$ der absolut kleinste Rest von $m^{\prime}$ nach dem Modul $m^{\prime\prime}$ ist, und so fort. Bezeichnet man die Normen der Zahlen $m,m^{\prime},m^{\prime\prime},m^{\prime\prime\prime}$ usw. der Reihe nach mit $p,p^{\prime},p^{\prime\prime},p^{\prime\prime\prime}$ usw., so ist $\frac{p^{\prime\prime}}{p^{\prime}}$ die Norm des Quotienten $\frac{m^{\prime\prime}}{m^{\prime}}$ und daher nach der Definition eines absolut kleinsten Restes gewiss nicht größer als $\frac12$; dasselbe gilt für $\frac{p^{\prime\prime\prime}}{p^{\prime\prime}}$ usw. Die positiven reellen ganzen Zahlen $p^{\prime},p^{\prime\prime},p^{\prime\prime\prime}$ usw. bilden also eine stetig abnehmende Folge, sodass man schließlich notwendig zum Glied $0$ gelangt. Oder, was dasselbe ist: In der Folge $m,m^{\prime},m^{\prime\prime},m^{\prime\prime\prime}$ usw. gelangen wir schließlich zu einem Glied, das das vorhergehende ohne Rest teilt. Es sei dies $m^{(n+1)}$, und wir setzen
 \[
 \begin{aligned}
-m&=km'+m''\\
-m'&=k'm''+m'''\\
-m''&=k''m'''+m''''
+m&=km^{\prime}+m^{\prime\prime}\\
+m^{\prime}&=k^{\prime}m^{\prime\prime}+m^{\prime\prime\prime}\\
+m^{\prime\prime}&=k^{\prime\prime}m^{\prime\prime\prime}+m^{\prime\prime\prime\prime}
 \end{aligned}
 \]
 und so fort bis zu
@@ -89,60 +89,60 @@ und so fort bis zu
 m^{(n)}=k^{(n)}m^{(n+1)}
 \]
 
-Durchläuft man diese Gleichungen in umgekehrter Reihenfolge, so ergibt sich, dass $m^{(n+1)}$ jedes der vorhergehenden Glieder $m^{(n)}\dotsfour m'',m',m$ teilt. Durchläuft man dieselben Gleichungen dagegen in direkter Reihenfolge, so ist ersichtlich, dass jeder gemeinsame Teiler der Zahlen $m,m'$ auch jedes folgende Glied teilt. Der erste Schluss zeigt, dass $m^{(n+1)}$ ein gemeinsamer Teiler der Zahlen $m,m'$ ist; der zweite, dass dieser Teiler ein größter ist.
+Durchläuft man diese Gleichungen in umgekehrter Reihenfolge, so ergibt sich, dass $m^{(n+1)}$ jedes der vorhergehenden Glieder $m^{(n)}\dotsfour m^{\prime\prime},m^{\prime},m$ teilt. Durchläuft man dieselben Gleichungen dagegen in direkter Reihenfolge, so ist ersichtlich, dass jeder gemeinsame Teiler der Zahlen $m,m^{\prime}$ auch jedes folgende Glied teilt. Der erste Schluss zeigt, dass $m^{(n+1)}$ ein gemeinsamer Teiler der Zahlen $m,m^{\prime}$ ist; der zweite, dass dieser Teiler ein größter ist.
 
-Wird der letzte Rest $m^{(n+1)}$ einer der vier Einheiten $1,-1,i,-i$ gleich, so zeigt dies, dass $m$ und $m'$ teilerfremd sind.
+Wird der letzte Rest $m^{(n+1)}$ einer der vier Einheiten $1,-1,i,-i$ gleich, so zeigt dies, dass $m$ und $m^{\prime}$ teilerfremd sind.
 
 \Article{47}
-Kombiniert man die Gleichungen des vorigen Artikels unter Weglassung der letzten so, dass $m'',\allowbreak m''',\allowbreak m''''\dotsfour\allowbreak m^{(n)}$ eliminiert werden, so entsteht eine Gleichung der Form
+Kombiniert man die Gleichungen des vorigen Artikels unter Weglassung der letzten so, dass $m^{\prime\prime},\allowbreak m^{\prime\prime\prime},\allowbreak m^{\prime\prime\prime\prime}\dotsfour\allowbreak m^{(n)}$ eliminiert werden, so entsteht eine Gleichung der Form
 \[
-m^{(n+1)}=hm+h'm'
+m^{(n+1)}=hm+h^{\prime}m^{\prime}
 \]
 \SourceLeaf{129}%
-wobei $h,h'$ ganze Zahlen sind; und zwar gilt, wenn man die in \emph{Disquiss. Ar.} Artikel 27 eingeführte Bezeichnung verwenden will,
+wobei $h,h^{\prime}$ ganze Zahlen sind; und zwar gilt, wenn man die in \emph{Disquiss. Ar.} Artikel 27 eingeführte Bezeichnung verwenden will,
 \[
 \begin{aligned}
-h&=\pm[k',k'',k'''\dotsfour k^{(n-1)}]\\
-&=\pm[k^{(n-1)},k^{(n-2)}\dotsfour k'',k']\\
-h'&=\mp[k,k',k'',k'''\dotsfour k^{(n-1)}]\\
-&=\mp[k^{(n-1)},k^{(n-2)}\dotsfour k'',k',k]
+h&=\pm[k^{\prime},k^{\prime\prime},k^{\prime\prime\prime}\dotsfour k^{(n-1)}]\\
+&=\pm[k^{(n-1)},k^{(n-2)}\dotsfour k^{\prime\prime},k^{\prime}]\\
+h^{\prime}&=\mp[k,k^{\prime},k^{\prime\prime},k^{\prime\prime\prime}\dotsfour k^{(n-1)}]\\
+&=\mp[k^{(n-1)},k^{(n-2)}\dotsfour k^{\prime\prime},k^{\prime},k]
 \end{aligned}
 \]
 mit den oberen oder unteren Vorzeichen, je nachdem, ob $n$ gerade oder ungerade ist. Diesen Satz sprechen wir folgendermaßen aus:
 
-\emph{Ein größter gemeinsamer Teiler zweier komplexer Zahlen $m,m'$ lässt sich auf die Form $hm+h'm'$ bringen, wobei $h,h'$ ganze Zahlen sind.}
+\emph{Ein größter gemeinsamer Teiler zweier komplexer Zahlen $m,m^{\prime}$ lässt sich auf die Form $hm+h^{\prime}m^{\prime}$ bringen, wobei $h,h^{\prime}$ ganze Zahlen sind.}
 
-Dies gilt offenbar sowohl für den größten gemeinsamen Teiler, zu dem der Algorithmus des vorigen Artikels geführt hat, als auch für seine drei Assoziierten. Für diese sind anstelle der Koeffizienten $h,h'$ entweder $hi,h'i$ oder $-h,-h'$ oder $-hi,-h'i$ zu nehmen.
+Dies gilt offenbar sowohl für den größten gemeinsamen Teiler, zu dem der Algorithmus des vorigen Artikels geführt hat, als auch für seine drei Assoziierten. Für diese sind anstelle der Koeffizienten $h,h^{\prime}$ entweder $hi,h^{\prime}i$ oder $-h,-h^{\prime}$ oder $-hi,-h^{\prime}i$ zu nehmen.
 
-Sind daher die Zahlen $m,m'$ teilerfremd, so lässt sich die folgende Gleichung erfüllen:
+Sind daher die Zahlen $m,m^{\prime}$ teilerfremd, so lässt sich die folgende Gleichung erfüllen:
 \[
-1=hm+h'm'
+1=hm+h^{\prime}m^{\prime}
 \]
 
-Es seien zum Beispiel die Zahlen $31+6i=m$, $11-20i=m'$ gegeben. Hier finden wir
+Es seien zum Beispiel die Zahlen $31+6i=m$, $11-20i=m^{\prime}$ gegeben. Hier finden wir
 \[
 \begin{aligned}
-k&=i,&m''&=+11-5i\\
-k'&=+1-i,&m'''&=+5-4i\\
-k''&=+2,&m''''&=+1+3i\\
-k'''&=-1-2i,&m'''''&=+i\\
-k''''&=+3-i
+k&=i,&m^{\prime\prime}&=+11-5i\\
+k^{\prime}&=+1-i,&m^{\prime\prime\prime}&=+5-4i\\
+k^{\prime\prime}&=+2,&m^{\prime\prime\prime\prime}&=+1+3i\\
+k^{\prime\prime\prime}&=-1-2i,&m^{\prime\prime\prime\prime\prime}&=+i\\
+k^{\prime\prime\prime\prime}&=+3-i
 \end{aligned}
 \]
 und daraus
 \[
 \begin{aligned}
-\relax[k',k'',k''']&=-6-5i\\
-[k,k',k'',k''']&=+4-10i
+\relax[k^{\prime},k^{\prime\prime},k^{\prime\prime\prime}]&=-6-5i\\
+[k,k^{\prime},k^{\prime\prime},k^{\prime\prime\prime}]&=+4-10i
 \end{aligned}
 \]
 und somit
 \[
-m'''''=i=(6+5i)m+(4-10i)m'
+m^{\prime\prime\prime\prime\prime}=i=(6+5i)m+(4-10i)m^{\prime}
 \]
 sowie
 \[
-1=(5-6i)m+(-10-4i)m'
+1=(5-6i)m+(-10-4i)m^{\prime}
 \]
 was sich durch Ausführen der Rechnung bestätigt.
 
@@ -151,7 +151,7 @@ Durch das Vorhergehende ist alles vorbereitet, was zur Theorie der Kongruenzen e
 \SourceLeaf{130}%
 von der für die Arithmetik reeller Zahlen geltenden nicht wesentlich verschieden und in den \emph{Disquisitiones Arithmeticae} ausführlich dargelegt ist, wird es genügen, hier die Hauptpunkte anzuführen.
 
-I. Die Kongruenz $mt\equiv1\ (\mathrm{mod.}\ m')$ ist der unbestimmten Gleichung $mt+m'u=1$ gleichwertig. Wird dieser durch die Werte $t=h,u=h'$ genügt, so wird die allgemeine Lösung der Kongruenz durch $t\equiv h(\mathrm{mod.}\ m')$ dargestellt. Die Bedingung der Lösbarkeit ist, dass der Modul $m'$ mit dem Koeffizienten $m$ keinen gemeinsamen Teiler hat.
+I. Die Kongruenz $mt\equiv1\ (\mathrm{mod.}\ m^{\prime})$ ist der unbestimmten Gleichung $mt+m^{\prime}u=1$ gleichwertig. Wird dieser durch die Werte $t=h,u=h^{\prime}$ genügt, so wird die allgemeine Lösung der Kongruenz durch $t\equiv h(\mathrm{mod.}\ m^{\prime})$ dargestellt. Die Bedingung der Lösbarkeit ist, dass der Modul $m^{\prime}$ mit dem Koeffizienten $m$ keinen gemeinsamen Teiler hat.
 
 II. Die Lösung der Kongruenz $ax+b\equiv c(\mathrm{mod.}\ M)$ in dem Fall, in dem $a,M$ teilerfremd sind, hängt von der Lösung der folgenden ab:
 \[

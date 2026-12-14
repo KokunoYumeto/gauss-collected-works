@@ -5,11 +5,11 @@
 
 \Needspace{8\baselineskip}
 \Article{183}
-\textsc{Problem.} \textit{Given any form $(a,b,a')$ with positive nonsquare determinant $=D$, find a properly equivalent form $(A,B,C)$ in which $B$ is positive and $<\surd D$, and $A$, if positive, or $-A$, if $A$ is negative, lies between $\surd D+B$ and $\surd D-B$.}
+\textsc{Problem.} \textit{Given any form $(a,b,a^{\prime})$ with positive nonsquare determinant $=D$, find a properly equivalent form $(A,B,C)$ in which $B$ is positive and $<\surd D$, and $A$, if positive, or $-A$, if $A$ is negative, lies between $\surd D+B$ and $\surd D-B$.}
 
-\textit{Solution.} We assume the given form does not yet satisfy both conditions; otherwise there would be no need to look for another form. We also note that in a form with \textit{nonsquare} determinant, the first or last term cannot be $=0$ (Article 171, note). Let $b'\equiv-b\ (\mathrm{mod.}\ a')$, lying between the bounds $\surd D$ and $\surd D\mp a'$ (taking the upper sign when $a'$ is positive and the lower when it is negative). That this is possible is easily proved as in Article 3. Put $\frac{b'b'-D}{a'}=a''$, which is an integer because $b'b'-D\equiv bb-D\equiv aa'\equiv0\ (\mathrm{mod.}\ a')$. Now if $a''<a'$, again let $b''\equiv-b'\ (\mathrm{mod.}\ a'')$, lying between $\surd D$ and $\surd D\mp a''$ (according as $a''$ is positive or negative), and $\frac{b''b''-D}{{a''}}=a'''$. If again $a'''<a''$, once more let $b'''\equiv-b''\ (\mathrm{mod.}\ a''')$, lying between $\surd D$ and $\surd D\mp a'''$, and $\frac{b'''b'''-D}{a'''}=a''''$. Continue this operation until the sequence $a',a'',a''',a''''$ etc. reaches a term $a^{m+1}$ no smaller than its predecessor $a^m$. This must eventually happen, since otherwise we would have an infinite sequence of integers that keep decreasing. Then, on putting $a^m=A$, $b^m=B$, $a^{m+1}=C$, the form $(A,B,C)$ satisfies all the conditions.
+\textit{Solution.} We assume the given form does not yet satisfy both conditions; otherwise there would be no need to look for another form. We also note that in a form with \textit{nonsquare} determinant, the first or last term cannot be $=0$ (Article 171, note). Let $b^{\prime}\equiv-b\ (\mathrm{mod.}\ a^{\prime})$, lying between the bounds $\surd D$ and $\surd D\mp a^{\prime}$ (taking the upper sign when $a^{\prime}$ is positive and the lower when it is negative). That this is possible is easily proved as in Article 3. Put $\frac{b^{\prime}b^{\prime}-D}{a^{\prime}}=a^{\prime\prime}$, which is an integer because $b^{\prime}b^{\prime}-D\equiv bb-D\equiv aa^{\prime}\equiv0\ (\mathrm{mod.}\ a^{\prime})$. Now if $a^{\prime\prime}<a^{\prime}$, again let $b^{\prime\prime}\equiv-b^{\prime}\ (\mathrm{mod.}\ a^{\prime\prime})$, lying between $\surd D$ and $\surd D\mp a^{\prime\prime}$ (according as $a^{\prime\prime}$ is positive or negative), and $\frac{b^{\prime\prime}b^{\prime\prime}-D}{{a^{\prime\prime}}}=a^{\prime\prime\prime}$. If again $a^{\prime\prime\prime}<a^{\prime\prime}$, once more let $b^{\prime\prime\prime}\equiv-b^{\prime\prime}\ (\mathrm{mod.}\ a^{\prime\prime\prime})$, lying between $\surd D$ and $\surd D\mp a^{\prime\prime\prime}$, and $\frac{b^{\prime\prime\prime}b^{\prime\prime\prime}-D}{a^{\prime\prime\prime}}=a^{\prime\prime\prime\prime}$. Continue this operation until the sequence $a^{\prime},a^{\prime\prime},a^{\prime\prime\prime},a^{\prime\prime\prime\prime}$ etc. reaches a term $a^{m+1}$ no smaller than its predecessor $a^m$. This must eventually happen, since otherwise we would have an infinite sequence of integers that keep decreasing. Then, on putting $a^m=A$, $b^m=B$, $a^{m+1}=C$, the form $(A,B,C)$ satisfies all the conditions.
 
-\textit{Proof.} I. In the sequence of forms $(a,b,a')$, $(a',b',a'')$, $(a'',b'',a''')$ etc., each is a neighbor of its predecessor; so the last, $(A,B,C)$, is properly equivalent to the first, $(a,b,a')$.
+\textit{Proof.} I. In the sequence of forms $(a,b,a^{\prime})$, $(a^{\prime},b^{\prime},a^{\prime\prime})$, $(a^{\prime\prime},b^{\prime\prime},a^{\prime\prime\prime})$ etc., each is a neighbor of its predecessor; so the last, $(A,B,C)$, is properly equivalent to the first, $(a,b,a^{\prime})$.
 
 II. Since $B$ lies between $\surd D$ and $\surd D\mp A$ (always taking the upper sign when $A$ is positive and the lower when $A$ is negative), putting $\surd D-B=p$, $B-(\surd D\mp A)=q$ clearly makes $p,q$ positive. It is easy to confirm that $qq+2pq+2p\surd D=D+AA-BB$; so $D+AA-BB$ is a positive number, which we put $=r$. Then, since $D=BB-AC$,
 \SourceLeaf{169}
@@ -40,33 +40,33 @@ If we could recognize the equivalence of two \textit{reduced} forms with positiv
 
 6) \textit{Every reduced form $(a,b,c)$ has exactly one reduced neighbor on each side.}
 
-Put $a'=c$, $b'\equiv-b\ (\mathrm{mod.}\ a')$, lying between $\surd D$ and $\surd D\mp a'$\HistoricalNote{*)}{Where there are alternative signs, the upper sign always applies when $a'$ is positive and the lower when $a'$ is negative.}, and $c'=\frac{b'b'-D}{a'}$. Then the form $(a',b',c')$ is a right neighbor of the form $(a,b,c)$. It is also clear that any reduced right neighbor of the form $(a,b,c)$ must be this $(a',b',c')$. That it really is reduced is proved as follows.
+Put $a^{\prime}=c$, $b^{\prime}\equiv-b\ (\mathrm{mod.}\ a^{\prime})$, lying between $\surd D$ and $\surd D\mp a^{\prime}$\HistoricalNote{*)}{Where there are alternative signs, the upper sign always applies when $a^{\prime}$ is positive and the lower when $a^{\prime}$ is negative.}, and $c^{\prime}=\frac{b^{\prime}b^{\prime}-D}{a^{\prime}}$. Then the form $(a^{\prime},b^{\prime},c^{\prime})$ is a right neighbor of the form $(a,b,c)$. It is also clear that any reduced right neighbor of the form $(a,b,c)$ must be this $(a^{\prime},b^{\prime},c^{\prime})$. That it really is reduced is proved as follows.
 
 A) On putting
 \[
-\surd D+b\mp a'=p,\quad\pm a'-(\surd D-b)=q,\quad\surd D-b=r
+\surd D+b\mp a^{\prime}=p,\quad\pm a^{\prime}-(\surd D-b)=q,\quad\surd D-b=r
 \]
 these $p,q,r$ are positive, by (2) above and the definition of a reduced form. Further, put
 \[
-b'-(\surd D\mp a)=q',\quad\surd D-b'=r'
+b^{\prime}-(\surd D\mp a)=q^{\prime},\quad\surd D-b^{\prime}=r^{\prime}
 \]
-Then $q',r'$ are positive, since $b'$ lies between $\surd D$ and $\surd D\mp a'$. Finally, let $b+b'=\pm ma$; then $m$ is an integer. Clearly $p+q'=b+b'$, so $b+b'$, or $\pm ma'$, is positive, and therefore so is $m$. Thus $m-1$ is certainly nonnegative. Further, we get
+Then $q^{\prime},r^{\prime}$ are positive, since $b^{\prime}$ lies between $\surd D$ and $\surd D\mp a^{\prime}$. Finally, let $b+b^{\prime}=\pm ma$; then $m$ is an integer. Clearly $p+q^{\prime}=b+b^{\prime}$, so $b+b^{\prime}$, or $\pm ma^{\prime}$, is positive, and therefore so is $m$. Thus $m-1$ is certainly nonnegative. Further, we get
 \[
-r+q'\pm ma'=2b'\pm a',\quad\text{or}\quad2b'=r+q'\pm(m-1)a'
+r+q^{\prime}\pm ma^{\prime}=2b^{\prime}\pm a^{\prime},\quad\text{or}\quad2b^{\prime}=r+q^{\prime}\pm(m-1)a^{\prime}
 \]
-so $2b'$ and $b'$ must be positive. Since $b'+r'=\surd D$, we have $b'<\surd D$.
+so $2b^{\prime}$ and $b^{\prime}$ must be positive. Since $b^{\prime}+r^{\prime}=\surd D$, we have $b^{\prime}<\surd D$.
 
 \Needspace{9\baselineskip}
 B) Further, we get
 \[
-r\pm ma'=\surd D+b',\quad\text{or}\quad r\pm(m-1)a'=\surd D+b'\mp a'
+r\pm ma^{\prime}=\surd D+b^{\prime},\quad\text{or}\quad r\pm(m-1)a^{\prime}=\surd D+b^{\prime}\mp a^{\prime}
 \]
-so $\surd D+b'\mp a'$ is positive. From this, and since $\pm a'-(\surd D-b')=q'$,
+so $\surd D+b^{\prime}\mp a^{\prime}$ is positive. From this, and since $\pm a^{\prime}-(\surd D-b^{\prime})=q^{\prime}$,
 \SourceLeaf{171}
-and so is positive, $\pm a'$ lies between $\surd D+b'$ and $\surd D-b'$. --- Thus $(a',b',c')$ is a reduced form.
+and so is positive, $\pm a^{\prime}$ lies between $\surd D+b^{\prime}$ and $\surd D-b^{\prime}$. --- Thus $(a^{\prime},b^{\prime},c^{\prime})$ is a reduced form.
 
-The same argument proves that if we put ${}'c=a$, ${}'b\equiv-b\ (\mathrm{mod.}\ {}'c)$, lying between $\surd D$ and $\surd D\pm{}'c$, and ${}'a=\frac{{}'b{}'b-D}{{}'c}$, the form $({}'a,{}'b,{}'c)$ is reduced. Clearly this form is a left neighbor of the form $(a,b,c)$, and no reduced form other than $({}'a,{}'b,{}'c)$ can have this property.
+The same argument proves that if we put ${}^{\prime}c=a$, ${}^{\prime}b\equiv-b\ (\mathrm{mod.}\ {}^{\prime}c)$, lying between $\surd D$ and $\surd D\pm{}^{\prime}c$, and ${}^{\prime}a=\frac{{}^{\prime}b{}^{\prime}b-D}{{}^{\prime}c}$, the form $({}^{\prime}a,{}^{\prime}b,{}^{\prime}c)$ is reduced. Clearly this form is a left neighbor of the form $(a,b,c)$, and no reduced form other than $({}^{\prime}a,{}^{\prime}b,{}^{\prime}c)$ can have this property.
 
 \textit{Example.} The reduced form $(5,11,-14)$, whose determinant $=191$, has the reduced right neighbor $(-14,3,13)$ and the left neighbor $(-22,9,5)$.
 
-7) If the reduced form $(a,b,c)$ has the reduced right neighbor $(a',b',c')$, the reduced form $(c,b,a)$ has the left neighbor $(c',b',a')$. If the reduced form $(a,b,c)$ has the left neighbor $({}'a,{}'b,{}'c)$, the reduced form $(c,b,a)$ has the reduced right neighbor $({}'c,{}'b,{}'a)$. The forms $(-{}'a,{}'b,-{}'c)$, $(-a,b,-c)$, $(-a',b',-c')$ are also reduced, with the second a right neighbor of the first, and the third of the second; or the first a left neighbor of the second, and the second of the third. The same holds for the three forms $(-c',b',-a')$, $(-c,b,-a)$, $(-{}'c,{}'b,-{}'a)$. These facts are so clear that no further discussion is needed.
+7) If the reduced form $(a,b,c)$ has the reduced right neighbor $(a^{\prime},b^{\prime},c^{\prime})$, the reduced form $(c,b,a)$ has the left neighbor $(c^{\prime},b^{\prime},a^{\prime})$. If the reduced form $(a,b,c)$ has the left neighbor $({}^{\prime}a,{}^{\prime}b,{}^{\prime}c)$, the reduced form $(c,b,a)$ has the reduced right neighbor $({}^{\prime}c,{}^{\prime}b,{}^{\prime}a)$. The forms $(-{}^{\prime}a,{}^{\prime}b,-{}^{\prime}c)$, $(-a,b,-c)$, $(-a^{\prime},b^{\prime},-c^{\prime})$ are also reduced, with the second a right neighbor of the first, and the third of the second; or the first a left neighbor of the second, and the second of the third. The same holds for the three forms $(-c^{\prime},b^{\prime},-a^{\prime})$, $(-c,b,-a)$, $(-{}^{\prime}c,{}^{\prime}b,-{}^{\prime}a)$. These facts are so clear that no further discussion is needed.

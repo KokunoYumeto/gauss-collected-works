@@ -2,8 +2,8 @@
 Der Kürze halber setzen wir
 \[
 \begin{aligned}
-(aa+bb+cc)\mathrm{d}t^2+2(aa'+bb'+cc')\mathrm{d}t\mathord{.}\mathrm{d}u&\\
-+(a'a'+b'b'+c'c')\mathrm{d}u^2&=\omega
+(aa+bb+cc)\mathrm{d}t^2+2(aa^{\prime}+bb^{\prime}+cc^{\prime})\mathrm{d}t\mathord{.}\mathrm{d}u&\\
++(a^{\prime}a^{\prime}+b^{\prime}b^{\prime}+c^{\prime}c^{\prime})\mathrm{d}u^2&=\omega
 \end{aligned}
 \]
 \noindent und bemerken, dass die Differentialgleichung \(\omega=0\) \textit{zwei} Integrationen zulässt. Zerlegt man nämlich das Trinom \(\omega\) in zwei Faktoren, die in
@@ -12,8 +12,8 @@ Der Kürze halber setzen wir
 \[
 \begin{aligned}
 0={}&(aa+bb+cc)\mathrm{d}t\\
-&+\bigl\{aa'+bb'+cc'+i\BareRoot{\bigl((aa+bb+cc)(a'a'+b'b'+c'c')}\\
-&\qquad-(aa'+bb'+cc')^2\bigr)\bigr\}\mathrm{d}u
+&+\bigl\{aa^{\prime}+bb^{\prime}+cc^{\prime}+i\BareRoot{\bigl((aa+bb+cc)(a^{\prime}a^{\prime}+b^{\prime}b^{\prime}+c^{\prime}c^{\prime})}\\
+&\qquad-(aa^{\prime}+bb^{\prime}+cc^{\prime})^2\bigr)\bigr\}\mathrm{d}u
 \end{aligned}
 \]
 \noindent entsprechen (wobei \(i\) der Kürze halber für \(\BareRoot{-1}\) geschrieben ist, da man sich leicht davon überzeugt, dass der irrationale Teil des Ausdrucks imaginär werden muss); die andere entspricht einer ganz ähnlichen Gleichung, in der nur \(i\) durch \(-i\) ersetzt wird. Lautet also das Integral der ersten Gleichung
@@ -70,17 +70,17 @@ Man überzeugt sich außerdem leicht davon, dass, wenn zum Beispiel
 \[
 \begin{aligned}
 P+iQ&=f(p+iq)\\
-P-iQ&=f'(p-iq)
+P-iQ&=f^{\prime}(p-iq)
 \end{aligned}
 \]
-\noindent gesetzt werden, die Beschaffenheit der Funktion \(f'\) schon durch die von \(f\) bestimmt ist. Wenn nämlich unter den konstanten Größen, die diese enthalten kann, nur reelle vorkommen, muss die andere Funktion \(f'\) mit \(f\) ganz identisch sein, damit reellen Werten von \(p,q\) stets reelle Werte von \(P,Q\) entsprechen. Andernfalls unterscheidet sich \(f'\) von \(f\) nur darin, dass in den imaginären Elementen von \(f\) anstelle von \(i\) überall das entgegengesetzte \(-i\) gesetzt werden muss.
+\noindent gesetzt werden, die Beschaffenheit der Funktion \(f^{\prime}\) schon durch die von \(f\) bestimmt ist. Wenn nämlich unter den konstanten Größen, die diese enthalten kann, nur reelle vorkommen, muss die andere Funktion \(f^{\prime}\) mit \(f\) ganz identisch sein, damit reellen Werten von \(p,q\) stets reelle Werte von \(P,Q\) entsprechen. Andernfalls unterscheidet sich \(f^{\prime}\) von \(f\) nur darin, dass in den imaginären Elementen von \(f\) anstelle von \(i\) überall das entgegengesetzte \(-i\) gesetzt werden muss.
 
 Man erhält sodann
 \SourceLeaf{203}
 \[
 \begin{aligned}
-P&=\tfrac{1}{2}f(p+iq)+\tfrac{1}{2}f'(p-iq)\\
-iQ&=\tfrac{1}{2}f(p+iq)-\tfrac{1}{2}f'(p-iq)
+P&=\tfrac{1}{2}f(p+iq)+\tfrac{1}{2}f^{\prime}(p-iq)\\
+iQ&=\tfrac{1}{2}f(p+iq)-\tfrac{1}{2}f^{\prime}(p-iq)
 \end{aligned}
 \]
 \noindent oder, was dasselbe ist: Wenn die Funktion \(f\) ganz beliebig gewählt wird (nach Wunsch auch mit konstanten imaginären Elementen), setzt man \(P\) gleich dem reellen Teil und \(iQ\) (bei der zweiten Lösung \(-iQ\)) gleich dem imaginären Teil von \(f(p+iq)\). Daraus werden dann durch Elimination \(T\) und \(U\) als Funktionen von \(t\) und \(u\) dargestellt. Damit ist die gestellte Aufgabe ganz allgemein und vollständig gelöst.

@@ -1,6 +1,6 @@
 \def\BookRunningTitle{Untersuchungen über höhere Arithmetik}
 \input{common.tex}
-\usepackage[ngerman]{babel}
+\IfFileExists{ngerman.ldf}{\usepackage[ngerman]{babel}}{\usepackage[provide=*,ngerman]{babel}}
 \hypersetup{pdftitle={Carl Friedrich Gauss: Untersuchungen über höhere Arithmetik — Band I},pdfauthor={Carl Friedrich Gauss}}
 \begin{document}
 \frontmatter

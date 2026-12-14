@@ -1,0 +1,48 @@
+{
+  "reviewer": "ii_notation",
+  "scope": "Twenty assigned notation leaves; bounded source comparisons only",
+  "source leaves": [
+    21,
+    72,
+    86,
+    91,
+    129,
+    165,
+    216,
+    237,
+    255,
+    256,
+    265,
+    272,
+    276,
+    277,
+    303,
+    315,
+    353,
+    364,
+    365,
+    404
+  ],
+  "PDF": "builds/II/german/II_german.pdf",
+  "historical PDF SHA-256": "495128871fa28e6cd347d5752edf94c5034b34eb857b5d26effadb99a7b945e1",
+  "current PDF SHA-256": "c0a9f71e934c4fa3c49949299dccc97e1c30e2c7c46285db02980bb69161e880",
+  "historical actual band views": 62,
+  "current byte-identical bands carried by exact hash": 61,
+  "changed bands actually reopened": [
+    {
+      "image": "reviews/II/german/s0353_pdf0344_band01.png",
+      "prior SHA-256": "68828749c965a115225abab00a746409d7b4d669adb409f41fb817833f349f58",
+      "current SHA-256": "f97f2cc835f9dc8ce39f674ed21ea57ffdc29a32e8ee10bbf5eeeda8bae2593a"
+    }
+  ],
+  "native crop actually reopened": {
+    "image": "knowledge/CHEATSHEET/cases/G021/II353-top-left-second.png",
+    "SHA-256": "acf37c7797546d8ea4edf6c06bd460bc3f3f2e2e9d84903bb63f8b3aac497845"
+  },
+  "current unique bands covered": 62,
+  "unresolved discrepancies in the assigned scope": 0,
+  "historical review snapshot": "reviews/II/before_353_fix/german",
+  "comparison receipt": "reviews/II/post_353_image_comparison.json",
+  "comparison receipt SHA-256": "af3fc36d8ac8fe8bfbd0e33c8fb5dfcfa308c615ab1e60cec7d9380473774fd3",
+  "current review JSON SHA-256": "c8ed015ff028cf6c9f0611944fc5074306e1045ac51c946949e99003b6725cbb"
+}

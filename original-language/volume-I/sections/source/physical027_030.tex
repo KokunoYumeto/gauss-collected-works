@@ -20,12 +20,12 @@ Sit modulus $=mn$, atque congruentia proposita $ax\equiv b$. Solvatur primo cong
 haec secundum modulum $m$, ponamusque ei satisfieri, si $x\equiv v \ (\mathrm{mod.}\ \frac{m}{\delta})$,
 designante $\delta$ divisorem communem maximum numerorum $m,a$. Iam manifestum est,
 quemvis valorem ipsius $x$ congruentiae $ax\equiv b$ secundum modulum $mn$ satisfacientem
-eidem etiam secundum modulum $m$ satisfacere debere: adeoque in forma $v+\frac{m}{\delta}x'$
-contineri, designante $x'$ numerum indeterminatum, quamvis non vice versa omnes numeri in
-forma $v+\frac{m}{\delta}x'$ contenti congruentiae secundum mod. $mn$ satisfaciant. Quomodo
-autem $x'$ determinari debeat, ut $v+\frac{m}{\delta}x'$ fiat radix congruentiae
-$ax\equiv b \ (\mathrm{mod.}\ mn)$, ex solutione congruentiae $\frac{am}{\delta}x'+av\equiv b\ (\mathrm{mod.}\ mn)$
-deduci potest, cui aequivalet haec $\frac{a}{\delta}x'\equiv\frac{b-av}{m}\ (\mathrm{mod.}\ n)$. Hinc
+eidem etiam secundum modulum $m$ satisfacere debere: adeoque in forma $v+\frac{m}{\delta}x^{\prime}$
+contineri, designante $x^{\prime}$ numerum indeterminatum, quamvis non vice versa omnes numeri in
+forma $v+\frac{m}{\delta}x^{\prime}$ contenti congruentiae secundum mod. $mn$ satisfaciant. Quomodo
+autem $x^{\prime}$ determinari debeat, ut $v+\frac{m}{\delta}x^{\prime}$ fiat radix congruentiae
+$ax\equiv b \ (\mathrm{mod.}\ mn)$, ex solutione congruentiae $\frac{am}{\delta}x^{\prime}+av\equiv b\ (\mathrm{mod.}\ mn)$
+deduci potest, cui aequivalet haec $\frac{a}{\delta}x^{\prime}\equiv\frac{b-av}{m}\ (\mathrm{mod.}\ n)$. Hinc
 colligitur solutionem congruentiae cuiuscunque primi gradus secundum modulum $mn$ reduci
 posse ad solutionem duarum congruentiarum secundum modulum $m$ et $n$. Facile autem
 perspicietur, si $n$ iterum sit productum e duobus factoribus, solutionem congruentiae
@@ -35,15 +35,15 @@ a solutione aliarum congruentiarum, quarum moduli sunt factores illius numeri; h
 si commodum esse videtur, ita semper accipi possunt, ut sint numeri primi.
 
 \emph{Ex.} Si congruentia $19x\equiv 1 \ (\mathrm{mod.}\ 140)$ proponitur: solvatur primo secundum
-modulum $2$, eritque $x\equiv 1\ (\mathrm{mod.}\ 2)$. Ponatur $x=1+2x'$, fietque $38x'\equiv -18\ (\mathrm{mod.}\ 140)$
-cui aequivalet $19x'\equiv -9\ (\mathrm{mod.}\ 70)$. Si haec
+modulum $2$, eritque $x\equiv 1\ (\mathrm{mod.}\ 2)$. Ponatur $x=1+2x^{\prime}$, fietque $38x^{\prime}\equiv -18\ (\mathrm{mod.}\ 140)$
+cui aequivalet $19x^{\prime}\equiv -9\ (\mathrm{mod.}\ 70)$. Si haec
 \SourceLeaf{28}
-iterum secundum modulum $2$ solvitur, fit $x'\equiv 1\ (\mathrm{mod.}\ 2)$ positoque
-$x'=1+2x''$, fit $38x''\equiv -28\ (\mathrm{mod.}\ 70)$ sive $19x''\equiv -14\ (\mathrm{mod.}\ 35)$.
-Haec secundum $5$ soluta dat $x''\equiv 4\ (\mathrm{mod.}\ 5)$, substitutoque $x''=4+5x'''$,
-fit $95x'''\equiv -90\ (\mathrm{mod.}\ 35)$ sive $19x'''\equiv -18\ (\mathrm{mod.}\ 7)$.
-Ex hac tandem sequitur, $x'''\equiv 2\ (\mathrm{mod.}\ 7)$, positoque $x'''=2+7x''''$
-colligitur $x=59+140x''''$; quare $x\equiv 59\ (\mathrm{mod.}\ 140)$ est solutio completa
+iterum secundum modulum $2$ solvitur, fit $x^{\prime}\equiv 1\ (\mathrm{mod.}\ 2)$ positoque
+$x^{\prime}=1+2x^{\prime\prime}$, fit $38x^{\prime\prime}\equiv -28\ (\mathrm{mod.}\ 70)$ sive $19x^{\prime\prime}\equiv -14\ (\mathrm{mod.}\ 35)$.
+Haec secundum $5$ soluta dat $x^{\prime\prime}\equiv 4\ (\mathrm{mod.}\ 5)$, substitutoque $x^{\prime\prime}=4+5x^{\prime\prime\prime}$,
+fit $95x^{\prime\prime\prime}\equiv -90\ (\mathrm{mod.}\ 35)$ sive $19x^{\prime\prime\prime}\equiv -18\ (\mathrm{mod.}\ 7)$.
+Ex hac tandem sequitur, $x^{\prime\prime\prime}\equiv 2\ (\mathrm{mod.}\ 7)$, positoque $x^{\prime\prime\prime}=2+7x^{\prime\prime\prime\prime}$
+colligitur $x=59+140x^{\prime\prime\prime\prime}$; quare $x\equiv 59\ (\mathrm{mod.}\ 140)$ est solutio completa
 congruentiae propositae.
 
 \Article{31}
@@ -128,26 +128,26 @@ detegendi, sed etiam calculum commodius atque concinnius instituendi.
 
 Sint ut supra conditiones propositae, ut sit $z\equiv a\ (\mathrm{mod.}\ A)$,
 $z\equiv b\ (\mathrm{mod.}\ B)$, $z\equiv c\ (\mathrm{mod.}\ C)$. Resolvantur omnes moduli in
-factores inter se primos, $A$ in $A'A''A'''$ etc.; $B$ in $B'B''B'''$ etc. etc. et quidem
-ita ut numeri $A',A''$ etc. $B',B''$ etc. etc. sint aut primi, aut primorum potestates.
+factores inter se primos, $A$ in $A^{\prime}A^{\prime\prime}A^{\prime\prime\prime}$ etc.; $B$ in $B^{\prime}B^{\prime\prime}B^{\prime\prime\prime}$ etc. etc. et quidem
+ita ut numeri $A^{\prime},A^{\prime\prime}$ etc. $B^{\prime},B^{\prime\prime}$ etc. etc. sint aut primi, aut primorum potestates.
 Si vero aliquis numerorum $A,B,C$ etc. iam per se est primus, aut primi potestas, nulla
 resolutione in factores pro hocce opus est. Tum vero ex praecedentibus patescit, pro
-conditionibus propositis hasce substitui posse: $z\equiv a\ (\mathrm{mod.}\ A')$,
-$z\equiv a\ (\mathrm{mod.}\ A'')$, $z\equiv a\ (\mathrm{mod.}\ A''')$ etc.,
-$z\equiv b\ (\mathrm{mod.}\ B')$, $z\equiv b\ (\mathrm{mod.}\ B'')$ etc. etc. Iam nisi omnes
+conditionibus propositis hasce substitui posse: $z\equiv a\ (\mathrm{mod.}\ A^{\prime})$,
+$z\equiv a\ (\mathrm{mod.}\ A^{\prime\prime})$, $z\equiv a\ (\mathrm{mod.}\ A^{\prime\prime\prime})$ etc.,
+$z\equiv b\ (\mathrm{mod.}\ B^{\prime})$, $z\equiv b\ (\mathrm{mod.}\ B^{\prime\prime})$ etc. etc. Iam nisi omnes
 numeri $A,B,C$ etc. fuerint inter se primi, ex.\,gr. si $A$ ad $B$ non primus, manifestum
 est, omnes divisores primos ipsorum $A,B$ diversos esse non posse, sed inter factores
-$A',A'',A'''$ etc. unum aut alterum esse debere, qui inter $B',B'',B'''$ etc. aut aequalem
-aut multiplum aut submultiplum habeat. Si \emph{primo} $A'=B'$, conditiones
-$z\equiv a\ (\mathrm{mod.}\ A')$, $z\equiv b\ (\mathrm{mod.}\ B')$ identicae esse debent,
-sive $a\equiv b\ (\mathrm{mod.}\ A'\ \text{vel}\ B')$, quare alterutra reiici poterit.
-Si vero non $a\equiv b\ (\mathrm{mod.}\ A')$, problema impossibilitatem implicat.
-Si \emph{secundo} $B'$ multiplum ipsius $A'$, conditio $z\equiv a\ (\mathrm{mod.}\ A')$ in
-hac $z\equiv b\ (\mathrm{mod.}\ B')$ contenta esse debet, sive haec
-$z\equiv b\ (\mathrm{mod.}\ A')$ quae ex posteriori deducitur cum priori identica esse
-debet. Unde sequitur conditionem $z\equiv a\ (\mathrm{mod.}\ A')$, nisi alteri repugnet
+$A^{\prime},A^{\prime\prime},A^{\prime\prime\prime}$ etc. unum aut alterum esse debere, qui inter $B^{\prime},B^{\prime\prime},B^{\prime\prime\prime}$ etc. aut aequalem
+aut multiplum aut submultiplum habeat. Si \emph{primo} $A^{\prime}=B^{\prime}$, conditiones
+$z\equiv a\ (\mathrm{mod.}\ A^{\prime})$, $z\equiv b\ (\mathrm{mod.}\ B^{\prime})$ identicae esse debent,
+sive $a\equiv b\ (\mathrm{mod.}\ A^{\prime}\ \text{vel}\ B^{\prime})$, quare alterutra reiici poterit.
+Si vero non $a\equiv b\ (\mathrm{mod.}\ A^{\prime})$, problema impossibilitatem implicat.
+Si \emph{secundo} $B^{\prime}$ multiplum ipsius $A^{\prime}$, conditio $z\equiv a\ (\mathrm{mod.}\ A^{\prime})$ in
+hac $z\equiv b\ (\mathrm{mod.}\ B^{\prime})$ contenta esse debet, sive haec
+$z\equiv b\ (\mathrm{mod.}\ A^{\prime})$ quae ex posteriori deducitur cum priori identica esse
+debet. Unde sequitur conditionem $z\equiv a\ (\mathrm{mod.}\ A^{\prime})$, nisi alteri repugnet
 (in quo casu problema impossibile) reiici posse. Quando omnes conditiones superfluae
-ita reiectae sunt, patet, omnes modulos ex his $A',A'',A'''$ etc., $B',B'',B'''$ etc. etc.
+ita reiectae sunt, patet, omnes modulos ex his $A^{\prime},A^{\prime\prime},A^{\prime\prime\prime}$ etc., $B^{\prime},B^{\prime\prime},B^{\prime\prime\prime}$ etc. etc.
 remanentes inter se primos fore: tum igitur de problematis possibilitate certi esse
 et secundum praecepta ante data procedere possumus.
 

@@ -1,0 +1,3913 @@
+{
+  "reason": "III239 exposed a TeX control word followed by digits that a Unicode regular-expression word boundary omitted. This checks that exact unbraced-superscript risk in all active-overlay TeX files of released I/II.",
+  "volumes": {
+    "I": {
+      "tex files": 265,
+      "broad control-word/digit matches": [
+        {
+          "file": "original-language/volume-I/continuation_native362_483/body.tex",
+          "line": 882,
+          "context": "rime\\prime})=13\\] similiterque \\[p^3+p^{\\prime3}+p^{\\prime\\prime3}=36+34(p+p^{\\prime}+"
+        },
+        {
+          "file": "original-language/volume-I/continuation_native362_483/body.tex",
+          "line": 882,
+          "context": "similiterque \\[p^3+p^{\\prime3}+p^{\\prime\\prime3}=36+34(p+p^{\\prime}+p^{\\prime\\prime})="
+        },
+        {
+          "file": "translations/volume_I/english/sections/seventh_section_351_352.tex",
+          "line": 15,
+          "context": "ime\\prime})=13\\] and similarly \\[p^3+p^{\\prime3}+p^{\\prime\\prime3}=36+34(p+p^{\\prime}+"
+        },
+        {
+          "file": "translations/volume_I/english/sections/seventh_section_351_352.tex",
+          "line": 15,
+          "context": "nd similarly \\[p^3+p^{\\prime3}+p^{\\prime\\prime3}=36+34(p+p^{\\prime}+p^{\\prime\\prime})="
+        },
+        {
+          "file": "translations/volume_I/german/sections/seventh_section_351_352.tex",
+          "line": 15,
+          "context": "rime\\prime})=13\\] sowie ebenso \\[p^3+p^{\\prime3}+p^{\\prime\\prime3}=36+34(p+p^{\\prime}+"
+        },
+        {
+          "file": "translations/volume_I/german/sections/seventh_section_351_352.tex",
+          "line": 15,
+          "context": "sowie ebenso \\[p^3+p^{\\prime3}+p^{\\prime\\prime3}=36+34(p+p^{\\prime}+p^{\\prime\\prime})="
+        }
+      ],
+      "exact omitted unbraced-superscript matches": [],
+      "files": [
+        {
+          "file": "original-language/volume-I/common.tex",
+          "SHA-256": "a45342f488ac51af7a93753088bd17b003b789e63ed10d341901b94c07ad8a6f"
+        },
+        {
+          "file": "original-language/volume-I/continuation_native362_483/body.tex",
+          "SHA-256": "4a2a32ae307e206dc6708d0459ad11187bd3d9f9794972afcf99d25f6cd715b9"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/dedication.tex",
+          "SHA-256": "b2fd54d23338c274e21099512f47a5be826350a7c4c73b55d75d1fe96b9f01c1"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/front_titles.tex",
+          "SHA-256": "a125334701f68a542b836f11b038e89f1a6475dd0bef894e6c75480ee460b577"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical014_018.tex",
+          "SHA-256": "38478e5a8ce60c93818c4730ce1373c251df16c82b29db691167820fad0f4c1c"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical019_022.tex",
+          "SHA-256": "56a3bc50f5d5bd6ea08f8b06551007d35f93adbf2841fb187f27c6551345c5e4"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical023_026.tex",
+          "SHA-256": "c35b5229f0e2967060e172bcc581b8e037829718e7e750d3801fe9979654abd3"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical027_030.tex",
+          "SHA-256": "d69c38fac5d91ff1ddaa476241232f869bebac6f1ecd49559e5fe2fb1881543a"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical031_034.tex",
+          "SHA-256": "386fabbd33d5b341e6697f7d24c8693f6c13ef3bf3f2f69266bae5750195f27c"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical035_038.tex",
+          "SHA-256": "c9e362e413ed99816595ce81407ed54946bb9de46123067e92765dbaba5bc702"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical039_042.tex",
+          "SHA-256": "d0966998765dd64021c6e183d1740b2167a872d05949797c44deea8cd47ca7e3"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical043_046.tex",
+          "SHA-256": "26ad0bf30927b4130e94d0f24765ae351a18c90a5eacab4d16c0bfde2e1453b0"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical047_050.tex",
+          "SHA-256": "3133eb255fe022d55cb5a0417794701f04e8c48a5ab5e7f7e6346f04279dca04"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical051_054.tex",
+          "SHA-256": "938afbb51e454befbf088d64543af6a221df0d339f7f128ed71975737698bcb5"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical055_058.tex",
+          "SHA-256": "91bcbc3a8912d4babeb0f1564518ecf716c0cc4aed2d1814cd774d6b2e14c93b"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical059_062.tex",
+          "SHA-256": "5d7ccbc4a0370e9d23b4bf0cdacc6113eace1cbd11cd718f59664d2c9f1add61"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical063_066.tex",
+          "SHA-256": "182ca570e0a34819c0cc8f69a80e6c0365719e4d71f7d729f1b07ad41e3402e5"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical067_070.tex",
+          "SHA-256": "302211a7691225c8145c555171e8e7adb8453de7f49bbfdf1e977c4f7e5bc60d"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical071_074.tex",
+          "SHA-256": "20fe97db7f2d320cf7b3529904022ce6a5e4f1b6f40dabd64b306038e7c478b2"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical075_078.tex",
+          "SHA-256": "d261f34ba6cde2e184aeb3bf340604ee98bf8fb9ec444d58bca4bf9b394a93db"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical079_082.tex",
+          "SHA-256": "13c28789baf1371840c194c22cf91bb59f5bfd7504fc9a5ca8b9d828bbd94429"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical083_086.tex",
+          "SHA-256": "c47c8c09a84988744ddf6337bfb958c8d967207ca866e39f65e8dfb5ed523f49"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical087_090.tex",
+          "SHA-256": "d666892fea55a545fb7695873edd99bd898dfb3473ba646bf87df09986d0f349"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical091_094.tex",
+          "SHA-256": "15e6dbd97b4db937065eedbda0c77c98dc7f389461f3c17b41ce62ed9686df76"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical095_101.tex",
+          "SHA-256": "928ddf3271d8344b58b4df9dad519bf3836792bcae3e2dacf5511dd1de294329"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical102_111.tex",
+          "SHA-256": "9c5155eca31ded282817a82512401c6dfa79b8f0cd4aadf3f3ba2677a9af25d0"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical112_121.tex",
+          "SHA-256": "cbe221fa645a6c4ba2be8758acc7b5e969c8689423544d2814f4aed82ad6df41"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical122_131.tex",
+          "SHA-256": "af0aca84694119741dbd72c1d8adbd1ce93744299eb36096016a433a19af3395"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical132_141.tex",
+          "SHA-256": "017b9c5a87bf2aba207406988dce8d5fd9bc35a07ee0c10a773ee1b87b631afb"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical142_151.tex",
+          "SHA-256": "0b51bff0e0fce5bfeefae60d18dd40994e4381118b509b8c14bbc8d50a5675f1"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical152_161.tex",
+          "SHA-256": "47ee82aef9864855423ac2d82dfb967bc6cd762ad90e277df2cf868d99c667ab"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical162_171.tex",
+          "SHA-256": "daa124bee52540ff8b39b1a008e42b083c7f4a1275d1fc8fb139f9ec330cda8a"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical172_181.tex",
+          "SHA-256": "f6b9cbf9a71117eda19b63674432dff87a786e54273cdd277cab7ba3c53b6bcc"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical182_191.tex",
+          "SHA-256": "8b8fc7289d283d7223552be84a2fbfee1957bb3dff0b0c698be29e4f3b9eef09"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical192_201.tex",
+          "SHA-256": "4a9a80733b24ccaadb5736dd9730562a946d7290f1c80f0e27ed992f9b29b3cc"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical202_211.tex",
+          "SHA-256": "f9ba4854dc21aed66595a0f48115c4c0e95a4e89292826f9d98a771bbad91909"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical212_221.tex",
+          "SHA-256": "be1028c33507d863c5db133859072661d29e7717a7a2dc0fbdfe77117ef21387"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical222_231.tex",
+          "SHA-256": "268585ea1a2e15b049cb8e1f41ab98fd65e43a6006d51f49194556e5d04d2a64"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical232_241.tex",
+          "SHA-256": "35a0a4a6fa72ccaaf32ace51d48b20c2a18eb726503e97b520c2098ef57dfc3c"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical242_251.tex",
+          "SHA-256": "b28607d94e9dcc503b8004162781383874f2d927eaf2ff4489646695a1f14ef2"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical252_261.tex",
+          "SHA-256": "5163e648350e533eec1ae398d9994297f5cad6c6c93e96e2e48fae2d9037e3b9"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical262_271.tex",
+          "SHA-256": "3e766751caecad4e1104b0ddf06e36d7f30f67a8f0f7af1cb9458dedc34772a4"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical272_281.tex",
+          "SHA-256": "faec5475574586f82ae3879c5263f7e96f9bda6c7afc6bd21ffdf743f962c2e3"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical282_291.tex",
+          "SHA-256": "c7805bce46e95975c47bb6db5f2b54f142d5dbb9c6459f2623d1eb775316118f"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical292_301.tex",
+          "SHA-256": "4716ccb2ecd015734515d8dd4679ce3c793c950bb07ef1f67d206e831dcaad77"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical302_311.tex",
+          "SHA-256": "1405f3409bd5c946b687481d79af349602145c7aaf50689102ad98cade2ca443"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical312_321.tex",
+          "SHA-256": "fa150feef2e858c078af1e97ec0a87556906bc243db50234f7a9c13346ba1a30"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical322_331.tex",
+          "SHA-256": "9d28daf5538d723eda76c6c90299c19d4235d70e1d45f977aa885e4c4e646abb"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical332_341.tex",
+          "SHA-256": "fd1b24ffda1ef9246da73a2fb8fdae3c9cbf6e424f94371b15736011be7cf3b0"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/physical342_351.tex",
+          "SHA-256": "855e4894038939aae8223f469de3f0f869e95eda04b4741d13017b712c614526"
+        },
+        {
+          "file": "original-language/volume-I/sections/source/preface.tex",
+          "SHA-256": "f2f67131b4ef9f30f0aa87dc444d37c35ff8ec12f28b38f690515e37c3423b40"
+        },
+        {
+          "file": "original-language/volume-I/source.tex",
+          "SHA-256": "ec0e92c630832e5b3893b53a53df215b75237a4645fa07236cf2d3d63904b118"
+        },
+        {
+          "file": "original-language/volume-I/work_i352_361/body.tex",
+          "SHA-256": "410a1a66eeeab878328dabeda6c008d21bc512f53b76f76df7e675662bc9456c"
+        },
+        {
+          "file": "translations/volume_I/english/common.tex",
+          "SHA-256": "27c4a4105779e71211184c01f6bdb54751e96b6fe470db2901336641fe1bd3c9"
+        },
+        {
+          "file": "translations/volume_I/english/main.tex",
+          "SHA-256": "1c528bb9e82dac8a517b1ef2ff9acf7ff85008d6868fd1aeb75f3ed982cf7459"
+        },
+        {
+          "file": "translations/volume_I/english/sections/addenda.tex",
+          "SHA-256": "749cb15c690de86ebfeea9b267dfcc9b18baef2c6aac7faf56e9256ac8b6391e"
+        },
+        {
+          "file": "translations/volume_I/english/sections/dedication.tex",
+          "SHA-256": "17495517d87421dca9ffe1c39af9ec14d66172448058d1928467ce953a2497aa"
+        },
+        {
+          "file": "translations/volume_I/english/sections/edition_title.tex",
+          "SHA-256": "37c5e5581a6ebb568fd2c096f38a9c667978d98efd8df70aa6f48847f4ed66bf"
+        },
+        {
+          "file": "translations/volume_I/english/sections/editorial_closing.tex",
+          "SHA-256": "16d126cb8267b6210f2a270cdf5620ad844273d5f82633063c741fb9be422128"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_153_158.tex",
+          "SHA-256": "fb3e1d89201034fd5417615b8b2c95c3767eb39a2d78272174a76d89e57d622c"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_159_162.tex",
+          "SHA-256": "9c6efd8f3dc1759105e64af68e7b2f28bcc94d3835d8852719f98d7b423924d6"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_163_165.tex",
+          "SHA-256": "d1d2f3d890ef630302e0f2de71188eef52d86abe8b094e28843822226bfe82af"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_166_170.tex",
+          "SHA-256": "12112a3e8e1c98b5f46c2e18de2e2ab4eb09d5125a4ec39f1c3f50a056dcc63a"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_171_176.tex",
+          "SHA-256": "ffcd64d9e1106e03051e50ec14f9051d0fde6ceb9117afdafec9a68501255c7f"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_177_181.tex",
+          "SHA-256": "2e6dc21d617a5a1082eab53f6ca467240f1076c793471c697fd5a152d6c093ac"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_182.tex",
+          "SHA-256": "befb7738bc05572e6036ce21bf4568be2906a40e01ca23bee8d0e6c5d8c5dd71"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_183_184.tex",
+          "SHA-256": "8b98355aa446fcd8a9fd277b84311430d5a863be74839266d064bdb02d010219"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_185_187.tex",
+          "SHA-256": "4f3f68a36bab23db62df947669a32d176dc35d4f3c77d2c0b5288a3ac8ae3636"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_188_190.tex",
+          "SHA-256": "df33c4ea601721917228dcf2a76a3b97921fc3c5934f47f53532d808bab16bf8"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_191_192.tex",
+          "SHA-256": "57e0f93017efeccbc712b37c13aa763ad812f821f21674b8a51c772c6624ca53"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_193.tex",
+          "SHA-256": "1792801c60c6bda1e18737318887b958b9a458db928168a9f3b98656ad3d39df"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_194_196.tex",
+          "SHA-256": "4f2dc789caaf471299bf07f5301d803289b4247a8f449ad268a9e7fb2987124c"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_197_200.tex",
+          "SHA-256": "e83c2f950d17c7a8f323f419a00eab21ca7c6e3f3c53a245dcbe1f7de9df6cae"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_201_202.tex",
+          "SHA-256": "1b3cd597e2ca15689544eea6de034a38a5c3f51f2f05d628167c89b6fa0fd9ca"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_203_205.tex",
+          "SHA-256": "dbf3c8ddfb71674d2f21028ead53d5c5bc2ff64cee58b9174ae7c20db79338d8"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_206_207.tex",
+          "SHA-256": "0a6da6ea222bf77e7a0f2bf40f6cb051ccb0c81f9f3348a4bf94344fe7eb0fa7"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_208_211.tex",
+          "SHA-256": "6c34b80fb7f805b1cf6d008f40f9161dbd458271ba23bb42db882863b4af2ca1"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_212.tex",
+          "SHA-256": "e9b7085c1f24dbea43f58947016e17fd53865ea42fdb937894baf3e9103de34b"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_213_214.tex",
+          "SHA-256": "9c196735a17ff4c3b8c0db48f7f854e5d5252924a4b98d213ab56d3965a9557d"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_215.tex",
+          "SHA-256": "2007a8bf4e2b5571437e8259bb60a4adfe0de1480a3f4a7d36007bf4bc2782b3"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_216.tex",
+          "SHA-256": "86760fbd4a4024261e9e76044fb8f6720a90c98884624a8211aa3dc90ba01a48"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_217_221.tex",
+          "SHA-256": "6fa4370e5e017afc8faadcb1f50f5849bd74d4de7680e1c7698c34215053f144"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_222_225.tex",
+          "SHA-256": "313003ecf14542bc3db46730df509f94c086b49ddca0998fa54f52ca53865254"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_226_230.tex",
+          "SHA-256": "1145aa0cd0d0f551a393be086a59aab28a66d32ce80a9663772510859ed90559"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_231_232.tex",
+          "SHA-256": "9f45966260c4281edd4f69eb9214c7845d3ca55be2765b3da966dc904d491086"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_233_234.tex",
+          "SHA-256": "657a33edb07089a0b2cb535b1f902f7c1610dc0a31f785e3853ab922407db71e"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_235.tex",
+          "SHA-256": "f0ca1351882cfac4d4074c14e42189fd6348b2bf167e7b8ff44167795ea0f652"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_236.tex",
+          "SHA-256": "47b6a202f4e99b68207f8c527eed131605f2931f77330ad8054235f383cf473c"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_237_239.tex",
+          "SHA-256": "7e4824a55f6fd33815c2ceb488e57da392bf7fae18cca901abeec785f26674c8"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_240_241.tex",
+          "SHA-256": "98cc95dc854ebdd21458ebd053e0fe3f06bf67a7a7847e79c8e4ad332ad728ca"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_242_243.tex",
+          "SHA-256": "659da44b0158e2cb3cac099e4a39b0498307b3414f4b265d170ba5bdc7fd8e00"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_244_245.tex",
+          "SHA-256": "1442003f7a8453c7b04e9e5c7d413f15cf6445207fcf7cb35be40b83d36daec4"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_246_248.tex",
+          "SHA-256": "99d4ea16d88a693f721e92568f1980649670fbd93107785bcccc16c807fec818"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_249_252.tex",
+          "SHA-256": "6141ffb1c11403ee0fb5fda2090271c998b19b7520e6030c5ac34e685566bca1"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_253_255.tex",
+          "SHA-256": "9d61a22d8d29824b9617c7228f4a83de99c4478e628cbcd20a50350225c3c277"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_256.tex",
+          "SHA-256": "9f06dabbb5b2f59ef756011115aa374ac11ce6161cdd76697d777558ef232c48"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_257.tex",
+          "SHA-256": "f99e35f13dda854f079076f6ffaeac733066eaf73277144e732da717e83d91a8"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_258_260.tex",
+          "SHA-256": "f1c54fc3d3cdd20024b9546cfd4cf9a293fd4fa6b8deb11d18385b08248b5d6a"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_261_263.tex",
+          "SHA-256": "4d5188429d5caa75d3019c23c1adb5d3bd5c49098f4580d5b2fd461068b99ad3"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_264_265.tex",
+          "SHA-256": "dff14fdf6679baa4b68e5cc7d28db8724fa0d3bfa95af6f1d4f535acdc8e4ca4"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_266_270.tex",
+          "SHA-256": "34b3726df4b0196edb3572802c491c766bd32423bd7ec2a09229642a64ce04ed"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_271.tex",
+          "SHA-256": "050543adc20e8e9d8f5e11965cf7e0c5ef28e2aee13991c15db8b27699b0bb10"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_272.tex",
+          "SHA-256": "d08bedafd83f9f842021d9f35eb0144d9b5365d9927647cf46d21ae10c449a6e"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_273_276.tex",
+          "SHA-256": "502b1a05e5fc8a9a3822c6a02b96f7f52a1f4acd5e43317ad0a72a80dd5606eb"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_277_279.tex",
+          "SHA-256": "0b709cabed7cabb216cb1d365f8068b9fa0bf40db8986cdf8879a975aabbe879"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_280_281.tex",
+          "SHA-256": "33c5b3b2a50e0b0c89518659c568e8aae1f60c750d1d194ba625b9fbf45f4240"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_282.tex",
+          "SHA-256": "42bb9b1cea15081f79324a5299ceb2418cc6d5f66dfb345b062954bc33dacc16"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_283_284.tex",
+          "SHA-256": "d3157c97db7dc75f1f402955572c7261fbc7241cec3984241e8d9c1453c25426"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_285_286.tex",
+          "SHA-256": "fd621f30683d1e133299d44467aa28018ca83e2eaa6267a264fe12f997cf0f0c"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_287_288.tex",
+          "SHA-256": "c264911aeb42ea0b7fe5e6413a0bb69c45cc05141a83a8ec32093b96938fff60"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_289_291.tex",
+          "SHA-256": "38b8c0008de0b6fa9a4661c8194248d0f39b77bf811d5373c979ebeb02c9874e"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_292_293.tex",
+          "SHA-256": "8f007702865803721bb3ed9bc0da563c853e4fd6ad882dd4fad2b3dd5f923267"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_294_296.tex",
+          "SHA-256": "88f469c1bb88da98c7f0731b680cda8b18b9b533b107414b8abab718744ba939"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_297.tex",
+          "SHA-256": "22014a291aa042f284db4af6259a21fbb3ccfbe899ca96cbb642d638f795d42e"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_298_300.tex",
+          "SHA-256": "eedfdabc1ff5ef972629d80f009500d7610926b3f30ec868d51a8a194ceb6a49"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_301_302.tex",
+          "SHA-256": "78f222a8e97f85bf33877b6129788a7a94082df33af415692aea439c29e11f91"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_303_305.tex",
+          "SHA-256": "8c8fd3d8328c86daff15957efc29e75958923f16f32aa25dcdffd13947bb8be9"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fifth_section_306_307.tex",
+          "SHA-256": "dab229b80d4dc0929ae29c2a3c1736d67bf91470f4550d2a1ef716ab1a2203fe"
+        },
+        {
+          "file": "translations/volume_I/english/sections/first_section.tex",
+          "SHA-256": "8bf4af2e4d555dde5a108afb623e75ee8cf14dc919dd5d8d16f0ad5e77dd76c1"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fourth_section_112_120.tex",
+          "SHA-256": "1e0127dc04ff92007aef3cc4ec63a77b7c3663af6130ec2075250c4cd17398ff"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fourth_section_121_129.tex",
+          "SHA-256": "970b6741e1b1a6a25324d5f31bfc4188723b4907826ebc890835c5e4a1f260cc"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fourth_section_130_134.tex",
+          "SHA-256": "4daedbb68f6e701fb406f62251a4f09b5ba56a565f98b01f73fdbfd98138a73e"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fourth_section_135_144.tex",
+          "SHA-256": "df9c13d03de648b656f28403a406fff04e8638694170e4f124e0b93670f3e06a"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fourth_section_145_152.tex",
+          "SHA-256": "cb6d470fe462e09cce9acdd7773f62e6697667736b85da4b8459d1169c566ca3"
+        },
+        {
+          "file": "translations/volume_I/english/sections/fourth_section_94_111.tex",
+          "SHA-256": "632a3fa75d78f9e39bbd2d3366e47db87fb8698af9b2ba6a716486079bdded2f"
+        },
+        {
+          "file": "translations/volume_I/english/sections/front_titles.tex",
+          "SHA-256": "3a1a8f7b4c16b2c69a0ab0952621a782f954b137f1d666d8638c0e50efb088b3"
+        },
+        {
+          "file": "translations/volume_I/english/sections/historical_contents.tex",
+          "SHA-256": "deab1d822c2c0116e0c1771a6d37e6723736ad7c3239d839ca3c657e1900345d"
+        },
+        {
+          "file": "translations/volume_I/english/sections/manuscript_appendix.tex",
+          "SHA-256": "600467ef88749e95fb8d052db49cf3c2fde82867e4fccb46bae3f5d093433d38"
+        },
+        {
+          "file": "translations/volume_I/english/sections/preface.tex",
+          "SHA-256": "197260088d8de19d5cd8fcfdf52da1f0b785a039c6cb95346e79edf908392ea2"
+        },
+        {
+          "file": "translations/volume_I/english/sections/second_section_13_20.tex",
+          "SHA-256": "9283ba884316015d532d39d9d4191afd6d3b583f0638536c57d210c24524b3a3"
+        },
+        {
+          "file": "translations/volume_I/english/sections/second_section_21_29.tex",
+          "SHA-256": "e5bda90735d5c5eda50b2f224663373dcf3b01e9e934e6d6ecea7842deea5d25"
+        },
+        {
+          "file": "translations/volume_I/english/sections/second_section_30_37.tex",
+          "SHA-256": "2789b17bf5f37a5464c0505dcd3509c54d9b09e05f322977d5a33fcfec28da85"
+        },
+        {
+          "file": "translations/volume_I/english/sections/second_section_38_44.tex",
+          "SHA-256": "cfe1370609d8944c18c4ab4a04ba5861dd6e7c6460330a8de15f64d44f4037d2"
+        },
+        {
+          "file": "translations/volume_I/english/sections/seventh_section_335_340.tex",
+          "SHA-256": "c54a3f2f2ac23a78348f90545ae1b290d0436546b39e2a71fcfd5155fe0a3e19"
+        },
+        {
+          "file": "translations/volume_I/english/sections/seventh_section_341_344.tex",
+          "SHA-256": "4d7d784e336ccf80c3d94a25864d2978db9873cdc5edf88dc21c83e7cc0ea52d"
+        },
+        {
+          "file": "translations/volume_I/english/sections/seventh_section_345_346.tex",
+          "SHA-256": "eaa41ce9b540cdc7fe2d602f8b39ede5134e906db3a2f89cd015c32cceafa0fc"
+        },
+        {
+          "file": "translations/volume_I/english/sections/seventh_section_347_350.tex",
+          "SHA-256": "15cf9cf6e8fa7e810d515daca1e2d161e12b3fa191362c54e24c24cc97e98514"
+        },
+        {
+          "file": "translations/volume_I/english/sections/seventh_section_351_352.tex",
+          "SHA-256": "2395b834c22e70b62c174ac3ca070f4ebd0e1483e0e0921296d0463b7ed8345c"
+        },
+        {
+          "file": "translations/volume_I/english/sections/seventh_section_353_354.tex",
+          "SHA-256": "89d2bbe06248b06a01c5a812fcdbcce93f7f2fb5431e757a58ca1083e77f023e"
+        },
+        {
+          "file": "translations/volume_I/english/sections/seventh_section_355_356.tex",
+          "SHA-256": "b2ced67b48045e6afee3041e1042b420dfa5802767018453520f438b05800928"
+        },
+        {
+          "file": "translations/volume_I/english/sections/seventh_section_357_358.tex",
+          "SHA-256": "f766da5ea4c10b67b425c7721b8e3d5f5687c7cce4804c87094abb55d0cbc0c0"
+        },
+        {
+          "file": "translations/volume_I/english/sections/seventh_section_359_360.tex",
+          "SHA-256": "55fa2f71a06e049050d852f58853d6d8cb2c8398908a76e63ccc9ca2ff691ab0"
+        },
+        {
+          "file": "translations/volume_I/english/sections/seventh_section_361_362.tex",
+          "SHA-256": "591d429d15d598c0cc94ffed27debb0be157afdaff0094d3b6fae565336e1834"
+        },
+        {
+          "file": "translations/volume_I/english/sections/seventh_section_363_364.tex",
+          "SHA-256": "ec0b7be38259d4c93fe15aea02e9b08c075366762fc5d32ffc1e60e51bf1d6d5"
+        },
+        {
+          "file": "translations/volume_I/english/sections/seventh_section_365_366.tex",
+          "SHA-256": "39e93f5b439d3be9bd87ca74b5d66e047f4527e9b68867c932e62f5e39aff899"
+        },
+        {
+          "file": "translations/volume_I/english/sections/sixth_section_308_311.tex",
+          "SHA-256": "7ef923fd052bc60836ea96b5c1dba8dbc1c80d88db751f1984ce27f836ec90ec"
+        },
+        {
+          "file": "translations/volume_I/english/sections/sixth_section_312_315.tex",
+          "SHA-256": "d97deb45582bede85688ead88f057b6f68a2e5318d1861245a93dae16925c7a1"
+        },
+        {
+          "file": "translations/volume_I/english/sections/sixth_section_316_318.tex",
+          "SHA-256": "1511884940172d7bcb4c1bf1ad70daa8945edd23a5f9f441a47b47b79dd1ff70"
+        },
+        {
+          "file": "translations/volume_I/english/sections/sixth_section_319_322.tex",
+          "SHA-256": "e5a5ca8752b7058b3f079e9dcc5c9f9c264bac1f4959dd96a655e258dd544119"
+        },
+        {
+          "file": "translations/volume_I/english/sections/sixth_section_323_325.tex",
+          "SHA-256": "5271e96951e061db67a2678bf87f2910d7f0a50d3cfa36271d98890d4df25eb2"
+        },
+        {
+          "file": "translations/volume_I/english/sections/sixth_section_326_328.tex",
+          "SHA-256": "311da9082e6eca78b81c36eabb51661aaf27b7d0c3fe00217873ce80e9764db7"
+        },
+        {
+          "file": "translations/volume_I/english/sections/sixth_section_329_330.tex",
+          "SHA-256": "bc202a4fd1330ce2c39d01ac3576176ceea40f0f1ff9971a78fe6921f7a9d629"
+        },
+        {
+          "file": "translations/volume_I/english/sections/sixth_section_331_334.tex",
+          "SHA-256": "80abb456b44d27c318ef024b3833dc03ef1cc96c66ca01fa22cec3cceb167c92"
+        },
+        {
+          "file": "translations/volume_I/english/sections/table_III.tex",
+          "SHA-256": "4d1a3f8ec61c875d1e83e2afed7d0d1d0d01e8ff4b2c8402cc14e52598b79227"
+        },
+        {
+          "file": "translations/volume_I/english/sections/tables_I_II.tex",
+          "SHA-256": "1abff12c717910f0a6c1708232fccdd169e53f97ce98c768a2cfcf5a3fe2fffa"
+        },
+        {
+          "file": "translations/volume_I/english/sections/third_section_45_60.tex",
+          "SHA-256": "a5096f395fb9b934f5c692d8c114035dc7e78b6b124132778af775dafe899603"
+        },
+        {
+          "file": "translations/volume_I/english/sections/third_section_61_72.tex",
+          "SHA-256": "f94e3950920066c449f087a8f1f7deb965d92ea1e8be6987b7a411607a9a7afa"
+        },
+        {
+          "file": "translations/volume_I/english/sections/third_section_73_93.tex",
+          "SHA-256": "144b5646d9418b94d207cab58f58b04e7ab0c3cfc9b3cba76702754dacc93da9"
+        },
+        {
+          "file": "translations/volume_I/english/sections/translation_sources.tex",
+          "SHA-256": "fb79c8298d1b5d5053747d634d70a333a68a1ec638f7c2cec2eea803d87b2fce"
+        },
+        {
+          "file": "translations/volume_I/german/common.tex",
+          "SHA-256": "27c4a4105779e71211184c01f6bdb54751e96b6fe470db2901336641fe1bd3c9"
+        },
+        {
+          "file": "translations/volume_I/german/main.tex",
+          "SHA-256": "f1729735e3b15d4eafd4bb0c30059e5f7b596d73813a712cb4c4dbb15ab4eef7"
+        },
+        {
+          "file": "translations/volume_I/german/sections/addenda.tex",
+          "SHA-256": "8cfc3b0cdb5e9b6216277a7ac86960b3812d1336080ab8892b9e87911e88f51e"
+        },
+        {
+          "file": "translations/volume_I/german/sections/dedication.tex",
+          "SHA-256": "48b958a2f447dabfe8d831cb776a7b6bf85226bb5932153f2313d79af1995c3f"
+        },
+        {
+          "file": "translations/volume_I/german/sections/edition_title.tex",
+          "SHA-256": "468fd702b94880342e5fe020cf098812ae9167bad5fcf668116df07e11e2aa12"
+        },
+        {
+          "file": "translations/volume_I/german/sections/editorial_closing.tex",
+          "SHA-256": "a81e472c4a37583f80c4b17026f06a138c17cfe45fca37784531cfc2250e79f6"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_153_158.tex",
+          "SHA-256": "1381ba38bcc44dadecf271a270f6ef1febe523f7624da5d4a5d6355c9c76c3c6"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_159_162.tex",
+          "SHA-256": "a2cec6d9d6cde1e1c233052f04e35808c02f55a063f932bc7d4b96d2d37e0855"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_163_165.tex",
+          "SHA-256": "940d3039e62b63b6b8d44ee9818096882da2d12fc990609893e42303e189b1f4"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_166_170.tex",
+          "SHA-256": "6739d753190bd8003af9479666ce5e57161f866ffe2d2be16bfd1dbc5ffeaf21"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_171_176.tex",
+          "SHA-256": "48a88e32bf0f7505d443b94c741d191c8b2c03f20ee4ca6617755aeaf24e9e89"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_177_181.tex",
+          "SHA-256": "d200e19c31e4914a9eaa136255d185319fb157a65668cb8ef0d4ef7613a8fbf4"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_182.tex",
+          "SHA-256": "0c88ba75122794a46b8cd4df1977e98f1fec86cf0ca79b5c00413f92d50687fb"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_183_184.tex",
+          "SHA-256": "c32a655353c008aec5d605c6e692bcd10d43ecbdde795591d9a2d39521eb80f0"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_185_187.tex",
+          "SHA-256": "6bbcc20ad44da6187a56c8b014cfe81ef5af73a0c0d8f0582ba7bddfdbaf6975"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_188_190.tex",
+          "SHA-256": "cb9d3ab5f7006c2c858a372499c33f027f72b02750f1020a825991f06e2a0c59"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_191_192.tex",
+          "SHA-256": "df9b7bda6b94fd363365efb2635113105272cba23a251dacfa956f249e3138a3"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_193.tex",
+          "SHA-256": "71e2e338363beeb73fc41c3a8c089b9d79ba1924f8c9e3640a4f2a36b25b382f"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_194_196.tex",
+          "SHA-256": "7ba10af538a5f04e7e8823c1e9ab56e84ced02337dbed43d4eeefccaf5131a20"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_197_200.tex",
+          "SHA-256": "65ad6ca2eca1272946369637c5aacef53c9be097c120dab5adac8e634b952337"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_201_202.tex",
+          "SHA-256": "cf123c60a4575fe07248100cfe2c6c9b9cc406c0482a5a41ae770a7c2b36876c"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_203_205.tex",
+          "SHA-256": "17e4283b856cc061e7a57cb44683b8c36f3b0ae5228197957e78630a3022f008"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_206_207.tex",
+          "SHA-256": "6d2da961fd321d5c4cac776f2a9688a02b1168a275bb2c996e5d547377ea9ca4"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_208_211.tex",
+          "SHA-256": "66b85f4f7c8b20c8ffeb87b951887d21fdb5623c978ed8827cf92bdd9d97e816"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_212.tex",
+          "SHA-256": "ba90919fa2584aa9d408698f3a664daaf70b1c63bd20dbe9d6a567d4c88d6aad"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_213_214.tex",
+          "SHA-256": "24f3e9f1249512b6933678eca2fbdb11bd8f113b082cfa0c929107b529818eb5"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_215.tex",
+          "SHA-256": "b7005f55c1169dc8b7ae91db8a1ef134ea8806a0db6d00f379e69e1a4d08dcc8"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_216.tex",
+          "SHA-256": "16e257bfd43128ef290829f38a22981d2e5fba70774f47f403d187695b5f1002"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_217_221.tex",
+          "SHA-256": "580f23e588b95609470fa23d9361f4978a7d0224550509578a3c156d0f7482df"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_222_225.tex",
+          "SHA-256": "5ddf6ca1d47b63c36cdb8aeba0eb47910369c1d71e91f06cba102f5a01745515"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_226_230.tex",
+          "SHA-256": "a16fc9c81b210fdd618cfcaba2312ceb9f462238ee847f1bc03707cb6ef7556f"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_231_232.tex",
+          "SHA-256": "5edc159cba1cbb6a0e207cc67076e3e89c756dcb59993f64573b67caa2906a98"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_233_234.tex",
+          "SHA-256": "99e5e9daa779c9f44fc4d5fb662e35444694f724b269c0eb08e151b717b31eaf"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_235.tex",
+          "SHA-256": "2051563d08a7da2743b070b87942549d2cdf21ff8fac2cea5e75e3038088152b"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_236.tex",
+          "SHA-256": "d05a1b3d697de66f851a3320f5f98cd442c03d6d27fbb04079395ffa22b976df"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_237_239.tex",
+          "SHA-256": "12ab84aea998e10ac2b49878f715800e754bacf570b2b043b16bb5fcf86949b0"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_240_241.tex",
+          "SHA-256": "da98d4bd94b4841fed63aad10e0f67418721617541314050b4ccaeb0ea59ab92"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_242_243.tex",
+          "SHA-256": "1a4475fc2d9cd85e023ce3dd31c789148cc09cd21d67ad2d5616b600235d0fb9"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_244_245.tex",
+          "SHA-256": "7188a778ddaa622a892d262f90d83b75dac129387ba1f6f0e7568ca56b27b504"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_246_248.tex",
+          "SHA-256": "0f9f62609098a7a84216d2a84aedf7d7402612a1efb1a054bfb2430018168cb8"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_249_252.tex",
+          "SHA-256": "6834199ec5b19f0f1937a9784793ec516668ee9de04e3c051b7c00dbd5fbf852"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_253_255.tex",
+          "SHA-256": "f65e8e4f855a48568ef7f14aad58d8a9211630ffa15a29432474e88ad6ba9e76"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_256.tex",
+          "SHA-256": "4a678a12fdd2f4602989b4be1138a07a637e0cea8fce42f4ecce16c7e18d300d"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_257.tex",
+          "SHA-256": "d21ec717d62c533ab566929b05d8ad2f2ccf4b619545b511a787d2ea35864f8a"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_258_260.tex",
+          "SHA-256": "5aa4e9aa829f59ffe38e5fd3332c3380681e51f3acfcf2bd004ba2901bf3d2b4"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_261_263.tex",
+          "SHA-256": "47b66584c1ba59fb2a24c3248126519b87ad7465445e90393d0ff129b7c75f74"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_264_265.tex",
+          "SHA-256": "97ebe3b41d0ee0de6576f6e1c6b46fc76854f23c3e7629862bc19a78c0490170"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_266_270.tex",
+          "SHA-256": "f22a3ca0626618e412d4eadc87b75f2a3d0281092edefbbdc849179e6163e1e1"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_271.tex",
+          "SHA-256": "c3cd48426019a5da47afe68c7fcf6c8c5eb87082541978a17f2cd6e45ef8a4f0"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_272.tex",
+          "SHA-256": "2afef9859d204462f1add0e5707edadcd10caa9621d4e3bb427d0a36cd695de1"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_273_276.tex",
+          "SHA-256": "f567a91487a5b8b7de5cbb32d6f66aa948ca7c72d4469dae47371fc6c6c22dac"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_277_279.tex",
+          "SHA-256": "ff835517ee4f4a93b1f501b2d6aaf4bf97236d11be2e54d3a6722d41c794b409"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_280_281.tex",
+          "SHA-256": "d5729c6b7b39ec1ba5affb8050b5fc8e20d851da65ccf42ccd01b12821e87eba"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_282.tex",
+          "SHA-256": "a6bee3838d70b5506a17bb96c3c93c4b62c2de2d40815a33f4386c4b7bc553d8"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_283_284.tex",
+          "SHA-256": "a40c8a5220be42b6c751b5c88a05f027520e1903e560d4d2814c1e18870e1af2"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_285_286.tex",
+          "SHA-256": "a242748585b23c3585b23a796c0cfd50383a952de1d31ed587b3cbb645ca2ee3"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_287_288.tex",
+          "SHA-256": "c2c27b4ae8457ba2b678f76236adb6492fa6f5d8b4f729ac569262f59f6a1efb"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_289_291.tex",
+          "SHA-256": "9a23db08a6d9122d1f48748a8bb7f6860874bd4e218a4dc06a2ecbdf62707122"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_292_293.tex",
+          "SHA-256": "853d00ec722e35970b89f80451cac4c3c4bb63fd38432225bc8b005d6de3fcbf"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_294_296.tex",
+          "SHA-256": "45a3bda3655db8c032e979eefdacc3fa099d3152fa5d62ac3b7c2ffebbef17f3"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_297.tex",
+          "SHA-256": "4390a47a899515f260c07c67b864ad68b40d8816d39c74e58cc4522cb3ce491c"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_298_300.tex",
+          "SHA-256": "cdd8f3c1f0fa8e0f41b2c250376c89dd4f0c14892b82172ad739084931e1c259"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_301_302.tex",
+          "SHA-256": "615c848f46077a28d225aeca8115132fec36f35fe9c38c10acb70d8503a12420"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_303_305.tex",
+          "SHA-256": "8632363818dbddcbaa8095450863ce755583530b95aaea2810fc3273b8e0e627"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fifth_section_306_307.tex",
+          "SHA-256": "989a509eab1a613daa722e74b81a581c0f2c279a36ff83569428452e5b008164"
+        },
+        {
+          "file": "translations/volume_I/german/sections/first_section.tex",
+          "SHA-256": "92bf082493ccdb0533fcbb46bedf1344a9e1b635d69dc25bbba7520ce88e45b1"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fourth_section_112_120.tex",
+          "SHA-256": "0741f9e9749e3882fae7908773ee2555ba717b81435c278ce93fa39833e3f1c7"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fourth_section_121_129.tex",
+          "SHA-256": "ce597ff63a4bc8785c9ac2d24bc9f321dfc372ff039ae16fc94f72ee659b5804"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fourth_section_130_134.tex",
+          "SHA-256": "46f83f3403ca9f7a22a5bb2945de1c3f324583568eccc373c29a9905be1ed652"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fourth_section_135_144.tex",
+          "SHA-256": "aa34c99c5d87ca226fbcffcdbcb59efb1e15ced02d3fad989f5c65365639a241"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fourth_section_145_152.tex",
+          "SHA-256": "622db98ea2d3f01605a163f6e7291c8524fdef556ff57d730a41d30efea39ac8"
+        },
+        {
+          "file": "translations/volume_I/german/sections/fourth_section_94_111.tex",
+          "SHA-256": "68d0f4f086f2005e78a671a0be28619df0be0eae31ba9f4602fd0dc8106e2e4b"
+        },
+        {
+          "file": "translations/volume_I/german/sections/front_titles.tex",
+          "SHA-256": "31124af5e79757875a14d063b696716303d0fa58caabdea19088ac15ad6d1154"
+        },
+        {
+          "file": "translations/volume_I/german/sections/historical_contents.tex",
+          "SHA-256": "b527ba2c1b187b910c2a4e94a66208bc9d6c6213251b1327eab8321cfb2ebbd9"
+        },
+        {
+          "file": "translations/volume_I/german/sections/manuscript_appendix.tex",
+          "SHA-256": "0d6ca21c80bff606ebfd63d0454e0c047a80ae1fb0ba6f2abd6acb2e03fe05f0"
+        },
+        {
+          "file": "translations/volume_I/german/sections/preface.tex",
+          "SHA-256": "1a3b48deb94302f1f93b368f3a599db7484d68a2495bf4007065384abd9df046"
+        },
+        {
+          "file": "translations/volume_I/german/sections/second_section_13_20.tex",
+          "SHA-256": "256521b26a8a38f5c20f1c53e744b87ec9f323b1a471a16342c19e5c7862a21c"
+        },
+        {
+          "file": "translations/volume_I/german/sections/second_section_21_29.tex",
+          "SHA-256": "0b92af403284d046f2fb85bdf512f913475ebc1bbb19036b5e71396389dddda2"
+        },
+        {
+          "file": "translations/volume_I/german/sections/second_section_30_37.tex",
+          "SHA-256": "b329abfd7e14fedc81ac499d400bd8ee8ceca21a17648efb97a8fd0d8d879871"
+        },
+        {
+          "file": "translations/volume_I/german/sections/second_section_38_44.tex",
+          "SHA-256": "85958c7d0b849f71dd4b69735ea2664d73241e587b732f44d0841de193edebb3"
+        },
+        {
+          "file": "translations/volume_I/german/sections/seventh_section_335_340.tex",
+          "SHA-256": "b57208a30822d30e89c22f6574b8986eb379fab9b84bf670395a1f8d5405126b"
+        },
+        {
+          "file": "translations/volume_I/german/sections/seventh_section_341_344.tex",
+          "SHA-256": "2887e4863e86af2275cf5dfd8cb46b23fb65a726301c132cd7289835600f4139"
+        },
+        {
+          "file": "translations/volume_I/german/sections/seventh_section_345_346.tex",
+          "SHA-256": "c6b44b3e4c9447afa026c5889d2d2c920fde3c96598671df315ff353bd3dea00"
+        },
+        {
+          "file": "translations/volume_I/german/sections/seventh_section_347_350.tex",
+          "SHA-256": "7a55eaabb729c84d56c3a47a52720aa1129a626104dc80ee4ce608e4a28ec1e4"
+        },
+        {
+          "file": "translations/volume_I/german/sections/seventh_section_351_352.tex",
+          "SHA-256": "d268f2340007322b229db7c3f42d70aca08ac71e490c1d18ae9b891d35af5d40"
+        },
+        {
+          "file": "translations/volume_I/german/sections/seventh_section_353_354.tex",
+          "SHA-256": "10c9ddea9b4cec6cd2ecfd6fc1a9baaeff416119148b915bfd868d91779f369f"
+        },
+        {
+          "file": "translations/volume_I/german/sections/seventh_section_355_356.tex",
+          "SHA-256": "bc69c2c373c58611d84f6d597e1108f036d33015dca6637ed47621a5f9f0cd42"
+        },
+        {
+          "file": "translations/volume_I/german/sections/seventh_section_357_358.tex",
+          "SHA-256": "d2b5d83d473f4a3c2e91a957a2f4049f2afef68061bd2d1ab14e0be536dc48bc"
+        },
+        {
+          "file": "translations/volume_I/german/sections/seventh_section_359_360.tex",
+          "SHA-256": "af73891a255f5477701f71d69903cbfdeb6b47cbd83b609e8c55be8e938d9dfe"
+        },
+        {
+          "file": "translations/volume_I/german/sections/seventh_section_361_362.tex",
+          "SHA-256": "cbfc29f3f8391e9a394885ec38d53dd22219a446ae123d2fd22b91c51b4f4408"
+        },
+        {
+          "file": "translations/volume_I/german/sections/seventh_section_363_364.tex",
+          "SHA-256": "276b38ce76889cffcf547f19ec9533caf3feaca6a3911be1e764f68a32cff7a5"
+        },
+        {
+          "file": "translations/volume_I/german/sections/seventh_section_365_366.tex",
+          "SHA-256": "27332f705aa1f6b4951f669fe1d7acdbdd30fa30e6e6cba9d1e2059b5d81d344"
+        },
+        {
+          "file": "translations/volume_I/german/sections/sixth_section_308_311.tex",
+          "SHA-256": "6cc25402487b981f9f7415e021aca0dd9ad46adf93bdf635b7c0aa0fd43f81c7"
+        },
+        {
+          "file": "translations/volume_I/german/sections/sixth_section_312_315.tex",
+          "SHA-256": "ddf2c4918219901a752f5bea30aa1c1c5161d393d6da035e8a83d029450a99be"
+        },
+        {
+          "file": "translations/volume_I/german/sections/sixth_section_316_318.tex",
+          "SHA-256": "2b9bf238c534c6262c492b80f8a5dea599203021051727448d6d0a398ee82779"
+        },
+        {
+          "file": "translations/volume_I/german/sections/sixth_section_319_322.tex",
+          "SHA-256": "7fe83b5ea67e9e1d22c71cfb3741f4fef52799f786f3fcc392b0e2f122a49f73"
+        },
+        {
+          "file": "translations/volume_I/german/sections/sixth_section_323_325.tex",
+          "SHA-256": "627a8015592e56fa703ca05d69ebef2dc94cc116025b8d76ae70a195488d1a69"
+        },
+        {
+          "file": "translations/volume_I/german/sections/sixth_section_326_328.tex",
+          "SHA-256": "feccf891560cba90205fc9e37f51183ddba92a8de2642fd705123e461bf07aca"
+        },
+        {
+          "file": "translations/volume_I/german/sections/sixth_section_329_330.tex",
+          "SHA-256": "ca6c6fbbeedb725ff5856756aef25976107ac54f3ba37723bad499a12310c333"
+        },
+        {
+          "file": "translations/volume_I/german/sections/sixth_section_331_334.tex",
+          "SHA-256": "560a7cf42ce1c2ebae0b9944d369c947d65148e0c2793ae5ef4e0b85ea4a02e9"
+        },
+        {
+          "file": "translations/volume_I/german/sections/table_III.tex",
+          "SHA-256": "c6392cc6f2f6e9c7fa16ea7aadce38c8e986d10e392e9e1ff086ff51f348b36e"
+        },
+        {
+          "file": "translations/volume_I/german/sections/tables_I_II.tex",
+          "SHA-256": "2096b7dae4b4f1516dc486b574fa1e2b14f1161ce5202ed5460accde82f2921f"
+        },
+        {
+          "file": "translations/volume_I/german/sections/third_section_45_60.tex",
+          "SHA-256": "1a57bd3a7592e2621b4e66dc0b85f06873bb9fcf35f5c4c6501ebe7d48e83fb0"
+        },
+        {
+          "file": "translations/volume_I/german/sections/third_section_61_72.tex",
+          "SHA-256": "8c3d02842d86fa1ecb98353662115d19ce10fcd6b61a9283b6f40b1aac6dc5a2"
+        },
+        {
+          "file": "translations/volume_I/german/sections/third_section_73_93.tex",
+          "SHA-256": "4b5b3888e02fc5966fd5253394957ba9bf4ee9e842f592220a29ad967d04d7e2"
+        },
+        {
+          "file": "translations/volume_I/german/sections/translation_sources.tex",
+          "SHA-256": "433515d0c23e35f3b84d47df944d3c7910026638b4d450b0a4c57990ac8dafd8"
+        }
+      ]
+    },
+    "II": {
+      "tex files": 644,
+      "broad control-word/digit matches": [
+        {
+          "file": "original-language/volume-II/sections/analysis_remarks_and_purae_251_255.tex",
+          "line": 158,
+          "context": "^{g^\\alpha},R]r^{\\prime g^\\alpha}+R^2R^{\\prime2}[r^{g^{2\\alpha}},R]r^{\\prime g^{2\\alph"
+        },
+        {
+          "file": "original-language/volume-II/sections/analysis_remarks_and_purae_251_255.tex",
+          "line": 159,
+          "context": "},R]r^{\\prime g^{2\\alpha}}\\\\\r\n&{}+R^3R^{\\prime3}[r^{g^{3\\alpha}},R]r^{\\prime g^{3\\alph"
+        },
+        {
+          "file": "original-language/volume-II/sections/complexe_396_400.tex",
+          "line": 72,
+          "context": "}\r\n\\end{aligned}\r\n\\]\r\ngesetzt, auch $a^{\\prime3}+b^{\\prime3}+c^{\\prime3}=0$ werden. Au"
+        },
+        {
+          "file": "original-language/volume-II/sections/complexe_396_400.tex",
+          "line": 72,
+          "context": "ned}\r\n\\]\r\ngesetzt, auch $a^{\\prime3}+b^{\\prime3}+c^{\\prime3}=0$ werden. Aus dieser neu"
+        },
+        {
+          "file": "original-language/volume-II/sections/complexe_396_400.tex",
+          "line": 72,
+          "context": "setzt, auch $a^{\\prime3}+b^{\\prime3}+c^{\\prime3}=0$ werden. Aus dieser neuen Auflösung"
+        },
+        {
+          "file": "original-language/volume-II/sections/complexe_396_400.tex",
+          "line": 120,
+          "context": "zen wir nun\r\n\\[\r\n\\begin{aligned}\r\nA&=a^{\\prime3}\\\\\r\nB&=b^{\\prime3}\\\\\r\nC&=c^{\\prime3}\r\n"
+        },
+        {
+          "file": "original-language/volume-II/sections/complexe_396_400.tex",
+          "line": 121,
+          "context": "begin{aligned}\r\nA&=a^{\\prime3}\\\\\r\nB&=b^{\\prime3}\\\\\r\nC&=c^{\\prime3}\r\n\\end{aligned}\r\n\\]\r"
+        },
+        {
+          "file": "original-language/volume-II/sections/complexe_396_400.tex",
+          "line": 122,
+          "context": "=a^{\\prime3}\\\\\r\nB&=b^{\\prime3}\\\\\r\nC&=c^{\\prime3}\r\n\\end{aligned}\r\n\\]\r\nso haben wir aus "
+        },
+        {
+          "file": "original-language/volume-II/sections/complexe_396_400.tex",
+          "line": 145,
+          "context": "e}\r\n\\end{aligned}\r\n\\]\r\n\\[\r\n\\text{wo }a^{\\prime3}b^{\\prime3}c^{\\prime3}=\\frac{c^3}{(\\va"
+        },
+        {
+          "file": "original-language/volume-II/sections/complexe_396_400.tex",
+          "line": 145,
+          "context": "igned}\r\n\\]\r\n\\[\r\n\\text{wo }a^{\\prime3}b^{\\prime3}c^{\\prime3}=\\frac{c^3}{(\\varepsilon\\va"
+        },
+        {
+          "file": "original-language/volume-II/sections/complexe_396_400.tex",
+          "line": 145,
+          "context": "\n\\[\r\n\\text{wo }a^{\\prime3}b^{\\prime3}c^{\\prime3}=\\frac{c^3}{(\\varepsilon\\varepsilon-\\v"
+        },
+        {
+          "file": "original-language/volume-II/sections/fourth_paper_077_080.tex",
+          "line": 48,
+          "context": "quiv\\alpha^4$, $a^{\\prime}\\equiv\\alpha^{\\prime4}$; accipiaturque integer $\\Theta$ ita,"
+        },
+        {
+          "file": "original-language/volume-II/sections/fourth_paper_077_080.tex",
+          "line": 48,
+          "context": "equiv1$. His ita factis erit $ee\\alpha^{\\prime4}\\equiv\\alpha^4$, adeoque multiplicando"
+        },
+        {
+          "file": "original-language/volume-II/sections/purae_256_260.tex",
+          "line": 9,
+          "context": "e}[rr^{\\prime g^\\alpha},RR^{\\prime}]+R^{\\prime2}[rr^{\\prime g^{2\\alpha}},RR^{\\prime}]\\"
+        },
+        {
+          "file": "original-language/volume-II/sections/purae_256_260.tex",
+          "line": 10,
+          "context": "ime g^{2\\alpha}},RR^{\\prime}]\\\\\r\n&{}+R^{\\prime3}[rr^{\\prime g^{3\\alpha}},RR^{\\prime}]\\"
+        },
+        {
+          "file": "translations/volume_II/english/sections/complex_I.tex",
+          "line": 62,
+          "context": "e}\r\n\\end{aligned}\r\n\\]\r\nwe also have $a^{\\prime3}+b^{\\prime3}+c^{\\prime3}=0$. From this"
+        },
+        {
+          "file": "translations/volume_II/english/sections/complex_I.tex",
+          "line": 62,
+          "context": "gned}\r\n\\]\r\nwe also have $a^{\\prime3}+b^{\\prime3}+c^{\\prime3}=0$. From this new solutio"
+        },
+        {
+          "file": "translations/volume_II/english/sections/complex_I.tex",
+          "line": 62,
+          "context": "e also have $a^{\\prime3}+b^{\\prime3}+c^{\\prime3}=0$. From this new solution a third ca"
+        },
+        {
+          "file": "translations/volume_II/english/sections/complex_I.tex",
+          "line": 105,
+          "context": " we now set\r\n\\[\r\n\\begin{aligned}\r\nA&=a^{\\prime3}\\\\\r\nB&=b^{\\prime3}\\\\\r\nC&=c^{\\prime3}\r\n"
+        },
+        {
+          "file": "translations/volume_II/english/sections/complex_I.tex",
+          "line": 106,
+          "context": "begin{aligned}\r\nA&=a^{\\prime3}\\\\\r\nB&=b^{\\prime3}\\\\\r\nC&=c^{\\prime3}\r\n\\end{aligned}\r\n\\]\r"
+        },
+        {
+          "file": "translations/volume_II/english/sections/complex_I.tex",
+          "line": 107,
+          "context": "=a^{\\prime3}\\\\\r\nB&=b^{\\prime3}\\\\\r\nC&=c^{\\prime3}\r\n\\end{aligned}\r\n\\]\r\nwe have derived f"
+        },
+        {
+          "file": "translations/volume_II/english/sections/complex_I.tex",
+          "line": 129,
+          "context": "\n\\end{aligned}\r\n\\]\r\n\\[\r\n\\text{where }a^{\\prime3}b^{\\prime3}c^{\\prime3}=\\frac{c^3}{(\\va"
+        },
+        {
+          "file": "translations/volume_II/english/sections/complex_I.tex",
+          "line": 129,
+          "context": "ed}\r\n\\]\r\n\\[\r\n\\text{where }a^{\\prime3}b^{\\prime3}c^{\\prime3}=\\frac{c^3}{(\\varepsilon\\va"
+        },
+        {
+          "file": "translations/volume_II/english/sections/complex_I.tex",
+          "line": 129,
+          "context": "\r\n\\text{where }a^{\\prime3}b^{\\prime3}c^{\\prime3}=\\frac{c^3}{(\\varepsilon\\varepsilon-\\v"
+        },
+        {
+          "file": "translations/volume_II/english/sections/fourth_paper_1_12.tex",
+          "line": 33,
+          "context": "quiv\\alpha^4$, $a^{\\prime}\\equiv\\alpha^{\\prime4}$, and choose an integer $\\Theta$ such"
+        },
+        {
+          "file": "translations/volume_II/english/sections/fourth_paper_1_12.tex",
+          "line": 33,
+          "context": "prime}\\equiv1$. We then have $ee\\alpha^{\\prime4}\\equiv\\alpha^4$, and multiplying by $\\"
+        },
+        {
+          "file": "translations/volume_II/english/sections/purae_1_4.tex",
+          "line": 75,
+          "context": "^{g^\\alpha},R]r^{\\prime g^\\alpha}+R^2R^{\\prime2}[r^{g^{2\\alpha}},R]r^{\\prime g^{2\\alph"
+        },
+        {
+          "file": "translations/volume_II/english/sections/purae_1_4.tex",
+          "line": 76,
+          "context": "},R]r^{\\prime g^{2\\alpha}}\\\\\r\n&{}+R^3R^{\\prime3}[r^{g^{3\\alpha}},R]r^{\\prime g^{3\\alph"
+        },
+        {
+          "file": "translations/volume_II/english/sections/purae_1_4.tex",
+          "line": 87,
+          "context": "e}[rr^{\\prime g^\\alpha},RR^{\\prime}]+R^{\\prime2}[rr^{\\prime g^{2\\alpha}},RR^{\\prime}]\\"
+        },
+        {
+          "file": "translations/volume_II/english/sections/purae_1_4.tex",
+          "line": 88,
+          "context": "ime g^{2\\alpha}},RR^{\\prime}]\\\\\r\n&{}+R^{\\prime3}[rr^{\\prime g^{3\\alpha}},RR^{\\prime}]\\"
+        },
+        {
+          "file": "translations/volume_II/german/sections/complex_I.tex",
+          "line": 62,
+          "context": "ligned}\r\n\\]\r\nund erhalten ebenfalls $a^{\\prime3}+b^{\\prime3}+c^{\\prime3}=0$. Aus diese"
+        },
+        {
+          "file": "translations/volume_II/german/sections/complex_I.tex",
+          "line": 62,
+          "context": "\nund erhalten ebenfalls $a^{\\prime3}+b^{\\prime3}+c^{\\prime3}=0$. Aus dieser neuen Lösu"
+        },
+        {
+          "file": "translations/volume_II/german/sections/complex_I.tex",
+          "line": 62,
+          "context": "n ebenfalls $a^{\\prime3}+b^{\\prime3}+c^{\\prime3}=0$. Aus dieser neuen Lösung lässt sic"
+        },
+        {
+          "file": "translations/volume_II/german/sections/complex_I.tex",
+          "line": 106,
+          "context": "zen wir nun\r\n\\[\r\n\\begin{aligned}\r\nA&=a^{\\prime3}\\\\\r\nB&=b^{\\prime3}\\\\\r\nC&=c^{\\prime3}\r\n"
+        },
+        {
+          "file": "translations/volume_II/german/sections/complex_I.tex",
+          "line": 107,
+          "context": "begin{aligned}\r\nA&=a^{\\prime3}\\\\\r\nB&=b^{\\prime3}\\\\\r\nC&=c^{\\prime3}\r\n\\end{aligned}\r\n\\]\r"
+        },
+        {
+          "file": "translations/volume_II/german/sections/complex_I.tex",
+          "line": 108,
+          "context": "=a^{\\prime3}\\\\\r\nB&=b^{\\prime3}\\\\\r\nC&=c^{\\prime3}\r\n\\end{aligned}\r\n\\]\r\nso haben wir aus "
+        },
+        {
+          "file": "translations/volume_II/german/sections/complex_I.tex",
+          "line": 130,
+          "context": "e}\r\n\\end{aligned}\r\n\\]\r\n\\[\r\n\\text{wo }a^{\\prime3}b^{\\prime3}c^{\\prime3}=\\frac{c^3}{(\\va"
+        },
+        {
+          "file": "translations/volume_II/german/sections/complex_I.tex",
+          "line": 130,
+          "context": "igned}\r\n\\]\r\n\\[\r\n\\text{wo }a^{\\prime3}b^{\\prime3}c^{\\prime3}=\\frac{c^3}{(\\varepsilon\\va"
+        },
+        {
+          "file": "translations/volume_II/german/sections/complex_I.tex",
+          "line": 130,
+          "context": "\n\\[\r\n\\text{wo }a^{\\prime3}b^{\\prime3}c^{\\prime3}=\\frac{c^3}{(\\varepsilon\\varepsilon-\\v"
+        },
+        {
+          "file": "translations/volume_II/german/sections/fourth_paper_1_12.tex",
+          "line": 33,
+          "context": "quiv\\alpha^4$, $a^{\\prime}\\equiv\\alpha^{\\prime4}$ und wähle eine ganze Zahl $\\Theta$ s"
+        },
+        {
+          "file": "translations/volume_II/german/sections/fourth_paper_1_12.tex",
+          "line": 33,
+          "context": "rime}\\equiv1$ gilt. Dann ist $ee\\alpha^{\\prime4}\\equiv\\alpha^4$, und durch Multiplikat"
+        },
+        {
+          "file": "translations/volume_II/german/sections/purae_1_4.tex",
+          "line": 75,
+          "context": "^{g^\\alpha},R]r^{\\prime g^\\alpha}+R^2R^{\\prime2}[r^{g^{2\\alpha}},R]r^{\\prime g^{2\\alph"
+        },
+        {
+          "file": "translations/volume_II/german/sections/purae_1_4.tex",
+          "line": 76,
+          "context": "},R]r^{\\prime g^{2\\alpha}}\\\\\r\n&{}+R^3R^{\\prime3}[r^{g^{3\\alpha}},R]r^{\\prime g^{3\\alph"
+        },
+        {
+          "file": "translations/volume_II/german/sections/purae_1_4.tex",
+          "line": 87,
+          "context": "e}[rr^{\\prime g^\\alpha},RR^{\\prime}]+R^{\\prime2}[rr^{\\prime g^{2\\alpha}},RR^{\\prime}]\\"
+        },
+        {
+          "file": "translations/volume_II/german/sections/purae_1_4.tex",
+          "line": 88,
+          "context": "ime g^{2\\alpha}},RR^{\\prime}]\\\\\r\n&{}+R^{\\prime3}[rr^{\\prime g^{3\\alpha}},RR^{\\prime}]\\"
+        }
+      ],
+      "exact omitted unbraced-superscript matches": [],
+      "files": [
+        {
+          "file": "original-language/volume-II/common.tex",
+          "SHA-256": "6fc82fbdfa5e6d472171e8809d8307a2453b055310045a16c65569b7cd2c0873"
+        },
+        {
+          "file": "original-language/volume-II/diagrams/native320_hexakis.tex",
+          "SHA-256": "cb64d285bd8706ad58ed5e81d401b173fb4123ef77f0c5dda6487271574b0ce4"
+        },
+        {
+          "file": "original-language/volume-II/diagrams/native320_triangle.tex",
+          "SHA-256": "b147d7157e7f9c8c02a37c2cb98cb4d36520bab01e12127b5901b32f110848f8"
+        },
+        {
+          "file": "original-language/volume-II/diagrams/native326_boundaries.tex",
+          "SHA-256": "a3592cd2fd45d30c77a7026e6f74d6d4137a5b81e0409ff9eeef20c1a9969c16"
+        },
+        {
+          "file": "original-language/volume-II/diagrams/native327_classes.tex",
+          "SHA-256": "23baca350f2a9efae165afada2b7913158d50dc21f8a2b74d2f0db8ec74fe0a5"
+        },
+        {
+          "file": "original-language/volume-II/diagrams/native328_classes.tex",
+          "SHA-256": "dd891a3c901dc0eb00604303cd8d10a854cf92b47fee98faa156d629a28bc10c"
+        },
+        {
+          "file": "original-language/volume-II/diagrams/native332_schemata.tex",
+          "SHA-256": "00d4aa0e56077386332c156ba1431a162b3206cda2a3ba23da40c8f67a35f2f1"
+        },
+        {
+          "file": "original-language/volume-II/diagrams/native334_triangle.tex",
+          "SHA-256": "28f60c6ba2bc7a9d04b750b721e99e4b45953b5e1dbee19317d5b6bafa528ae1"
+        },
+        {
+          "file": "original-language/volume-II/diagrams/native369_lattice.tex",
+          "SHA-256": "673f9ed0dc59178574b40738e0dc8b1260548cb0912aec984f9a9c2cc7b40893"
+        },
+        {
+          "file": "original-language/volume-II/sections/analysis_congruentiae_221_225.tex",
+          "SHA-256": "6d46b2e16eb3d5a7df6f046f305ec614ca51286af5644fd3f3143047efd9296e"
+        },
+        {
+          "file": "original-language/volume-II/sections/analysis_congruentiae_226_230.tex",
+          "SHA-256": "0975f884bf7dc1a14a285cbf6a82f6820016a4ca4a23fe30be86c0b1d983cab6"
+        },
+        {
+          "file": "original-language/volume-II/sections/analysis_congruentiae_231_235.tex",
+          "SHA-256": "deb6da7fd84c7b061da36b8bfa250a31dd9ddedfa1d7eff5aa04fcad39130f1e"
+        },
+        {
+          "file": "original-language/volume-II/sections/analysis_congruentiae_236_240.tex",
+          "SHA-256": "6c13666a6561b3c9bf4bba3350e26f5ad63e1a08f9903442d029822fb00e88a1"
+        },
+        {
+          "file": "original-language/volume-II/sections/analysis_congruentiae_241_245.tex",
+          "SHA-256": "3329a1748ebc7eb4031793235004a898cb1c7faaacb0720a739debe687df60c2"
+        },
+        {
+          "file": "original-language/volume-II/sections/analysis_congruentiae_246_250.tex",
+          "SHA-256": "1589f049af048bda4d9aaa9230576c02af0917473b46541c86d9a0758b97c181"
+        },
+        {
+          "file": "original-language/volume-II/sections/analysis_remarks_and_purae_251_255.tex",
+          "SHA-256": "4af63bde380269ea77ebd0336c9cbb0b5613e9c8c5e9a1f05bbd209b76f79654"
+        },
+        {
+          "file": "original-language/volume-II/sections/analysis_residuorum_211_215.tex",
+          "SHA-256": "99206dbca8cdd7c49e85230d803181ecd91280255958ad2fd54268bffac293e9"
+        },
+        {
+          "file": "original-language/volume-II/sections/analysis_residuorum_216_220.tex",
+          "SHA-256": "02e9fba8f64920526bf0d299d6147c5172b03db64b2bedb1e91494d175070850"
+        },
+        {
+          "file": "original-language/volume-II/sections/bemerkungen_529.tex",
+          "SHA-256": "0decfbbe47fb1bb32fb3ad2d0e3034c2f8189bbbb5be23715bab121ef602d537"
+        },
+        {
+          "file": "original-language/volume-II/sections/bemerkungen_530.tex",
+          "SHA-256": "5062594e6ce74093bfca8407846854b8171f5e4648b97ddd3f86c614426d0ac8"
+        },
+        {
+          "file": "original-language/volume-II/sections/bemerkungen_531.tex",
+          "SHA-256": "379adc8fd665535e969c74fa07b0e013720a43b496ff10178cdbd3f3caafb15f"
+        },
+        {
+          "file": "original-language/volume-II/sections/bemerkungen_532_533_layout191.tex",
+          "SHA-256": "6e87d55f68e8dcc49dc5a8c582e23f0eceda57ebbf4e1188530d9dcf8664459f"
+        },
+        {
+          "file": "original-language/volume-II/sections/bemerkungen_534.tex",
+          "SHA-256": "91d110622ef183fb0f2eac86c7581a905b844da0095c414e7d6367abdcc525ef"
+        },
+        {
+          "file": "original-language/volume-II/sections/bemerkungen_535.tex",
+          "SHA-256": "ccb6fe9bbff8f300b0eab12ac584bd06320b677e36c354cb0052ddabe511288e"
+        },
+        {
+          "file": "original-language/volume-II/sections/bemerkungen_536.tex",
+          "SHA-256": "c3e928fdc420cf37b0d965e998cf81ee79420fe24f706ba80fc56ab1a8e16495"
+        },
+        {
+          "file": "original-language/volume-II/sections/biquadratic_326_330.tex",
+          "SHA-256": "6e6662d76aaa50ed44cff063c3b1fecef28456c18d2c002e44abb6946aaf89a3"
+        },
+        {
+          "file": "original-language/volume-II/sections/biquadratic_331_335.tex",
+          "SHA-256": "eb805837ed145e00f9f4fb647357d738ec239fdee6032656cd564f4125162eaf"
+        },
+        {
+          "file": "original-language/volume-II/sections/biquadratic_336_340.tex",
+          "SHA-256": "80a53d6e092689498a167863f7ae389cab30bd9746602aeca6b986a843fbf4b7"
+        },
+        {
+          "file": "original-language/volume-II/sections/biquadratic_341_345.tex",
+          "SHA-256": "2376b9d9b378f98a25d5e1d76e3549ea889823328b655c3d1fc3a1940362f41a"
+        },
+        {
+          "file": "original-language/volume-II/sections/biquadratic_346_350.tex",
+          "SHA-256": "9667fc7b1c71d2209407b73b8a407c94cd27b3260f912350d132939d85abecef"
+        },
+        {
+          "file": "original-language/volume-II/sections/biquadratic_351_355.tex",
+          "SHA-256": "502074669324a94e048a76951dcc404f65aac35d01f2a8270a9cb5d3a0f4ebc8"
+        },
+        {
+          "file": "original-language/volume-II/sections/biquadratic_356_360.tex",
+          "SHA-256": "41290de6c042fd8572e6ceea9a3caa4a56b46e174730deaeeff436cbcf90c854"
+        },
+        {
+          "file": "original-language/volume-II/sections/biquadratic_361_365.tex",
+          "SHA-256": "9f941887bd563459480cee380615f98ec957e0b06881d51110de6de277d569c3"
+        },
+        {
+          "file": "original-language/volume-II/sections/biquadratic_366_370.tex",
+          "SHA-256": "5b034ea98ca777a40e38b622981b0422c1931a9744792af6b905daf9b8cf8a52"
+        },
+        {
+          "file": "original-language/volume-II/sections/biquadratic_371_375.tex",
+          "SHA-256": "e35229dc913882ad71a231ebaf85c0caf99b59bba5e260cdcb656c71c89417eb"
+        },
+        {
+          "file": "original-language/volume-II/sections/biquadratic_376_380.tex",
+          "SHA-256": "b665bc65426537c17b1afdbe3c916ffe73ee2effc2366f0e72ade86dacb8e442"
+        },
+        {
+          "file": "original-language/volume-II/sections/biquadratic_381_385.tex",
+          "SHA-256": "6fa6e01a9384e8e9be4acdc2da01198bf0f84fe744a26fa3b3537f1aded7f2ea"
+        },
+        {
+          "file": "original-language/volume-II/sections/biquadratic_386_390.tex",
+          "SHA-256": "859ad82b9b5cd602d427d97a69bea2a4b16c6bb1b96f1a67bd8d6f4bc2bdb740"
+        },
+        {
+          "file": "original-language/volume-II/sections/biquadratic_391_395.tex",
+          "SHA-256": "0d5e62b0a5ec771228f29fdc14c22f586ebbd89488aa0c1185411d54abc26a30"
+        },
+        {
+          "file": "original-language/volume-II/sections/circuli_507.tex",
+          "SHA-256": "15893bde38c5b9594cec18d6f215cf1f2f05dcc2b12e738a2bfea9882faae61c"
+        },
+        {
+          "file": "original-language/volume-II/sections/circuli_508.tex",
+          "SHA-256": "4b6c2e8126cd2f1b9653235b5b1f4ee1f7a0098a3e0bbe21c0ac026cbc2652ba"
+        },
+        {
+          "file": "original-language/volume-II/sections/circuli_509.tex",
+          "SHA-256": "f089d54ac16349fe5c4cb85747eddf2ff2ce9112fea63f4cb9c4fac982d97b67"
+        },
+        {
+          "file": "original-language/volume-II/sections/circuli_510.tex",
+          "SHA-256": "4c90a26e2ae31608e62c38c78cc3581350ee0aa00b64280b8fec4f23eac26fb9"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_459_460.tex",
+          "SHA-256": "ef1a77fcc436c63af286e92b4c31f9e938fb62b5ae75d93c2f0363890739848e"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_461.tex",
+          "SHA-256": "d46aaeb7806587a489758f33709ba7db6c52486df540e36da56aa9115e356cb2"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_462.tex",
+          "SHA-256": "7cb8e7a18303e64339e20fb87948fffec7df12bc861ba469b66c93bfb3d3aff8"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_463.tex",
+          "SHA-256": "21aa40f8c1a9afb76a6ac60fc05d050e63ab7223966a454ef5e385d64d845f9d"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_464.tex",
+          "SHA-256": "4f1bb9cd486da6bcf53d28455ac1b28772f20f54ae9757c4f5a5a5f18a80cd69"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_465.tex",
+          "SHA-256": "1660371f603e8011df3267bc2e664a1a64be9b0ab253110590d05fb4f5bfaf85"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_466.layout143.tex",
+          "SHA-256": "1245ca700e3296f19160a88a44babf7776c7e278f7ff120e2cf5dadbc2b5fc23"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_467.layout141.tex",
+          "SHA-256": "78096a64cd94b661f906772ea6869b7553257e2fd493c93eee206830e0fe3ae8"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_468.layout141.tex",
+          "SHA-256": "918a6efde96619ea8ac18711d17f51e2166f512825e19a9d3b7dd76ee7ff7d20"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_469.layout141.tex",
+          "SHA-256": "28d288c040933a36ebd6c7f263f4ccc6b8d463cb0db8b3cc8e892e7b5a24dfcd"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_470.layout141.tex",
+          "SHA-256": "195e66c2f7df4b9dd1d9d7296a1e5a7fd4b48acd19217e9806f8f45f7ec65239"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_471.layout141.tex",
+          "SHA-256": "131b72a632c5f633fe0ef00fc33667786aa3e5517df29c71b1db835e6d077b21"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_472.layout141.tex",
+          "SHA-256": "c08c954b42c0cf7d01b1ec0092c4c478753d255397256236afb5f7f3b8557544"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_473.layout141.tex",
+          "SHA-256": "6d2f23b3dce08045ac0aed547e0b0660aae4a5c7e1b86857dd7dce91cea96d69"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_474.layout141.tex",
+          "SHA-256": "2d6d05d736aa3a6afbbca26afd40aa12364b312a55d5c8e3b8c43f5f5bdae6e8"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_475.tex",
+          "SHA-256": "f8a1d508a888e0465554d7fea35db368f8e57897665ed6b1ad721db99392c440"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_476.tex",
+          "SHA-256": "cb24572f66837ce77b2f5dc70f34a3a0e0603445ffc85efc54fbe188412f1f34"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_477.tex",
+          "SHA-256": "67cd9c8039d7d3315447de4135125c32ca66fb2d64bcdf8022fe28bb4b8f5c2b"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_478.tex",
+          "SHA-256": "39bb014c6cd961a4ec1426c6e32682b77ca8972cc1ceac173e274c7f2d883905"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_479.tex",
+          "SHA-256": "f7cd58d9d4da1a164f4630cdac52007c7e70feb5378c0562378761b6087d9774"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_480.tex",
+          "SHA-256": "2978f3d00c62fb15e2fa2917aa8997936d68ff4dff03b3395c81798edac30e37"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_481.tex",
+          "SHA-256": "1777525d17ae7f40eac9b1e1e25372e1c8ffaccd1d6d50efb95f45d43b3fb52f"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_482.tex",
+          "SHA-256": "b5cf64999af04850c6b5a9b2478e33df57fbdbc5b6d32d73c6d1a6af0b2ab4c5"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_483.tex",
+          "SHA-256": "6efbb30c1d09b8f1a3025524fa9318be507756d5077be3bb7ac6c9387ae77f24"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_484.tex",
+          "SHA-256": "e17ae200c7a0f7b3d39986cf3815581f7ac469c80f83a5a36a21afea1b5634a3"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_485.tex",
+          "SHA-256": "2a4abd8e27ab5c883630f67d7d25b3727f3d2fec9bca0f55558d91867b063e52"
+        },
+        {
+          "file": "original-language/volume-II/sections/class_count_486.layout141.tex",
+          "SHA-256": "535b99d7f79ec6f4582fb5082f9316639f1dab2d41037cd5080df74f6cf13b64"
+        },
+        {
+          "file": "original-language/volume-II/sections/complexe_396_400.tex",
+          "SHA-256": "1428ec0e644cdea6a977c628850468ddeb87ad2d18ffdcd459038e948d4d2e76"
+        },
+        {
+          "file": "original-language/volume-II/sections/complexe_401_405.tex",
+          "SHA-256": "b659260b6d9c718ad9ef12ba598c877ff0f3567ee96da4ef9c897338d5888009"
+        },
+        {
+          "file": "original-language/volume-II/sections/complexe_table_406_410.tex",
+          "SHA-256": "67d189b41e627fd043d20c631eb213967100811437ec563cedcc608e225c825c"
+        },
+        {
+          "file": "original-language/volume-II/sections/cyclotechnie_487_488.layout144.tex",
+          "SHA-256": "3ad025e14f8c5875df021b9387a30378c12bb801353b806b2294e259daebf222"
+        },
+        {
+          "file": "original-language/volume-II/sections/cyclotechnie_489.tex",
+          "SHA-256": "cc027309882092b7cb0009dd8be255ff32c51abc99bf0b1bc16df5baeb52d989"
+        },
+        {
+          "file": "original-language/volume-II/sections/cyclotechnie_490.tex",
+          "SHA-256": "03e81cb8da2adcd53998884cf35bd164e9259ae9faf4c50212e137d087062e4b"
+        },
+        {
+          "file": "original-language/volume-II/sections/cyclotechnie_491_492.layout144.tex",
+          "SHA-256": "77f31fe6a173d0410d8330c8c1ff9a1b6ad9352abba86cdadb5f5f443f7f349e"
+        },
+        {
+          "file": "original-language/volume-II/sections/cyclotechnie_493.tex",
+          "SHA-256": "6e3e60526a913f16947eed0ef43215066df07f6ba2b4a67d3e771b28f39698e9"
+        },
+        {
+          "file": "original-language/volume-II/sections/cyclotechnie_494.layout144.tex",
+          "SHA-256": "cb3dd2a64c86a3cce1875466fd083337be0e834c3a651550b36b79785e1c7f75"
+        },
+        {
+          "file": "original-language/volume-II/sections/cyclotechnie_495.tex",
+          "SHA-256": "3b780277edc7aa7b2cbcfdb08b27b3a82617d9e9c19c5dd724d34e5624807a68"
+        },
+        {
+          "file": "original-language/volume-II/sections/cyclotechnie_496.tex",
+          "SHA-256": "5e448a2b35951b3f46fbc696116de570965315c4c8d31ce1b8715c76050732c8"
+        },
+        {
+          "file": "original-language/volume-II/sections/cyclotechnie_497.tex",
+          "SHA-256": "653a9f1aaa6edee06cecdc5532af353a7fd0a6437d5a202a18a9f6ae333ccde5"
+        },
+        {
+          "file": "original-language/volume-II/sections/cyclotechnie_498.tex",
+          "SHA-256": "0d5d8e3ed186de7221c99bf6e86e3861226d7534ef9792c85b73ba10fa6030fc"
+        },
+        {
+          "file": "original-language/volume-II/sections/cyclotechnie_499.tex",
+          "SHA-256": "6f5f93f8e3787d31fa9e2b9175cfdc8746fb1ab71fa1015d39ace37b8b82424d"
+        },
+        {
+          "file": "original-language/volume-II/sections/cyclotechnie_500.tex",
+          "SHA-256": "948e6d00a4a27c402e81a91a3cd9f9fb0898dafe631fb7eef405abfadc9a49b6"
+        },
+        {
+          "file": "original-language/volume-II/sections/cyclotechnie_501.tex",
+          "SHA-256": "244a12c430b2e7f6593fb2357b99fe3ffae1300dc32f58a42e7baec2d00ca00b"
+        },
+        {
+          "file": "original-language/volume-II/sections/cyclotechnie_502.tex",
+          "SHA-256": "7243d31e546d25b02c18547476a26aefc8f7e6fe219d4bc12a88c01a984d104c"
+        },
+        {
+          "file": "original-language/volume-II/sections/cyclotechnie_503.tex",
+          "SHA-256": "2454dacdaaa5a1571cefec908979e98f4438e9f9da19f3b3bf57b8542e2216d1"
+        },
+        {
+          "file": "original-language/volume-II/sections/cyclotechnie_504.tex",
+          "SHA-256": "cdeb2332fab46fe937d924c1040764ba064a5d0ff4a478f80c15059534615286"
+        },
+        {
+          "file": "original-language/volume-II/sections/cyclotechnie_505.tex",
+          "SHA-256": "d670a08481bc343cd817c49cd8b79e6d0b90f5e40a8ef1378d0eb071bf707290"
+        },
+        {
+          "file": "original-language/volume-II/sections/cyclotechnie_506.tex",
+          "SHA-256": "e8111c86119e86d54c804fe7aa5987e45e6078cfa6f2feba2480693b39f9097e"
+        },
+        {
+          "file": "original-language/volume-II/sections/decimal_expansions_431.tex",
+          "SHA-256": "bb40a07b9ae7f1522ecfad073a5872713a9eeea793e035dcd70729da9e32a9f9"
+        },
+        {
+          "file": "original-language/volume-II/sections/decimal_expansions_432.tex",
+          "SHA-256": "ca63726ce1fc09a786c8c71a18b21ac602e0c083b0290b238b19edf0c317bf8e"
+        },
+        {
+          "file": "original-language/volume-II/sections/decimal_expansions_433.tex",
+          "SHA-256": "566613b816b36390b80902a5cd7a615049773c302e6537a836670225567b9b58"
+        },
+        {
+          "file": "original-language/volume-II/sections/decimal_expansions_434.tex",
+          "SHA-256": "3eb06e534d36b7cf7be9e29973dc3a39f0f0c9600e159c792f006a1d5b8b402a"
+        },
+        {
+          "file": "original-language/volume-II/sections/decimal_expansions_435.tex",
+          "SHA-256": "f0f7a38f4627b0212c58c1c6cf77a424d12e2f7022ea4313afc3c559b1024041"
+        },
+        {
+          "file": "original-language/volume-II/sections/decimal_expansions_436.tex",
+          "SHA-256": "20204fa82f685e221b67013ce7b4d43241a6d87dbef71d6ccc1abdf1c6a54907"
+        },
+        {
+          "file": "original-language/volume-II/sections/decimal_expansions_437.tex",
+          "SHA-256": "48dc0eeee175f90b154c8887a5ff760e5b9fa7cfa152e9f1a712bdf1a2b997c3"
+        },
+        {
+          "file": "original-language/volume-II/sections/decimal_expansions_438.tex",
+          "SHA-256": "ff4e5269a2e8a0781e83941cec83cf5e5374388bd09229d5d9851704df0876c3"
+        },
+        {
+          "file": "original-language/volume-II/sections/decimal_expansions_439.tex",
+          "SHA-256": "2e41d6236c4eb99854b3398e5ebf86d16a48634f25676b05bf510c0ed37c9fd9"
+        },
+        {
+          "file": "original-language/volume-II/sections/decimal_expansions_440.tex",
+          "SHA-256": "cd592b5748ecf1827c1308a432368117fdd4b861b7c67caa1020ee784f7fedb2"
+        },
+        {
+          "file": "original-language/volume-II/sections/decimal_expansions_441.tex",
+          "SHA-256": "e976d732215fa66c999f2aa83f85ce483db210b211c565d01d30fbf01d7122a0"
+        },
+        {
+          "file": "original-language/volume-II/sections/decimal_expansions_442.tex",
+          "SHA-256": "9715f8bf1649d6440d0226aee903f180dcbd68a337180a60a7202ccd90f3740f"
+        },
+        {
+          "file": "original-language/volume-II/sections/decimal_expansions_443.tex",
+          "SHA-256": "08c8914c91c9e82070a8919b291247186d7622f41f34c52d80d46c0922a6c670"
+        },
+        {
+          "file": "original-language/volume-II/sections/decimal_expansions_444.tex",
+          "SHA-256": "329ff0b22223f52d9d4729b5e3a80f6687c0163e7b88751c277ee140a9a90de1"
+        },
+        {
+          "file": "original-language/volume-II/sections/decimal_table_421_422.tex",
+          "SHA-256": "230d5a16f0a4ffc45b68cd7876df02bbf3e43011470a54d3a3e6a4bbc4f5940c"
+        },
+        {
+          "file": "original-language/volume-II/sections/decimal_table_423.tex",
+          "SHA-256": "7bd80ba98c05e48fd3e1fa6be498931f8735cb32e05de0994e6b11a7c540859b"
+        },
+        {
+          "file": "original-language/volume-II/sections/decimal_table_424.tex",
+          "SHA-256": "72c968a341599dc574a798e5ef60b9db2cade155861f5b4a61b2da9a3d82d3aa"
+        },
+        {
+          "file": "original-language/volume-II/sections/decimal_table_425.tex",
+          "SHA-256": "2bd3a3411b20bdf772a93ac2c3a9430ba28ca01e2c70edbedf1412d578670dd5"
+        },
+        {
+          "file": "original-language/volume-II/sections/decimal_table_426.tex",
+          "SHA-256": "63d910471f6af48c273ab8cbefe1492fe16fedbb1c0bc9350a6883a96c2fc0d2"
+        },
+        {
+          "file": "original-language/volume-II/sections/decimal_table_427.tex",
+          "SHA-256": "e92abd1bc3898af6ebdf0f3706556af6521e1d36a9c1fcf802a50b726cff4589"
+        },
+        {
+          "file": "original-language/volume-II/sections/decimal_table_428.tex",
+          "SHA-256": "64fae71e2c379f4f9694b455922ddde6ac56f0ecc37d411da7e90166cbb9f00a"
+        },
+        {
+          "file": "original-language/volume-II/sections/decimal_table_429.tex",
+          "SHA-256": "2bb596d966df3ff6e4684fce3a93e9d11de47d9e8aa2693ec5c8ae6302f61dcd"
+        },
+        {
+          "file": "original-language/volume-II/sections/decimal_table_430.tex",
+          "SHA-256": "f3e09066c0dbb19a1f8c55133c5daae973ae532694aaca7760a9a36ff2ba8e16"
+        },
+        {
+          "file": "original-language/volume-II/sections/fifth_close_notices_156_160.tex",
+          "SHA-256": "cb6db654c580612c293f4b8225fce6621719571c02c10f4230895a65c2e506b9"
+        },
+        {
+          "file": "original-language/volume-II/sections/fifth_paper_111_120.tex",
+          "SHA-256": "cdd0ba610efce0040ceeafed168c985896a355a45400ea3f4e766c481c77e976"
+        },
+        {
+          "file": "original-language/volume-II/sections/fifth_paper_121_125.tex",
+          "SHA-256": "ec3e5366121b28727b67dfb9b9f3b0d35e45559e53c1452ff00a745f9b923b21"
+        },
+        {
+          "file": "original-language/volume-II/sections/fifth_paper_126_130.tex",
+          "SHA-256": "89653cbb6eb5ecfb4f71b45bbc6bbb8600990e67489415b84096a71932497b7d"
+        },
+        {
+          "file": "original-language/volume-II/sections/fifth_paper_131_140.tex",
+          "SHA-256": "a60d029e08fd1d185e0ba7c65f131d5452e1998786cdae91dffdd8be6128f754"
+        },
+        {
+          "file": "original-language/volume-II/sections/fifth_paper_141_145.tex",
+          "SHA-256": "884c404bc3b3364dd39d48b3292ef21a7febd9e7b3c4eeea2f3857c84bb239f1"
+        },
+        {
+          "file": "original-language/volume-II/sections/fifth_paper_146_150.tex",
+          "SHA-256": "0a037ba922a5731a5e87be06cecd488ccd68292d55c4645d1c0c2be0ee4132d0"
+        },
+        {
+          "file": "original-language/volume-II/sections/fifth_paper_151_155.tex",
+          "SHA-256": "693438ac2b67088aa64d06580b04315861564e87d04f2501a64f5069dd174cd9"
+        },
+        {
+          "file": "original-language/volume-II/sections/first_paper.tex",
+          "SHA-256": "17d312bcb95cfc4ca24f1596a7c0896fbaa0f17ef0e0e8087c60831d900ede8b"
+        },
+        {
+          "file": "original-language/volume-II/sections/fourth_close_fifth_101_110.tex",
+          "SHA-256": "427948f6b65ff104b729d7344b12084c22b06e5638ee9b20435ccbcd53508bbc"
+        },
+        {
+          "file": "original-language/volume-II/sections/fourth_paper_077_080.tex",
+          "SHA-256": "e2a9128239eb7239ecacbb3a3d03d9939a396df8a4e5215c825ac73ec9f9fc67"
+        },
+        {
+          "file": "original-language/volume-II/sections/fourth_paper_081_085.tex",
+          "SHA-256": "39131c3cb3791e5816e0e20282619dcee53ad884dcab0a5d75e88d8c4fb23eb6"
+        },
+        {
+          "file": "original-language/volume-II/sections/fourth_paper_086_090.tex",
+          "SHA-256": "3ec125eb6e58f448492ed4ce07aefe28d528b58df1fb56a5327e160130c582f1"
+        },
+        {
+          "file": "original-language/volume-II/sections/fourth_paper_091_095.tex",
+          "SHA-256": "19a068570653988b5ff871dc3d357a0ec1cc62fe6557f298e923082125f7919e"
+        },
+        {
+          "file": "original-language/volume-II/sections/fourth_paper_096_100.tex",
+          "SHA-256": "2286771faf446e4279e9a9b9b7d98d2618829ada2e833aefc07c6be393f8642e"
+        },
+        {
+          "file": "original-language/volume-II/sections/fourth_title.tex",
+          "SHA-256": "0a41d6ee6dc9ed0c9ae2e60c89508020f4f3cfabb329f3f6f64badd870981e47"
+        },
+        {
+          "file": "original-language/volume-II/sections/front_titles.tex",
+          "SHA-256": "457e2ad95cba5d7be78250f5f6c2133336a93a7e355971348011126b61f432ad"
+        },
+        {
+          "file": "original-language/volume-II/sections/gauss_letter_525_layout184.tex",
+          "SHA-256": "2b4fcd09139c057a98ce28a5561fef23b1aa8f7b4f669fb004aba6d99d7733b3"
+        },
+        {
+          "file": "original-language/volume-II/sections/gauss_letter_526.tex",
+          "SHA-256": "acbac56457b4be9ebe3af8d7a24146749b3a29968f5c0d374c29e88fab4f7b38"
+        },
+        {
+          "file": "original-language/volume-II/sections/gauss_letter_527_layout184.tex",
+          "SHA-256": "145a890b695497333ec4d99a4e807e1f9c6dadcc232a8c56aad28c1f8326b375"
+        },
+        {
+          "file": "original-language/volume-II/sections/gauss_letter_528.tex",
+          "SHA-256": "e3c268380315f48d21f0b56d913dd0434466f8d26fae59439b2cc901c29585fc"
+        },
+        {
+          "file": "original-language/volume-II/sections/hulfstafel_517.tex",
+          "SHA-256": "243d16e082c7bb17ec288083a2a34051e7dacf0524568417ff495e993f7a0188"
+        },
+        {
+          "file": "original-language/volume-II/sections/hulfstafel_518.tex",
+          "SHA-256": "30c2ce0e4ac190d80e5f646295cf4d091759009de70ae68af817b43d49b4747c"
+        },
+        {
+          "file": "original-language/volume-II/sections/hulfstafel_519.tex",
+          "SHA-256": "844411f8ccc7a692b296f6036e7702b131d3aacb46c7312d94da48d1a5782615"
+        },
+        {
+          "file": "original-language/volume-II/sections/indices_516.tex",
+          "SHA-256": "ea3dff7e738a33ed81495b41974d910799c68cbde0e920802211375577717a70"
+        },
+        {
+          "file": "original-language/volume-II/sections/inhalt_537.tex",
+          "SHA-256": "ff51d340a78488b1ff8d94133aade67cd2e1177c4e5516418678259e8e6d12be"
+        },
+        {
+          "file": "original-language/volume-II/sections/inhalt_538_layout196.tex",
+          "SHA-256": "0687923bdad8ef2313c84d4b468529d493ba5779dc554ceb485a3f5d7e6d0951"
+        },
+        {
+          "file": "original-language/volume-II/sections/letter_enke_454_457.tex",
+          "SHA-256": "81052ef3275f1912d84fe6c1455d8b222ce560821267049b9e8eb2acc8bdc75f"
+        },
+        {
+          "file": "original-language/volume-II/sections/logarithmi_511.tex",
+          "SHA-256": "4c56610e2417b1a68de13e414bb91345fd30b9f18570eb70b8efabe6dea67241"
+        },
+        {
+          "file": "original-language/volume-II/sections/logarithmi_512.tex",
+          "SHA-256": "cbbbdc2424b80dcd95a92cff0e9a3bc1649bb9d11a6e6d15372b6fea2272ecbd"
+        },
+        {
+          "file": "original-language/volume-II/sections/logarithmi_513.tex",
+          "SHA-256": "7b85c5ce50df116096a89ebb751781ac7e9560e1f37f41ea5fc334dd1efc16de"
+        },
+        {
+          "file": "original-language/volume-II/sections/nexus_281_285.tex",
+          "SHA-256": "0b1878691035464eb820a4a8acd8ae054c75ea5b4e790ec464bec670a45c97c5"
+        },
+        {
+          "file": "original-language/volume-II/sections/nexus_286_290.tex",
+          "SHA-256": "de59a85d09ba2f19abc34f7792c2e4ac15378b381080bc43c2cf7b2cc4153be7"
+        },
+        {
+          "file": "original-language/volume-II/sections/nexus_291_296.tex",
+          "SHA-256": "cf2ce401d212f03c4b61a1a2ca7d264c873f2f8475ba5897eb3de6889ee1d99f"
+        },
+        {
+          "file": "original-language/volume-II/sections/nexus_297_300.tex",
+          "SHA-256": "f0ea3fb97bdca00967a75a31aad1aeb69ba9a9a5bb0721a5f6fb9b434a3da4ef"
+        },
+        {
+          "file": "original-language/volume-II/sections/nexus_301_305.tex",
+          "SHA-256": "5dd97a52e55b0296058b063c630ef7f9659e9159d2e55965bb5ec72f80939117"
+        },
+        {
+          "file": "original-language/volume-II/sections/nexus_306_310.tex",
+          "SHA-256": "d4f1bcb2c63336a03b197cf3e06fade2196a8a6f26f66f681bed115094b91788"
+        },
+        {
+          "file": "original-language/volume-II/sections/nexus_ternary_311_315.tex",
+          "SHA-256": "1a6201732c9901e44bc66c1f492137cdbf946b5f4a73c58ed01ab27bd5e31607"
+        },
+        {
+          "file": "original-language/volume-II/sections/notices_161_165.tex",
+          "SHA-256": "53b1755d8d0ed4cde495aed7cf30fd1f50a33a0b60d326ccfbacdca7c33509a7"
+        },
+        {
+          "file": "original-language/volume-II/sections/notices_166_170.tex",
+          "SHA-256": "efcf2694a869c6fb02a63b5be5ec2228293db2887349ab08febd70cdd247a011"
+        },
+        {
+          "file": "original-language/volume-II/sections/notices_171_175.tex",
+          "SHA-256": "5a4783298a965b9a55f937a3306df3a35319a02e04ff23a7d003f7e9d1ab9ea7"
+        },
+        {
+          "file": "original-language/volume-II/sections/notices_176_180.tex",
+          "SHA-256": "fd96eeaad24fa064d206b74a54f433037f2612210445f7ef86a11d2116c23ef8"
+        },
+        {
+          "file": "original-language/volume-II/sections/notices_181_185.tex",
+          "SHA-256": "5430b5132d35cb3029c420d38268b2562735e0765f69afa6d6f90df0753d9e22"
+        },
+        {
+          "file": "original-language/volume-II/sections/notices_186_190.tex",
+          "SHA-256": "6c0a46506de3d4973e2d46b9c5185878b20c5318f983d633b1089f9bb1a1e532"
+        },
+        {
+          "file": "original-language/volume-II/sections/notices_end_nachlass_206_210.tex",
+          "SHA-256": "7e30d5205a7b6ec7aaf18cedf1ea23e377470caa98ed79f7d0f83c2d008b9515"
+        },
+        {
+          "file": "original-language/volume-II/sections/other_notices_191_195.tex",
+          "SHA-256": "0818c0bfc8c9397f32eaf708e13906b34db7bbdee83f088f470646bb33717107"
+        },
+        {
+          "file": "original-language/volume-II/sections/other_notices_196_200.tex",
+          "SHA-256": "6812af1381241b9b9ee52c9bfda5eb2508138c81dbdd04661fd49b2288b3336e"
+        },
+        {
+          "file": "original-language/volume-II/sections/other_notices_201_205.tex",
+          "SHA-256": "8c0893a90679837a4b6df11fdd56cc08b6a3e427e809eba6dc88c8f0fa31bd3c"
+        },
+        {
+          "file": "original-language/volume-II/sections/periodes_nexus_276_280.tex",
+          "SHA-256": "56ff6c428a075e925201355e14a8d14403359b22a17e30b0742a97f1b681236d"
+        },
+        {
+          "file": "original-language/volume-II/sections/prime_frequency_445_447.tex",
+          "SHA-256": "7db8f4c4782a39751468fbae5741813a6d939b71f41ba2c1ab232d7907181140"
+        },
+        {
+          "file": "original-language/volume-II/sections/prime_frequency_matrices_448.tex",
+          "SHA-256": "dd5ed99580865e69660652615a806e4f51e1d7f0dc3a34427de439c64fe2dfad"
+        },
+        {
+          "file": "original-language/volume-II/sections/prime_frequency_matrices_449.tex",
+          "SHA-256": "5bfb138dc7650cd33b85217bd007da07fa3790718f16cc0cd4fdbdc44aff96b4"
+        },
+        {
+          "file": "original-language/volume-II/sections/prime_frequency_matrices_450.tex",
+          "SHA-256": "9fc780eee265350d5881416e9fff9b3033a31061e26f06931b17590b9904e1e3"
+        },
+        {
+          "file": "original-language/volume-II/sections/prime_frequency_matrices_451.tex",
+          "SHA-256": "c35f6fa455ef30dacd7d0c0db950b3a7c3fc7d64b1dfd2cb328aaa68da3eb2de"
+        },
+        {
+          "file": "original-language/volume-II/sections/prime_frequency_matrices_452.tex",
+          "SHA-256": "fd3eeab858b51f97e9d15dc59853f925141865d13d63d9c88b10d612b84a351f"
+        },
+        {
+          "file": "original-language/volume-II/sections/prime_frequency_matrices_453.tex",
+          "SHA-256": "4a9dd77426318f3ceda4f61eb4265d8a217ca55ba8fef8760dfeff086915d0e6"
+        },
+        {
+          "file": "original-language/volume-II/sections/purae_256_260.tex",
+          "SHA-256": "3fb29abef6356dfbf1fea51c2edf088500063f34aa77cd2578d74e5948db7db3"
+        },
+        {
+          "file": "original-language/volume-II/sections/purae_261_265.tex",
+          "SHA-256": "66a57ac7fb746c2284d0c802d8b262630838cb71a7126f4571b406233a5a4c23"
+        },
+        {
+          "file": "original-language/volume-II/sections/purae_266_270.tex",
+          "SHA-256": "d0f992bd88407e084abd2dc9b96d2d86df8baf28e11aa3656955c421c328f472"
+        },
+        {
+          "file": "original-language/volume-II/sections/purae_271_275.tex",
+          "SHA-256": "0de5105b8e66fac11786f334957c82c8fca1e2d3a6d69c81956da839418beeef"
+        },
+        {
+          "file": "original-language/volume-II/sections/quadratic_table_411_415.tex",
+          "SHA-256": "8eb7a4a26653e86f02aeccd5d73f465443df85f817a287383b7d5795132dbc36"
+        },
+        {
+          "file": "original-language/volume-II/sections/quadratic_table_416_420.tex",
+          "SHA-256": "673b237d8dd406afd888962da8db856b39a36943261169d2e7f7c5967a91a776"
+        },
+        {
+          "file": "original-language/volume-II/sections/quadratorum_514.tex",
+          "SHA-256": "4224f61bdcb790612dc72adad130f9bf0d2d2ebf4c6876f5f9e7832bb0563176"
+        },
+        {
+          "file": "original-language/volume-II/sections/quadratorum_515.tex",
+          "SHA-256": "699c42e0b436e6a58d41f8289f0cd64e751d5f430440d2cdd80b9bce89c45daf"
+        },
+        {
+          "file": "original-language/volume-II/sections/second_paper_021_030.tex",
+          "SHA-256": "e98013f3dab6584206c9062060a9ebe010e23b67847fa1d23a655d147e7a9517"
+        },
+        {
+          "file": "original-language/volume-II/sections/second_paper_031_034.tex",
+          "SHA-256": "9565663ad7b01683bc35715a60162b1f08622583d224304680b3eb6cdddba897"
+        },
+        {
+          "file": "original-language/volume-II/sections/second_paper_035_040.tex",
+          "SHA-256": "b6fd07ae189321afb84e09d16d5f14655670bb5a94bae16a1091fdaef32d545b"
+        },
+        {
+          "file": "original-language/volume-II/sections/second_paper_041_050.tex",
+          "SHA-256": "ffa8b679a6cc6ec61faaaaf51aa1bccbde24f398d083045bedf246f7f91d7a84"
+        },
+        {
+          "file": "original-language/volume-II/sections/second_paper_051_055.tex",
+          "SHA-256": "d76616faebd23b7e477f36788b40722340e899348ff44b9fe42538798b5621d2"
+        },
+        {
+          "file": "original-language/volume-II/sections/second_title.tex",
+          "SHA-256": "cc15142fe13148af3a19c0c04527b0943169019750f88e481302131f9a87554e"
+        },
+        {
+          "file": "original-language/volume-II/sections/sectio_octava_520_521.tex",
+          "SHA-256": "743105da2a82301e10bad546fffd0e0f93109c5b82abd2ce1152b3222d3ba523"
+        },
+        {
+          "file": "original-language/volume-II/sections/sectio_octava_522.tex",
+          "SHA-256": "a5ca40b63be5b95c1559531ef0cbffda7cab2dd75669a1e20cc1889d9e9ed9f3"
+        },
+        {
+          "file": "original-language/volume-II/sections/sectio_octava_523.tex",
+          "SHA-256": "067e20048c07f4929af0d579c226e14e03237113fb2b8b5a4d9802dcbda31fae"
+        },
+        {
+          "file": "original-language/volume-II/sections/sectio_octava_letter_524_layout184.tex",
+          "SHA-256": "6bdb981dad83cd71fde30583b086d27670b2a390f5043472da520a1ce87363ad"
+        },
+        {
+          "file": "original-language/volume-II/sections/ternary_316_320.tex",
+          "SHA-256": "90cd0b1d5e13f7aec094c74110a329d2c147d3a875558d81e4ebd52473f3fe2b"
+        },
+        {
+          "file": "original-language/volume-II/sections/ternary_biquadratic_321_325.tex",
+          "SHA-256": "522fb58e027fd192d32dcb24386aebbd7d5631202b17a581eb0a5599e56afc86"
+        },
+        {
+          "file": "original-language/volume-II/sections/third_algorithm_069_070.tex",
+          "SHA-256": "1fbcbec8ad27f8bdec57bbe3855660f577109d9416c28914654b233ce4412c8b"
+        },
+        {
+          "file": "original-language/volume-II/sections/third_algorithm_071_074.tex",
+          "SHA-256": "455fbc0bb4a31ebb1d57a7fd72c41d431866bc0a4d7aa66444f7410269d55b29"
+        },
+        {
+          "file": "original-language/volume-II/sections/third_paper_059_060.tex",
+          "SHA-256": "fabaa40bd6f5681b86f2801bd502fe63d46603bdad3ac49d881dace874e6d041"
+        },
+        {
+          "file": "original-language/volume-II/sections/third_paper_061_064.tex",
+          "SHA-256": "54459f6240022c165fa1aa6eeac9dd6cc0f0e3c7e0145841a02d6cf367485fd8"
+        },
+        {
+          "file": "original-language/volume-II/sections/third_paper_065.tex",
+          "SHA-256": "8857b401eec701e3a965b8ae7e5be4d2533029e166e53a686f22f84f5cf6bb80"
+        },
+        {
+          "file": "original-language/volume-II/sections/third_paper_066_069.tex",
+          "SHA-256": "f7358273ddf4cbdb78021699fdeef4b51351f463fc77071d682326ac430fced4"
+        },
+        {
+          "file": "original-language/volume-II/sections/third_title.tex",
+          "SHA-256": "39498b03556ba39d58ca0984a722390da920890eb6d478c70e1d22e9cd5405ab"
+        },
+        {
+          "file": "original-language/volume-II/source.tex",
+          "SHA-256": "6e34b2611202d3c2c94966197af9a16a468de7a34df56d3ab5c3cdf608386d10"
+        },
+        {
+          "file": "translations/volume_II/english/common.tex",
+          "SHA-256": "58f065e97055da8f97c5e4dd422c7ec521723836c9a2d741cd8be1b1199ef881"
+        },
+        {
+          "file": "translations/volume_II/english/diagrams/native320_hexakis.tex",
+          "SHA-256": "cb64d285bd8706ad58ed5e81d401b173fb4123ef77f0c5dda6487271574b0ce4"
+        },
+        {
+          "file": "translations/volume_II/english/diagrams/native320_triangle.tex",
+          "SHA-256": "b147d7157e7f9c8c02a37c2cb98cb4d36520bab01e12127b5901b32f110848f8"
+        },
+        {
+          "file": "translations/volume_II/english/diagrams/native326_boundaries.tex",
+          "SHA-256": "a3592cd2fd45d30c77a7026e6f74d6d4137a5b81e0409ff9eeef20c1a9969c16"
+        },
+        {
+          "file": "translations/volume_II/english/diagrams/native327_classes.tex",
+          "SHA-256": "23baca350f2a9efae165afada2b7913158d50dc21f8a2b74d2f0db8ec74fe0a5"
+        },
+        {
+          "file": "translations/volume_II/english/diagrams/native328_classes.tex",
+          "SHA-256": "dd891a3c901dc0eb00604303cd8d10a854cf92b47fee98faa156d629a28bc10c"
+        },
+        {
+          "file": "translations/volume_II/english/diagrams/native332_schemata.tex",
+          "SHA-256": "00d4aa0e56077386332c156ba1431a162b3206cda2a3ba23da40c8f67a35f2f1"
+        },
+        {
+          "file": "translations/volume_II/english/diagrams/native334_triangle.tex",
+          "SHA-256": "28f60c6ba2bc7a9d04b750b721e99e4b45953b5e1dbee19317d5b6bafa528ae1"
+        },
+        {
+          "file": "translations/volume_II/english/diagrams/native369_lattice.tex",
+          "SHA-256": "673f9ed0dc59178574b40738e0dc8b1260548cb0912aec984f9a9c2cc7b40893"
+        },
+        {
+          "file": "translations/volume_II/english/main.tex",
+          "SHA-256": "b44138d1cc6e8e4e10ea064db99fc96a5fae2b11355a9cd784b5e2d98c411b02"
+        },
+        {
+          "file": "translations/volume_II/english/sections/analysis_residuorum_remarks.tex",
+          "SHA-256": "35275d93f54261fe67dbb40341b87c8a50e2128049a41f85591a7e3fe7758925"
+        },
+        {
+          "file": "translations/volume_II/english/sections/bemerkungen_529.tex",
+          "SHA-256": "09efe2cc3f699cc69718c329ea95f218e3de9656cabb09fdc1ba841ea03d8706"
+        },
+        {
+          "file": "translations/volume_II/english/sections/bemerkungen_530.tex",
+          "SHA-256": "322f530c14ef965f1f3c6ed012a785976557f9074a73b5ed0187c875dd185d4d"
+        },
+        {
+          "file": "translations/volume_II/english/sections/bemerkungen_531.tex",
+          "SHA-256": "9985bbb0d69cf720533b4e9290ce7e1d1c7f259c0a77f3ed344861a3d26f044a"
+        },
+        {
+          "file": "translations/volume_II/english/sections/bemerkungen_532_533_layout191.tex",
+          "SHA-256": "755da721e0587a58adcffb4d8b7def86637430530bc9d70f204f6a29f911f2f6"
+        },
+        {
+          "file": "translations/volume_II/english/sections/bemerkungen_534.tex",
+          "SHA-256": "22242b3634fd17d85210af67c10c489176d22af06e0ab4725ac164bee6205185"
+        },
+        {
+          "file": "translations/volume_II/english/sections/bemerkungen_535.tex",
+          "SHA-256": "264613bffd80393e63133eb4d12d9646e34e3a487d251013821970f8ffd398c1"
+        },
+        {
+          "file": "translations/volume_II/english/sections/bemerkungen_536.tex",
+          "SHA-256": "3cc7ca538b99e545a9a7ae9a041958e0f2af81d7c97b7ce602e9864196d72c18"
+        },
+        {
+          "file": "translations/volume_II/english/sections/circuli_507.tex",
+          "SHA-256": "414f839fa8ccf8f8e4063191ba3bab0f7c286238df48ac11f694ccb3234661f8"
+        },
+        {
+          "file": "translations/volume_II/english/sections/circuli_508.tex",
+          "SHA-256": "74936bb15b7548266d44b086e4561c0ae53b490e2bb79f6c6fb1e148a4d5df61"
+        },
+        {
+          "file": "translations/volume_II/english/sections/circuli_509.tex",
+          "SHA-256": "278493bb7e129cb90f12246c063344ba79e25c309329fde7e62d2105eb6d9737"
+        },
+        {
+          "file": "translations/volume_II/english/sections/circuli_510.tex",
+          "SHA-256": "fcfc9eae070f9571a5fa2d561a4b94db2b7af30ff910f28abe64e18c6c0e675b"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_459_460.tex",
+          "SHA-256": "428fbe09c94884da2fc6b9681462d8b27c96aba70cbf5eaf6afecac192e17ac4"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_461.tex",
+          "SHA-256": "f33e910146da14c26fc98334e87aafe87ede0ce0ff9f39b5bd3e4dd4e0d19921"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_462.tex",
+          "SHA-256": "0eab2c6c66cd8a98481a7c864b4eabeaf2dc690f331131f06abcfeeb1efa985e"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_463.tex",
+          "SHA-256": "f7d0bfdd68dc108c6fc5b1b218f50305828b5572c6986da2b716d791261755f8"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_464.tex",
+          "SHA-256": "7aa5bf7159052cad9f4e5c5363234d6b26c26e16764761812d8eddf3745cccf1"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_465.tex",
+          "SHA-256": "d01faba4a76042a3fef312fc03d56b0feeb1066c6acdc4d0d9b2955d861aad7d"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_466.layout143.tex",
+          "SHA-256": "4b610a75534c08ce4892cafda47be300710a319555c5090b479ee78782dcb1a9"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_467.layout141.tex",
+          "SHA-256": "f0e6ca56595a8e39af3bb4e002e9bedf23cf47e7737b9ce379ccfafebc91e0f1"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_468.layout141.tex",
+          "SHA-256": "9b972d1aa6a73d914627ff176e05d1027d4a0002fbee31a4f3f980e490ea5edc"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_469.layout141.tex",
+          "SHA-256": "7d8b59b4f35de090b75f153e0ffa2d82e829fa54172f77ac90733c9e5d1a3a8d"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_470.layout141.tex",
+          "SHA-256": "e58e684ce4fe6f6ecff85981f21f30c08e5c4466299c176b9deceb6cd5180915"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_471.layout141.tex",
+          "SHA-256": "f6c35112d0fa66f8016131ebb884ee15df469657fb06e818e14af988ab12697b"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_472.layout141.tex",
+          "SHA-256": "47340830fe11fcbdec548668614e9c5a7afb78b19544deebd9e40c4cb3f0a2d2"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_473.layout141.tex",
+          "SHA-256": "918768dcab3f4f1a7f1f08a7bec4dcfde7455aa490bfeb5537b12bff26c16d72"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_474.layout141.tex",
+          "SHA-256": "7a7a3ecfd5436e8e1c82f51ffc2a3633cdb9a9abf33be1a03880bc7874b387f0"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_475.tex",
+          "SHA-256": "b6b7c45fc2752aed630239af6c0eb037dd06d55daa34d092bafde68f6ee303d8"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_476.tex",
+          "SHA-256": "bdcd22f3afd9e9ebc6eb346089eac3656e60667f06e3a2e389b5f40d01ab0697"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_477.tex",
+          "SHA-256": "a7cb80a48dd4c5d9928083d9f584734fa22725a7974726cbfdc7dcdda214ae84"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_478.tex",
+          "SHA-256": "7232180918a71ced62611f1550fa5ad0124c59747ffea957f08036bfabd6caa5"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_479.tex",
+          "SHA-256": "c9d03aa3d46d2e8d1c7bf7153f02a8c3fb8ed569d617acfa84b3a21debe45d98"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_480.tex",
+          "SHA-256": "7f2675a8da6ff41c049d20e9f095a7d2eba4a70592e0e57e8b43be30584e71ce"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_481.tex",
+          "SHA-256": "a0c91c9ddb3621d3f42a0c2aec0a365a2be014f9a61f4c386abeb92f27f2779e"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_482.tex",
+          "SHA-256": "e35c4a4002199c841af9d0abafb8ff91001a1523254815556eddf3f0a61f5d53"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_483.tex",
+          "SHA-256": "31e6f8e46f063c246fc904659339efb57a63fb4fdce3be85a1e184a42b624161"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_484.tex",
+          "SHA-256": "b7639b53cbe77fafb17c9b76f80df8b0a810eb41272fbfca45ecea8c0f0934bf"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_485.tex",
+          "SHA-256": "e4bbcda29a50bd4108aed4754ae7f6ce67280480b227b7e0fd2c8791e18aeaf1"
+        },
+        {
+          "file": "translations/volume_II/english/sections/class_count_486.layout141.tex",
+          "SHA-256": "b7628465d946ee2a4164d2fcae2b1f7fabfc7245302a350dd7921e19a7fe4e64"
+        },
+        {
+          "file": "translations/volume_II/english/sections/complex_I.tex",
+          "SHA-256": "65ad03fddd17c6ac756c62625896f41a690951419b5ca10f9aeba17d67707621"
+        },
+        {
+          "file": "translations/volume_II/english/sections/complex_II_VI.tex",
+          "SHA-256": "f578162233c3a1d030947ab56f395075d454a4c4d6db8334143b602936c02505"
+        },
+        {
+          "file": "translations/volume_II/english/sections/cyclotechnie_487_488.layout144.tex",
+          "SHA-256": "8d7ebbeaa33ea8acd7873347abc3fc0920fb5967c9a307a4966d9c8a65065d06"
+        },
+        {
+          "file": "translations/volume_II/english/sections/cyclotechnie_489.tex",
+          "SHA-256": "0b01605dc72e5d4ca577e1c9ee30fd5e8478ed13952f719396df551528b405fb"
+        },
+        {
+          "file": "translations/volume_II/english/sections/cyclotechnie_490.tex",
+          "SHA-256": "e236031558b88c2ecbfbc02afb5ec54de0a7b818d87c29c93685458aac09957f"
+        },
+        {
+          "file": "translations/volume_II/english/sections/cyclotechnie_491_492.layout144.tex",
+          "SHA-256": "e641f5fcf42374d6e4cc591aa1fcfc77dbf6d3d079b44d8be210eeb79c855e99"
+        },
+        {
+          "file": "translations/volume_II/english/sections/cyclotechnie_493.tex",
+          "SHA-256": "5b3b27dc7aa449644fab2c248ab606b7cac76c37e2432d7b49b0b86b75844c15"
+        },
+        {
+          "file": "translations/volume_II/english/sections/cyclotechnie_494.layout144.tex",
+          "SHA-256": "48ad748a3db3721473f07ae77d4dae09cd8eba06a86ff44e54443037b1b6b102"
+        },
+        {
+          "file": "translations/volume_II/english/sections/cyclotechnie_495.tex",
+          "SHA-256": "d74bef37d9cab8e5d87640cbb371148dcc06dcbd93538b898a92e7e867104bd9"
+        },
+        {
+          "file": "translations/volume_II/english/sections/cyclotechnie_496.tex",
+          "SHA-256": "f85edbc67c41f47a46ab29e968e9b82fef3f7df5fa54a4e2b6711e4a353dfb06"
+        },
+        {
+          "file": "translations/volume_II/english/sections/cyclotechnie_497.tex",
+          "SHA-256": "be47e3bcb7e803def334cdf14030c87b90fa68be615bce3390ab965c296052a5"
+        },
+        {
+          "file": "translations/volume_II/english/sections/cyclotechnie_498.tex",
+          "SHA-256": "70511becc8a03b95488bfb4e488fbef499e8efb153979dad45beedd37f6ce1a4"
+        },
+        {
+          "file": "translations/volume_II/english/sections/cyclotechnie_499.tex",
+          "SHA-256": "25f2bfbea9ad12bde18a07cf3039a840425eb35de6ad2c6a960e3a8e0093c695"
+        },
+        {
+          "file": "translations/volume_II/english/sections/cyclotechnie_500.tex",
+          "SHA-256": "d89cc0f8bd908a329e48485996d66fa18b21bd8e9327f988b1700f154d11af9e"
+        },
+        {
+          "file": "translations/volume_II/english/sections/cyclotechnie_501.tex",
+          "SHA-256": "d7a5384f844d28257707622f0fb0dc9ab01c584b6b756d7f9ac9c8ae4ce426aa"
+        },
+        {
+          "file": "translations/volume_II/english/sections/cyclotechnie_502.tex",
+          "SHA-256": "78451e3b0e85c2f7a817c568e7627ec5ea6345e63f678345be280fa7729c419a"
+        },
+        {
+          "file": "translations/volume_II/english/sections/cyclotechnie_503.tex",
+          "SHA-256": "e8f64684dc90c60212a578215e1614ef6e9bb193ec6c4ad2b2659ddef94b51b5"
+        },
+        {
+          "file": "translations/volume_II/english/sections/cyclotechnie_504.tex",
+          "SHA-256": "b3f5fb4249c48fcda2c869ac639ab7e0fde93c223aa559f80a43834238697238"
+        },
+        {
+          "file": "translations/volume_II/english/sections/cyclotechnie_505.tex",
+          "SHA-256": "16a3e66a847f94310964a4eda34f9698d677e845365c5852b90fcff3d5bab6ca"
+        },
+        {
+          "file": "translations/volume_II/english/sections/cyclotechnie_506.tex",
+          "SHA-256": "cb1ad5d5a7d2dc0bfb58a58cf8ae2e9d4f6e9fcb26770ecea636e4af0c2f9b97"
+        },
+        {
+          "file": "translations/volume_II/english/sections/decimal_expansions_431.tex",
+          "SHA-256": "f81d0549cb43d7d227b1895bcc926d2fe5d8173b21621c9a6bb0c8cec0014ff7"
+        },
+        {
+          "file": "translations/volume_II/english/sections/decimal_expansions_432.tex",
+          "SHA-256": "e94d979e84b7dee21597a5fca5a617a2d8312c0fc5cd129464e3530ca19df2e1"
+        },
+        {
+          "file": "translations/volume_II/english/sections/decimal_expansions_433.tex",
+          "SHA-256": "784be7cab284d1d46bdd61d592ec89095f70ac060386248cd758579ec25d988a"
+        },
+        {
+          "file": "translations/volume_II/english/sections/decimal_expansions_434.tex",
+          "SHA-256": "8207086b1cabbda9a41e6882cbe5e68a5cb14bd45430c619575bcc7d84fe4859"
+        },
+        {
+          "file": "translations/volume_II/english/sections/decimal_expansions_435.tex",
+          "SHA-256": "86786272df2aad99bc6078b09243b8779609b6f2a19b02e3fa96ee7096de2af9"
+        },
+        {
+          "file": "translations/volume_II/english/sections/decimal_expansions_436.tex",
+          "SHA-256": "db059a4753ac4e173e289fd69a051aebe861c5a8c84c31f1308337bc842a5ade"
+        },
+        {
+          "file": "translations/volume_II/english/sections/decimal_expansions_437.tex",
+          "SHA-256": "fe9dda188a7edf5c9192685c364768e36788b372211728c472b379e175a2fb93"
+        },
+        {
+          "file": "translations/volume_II/english/sections/decimal_expansions_438.tex",
+          "SHA-256": "e2b1f3bd5b2dc3e7551d1cd93804584c0636d0eea52cc736898e421258307d63"
+        },
+        {
+          "file": "translations/volume_II/english/sections/decimal_expansions_439.tex",
+          "SHA-256": "007d45b2bc009411d16133c6a8c2fac8814413961e941f7569bd84c7cd820678"
+        },
+        {
+          "file": "translations/volume_II/english/sections/decimal_expansions_440.tex",
+          "SHA-256": "6aa19dc111a1f01e060b573d62f4641efa49631dbf90a8e709971686c10a3869"
+        },
+        {
+          "file": "translations/volume_II/english/sections/decimal_expansions_441.tex",
+          "SHA-256": "1f3043e48804ee9923decfc84ceac80f5a39e59634a7d115241b57c3753ca899"
+        },
+        {
+          "file": "translations/volume_II/english/sections/decimal_expansions_442.tex",
+          "SHA-256": "40ed79fa8a1df006347966d0f6b3a663e631ff1ba386b29dca80c01956c64dd9"
+        },
+        {
+          "file": "translations/volume_II/english/sections/decimal_expansions_443.tex",
+          "SHA-256": "110f53c0dfc8ae809783e9907767dd8411f600257f7f139ad29cfa5227f7577d"
+        },
+        {
+          "file": "translations/volume_II/english/sections/decimal_expansions_444.tex",
+          "SHA-256": "21b89e9bc82f516e0f4bc1bbd7b90221c2721fc147c29d184df8040b44ffddb9"
+        },
+        {
+          "file": "translations/volume_II/english/sections/decimal_table_421_422.tex",
+          "SHA-256": "c01cab7412579e7f7a4134f63b4569a36f4ae7df20a32f632be1de2d5bfd0bab"
+        },
+        {
+          "file": "translations/volume_II/english/sections/decimal_table_423.tex",
+          "SHA-256": "f6e3d7f28be22921a39d9a569240776ce650431394d9d17d02f8fec5805181c2"
+        },
+        {
+          "file": "translations/volume_II/english/sections/decimal_table_424.tex",
+          "SHA-256": "1166d444ee25e640a3486b72136cd30c20c32e7468f7367876dcb7d42a7b8fd5"
+        },
+        {
+          "file": "translations/volume_II/english/sections/decimal_table_425.tex",
+          "SHA-256": "f15f23ff1a12116e023c373544cc15330ef7dcbe6fcf53a71ff8617876da8950"
+        },
+        {
+          "file": "translations/volume_II/english/sections/decimal_table_426.tex",
+          "SHA-256": "bc313840d1370f374fbcc62fce0446aed367cae2d7b5890402ecfcc7e933a10a"
+        },
+        {
+          "file": "translations/volume_II/english/sections/decimal_table_427.tex",
+          "SHA-256": "ceaa5248bd544f57432a475201c9c4373965e81745b0963f9e5738073f8f2f5e"
+        },
+        {
+          "file": "translations/volume_II/english/sections/decimal_table_428.tex",
+          "SHA-256": "68b153523a998fc4731b1c5433e0605cb72189b67f8c7d4fd4702877ad2813d6"
+        },
+        {
+          "file": "translations/volume_II/english/sections/decimal_table_429.tex",
+          "SHA-256": "1094ab365ea7ddbd1ac3929f220f0b176cab2c98d248d6f3f3db6a3e002ef284"
+        },
+        {
+          "file": "translations/volume_II/english/sections/decimal_table_430.tex",
+          "SHA-256": "89f3b4b9ee1045776f31debb2564e090ac4cd0629f992532418798b8793401dc"
+        },
+        {
+          "file": "translations/volume_II/english/sections/edition_title.tex",
+          "SHA-256": "44e47da70fd79da4bf26dc515596986299ef3f8ef36a8707b17d7d77227e80fe"
+        },
+        {
+          "file": "translations/volume_II/english/sections/fifth_paper_24_28.tex",
+          "SHA-256": "ca60d6b9e72bffcc1a52fde8f53e58c1c20699a4ea2e896e948d55cba7ba0f57"
+        },
+        {
+          "file": "translations/volume_II/english/sections/fifth_paper_29_31.tex",
+          "SHA-256": "86da33db6c28a00ffe8cd3caa7b33c22dc4a105bc54e5dccbd3de1205524890d"
+        },
+        {
+          "file": "translations/volume_II/english/sections/fifth_paper_32_37.tex",
+          "SHA-256": "a06ddd99fa603db61dd51b116628ca07ccc2bb3404c996da7ac6b0230efcfa53"
+        },
+        {
+          "file": "translations/volume_II/english/sections/fifth_paper_38_44.tex",
+          "SHA-256": "4f260d4822c5756d353f7307d6c8d2a34805c623173ea76f5fd5a23c43dc3cc8"
+        },
+        {
+          "file": "translations/volume_II/english/sections/fifth_paper_45_49.tex",
+          "SHA-256": "e115d58107ec03b513601e8ef7dd47a6c8f50ee52287dc60ea58b54e5451eeeb"
+        },
+        {
+          "file": "translations/volume_II/english/sections/fifth_paper_50_53.tex",
+          "SHA-256": "e9661443ed3cdb4fb26680826eaa4973e8179c003995a2dfd9f69d1e0380a42c"
+        },
+        {
+          "file": "translations/volume_II/english/sections/fifth_paper_54_55.tex",
+          "SHA-256": "e3b60e5f102353ec026c9cdcc9107743f18bb674e37c55b4e5c0000f45a1575b"
+        },
+        {
+          "file": "translations/volume_II/english/sections/fifth_paper_56_60.tex",
+          "SHA-256": "6662df6508347d9d0f8592854d45228bddf7c27845e5377ff682eb61c1622f5d"
+        },
+        {
+          "file": "translations/volume_II/english/sections/fifth_paper_61_63.tex",
+          "SHA-256": "59f718cb0e5d16c496a5eb97095e7f94d2a9417844182d3f4a741f596adab855"
+        },
+        {
+          "file": "translations/volume_II/english/sections/fifth_paper_64_68.tex",
+          "SHA-256": "df1c34e4473b81bd18139bbde002a0bf5a7fd855c5d93e559e866ab311e78d49"
+        },
+        {
+          "file": "translations/volume_II/english/sections/fifth_paper_69_72.tex",
+          "SHA-256": "179d2f4b7a50b28c6c660365bf647851c1278a6a1c2c22e681974254fa86a8b4"
+        },
+        {
+          "file": "translations/volume_II/english/sections/fifth_paper_73_76.tex",
+          "SHA-256": "712ddb79b89a0de5571f102f55d5ee21aeb014109645c33552f1650542b5c09d"
+        },
+        {
+          "file": "translations/volume_II/english/sections/fifth_title.tex",
+          "SHA-256": "ffce3012f21c5ac7a6b3b2be062de763e909514b4ad60b0b1fcedc45cfab150f"
+        },
+        {
+          "file": "translations/volume_II/english/sections/first_paper.tex",
+          "SHA-256": "eb84c21dc665fe2863ffb9942509601e301cc0c904f6b1172cf544962321cf9b"
+        },
+        {
+          "file": "translations/volume_II/english/sections/fourth_paper_13_19.tex",
+          "SHA-256": "b8f9c482d00ae9c61c0833634f60ea055a253d73e8592185cff29689e6133754"
+        },
+        {
+          "file": "translations/volume_II/english/sections/fourth_paper_1_12.tex",
+          "SHA-256": "552f1309bb934765df8156b3ac6562b2233e0168a701a80c43ac21e23fa2380a"
+        },
+        {
+          "file": "translations/volume_II/english/sections/fourth_paper_20_22.tex",
+          "SHA-256": "827a138f230c8cd4be8f449878b07405acd3d75f8123a52ab9b7449c15c11089"
+        },
+        {
+          "file": "translations/volume_II/english/sections/fourth_paper_23.tex",
+          "SHA-256": "7cbe9f6cc604608cb9e7f90b35a9ac3fe4831d6964e7593908b8d73a7ce94925"
+        },
+        {
+          "file": "translations/volume_II/english/sections/fourth_title.tex",
+          "SHA-256": "8649be3d680378ea15a9184cbe7663282245d74d0edc4e8f0e8b62e66532cf41"
+        },
+        {
+          "file": "translations/volume_II/english/sections/front_titles.tex",
+          "SHA-256": "42217889de48f9545c492f4be5e1309a4b6981d3a4fd9c05568e12ccf5d97aff"
+        },
+        {
+          "file": "translations/volume_II/english/sections/gauss_dirichlet_524_opening.tex",
+          "SHA-256": "bbb4c4f50b50081f8a49554cada89cdc1a8b00c57b80eaaac6291a5771ae84b5"
+        },
+        {
+          "file": "translations/volume_II/english/sections/gauss_letter_525_layout184.tex",
+          "SHA-256": "e2b09c3a45993f188cbf9603ba45d4398946bdfcfc5459640c503a9fe20c3a00"
+        },
+        {
+          "file": "translations/volume_II/english/sections/gauss_letter_526.tex",
+          "SHA-256": "2be5edd4df64b95ef4d99bef75e876bfe6b7de71bc9dc7c3b4399ef330c8902e"
+        },
+        {
+          "file": "translations/volume_II/english/sections/gauss_letter_527_layout184.tex",
+          "SHA-256": "fd2a51f40f4b2c499ffae04f9de674f890ccfdfc44fa23fb03f243131f663dd0"
+        },
+        {
+          "file": "translations/volume_II/english/sections/gauss_letter_528.tex",
+          "SHA-256": "b082f5e44087dac2a0b58c2382d42337c7d628c0dfd653be1eda6af0e29b5fdb"
+        },
+        {
+          "file": "translations/volume_II/english/sections/hulfstafel_517.tex",
+          "SHA-256": "d7bb67bd9df2740bd1069e49b97d17fc5b56e92a9115c417e8c8567b3c5cd852"
+        },
+        {
+          "file": "translations/volume_II/english/sections/hulfstafel_518.tex",
+          "SHA-256": "137b19b4dd80c2dd2572b793517755645f9e5d08acc6eebf7c7e0b1fae8cf829"
+        },
+        {
+          "file": "translations/volume_II/english/sections/hulfstafel_519.tex",
+          "SHA-256": "d2f549e7daa59a385132108229ecea501f66c297babe4e6db37aa48335691ba2"
+        },
+        {
+          "file": "translations/volume_II/english/sections/indices_516.tex",
+          "SHA-256": "5a87667cbb3d3510c9e38b3f27f77df968983148b6932ed7f9147d88e8e5af33"
+        },
+        {
+          "file": "translations/volume_II/english/sections/inhalt_537.tex",
+          "SHA-256": "64854d527b03e3a03eaccecccc2b8f270843d0b4f467910f5424da42407d759a"
+        },
+        {
+          "file": "translations/volume_II/english/sections/inhalt_538_layout196.tex",
+          "SHA-256": "098ac64f72feb5980c1f5898a1ace834c1cf7b3bab60cc75abc45ecba306cb1a"
+        },
+        {
+          "file": "translations/volume_II/english/sections/letter_enke_454_457.tex",
+          "SHA-256": "3ea8df2c07dc093609a7167172f4c1be958231c58a31522cd1bddf4b142c7578"
+        },
+        {
+          "file": "translations/volume_II/english/sections/logarithmi_511.tex",
+          "SHA-256": "b84733ed3a43f5713c0c6db42ee21f28af2d583ec731a9283ef4e995f4e897b4"
+        },
+        {
+          "file": "translations/volume_II/english/sections/logarithmi_512.tex",
+          "SHA-256": "487426ebc5258158715b845caa1b1142610b92044a188d97e85a84dddfc3196d"
+        },
+        {
+          "file": "translations/volume_II/english/sections/logarithmi_513.tex",
+          "SHA-256": "c69a010e388f404bae276fa2163302828eb603bcbabbf273ff6f863aae824b2d"
+        },
+        {
+          "file": "translations/volume_II/english/sections/manuscript_congruences_330_340.tex",
+          "SHA-256": "861cabd1b48c243ecf388c4e1627132db061e6b0830d8d6e22df27d5ab58b3c9"
+        },
+        {
+          "file": "translations/volume_II/english/sections/manuscript_congruences_341_347.tex",
+          "SHA-256": "b1adb6183f78121226323e86fec71bc3a0723bc5e1cd0cc6180c7210fdc2e81b"
+        },
+        {
+          "file": "translations/volume_II/english/sections/manuscript_congruences_348_355.tex",
+          "SHA-256": "d11e21a3decd787ab581a1f7e3e0f7cb3ccc46483f8348aaadb50a6b7a9e893e"
+        },
+        {
+          "file": "translations/volume_II/english/sections/manuscript_congruences_356_357.tex",
+          "SHA-256": "da1780e60491d65dd609c84b003bd32af120c4b7bae2ba73bdb0253b68a3520c"
+        },
+        {
+          "file": "translations/volume_II/english/sections/manuscript_congruences_358_361.tex",
+          "SHA-256": "118caa93d744c36d13a721ead26f217e4418cdb45c686bdc5e81c6270ca709a0"
+        },
+        {
+          "file": "translations/volume_II/english/sections/manuscript_congruences_362.tex",
+          "SHA-256": "017f648acb5e9fe15d6be74017b5453fbf37be3fa9a3780a653ed7d826e20cf7"
+        },
+        {
+          "file": "translations/volume_II/english/sections/manuscript_congruences_363_364.tex",
+          "SHA-256": "88977f75fe4e30502022c4f685d353bb7e5f3a2640ed419e705e996e2a907004"
+        },
+        {
+          "file": "translations/volume_II/english/sections/manuscript_congruences_365_367.tex",
+          "SHA-256": "da0db14f4c66c1f819e36b6d5163ac5a2d8b65bd383cad5196912e379f19eb0a"
+        },
+        {
+          "file": "translations/volume_II/english/sections/manuscript_congruences_368_372.tex",
+          "SHA-256": "e4b5bd76e40402f8f819fce09effc062d2710e7bad27eef9c4c886266fc9fc61"
+        },
+        {
+          "file": "translations/volume_II/english/sections/manuscript_congruences_373_375.tex",
+          "SHA-256": "07ccc73082048a609838fe48e22b7c8884a9498b3054639c44acd0ed31b9ce35"
+        },
+        {
+          "file": "translations/volume_II/english/sections/manuscript_residues_237_246.tex",
+          "SHA-256": "c2afb045f7737087c7594501a05fa556fd479d18999c9783c4c5719ebe162613"
+        },
+        {
+          "file": "translations/volume_II/english/sections/manuscript_residues_247_252.tex",
+          "SHA-256": "1670f11f9a84e07c0507ce2d744d552d471a6b3bcc5d6b8b03e0fc6601123bd5"
+        },
+        {
+          "file": "translations/volume_II/english/sections/nexus_1_5.tex",
+          "SHA-256": "a05e0874e1e1a8463a5d6e31556097250199fae15c15bc3cd530af7be9edced1"
+        },
+        {
+          "file": "translations/volume_II/english/sections/nexus_6_8.tex",
+          "SHA-256": "fab1100575215e37e6833cc7a744a4be07fc41051b2661afbf90d41917c1f563"
+        },
+        {
+          "file": "translations/volume_II/english/sections/nexus_II_1_8.tex",
+          "SHA-256": "de388ecb193ed3ba90eb0ef010eb35b0950157f3d764ccff9259df01213b8d81"
+        },
+        {
+          "file": "translations/volume_II/english/sections/nexus_remarks_i_ii.tex",
+          "SHA-256": "90d101bdd255569dd434ead40e207d68eb096f5182b598dd1bdd9c1c0db6828f"
+        },
+        {
+          "file": "translations/volume_II/english/sections/nexus_remarks_iii_iv.tex",
+          "SHA-256": "571e38357c0e51985429e8ffb6a877320095d8fbaeecd9655919f47d0d215f81"
+        },
+        {
+          "file": "translations/volume_II/english/sections/nexus_remarks_ix.tex",
+          "SHA-256": "d5b45b8406265cdcd550a41bebd065870d652fe4d4ea0d161da233061a481f58"
+        },
+        {
+          "file": "translations/volume_II/english/sections/nexus_remarks_v.tex",
+          "SHA-256": "0611ec4a7205ff3e39813a01eac9ba9a8735f2e175634c3a0edd6faa3a12560a"
+        },
+        {
+          "file": "translations/volume_II/english/sections/nexus_remarks_vi_vii.tex",
+          "SHA-256": "a00dfd0b44b1a76c4120f18714b2112223db7022c93941f05ee85f477cb8ea6d"
+        },
+        {
+          "file": "translations/volume_II/english/sections/nexus_remarks_viii.tex",
+          "SHA-256": "91a8d62b8f2dd874b39071f2cca3e4d716f373faa4b33abdd28e260c1b4d7b6e"
+        },
+        {
+          "file": "translations/volume_II/english/sections/nexus_remarks_x.tex",
+          "SHA-256": "7c119b5ecc2739d5c279affb31afb7b8640190a614c8058b1f0dbed8d3e3ebd8"
+        },
+        {
+          "file": "translations/volume_II/english/sections/nexusiii.tex",
+          "SHA-256": "e0d0c4b668d697bd64e3e6b119f0ec11cdb493424b361e83294fd1b563a9fbc2"
+        },
+        {
+          "file": "translations/volume_II/english/sections/nexusiv.tex",
+          "SHA-256": "a7c6b4f921ad755c92976aa8d5b85d469b50b502c1a5eec653e774290737e34c"
+        },
+        {
+          "file": "translations/volume_II/english/sections/nexusix.tex",
+          "SHA-256": "50203e650a035a12313b4cb3eccc5bd09206d71b825b4da599879184d7113f81"
+        },
+        {
+          "file": "translations/volume_II/english/sections/nexusv.tex",
+          "SHA-256": "8df368cb4f65cb43ad9d85bb304e386c1940f6fabbddf873314f14b5c81e223e"
+        },
+        {
+          "file": "translations/volume_II/english/sections/nexusvi.tex",
+          "SHA-256": "8fcb139a58bc1dc6f94285031b46fc65fc80ec35a89d6e099f07ea54ef40ea77"
+        },
+        {
+          "file": "translations/volume_II/english/sections/nexusvii.tex",
+          "SHA-256": "1d28f711d71a041824ef93199d13a3da5dda7ae4385db53e3aa8352dcbc40106"
+        },
+        {
+          "file": "translations/volume_II/english/sections/nexusviii.tex",
+          "SHA-256": "5a3fee1c9362af85a9007e841ad5cd0eb41ce036555731eb503ea92e2eaef73a"
+        },
+        {
+          "file": "translations/volume_II/english/sections/nexusx.tex",
+          "SHA-256": "b78c9fbda339cb4d89723d4b08e3e9d8cab8af83f5f0a5780c8d045fcc11b43b"
+        },
+        {
+          "file": "translations/volume_II/english/sections/notice_1808_05_12.tex",
+          "SHA-256": "abc2c49566547998b811b934a1988673762124b05b1b5b20be9999c458c91f5b"
+        },
+        {
+          "file": "translations/volume_II/english/sections/notice_1808_09_19.tex",
+          "SHA-256": "96ef3634081a06d649dd4f692188bb606118ebf146a1e2374086344708bd3382"
+        },
+        {
+          "file": "translations/volume_II/english/sections/notice_1817_03_10.tex",
+          "SHA-256": "a9c843b0d93c9656555211885eeadd943e03c5bb887382ea81050ed7c6afd7ee"
+        },
+        {
+          "file": "translations/volume_II/english/sections/notice_1825_04_11.tex",
+          "SHA-256": "cca0fa5cc4710fc7ff6605be93684ea2c4d072f3658274b330fb2d88139f63fa"
+        },
+        {
+          "file": "translations/volume_II/english/sections/notice_1831_04_23.tex",
+          "SHA-256": "c8d6e587e51d11fd587f83e4111ff87d6f5980ec59a90da2e0ed89ca25de8d93"
+        },
+        {
+          "file": "translations/volume_II/english/sections/other_notice_erchinger_1825.tex",
+          "SHA-256": "5773b55b0d2089847e9392eea5d86420f87acd1e524f21fbd070148b2a36bfbf"
+        },
+        {
+          "file": "translations/volume_II/english/sections/other_notice_seeber_1831.tex",
+          "SHA-256": "db3421b42f7e9595472e94ba405ab83272e9ebc396d713dc547ba2e8822d110c"
+        },
+        {
+          "file": "translations/volume_II/english/sections/other_notices_1809_1817.tex",
+          "SHA-256": "9e73f16d2a2d8ef2478a7732ce33154e23f15b59d1bcd09391f8d967934766ea"
+        },
+        {
+          "file": "translations/volume_II/english/sections/periods_276_278.tex",
+          "SHA-256": "6e86dd708a94ba6a5e8346a493439a5076d8e90804a3ea3991e69cd5001145d7"
+        },
+        {
+          "file": "translations/volume_II/english/sections/postbiquad_III_1_6.tex",
+          "SHA-256": "22c3301864962c883c578480795a07a08ad7fa829de2989cca46d35471db5075"
+        },
+        {
+          "file": "translations/volume_II/english/sections/postbiquad_III_7_14.tex",
+          "SHA-256": "522c15deca65b5c4deb838d38d4b461d0cf8f5672b74d7e870a112724220ea9a"
+        },
+        {
+          "file": "translations/volume_II/english/sections/postbiquad_II_11_12.tex",
+          "SHA-256": "6558a1555607bcdd7a8a9a7b86c6ea4c8247d54df0f5427441b21f47ec2f76d4"
+        },
+        {
+          "file": "translations/volume_II/english/sections/postbiquad_II_pre_1_10.tex",
+          "SHA-256": "e1d749a44198b740913ed48ce5f2f2af395cc15074abe2974d4a3474baed7326"
+        },
+        {
+          "file": "translations/volume_II/english/sections/postbiquad_IV_1_5.tex",
+          "SHA-256": "a0569fadce2336ab5695f6ec2e593f852a2726f493bd53186d064d0b2ea4a2b0"
+        },
+        {
+          "file": "translations/volume_II/english/sections/postbiquad_I_11_16.tex",
+          "SHA-256": "2905635127e1295a33d6946532a9dfd0fd3aee0d8c4b242faa643d3568cc69a4"
+        },
+        {
+          "file": "translations/volume_II/english/sections/postbiquad_I_17.tex",
+          "SHA-256": "271a7cd23bc4b6bd28f1ef96c2cf5568550a3a90c2434fafdc45f4fc014005d7"
+        },
+        {
+          "file": "translations/volume_II/english/sections/postbiquad_I_18_19.tex",
+          "SHA-256": "a53ef6e15c22f188011011c4a17e2ec7b7733b9558ac78ffdab00d0de95b4565"
+        },
+        {
+          "file": "translations/volume_II/english/sections/postbiquad_I_1_10.tex",
+          "SHA-256": "6b328062b7ddcd4346f83eac0049556b3998f261c27a43e4327bc492a6d3b06f"
+        },
+        {
+          "file": "translations/volume_II/english/sections/postbiquad_VI_1_2.tex",
+          "SHA-256": "3581f5a67f16d4fe49e1301f741bbe95bb23cfd4cb4bc406e130f4ea71519049"
+        },
+        {
+          "file": "translations/volume_II/english/sections/postbiquad_VI_3.tex",
+          "SHA-256": "4f8e79a6ac9236086c28afbeb57aef8c41f85f4426dfca968a23df05e43a60f6"
+        },
+        {
+          "file": "translations/volume_II/english/sections/postbiquad_VI_4_6.tex",
+          "SHA-256": "e935e843ef9cabd6128c02f993990319e0954d61d9bf868e1c7ce010a8325efa"
+        },
+        {
+          "file": "translations/volume_II/english/sections/postbiquad_V_13_17.tex",
+          "SHA-256": "2242c45771c90134a628abe7a7f629ba2e50916ae491b3b66d2fc19163c95d11"
+        },
+        {
+          "file": "translations/volume_II/english/sections/postbiquad_V_1_6.tex",
+          "SHA-256": "e3dd9efdcea6244fef007157ce9619c2bd1e2c8df62a8a4527b85360ac570198"
+        },
+        {
+          "file": "translations/volume_II/english/sections/postbiquad_V_7_12.tex",
+          "SHA-256": "949ddb045099915aedb63d57660489bca87f3f62a9f161ab88c2623c44645013"
+        },
+        {
+          "file": "translations/volume_II/english/sections/postbiquad_remarks_open.tex",
+          "SHA-256": "cb277c6e6139db3fe881ae25ac358a1b76cee7621b60be65e42b3562e0a6dceb"
+        },
+        {
+          "file": "translations/volume_II/english/sections/postbiquad_remarks_rest.tex",
+          "SHA-256": "a7aaf33ca204ac24fec8a98f7b7eb94cf48bde5533c0032c2f187f66c10a343a"
+        },
+        {
+          "file": "translations/volume_II/english/sections/prime_frequency_445_447.tex",
+          "SHA-256": "2f6d7b3f5021f3ab96d71fc2f3e429eca06de57b4774cce1c53366f2880bb7f7"
+        },
+        {
+          "file": "translations/volume_II/english/sections/prime_frequency_matrices_448.tex",
+          "SHA-256": "640b1588e8e5ae8ad8ac31cc8ed6731b7f1da351608191639ebc3dfb0348799a"
+        },
+        {
+          "file": "translations/volume_II/english/sections/prime_frequency_matrices_449.tex",
+          "SHA-256": "5097fdc47317cf0950f4c227ba0b4ff249cc4d94167abfa91b2db2328833b743"
+        },
+        {
+          "file": "translations/volume_II/english/sections/prime_frequency_matrices_450.tex",
+          "SHA-256": "a4b4f3acbf196c06262c7d355d23d994f7dfcb274c72853c590e61f100d5baf3"
+        },
+        {
+          "file": "translations/volume_II/english/sections/prime_frequency_matrices_451.tex",
+          "SHA-256": "f012c100fbd25dbea707479fd27b193ca919462797f3e793e589acd9daab0e27"
+        },
+        {
+          "file": "translations/volume_II/english/sections/prime_frequency_matrices_452.tex",
+          "SHA-256": "2dbb37796170f94149624f21d0b1d8e0226bfac78c692c1f6e9d3c426c50302e"
+        },
+        {
+          "file": "translations/volume_II/english/sections/prime_frequency_matrices_453.tex",
+          "SHA-256": "98f26fe55637cc2e6d99fa4cdb48a63db1529e2f53f3bf1e37c0a3ff0a7d0657"
+        },
+        {
+          "file": "translations/volume_II/english/sections/purae_13_16.tex",
+          "SHA-256": "036e4bb3eba5b5728be9ed81c536798cd1a1425f7ea6fe3201173801071fadb9"
+        },
+        {
+          "file": "translations/volume_II/english/sections/purae_17_19.tex",
+          "SHA-256": "5696ff14690a38a63ad79886ff6b616fa1254796c3768d3f4f92e757c7bf0837"
+        },
+        {
+          "file": "translations/volume_II/english/sections/purae_1_4.tex",
+          "SHA-256": "dd8a24d26ec030ecf66929f6f92fd2e76139bfe53c8d33613f0378f5fb47768e"
+        },
+        {
+          "file": "translations/volume_II/english/sections/purae_5_8.tex",
+          "SHA-256": "d71e55cbd4549a3b0ddb5a323995f1a6af18a0c77367d2202de3307cb735ec1f"
+        },
+        {
+          "file": "translations/volume_II/english/sections/purae_9_12.tex",
+          "SHA-256": "4d848b144975e829554832112f89df781e1366426313f86037b302023e94e620"
+        },
+        {
+          "file": "translations/volume_II/english/sections/purae_remarks.tex",
+          "SHA-256": "20cb603b1c472549763fe64bad6f20e4292a7935caaea50f037736c593d016bf"
+        },
+        {
+          "file": "translations/volume_II/english/sections/quadratic_table_409_410.tex",
+          "SHA-256": "8a0fa1bb31056cd4c2c964645a5b49f248d4926da8d49b9e795b7e3de6afd4dd"
+        },
+        {
+          "file": "translations/volume_II/english/sections/quadratic_table_411_415.tex",
+          "SHA-256": "ad33afd783112dbf95154c8e05b6a4d7603c23b29af57d0db6f4dc4cf49fd96e"
+        },
+        {
+          "file": "translations/volume_II/english/sections/quadratic_table_416_419.tex",
+          "SHA-256": "17d85a2460415f68d8e03238583a05751ee06d0b9a15ee22dda4930695cc8730"
+        },
+        {
+          "file": "translations/volume_II/english/sections/quadratorum_514.tex",
+          "SHA-256": "fab8445e0cf7b82fa1d7171594adefb0ecc3be83ed5bcb27e84f82ab083185b2"
+        },
+        {
+          "file": "translations/volume_II/english/sections/quadratorum_515.tex",
+          "SHA-256": "f134a35457547a15353e3c022fa7f9c78fd3b0fff47f50b6df139391dc1ceb01"
+        },
+        {
+          "file": "translations/volume_II/english/sections/second_paper_13_17.tex",
+          "SHA-256": "77a0d7fc5e102b6f6a813c8513a40622967ad3c87ec927ffc7fa03c488bb7b2d"
+        },
+        {
+          "file": "translations/volume_II/english/sections/second_paper_18_20.tex",
+          "SHA-256": "a69b87b9a3baf448b1f925ce379681c999b56e3eaf22f6e67770c6a443be9a58"
+        },
+        {
+          "file": "translations/volume_II/english/sections/second_paper_1_8.tex",
+          "SHA-256": "a3048b6b8d19956aca8be73950cdb4b9f03978b6c0ff1dd81db41f96d1374ab1"
+        },
+        {
+          "file": "translations/volume_II/english/sections/second_paper_21_24.tex",
+          "SHA-256": "7dba40ab48ba899a89cf72cb3a320bf577fc72443355db1278234a219f329713"
+        },
+        {
+          "file": "translations/volume_II/english/sections/second_paper_25_29.tex",
+          "SHA-256": "d4e9f6ceb9453f68a6863ba3f7c8107dad1e79513437bc5bfb02d93bc76c1507"
+        },
+        {
+          "file": "translations/volume_II/english/sections/second_paper_30_36.tex",
+          "SHA-256": "a0a7821bd27fcbd28a8e761ccc814e45b09ddef6a05c9be92ff37b1495bdcdf4"
+        },
+        {
+          "file": "translations/volume_II/english/sections/second_paper_9_12.tex",
+          "SHA-256": "7a6ada7b306f571604ea94cc1ec57de266cabe2575ce94c05a0324939f97b26d"
+        },
+        {
+          "file": "translations/volume_II/english/sections/second_title.tex",
+          "SHA-256": "f19f8eb69eb944330b9304829234d245780d925b9ade5d75c636d4f4eec077e1"
+        },
+        {
+          "file": "translations/volume_II/english/sections/sectio_octava_520_521.tex",
+          "SHA-256": "879b8a7e87b5593f3d702aa6a70cf7ee7168694ae2c4c0d4600f28cf0b3a5939"
+        },
+        {
+          "file": "translations/volume_II/english/sections/sectio_octava_522.tex",
+          "SHA-256": "e00bff2635668f0089e2dca728bfd9c36c5597fcf5f6345ce370cb760dca1936"
+        },
+        {
+          "file": "translations/volume_II/english/sections/sectio_octava_523.tex",
+          "SHA-256": "b14ec2ab4e85274a0e13a6428724eeebd22eaf74276821125ac912c59f46cb6c"
+        },
+        {
+          "file": "translations/volume_II/english/sections/sectio_octava_524_ending.tex",
+          "SHA-256": "8cd09204d473327e73b552cc46eb2f1d96c16ebfdfe1010b7faf206a5218bd93"
+        },
+        {
+          "file": "translations/volume_II/english/sections/ternary_315_318.tex",
+          "SHA-256": "9ed962680a2227ac4247a5d042d1eb297843a735c235c16f5a7330413b0b6208"
+        },
+        {
+          "file": "translations/volume_II/english/sections/ternary_319_320.tex",
+          "SHA-256": "adfd67ead4b59bd5e6d231834c4e67e31c900e25459d283d8d15307b88c7cf70"
+        },
+        {
+          "file": "translations/volume_II/english/sections/ternary_schering.tex",
+          "SHA-256": "bc701fcfbce3e6fcbb82d7bca975528fbce8d0cecd95087697b6b1c1ed5fa833"
+        },
+        {
+          "file": "translations/volume_II/english/sections/third_algorithm.tex",
+          "SHA-256": "5545913054cc5c10eb4426246cb6ec4ff27f472b3a90836776afb1d046ba7c9a"
+        },
+        {
+          "file": "translations/volume_II/english/sections/third_fifth_proof.tex",
+          "SHA-256": "1c0b1fb0c9252a2990b433a782bf4636ca5f2508f48181e3801637ddc5754eee"
+        },
+        {
+          "file": "translations/volume_II/english/sections/third_intro.tex",
+          "SHA-256": "55831aa6c401ad6330f35ced41b9cd7edaf07fead22d730264834db2c3afee8f"
+        },
+        {
+          "file": "translations/volume_II/english/sections/third_sixth_proof.tex",
+          "SHA-256": "8f337450c6d301ae6256a77451be3d38ae8b044465e1ba92fd454067c6f7758c"
+        },
+        {
+          "file": "translations/volume_II/english/sections/third_title.tex",
+          "SHA-256": "68e79c8b987d45652518a9b33cbe5d5d663fef937b8716660553044a502d58bc"
+        },
+        {
+          "file": "translations/volume_II/english/sections/translation_sources.tex",
+          "SHA-256": "1e4c9444bd3071a57ffd066c755daa8045103ede7206decdc15d2f648c367d8e"
+        },
+        {
+          "file": "translations/volume_II/german/common.tex",
+          "SHA-256": "58f065e97055da8f97c5e4dd422c7ec521723836c9a2d741cd8be1b1199ef881"
+        },
+        {
+          "file": "translations/volume_II/german/diagrams/native320_hexakis.tex",
+          "SHA-256": "cb64d285bd8706ad58ed5e81d401b173fb4123ef77f0c5dda6487271574b0ce4"
+        },
+        {
+          "file": "translations/volume_II/german/diagrams/native320_triangle.tex",
+          "SHA-256": "b147d7157e7f9c8c02a37c2cb98cb4d36520bab01e12127b5901b32f110848f8"
+        },
+        {
+          "file": "translations/volume_II/german/diagrams/native326_boundaries.tex",
+          "SHA-256": "a3592cd2fd45d30c77a7026e6f74d6d4137a5b81e0409ff9eeef20c1a9969c16"
+        },
+        {
+          "file": "translations/volume_II/german/diagrams/native327_classes.tex",
+          "SHA-256": "23baca350f2a9efae165afada2b7913158d50dc21f8a2b74d2f0db8ec74fe0a5"
+        },
+        {
+          "file": "translations/volume_II/german/diagrams/native328_classes.tex",
+          "SHA-256": "dd891a3c901dc0eb00604303cd8d10a854cf92b47fee98faa156d629a28bc10c"
+        },
+        {
+          "file": "translations/volume_II/german/diagrams/native332_schemata.tex",
+          "SHA-256": "00d4aa0e56077386332c156ba1431a162b3206cda2a3ba23da40c8f67a35f2f1"
+        },
+        {
+          "file": "translations/volume_II/german/diagrams/native334_triangle.tex",
+          "SHA-256": "28f60c6ba2bc7a9d04b750b721e99e4b45953b5e1dbee19317d5b6bafa528ae1"
+        },
+        {
+          "file": "translations/volume_II/german/diagrams/native369_lattice.tex",
+          "SHA-256": "673f9ed0dc59178574b40738e0dc8b1260548cb0912aec984f9a9c2cc7b40893"
+        },
+        {
+          "file": "translations/volume_II/german/main.tex",
+          "SHA-256": "0742541c83c7baf3bd77be46db2a72fa573588b749cba8a853f0a9e4960f9007"
+        },
+        {
+          "file": "translations/volume_II/german/sections/analysis_residuorum_remarks.tex",
+          "SHA-256": "1d39e2b6d756215b9a3e3fd5019e7fdce0adb5f544c77c52df87d339138984e0"
+        },
+        {
+          "file": "translations/volume_II/german/sections/bemerkungen_529.tex",
+          "SHA-256": "1b960d7d994be6ba59985125a172c805e21e393c109a733263b88142ff08c953"
+        },
+        {
+          "file": "translations/volume_II/german/sections/bemerkungen_530.tex",
+          "SHA-256": "954f93ae3f4026c74b4fca7dbcb0bc346e865c099645897739d452bbca772dfb"
+        },
+        {
+          "file": "translations/volume_II/german/sections/bemerkungen_531.tex",
+          "SHA-256": "5c088a83ee8ddb70d5f979d16c6e6f232269d2aeec34d18f78b60787f562e99f"
+        },
+        {
+          "file": "translations/volume_II/german/sections/bemerkungen_532_533_layout191.tex",
+          "SHA-256": "b462859b724a87634f6f9c851724a58fe6b119d6ec6c50d74ac52170249b6bb4"
+        },
+        {
+          "file": "translations/volume_II/german/sections/bemerkungen_534.tex",
+          "SHA-256": "c021ea971cc52411d87e9743c267a74bc09d4b745caab9708a10c75717d4be35"
+        },
+        {
+          "file": "translations/volume_II/german/sections/bemerkungen_535.tex",
+          "SHA-256": "e8a051ee2f6efeac33e450f06a428d5ceb583e90d0b84b64905f5b3df54736f8"
+        },
+        {
+          "file": "translations/volume_II/german/sections/bemerkungen_536.tex",
+          "SHA-256": "0b13b9f6e94758d9dbadfc99fa929a6a2d92693fd50b9b839d7715300cd57e32"
+        },
+        {
+          "file": "translations/volume_II/german/sections/circuli_507.tex",
+          "SHA-256": "4445648207e192f7d2eb567dd0136da7ecf473506d320e297d55d70ce20f8856"
+        },
+        {
+          "file": "translations/volume_II/german/sections/circuli_508.tex",
+          "SHA-256": "74936bb15b7548266d44b086e4561c0ae53b490e2bb79f6c6fb1e148a4d5df61"
+        },
+        {
+          "file": "translations/volume_II/german/sections/circuli_509.tex",
+          "SHA-256": "278493bb7e129cb90f12246c063344ba79e25c309329fde7e62d2105eb6d9737"
+        },
+        {
+          "file": "translations/volume_II/german/sections/circuli_510.tex",
+          "SHA-256": "265af401bf1cfa62cea63835939180478e7bdc9b494c0fe48880fbc75870a33b"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_459_460.tex",
+          "SHA-256": "32687bb647b0acaa0aecdc536c6936db0f1a4a424ca02d005410096a3431caca"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_461.tex",
+          "SHA-256": "2a0177df3c18f5d722400daf28952d7d96381660cd257e30a1f2c8d29744fd2e"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_462.tex",
+          "SHA-256": "3629158976627af320faaf7b1e3e075b62848e5b8cffe1aec4442c373391c5d9"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_463.tex",
+          "SHA-256": "42c79eda24343e315ddbdd788e91d0d048edb3e4b5b5275d6a4a66f668e52ba6"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_464.tex",
+          "SHA-256": "c8af6e1c5772458d3dc37a3d2358d7daabe950e660d30a6fb31e33168ccb2f6a"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_465.tex",
+          "SHA-256": "ba2d8ef6dc1de813dd8a163d4fc134220f9f30e02f453112cb4e4c07ea4c81e1"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_466.layout143.tex",
+          "SHA-256": "fe6b8a37fa8e741272174999655b1141f9056737e92949b85579636c1412d476"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_467.layout141.tex",
+          "SHA-256": "e3dffbfb6ff3b0b78c69e7b247c5d7e7b789244cb381177290dc79e97b37440d"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_468.layout141.tex",
+          "SHA-256": "333fc4633f00cd61b379c49a71c7abd9dfd0628324dcc13a5ce4c2772c332229"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_469.layout141.tex",
+          "SHA-256": "328254a6ec6ef461b28db5b8ba553f5ed115ed0dd0c3f9f0e345d6d10127e812"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_470.layout141.tex",
+          "SHA-256": "7ef0fc82973141601fc73f1e82728ecbd7f7936ef8a8cc16607776482aca8111"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_471.layout141.tex",
+          "SHA-256": "3256968f08a7780761899a4951b7c3f2ce019a97f70ff1146673f316bc0651bf"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_472.layout141.tex",
+          "SHA-256": "32defa7afd136519c0fa7d486f09bb6ed2e26e7faadb7b78457dc5449ac023cc"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_473.layout141.tex",
+          "SHA-256": "ec3579cd73e53472f1016f99525e1ea116e2b584fdf6b4379ffe370332f8548c"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_474.layout141.tex",
+          "SHA-256": "ee340a8a9f0b1e35ba907d4400f970334e2cdca87b53eec308f271427372ac32"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_475.tex",
+          "SHA-256": "ac8cf719953b3e85b51c48f638a1dcaf8dad25791c89be6569af79af103426ff"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_476.tex",
+          "SHA-256": "bd085a51013880fc63901dbab7ec1e7d4460e873a5e96347f3272fc68efaf742"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_477.tex",
+          "SHA-256": "20e717d7b876528c550580464518a27c918763ea7589e6b82ecfd82ae75bc038"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_478.tex",
+          "SHA-256": "d15bb548b34474f9a85a87898f2586cc8cdd59bc33c05232cd2857a547968b87"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_479.tex",
+          "SHA-256": "56874a662e7160798a11c1133642fb3ed128ebf5c10103c9c9bb35a15fbf4001"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_480.tex",
+          "SHA-256": "f96d000b62a3ca8fc383b3dda10390107637a25fa472e59201ddb3eef942d3ad"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_481.tex",
+          "SHA-256": "18c2d72be0ead03a1521d0a411e4213657cd7a630bf8a1ff2512f5e8c1b80f09"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_482.tex",
+          "SHA-256": "aab97f3ddb11475bd3e2a3a7026afba290bef592a670d95561e3df21d129f8ef"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_483.tex",
+          "SHA-256": "595c9361036b42e4ff8f08163af7e1ba08228367842f00bdcd60a082d7631ad5"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_484.tex",
+          "SHA-256": "ac99bc6a9bf80535e8584acddbb6e48f95bfa84007c9ba50efabd7006ba5694a"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_485.tex",
+          "SHA-256": "2174a8a25c43dc1390d7252a8c634ffe6fca9602af52deb695fcee937325387e"
+        },
+        {
+          "file": "translations/volume_II/german/sections/class_count_486.layout141.tex",
+          "SHA-256": "8afba92d5835f3c833b455abe687c54ef1d19bd35702c6f6cfe8815302fb201f"
+        },
+        {
+          "file": "translations/volume_II/german/sections/complex_I.tex",
+          "SHA-256": "f3356413564ed85b0d977babfa1e24e133637272f4908adb8ce31be0781e0ef7"
+        },
+        {
+          "file": "translations/volume_II/german/sections/complex_II_VI.tex",
+          "SHA-256": "60a926ca002cd6193f6fdf2219d3c17c6d1e969175692a0f874679d6d6299132"
+        },
+        {
+          "file": "translations/volume_II/german/sections/cyclotechnie_487_488.layout144.tex",
+          "SHA-256": "cfc187719edd480331901eb5aa784998f56a7951dbecfdd83522834ca57fe7e8"
+        },
+        {
+          "file": "translations/volume_II/german/sections/cyclotechnie_489.tex",
+          "SHA-256": "0b01605dc72e5d4ca577e1c9ee30fd5e8478ed13952f719396df551528b405fb"
+        },
+        {
+          "file": "translations/volume_II/german/sections/cyclotechnie_490.tex",
+          "SHA-256": "e236031558b88c2ecbfbc02afb5ec54de0a7b818d87c29c93685458aac09957f"
+        },
+        {
+          "file": "translations/volume_II/german/sections/cyclotechnie_491_492.layout144.tex",
+          "SHA-256": "d5d42394ab090b6e32aa353cbe33ae72d48f040dbb4c522509d8cca62536263c"
+        },
+        {
+          "file": "translations/volume_II/german/sections/cyclotechnie_493.tex",
+          "SHA-256": "5b3b27dc7aa449644fab2c248ab606b7cac76c37e2432d7b49b0b86b75844c15"
+        },
+        {
+          "file": "translations/volume_II/german/sections/cyclotechnie_494.layout144.tex",
+          "SHA-256": "4a99b1fc7e989a8826a28ec83c8645d5bb3157a9dae670dcf89facf79c8edce4"
+        },
+        {
+          "file": "translations/volume_II/german/sections/cyclotechnie_495.tex",
+          "SHA-256": "d74bef37d9cab8e5d87640cbb371148dcc06dcbd93538b898a92e7e867104bd9"
+        },
+        {
+          "file": "translations/volume_II/german/sections/cyclotechnie_496.tex",
+          "SHA-256": "f85edbc67c41f47a46ab29e968e9b82fef3f7df5fa54a4e2b6711e4a353dfb06"
+        },
+        {
+          "file": "translations/volume_II/german/sections/cyclotechnie_497.tex",
+          "SHA-256": "c7eef8c724c479b6b8ed9b8cddcc8dce5328ce6577479a05063e7e61d8eeb096"
+        },
+        {
+          "file": "translations/volume_II/german/sections/cyclotechnie_498.tex",
+          "SHA-256": "7298c3c654c62f27c0f0db2e89f23016faefd80a47166d00c7f1826b5a08562d"
+        },
+        {
+          "file": "translations/volume_II/german/sections/cyclotechnie_499.tex",
+          "SHA-256": "79aeb0d66ba9a9334df0e3911b62b481192a1b8a499433b53ffe37a00ded7cba"
+        },
+        {
+          "file": "translations/volume_II/german/sections/cyclotechnie_500.tex",
+          "SHA-256": "dbc1da36dab6c222b072332b795390e3c3f3ec9ecacb5b61ae0a325b5e3ff6f6"
+        },
+        {
+          "file": "translations/volume_II/german/sections/cyclotechnie_501.tex",
+          "SHA-256": "13ae339e2c4e3a8cb0b0992cdbb83ae83305d34544b7122301f674a91bb857be"
+        },
+        {
+          "file": "translations/volume_II/german/sections/cyclotechnie_502.tex",
+          "SHA-256": "78451e3b0e85c2f7a817c568e7627ec5ea6345e63f678345be280fa7729c419a"
+        },
+        {
+          "file": "translations/volume_II/german/sections/cyclotechnie_503.tex",
+          "SHA-256": "c47fda04357c0c18bc1dadf7d7d88eeaf1d1e666feb941bcbca50c132c9a7c37"
+        },
+        {
+          "file": "translations/volume_II/german/sections/cyclotechnie_504.tex",
+          "SHA-256": "b3f5fb4249c48fcda2c869ac639ab7e0fde93c223aa559f80a43834238697238"
+        },
+        {
+          "file": "translations/volume_II/german/sections/cyclotechnie_505.tex",
+          "SHA-256": "48e18c2ec9e79e02f85a51f361b17a09ccdbace676d55074482afb78e3f8bec2"
+        },
+        {
+          "file": "translations/volume_II/german/sections/cyclotechnie_506.tex",
+          "SHA-256": "cb1ad5d5a7d2dc0bfb58a58cf8ae2e9d4f6e9fcb26770ecea636e4af0c2f9b97"
+        },
+        {
+          "file": "translations/volume_II/german/sections/decimal_expansions_431.tex",
+          "SHA-256": "f81d0549cb43d7d227b1895bcc926d2fe5d8173b21621c9a6bb0c8cec0014ff7"
+        },
+        {
+          "file": "translations/volume_II/german/sections/decimal_expansions_432.tex",
+          "SHA-256": "e94d979e84b7dee21597a5fca5a617a2d8312c0fc5cd129464e3530ca19df2e1"
+        },
+        {
+          "file": "translations/volume_II/german/sections/decimal_expansions_433.tex",
+          "SHA-256": "784be7cab284d1d46bdd61d592ec89095f70ac060386248cd758579ec25d988a"
+        },
+        {
+          "file": "translations/volume_II/german/sections/decimal_expansions_434.tex",
+          "SHA-256": "8207086b1cabbda9a41e6882cbe5e68a5cb14bd45430c619575bcc7d84fe4859"
+        },
+        {
+          "file": "translations/volume_II/german/sections/decimal_expansions_435.tex",
+          "SHA-256": "86786272df2aad99bc6078b09243b8779609b6f2a19b02e3fa96ee7096de2af9"
+        },
+        {
+          "file": "translations/volume_II/german/sections/decimal_expansions_436.tex",
+          "SHA-256": "db059a4753ac4e173e289fd69a051aebe861c5a8c84c31f1308337bc842a5ade"
+        },
+        {
+          "file": "translations/volume_II/german/sections/decimal_expansions_437.tex",
+          "SHA-256": "fe9dda188a7edf5c9192685c364768e36788b372211728c472b379e175a2fb93"
+        },
+        {
+          "file": "translations/volume_II/german/sections/decimal_expansions_438.tex",
+          "SHA-256": "e2b1f3bd5b2dc3e7551d1cd93804584c0636d0eea52cc736898e421258307d63"
+        },
+        {
+          "file": "translations/volume_II/german/sections/decimal_expansions_439.tex",
+          "SHA-256": "007d45b2bc009411d16133c6a8c2fac8814413961e941f7569bd84c7cd820678"
+        },
+        {
+          "file": "translations/volume_II/german/sections/decimal_expansions_440.tex",
+          "SHA-256": "6aa19dc111a1f01e060b573d62f4641efa49631dbf90a8e709971686c10a3869"
+        },
+        {
+          "file": "translations/volume_II/german/sections/decimal_expansions_441.tex",
+          "SHA-256": "1f3043e48804ee9923decfc84ceac80f5a39e59634a7d115241b57c3753ca899"
+        },
+        {
+          "file": "translations/volume_II/german/sections/decimal_expansions_442.tex",
+          "SHA-256": "40ed79fa8a1df006347966d0f6b3a663e631ff1ba386b29dca80c01956c64dd9"
+        },
+        {
+          "file": "translations/volume_II/german/sections/decimal_expansions_443.tex",
+          "SHA-256": "110f53c0dfc8ae809783e9907767dd8411f600257f7f139ad29cfa5227f7577d"
+        },
+        {
+          "file": "translations/volume_II/german/sections/decimal_expansions_444.tex",
+          "SHA-256": "21b89e9bc82f516e0f4bc1bbd7b90221c2721fc147c29d184df8040b44ffddb9"
+        },
+        {
+          "file": "translations/volume_II/german/sections/decimal_table_421_422.tex",
+          "SHA-256": "964de2223e1681d80f5a352bd0f0b4ec95ab29317a3a3d5a79f83c119aa847ab"
+        },
+        {
+          "file": "translations/volume_II/german/sections/decimal_table_423.tex",
+          "SHA-256": "f6e3d7f28be22921a39d9a569240776ce650431394d9d17d02f8fec5805181c2"
+        },
+        {
+          "file": "translations/volume_II/german/sections/decimal_table_424.tex",
+          "SHA-256": "1166d444ee25e640a3486b72136cd30c20c32e7468f7367876dcb7d42a7b8fd5"
+        },
+        {
+          "file": "translations/volume_II/german/sections/decimal_table_425.tex",
+          "SHA-256": "f15f23ff1a12116e023c373544cc15330ef7dcbe6fcf53a71ff8617876da8950"
+        },
+        {
+          "file": "translations/volume_II/german/sections/decimal_table_426.tex",
+          "SHA-256": "bc313840d1370f374fbcc62fce0446aed367cae2d7b5890402ecfcc7e933a10a"
+        },
+        {
+          "file": "translations/volume_II/german/sections/decimal_table_427.tex",
+          "SHA-256": "ceaa5248bd544f57432a475201c9c4373965e81745b0963f9e5738073f8f2f5e"
+        },
+        {
+          "file": "translations/volume_II/german/sections/decimal_table_428.tex",
+          "SHA-256": "68b153523a998fc4731b1c5433e0605cb72189b67f8c7d4fd4702877ad2813d6"
+        },
+        {
+          "file": "translations/volume_II/german/sections/decimal_table_429.tex",
+          "SHA-256": "1094ab365ea7ddbd1ac3929f220f0b176cab2c98d248d6f3f3db6a3e002ef284"
+        },
+        {
+          "file": "translations/volume_II/german/sections/decimal_table_430.tex",
+          "SHA-256": "cc3e2172696955bfe78b2c63c82742fc5caeebc6b93953918874278e238287b1"
+        },
+        {
+          "file": "translations/volume_II/german/sections/edition_title.tex",
+          "SHA-256": "683a15e65b97d81be417188f04b548c98974ad1a1b5f15a37f065c03de76786d"
+        },
+        {
+          "file": "translations/volume_II/german/sections/fifth_paper_24_28.tex",
+          "SHA-256": "3176c04a3233b2a1d7ced578d563ceaa5f51c402f6e4f2cce021efd01d6ee7d5"
+        },
+        {
+          "file": "translations/volume_II/german/sections/fifth_paper_29_31.tex",
+          "SHA-256": "c585805ec632e330f666a04f069ad1efb4148c5cbfe41b17adf7c8949234200c"
+        },
+        {
+          "file": "translations/volume_II/german/sections/fifth_paper_32_37.tex",
+          "SHA-256": "abdfbed82e1431ab38a5cb0d737ff7085924facf312afc80a9148a7d9c765402"
+        },
+        {
+          "file": "translations/volume_II/german/sections/fifth_paper_38_44.tex",
+          "SHA-256": "8dc0e5e44bc37281a58fc6b58f7bfb229d36ff7d55b35ba5f7402c4c7cb83eb7"
+        },
+        {
+          "file": "translations/volume_II/german/sections/fifth_paper_45_49.tex",
+          "SHA-256": "0f4870b730393097b11ccd153c41ca210866b10762540c0be5fbf9301af99c34"
+        },
+        {
+          "file": "translations/volume_II/german/sections/fifth_paper_50_53.tex",
+          "SHA-256": "e2469751d6224bab6d449aa499b9f9a2cdf382cb4b6f55c6ee1c7d8fbc570dc2"
+        },
+        {
+          "file": "translations/volume_II/german/sections/fifth_paper_54_55.tex",
+          "SHA-256": "420ea8ac8af0355ad10fe5bec04cfccb4a42a138f50ea96927feb65957633448"
+        },
+        {
+          "file": "translations/volume_II/german/sections/fifth_paper_56_60.tex",
+          "SHA-256": "fc4be573173b6ea1c4660fb404bd94200b001f2feba1efecd9e0f1cc259fbcb7"
+        },
+        {
+          "file": "translations/volume_II/german/sections/fifth_paper_61_63.tex",
+          "SHA-256": "2c776c8f2df3814acd7ab657313eebf42d06e46f494610c9297556c3ce46b8ba"
+        },
+        {
+          "file": "translations/volume_II/german/sections/fifth_paper_64_68.tex",
+          "SHA-256": "a05783bc66951f1f2f449d9f51211aed1f0793c420f515b4da5bb653b716d132"
+        },
+        {
+          "file": "translations/volume_II/german/sections/fifth_paper_69_72.tex",
+          "SHA-256": "a7f24bf9a59ee3f4e9f42a922b1c1ff893c31c0942d8935f38688d2adcc30c48"
+        },
+        {
+          "file": "translations/volume_II/german/sections/fifth_paper_73_76.tex",
+          "SHA-256": "35fb4a34c64d1a61745f0a5d4b3f0750996d4bc6851666589dbf465c4b6230ae"
+        },
+        {
+          "file": "translations/volume_II/german/sections/fifth_title.tex",
+          "SHA-256": "c05891329b17b93819b4d8a3fb05f77a8ce110ddc6791f6bc14d62530c73437f"
+        },
+        {
+          "file": "translations/volume_II/german/sections/first_paper.tex",
+          "SHA-256": "f1b42775ee2803f8e6ef4a21c7f05ca052889241309c9f103ab006da23c2f3de"
+        },
+        {
+          "file": "translations/volume_II/german/sections/fourth_paper_13_19.tex",
+          "SHA-256": "35fdf6b500ebb5002d679edfab98439f89b6ccd7d95f233357672ee91f9e0a1e"
+        },
+        {
+          "file": "translations/volume_II/german/sections/fourth_paper_1_12.tex",
+          "SHA-256": "ced10feac13b2ef381e4cd89c88b778985a1b9c11043bfb4816ff76dab54d319"
+        },
+        {
+          "file": "translations/volume_II/german/sections/fourth_paper_20_22.tex",
+          "SHA-256": "59cff98969b33de10f598f535051bc083cfa56ccf0e1fce62f919441ec2147c0"
+        },
+        {
+          "file": "translations/volume_II/german/sections/fourth_paper_23.tex",
+          "SHA-256": "48b35185d16c0252cead874811ec361e722014910e9cdd7f55205c41babc60d4"
+        },
+        {
+          "file": "translations/volume_II/german/sections/fourth_title.tex",
+          "SHA-256": "1bef9108b50f95d67038160a991d5f1cc4e4d4e0bda4f6ca9e6f225ff03e81ef"
+        },
+        {
+          "file": "translations/volume_II/german/sections/front_titles.tex",
+          "SHA-256": "97c0c5252335ced67e5f95eb43940b695175b34648cb80aa804c4716e31be5ca"
+        },
+        {
+          "file": "translations/volume_II/german/sections/gauss_dirichlet_524_opening.tex",
+          "SHA-256": "5d20f9246aa55acca58d9287264db0c5718cbe09a085a1feb7d9e323262e01ba"
+        },
+        {
+          "file": "translations/volume_II/german/sections/gauss_letter_525_layout184.tex",
+          "SHA-256": "b39c87b4e0757eef3ff103c437c4bc78693db4d648da544c988537025a5a698e"
+        },
+        {
+          "file": "translations/volume_II/german/sections/gauss_letter_526.tex",
+          "SHA-256": "fce22e12b120df61f14a4bb7ceb9f92a193deac62ef9fe2848e5b0dd39f02894"
+        },
+        {
+          "file": "translations/volume_II/german/sections/gauss_letter_527_layout184.tex",
+          "SHA-256": "4a8c569ff455faad2be0e767d42e4206c0b06ff48c19b05f67b0ca0511156a60"
+        },
+        {
+          "file": "translations/volume_II/german/sections/gauss_letter_528.tex",
+          "SHA-256": "2f4d2505b0cf85ac01b553f7e63a453f31809d5a22fe49ff566d912bf534741f"
+        },
+        {
+          "file": "translations/volume_II/german/sections/hulfstafel_517.tex",
+          "SHA-256": "d80e3293444be080935922d12ddd430ef8a6e9e58e232e20fa49bcf1ba40ba86"
+        },
+        {
+          "file": "translations/volume_II/german/sections/hulfstafel_518.tex",
+          "SHA-256": "2be018bf812b8a00084cf35141a39454a5b6779971ee13010765bc91163972df"
+        },
+        {
+          "file": "translations/volume_II/german/sections/hulfstafel_519.tex",
+          "SHA-256": "a58e52a0b32abae142bf8974f70ebe5b3b1c108777c067b25fbacdd222496a84"
+        },
+        {
+          "file": "translations/volume_II/german/sections/indices_516.tex",
+          "SHA-256": "b7ac81ba3bade754cd3d758b846dc8ed6fb7bcc6a2bbe6197b538e301c332d71"
+        },
+        {
+          "file": "translations/volume_II/german/sections/inhalt_537.tex",
+          "SHA-256": "ebaf9bb216ea2974184e5f9541fb81f6946c17181ddde98be2b56d6e947552fd"
+        },
+        {
+          "file": "translations/volume_II/german/sections/inhalt_538_layout196.tex",
+          "SHA-256": "bd833cd9ab5ac1fb33107a5674fa2eaaf9b7b7887d844e515beabfe7465f6838"
+        },
+        {
+          "file": "translations/volume_II/german/sections/letter_enke_454_457.tex",
+          "SHA-256": "734035b85e04e180e166664842a3a3ec46608aba519250df122d1519769f94f4"
+        },
+        {
+          "file": "translations/volume_II/german/sections/logarithmi_511.tex",
+          "SHA-256": "d5fc2e09bea42cd28bc822c9896b7b89c6d649f4a2db437b71599e0212fdc5b1"
+        },
+        {
+          "file": "translations/volume_II/german/sections/logarithmi_512.tex",
+          "SHA-256": "a69496591b0eafb58887a69a20fe9f40207b8303613cb04cecb4f2ec9ef90b90"
+        },
+        {
+          "file": "translations/volume_II/german/sections/logarithmi_513.tex",
+          "SHA-256": "6cfbc9a4cd73f35057260655a901acaa57abcfb772a8960ea9eb635467bc0957"
+        },
+        {
+          "file": "translations/volume_II/german/sections/manuscript_congruences_330_340.tex",
+          "SHA-256": "decac002d4c8a418d9e46628648b65487682f05146b39ada4563043569250480"
+        },
+        {
+          "file": "translations/volume_II/german/sections/manuscript_congruences_341_347.tex",
+          "SHA-256": "9d83b47d13e9124cceb398d2a4ff4875f0e19f3eb1377ea330c45a7aa92e3a65"
+        },
+        {
+          "file": "translations/volume_II/german/sections/manuscript_congruences_348_355.tex",
+          "SHA-256": "e4ab5d14d5f547d854db45dd69e6359077f653e0b057ade3490f078bfd8cb6e4"
+        },
+        {
+          "file": "translations/volume_II/german/sections/manuscript_congruences_356_357.tex",
+          "SHA-256": "e617482ecd41da56dfe4902246365f4bcd7c8e1a72b3a772a061175f03f919fc"
+        },
+        {
+          "file": "translations/volume_II/german/sections/manuscript_congruences_358_361.tex",
+          "SHA-256": "663a35260c64884fcaa65bcc609b4893fda6a0c5536149be2b6a4e3c6966a7ba"
+        },
+        {
+          "file": "translations/volume_II/german/sections/manuscript_congruences_362.tex",
+          "SHA-256": "674221e7882eacccc52a33270420f0bba6b394088b96956b92c93f1ebd4f586d"
+        },
+        {
+          "file": "translations/volume_II/german/sections/manuscript_congruences_363_364.tex",
+          "SHA-256": "cfd94ad1fc51099b2be79e9ce08829afd9f29b3673afc0dca61ebe969e4e28c6"
+        },
+        {
+          "file": "translations/volume_II/german/sections/manuscript_congruences_365_367.tex",
+          "SHA-256": "7c2a9cb84751e2850bd4bb6b4921d6f93fac8a13b489197394e07f4404ffb4bb"
+        },
+        {
+          "file": "translations/volume_II/german/sections/manuscript_congruences_368_372.tex",
+          "SHA-256": "28918379b6e6f8946f21ceff3edd18cba9c2ecc3e0f93672650b3b99a80bc9bf"
+        },
+        {
+          "file": "translations/volume_II/german/sections/manuscript_congruences_373_375.tex",
+          "SHA-256": "19c5af11498d21303bb3856046c6db67180f157c20264e66335ff70b77286b85"
+        },
+        {
+          "file": "translations/volume_II/german/sections/manuscript_residues_237_246.tex",
+          "SHA-256": "ab96263bcda78eb00ca79404191aec5977fe5cb599e1c5e6a04a90120629073c"
+        },
+        {
+          "file": "translations/volume_II/german/sections/manuscript_residues_247_252.tex",
+          "SHA-256": "6b8a795db4f77872ed26dee6ac38915861ae7c0cfacfafcb8fc9e71d7c4e64f7"
+        },
+        {
+          "file": "translations/volume_II/german/sections/nexus_1_5.tex",
+          "SHA-256": "752b2cbca293ceac73b654ebc2853230371207c61711d18e189a559e1ad1f3c1"
+        },
+        {
+          "file": "translations/volume_II/german/sections/nexus_6_8.tex",
+          "SHA-256": "c72b5bf59c6bc7b8d292c1a58cd11f41e58cabef97f52f5a23062a0fe522a48f"
+        },
+        {
+          "file": "translations/volume_II/german/sections/nexus_II_1_8.tex",
+          "SHA-256": "720fa8ba7c3e54588f21760d54c17eca2aa791effe872a6e4f625e98c08e62d2"
+        },
+        {
+          "file": "translations/volume_II/german/sections/nexus_remarks_i_ii.tex",
+          "SHA-256": "7bce40f6cd64c8865d0ef214a2fcdccbb78b7cd2b6e526c581fddf46f2bcab52"
+        },
+        {
+          "file": "translations/volume_II/german/sections/nexus_remarks_iii_iv.tex",
+          "SHA-256": "f1cad0b1ef7ea5553a412bbdf7caab6b0fd017de17d4fa54ff2cee6f48c6c8c1"
+        },
+        {
+          "file": "translations/volume_II/german/sections/nexus_remarks_ix.tex",
+          "SHA-256": "9ed29f9c059b5f52a60203d7a3f313af1b6256f9e82e4be8847a1db1c2eab70f"
+        },
+        {
+          "file": "translations/volume_II/german/sections/nexus_remarks_v.tex",
+          "SHA-256": "b4e506653b3f39bdc20f2dab0fa805e5f2074d6f162a9dfa5f1321a1ed2c9f3b"
+        },
+        {
+          "file": "translations/volume_II/german/sections/nexus_remarks_vi_vii.tex",
+          "SHA-256": "061f135743d8e3871d6406176dd0d05f7424bcc883c1f6eb34a7395fe6a49349"
+        },
+        {
+          "file": "translations/volume_II/german/sections/nexus_remarks_viii.tex",
+          "SHA-256": "653937eec0075d41a69d9349ff937d0ca07c021cc129011cbf6808c96e79d4fa"
+        },
+        {
+          "file": "translations/volume_II/german/sections/nexus_remarks_x.tex",
+          "SHA-256": "6379b6b725f049d2af0bb5bfa1fca19d1c4962b8efe693cdaff166e4cb176de7"
+        },
+        {
+          "file": "translations/volume_II/german/sections/nexusiii.tex",
+          "SHA-256": "85fd1712a4b88c966562a6e4301d4fd4c3dd2812aaa57c6f06d38d9e5feaeb47"
+        },
+        {
+          "file": "translations/volume_II/german/sections/nexusiv.tex",
+          "SHA-256": "b6f851b972728f1a079b9aaa461fbb3cb1ccf69ba032b390d51e69c8b19c706e"
+        },
+        {
+          "file": "translations/volume_II/german/sections/nexusix.tex",
+          "SHA-256": "f16d0aceeb3187ff65a16fd44cd2ff0cb541fefbbbc655d06bc1eb336c33d95c"
+        },
+        {
+          "file": "translations/volume_II/german/sections/nexusv.tex",
+          "SHA-256": "53e7236f4b47943408d254336885d5938d884337212a9162f169343631f69056"
+        },
+        {
+          "file": "translations/volume_II/german/sections/nexusvi.tex",
+          "SHA-256": "d27c202c10a6258bf2c0bf97f1558170f918ca65f8a84aa808eefd4737fd57fb"
+        },
+        {
+          "file": "translations/volume_II/german/sections/nexusvii.tex",
+          "SHA-256": "68d45d2e5c66ef7af793837e351bd89cb0318bca986f4400eb36417594218173"
+        },
+        {
+          "file": "translations/volume_II/german/sections/nexusviii.tex",
+          "SHA-256": "a7a78a2a8e999cef0cb803036fe320e7a587de37e278d556ff7c3856e4b91b0e"
+        },
+        {
+          "file": "translations/volume_II/german/sections/nexusx.tex",
+          "SHA-256": "c5a1f4eafaefa6ff1b0e216e58bb86006409c67433e338518840a9097765a55f"
+        },
+        {
+          "file": "translations/volume_II/german/sections/notice_1808_05_12.tex",
+          "SHA-256": "ca421ee3ef0c84a0d22965f1d23729f9f9433f646c7c51b704c558b6c6991435"
+        },
+        {
+          "file": "translations/volume_II/german/sections/notice_1808_09_19.tex",
+          "SHA-256": "72fa6822f7bad4a17a18439ac24a2ecf79f50d2f05ad350ab0cec6556b4c5569"
+        },
+        {
+          "file": "translations/volume_II/german/sections/notice_1817_03_10.tex",
+          "SHA-256": "ec35486cbc362408c8d4faa5e2bb6f967d8973b255e5b9c27456fd37e0e5f301"
+        },
+        {
+          "file": "translations/volume_II/german/sections/notice_1825_04_11.tex",
+          "SHA-256": "213c1123034e6d82b1d03d1019d8a3b23c8824ac552f0134b5261f83c00c0ce5"
+        },
+        {
+          "file": "translations/volume_II/german/sections/notice_1831_04_23.tex",
+          "SHA-256": "e9a5ce57f6765f27094961c8bdfa117b457d58610cecfe39270b46d8769bdb5a"
+        },
+        {
+          "file": "translations/volume_II/german/sections/other_notice_erchinger_1825.tex",
+          "SHA-256": "9847c1816a347a33a519363e86b4c82c5be3aff6a15aa754c91d3f60a05b6eb5"
+        },
+        {
+          "file": "translations/volume_II/german/sections/other_notice_seeber_1831.tex",
+          "SHA-256": "bec195dea9358eef9ec572fd533e1be867da160a3391995c0d6cdc364a4b6789"
+        },
+        {
+          "file": "translations/volume_II/german/sections/other_notices_1809_1817.tex",
+          "SHA-256": "958a125a620d3f7226d17e5d1c8aa6b2b9acc28b2a34de997f016ddda5d5ed83"
+        },
+        {
+          "file": "translations/volume_II/german/sections/periods_276_278.tex",
+          "SHA-256": "7e74bbe2345a874d0d4b10753a6a0abf43aa8861946a85ab263beaec1eea4d70"
+        },
+        {
+          "file": "translations/volume_II/german/sections/postbiquad_III_1_6.tex",
+          "SHA-256": "9b7d7f54d1d7ae3d710e247b544864a5d4ae885f377b61130eb10d342082356c"
+        },
+        {
+          "file": "translations/volume_II/german/sections/postbiquad_III_7_14.tex",
+          "SHA-256": "28802c72d4ce28f6443d4e6d88dd9eb179f79c0db71f7248b406cc278a1b060e"
+        },
+        {
+          "file": "translations/volume_II/german/sections/postbiquad_II_11_12.tex",
+          "SHA-256": "cba1f2cb90653192f2502c53aa65165d0da94b11ec4253f0f666a52a4ed03972"
+        },
+        {
+          "file": "translations/volume_II/german/sections/postbiquad_II_pre_1_10.tex",
+          "SHA-256": "7b7ea43aa7e9f1a43f846297deb0fae2a371d7a22654af492291c413fcdf97ec"
+        },
+        {
+          "file": "translations/volume_II/german/sections/postbiquad_IV_1_5.tex",
+          "SHA-256": "0d6d3104227986a4be759a567e8bcc38f4aad6237799ececa909067ada14c410"
+        },
+        {
+          "file": "translations/volume_II/german/sections/postbiquad_I_11_16.tex",
+          "SHA-256": "2b477677ce30872ae9c70c8d7fc6d3cf3d7ab50dd53372c778449e9d02839b54"
+        },
+        {
+          "file": "translations/volume_II/german/sections/postbiquad_I_17.tex",
+          "SHA-256": "7dd8ba5be4d80bd865e698880ca7a36ea30bcbdd39fb3c5573886e4842a96ec2"
+        },
+        {
+          "file": "translations/volume_II/german/sections/postbiquad_I_18_19.tex",
+          "SHA-256": "69930c0a9ccbcf28a8ceb8b675817113caf5ce0f8e7b2407f870def6bb26c87c"
+        },
+        {
+          "file": "translations/volume_II/german/sections/postbiquad_I_1_10.tex",
+          "SHA-256": "63cd764b1f3b02e0bd66ffded43620ceb6cc3014dfb839639de5c01ec69f891e"
+        },
+        {
+          "file": "translations/volume_II/german/sections/postbiquad_VI_1_2.tex",
+          "SHA-256": "c123c074a1647101818d0554ad79d2676e23ab218ad73f8fdf9ef2babd9474d2"
+        },
+        {
+          "file": "translations/volume_II/german/sections/postbiquad_VI_3.tex",
+          "SHA-256": "42396164cf5f37593b63c9ce7cbe21da63a4a8882ae2bc2e17f6176a657f1f1a"
+        },
+        {
+          "file": "translations/volume_II/german/sections/postbiquad_VI_4_6.tex",
+          "SHA-256": "2869bf83b09cc520a66fd88ddcfef356d031bb585bdf69205f0ec0b6055534d6"
+        },
+        {
+          "file": "translations/volume_II/german/sections/postbiquad_V_13_17.tex",
+          "SHA-256": "b431c05a68666e12699b0a48907f958fd51fa2f52b59610f947adae37d2574aa"
+        },
+        {
+          "file": "translations/volume_II/german/sections/postbiquad_V_1_6.tex",
+          "SHA-256": "6e02923f450af4ca5349b1e1b6bd4b9eff92fc019c1c23236aadb07248f1ee98"
+        },
+        {
+          "file": "translations/volume_II/german/sections/postbiquad_V_7_12.tex",
+          "SHA-256": "5455077d5963cbd373be1380378492d3891ffef1161c0992b38f6157d1b01744"
+        },
+        {
+          "file": "translations/volume_II/german/sections/postbiquad_remarks_open.tex",
+          "SHA-256": "cacb018325a364767fa9899143eaef9597618baa3e8c3410c7ddae3fa0879a36"
+        },
+        {
+          "file": "translations/volume_II/german/sections/postbiquad_remarks_rest.tex",
+          "SHA-256": "c9f2dc1320d55f9830135ded86f313bf56b392297effc7a29c630671908c8b7c"
+        },
+        {
+          "file": "translations/volume_II/german/sections/prime_frequency_445_447.tex",
+          "SHA-256": "253ec5ace031fdfb9e7a575c1d589824d78ebb32e9f96e2dab0640dcd9ed5747"
+        },
+        {
+          "file": "translations/volume_II/german/sections/prime_frequency_matrices_448.tex",
+          "SHA-256": "640b1588e8e5ae8ad8ac31cc8ed6731b7f1da351608191639ebc3dfb0348799a"
+        },
+        {
+          "file": "translations/volume_II/german/sections/prime_frequency_matrices_449.tex",
+          "SHA-256": "5097fdc47317cf0950f4c227ba0b4ff249cc4d94167abfa91b2db2328833b743"
+        },
+        {
+          "file": "translations/volume_II/german/sections/prime_frequency_matrices_450.tex",
+          "SHA-256": "a4b4f3acbf196c06262c7d355d23d994f7dfcb274c72853c590e61f100d5baf3"
+        },
+        {
+          "file": "translations/volume_II/german/sections/prime_frequency_matrices_451.tex",
+          "SHA-256": "f012c100fbd25dbea707479fd27b193ca919462797f3e793e589acd9daab0e27"
+        },
+        {
+          "file": "translations/volume_II/german/sections/prime_frequency_matrices_452.tex",
+          "SHA-256": "2dbb37796170f94149624f21d0b1d8e0226bfac78c692c1f6e9d3c426c50302e"
+        },
+        {
+          "file": "translations/volume_II/german/sections/prime_frequency_matrices_453.tex",
+          "SHA-256": "ece7deb2def1f26491a18e9d1b05ee41b02667ff03c75d0f60c8dae5e79ce19f"
+        },
+        {
+          "file": "translations/volume_II/german/sections/purae_13_16.tex",
+          "SHA-256": "36bdafdac9b78bf57ef2abd12cdd734b01e8d60a1458f9e9db0642ad623c2144"
+        },
+        {
+          "file": "translations/volume_II/german/sections/purae_17_19.tex",
+          "SHA-256": "aec60e26c509c2301b27b72bd7c244a964f1bf2f8e0ebf96979564fa450a3c08"
+        },
+        {
+          "file": "translations/volume_II/german/sections/purae_1_4.tex",
+          "SHA-256": "4a013ed8c636564c6aea2dd515ef0ae839a8d90232e73d3327030654f34d9c54"
+        },
+        {
+          "file": "translations/volume_II/german/sections/purae_5_8.tex",
+          "SHA-256": "8f11354dc787338c9a1bab37b0ada0b69ae6deed228b47bc8975e938dbb84e57"
+        },
+        {
+          "file": "translations/volume_II/german/sections/purae_9_12.tex",
+          "SHA-256": "f85483e067862e8da09c56f37b15ac7ecbef54c8d7b9c45f57fe51fdb6703dd3"
+        },
+        {
+          "file": "translations/volume_II/german/sections/purae_remarks.tex",
+          "SHA-256": "2f16586c69d51d36032e318a535b307aad3e1b190880e8a4b4af8723c790b6fe"
+        },
+        {
+          "file": "translations/volume_II/german/sections/quadratic_table_409_410.tex",
+          "SHA-256": "6d01e149780e626ba3a77372ad7fed1818431f4571c00cd67a1c80256df9db90"
+        },
+        {
+          "file": "translations/volume_II/german/sections/quadratic_table_411_415.tex",
+          "SHA-256": "29dea674157edca941c5ee952aa1f4277836d7e73a1d538c58345eba9da6a9d6"
+        },
+        {
+          "file": "translations/volume_II/german/sections/quadratic_table_416_419.tex",
+          "SHA-256": "17d85a2460415f68d8e03238583a05751ee06d0b9a15ee22dda4930695cc8730"
+        },
+        {
+          "file": "translations/volume_II/german/sections/quadratorum_514.tex",
+          "SHA-256": "efd87fb9b84b2e68c61277ec2ed08c86fbb8c12b2bb78a114c6dfa2ae060c06a"
+        },
+        {
+          "file": "translations/volume_II/german/sections/quadratorum_515.tex",
+          "SHA-256": "f134a35457547a15353e3c022fa7f9c78fd3b0fff47f50b6df139391dc1ceb01"
+        },
+        {
+          "file": "translations/volume_II/german/sections/second_paper_13_17.tex",
+          "SHA-256": "4be94d375f56385632019e55616f592d010c754adb163b37ce5345ac97573b21"
+        },
+        {
+          "file": "translations/volume_II/german/sections/second_paper_18_20.tex",
+          "SHA-256": "c28b4babf1a859773a89c84a66f155c77ed58cfc4ec21fbcaf0743c4a438df66"
+        },
+        {
+          "file": "translations/volume_II/german/sections/second_paper_1_8.tex",
+          "SHA-256": "e1e64c2c1b47047849a1232f7c274c4c6218d38e8f02b7295c37dd04a90d50fe"
+        },
+        {
+          "file": "translations/volume_II/german/sections/second_paper_21_24.tex",
+          "SHA-256": "77bd0c63f93ac666314b7d485d68106684aced00b8d2b35d80cb1188e8e900df"
+        },
+        {
+          "file": "translations/volume_II/german/sections/second_paper_25_29.tex",
+          "SHA-256": "8cbf426ea602f9a5398d63aa8e48c5daff72413f7397356759276f81f6e96e7c"
+        },
+        {
+          "file": "translations/volume_II/german/sections/second_paper_30_36.tex",
+          "SHA-256": "99fa255a3993c7bd354350d41adc4f505da8f5a58cf7fb55f6c4837424ffda34"
+        },
+        {
+          "file": "translations/volume_II/german/sections/second_paper_9_12.tex",
+          "SHA-256": "901f6bffc343619c7a5fddbf0cfd3ea333e22b974fb866bca3b341a60bc29b45"
+        },
+        {
+          "file": "translations/volume_II/german/sections/second_title.tex",
+          "SHA-256": "8832b8e86ad1c6fab6ff72344bd8ff666e114e9311af8daa5b83e7fe41764dea"
+        },
+        {
+          "file": "translations/volume_II/german/sections/sectio_octava_520_521.tex",
+          "SHA-256": "e1b8c365c0569c5e1244999f505b9bb74537bacd00d9fe2840c3fdd9eafe3607"
+        },
+        {
+          "file": "translations/volume_II/german/sections/sectio_octava_522.tex",
+          "SHA-256": "6e4c3dfa8902220f8739c211144a2f9ca343d60659f20d6db6241c8b07b5590d"
+        },
+        {
+          "file": "translations/volume_II/german/sections/sectio_octava_523.tex",
+          "SHA-256": "50bca40606cf9ce69a96871930dd1cd70cbb25f09285cac47fa0e31d40fad5d2"
+        },
+        {
+          "file": "translations/volume_II/german/sections/sectio_octava_524_ending.tex",
+          "SHA-256": "59c3648284b93ce349f403d7cc9eee3d798453942ae17911e342a7571822541e"
+        },
+        {
+          "file": "translations/volume_II/german/sections/ternary_315_318.tex",
+          "SHA-256": "b8f70967afde17c653cc321f950dfed60bce8a66430f38320b9b17df6cda0381"
+        },
+        {
+          "file": "translations/volume_II/german/sections/ternary_319_320.tex",
+          "SHA-256": "af9b496a9bddb449be49b0c35a1ecea0fce2d08cfaf8854870dbea803f8ea3e3"
+        },
+        {
+          "file": "translations/volume_II/german/sections/ternary_schering.tex",
+          "SHA-256": "cd4bb702849a5854685878dacf3214bc0109071f8daedbb02b1dc007652a96a9"
+        },
+        {
+          "file": "translations/volume_II/german/sections/third_algorithm.tex",
+          "SHA-256": "a3151a58170d28c671892384bf8cc2e2685717f228de0de07bfb8d4c4806fa02"
+        },
+        {
+          "file": "translations/volume_II/german/sections/third_fifth_proof.tex",
+          "SHA-256": "56dbccbf59114e2b87e8b3c72e3c7320cccf7d2e1dae096c4d6f75d1d06b939b"
+        },
+        {
+          "file": "translations/volume_II/german/sections/third_intro.tex",
+          "SHA-256": "52a9f8afb038311ce799e4f4e37f7c9ce42aeaea7ad04446b2a7e085284df174"
+        },
+        {
+          "file": "translations/volume_II/german/sections/third_sixth_proof.tex",
+          "SHA-256": "2799b7209e9c9b621905976ca82f60c99db896bf192772a76c5380cf1915049f"
+        },
+        {
+          "file": "translations/volume_II/german/sections/third_title.tex",
+          "SHA-256": "057a92adb03608a0eb1ccf7033dfd0e4fd7c6a54d2c77b1e43924e0ef6f0baf6"
+        },
+        {
+          "file": "translations/volume_II/german/sections/translation_sources.tex",
+          "SHA-256": "2b470f650c438a0dca41b2e2514aae7c72a034d087b4f4e8c5a285576aec9bec"
+        }
+      ]
+    }
+  },
+  "result": "No exact omitted spelling in either released volume. Broad matches are retained in the report: they occur inside the already explicit braced combined superscripts, and do not match the omitted unbraced-superscript pattern."
+}

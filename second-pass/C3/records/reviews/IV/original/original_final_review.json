@@ -1,0 +1,1504 @@
+{
+  "volume": "IV",
+  "edition": "original",
+  "PDF": "builds/IV/original/IV_original.pdf",
+  "PDF SHA-256": "8eba5547fadf892610371907dfa87c47b1a644d627f7019abff0bf518776924a",
+  "recorded UTC": "2026-12-13T20:27:25+00:00",
+  "scope": "94 selected source-leaf contexts, not whole-page reading credit. Historical actual views carried only through exact old/new rendered-image identity; all changed reviewed regions actually reopened.",
+  "historical actual receipts": [
+    {
+      "file": "reviews/IV/original/root_actual_review.json",
+      "SHA-256": "4f456b179e479899e10a54dc658584806ef31a33f3cf28b4f7d30a4a26201cf8",
+      "worker": "root",
+      "actual source leaves": [
+        18,
+        42,
+        44,
+        45,
+        46,
+        53,
+        54,
+        55,
+        56,
+        57,
+        70,
+        84,
+        110,
+        119,
+        121,
+        199,
+        209,
+        225,
+        242,
+        251,
+        253,
+        259,
+        261,
+        262,
+        272,
+        314,
+        315,
+        316,
+        326,
+        327,
+        328,
+        329,
+        330,
+        331,
+        337,
+        338,
+        350,
+        352,
+        356,
+        363,
+        371,
+        381,
+        390,
+        399,
+        412,
+        413,
+        475,
+        476,
+        477,
+        478,
+        479,
+        480,
+        481,
+        482,
+        483,
+        484,
+        485,
+        487,
+        494
+      ],
+      "actual PDF images": 151
+    },
+    {
+      "file": "reviews/IV/original/iv_notation_actual_review.json",
+      "SHA-256": "fbb9014546de07815fe027469b9e90a7412abbad38c50a88e15e8d0914371247",
+      "worker": "iv_notation",
+      "actual source leaves": [
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        342,
+        343,
+        344,
+        345,
+        451,
+        452,
+        454,
+        455,
+        456,
+        457,
+        458,
+        459,
+        460,
+        461,
+        462,
+        463,
+        464,
+        465,
+        466,
+        467,
+        468,
+        469,
+        470,
+        471,
+        472,
+        473,
+        474
+      ],
+      "actual PDF images": 104
+    }
+  ],
+  "source leaves": [
+    18,
+    42,
+    44,
+    45,
+    46,
+    53,
+    54,
+    55,
+    56,
+    57,
+    70,
+    84,
+    110,
+    119,
+    121,
+    199,
+    209,
+    225,
+    242,
+    251,
+    253,
+    259,
+    261,
+    262,
+    272,
+    298,
+    299,
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    314,
+    315,
+    316,
+    326,
+    327,
+    328,
+    329,
+    330,
+    331,
+    337,
+    338,
+    342,
+    343,
+    344,
+    345,
+    350,
+    352,
+    356,
+    363,
+    371,
+    381,
+    390,
+    399,
+    412,
+    413,
+    451,
+    452,
+    454,
+    455,
+    456,
+    457,
+    458,
+    459,
+    460,
+    461,
+    462,
+    463,
+    464,
+    465,
+    466,
+    467,
+    468,
+    469,
+    470,
+    471,
+    472,
+    473,
+    474,
+    475,
+    476,
+    477,
+    478,
+    479,
+    480,
+    481,
+    482,
+    483,
+    484,
+    485,
+    487,
+    494
+  ],
+  "carried identical actual images": [
+    {
+      "image": "reviews/IV/original/s0018_pdf0013_band01.png",
+      "SHA-256": "0708b8857cfd902265e4bc79bbd98f8559c4876e0da0d09bf4e4a5c3c0b00853",
+      "source leaf": 18
+    },
+    {
+      "image": "reviews/IV/original/s0042_pdf0033_band01.png",
+      "SHA-256": "a2af4ae650e6ee1dea3631db4464f4d3ebe0bb82e002ade46329a76d122c50a1",
+      "source leaf": 42
+    },
+    {
+      "image": "reviews/IV/original/s0042_pdf0034_band01.png",
+      "SHA-256": "d90bfe56e8c29cc60b03f310ddda1a4d564f99a95bbb6e8ab0b31a60ae35a6a7",
+      "source leaf": 42
+    },
+    {
+      "image": "reviews/IV/original/s0042_pdf0034_band02.png",
+      "SHA-256": "30f87d0c28330429e59798c3f89b3f903612fc2cf35ca7f7d1baf9739a5327a3",
+      "source leaf": 42
+    },
+    {
+      "image": "reviews/IV/original/s0044_pdf0036_band01.png",
+      "SHA-256": "e9448a6b0421b2ab6edada2121fe481249db6bc0f56e67145f66ff92bc556053",
+      "source leaf": 44
+    },
+    {
+      "image": "reviews/IV/original/s0044_pdf0036_band02.png",
+      "SHA-256": "a1cad20f4dfeb0ddfe2642a20bb3c8375621c75680bf8cb2e9feca1fead8e967",
+      "source leaf": 44
+    },
+    {
+      "image": "reviews/IV/original/s0045_pdf0036_band01.png",
+      "SHA-256": "f3a59ecab65d3ea80a700a8d4d3e7434c1fcfec5759e764311cf67659b6805fb",
+      "source leaf": 45
+    },
+    {
+      "image": "reviews/IV/original/s0045_pdf0037_band01.png",
+      "SHA-256": "f0c46a6e31ab8f1395b26c5a3eae3e360e30d7e6735dd37024866c1b9567efcd",
+      "source leaf": 45
+    },
+    {
+      "image": "reviews/IV/original/s0045_pdf0037_band02.png",
+      "SHA-256": "18eb1150330c100351588807811b558028e6dafb4a83fea407466dc331c3060e",
+      "source leaf": 45
+    },
+    {
+      "image": "reviews/IV/original/s0046_pdf0037_band01.png",
+      "SHA-256": "6805da0a76ad88dba1972fd1bba9d9e27c3da8934edb6a1eacf14ce212bc8751",
+      "source leaf": 46
+    },
+    {
+      "image": "reviews/IV/original/s0046_pdf0038_band01.png",
+      "SHA-256": "9407e56c674ff06fdc9417a9852144f155b2f6fcf97b76415f20cc067a0a13fd",
+      "source leaf": 46
+    },
+    {
+      "image": "reviews/IV/original/s0046_pdf0038_band02.png",
+      "SHA-256": "50d9c6bbb07b473d93bc97e0da91747874ed84933fb917cee55361b94414f0da",
+      "source leaf": 46
+    },
+    {
+      "image": "reviews/IV/original/s0053_pdf0044_band01.png",
+      "SHA-256": "e23387e7b2f14449202e8882e08bdcc31683c769778dddb0de8c168bfdd1218b",
+      "source leaf": 53
+    },
+    {
+      "image": "reviews/IV/original/s0053_pdf0045_band01.png",
+      "SHA-256": "daab47944f639c4089f284c4046d3b56e108fdc30d6161794370c97d2e643ade",
+      "source leaf": 53
+    },
+    {
+      "image": "reviews/IV/original/s0053_pdf0045_band02.png",
+      "SHA-256": "cae26d948c22c6a3db2032fcaec703972a3338e90add2b787d2d550e39d64e0f",
+      "source leaf": 53
+    },
+    {
+      "image": "reviews/IV/original/s0054_pdf0046_band01.png",
+      "SHA-256": "333bc4933667d1e8ed1ea6b239aeaf70aa0bf05403e7e9f98a0850e034ac91d8",
+      "source leaf": 54
+    },
+    {
+      "image": "reviews/IV/original/s0054_pdf0046_band02.png",
+      "SHA-256": "52a7392ef8174a171dd97e8d90c9ad58934a1093cc270999e29a802f00435328",
+      "source leaf": 54
+    },
+    {
+      "image": "reviews/IV/original/s0055_pdf0046_band01.png",
+      "SHA-256": "34d892a8ecc72f3a976407c51d53dc330c2fea78119c2d1bcc9b52730769f409",
+      "source leaf": 55
+    },
+    {
+      "image": "reviews/IV/original/s0055_pdf0047_band01.png",
+      "SHA-256": "3f40ef9d12c7ef6e398bf2ba58dea93841ad04cc9affe412995b9b179b7e26a5",
+      "source leaf": 55
+    },
+    {
+      "image": "reviews/IV/original/s0055_pdf0047_band02.png",
+      "SHA-256": "4ea4f211c20d10f939b408876ce1ef8edee6e52294c4bcca48d7db68bfe9b3b3",
+      "source leaf": 55
+    },
+    {
+      "image": "reviews/IV/original/s0056_pdf0047_band01.png",
+      "SHA-256": "08699f7f6fe53a0ecaeca802666645206609ea4be4d361559884079d3d95052b",
+      "source leaf": 56
+    },
+    {
+      "image": "reviews/IV/original/s0056_pdf0047_band02.png",
+      "SHA-256": "de0b3c3000d37a141381608af99aac606e1cabdb4d0cb42699c275326c03fa19",
+      "source leaf": 56
+    },
+    {
+      "image": "reviews/IV/original/s0056_pdf0048_band01.png",
+      "SHA-256": "7cfc3ed0d8ad9c67153edf1c400ff991784a7b13cb2371b46568b1ddabfb9d47",
+      "source leaf": 56
+    },
+    {
+      "image": "reviews/IV/original/s0057_pdf0048_band01.png",
+      "SHA-256": "52f1c1d89e5d88bee6b8fff2b694b909c42f70f413b94c4b2dfd968d14028394",
+      "source leaf": 57
+    },
+    {
+      "image": "reviews/IV/original/s0057_pdf0048_band02.png",
+      "SHA-256": "d657fdbc5e1365d608da6369da632ed90b58eafa1995fe73c9d59270de565294",
+      "source leaf": 57
+    },
+    {
+      "image": "reviews/IV/original/s0057_pdf0049_band01.png",
+      "SHA-256": "0186b91b6f0bccc41c39604ed8ecadffd38c295df66380a91e5d6fff40039f54",
+      "source leaf": 57
+    },
+    {
+      "image": "reviews/IV/original/s0070_pdf0057_band01.png",
+      "SHA-256": "7326a6ac8f82f15c855aa917012e307495fa36f9be29a5d71a40d5a8f31f5dd1",
+      "source leaf": 70
+    },
+    {
+      "image": "reviews/IV/original/s0070_pdf0058_band01.png",
+      "SHA-256": "a4cb0099c172401b556d07ba6603368b5696c0043d9faf0f5e04ffb520d37609",
+      "source leaf": 70
+    },
+    {
+      "image": "reviews/IV/original/s0070_pdf0058_band02.png",
+      "SHA-256": "d312f0a0a5a44bf06d09fb73e37829c496715294929ca463c0a7db7b6b8704e7",
+      "source leaf": 70
+    },
+    {
+      "image": "reviews/IV/original/s0084_pdf0071_band01.png",
+      "SHA-256": "6696f8a77e54da89451b987ed461a3aa354ce34efd6a90854ebfaee6f496db0a",
+      "source leaf": 84
+    },
+    {
+      "image": "reviews/IV/original/s0110_pdf0094_band01.png",
+      "SHA-256": "82e13476d4fff5c822fa2cdfebd8a56b02f43c1ad21ee687f38d3c0cdb03da17",
+      "source leaf": 110
+    },
+    {
+      "image": "reviews/IV/original/s0119_pdf0101_band01.png",
+      "SHA-256": "64f7087fa8e52f1693118a73c56b220b46d0c8abcde281a0c42e2ff3a11bdb6e",
+      "source leaf": 119
+    },
+    {
+      "image": "reviews/IV/original/s0119_pdf0101_band02.png",
+      "SHA-256": "042059e8b93c21eac15bc1a10abc4bbd8e8defc0bf52959b355e47dda7004fed",
+      "source leaf": 119
+    },
+    {
+      "image": "reviews/IV/original/s0119_pdf0101_band03.png",
+      "SHA-256": "e4abd93cffdf8e8b78fdac3a1b36328e341b72cad210c51b1b3930fd3e97ef01",
+      "source leaf": 119
+    },
+    {
+      "image": "reviews/IV/original/s0121_pdf0103_band01.png",
+      "SHA-256": "cdfd9426f757a98d3e3cac667a82bdeb8cc1cabc248263de07486b1a41c57f47",
+      "source leaf": 121
+    },
+    {
+      "image": "reviews/IV/original/s0199_pdf0200_band02.png",
+      "SHA-256": "e3b7ab1776fa4de675b4ed2dcb9ecd03ae1a9948a3b604054dfcb9f75b8de41b",
+      "source leaf": 199
+    },
+    {
+      "image": "reviews/IV/original/s0209_pdf0209_band01.png",
+      "SHA-256": "134f7084aba861f2cc64d72a85d37ed3d6ccce0b6a6dadf6c7ac6c2558ac2c36",
+      "source leaf": 209
+    },
+    {
+      "image": "reviews/IV/original/s0225_pdf0223_band01.png",
+      "SHA-256": "294241754051a8ddd3bbba4317b2ee3b6e7aff2b0e4329614f40d569219ce79a",
+      "source leaf": 225
+    },
+    {
+      "image": "reviews/IV/original/s0225_pdf0223_band02.png",
+      "SHA-256": "1f16af5c505c7f9a371ac276621fbd053897b6c77370a2f2630363ba2461cb58",
+      "source leaf": 225
+    },
+    {
+      "image": "reviews/IV/original/s0242_pdf0238_band01.png",
+      "SHA-256": "df2095a990a3bb2afadfea5c7473a67b5232f49584f3dccc4ad5d7c637904bb3",
+      "source leaf": 242
+    },
+    {
+      "image": "reviews/IV/original/s0251_pdf0247_band01.png",
+      "SHA-256": "8db9c8eb55657c1749fd13b8a7fb8099d0c2f237a47feb51f4ea891912096095",
+      "source leaf": 251
+    },
+    {
+      "image": "reviews/IV/original/s0251_pdf0247_band02.png",
+      "SHA-256": "a918859c50c4871403b8ecc58b3d3ae738dfa2144c99be22c74e20ad74ccd081",
+      "source leaf": 251
+    },
+    {
+      "image": "reviews/IV/original/s0253_pdf0249_band01.png",
+      "SHA-256": "aab3385bfe4ad6e9a68f06b984430aecc6e5ca2bc610b330963b875c7b5c1b5c",
+      "source leaf": 253
+    },
+    {
+      "image": "reviews/IV/original/s0253_pdf0249_band02.png",
+      "SHA-256": "fefb0149d883104086c3c046417bd513250f3fd9ccdccc798190c1ea44211bf1",
+      "source leaf": 253
+    },
+    {
+      "image": "reviews/IV/original/s0259_pdf0254_band01.png",
+      "SHA-256": "e74108db177520ac21ca103fda1a0fd1a95fe441e23ddff4b8ca3e20085471c0",
+      "source leaf": 259
+    },
+    {
+      "image": "reviews/IV/original/s0259_pdf0254_band02.png",
+      "SHA-256": "7fbc5e4e4b0576e7bdc4e95533253f2cb9beb61439117dfb6188d23382ba0cbe",
+      "source leaf": 259
+    },
+    {
+      "image": "reviews/IV/original/s0261_pdf0255_band01.png",
+      "SHA-256": "dd5f101b377b60c24b7ba166d719adf1e7700f4db5b4d73df08da4e239d11ced",
+      "source leaf": 261
+    },
+    {
+      "image": "reviews/IV/original/s0261_pdf0256_band01.png",
+      "SHA-256": "d90277020cd1c95e43f01ca7a3260ab1514dca623f9783bd2cf5b653543551b8",
+      "source leaf": 261
+    },
+    {
+      "image": "reviews/IV/original/s0261_pdf0256_band02.png",
+      "SHA-256": "5cb36f2207444490aba3b97374d2f621004da7699b9ed5b04b51fcc94d7f0f2e",
+      "source leaf": 261
+    },
+    {
+      "image": "reviews/IV/original/s0262_pdf0256_band01.png",
+      "SHA-256": "dc75f233531fc1472475da2f4c14ea24a78edc791341c8d9e209dbf59066b095",
+      "source leaf": 262
+    },
+    {
+      "image": "reviews/IV/original/s0262_pdf0257_band01.png",
+      "SHA-256": "e9e5311adf6b4e70c978d9507ec51172656821b318a2f03a514ae02a4e4ddabb",
+      "source leaf": 262
+    },
+    {
+      "image": "reviews/IV/original/s0262_pdf0257_band02.png",
+      "SHA-256": "164b23564190f74db4ce56215d687d7d806533e5247dd8c0ced53a7c32e9b66c",
+      "source leaf": 262
+    },
+    {
+      "image": "reviews/IV/original/s0272_pdf0266_band01.png",
+      "SHA-256": "7044cd4ce8cfde762e9cb33dcb7152265b9ec9e4a7d231ca4147cdf011f3e190",
+      "source leaf": 272
+    },
+    {
+      "image": "reviews/IV/original/s0314_pdf0304_band01.png",
+      "SHA-256": "b0e0d544b2eb41e678d84c8a420ab3a241e56113031800e889caa2b0d824ee94",
+      "source leaf": 314
+    },
+    {
+      "image": "reviews/IV/original/s0315_pdf0305_band01.png",
+      "SHA-256": "7828bed9df8c62d1e9afcf9e1e4baaf3e5240e45493d3bd20c0a26843d978b23",
+      "source leaf": 315
+    },
+    {
+      "image": "reviews/IV/original/s0316_pdf0305_band01.png",
+      "SHA-256": "04565b1f069f50958fad4e22cf01a97c7c549674dc5f5c59f1b3d8664d2992e1",
+      "source leaf": 316
+    },
+    {
+      "image": "reviews/IV/original/s0316_pdf0305_band02.png",
+      "SHA-256": "98d123b334a396cca068da1fe12aea41786ac86ca1715e82317edcae8622d3ed",
+      "source leaf": 316
+    },
+    {
+      "image": "reviews/IV/original/s0316_pdf0306_band01.png",
+      "SHA-256": "4b1f86299ea5341cdf84ee2c511b676a26fc7a88b5f948ed0ffbda45d42cb217",
+      "source leaf": 316
+    },
+    {
+      "image": "reviews/IV/original/s0337_pdf0326_band01.png",
+      "SHA-256": "b28cde7f49f92dd735a5891cb01c8e9d2fde575c3b17b216b0e466ef2128dea0",
+      "source leaf": 337
+    },
+    {
+      "image": "reviews/IV/original/s0338_pdf0327_band01.png",
+      "SHA-256": "02ec9b64f7e61f3b3ce7a3404bd89a5aaabea9765fe3cecb8927b45595e1e883",
+      "source leaf": 338
+    },
+    {
+      "image": "reviews/IV/original/s0338_pdf0327_band02.png",
+      "SHA-256": "45fefcd6d9768d7ef8761c194fae3143c88878b8a918d62ddc42f4c7acd4ee50",
+      "source leaf": 338
+    },
+    {
+      "image": "reviews/IV/original/s0326_pdf0314_band01.png",
+      "SHA-256": "0a38525b16653ff44b2ba560ed1fe342f75f0f8db66dc85cf58df818ea42dc5f",
+      "source leaf": 326
+    },
+    {
+      "image": "reviews/IV/original/s0326_pdf0315_band01.png",
+      "SHA-256": "f29a63d1c285d0cb8416b44e18431c2f1187a44727460c397af8f66af64770e8",
+      "source leaf": 326
+    },
+    {
+      "image": "reviews/IV/original/s0326_pdf0315_band02.png",
+      "SHA-256": "5adc5ca8f42ce97db21b57bc800fc297ac7179d71d7d346e5afc2a81d45d17e5",
+      "source leaf": 326
+    },
+    {
+      "image": "reviews/IV/original/s0327_pdf0315_band01.png",
+      "SHA-256": "711cc101c572a60090a8fe6f1923c822e967161574562430712bf874142f7c19",
+      "source leaf": 327
+    },
+    {
+      "image": "reviews/IV/original/s0327_pdf0316_band01.png",
+      "SHA-256": "d1d28eb2099ec9817ab1331802d77faf0c2831055e90d95716fc603659dce470",
+      "source leaf": 327
+    },
+    {
+      "image": "reviews/IV/original/s0327_pdf0316_band02.png",
+      "SHA-256": "0ce0eef4b961a7fbf55bd36446b8183a401f12a0fd8e3c9c576714e58c5bf45d",
+      "source leaf": 327
+    },
+    {
+      "image": "reviews/IV/original/s0328_pdf0317_band01.png",
+      "SHA-256": "963ca22dee880f94d1763a029d665e8f72c534af158578bbe55e443613b8033a",
+      "source leaf": 328
+    },
+    {
+      "image": "reviews/IV/original/s0328_pdf0317_band02.png",
+      "SHA-256": "00de70c4afad562385cbe0f2d768de4478f0de64802b1adcad8e428faf2078ee",
+      "source leaf": 328
+    },
+    {
+      "image": "reviews/IV/original/s0329_pdf0317_band01.png",
+      "SHA-256": "dc1a6176ffcd2115d822e0288a0805df5fb6aa819bde6df07b9d3ad3af4ce8d2",
+      "source leaf": 329
+    },
+    {
+      "image": "reviews/IV/original/s0329_pdf0318_band02.png",
+      "SHA-256": "268a7016994851917dd538671d62547902a5045a2920106674bf05deb002d9da",
+      "source leaf": 329
+    },
+    {
+      "image": "reviews/IV/original/s0329_pdf0318_band03.png",
+      "SHA-256": "26a1f794951886e44fdfd2b527ab920a2eabae973302cea341a2a2121d70c636",
+      "source leaf": 329
+    },
+    {
+      "image": "reviews/IV/original/s0330_pdf0319_band01.png",
+      "SHA-256": "8e730ea53a03ddb2ad5ff3b8202bc02eeec1f57c4d3af799b1e0d74b4e40ff13",
+      "source leaf": 330
+    },
+    {
+      "image": "reviews/IV/original/s0330_pdf0319_band02.png",
+      "SHA-256": "ec54e6c99a9df1c46eb58dfff9f86e36c9d1b81212e1d63b13046ee04ac8f598",
+      "source leaf": 330
+    },
+    {
+      "image": "reviews/IV/original/s0331_pdf0320_band01.png",
+      "SHA-256": "be9c4e81064dd701bc934f29997ae5bca8ab3f350396aac3d1a1d1ff8f36a559",
+      "source leaf": 331
+    },
+    {
+      "image": "reviews/IV/original/s0331_pdf0320_band02.png",
+      "SHA-256": "3350e04e91995860a9ca1b541a236ff9f11b486a2dda12caac765cd67ef67cf9",
+      "source leaf": 331
+    },
+    {
+      "image": "reviews/IV/original/s0350_pdf0337_band02.png",
+      "SHA-256": "037a4590953fe0758e1ba51f45510be5af00480e485f1396b0768b3e238af889",
+      "source leaf": 350
+    },
+    {
+      "image": "reviews/IV/original/s0352_pdf0338_band01.png",
+      "SHA-256": "6bca893a5781526e9a4a17e01124f07596fafe7acd90af2a81706ccb1766701a",
+      "source leaf": 352
+    },
+    {
+      "image": "reviews/IV/original/s0356_pdf0342_band01.png",
+      "SHA-256": "250244c4c42097868a958686c06a7a9d79025939ccd1601e57da6c7719b8e119",
+      "source leaf": 356
+    },
+    {
+      "image": "reviews/IV/original/s0356_pdf0342_band02.png",
+      "SHA-256": "a266979053ea65500090abd074fcc36eb2fb7757d7e6523db4d75d1aeabbffe8",
+      "source leaf": 356
+    },
+    {
+      "image": "reviews/IV/original/s0356_pdf0343_band01.png",
+      "SHA-256": "a901f7427e3be86a99df71874447ab75eb1182741b326aaeecc57516ca397321",
+      "source leaf": 356
+    },
+    {
+      "image": "reviews/IV/original/s0363_pdf0349_band01.png",
+      "SHA-256": "7eb5a5d9e31be50ee02bc626558ad5b4e30766aac5f2ffe04af496ff1aa1c799",
+      "source leaf": 363
+    },
+    {
+      "image": "reviews/IV/original/s0363_pdf0349_band02.png",
+      "SHA-256": "60539e7b5801a33fb5d707a3272e1f65a2babb51b45ed9df8f0bc16481595e31",
+      "source leaf": 363
+    },
+    {
+      "image": "reviews/IV/original/s0371_pdf0355_band02.png",
+      "SHA-256": "dfda5fbf3f85a90b9ed685e3259ac865b8c2df556c67f378b8aa2d4bbb6df8ce",
+      "source leaf": 371
+    },
+    {
+      "image": "reviews/IV/original/s0371_pdf0356_band01.png",
+      "SHA-256": "cbafbe96d35ddbbedf43d862c26cf971a31cfbdb44cbcb09f5464d1f2981e512",
+      "source leaf": 371
+    },
+    {
+      "image": "reviews/IV/original/s0381_pdf0363_band01.png",
+      "SHA-256": "1ab8dd51c9a395a88c0b8536beda4c74a4f08a8bd60d0cbe89186bde87fb5860",
+      "source leaf": 381
+    },
+    {
+      "image": "reviews/IV/original/s0390_pdf0372_band02.png",
+      "SHA-256": "9e32f3abd4c625ba4da0c1eca4e9c6a2fb4d158404af34f00ee7fda010af3e40",
+      "source leaf": 390
+    },
+    {
+      "image": "reviews/IV/original/s0399_pdf0380_band01.png",
+      "SHA-256": "a1a3c288ff63e7c1afc59cb1bdc8556add0185f5aca14f5f0eb7d2513c353f16",
+      "source leaf": 399
+    },
+    {
+      "image": "reviews/IV/original/s0412_pdf0392_band01.png",
+      "SHA-256": "fda66353b44b3c5ba511392b4c31bd58d29abb852ba03f2031879fd39f678892",
+      "source leaf": 412
+    },
+    {
+      "image": "reviews/IV/original/s0412_pdf0392_band02.png",
+      "SHA-256": "fa435120c67a3f931b037dc52e63c312f3bcd3d1f0e0429cce45c2100349038a",
+      "source leaf": 412
+    },
+    {
+      "image": "reviews/IV/original/s0413_pdf0392_band01.png",
+      "SHA-256": "e58405b5d114efdf4b252d202e1f4c4f50c47e20c3fa146ee105d24f2bcf559f",
+      "source leaf": 413
+    },
+    {
+      "image": "reviews/IV/original/s0475_pdf0523_band01.png",
+      "SHA-256": "df65ff2569efa92825803b65bf9ca7737177d43f54a8fd447bd528ce7f000b67",
+      "source leaf": 475
+    },
+    {
+      "image": "reviews/IV/original/s0475_pdf0523_band02.png",
+      "SHA-256": "972539a8032faca630c67b418869a02aae69a137b53d9896b83faa820644019f",
+      "source leaf": 475
+    },
+    {
+      "image": "reviews/IV/original/s0475_pdf0524_band01.png",
+      "SHA-256": "31388a6b84866754c389eccaf006243317a7c9caac6ad0140fbfa930e0642b23",
+      "source leaf": 475
+    },
+    {
+      "image": "reviews/IV/original/s0476_pdf0525_band01.png",
+      "SHA-256": "c345196527bcdd7aad3180aadfa73536722ee7f7dba6a8fbac2ccef6cbe0d171",
+      "source leaf": 476
+    },
+    {
+      "image": "reviews/IV/original/s0476_pdf0525_band02.png",
+      "SHA-256": "fbfe99ca76453d0f6ecbadd3af8d643492e76e5bbdcb7cb10501f7cf29981086",
+      "source leaf": 476
+    },
+    {
+      "image": "reviews/IV/original/s0476_pdf0525_band03.png",
+      "SHA-256": "39d3823185d9671942e43eab94f169e4666d4b38be07ede2daf0f29d25bb605c",
+      "source leaf": 476
+    },
+    {
+      "image": "reviews/IV/original/s0476_pdf0526_band01.png",
+      "SHA-256": "344e3aeb4ebee5ff191a04f8a269e7afa06bd5c39077f2c2af39082137ca76f3",
+      "source leaf": 476
+    },
+    {
+      "image": "reviews/IV/original/s0476_pdf0526_band02.png",
+      "SHA-256": "05e4906f020fd852e8466333eb29f963566217351fcdbbb470b82134dce412f9",
+      "source leaf": 476
+    },
+    {
+      "image": "reviews/IV/original/s0476_pdf0526_band03.png",
+      "SHA-256": "bd4ebbb0c361b1d052278cc637101de7b384ea57dea03af7cd04634ae8738c24",
+      "source leaf": 476
+    },
+    {
+      "image": "reviews/IV/original/s0476_pdf0527_band01.png",
+      "SHA-256": "7c74b1fe79dbbce5f95023074317cb393fd62ec15d641c08817b562d354de071",
+      "source leaf": 476
+    },
+    {
+      "image": "reviews/IV/original/s0477_pdf0527_band01.png",
+      "SHA-256": "31ee306b79003b745e6a599e402977c55e87730fc866d474f50b41d12af0fd01",
+      "source leaf": 477
+    },
+    {
+      "image": "reviews/IV/original/s0477_pdf0527_band02.png",
+      "SHA-256": "e00e00e4e4b4b218222fb7caa54ff33952eb4e6a6c3412db2b7095027cf93a3c",
+      "source leaf": 477
+    },
+    {
+      "image": "reviews/IV/original/s0477_pdf0527_band03.png",
+      "SHA-256": "4d55032feafe4fc4b84711dbebb1dccfa4eef903911b3edca47232ae3356d163",
+      "source leaf": 477
+    },
+    {
+      "image": "reviews/IV/original/s0477_pdf0528_band01.png",
+      "SHA-256": "07d1ad4b71bbac1dbefa39d835cbed068ae9aa165a76affeca971218eda611a5",
+      "source leaf": 477
+    },
+    {
+      "image": "reviews/IV/original/s0477_pdf0528_band02.png",
+      "SHA-256": "fa9d1c5165419c7aa6ba11816a7859772d6bcaf956f81cdb27b41814b9ccd37f",
+      "source leaf": 477
+    },
+    {
+      "image": "reviews/IV/original/s0478_pdf0529_band01.png",
+      "SHA-256": "6bd05a89bf1d4e6761c1381ade1c3b973e4edd5149328193f7291a83a666dc33",
+      "source leaf": 478
+    },
+    {
+      "image": "reviews/IV/original/s0478_pdf0529_band02.png",
+      "SHA-256": "4cb78d060870c629266940566f1747be351aa5113e4b138f7b40ddd4003ec728",
+      "source leaf": 478
+    },
+    {
+      "image": "reviews/IV/original/s0478_pdf0530_band01.png",
+      "SHA-256": "8893ffc91007589a414d703bac259e446dd89d66a77fd70661ee5e642ef4cf63",
+      "source leaf": 478
+    },
+    {
+      "image": "reviews/IV/original/s0478_pdf0530_band02.png",
+      "SHA-256": "160afd8fe9626e3e490490c0f1be49c16301d2f112bba151dc4286ce00eb3191",
+      "source leaf": 478
+    },
+    {
+      "image": "reviews/IV/original/s0479_pdf0531_band01.png",
+      "SHA-256": "b7bb04fa9ef17955cc049005576e22eb7c651c51e902aaac62259d49e95af7cf",
+      "source leaf": 479
+    },
+    {
+      "image": "reviews/IV/original/s0479_pdf0532_band01.png",
+      "SHA-256": "6b63202bbf684cb1cb937515bc0ba719d6da45b06e08bde1c9752626032a3d72",
+      "source leaf": 479
+    },
+    {
+      "image": "reviews/IV/original/s0479_pdf0532_band02.png",
+      "SHA-256": "80756959c76837a88fc7579168ac2c1a04daa788a26f86648b467d6769127139",
+      "source leaf": 479
+    },
+    {
+      "image": "reviews/IV/original/s0479_pdf0533_band01.png",
+      "SHA-256": "afe5959c345082a27072804f3561314dfa8a3bb450f69b2ae6382fbccf108e7b",
+      "source leaf": 479
+    },
+    {
+      "image": "reviews/IV/original/s0480_pdf0534_band01.png",
+      "SHA-256": "4f1200290f3772ed0a3a32a762fcadc653817d9769479964fc29c2629faa8a1a",
+      "source leaf": 480
+    },
+    {
+      "image": "reviews/IV/original/s0480_pdf0534_band02.png",
+      "SHA-256": "7c22120288a58232f4959e6ad8656da0b4431d77974e97544d4d83549bc19e6e",
+      "source leaf": 480
+    },
+    {
+      "image": "reviews/IV/original/s0480_pdf0534_band03.png",
+      "SHA-256": "61ff8d5aad973ce17af9a5ea601d254fa8116a9c880d9ba4000729940725b381",
+      "source leaf": 480
+    },
+    {
+      "image": "reviews/IV/original/s0480_pdf0535_band01.png",
+      "SHA-256": "36d25c59cb22f476b837a54ffa29eeee23ba7ca3bdb6839bfbee017a82e4c7a7",
+      "source leaf": 480
+    },
+    {
+      "image": "reviews/IV/original/s0480_pdf0535_band02.png",
+      "SHA-256": "a3d5f72fa1cd6863e4135a01d3f50148ab29d65753ffc8bf9fc38723fca59d35",
+      "source leaf": 480
+    },
+    {
+      "image": "reviews/IV/original/s0481_pdf0536_band01.png",
+      "SHA-256": "e8fdab02eafa4394758d63d7c466fb3428e3192856f42bb60528dec3183c77eb",
+      "source leaf": 481
+    },
+    {
+      "image": "reviews/IV/original/s0481_pdf0536_band02.png",
+      "SHA-256": "3db6590707f18466c910cef6d755625f7a16a7d105fa5cfed3ac092346132d4e",
+      "source leaf": 481
+    },
+    {
+      "image": "reviews/IV/original/s0481_pdf0537_band01.png",
+      "SHA-256": "580ad8c0f2cea5d1ab2fb225489e4bf2da018d4d32a182d7a09b9e422f70cc14",
+      "source leaf": 481
+    },
+    {
+      "image": "reviews/IV/original/s0481_pdf0537_band02.png",
+      "SHA-256": "e05b1a36458308b5f6c3081f613f9ec6eb74dbea734b8323121a41fa68c5d547",
+      "source leaf": 481
+    },
+    {
+      "image": "reviews/IV/original/s0482_pdf0538_band01.png",
+      "SHA-256": "2f08511357c2e03395b4578b7b5d43cd6825ef2cde8457e5c1fd79fcd157090a",
+      "source leaf": 482
+    },
+    {
+      "image": "reviews/IV/original/s0482_pdf0538_band02.png",
+      "SHA-256": "e19e8fdb43d61c22099fdab3c8ee733ca869fab60ebb0d29994e79b43c2226cc",
+      "source leaf": 482
+    },
+    {
+      "image": "reviews/IV/original/s0482_pdf0538_band03.png",
+      "SHA-256": "0040397a65e3b68ea0ae2b91aadbde6aaf896182600b95d587536acb1deaabeb",
+      "source leaf": 482
+    },
+    {
+      "image": "reviews/IV/original/s0482_pdf0539_band01.png",
+      "SHA-256": "dfba569592787f0d884ade14da184e363d4a7c94d402fbe0f71774016df37bdf",
+      "source leaf": 482
+    },
+    {
+      "image": "reviews/IV/original/s0482_pdf0539_band02.png",
+      "SHA-256": "934bc43f76c28359bbdefa34695a39c31276b40e361826f74e795d7f81fbba92",
+      "source leaf": 482
+    },
+    {
+      "image": "reviews/IV/original/s0482_pdf0539_band03.png",
+      "SHA-256": "26a1f794951886e44fdfd2b527ab920a2eabae973302cea341a2a2121d70c636",
+      "source leaf": 482
+    },
+    {
+      "image": "reviews/IV/original/s0483_pdf0540_band01.png",
+      "SHA-256": "b4a9353efe0e417a5c3035b2e6539f61cd95e050c6b8544a30728009c4325d7c",
+      "source leaf": 483
+    },
+    {
+      "image": "reviews/IV/original/s0483_pdf0540_band02.png",
+      "SHA-256": "c46e4a1e8ae8da33ed572a17c1ecdbb5eb68b06ed6c775865da78fcf88999ca4",
+      "source leaf": 483
+    },
+    {
+      "image": "reviews/IV/original/s0483_pdf0540_band03.png",
+      "SHA-256": "097a9014b084eb00bc75f1a89cdff7a92214f859bdd292ad176d1a2997ce5bdb",
+      "source leaf": 483
+    },
+    {
+      "image": "reviews/IV/original/s0483_pdf0541_band01.png",
+      "SHA-256": "84ea4a3107c68315d8b7da77ae2072ae621a22aad62ac12446eaefa7dc8c1a1c",
+      "source leaf": 483
+    },
+    {
+      "image": "reviews/IV/original/s0483_pdf0541_band02.png",
+      "SHA-256": "b3c001eb6e17746bf389a5bd93bc95e40d86d715aa7bd99e96913c005ed708ce",
+      "source leaf": 483
+    },
+    {
+      "image": "reviews/IV/original/s0487_pdf0547_band01.png",
+      "SHA-256": "768181a5882feeaf65efe019a81f069fc6c1574c2169491c7de790140da67f4f",
+      "source leaf": 487
+    },
+    {
+      "image": "reviews/IV/original/s0487_pdf0547_band02.png",
+      "SHA-256": "4549e97a4c0b8398217320bfbe9eb1dc86fab4bfd0a7ffab9685203ffdbdd65d",
+      "source leaf": 487
+    },
+    {
+      "image": "reviews/IV/original/s0494_pdf0556_band01.png",
+      "SHA-256": "1705bbd685bac1d3b16ff16e8d9f6468511b3568b3119786ff252c08191186f4",
+      "source leaf": 494
+    },
+    {
+      "image": "reviews/IV/original/s0494_pdf0557_band01.png",
+      "SHA-256": "e868083001bb71169bd15bf9b4b96cf63469a6ef42200dea2e5ff8b2dbe95b0a",
+      "source leaf": 494
+    },
+    {
+      "image": "reviews/IV/original/s0494_pdf0557_band02.png",
+      "SHA-256": "6dc71d13044d57ea7b1f1eaf2d3b9d032fb376090b233560679d1a95c3e70fe3",
+      "source leaf": 494
+    },
+    {
+      "image": "reviews/IV/original/s0484_pdf0542_band01.png",
+      "SHA-256": "14c6781af1f21cb26b751b5c2540e55cc7393742c076964d955959322c20b2c0",
+      "source leaf": 484
+    },
+    {
+      "image": "reviews/IV/original/s0484_pdf0542_band02.png",
+      "SHA-256": "6ce7a0d98e21a1b924c1a4e0f3b3d760266ce0ea9ec793fea1c39d89ced24827",
+      "source leaf": 484
+    },
+    {
+      "image": "reviews/IV/original/s0484_pdf0542_band03.png",
+      "SHA-256": "9f4de74ccfc6f5e80b0985e29cc3de3c4032aa58943757583ae13da176caf896",
+      "source leaf": 484
+    },
+    {
+      "image": "reviews/IV/original/s0484_pdf0543_band01.png",
+      "SHA-256": "fa274db3a43989e08e838a5b1a4bf109b9f8a158f06cbaead700b87ac08ea9c2",
+      "source leaf": 484
+    },
+    {
+      "image": "reviews/IV/original/s0484_pdf0543_band02.png",
+      "SHA-256": "2fcfc25e883f7e61e312d5a363f422993073123835cd2da81cff85022c706849",
+      "source leaf": 484
+    },
+    {
+      "image": "reviews/IV/original/s0484_pdf0542_rows_tight.png",
+      "SHA-256": "f2c8836f344dc19991d94bf2fc5a64c0d7a4def09d65f7b868e631da1e6d87bb",
+      "source leaf": 484
+    },
+    {
+      "image": "reviews/IV/original/s0485_pdf0544_band01.png",
+      "SHA-256": "47e07b6726f8b89df219832e1eaa9f5b3f61e8a018fd2dc4c9aea01ea91eee2c",
+      "source leaf": 485
+    },
+    {
+      "image": "reviews/IV/original/s0485_pdf0544_band02.png",
+      "SHA-256": "339e9b88e5f706b413372ab8be15a7a0f95d863a6ae0c5013b6fb0f7bd45ed41",
+      "source leaf": 485
+    },
+    {
+      "image": "reviews/IV/original/s0485_pdf0544_band03.png",
+      "SHA-256": "88c770d4ce6ba38e3f408c6d2eb222ff640647db5c7012004ee07d6d04fe6783",
+      "source leaf": 485
+    },
+    {
+      "image": "reviews/IV/original/s0485_pdf0545_band02.png",
+      "SHA-256": "cc01b3ba2e40628c06dc4e34c1e500cd4212c883db5b4bf2049758de1a3e362a",
+      "source leaf": 485
+    },
+    {
+      "image": "reviews/IV/original/s0298_pdf0289_band01.png",
+      "SHA-256": "3e33f271346f4ad6f3ff66908f83be21e6970dffbe676d5ec2305ced65a6ad74",
+      "source leaf": 298
+    },
+    {
+      "image": "reviews/IV/original/s0298_pdf0289_band02.png",
+      "SHA-256": "cb8bbe84501131e18df8ef40af60765c4cdd3979282a4629ee9d0d4284e4858c",
+      "source leaf": 298
+    },
+    {
+      "image": "reviews/IV/original/s0299_pdf0290_band01.png",
+      "SHA-256": "43f4c6a0711880d09e0cc16c2bd6834570203118d5601a2b31da0d647de133c2",
+      "source leaf": 299
+    },
+    {
+      "image": "reviews/IV/original/s0299_pdf0290_band02.png",
+      "SHA-256": "3c91d3c4bdf30c69be1020b63c5d5813ac8e385bb2f0818aecc684f1e6b49d51",
+      "source leaf": 299
+    },
+    {
+      "image": "reviews/IV/original/s0300_pdf0291_band01.png",
+      "SHA-256": "f7f6b64ea571fd2cbe165eeb82040aa4482c4614a287366f4a3b6958f90739de",
+      "source leaf": 300
+    },
+    {
+      "image": "reviews/IV/original/s0301_pdf0292_band01.png",
+      "SHA-256": "020c1f5a11fbef83b1a066bed63a870c6512199a9788cdee72ee5e32b062a1eb",
+      "source leaf": 301
+    },
+    {
+      "image": "reviews/IV/original/s0302_pdf0293_band01.png",
+      "SHA-256": "43aaeb62d2818a9ab884205b144b4a05ad676dcb5b0bf3ea4de5c5f2ece9cba0",
+      "source leaf": 302
+    },
+    {
+      "image": "reviews/IV/original/s0303_pdf0294_band01.png",
+      "SHA-256": "b11b540fc37725738983a710d1a59583f58b20aed3c031ec4985949be2e2aec3",
+      "source leaf": 303
+    },
+    {
+      "image": "reviews/IV/original/s0304_pdf0295_band01.png",
+      "SHA-256": "7b2f68d8a46f8f80dc2cf5be5928cdf6dca03fd5f641be31151246ede0f2c42a",
+      "source leaf": 304
+    },
+    {
+      "image": "reviews/IV/original/s0305_pdf0296_band01.png",
+      "SHA-256": "936efe833e8a1adb918cc3dce86714646984bb3e93650fec98f218addf50eb1a",
+      "source leaf": 305
+    },
+    {
+      "image": "reviews/IV/original/s0342_pdf0330_band01.png",
+      "SHA-256": "0ae1ee8ef8d042ce8aa15d7d2d1b822062e9d0eac4aefaf4b66697ca11d9c995",
+      "source leaf": 342
+    },
+    {
+      "image": "reviews/IV/original/s0343_pdf0331_band01.png",
+      "SHA-256": "87d9e425727d80aefcbb95ef7c389d9b937cc29bfe8df11c9e9b3e09a349de85",
+      "source leaf": 343
+    },
+    {
+      "image": "reviews/IV/original/s0344_pdf0332_band01.png",
+      "SHA-256": "b1b6075bc5e3db5d15383fc4cd64a3f587e3188b42d59bd50fd7c73dec514fae",
+      "source leaf": 344
+    },
+    {
+      "image": "reviews/IV/original/s0345_pdf0333_band01.png",
+      "SHA-256": "b802f8d76616b857b14d467074ba9ff2fffaf5c2296e7a62683d6180a5d38ba5",
+      "source leaf": 345
+    },
+    {
+      "image": "reviews/IV/original/s0345_pdf0333_band02.png",
+      "SHA-256": "80741d11708739ec4a270cc8fe6100e7e547d5fb72373eb753c16f89b426cc8d",
+      "source leaf": 345
+    },
+    {
+      "image": "reviews/IV/original/s0451_pdf0462_band01.png",
+      "SHA-256": "829ee55c1a5004b407ffe3f609f657b012ee9e207a0adc8784dd117a99c51fd5",
+      "source leaf": 451
+    },
+    {
+      "image": "reviews/IV/original/s0451_pdf0462_band02.png",
+      "SHA-256": "d532e665ab08fe17a84c0bdc4a22c3ca9e626b630b646b924a730f61ed52fc72",
+      "source leaf": 451
+    },
+    {
+      "image": "reviews/IV/original/s0452_pdf0463_band01.png",
+      "SHA-256": "2ae5605873b748b3200b23ebf71a47a2c9fddc72e61dd3c4d0e9e4efdb269213",
+      "source leaf": 452
+    },
+    {
+      "image": "reviews/IV/original/s0452_pdf0464_band01.png",
+      "SHA-256": "9e0d64c31a20c6c307fe8438b7313081d10198e8e86f473b40ba2576b6f2bc72",
+      "source leaf": 452
+    },
+    {
+      "image": "reviews/IV/original/s0454_pdf0467_band01.png",
+      "SHA-256": "7726ca8ef4ccbbbb700f362040e432af50e92f7aedd5f7e5e48980b8c398398c",
+      "source leaf": 454
+    },
+    {
+      "image": "reviews/IV/original/s0454_pdf0467_band02.png",
+      "SHA-256": "f02b291c8d698a4855bcd2c8b960b100781026231ad46989c33cd3dbb32798fc",
+      "source leaf": 454
+    },
+    {
+      "image": "reviews/IV/original/s0454_pdf0467_band03.png",
+      "SHA-256": "28b6f51166e6e7c7f6f08681a9231f0c44c3cc48ff5fe75450c55f59a74cd1b3",
+      "source leaf": 454
+    },
+    {
+      "image": "reviews/IV/original/s0454_pdf0468_band01.png",
+      "SHA-256": "53489d98f0e3677d26f4e2f2179c1f39a21c7d28850428deb1c9c79ab605b75d",
+      "source leaf": 454
+    },
+    {
+      "image": "reviews/IV/original/s0455_pdf0469_band01.png",
+      "SHA-256": "4bbc61414701985f1abc6b0a5dec05cab43bb5fb07d316b374f6d38654b8191b",
+      "source leaf": 455
+    },
+    {
+      "image": "reviews/IV/original/s0455_pdf0470_band01.png",
+      "SHA-256": "85e35b43d369cfb6346e68d9ea6990b81823fd66f9a4d1e4c068bb02b4edba79",
+      "source leaf": 455
+    },
+    {
+      "image": "reviews/IV/original/s0455_pdf0471_band01.png",
+      "SHA-256": "6da1afebed18d475f255ecd0757e3c1e16a5881a82958aa36798499ac8a9b894",
+      "source leaf": 455
+    },
+    {
+      "image": "reviews/IV/original/s0456_pdf0472_band01.png",
+      "SHA-256": "631568f87f6aea241b87bfe438dee0296f8df29a3eee3ca4cc6716c361184a37",
+      "source leaf": 456
+    },
+    {
+      "image": "reviews/IV/original/s0456_pdf0473_band01.png",
+      "SHA-256": "54a6e02081ef2748b7d2ecd8d37ce60068ea349f6647699c911b2e0063a10df4",
+      "source leaf": 456
+    },
+    {
+      "image": "reviews/IV/original/s0457_pdf0475_band01.png",
+      "SHA-256": "81f7e2ebb208b1a7a3b35066e76c7ca91e3f3e4cb887e190e117ef2d0c04f9e0",
+      "source leaf": 457
+    },
+    {
+      "image": "reviews/IV/original/s0457_pdf0475_band02.png",
+      "SHA-256": "692f878f7390fa0d9cd0f4bd9b3861b7d040a970c84313b635062877efee5129",
+      "source leaf": 457
+    },
+    {
+      "image": "reviews/IV/original/s0457_pdf0476_band01.png",
+      "SHA-256": "33ca151cbb9ea3ec4142f6349f160ae5b7d1610a80a9fd44c6ab2624be9dfff0",
+      "source leaf": 457
+    },
+    {
+      "image": "reviews/IV/original/s0458_pdf0478_band01.png",
+      "SHA-256": "6ef3b0c23a572b6e66f3feefa5510d20767b8989300003b11267bcfdd3a06c06",
+      "source leaf": 458
+    },
+    {
+      "image": "reviews/IV/original/s0458_pdf0478_band02.png",
+      "SHA-256": "8294100cbd99472468e60235b33e3c1e9d79934665af62b206c1f80ddc54fa65",
+      "source leaf": 458
+    },
+    {
+      "image": "reviews/IV/original/s0458_pdf0479_band01.png",
+      "SHA-256": "3f28f10c1634237b52f0868925a6c6ae5c307710ff9c697e2a641097b74d8616",
+      "source leaf": 458
+    },
+    {
+      "image": "reviews/IV/original/s0459_pdf0481_band01.png",
+      "SHA-256": "d70d1cd8f76b138b31450bc19a301ff0c9ca777dbdaee9033f00bf04a5c9db17",
+      "source leaf": 459
+    },
+    {
+      "image": "reviews/IV/original/s0459_pdf0481_band02.png",
+      "SHA-256": "004ed0893c1b174990ec5e2da310bade8df3cddc25e38122ea59af1308217f60",
+      "source leaf": 459
+    },
+    {
+      "image": "reviews/IV/original/s0459_pdf0482_band01.png",
+      "SHA-256": "cca4f7956081970c5e2e2e8d07620bc61c8e3f54b635b60dbd146186cd0ef97f",
+      "source leaf": 459
+    },
+    {
+      "image": "reviews/IV/original/s0459_pdf0483_band01.png",
+      "SHA-256": "62bf6b057d3d537a238f5fe40970b456bb378168cf1bb9646b130291b9e39e0d",
+      "source leaf": 459
+    },
+    {
+      "image": "reviews/IV/original/s0460_pdf0484_band01.png",
+      "SHA-256": "29bdf8f5e5a9f3aa0d1f81e41c7a6d547167101970927c06b7ce0891ca849862",
+      "source leaf": 460
+    },
+    {
+      "image": "reviews/IV/original/s0460_pdf0484_band03.png",
+      "SHA-256": "0851b1febfca00dbfe51e460bfbfb27010437812deb63999582ffa11da972a74",
+      "source leaf": 460
+    },
+    {
+      "image": "reviews/IV/original/s0460_pdf0485_band01.png",
+      "SHA-256": "1a8dbdc81c512a15828a014c3052fe9a4af4ac56908fc90213131754fd67477d",
+      "source leaf": 460
+    },
+    {
+      "image": "reviews/IV/original/s0460_pdf0486_band01.png",
+      "SHA-256": "07b8348b4534812eaed0c113fc4b1afc4ff76d64e9f0e77f5b8d5fe4465851c2",
+      "source leaf": 460
+    },
+    {
+      "image": "reviews/IV/original/s0460_pdf0486_band02.png",
+      "SHA-256": "c718fafe5bff8481e5a0d088ab2ee668abd053c46325955a2f255400a2230f68",
+      "source leaf": 460
+    },
+    {
+      "image": "reviews/IV/original/s0461_pdf0487_band01.png",
+      "SHA-256": "2c3d2a0d01af18716932f73b4f5018c5144ee9d86e978b54a9dbb73c6bd578d2",
+      "source leaf": 461
+    },
+    {
+      "image": "reviews/IV/original/s0461_pdf0487_band02.png",
+      "SHA-256": "2eedb8d40f78f4fce9ddbadce8df8ece872db416dcbc6116fbaf9abd0d7d3cb7",
+      "source leaf": 461
+    },
+    {
+      "image": "reviews/IV/original/s0461_pdf0488_band01.png",
+      "SHA-256": "f280c12a6fb6fa71ad2bb592caca3a7707811900b8df1dc62ed6c951fd0e90af",
+      "source leaf": 461
+    },
+    {
+      "image": "reviews/IV/original/s0461_pdf0489_band01.png",
+      "SHA-256": "7f74e146e69516f84a49359d568e628705779a5b7ba820bf99621a1c950e6248",
+      "source leaf": 461
+    },
+    {
+      "image": "reviews/IV/original/s0462_pdf0490_band01.png",
+      "SHA-256": "d3fd86675a6b1aead50e0ce00e8eab4e79472e2a31b5e984f13caf01c6ed64d0",
+      "source leaf": 462
+    },
+    {
+      "image": "reviews/IV/original/s0462_pdf0490_band02.png",
+      "SHA-256": "ea56d413a4e3cdd9e7be9e0d19c884556ad1b899859c224d371ae0e99a9b9f96",
+      "source leaf": 462
+    },
+    {
+      "image": "reviews/IV/original/s0462_pdf0491_band01.png",
+      "SHA-256": "6a07a885d280e1b83cf6ea5384707cf093e1bb5fa439a71a44c81ce00e518512",
+      "source leaf": 462
+    },
+    {
+      "image": "reviews/IV/original/s0462_pdf0491_band02.png",
+      "SHA-256": "348e359d8b8aa7d0788c689c5d8c6c4e8f79626495880b440d6900ef070c13e6",
+      "source leaf": 462
+    },
+    {
+      "image": "reviews/IV/original/s0462_pdf0491_band03.png",
+      "SHA-256": "5d202529b47e916b9e7bfa14133b93dd5b083abdb620e1857133e20eb4fa6433",
+      "source leaf": 462
+    },
+    {
+      "image": "reviews/IV/original/s0462_pdf0492_band01.png",
+      "SHA-256": "10096df38de5049b32f79f262338869198e7bb136a3120ca2be972ce88fc2a76",
+      "source leaf": 462
+    },
+    {
+      "image": "reviews/IV/original/s0463_pdf0493_band01.png",
+      "SHA-256": "943bf2e138afb7cdaeb613b352c7324980964387b0994e665f10ceba1fb914df",
+      "source leaf": 463
+    },
+    {
+      "image": "reviews/IV/original/s0463_pdf0494_band01.png",
+      "SHA-256": "5c61b6da2a7348080e40660afff2af3c97aec4a263fe26df67a34aad08e37a73",
+      "source leaf": 463
+    },
+    {
+      "image": "reviews/IV/original/s0463_pdf0494_band02.png",
+      "SHA-256": "c65dcf412b40ad5a1a1399fffec451f8ed7e6e1a9e3dfc7a8568fc76462c83b5",
+      "source leaf": 463
+    },
+    {
+      "image": "reviews/IV/original/s0463_pdf0495_band01.png",
+      "SHA-256": "e21ef89620eaffe30a032c73aab3fd438bfe14f46398db8b7c4918539ce78374",
+      "source leaf": 463
+    },
+    {
+      "image": "reviews/IV/original/s0464_pdf0496_band01.png",
+      "SHA-256": "cf6523189259d4d7ae36f32e4d454fb16b1fa8cb060e01a81b7537b81a5032c2",
+      "source leaf": 464
+    },
+    {
+      "image": "reviews/IV/original/s0464_pdf0496_band02.png",
+      "SHA-256": "4aeffcac7cd97a8375c040ab607d98949d0e91b3d92672e6929390acae07ab01",
+      "source leaf": 464
+    },
+    {
+      "image": "reviews/IV/original/s0464_pdf0496_band03.png",
+      "SHA-256": "59c75f03cd0d6a8facca6a6a2c2825a6f4e141ef92903881b15b62e1ce67b729",
+      "source leaf": 464
+    },
+    {
+      "image": "reviews/IV/original/s0464_pdf0497_band01.png",
+      "SHA-256": "7593630f40b021c1052ee244c90c5593aa2d90c655876ca190921f79d806012e",
+      "source leaf": 464
+    },
+    {
+      "image": "reviews/IV/original/s0464_pdf0497_band02.png",
+      "SHA-256": "8557baff6830d002b6142a162bd8cdd7e16def05ce6e518c2b2e3120f4c87cac",
+      "source leaf": 464
+    },
+    {
+      "image": "reviews/IV/original/s0464_pdf0498_band01.png",
+      "SHA-256": "5e46c8b2af66503e001973186e22f019c72eb5ce8c4b38cebac1bbdc4489af08",
+      "source leaf": 464
+    },
+    {
+      "image": "reviews/IV/original/s0465_pdf0499_band01.png",
+      "SHA-256": "3277c5434dc7f76844d387a84c655e7537cec10a61fbac61f4236be42d0f0151",
+      "source leaf": 465
+    },
+    {
+      "image": "reviews/IV/original/s0465_pdf0500_band01.png",
+      "SHA-256": "976357dd3ad7bb018bc195b1903b342a85b4226dcf55d6a538a26b16ce614ecb",
+      "source leaf": 465
+    },
+    {
+      "image": "reviews/IV/original/s0465_pdf0500_band03.png",
+      "SHA-256": "2ccc1225c139814b5b164e1ea8d8dcaeacbb8d603ce5f621a1285b1fb6e47744",
+      "source leaf": 465
+    },
+    {
+      "image": "reviews/IV/original/s0465_strohhausen_tight.png",
+      "SHA-256": "0d6b382f13ab3da7259d2af7daef5aa3d1f8f93c3a0e92343201ad0e218be408",
+      "source leaf": 465
+    },
+    {
+      "image": "reviews/IV/original/s0466_pdf0502_band01.png",
+      "SHA-256": "3d4d86a5dbaf8e0cf2bd87aeefeca0739650d1c1a075959cd18a015fbf28da5a",
+      "source leaf": 466
+    },
+    {
+      "image": "reviews/IV/original/s0466_pdf0503_band01.png",
+      "SHA-256": "cc08526a3becb18367f5b5d29b507399b32ec5883554154884fe4ab9ee3a82e1",
+      "source leaf": 466
+    },
+    {
+      "image": "reviews/IV/original/s0466_pdf0503_band02.png",
+      "SHA-256": "ed56eb93e70ae45c6a58017497b212e6aee7c6beb53804905169162b0d77793a",
+      "source leaf": 466
+    },
+    {
+      "image": "reviews/IV/original/s0466_pdf0503_band03.png",
+      "SHA-256": "34907a673d22c8a84bd389b8aa119c01b27847bc8e0674372591a5c30d403a54",
+      "source leaf": 466
+    },
+    {
+      "image": "reviews/IV/original/s0467_pdf0505_band01.png",
+      "SHA-256": "cdcd9b6da69d743879df1859aa528245593523756f374b65f293220cc72849db",
+      "source leaf": 467
+    },
+    {
+      "image": "reviews/IV/original/s0467_pdf0505_band02.png",
+      "SHA-256": "855f99413ae64f43ba94e9e3db37c51391a887fe6ff65002cac3b494dd74ed76",
+      "source leaf": 467
+    },
+    {
+      "image": "reviews/IV/original/s0467_pdf0506_band01.png",
+      "SHA-256": "2a459a18af6923274484c6fd81709670f2f4eda64f16803ce7c7dd148da55fcf",
+      "source leaf": 467
+    },
+    {
+      "image": "reviews/IV/original/s0467_pdf0506_band02.png",
+      "SHA-256": "ab76cdcc5a4215f63179ef4390b44cb970f6bda3eebbad17a3c4951cbe6f56b1",
+      "source leaf": 467
+    },
+    {
+      "image": "reviews/IV/original/s0467_pdf0507_band01.png",
+      "SHA-256": "9faba9a4844c4f46b9147d390ee285fa3b799edabaa721abc9efb557221c6b30",
+      "source leaf": 467
+    },
+    {
+      "image": "reviews/IV/original/s0468_pdf0508_band01.png",
+      "SHA-256": "346ac4515518de280fcd938d6fb1bba4b57c8f36a02d38ca999ef3079221510c",
+      "source leaf": 468
+    },
+    {
+      "image": "reviews/IV/original/s0468_pdf0509_band01.png",
+      "SHA-256": "19c6075852401220c71ca6b82a4c8d829fd79b13f89024402b3627eefbae3f78",
+      "source leaf": 468
+    },
+    {
+      "image": "reviews/IV/original/s0468_pdf0509_band02.png",
+      "SHA-256": "73d4a0952531883def63633739cf7c68b9eacdde01b3a13398ffc11c04073ec1",
+      "source leaf": 468
+    },
+    {
+      "image": "reviews/IV/original/s0469_pdf0511_band01.png",
+      "SHA-256": "a49e40546601d84d8a835e92f99cd4ec82019f44128911f4c3ca2fbdcd116dc4",
+      "source leaf": 469
+    },
+    {
+      "image": "reviews/IV/original/s0469_pdf0511_band02.png",
+      "SHA-256": "66db8c082f9f979492beb58c0d9ef34a3423bf63b2d60dca3a135f295744045b",
+      "source leaf": 469
+    },
+    {
+      "image": "reviews/IV/original/s0469_pdf0511_band03.png",
+      "SHA-256": "a52f4a86672331cf0944907cc033d629ebf2a5a91ff9bbf8356b641421197c53",
+      "source leaf": 469
+    },
+    {
+      "image": "reviews/IV/original/s0469_pdf0512_band02.png",
+      "SHA-256": "55f5ff5f5ac708d23f00ce5f2cd4df1c60394b1735c6bb5bcd6bd6280bf6111d",
+      "source leaf": 469
+    },
+    {
+      "image": "reviews/IV/original/s0470_pdf0513_band01.png",
+      "SHA-256": "9770def98cd4784ac4e902fb59ccbd3c214c7e2da81b56bce4db07135febd81e",
+      "source leaf": 470
+    },
+    {
+      "image": "reviews/IV/original/s0470_pdf0513_band02.png",
+      "SHA-256": "bebf9de8ee16eb95c8939e23fb3f00b09c5dc8c4d692be44124f602eea02f27c",
+      "source leaf": 470
+    },
+    {
+      "image": "reviews/IV/original/s0470_pdf0514_band01.png",
+      "SHA-256": "bc817d1161c173059f3932fe12c5400c81f5c53a5462a40de539a6298d63d701",
+      "source leaf": 470
+    },
+    {
+      "image": "reviews/IV/original/s0470_pdf0514_band02.png",
+      "SHA-256": "5deb862db4fff9d7578df3cfc8bbce7eea4ddae36f56789166584c9d46887b99",
+      "source leaf": 470
+    },
+    {
+      "image": "reviews/IV/original/s0471_pdf0515_band01.png",
+      "SHA-256": "5d983b796a22f1e113711716a214255092871a86b9e9aee8d3accdb0a405beb9",
+      "source leaf": 471
+    },
+    {
+      "image": "reviews/IV/original/s0471_pdf0515_band02.png",
+      "SHA-256": "6d76682cea00ea52483ba13e98312d7e36dcb2d633aacf565e4fdd0d5cfc4613",
+      "source leaf": 471
+    },
+    {
+      "image": "reviews/IV/original/s0471_pdf0516_band01.png",
+      "SHA-256": "a68a35e9e359281976ccd09c7bd8323f76a5f1bfc7a6e830f8bb657910f363ad",
+      "source leaf": 471
+    },
+    {
+      "image": "reviews/IV/original/s0471_pdf0516_band02.png",
+      "SHA-256": "da16dc65334ddd358fe2945500a17591b79f8ba11e3fdc5b30cd6f296b079002",
+      "source leaf": 471
+    },
+    {
+      "image": "reviews/IV/original/s0472_pdf0517_band01.png",
+      "SHA-256": "b7f9639a10523bc1abb5dc1aea9fe676b29318b88be5299ec1cd9969d483abfb",
+      "source leaf": 472
+    },
+    {
+      "image": "reviews/IV/original/s0472_pdf0517_band02.png",
+      "SHA-256": "0bb7567dde274c4ff71306b88031f9223def47dfd639dea8be774a5040e1db6f",
+      "source leaf": 472
+    },
+    {
+      "image": "reviews/IV/original/s0472_pdf0517_band03.png",
+      "SHA-256": "8825aa9da5f8e2bd730f0ff0c35df89bf70711e0df6d18d0562e4b8021096b59",
+      "source leaf": 472
+    },
+    {
+      "image": "reviews/IV/original/s0472_pdf0518_band01.png",
+      "SHA-256": "c0ae17bbf836674d61d5221bda5cc9c198122e604c28562f050225221375501e",
+      "source leaf": 472
+    },
+    {
+      "image": "reviews/IV/original/s0473_pdf0519_band01.png",
+      "SHA-256": "b265e61c93b428606eb44f6786ac6611b00e1083a750fc96d9ab55db6142211a",
+      "source leaf": 473
+    },
+    {
+      "image": "reviews/IV/original/s0473_pdf0519_band02.png",
+      "SHA-256": "623f8740f1b27b5bbb9469edefbb1256ffedf598d7d09ca9bccf58a4c680e0ce",
+      "source leaf": 473
+    },
+    {
+      "image": "reviews/IV/original/s0473_pdf0520_band01.png",
+      "SHA-256": "89e10af68b5b8d1485d9b4e60ba965fefda22a0194364ca759e8436a708d9aa7",
+      "source leaf": 473
+    },
+    {
+      "image": "reviews/IV/original/s0473_pdf0520_band02.png",
+      "SHA-256": "e27f84db0e6728488d238534c2f839bf60268ca1abd49da78bd73f356e90dafa",
+      "source leaf": 473
+    },
+    {
+      "image": "reviews/IV/original/s0474_pdf0521_band01.png",
+      "SHA-256": "1f77e46808883d07f94ffe840abccae4455cab2256c3c4af03ca9d8f245a17ad",
+      "source leaf": 474
+    },
+    {
+      "image": "reviews/IV/original/s0474_pdf0521_band02.png",
+      "SHA-256": "955e90e83b298ef7e2732d6a29ba517b01c5a4c463f91b8e1b74ae8386d8f22e",
+      "source leaf": 474
+    },
+    {
+      "image": "reviews/IV/original/s0474_pdf0521_band03.png",
+      "SHA-256": "1cb3dca42b96f1f0440b73f963e7c96af91163a114becc1f259b8f3906251e01",
+      "source leaf": 474
+    },
+    {
+      "image": "reviews/IV/original/s0474_pdf0522_band01.png",
+      "SHA-256": "dea225e99a41010a8f822ee699935f732bf4fb1498db7a92fbf672ba4cf5b547",
+      "source leaf": 474
+    },
+    {
+      "image": "reviews/IV/original/s0474_pdf0522_band02.png",
+      "SHA-256": "4a6060cc1e43fffc68c006566bea83613fca17717dc7dcf9ae10080d7ac2434f",
+      "source leaf": 474
+    }
+  ],
+  "actually reopened images": [
+    {
+      "image": "reviews/IV/original/s0485_pdf0545_band01.png",
+      "SHA-256": "f0840d245c227b520989046d597f1cd0a4da2096c44a7a74e3f09d699b055de0",
+      "source leaf": 485
+    },
+    {
+      "image": "reviews/IV/original/s0485_pdf0545_rows_tight.png",
+      "SHA-256": "572baf2363d82556fb47ed9584f9ca4ec6258c7a3d80de266b5035399a1b85e6",
+      "source leaf": 485
+    }
+  ],
+  "actually reopened native image": {
+    "image": "knowledge/CHEATSHEET/cases/G028/IV485-right-ordinal5-iv-figures.png",
+    "SHA-256": "5b5d51a4b660729527b900690459e502d5cab0111c8d567bc735150e452fb498"
+  },
+  "finding": "Root actually reopened both changed original-PDF images beside the direct native crop. The Basdahl Postament row is now \\(8\\mid38\\mid33.087\\), matching the two leading threes, oval zero and final eight/seven in the print. The adjacent selected ring after \\(8\\), the minute prime after \\(38\\), and the double prime after \\(49\\) in the preceding Signal row remain clear. This actual reading resolves the numerical discrepancy recorded in the historical485 review.",
+  "current actual PDF image count": 255,
+  "historical actual native image count": 221,
+  "comparison": "reviews/IV/post_485_render_comparison.json",
+  "status": "All94 original selected contexts complete for this final PDF; A0006 actual rendered correction confirmed."
+}

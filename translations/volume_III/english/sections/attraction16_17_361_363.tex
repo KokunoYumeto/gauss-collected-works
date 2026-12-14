@@ -7,45 +7,45 @@
 As for the quantities $P,Q$, each evidently becomes
 \[
 \begin{aligned}
-&=\frac{1}{2(G+G')^{\frac32}}
+&=\frac{1}{2(G+G^{\prime})^{\frac32}}
 \end{aligned}
 \]
-whenever $G'=G''$, whereas in all other cases they must be referred to transcendental quantities. How these may be expressed by series is well known. We hope, however, that readers will welcome our taking this opportunity to explain the determination of these and other transcendental quantities by a special, most convenient algorithm, which we have frequently used for many years now, and which we intend to discuss more fully elsewhere.
+whenever $G^{\prime}=G^{\prime\prime}$, whereas in all other cases they must be referred to transcendental quantities. How these may be expressed by series is well known. We hope, however, that readers will welcome our taking this opportunity to explain the determination of these and other transcendental quantities by a special, most convenient algorithm, which we have frequently used for many years now, and which we intend to discuss more fully elsewhere.
 
 \Needspace{36\baselineskip}
 Let $m,n$ be two positive quantities, and let us set
 \[
 \begin{aligned}
-&m'=\frac12(m+n),\qquad n'=\surd{mn}
+&m^{\prime}=\frac12(m+n),\qquad n^{\prime}=\surd{mn}
 \end{aligned}
 \]
-so that $m',n'$ are respectively the arithmetic and geometric means between $m$ and $n$. We shall assume that the geometric mean is always taken as positive. Similarly, let
+so that $m^{\prime},n^{\prime}$ are respectively the arithmetic and geometric means between $m$ and $n$. We shall assume that the geometric mean is always taken as positive. Similarly, let
 \[
 \begin{aligned}
-&m''=\frac12(m'+n'),\qquad n''=\surd{m'n'}\\[8pt]
-&m'''=\frac12(m''+n''),\qquad n'''=\surd{m''n''}
+&m^{\prime\prime}=\frac12(m^{\prime}+n^{\prime}),\qquad n^{\prime\prime}=\surd{m^{\prime}n^{\prime}}\\[8pt]
+&m^{\prime\prime\prime}=\frac12(m^{\prime\prime}+n^{\prime\prime}),\qquad n^{\prime\prime\prime}=\surd{m^{\prime\prime}n^{\prime\prime}}
 \end{aligned}
 \]
-and so on. In this way the sequences $m,m',m'',m'''$ etc., and $n,n',n'',n'''$ etc. will converge very rapidly towards a \emph{common limit}, which we shall denote by $\mu$ and simply call the \emph{arithmetic-geometric mean} between $m$ and $n$. We shall now prove that $\frac1\mu$ is the value of the integral
+and so on. In this way the sequences $m,m^{\prime},m^{\prime\prime},m^{\prime\prime\prime}$ etc., and $n,n^{\prime},n^{\prime\prime},n^{\prime\prime\prime}$ etc. will converge very rapidly towards a \emph{common limit}, which we shall denote by $\mu$ and simply call the \emph{arithmetic-geometric mean} between $m$ and $n$. We shall now prove that $\frac1\mu$ is the value of the integral
 \[
 \begin{aligned}
 &\int\frac{\mathrm dT}{2\pi\surd{(mm\cos T^2+nn\sin T^2)}}
 \end{aligned}
 \]
-taken from $T=0$ to $T=360^0$.
+taken from $T=0$ to $T=360^{0}$.
 
 \Needspace{40\baselineskip}
-\emph{Proof.} Let us suppose that the variable $T$ is expressed in terms of another $T'$ so that
+\emph{Proof.} Let us suppose that the variable $T$ is expressed in terms of another $T^{\prime}$ so that
 \[
 \begin{aligned}
-&\sin T=\frac{2m\sin T'}{(m+n)\cos T^{\prime 2}+2m\sin T^{\prime 2}}
+&\sin T=\frac{2m\sin T^{\prime}}{(m+n)\cos T^{\prime 2}+2m\sin T^{\prime 2}}
 \end{aligned}
 \]
-and it will readily be seen that, as $T'$ increases from the value $0$ to $90^0,180^0,270^0,360^0$, $T$ too increases, although at unequal intervals, from $0$ to $90^0,180^0,270^0,360^0$. On carrying out the expansion properly, it is found that
+and it will readily be seen that, as $T^{\prime}$ increases from the value $0$ to $90^{0},180^{0},270^{0},360^{0}$, $T$ too increases, although at unequal intervals, from $0$ to $90^{0},180^{0},270^{0},360^{0}$. On carrying out the expansion properly, it is found that
 \[
 \begin{aligned}
 &\frac{\mathrm dT}{\surd{(mm\cos T^2+nn\sin T^2)}}
-=\frac{\mathrm dT'}{\surd{(m'm'\cos T^{\prime 2}+n'n'\sin T^{\prime 2})}}
+=\frac{\mathrm dT^{\prime}}{\surd{(m^{\prime}m^{\prime}\cos T^{\prime 2}+n^{\prime}n^{\prime}\sin T^{\prime 2})}}
 \end{aligned}
 \]
 \SourceLeaf{362}
@@ -53,7 +53,7 @@ and it will readily be seen that, as $T'$ increases from the value $0$ to $90^0,
 and hence the values of the integrals
 \[
 \begin{gathered}\int\frac{\mathrm{d}T}{2\pi\surd(mm\cos T^2+nn\sin T^2)},\\[7pt]
-\int\frac{\mathrm{d}T'}{2\pi\surd(m'm'\cos T'^2+n'n'\sin T'^2)}\end{gathered}
+\int\frac{\mathrm{d}T^{\prime}}{2\pi\surd(m^{\prime}m^{\prime}\cos T^{\prime2}+n^{\prime}n^{\prime}\sin T^{\prime2})}\end{gathered}
 \]
 are equal when each variable is taken from the value $0$ to the value $360^{0}$. Since this process may be continued in the same way, it is clear that these values also equal the value of the integral
 \[
@@ -63,42 +63,42 @@ from $\Theta=0$ to $\Theta=360^{0}$, which evidently becomes $=\frac{1}{\mu}$. Q
 
 \Needspace{44\baselineskip}
 \AttractionArticle{17}
-From the equation expressing the relation between $T$ and $T'$,
+From the equation expressing the relation between $T$ and $T^{\prime}$,
 \[
-(m-n)\sin T.\sin T'^2=2m\sin T'-(m+n)\sin T
+(m-n)\sin T.\sin T^{\prime2}=2m\sin T^{\prime}-(m+n)\sin T
 \]
 it readily follows that
 \[
 \begin{aligned}
-\surd(mm\cos T^2+nn\sin T^2)&=m-(m-n)\sin T.\sin T'\\[6pt]
-\surd(m'm'\cos T'^2+n'n'\sin T'^2)&=m\mathop{\mathrm{cotang}}T.\mathop{\mathrm{tang}}T'
+\surd(mm\cos T^2+nn\sin T^2)&=m-(m-n)\sin T.\sin T^{\prime}\\[6pt]
+\surd(m^{\prime}m^{\prime}\cos T^{\prime2}+n^{\prime}n^{\prime}\sin T^{\prime2})&=m\mathop{\mathrm{cotang}}T.\mathop{\mathrm{tang}}T^{\prime}
 \end{aligned}
 \]
 and hence, with the aid of the same equation,
 \[
 \begin{aligned}
-&\sin T.\sin T'.\surd(mm\cos T^2+nn\sin T^2)+m'(\cos T^2-\sin T^2)\\[6pt]
-&=\cos T.\cos T'.\surd(m'm'\cos T'^2+n'n'\sin T'^2)-\tfrac12(m-n)\sin T'^2
+&\sin T.\sin T^{\prime}.\surd(mm\cos T^2+nn\sin T^2)+m^{\prime}(\cos T^2-\sin T^2)\\[6pt]
+&=\cos T.\cos T^{\prime}.\surd(m^{\prime}m^{\prime}\cos T^{\prime2}+n^{\prime}n^{\prime}\sin T^{\prime2})-\tfrac12(m-n)\sin T^{\prime2}
 \end{aligned}
 \]
 \par Multiplying this equation by
 \[
 \frac{\mathrm{d}T}{\surd(mm\cos T^2+nn\sin T^2)}
-=\frac{\mathrm{d}T'}{\surd(m'm'\cos T'^2+n'n'\sin T'^2)}
+=\frac{\mathrm{d}T^{\prime}}{\surd(m^{\prime}m^{\prime}\cos T^{\prime2}+n^{\prime}n^{\prime}\sin T^{\prime2})}
 \]
 gives
 \[
-\begin{aligned}&\frac{m'(\cos T^2-\sin T^2)\mathrm{d}T}{\surd(mm\cos T^2+nn\sin T^2)}\\[7pt]&=-\frac{\tfrac12(m-n)\sin T'^2\mathrm{d}T'}{\surd(m'm'\cos T'^2+n'n'\sin T'^2)}+\mathrm{d}.\sin T'\cos T\end{aligned}
+\begin{aligned}&\frac{m^{\prime}(\cos T^2-\sin T^2)\mathrm{d}T}{\surd(mm\cos T^2+nn\sin T^2)}\\[7pt]&=-\frac{\tfrac12(m-n)\sin T^{\prime2}\mathrm{d}T^{\prime}}{\surd(m^{\prime}m^{\prime}\cos T^{\prime2}+n^{\prime}n^{\prime}\sin T^{\prime2})}+\mathrm{d}.\sin T^{\prime}\cos T\end{aligned}
 \]
 \Needspace{30\baselineskip}
 \par Multiplying this equation by $\frac{m-n}{\pi}$, substituting
-$m'(m-n)=\tfrac12(mm-nn)$,
-$(m-n)^2=4(m'm'-n'n')$,
-$\sin T'^2=\tfrac12-\tfrac12(\cos T'^2-\sin T'^2)$, and integrating from the values $T$ and $T'=0$ to $360^{0}$, we have:
+$m^{\prime}(m-n)=\tfrac12(mm-nn)$,
+$(m-n)^2=4(m^{\prime}m^{\prime}-n^{\prime}n^{\prime})$,
+$\sin T^{\prime2}=\tfrac12-\tfrac12(\cos T^{\prime2}-\sin T^{\prime2})$, and integrating from the values $T$ and $T^{\prime}=0$ to $360^{0}$, we have:
 \[
 \begin{aligned}
 &(mm-nn)\int\frac{(\cos T^2-\sin T^2).\mathrm{d}T}{2\pi\surd(mm\cos T^2+nn\sin T^2)}\\[6pt]
-&=-\frac{2(m'm'-n'n')}{\mu}\\[7pt]&\quad+2(m'm'-n'n')\int\frac{(\cos T'^2-\sin T'^2)\mathrm{d}T'}{2\pi\surd(m'm'\cos T'^2+n'n'\sin T'^2)}
+&=-\frac{2(m^{\prime}m^{\prime}-n^{\prime}n^{\prime})}{\mu}\\[7pt]&\quad+2(m^{\prime}m^{\prime}-n^{\prime}n^{\prime})\int\frac{(\cos T^{\prime2}-\sin T^{\prime2})\mathrm{d}T^{\prime}}{2\pi\surd(m^{\prime}m^{\prime}\cos T^{\prime2}+n^{\prime}n^{\prime}\sin T^{\prime2})}
 \end{aligned}
 \]
 \SourceLeaf{363}
@@ -108,22 +108,22 @@ Since the definite integral on the right may be transformed in the same way, the
 \]
 will evidently be expressed by the very rapidly convergent infinite series
 \[
--\frac{\begin{gathered}2(m'm'-n'n')+4(m''m''-n''n'')\\+8(m'''m'''-n'''n''')+\mathrm{etc.}\end{gathered}}{(mm-nn)\mu}
+-\frac{\begin{gathered}2(m^{\prime}m^{\prime}-n^{\prime}n^{\prime})+4(m^{\prime\prime}m^{\prime\prime}-n^{\prime\prime}n^{\prime\prime})\\+8(m^{\prime\prime\prime}m^{\prime\prime\prime}-n^{\prime\prime\prime}n^{\prime\prime\prime})+\mathrm{etc.}\end{gathered}}{(mm-nn)\mu}
 =-\frac{\nu}{\mu}
 \]
 \Needspace{31\baselineskip}
 \par The numerical calculation is most conveniently carried out by logarithms if we set
 \[
-\begin{gathered}\tfrac14\surd(mm-nn)=\lambda,\quad\tfrac14\surd(m'm'-n'n')=\lambda',\\[6pt]\tfrac14\surd(m''m''-n''n'')=\lambda''\ \mathrm{etc.}\end{gathered}
+\begin{gathered}\tfrac14\surd(mm-nn)=\lambda,\quad\tfrac14\surd(m^{\prime}m^{\prime}-n^{\prime}n^{\prime})=\lambda^{\prime},\\[6pt]\tfrac14\surd(m^{\prime\prime}m^{\prime\prime}-n^{\prime\prime}n^{\prime\prime})=\lambda^{\prime\prime}\ \mathrm{etc.}\end{gathered}
 \]
 whence it will follow that
 \[
-\lambda'=\frac{\lambda\lambda}{m'},\quad
-\lambda''=\frac{\lambda'\lambda'}{m''},\quad
-\lambda'''=\frac{\lambda''\lambda''}{m'''}\ \mathrm{etc.}\quad\text{and}
+\lambda^{\prime}=\frac{\lambda\lambda}{m^{\prime}},\quad
+\lambda^{\prime\prime}=\frac{\lambda^{\prime}\lambda^{\prime}}{m^{\prime\prime}},\quad
+\lambda^{\prime\prime\prime}=\frac{\lambda^{\prime\prime}\lambda^{\prime\prime}}{m^{\prime\prime\prime}}\ \mathrm{etc.}\quad\text{and}
 \]
 \[
-\nu=\frac{2\lambda'\lambda'+4\lambda''\lambda''+8\lambda'''\lambda'''+\mathrm{etc.}}{\lambda\lambda}
+\nu=\frac{2\lambda^{\prime}\lambda^{\prime}+4\lambda^{\prime\prime}\lambda^{\prime\prime}+8\lambda^{\prime\prime\prime}\lambda^{\prime\prime\prime}+\mathrm{etc.}}{\lambda\lambda}
 \]
 
 \clearpage

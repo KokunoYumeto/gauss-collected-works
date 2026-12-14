@@ -3,66 +3,66 @@
 \textsc{Problem.} \emph{Given a sequence of forms, each a right neighbor of its predecessor, find a proper transformation of the first into any form in the sequence.}
 
 \SourceLeaf{158}
-\emph{Solution.} Let the forms be $(a,b,a')=F$; $(a',b',a'')=F'$; $(a'',b'',a''')=F''$; $(a''',b''',a'''')=F'''$ etc. Denote $\frac{b+b'}{a'}$, $\frac{b'+b''}{a''}$, $\frac{b''+b'''}{a'''}$ etc. by $h',h'',h'''$ etc., respectively. Let the indeterminates of the forms $F,F',F''$ etc. be $x,y$; $x',y'$; $x'',y''$ etc. Suppose $F$ changes
+\emph{Solution.} Let the forms be $(a,b,a^{\prime})=F$; $(a^{\prime},b^{\prime},a^{\prime\prime})=F^{\prime}$; $(a^{\prime\prime},b^{\prime\prime},a^{\prime\prime\prime})=F^{\prime\prime}$; $(a^{\prime\prime\prime},b^{\prime\prime\prime},a^{\prime\prime\prime\prime})=F^{\prime\prime\prime}$ etc. Denote $\frac{b+b^{\prime}}{a^{\prime}}$, $\frac{b^{\prime}+b^{\prime\prime}}{a^{\prime\prime}}$, $\frac{b^{\prime\prime}+b^{\prime\prime\prime}}{a^{\prime\prime\prime}}$ etc. by $h^{\prime},h^{\prime\prime},h^{\prime\prime\prime}$ etc., respectively. Let the indeterminates of the forms $F,F^{\prime},F^{\prime\prime}$ etc. be $x,y$; $x^{\prime},y^{\prime}$; $x^{\prime\prime},y^{\prime\prime}$ etc. Suppose $F$ changes
 \[
 \begin{array}{ll@{\qquad}l@{\qquad}l}
-\text{into }F'&\text{for}&x=\alpha'x'+\beta'y',&y=\gamma'x'+\delta'y'\\
-F''&\ldots&x=\alpha''x''+\beta''y'',&y=\gamma''x''+\delta''y''\\
-F'''&\ldots&x=\alpha'''x'''+\beta'''y''',&y=\gamma'''x'''+\delta'''y'''\\
+\text{into }F^{\prime}&\text{for}&x=\alpha^{\prime}x^{\prime}+\beta^{\prime}y^{\prime},&y=\gamma^{\prime}x^{\prime}+\delta^{\prime}y^{\prime}\\
+F^{\prime\prime}&\ldots&x=\alpha^{\prime\prime}x^{\prime\prime}+\beta^{\prime\prime}y^{\prime\prime},&y=\gamma^{\prime\prime}x^{\prime\prime}+\delta^{\prime\prime}y^{\prime\prime}\\
+F^{\prime\prime\prime}&\ldots&x=\alpha^{\prime\prime\prime}x^{\prime\prime\prime}+\beta^{\prime\prime\prime}y^{\prime\prime\prime},&y=\gamma^{\prime\prime\prime}x^{\prime\prime\prime}+\delta^{\prime\prime\prime}y^{\prime\prime\prime}\\
 &&\text{etc.}&
 \end{array}
 \]
 {\small\setlength{\arraycolsep}{3pt}
 \[
 \begin{array}{l@{\enspace}l@{\enspace}l}
-\text{Then since }F\text{ changes into }F'\text{ for}&x=-y',&y=x'+h'y'\\
-\hfill F'\text{ into }F''\text{ for}&x'=-y'',&y'=x''+h''y''\\
-\hfill F''\text{ into }F'''\text{ for}&x''=-y''',&y''=x'''+h'''y'''\text{ etc. (Article\ 160)}
+\text{Then since }F\text{ changes into }F^{\prime}\text{ for}&x=-y^{\prime},&y=x^{\prime}+h^{\prime}y^{\prime}\\
+\hfill F^{\prime}\text{ into }F^{\prime\prime}\text{ for}&x^{\prime}=-y^{\prime\prime},&y^{\prime}=x^{\prime\prime}+h^{\prime\prime}y^{\prime\prime}\\
+\hfill F^{\prime\prime}\text{ into }F^{\prime\prime\prime}\text{ for}&x^{\prime\prime}=-y^{\prime\prime\prime},&y^{\prime\prime}=x^{\prime\prime\prime}+h^{\prime\prime\prime}y^{\prime\prime\prime}\text{ etc. (Article\ 160)}
 \end{array}
 \]
 }
 we easily obtain the following algorithm (Article 159):
 \[
 \begin{array}{ll@{\qquad}ll}
-\alpha'=0&\beta'=-1&\gamma'=1&\delta'=h'\\
-\alpha''=\beta'&\beta''=h''\beta'-\alpha'&\gamma''=\delta'&\delta''=h''\delta'-\gamma'\\
-\alpha'''=\beta''&\beta'''=h'''\beta''-\alpha''&\gamma'''=\delta''&\delta'''=h'''\delta''-\gamma''\\
-\alpha''''=\beta'''&\beta''''=h''''\beta'''-\alpha'''&\gamma''''=\delta'''&\delta''''=h''''\delta'''-\gamma'''\\
+\alpha^{\prime}=0&\beta^{\prime}=-1&\gamma^{\prime}=1&\delta^{\prime}=h^{\prime}\\
+\alpha^{\prime\prime}=\beta^{\prime}&\beta^{\prime\prime}=h^{\prime\prime}\beta^{\prime}-\alpha^{\prime}&\gamma^{\prime\prime}=\delta^{\prime}&\delta^{\prime\prime}=h^{\prime\prime}\delta^{\prime}-\gamma^{\prime}\\
+\alpha^{\prime\prime\prime}=\beta^{\prime\prime}&\beta^{\prime\prime\prime}=h^{\prime\prime\prime}\beta^{\prime\prime}-\alpha^{\prime\prime}&\gamma^{\prime\prime\prime}=\delta^{\prime\prime}&\delta^{\prime\prime\prime}=h^{\prime\prime\prime}\delta^{\prime\prime}-\gamma^{\prime\prime}\\
+\alpha^{\prime\prime\prime\prime}=\beta^{\prime\prime\prime}&\beta^{\prime\prime\prime\prime}=h^{\prime\prime\prime\prime}\beta^{\prime\prime\prime}-\alpha^{\prime\prime\prime}&\gamma^{\prime\prime\prime\prime}=\delta^{\prime\prime\prime}&\delta^{\prime\prime\prime\prime}=h^{\prime\prime\prime\prime}\delta^{\prime\prime\prime}-\gamma^{\prime\prime\prime}\\
 &\text{etc.}&&
 \end{array}
 \]
 or
 \[
 \begin{array}{ll@{\qquad}ll}
-\alpha'=0&\beta'=-1&\gamma'=1&\delta'=h'\\
-\alpha''=\beta'&\beta''=h''\beta'&\gamma''=\delta'&\delta''=h''\delta'-1\\
-\alpha'''=\beta''&\beta'''=h'''\beta''-\beta'&\gamma'''=\delta''&\delta'''=h'''\delta''-\delta'\\
-\alpha''''=\beta'''&\beta''''=h''''\beta'''-\beta''&\gamma''''=\delta'''&\delta''''=h''''\delta'''-\delta''\\
+\alpha^{\prime}=0&\beta^{\prime}=-1&\gamma^{\prime}=1&\delta^{\prime}=h^{\prime}\\
+\alpha^{\prime\prime}=\beta^{\prime}&\beta^{\prime\prime}=h^{\prime\prime}\beta^{\prime}&\gamma^{\prime\prime}=\delta^{\prime}&\delta^{\prime\prime}=h^{\prime\prime}\delta^{\prime}-1\\
+\alpha^{\prime\prime\prime}=\beta^{\prime\prime}&\beta^{\prime\prime\prime}=h^{\prime\prime\prime}\beta^{\prime\prime}-\beta^{\prime}&\gamma^{\prime\prime\prime}=\delta^{\prime\prime}&\delta^{\prime\prime\prime}=h^{\prime\prime\prime}\delta^{\prime\prime}-\delta^{\prime}\\
+\alpha^{\prime\prime\prime\prime}=\beta^{\prime\prime\prime}&\beta^{\prime\prime\prime\prime}=h^{\prime\prime\prime\prime}\beta^{\prime\prime\prime}-\beta^{\prime\prime}&\gamma^{\prime\prime\prime\prime}=\delta^{\prime\prime\prime}&\delta^{\prime\prime\prime\prime}=h^{\prime\prime\prime\prime}\delta^{\prime\prime\prime}-\delta^{\prime\prime}\\
 &\text{etc.}&&
 \end{array}
 \]
 
 That all these transformations are proper follows easily both from their construction and from Article 159.
 
-This very simple algorithm is convenient for calculation and is analogous to the algorithm given in Article 27; it can also be reduced to that algorithm\HistoricalNote{*)}{In the notation of Article 27, we have $\beta^n=\pm[-h'',h''',-h''''\ldots\pm h^n]$, where the alternative signs must be $-\,-$; $-\,+$; $+\,-$; $+\,+$, according as $n$ has the form $4k+0$; $1$; $2$; $3$, and
+This very simple algorithm is convenient for calculation and is analogous to the algorithm given in Article 27; it can also be reduced to that algorithm\HistoricalNote{*)}{In the notation of Article 27, we have $\beta^n=\pm[-h^{\prime\prime},h^{\prime\prime\prime},-h^{\prime\prime\prime\prime}\ldots\pm h^n]$, where the alternative signs must be $-\,-$; $-\,+$; $+\,-$; $+\,+$, according as $n$ has the form $4k+0$; $1$; $2$; $3$, and
 \[
-\delta^n=\pm[h',-h'',h'''\ldotp\ldotp\ldotp\ldotp\ldotp\pm h^n]
+\delta^n=\pm[h^{\prime},-h^{\prime\prime},h^{\prime\prime\prime}\ldotp\ldotp\ldotp\ldotp\ldotp\pm h^n]
 \]
 where the alternative signs must be $+\,-$; $+\,+$; $-\,-$; $-\,+$, according as $n$ has the form $4k+0$; $1$; $2$; $3$. But to keep this brief, we cannot develop this further; anyone can easily confirm it for themselves.}. This solution
 \SourceLeaf{159}
-is not restricted to forms with negative determinant: it applies to all cases, provided none of the numbers $a',a'',a'''$ etc. is $=0$.
+is not restricted to forms with negative determinant: it applies to all cases, provided none of the numbers $a^{\prime},a^{\prime\prime},a^{\prime\prime\prime}$ etc. is $=0$.
 
 \Needspace{8\baselineskip}
 \Article{178}
 \textsc{Problem.} \emph{Given two properly equivalent forms $F$, $f$ with the same negative determinant, find a proper transformation of one into the other.}
 
-\emph{Solution.} Suppose the form $F$ is $(A,B,A')$, and that the method of Article 171 has given the sequence of forms $(A',B',A'')$, $(A'',B'',A''')$ etc. up to $(A^m,B^m,A^{m+1})$, which is reduced. Similarly, suppose $f$ is $(a,b,a')$, and the same method has given the sequence $(a',b',a'')$, $(a'',b'',a''')$ up to $(a^n,b^n,a^{n+1})$, which is reduced. There are then two possible cases.
+\emph{Solution.} Suppose the form $F$ is $(A,B,A^{\prime})$, and that the method of Article 171 has given the sequence of forms $(A^{\prime},B^{\prime},A^{\prime\prime})$, $(A^{\prime\prime},B^{\prime\prime},A^{\prime\prime\prime})$ etc. up to $(A^m,B^m,A^{m+1})$, which is reduced. Similarly, suppose $f$ is $(a,b,a^{\prime})$, and the same method has given the sequence $(a^{\prime},b^{\prime},a^{\prime\prime})$, $(a^{\prime\prime},b^{\prime\prime},a^{\prime\prime\prime})$ up to $(a^n,b^n,a^{n+1})$, which is reduced. There are then two possible cases.
 
-I. The forms $(A^m,B^m,A^{m+1})$, $(a^n,b^n,a^{n+1})$ are either identical, or opposite and also ambiguous. Then the forms $(A^{m-1},B^{m-1},A^m)$, $(a^n,-b^{n-1},a^{n-1})$ are neighbors (where $A^{m-1}$ denotes the next-to-last term of the sequence $A,A',A''\ldots A^m$, and $B^{m-1}$, $a^{n-1}$, $b^{n-1}$ have similar meanings). For $A^m=a^n$, $B^{m-1}\equiv-B^m\ (\mathrm{mod.}\ A^m)$, $b^{n-1}\equiv-b^n\ (\mathrm{mod.}\ a^n\text{ or }A^m)$, giving $B^{m-1}-b^{n-1}\equiv b^n-B^m$ and so $\equiv0$ if the forms $(A^m,B^m,A^{m+1})$, $(a^n,b^n,a^{n+1})$ are identical, and $\equiv2b^n$, so $\equiv0$, if they are opposite and ambiguous. Thus, in the sequence of forms
+I. The forms $(A^m,B^m,A^{m+1})$, $(a^n,b^n,a^{n+1})$ are either identical, or opposite and also ambiguous. Then the forms $(A^{m-1},B^{m-1},A^m)$, $(a^n,-b^{n-1},a^{n-1})$ are neighbors (where $A^{m-1}$ denotes the next-to-last term of the sequence $A,A^{\prime},A^{\prime\prime}\ldots A^m$, and $B^{m-1}$, $a^{n-1}$, $b^{n-1}$ have similar meanings). For $A^m=a^n$, $B^{m-1}\equiv-B^m\ (\mathrm{mod.}\ A^m)$, $b^{n-1}\equiv-b^n\ (\mathrm{mod.}\ a^n\text{ or }A^m)$, giving $B^{m-1}-b^{n-1}\equiv b^n-B^m$ and so $\equiv0$ if the forms $(A^m,B^m,A^{m+1})$, $(a^n,b^n,a^{n+1})$ are identical, and $\equiv2b^n$, so $\equiv0$, if they are opposite and ambiguous. Thus, in the sequence of forms
 \[
 \begin{gathered}
-(A,B,A'),\ (A',B',A'')\ldotp\ldotp\ldotp\ldotp(A^{m-1},B^{m-1},A^m),\\
-(a^n,-b^{n-1},a^{n-1}),\ (a^{n-1},-b^{n-2},a^{n-2})\ldots(a',-b,a),\ (a,b,a')
+(A,B,A^{\prime}),\ (A^{\prime},B^{\prime},A^{\prime\prime})\ldotp\ldotp\ldotp\ldotp(A^{m-1},B^{m-1},A^m),\\
+(a^n,-b^{n-1},a^{n-1}),\ (a^{n-1},-b^{n-2},a^{n-2})\ldots(a^{\prime},-b,a),\ (a,b,a^{\prime})
 \end{gathered}
 \]
 each form is a neighbor of its predecessor. By the preceding article, we can therefore find a proper transformation of the first, $F$, into the last, $f$.
@@ -70,8 +70,8 @@ each form is a neighbor of its predecessor. By the preceding article, we can the
 II. The forms $(A^m,B^m,A^{m+1})$, $(a^n,b^n,a^{n+1})$ are not identical but opposite, and also $A^m=A^{m+1}=a^n=a^{n+1}$. Then the sequence of forms
 \[
 \begin{gathered}
-(A,B,A'),\ (A',B',A'')\ldotp\ldotp\ldotp\ldotp(A^m,B^m,A^{m+1}),\\
-(a^n,-b^{n-1},a^{n-1}),\ (a^{n-1},-b^{n-2},a^{n-2})\ldotp\ldotp\ldotp\ldotp(a',-b,a),\ (a,b,a')
+(A,B,A^{\prime}),\ (A^{\prime},B^{\prime},A^{\prime\prime})\ldotp\ldotp\ldotp\ldotp(A^m,B^m,A^{m+1}),\\
+(a^n,-b^{n-1},a^{n-1}),\ (a^{n-1},-b^{n-2},a^{n-2})\ldotp\ldotp\ldotp\ldotp(a^{\prime},-b,a),\ (a,b,a^{\prime})
 \end{gathered}
 \]
 has the same property. For $A^{m+1}=a^n$, and $B^m-b^{n-1}=-(b^n+b^{n-1})$ is divisible by $a^n$. So the preceding article gives a proper transformation of the first form $F$ into the last $f$.
@@ -86,11 +86,11 @@ has the same property. For $A^{m+1}=a^n$, and $B^m-b^{n-1}=-(b^n+b^{n-1})$ is di
 \]
 so
 \[
-h'=1,\quad h''=3,\quad h'''=2,\quad h''''=-3,\quad h'''''=-1,\quad h''''''=0.
+h^{\prime}=1,\quad h^{\prime\prime}=3,\quad h^{\prime\prime\prime}=2,\quad h^{\prime\prime\prime\prime}=-3,\quad h^{\prime\prime\prime\prime\prime}=-1,\quad h^{\prime\prime\prime\prime\prime\prime}=0.
 \]
 This gives the following transformation of the form $23xx+76xy+63yy$ into $15tt+40tu+27uu$: $x=-13t-18u$, $y=8t+11u$.
 
-This solution easily gives the solution of the problem: \emph{If the forms $F,f$ are improperly equivalent, find an improper transformation of the form $F$ into $f$.} For let $f=att+2btu+a'uu$; then the opposite form $app-2bpq+a'qq$ is properly equivalent to the form $F$. Find a proper transformation of the form $F$ into that form, $x=\alpha p+\beta q$, $y=\gamma p+\delta q$. Clearly $F$ changes into $f$ on putting $x=\alpha t-\beta u$, $y=\gamma t-\delta u$, and this transformation is improper.
+This solution easily gives the solution of the problem: \emph{If the forms $F,f$ are improperly equivalent, find an improper transformation of the form $F$ into $f$.} For let $f=att+2btu+a^{\prime}uu$; then the opposite form $app-2bpq+a^{\prime}qq$ is properly equivalent to the form $F$. Find a proper transformation of the form $F$ into that form, $x=\alpha p+\beta q$, $y=\gamma p+\delta q$. Clearly $F$ changes into $f$ on putting $x=\alpha t-\beta u$, $y=\gamma t-\delta u$, and this transformation is improper.
 
 So if the forms $F,f$ are both properly and improperly equivalent, we can find both a proper and an improper transformation.
 
@@ -106,44 +106,44 @@ But we have $D=AC-BB$, $4D=4AC-4BB$, so $\frac{4D}{mm}=4\frac{AC}{mm}-(\frac{2B}
 \SourceLeaf{161}
 if $F$, $f$ are equivalent in only one way and one transformation is
 \[
-x=\alpha x'+\beta y',\quad y=\gamma x'+\delta y'
+x=\alpha x^{\prime}+\beta y^{\prime},\quad y=\gamma x^{\prime}+\delta y^{\prime}
 \]
 there can be no others except this one, which comes from $t=m$ (Article 162), and
 \[
-x=-\alpha x'-\beta y',\quad y=-\gamma x'-\delta y'
+x=-\alpha x^{\prime}-\beta y^{\prime},\quad y=-\gamma x^{\prime}-\delta y^{\prime}
 \]
 If $F$, $f$ are both properly and improperly equivalent, and we have a proper transformation
 \[
-x=\alpha x'+\beta y',\quad y=\gamma x'+\delta y'
+x=\alpha x^{\prime}+\beta y^{\prime},\quad y=\gamma x^{\prime}+\delta y^{\prime}
 \]
 and an improper one
 \[
-x=\alpha'x'+\beta'y',\quad y=\gamma'x'+\delta'y'
+x=\alpha^{\prime}x^{\prime}+\beta^{\prime}y^{\prime},\quad y=\gamma^{\prime}x^{\prime}+\delta^{\prime}y^{\prime}
 \]
 there is no other proper transformation except the former (from $t=m$) and
 \[
-x=-\alpha x'-\beta y',\ y=-\gamma x'-\delta y'\ (\text{from }t=-m)
+x=-\alpha x^{\prime}-\beta y^{\prime},\ y=-\gamma x^{\prime}-\delta y^{\prime}\ (\text{from }t=-m)
 \]
 and likewise no improper transformation except
 \[
 \begin{gathered}
-x=\alpha'x'+\beta'y',\quad y=\gamma'x'+\delta'y';\\
-\text{and }x=-\alpha'x'-\beta'y',\quad y'=-\gamma'x'-\delta'y'
+x=\alpha^{\prime}x^{\prime}+\beta^{\prime}y^{\prime},\quad y=\gamma^{\prime}x^{\prime}+\delta^{\prime}y^{\prime};\\
+\text{and }x=-\alpha^{\prime}x^{\prime}-\beta^{\prime}y^{\prime},\quad y^{\prime}=-\gamma^{\prime}x^{\prime}-\delta^{\prime}y^{\prime}
 \end{gathered}
 \]
 
 2) If $\frac{4D}{mm}=4$, or $D=mm$, the equation $tt+Duu=mm$ has four solutions $t,u;=m,0;\ -m,0;\ 0,1;\ 0,-1$. So if $F$, $f$ are equivalent in only one way and one transformation is
 \[
-x=\alpha x'+\beta y',\quad y=\gamma x'+\delta y'
+x=\alpha x^{\prime}+\beta y^{\prime},\quad y=\gamma x^{\prime}+\delta y^{\prime}
 \]
 there are exactly \emph{four} transformations,
 \[
-x=\pm\alpha x'\pm\beta y',\quad y=\pm\gamma x'\pm\delta y'
+x=\pm\alpha x^{\prime}\pm\beta y^{\prime},\quad y=\pm\gamma x^{\prime}\pm\delta y^{\prime}
 \]
 \[
 \begin{aligned}
-x&=\mp\frac{\alpha B+\gamma C}{m}x'\mp\frac{\beta B+\delta C}{m}y',\\
-y&=\pm\frac{\alpha A+\gamma B}{m}x'\pm\frac{\beta A+\delta B}{m}y'
+x&=\mp\frac{\alpha B+\gamma C}{m}x^{\prime}\mp\frac{\beta B+\delta C}{m}y^{\prime},\\
+y&=\pm\frac{\alpha A+\gamma B}{m}x^{\prime}\pm\frac{\beta A+\delta B}{m}y^{\prime}
 \end{aligned}
 \]
 
@@ -158,27 +158,27 @@ t,u;=m,0;\;-m,0;\;\tfrac12m,1;\;-\tfrac12m,-1;\;\tfrac12m,-1;\;-\tfrac12m,1
 So if we have two dissimilar transformations of the form $F$ into $f$,
 \[
 \begin{aligned}
-x&=\alpha x'+\beta y',& y&=\gamma x'+\delta y'\\
-x&=\alpha'x'+\beta'y',& y&=\gamma'x'+\delta'y'
+x&=\alpha x^{\prime}+\beta y^{\prime},& y&=\gamma x^{\prime}+\delta y^{\prime}\\
+x&=\alpha^{\prime}x^{\prime}+\beta^{\prime}y^{\prime},& y&=\gamma^{\prime}x^{\prime}+\delta^{\prime}y^{\prime}
 \end{aligned}
 \]
 we have twelve transformations, namely six similar to the first,
 \[
-x=\pm\alpha x'\pm\beta y',\quad y=\pm\gamma x'\pm\delta y'
+x=\pm\alpha x^{\prime}\pm\beta y^{\prime},\quad y=\pm\gamma x^{\prime}\pm\delta y^{\prime}
 \]
 \[
 \begin{aligned}
-x&=\pm(\tfrac12\alpha-\tfrac{\alpha B+\gamma C}{m})x'\pm(\tfrac12\beta-\tfrac{\beta B+\delta C}{m})y'\\
-y&=\pm(\tfrac12\gamma+\tfrac{\alpha A+\gamma B}{m})x'\pm(\tfrac12\delta+\tfrac{\beta A+\delta B}{m})y'
+x&=\pm(\tfrac12\alpha-\tfrac{\alpha B+\gamma C}{m})x^{\prime}\pm(\tfrac12\beta-\tfrac{\beta B+\delta C}{m})y^{\prime}\\
+y&=\pm(\tfrac12\gamma+\tfrac{\alpha A+\gamma B}{m})x^{\prime}\pm(\tfrac12\delta+\tfrac{\beta A+\delta B}{m})y^{\prime}
 \end{aligned}
 \]
 \[
 \begin{aligned}
-x&=\pm(\tfrac12\alpha+\tfrac{\alpha B+\gamma C}{m})x'\pm(\tfrac12\beta+\tfrac{\beta B+\delta C}{m})y'\\
-y&=\pm(\tfrac12\gamma-\tfrac{\alpha A+\gamma B}{m})x'\pm(\tfrac12\delta-\tfrac{\beta A+\delta B}{m})y'
+x&=\pm(\tfrac12\alpha+\tfrac{\alpha B+\gamma C}{m})x^{\prime}\pm(\tfrac12\beta+\tfrac{\beta B+\delta C}{m})y^{\prime}\\
+y&=\pm(\tfrac12\gamma-\tfrac{\alpha A+\gamma B}{m})x^{\prime}\pm(\tfrac12\delta-\tfrac{\beta A+\delta B}{m})y^{\prime}
 \end{aligned}
 \]
-and six similar to the second, obtained from these by replacing $\alpha$, $\beta$, $\gamma$, $\delta$ with $\alpha'$, $\beta'$, $\gamma'$, $\delta'$.
+and six similar to the second, obtained from these by replacing $\alpha$, $\beta$, $\gamma$, $\delta$ with $\alpha^{\prime}$, $\beta^{\prime}$, $\gamma^{\prime}$, $\delta^{\prime}$.
 
 That in this case $F,f$ are always equivalent in both ways is proved as follows. The form $(\frac{2A}{m},\frac{2B}{m},\frac{2C}{m})$ has determinant $=-\frac{4D}{mm}=-3$, so this form (Article 176) is equivalent either to the form $(\pm1,0,\pm3)$ or to $(\pm2,\pm1,\pm2)$. From this it is easy to see that the form $(A,B,C)$ is equivalent either to the form $(\pm\tfrac12m,0,\pm\tfrac32m)$ or to $(\pm m,\tfrac12m,\pm m)$\HistoricalNote{*)}{It can be proved that the form $(A,B,C)$ is necessarily equivalent to the latter, but this is not needed here.}, both of which are ambiguous, and so is equivalent in both ways to every equivalent form.
 
@@ -194,15 +194,15 @@ Since $D$ is neither $=0$ nor negative, no cases other than those listed are pos
 \Article{180}
 \textsc{Problem.} \textit{Find all representations of a given number $M$ by the form $axx+2bxy+cyy\ldots F$ with negative determinant $-D$, in which $x,y$ take relatively prime values.}
 
-\textit{Solution.} Article 154 shows that $M$ cannot be represented in the required way unless $-D$ is a quadratic residue of $M$. First find all distinct (\textit{that is}, incongruent) values of the expression $\surd-D\ (\mathrm{mod.}\ M)$, say $N,-N,N',-N',N'',-N''$ etc. To make the calculation simpler, all $N,N'$ etc. can be chosen so that they are not $>\tfrac12M$. Since each representation must belong to one of these values, consider each value separately.
+\textit{Solution.} Article 154 shows that $M$ cannot be represented in the required way unless $-D$ is a quadratic residue of $M$. First find all distinct (\textit{that is}, incongruent) values of the expression $\surd-D\ (\mathrm{mod.}\ M)$, say $N,-N,N^{\prime},-N^{\prime},N^{\prime\prime},-N^{\prime\prime}$ etc. To make the calculation simpler, all $N,N^{\prime}$ etc. can be chosen so that they are not $>\tfrac12M$. Since each representation must belong to one of these values, consider each value separately.
 
 If the forms $F,(M,N,\frac{D+NN}{M})$ are not properly equivalent, there can be no representation of $M$ belonging to the value $N$ (Article 168). If they are, find a proper transformation of the form $F$ into
 \[
-Mx'x'+2Nx'y'+\frac{D+NN}{M}y'y'
+Mx^{\prime}x^{\prime}+2Nx^{\prime}y^{\prime}+\frac{D+NN}{M}y^{\prime}y^{\prime}
 \]
 say
 \[
-x=\alpha x'+\beta y',\quad y=\gamma x'+\delta y'
+x=\alpha x^{\prime}+\beta y^{\prime},\quad y=\gamma x^{\prime}+\delta y^{\prime}
 \]
 Then $x=\alpha,y=\gamma$ is a representation of the number $M$ by $F$ belonging to $N$. Let the greatest common divisor of the numbers $A,2B,C,=m$. We distinguish three cases (preceding article):
 
@@ -221,7 +221,7 @@ x&=\pm(\tfrac12\alpha-\tfrac{\alpha B+\gamma C}{m}),&y&=\pm(\tfrac12\gamma+\tfra
 x&=\pm(\tfrac12\alpha+\tfrac{\alpha B+\gamma C}{m}),&y&=\pm(\tfrac12\gamma-\tfrac{\alpha A+\gamma B}{m})
 \end{aligned}
 \]
-Representations belonging to the values $-N.N',-N'$ etc. must be found in the same way.
+Representations belonging to the values $-N.N^{\prime},-N^{\prime}$ etc. must be found in the same way.
 
 \Needspace{25\baselineskip}
 \Article{181}

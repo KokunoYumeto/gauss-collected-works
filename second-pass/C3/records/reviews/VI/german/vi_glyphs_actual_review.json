@@ -1,0 +1,4701 @@
+{
+  "volume": "VI",
+  "edition": "german",
+  "worker": "vi_glyphs",
+  "PDF": "builds/VI/german/VI_german.pdf",
+  "PDF SHA-256": "aa16340fe43750a63c66f5bf93745bb61b8a3402c46d9ce14f33bedec36ca095",
+  "scope": "Only the listed actually opened PDF and native images are credited. Findings concern the selected marked regions and confer no whole-page reading credit.",
+  "readings": [
+    {
+      "source leaf": 11,
+      "actual PDF images": [
+        {
+          "source leaf": 11,
+          "PDF page": 11,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0011_pdf0011_band01.png",
+          "SHA-256": "c208e46d899ca56838abb2f039d48a6565b6412f5ccf1fbc7532f429076479f3",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 11,
+          "PDF page": 11,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            434.69000244140625
+          ],
+          "image": "reviews/VI/german/s0011_pdf0011_band02.png",
+          "SHA-256": "db1bd45d7f2f3440411d77b4b49f93f60f37bd47f626b463cd735816ec707e99",
+          "width": 1592,
+          "height": 546
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI011-native-locator-2-left.png",
+          "SHA-256": "a767bd81c68a235e46f5bd67f2779c1a52a737d5de05ffb26265b11a53cd25b9"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI011-native-locator-2-right.png",
+          "SHA-256": "84c3ff1278bbdee6dc37d91c269ac9fa5ba71ace94aab14841807b905e5b7ad9"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI011-native-locator-3-left.png",
+          "SHA-256": "550f5fe2e5afd25961c512c3b09ef7d03651d403da5ff2194cb8ec8e520eb375"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI011-native-locator-3-right.png",
+          "SHA-256": "55dbd12976a23391f6901b8ad191166e4de974f9ea1773cd457e259a943c9164"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI011-n-double-sine-prime-native4x.png",
+          "SHA-256": "62c8bfa72030caa849a8398c29362709e610e65685616fb7f1f1805cce72ee23"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/early_rare_prime_readings_vi_glyphs.json",
+          "SHA-256": "2b450b6e578a5d06c395dbab985830225b00e9f5aa1b5ea8d45206e61ef04857"
+        }
+      ],
+      "finding": "All twelve selected triple-prime groups in the anomaly/time lists and final coefficient row remain three visibly separated strokes in the German output. The paired coefficient rows retain their one/two/three prime progression; the native terminal sine factor in the double-prime row resolves to two feet in the tight crop and matches \\(\\sin v^{\\prime\\prime}\\). The source denominator in the unprimed row retains its single raised stroke. No clipping or missing glyph in these selected formulas.",
+      "recorded UTC": "2026-12-13T22:14:10+00:00"
+    },
+    {
+      "source leaf": 12,
+      "actual PDF images": [
+        {
+          "source leaf": 12,
+          "PDF page": 11,
+          "clip points": [
+            43.0,
+            398.69000244140625,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0012_pdf0011_band01.png",
+          "SHA-256": "660cd712fca20051fe025a0813e7166c03e351864434531ca1d4d0373020114b",
+          "width": 1592,
+          "height": 1031
+        },
+        {
+          "source leaf": 12,
+          "PDF page": 12,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0012_pdf0012_band01.png",
+          "SHA-256": "0268bcc5a399616d7c5ab4bc502aa96bc664162c0b529cf766b396e39eab812e",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 12,
+          "PDF page": 12,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            543.47998046875
+          ],
+          "image": "reviews/VI/german/s0012_pdf0012_band02.png",
+          "SHA-256": "db6211ec00ca83ef4882e26ca53d16fb9daf20fab31434f6b2f7e0500614af8a",
+          "width": 1592,
+          "height": 999
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI012-native-locator-1-left.png",
+          "SHA-256": "043885fb4083eef869851b4d1689c8b83deba8d084bf83e3011c80df5b311b0f"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI012-native-locator-1-right.png",
+          "SHA-256": "c5117545ef611b43fa125fef84dd3d61eb03b5e753a758f465d7eedbc30a2998"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI012-native-locator-2-left.png",
+          "SHA-256": "32f410a69dd533c34c7c585c5f1105440632071a73f8c855eac617ef8c7c7e58"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI012-native-locator-2-right.png",
+          "SHA-256": "3c1a39a4ddb26e4450e7a98b60283ab7e82041210a8604ca2d9fc9a22a8abbd2"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI012-native-locator-3-left.png",
+          "SHA-256": "68fec21ae072ad52ae7b0ebc017351c5a6302a1e270441410e13eed8a992f8e9"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI012-native-locator-3-right.png",
+          "SHA-256": "747f5de3b49e6b322271573ca9abe35d911f12fb6298c505561bb8e1ee228d33"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/early_rare_prime_readings_vi_glyphs.json",
+          "SHA-256": "2b450b6e578a5d06c395dbab985830225b00e9f5aa1b5ea8d45206e61ef04857"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The four corrected-anomaly rows, three difference-quotient rows and terminal time list preserve all ten selected triple-prime groups. In Article6 the observed-latitude letter has the native upper curl and closed lower loop; both ascending-node signs retain the upper arch and two lower loops. All inspected strokes and fraction denominators are visible at the final PDF scale.",
+      "recorded UTC": "2026-12-13T22:14:32+00:00"
+    },
+    {
+      "source leaf": 13,
+      "actual PDF images": [
+        {
+          "source leaf": 13,
+          "PDF page": 12,
+          "clip points": [
+            43.0,
+            507.47998046875,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0013_pdf0012_band01.png",
+          "SHA-256": "ecbca630c69736ee143d61463816ced3b7adea7eb37adc54a0f157a575fba692",
+          "width": 1592,
+          "height": 578
+        },
+        {
+          "source leaf": 13,
+          "PDF page": 13,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0013_pdf0013_band01.png",
+          "SHA-256": "3ab66a1fc02ff1f932d0e1aee4e3df9dd18b037535d6f0072a6d07d93cbd0d10",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 13,
+          "PDF page": 13,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            501.239990234375
+          ],
+          "image": "reviews/VI/german/s0013_pdf0013_band02.png",
+          "SHA-256": "cae7e2109bc03447c6b0f5cb896890a55671b144bf5ab2489770cd3513f40d79",
+          "width": 1592,
+          "height": 823
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI013-native-locator-1-left.png",
+          "SHA-256": "6214cb046fa8a8d3d7bb69683dabdc90d6093d03a73424537e1c6fc397b8d7e1"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI013-native-locator-1-right.png",
+          "SHA-256": "ccc51452c3016dcc3b8e64e21199b63f75e46283d92bb7f7819febc1d4dea728"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI013-native-locator-2-left.png",
+          "SHA-256": "2a957c78d2ad511476813e8ae53e5e3b9b443e8e46e6c3753dc2d56a761279f1"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI013-native-locator-2-right.png",
+          "SHA-256": "ff116ea5d4d8970fb073d9eb6d905cfd31f9952ffc436c8f4b1162abbfec789a"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI013-native-locator-3-left.png",
+          "SHA-256": "98b9a65abc06815813fe013f212dcc6322b6019a6f60080dd5cf7cede705dd92"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI013-native-locator-3-right.png",
+          "SHA-256": "fbf063e24b580b0fa6b6e6b02a223383aac7b6615dde1ce02f80512bfdc8e931"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/early_rare_prime_readings_vi_glyphs.json",
+          "SHA-256": "2b450b6e578a5d06c395dbab985830225b00e9f5aa1b5ea8d45206e61ef04857"
+        }
+      ],
+      "finding": "The radius-vector and latitude lists retain all four selected triple groups, including the paired equality \\(\\gamma^{\\prime\\prime\\prime}=\\delta^{\\prime\\prime\\prime}\\). The four curled-beta tokens in the sine fractions and the ascending-node tokens through the tangent/coefficient formulas preserve the native contours. The fractional coefficients, minus signs and one-prime companions remain legible across the page boundary.",
+      "recorded UTC": "2026-12-13T22:14:47+00:00"
+    },
+    {
+      "source leaf": 14,
+      "actual PDF images": [
+        {
+          "source leaf": 14,
+          "PDF page": 13,
+          "clip points": [
+            43.0,
+            465.239990234375,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0014_pdf0013_band01.png",
+          "SHA-256": "bc313c9344946540cb25485eb3427f9616b14bdb3e69590d6bc6e2ec3548ea7c",
+          "width": 1592,
+          "height": 754
+        },
+        {
+          "source leaf": 14,
+          "PDF page": 14,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0014_pdf0014_band01.png",
+          "SHA-256": "94fd70c29ef387d7886888dfc891b3967ab5837a78cceb85f653931dc7eaf6be",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 14,
+          "PDF page": 14,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            419.1099853515625
+          ],
+          "image": "reviews/VI/german/s0014_pdf0014_band02.png",
+          "SHA-256": "b7768e71d408dcd66306b5141f779c19debd9c7b3db54039826ea03e13079d62",
+          "width": 1592,
+          "height": 481
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI014-native-locator-1-left.png",
+          "SHA-256": "c57c463cee0d3dac728ce6b5008e2a49396dcef777e09b613ff5f3b879811f67"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI014-native-locator-1-right.png",
+          "SHA-256": "95fef9e7f4f14fe25c9ec5189093aff805d328215d31b898a68be3ad1764674d"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI014-native-locator-2-left.png",
+          "SHA-256": "4c9626ddc46515e2bee5c8260fb645f2ee102efd2a7d715c7a2d8d5517a6a61f"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI014-native-locator-2-right.png",
+          "SHA-256": "35b54ba05b5ac5ad4885dfc8e41c18ef533bb22e3b2c799b4359f31142afaa09"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI014-native-locator-3-left.png",
+          "SHA-256": "0da91305b2a95f0a024473ef6bffd6181c4fc95e0b17e6cb0bd20581fd59c400"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI014-native-locator-3-right.png",
+          "SHA-256": "84ec3e08d271e28a9473d58c378d9c14c31ad312e59524e96b1c6ed428da005e"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/early_rare_prime_readings_vi_glyphs.json",
+          "SHA-256": "2b450b6e578a5d06c395dbab985830225b00e9f5aa1b5ea8d45206e61ef04857"
+        }
+      ],
+      "finding": "The fourth linear equation displays three strokes on each of its six indexed letters; the two subsequent latitude lists preserve the other two selected triple groups. The ascending-node glyph is consistently an upper arch with paired lower loops in the equation rows and the correction expressions. The selected prime runs and operators remain separate and unclipped.",
+      "recorded UTC": "2026-12-13T22:15:15+00:00"
+    },
+    {
+      "source leaf": 15,
+      "actual PDF images": [
+        {
+          "source leaf": 15,
+          "PDF page": 14,
+          "clip points": [
+            43.0,
+            383.1099853515625,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0015_pdf0014_band01.png",
+          "SHA-256": "3398c0007f9d27a7ad19acc844c69f9be02f77ee2639e93937d1fe3a1f50e562",
+          "width": 1592,
+          "height": 1096
+        },
+        {
+          "source leaf": 15,
+          "PDF page": 15,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0015_pdf0015_band01.png",
+          "SHA-256": "11a17ce8491fa278c321f0115ab92cf1b4a0de03f16c9de630a1d742b3725a8a",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 15,
+          "PDF page": 15,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            365.94000244140625
+          ],
+          "image": "reviews/VI/german/s0015_pdf0015_band02.png",
+          "SHA-256": "0cde364384d66ec9f918850afd0dbb997791fa38783fe52937307cffbda6cde6",
+          "width": 1592,
+          "height": 259
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI015-native-locator-1-left.png",
+          "SHA-256": "c0bafea5083c2f919451c152da533e7de9541c4e7600ddef890ee461277ba9f2"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI015-native-locator-1-right.png",
+          "SHA-256": "387fecc77c90435dc2409e877b0ae0e3ed8f026dd215aeb22cd8536a825b4d00"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI015-native-locator-2-left.png",
+          "SHA-256": "885d88c8dd6db930d8111c77511f241551c5c7ee0e3405b32556a0cef9e00240"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI015-native-locator-2-right.png",
+          "SHA-256": "f44f11758dbda2a34e8bc7eba324a1b5a3a9c40eaf3b1b3fbd31a599e18050d4"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI015-native-locator-3-left.png",
+          "SHA-256": "b40738dbb1ff1480168da702595b4601bbd6363d9bc73da98abbf396789e24d7"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI015-native-locator-3-right.png",
+          "SHA-256": "5cb8dc06ccfca22fe619a91b09d8b255807d00230a1d63c4585b31b1fc692f57"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/early_rare_prime_readings_vi_glyphs.json",
+          "SHA-256": "2b450b6e578a5d06c395dbab985830225b00e9f5aa1b5ea8d45206e61ef04857"
+        }
+      ],
+      "finding": "The five selected triple groups on \\(\\delta,c,f,v,M\\) each retain three separated strokes. The node beside \\(172^{0}28^{\\prime}46^{\\prime\\prime}8\\) has an upper arch and two lower loops; the displayed numerical rows preserve the selected raised oval zeros and one/two-prime groups without clipping.",
+      "recorded UTC": "2026-12-13T22:17:17+00:00"
+    },
+    {
+      "source leaf": 16,
+      "actual PDF images": [
+        {
+          "source leaf": 16,
+          "PDF page": 15,
+          "clip points": [
+            43.0,
+            329.94000244140625,
+            425.0,
+            605.9400024414062
+          ],
+          "image": "reviews/VI/german/s0016_pdf0015_band01.png",
+          "SHA-256": "56419e17afb3fc06833c41076af6311d975f1c471f3547998f4b5f74cf89a795",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 16,
+          "PDF page": 15,
+          "clip points": [
+            43.0,
+            593.9400024414062,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0016_pdf0015_band02.png",
+          "SHA-256": "ad8cffac982693de780106e054e8b8432e27bc17027d9e21ecc121856af624ef",
+          "width": 1592,
+          "height": 218
+        },
+        {
+          "source leaf": 16,
+          "PDF page": 16,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            265.5799865722656
+          ],
+          "image": "reviews/VI/german/s0016_pdf0016_band01.png",
+          "SHA-256": "e9400415abe63319aa063304206a6d5821711fbb63e07ea89683702f58ac40ad",
+          "width": 1592,
+          "height": 941
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI016-native-locator-1-left.png",
+          "SHA-256": "cbf6b469fd028b6a36ec11c432b57c9cbe70ee51e312c2b9aa220c12cfb2a1d9"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI016-native-locator-1-right.png",
+          "SHA-256": "ec0087a52a492c47632b9db251c3c53448635d02939bfd92a246442e57d4d494"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI016-native-locator-2-left.png",
+          "SHA-256": "28585a280a2dd1d4449f27f1ef30c0dcc84da6067042e91341e2905dd1e6adc5"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI016-native-locator-2-right.png",
+          "SHA-256": "de995b92849e1a418e99d5745f7294c112822f1a481585b0cb2d13815b4ee7eb"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI016-native-locator-3-left.png",
+          "SHA-256": "2a4b58dfc6979210f8492dd6d6e0c240ba172a83d4c84b931db17121f4afbda4"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI016-native-locator-3-right.png",
+          "SHA-256": "bb1dc5e505bfb0569331407522c469f4fc6f675b3680495c789410f65ebf1f5a"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/early_rare_prime_readings_vi_glyphs.json",
+          "SHA-256": "2b450b6e578a5d06c395dbab985830225b00e9f5aa1b5ea8d45206e61ef04857"
+        }
+      ],
+      "finding": "The selected \\(m^{\\prime\\prime\\prime}\\) row retains three strokes and the following seven angle zeros retain upright oval contours; paired seconds strokes are separate. A directly adjacent numeral discrepancy is open: native final longitude row appears \\(89^{0}20^{\\prime}34^{\\prime\\prime}48\\), whereas this PDF reads \\(89^{0}20^{\\prime}34^{\\prime\\prime}49\\). Exact cell sent to root for independent reading; no correction or settlement claimed here.",
+      "recorded UTC": "2026-12-13T22:17:41+00:00"
+    },
+    {
+      "source leaf": 17,
+      "actual PDF images": [
+        {
+          "source leaf": 17,
+          "PDF page": 16,
+          "clip points": [
+            43.0,
+            229.57998657226562,
+            425.0,
+            505.5799865722656
+          ],
+          "image": "reviews/VI/german/s0017_pdf0016_band01.png",
+          "SHA-256": "04d1fcf8c7538161baca57e08cc9ddb043be2715d04e1266307ae7d96d779d48",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 17,
+          "PDF page": 16,
+          "clip points": [
+            43.0,
+            493.5799865722656,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0017_pdf0016_band02.png",
+          "SHA-256": "1e830477bdbbf19663cb4d9c1e8a910c1bd927bdef4fc1a89e30ed1e851da777",
+          "width": 1592,
+          "height": 636
+        },
+        {
+          "source leaf": 17,
+          "PDF page": 17,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            201.3800048828125
+          ],
+          "image": "reviews/VI/german/s0017_pdf0017_band01.png",
+          "SHA-256": "b6e5c7c181bb575fcd49319625a6d41da68b131dee023002996f9a15c6b7c002",
+          "width": 1592,
+          "height": 674
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI017-native-locator-1-left.png",
+          "SHA-256": "f11a53d29e1dc1943101ee2ceb80c2f5e1bd8f30b773e833a0d2e6d0f49eea9c"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI017-native-locator-1-right.png",
+          "SHA-256": "7abea1f43349b3ef16bababb6dfbbe36a74cdb9e23bc31dc731d7533f90c1076"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI017-native-locator-2-left.png",
+          "SHA-256": "a3378059f4a47bdc5ad06b7a2017daa9a9b1a19688f61926444e39545cc526fc"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI017-native-locator-2-right.png",
+          "SHA-256": "aa92ac99d30972d524c0894959ebcde38b76dfbdcf1876c68e5a1e5cefefce24"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI017-native-locator-3-left.png",
+          "SHA-256": "dfd0d06bcda627b5fca696718162e6e1592cf7406e57fd5ab9dbc17bd1a5751b"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI017-native-locator-3-right.png",
+          "SHA-256": "08bfdfa51e8e7be10366a3c965f5aaf91c38ddc6070c211b9b641d36ad71e81c"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/early_rare_prime_readings_vi_glyphs.json",
+          "SHA-256": "2b450b6e578a5d06c395dbab985830225b00e9f5aa1b5ea8d45206e61ef04857"
+        }
+      ],
+      "finding": "The five selected triple groups are preserved in the first \\(v\\) list, \\(\\log r\\), \\(\\log R\\), \\(\\gamma\\), and the second \\(v\\) list. Their three strokes remain individually visible; the adjacent single and double groups and upright angle zeros also agree across the opened bands.",
+      "recorded UTC": "2026-12-13T22:17:55+00:00"
+    },
+    {
+      "source leaf": 18,
+      "actual PDF images": [
+        {
+          "source leaf": 18,
+          "PDF page": 17,
+          "clip points": [
+            43.0,
+            165.3800048828125,
+            425.0,
+            441.3800048828125
+          ],
+          "image": "reviews/VI/german/s0018_pdf0017_band01.png",
+          "SHA-256": "76a0d9636cb2b26aeb3f45edebccf371ff19abe777b2b1f5fe418d911ee1bf14",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 18,
+          "PDF page": 17,
+          "clip points": [
+            43.0,
+            429.3800048828125,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0018_pdf0017_band02.png",
+          "SHA-256": "89b2b896ff5811c6f9811a2863753ee6f2674c36702222b8b8facccef11f09a0",
+          "width": 1592,
+          "height": 903
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI018-native-locator-1-left.png",
+          "SHA-256": "601a94db2a20a526ffd5cb54397c74d07ca936f533910cdd14cd8b489c46f266"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI018-native-locator-1-right.png",
+          "SHA-256": "e60b0e9e02509cc58ba37930101f80183f4690742f6cf3f34b3d6cde472eb6d3"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI018-native-locator-2-left.png",
+          "SHA-256": "7ee3a3d87cfc87ec524849856d0c3770cd073bd603d71044261dc150d28c2f9f"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI018-native-locator-2-right.png",
+          "SHA-256": "f439b2bb7118d9d6b15718151f0801286cd14a9725f45df425385dce11e18f2b"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI018-native-locator-3-left.png",
+          "SHA-256": "349e1ba37dc50727a813b4bcaa8e54d4ef2612fe092434b28faf33f04b10aaac"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI018-native-locator-3-right.png",
+          "SHA-256": "f51c0846b76e0b2bd1fc7621a476c008d5e7a3db49a11cc7f678e0656ff1eb37"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/early_rare_prime_readings_vi_glyphs.json",
+          "SHA-256": "2b450b6e578a5d06c395dbab985830225b00e9f5aa1b5ea8d45206e61ef04857"
+        }
+      ],
+      "finding": "The three selected triple groups on \\(M\\), the prose coefficient \\(m\\), and the lower \\(\\gamma\\) row each show three distinct strokes. The node in the third numerical assumption retains an upper arch and two lower loops; the selected raised oval zeros and paired seconds marks remain legible across both bands.",
+      "recorded UTC": "2026-12-13T22:18:06+00:00"
+    },
+    {
+      "source leaf": 19,
+      "actual PDF images": [
+        {
+          "source leaf": 19,
+          "PDF page": 18,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0019_pdf0018_band01.png",
+          "SHA-256": "4f6a725b7d1530e522b9aab221d59d1d79d20eed2db086cc5e729bc294ee8cc7",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 19,
+          "PDF page": 18,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            553.969970703125
+          ],
+          "image": "reviews/VI/german/s0019_pdf0018_band02.png",
+          "SHA-256": "0cb84625a55bac486ea27457a2c056ca863ee88260489f5930eb7ec52eac1c27",
+          "width": 1592,
+          "height": 1043
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI019-native-locator-1-left.png",
+          "SHA-256": "3e46a9540b0a61f4346a5d1d72c1b74045cf1f8387e0789133d4f58ab468bddb"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI019-native-locator-1-right.png",
+          "SHA-256": "42c7847f8f9b9370697873860fff84e1fb2c5321a073b46f97fbbaf43b35e6d4"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI019-native-locator-2-left.png",
+          "SHA-256": "c4ed6ab1deafea8cc84494aeb7984172b38722bcfb1883fa3a2064dc6d33961c"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI019-native-locator-2-right.png",
+          "SHA-256": "5cab888aa5ce687fbd0fd81e0bcd55185495e8793870796b8b7d2ac88fb6c39d"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI019-native-locator-3-left.png",
+          "SHA-256": "54e17c17ca95caf4871e64625277182bd3747bb39ea5ed4e40228a48ede73744"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI019-native-locator-3-right.png",
+          "SHA-256": "5c19dbf1d3886fa0f55f8ce9447e342a5ca2c81ece1122ab2c55c6c8837162c1"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/early_rare_prime_readings_vi_glyphs.json",
+          "SHA-256": "2b450b6e578a5d06c395dbab985830225b00e9f5aa1b5ea8d45206e61ef04857"
+        }
+      ],
+      "finding": "The four selected triple groups appear on the upper \\(\\gamma\\) row, prose \\(\\gamma\\) list, and final \\(a,b\\) coefficient row. The four equation nodes and the resulting node correction retain the upper arch and paired lower loops. All four triple groups, the selected seconds marks, and the adjacent signs are separately legible.",
+      "recorded UTC": "2026-12-13T22:18:16+00:00"
+    },
+    {
+      "source leaf": 21,
+      "actual PDF images": [
+        {
+          "source leaf": 21,
+          "PDF page": 20,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            508.9700012207031
+          ],
+          "image": "reviews/VI/german/s0021_pdf0020_band02.png",
+          "SHA-256": "47b6e038fde23a4034ab94929a684ea0ae5a643dade04cdf18236c2b26f6d507",
+          "width": 1592,
+          "height": 855
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI021-native-locator-3-left.png",
+          "SHA-256": "6f49fa07bc4244e1be1beee1f9d1957520994f0095cfa93de268fb8a8b377e05"
+        }
+      ],
+      "prior actual native receipts": [],
+      "finding": "The selected ascending-node definition displays an upper arch with two lower loops beside the longitude description, matching the native definition row. It is clear at body size and separated from the following prose.",
+      "recorded UTC": "2026-12-13T22:18:45+00:00"
+    },
+    {
+      "source leaf": 22,
+      "actual PDF images": [
+        {
+          "source leaf": 22,
+          "PDF page": 20,
+          "clip points": [
+            43.0,
+            472.9700012207031,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0022_pdf0020_band01.png",
+          "SHA-256": "27c6b8671785c90d9c0e28f80e624ce4b9964e3cf7788e4a525072ead61e263b",
+          "width": 1592,
+          "height": 722
+        },
+        {
+          "source leaf": 22,
+          "PDF page": 21,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0022_pdf0021_band01.png",
+          "SHA-256": "dac58a02bb6ae07a5de5801b712565c86744de91eaca2c83d1a270b75138cc3a",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 22,
+          "PDF page": 21,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            532.739990234375
+          ],
+          "image": "reviews/VI/german/s0022_pdf0021_band02.png",
+          "SHA-256": "a80dddd42f5c3751a341becdbbb988c192cbdb10e2fe0c459ea44e06b8ab1eec",
+          "width": 1592,
+          "height": 954
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI022-native-locator-1-left.png",
+          "SHA-256": "b600f858b23be5bcb51cd7a2d6c51589d9e1ca79153948ed13733e04c9c5ad0a"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI022-native-locator-1-right.png",
+          "SHA-256": "2ec89df0265785fd41db777d83f87389e4c6ba5e7bd6863dc8827fffaa95c585"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI022-native-locator-2-left.png",
+          "SHA-256": "eb51dc8f12dbafc5f1ec979ea4d03f50e85f1f8905181d5e8cdc76af6a82e7c2"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI022-native-locator-2-right.png",
+          "SHA-256": "382f347e4f50c1fd6d3d1e83fd8d528b1775193b60bc6de487d242f6a8b229bd"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI022-native-locator-3-left.png",
+          "SHA-256": "bb05beb26be55f93dc3ceda5a3a644d5d1bd88997ae23e55f6f08eed0560dde1"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI022-native-locator-3-right.png",
+          "SHA-256": "e92eb8f1906cc9b1bd2080994beb6415b8efb7b2def75325571b8fcd76ab5111"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/reported_root_second_readings.json",
+          "SHA-256": "6dd1fe917a7e775489861a062ad399b987665e52327a2d5e325223b5c652a3f1"
+        }
+      ],
+      "finding": "The geocentric definition and two lower trigonometric beta tokens retain a descending left stem with two right bowls; the observed-latitude definition retains the upper curl and closed lower loop. All six ascending nodes in the correction and tangent expressions retain an upper arch with two lower loops. The glyphs, fraction bars, and nearby operators remain legible across the three opened bands.",
+      "recorded UTC": "2026-12-13T22:18:45+00:00"
+    },
+    {
+      "source leaf": 23,
+      "actual PDF images": [
+        {
+          "source leaf": 23,
+          "PDF page": 21,
+          "clip points": [
+            43.0,
+            496.739990234375,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0023_pdf0021_band01.png",
+          "SHA-256": "196d7b26ee37fc68f1e40dd5b46ca92b9808a5f2e96a6cf559848257942eb4fd",
+          "width": 1592,
+          "height": 623
+        },
+        {
+          "source leaf": 23,
+          "PDF page": 22,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0023_pdf0022_band01.png",
+          "SHA-256": "a1b133b7c6a85e3acfabd0646dc05535fc882925c5dc2bce04791eca3ea67e36",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 23,
+          "PDF page": 22,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "image": "reviews/VI/german/s0023_pdf0022_band02.png",
+          "SHA-256": "72ea6a6564889d2f6bdf2b6f9f375eba3ed54ac84fce5ddae12683a8a51a1797",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI023-native-locator-1-left.png",
+          "SHA-256": "08b3abd0b960829728e1f3b77633a68a8c826321bf427e06c860db2fb5d26bbd"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI023-native-locator-1-right.png",
+          "SHA-256": "726c9ef7693b961b36b660494e793d024cf69fbc6f73b50a07bbe8b6bd1af041"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI023-native-locator-2-left.png",
+          "SHA-256": "1e3aabe7470a7d0e5457bd7e65490776837278457b1f1e77213a6552f8fd16d1"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI023-native-locator-2-right.png",
+          "SHA-256": "2d26eb7e3b0f3f82944fc8933cf885e76f2b4423381a736b0ac2bb82f4c66794"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI023-native-locator-3-left.png",
+          "SHA-256": "abaf52c7ecced1bd184891f5c43f0cb0f7335e425b68bfa74d1db466bce5d7f7"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI023-native-locator-3-right.png",
+          "SHA-256": "8aa2ed2d46f82431c592ad75388a6b521a751c7f9b70a02553f29df201eeb40f"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/early_rare_prime_readings_vi_glyphs.json",
+          "SHA-256": "2b450b6e578a5d06c395dbab985830225b00e9f5aa1b5ea8d45206e61ef04857"
+        }
+      ],
+      "finding": "The two curled beta tokens, first inside the cotangent and then in the observed-latitude equality, preserve their curl and closed lower loop. The other twenty-seven beta tokens retain the descending contour. The six ascending nodes remain clear in the differential formulas and the first-opposition pair; the two angle-call raised zeros and their one/two-prime groups also agree with the native numerical heading.",
+      "recorded UTC": "2026-12-13T22:19:04+00:00"
+    },
+    {
+      "source leaf": 24,
+      "actual PDF images": [
+        {
+          "source leaf": 24,
+          "PDF page": 23,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0024_pdf0023_band01.png",
+          "SHA-256": "0a60593485249d5e4bf0b34af2b6d8c3054b6ace0571c2e281067c4033668eeb",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 24,
+          "PDF page": 23,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "image": "reviews/VI/german/s0024_pdf0023_band02.png",
+          "SHA-256": "63bf02ffaf1416968f3d328c09b4c4eff1d20c72ea80621116c92c69a9cb1dd9",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 24,
+          "PDF page": 24,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            223.3699951171875
+          ],
+          "image": "reviews/VI/german/s0024_pdf0024_band01.png",
+          "SHA-256": "07582c5820451c7b1d04194c30045b1be2c1298d013e8883ad03e32f07503609",
+          "width": 1592,
+          "height": 765
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI024-native-locator-1-left.png",
+          "SHA-256": "f647259a432dcec488614e816b614b7315a41d10008570dfdc9e7c7eadd9ffc7"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI024-native-locator-1-right.png",
+          "SHA-256": "631f1977595bd330cab91b7d4954bc89814bd2cbcb8b263c40f1f42fd92c1c8f"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI024-native-locator-2-left.png",
+          "SHA-256": "10e7f37fed706b0625a7c319d6e19ab7d98d7eb14867de92e4d9f50852bc3804"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI024-native-locator-2-right.png",
+          "SHA-256": "fe0fc857c7fac719239f652aed142f2d031e8c52b4a3c7d751533dc9ac7fed6f"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI024-native-locator-3-left.png",
+          "SHA-256": "14bf4d62a356272200677eef151b8581f59f0d00ea2db0a1d675fa46952cba72"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI024-native-locator-3-right.png",
+          "SHA-256": "3131971330c3c6d6674e123371ba96cfc7d664b3c3178d05c00ec7658d6e2f00"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/math_emission_supplement.json",
+          "SHA-256": "8a098aee5105e5daa0541afad13d72a08a7084c1337a6b99f46e7bd2752fc02e"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The ten ascending-node signs in the two equations for each of oppositions two through six have an upper arch and two lower loops in the native and German output. The ten angle-heading raised signs, from \\(337^{0}\\) and \\(15^{0}\\) through \\(359^{0}\\) and \\(7^{0}\\), retain upright oval zeros; the adjacent single- and double-prime groups remain separately legible. All ten nodes and all ten supplementary raised atoms were compared in the opened regions, with no clipping of these forms.",
+      "recorded UTC": "2026-12-13T22:21:55+00:00"
+    },
+    {
+      "source leaf": 25,
+      "actual PDF images": [
+        {
+          "source leaf": 25,
+          "PDF page": 24,
+          "clip points": [
+            43.0,
+            187.3699951171875,
+            425.0,
+            463.3699951171875
+          ],
+          "image": "reviews/VI/german/s0025_pdf0024_band01.png",
+          "SHA-256": "7057895dafb64ba5c06859c67abc3531abf5f8124f30de34d2209beeef4c3716",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 25,
+          "PDF page": 24,
+          "clip points": [
+            43.0,
+            451.3699951171875,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0025_pdf0024_band02.png",
+          "SHA-256": "a7c7ba4f51af281baeb6a13769782a1bcfbf8f627a31c82301d369458c54edb6",
+          "width": 1592,
+          "height": 812
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI025-native-locator-1-left.png",
+          "SHA-256": "4808c59a2deb1c6e937d10c1027478f67b00691d1d22d1106b603ea559521ac4"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI025-native-locator-1-right.png",
+          "SHA-256": "55f9e5a75883c1016520a904d842e94dad68eb78ef544407a6a19122b3ccdfd9"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI025-native-locator-2-left.png",
+          "SHA-256": "4027cd0afe45db766a0676f4c15a4ac84c847d33427802f01585bd83b66cb6ac"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI025-native-locator-2-right.png",
+          "SHA-256": "5e41a54757e5bbd705d835892bf9c200450f701385c7fd30d950b8f655c4f0f3"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI025-native-locator-3-left.png",
+          "SHA-256": "0f96806b99bdc3902f99c0f7e4847c108561aa961bc65a5c52bd8efbb90e98b4"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI025-native-locator-3-right.png",
+          "SHA-256": "23843b11b884a5c7798211af33683fdeaca28a7486a33a889501cc2ffe77f4ed"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/early_rare_prime_assignment.json",
+          "SHA-256": "996eb4a59ea728db31d714a1be87de51c8795d4fb1b65e738422219d2dad23aa"
+        }
+      ],
+      "finding": "The opened Article13 regions preserve all26 triple-prime groups: six in the fourth linear-function row, two in \\(w^{\\prime\\prime\\prime}w^{\\prime\\prime\\prime}\\), eight in the four normal-equation rows, and ten in the five bracket-definition rows. Each group has three separate raised strokes in the native and three legible strokes in the German PDF; the adjacent single- and double-prime rows and operand order agree.",
+      "recorded UTC": "2026-12-13T22:22:09+00:00"
+    },
+    {
+      "source leaf": 26,
+      "actual PDF images": [
+        {
+          "source leaf": 26,
+          "PDF page": 25,
+          "clip points": [
+            43.0,
+            158.489990234375,
+            425.0,
+            434.489990234375
+          ],
+          "image": "reviews/VI/german/s0026_pdf0025_band01.png",
+          "SHA-256": "d6d253b8b18de696bd32a846afe22708e509faa85cbbb2e7a20309c94ecc008d",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI026-native-locator-1-left.png",
+          "SHA-256": "ea57834d288dd5f27453353e8ffe589ee55db178fac1180efe8831dcdaaef306"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI026-native-locator-1-right.png",
+          "SHA-256": "43b9cdfa2d1e1a780c367aa44ccf79d19c9c8029bb3ccf9dd19246c9677111b1"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/early_rare_prime_assignment.json",
+          "SHA-256": "996eb4a59ea728db31d714a1be87de51c8795d4fb1b65e738422219d2dad23aa"
+        }
+      ],
+      "finding": "The opening bracket definition retains the two triple-prime operands in \\(n^{\\prime\\prime\\prime}n^{\\prime\\prime\\prime}\\), following the unprimed, single-prime and double-prime products in the same order. Both native groups have three raised strokes, and both German groups are clear without collision in the prose line.",
+      "recorded UTC": "2026-12-13T22:22:18+00:00"
+    },
+    {
+      "source leaf": 27,
+      "actual PDF images": [
+        {
+          "source leaf": 27,
+          "PDF page": 28,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            120.239990234375
+          ],
+          "image": "reviews/VI/german/s0027_pdf0028_band01.png",
+          "SHA-256": "91e853815320aaa2c3a912e1b5c34a69b41477104459511a8740ce2771225528",
+          "width": 1592,
+          "height": 335
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI027-native-locator-3-left.png",
+          "SHA-256": "fefd95864cebc0733eb110272d7020ea4c8114d04a2d96991591c85d89182971"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI027-native-locator-3-right.png",
+          "SHA-256": "1752fa7ef4b327d4ffc0537b2d2b4f5639381aa17659085f928ae73f83710bdb"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The single ascending-node symbol in the Article14 list between \\(\\mathrm d\\varphi\\) and \\(\\mathrm di\\) has an upper arch and two lower looped ends in both the native line and German output. Its differential prefix and surrounding list separators remain clear.",
+      "recorded UTC": "2026-12-13T22:22:26+00:00"
+    },
+    {
+      "source leaf": 28,
+      "actual PDF images": [
+        {
+          "source leaf": 28,
+          "PDF page": 28,
+          "clip points": [
+            43.0,
+            348.239990234375,
+            425.0,
+            624.239990234375
+          ],
+          "image": "reviews/VI/german/s0028_pdf0028_band02.png",
+          "SHA-256": "86cd353be323a5d80b3d8262ebe22c41bbbd55f0ec49394256e0e1e4a153636c",
+          "width": 1592,
+          "height": 1150
+        },
+        {
+          "source leaf": 28,
+          "PDF page": 28,
+          "clip points": [
+            43.0,
+            612.239990234375,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0028_pdf0028_band03.png",
+          "SHA-256": "5d1dcfa03dc7ede82aaec46ebdc3ee4615e671a79888cc5fc0cbb8dd27758fec",
+          "width": 1592,
+          "height": 141
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI028-native-locator-3-left.png",
+          "SHA-256": "03ebb89271f8e2ca3f2d13ea4aff5b63b725da53abb88f069d3fe5f7be8f39ac"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI028-native-locator-3-right.png",
+          "SHA-256": "adfd9f63362f91f232d65c69823befa9473641a097b2ffd79f00481d7674d790"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The five ascending-node terms in the final six-equation block retain their upper arches and two lower loops. The coefficients \\(2.22346\\), \\(-0.36175\\), \\(-0.06392\\), \\(+213{,}84\\) and \\(-0.34664\\) remain attached to the same node terms, including the final wrapped continuation. The opened German bands show all five signs intact.",
+      "recorded UTC": "2026-12-13T22:22:34+00:00"
+    },
+    {
+      "source leaf": 29,
+      "actual PDF images": [
+        {
+          "source leaf": 29,
+          "PDF page": 29,
+          "clip points": [
+            43.0,
+            48.96002197265625,
+            425.0,
+            324.96002197265625
+          ],
+          "image": "reviews/VI/german/s0029_pdf0029_band01.png",
+          "SHA-256": "72a8045f95bfc9e38a58ed04e77930c5d52fbe917a8f5771424123ea1ceb821e",
+          "width": 1592,
+          "height": 1150
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI029-native-locator-1-left.png",
+          "SHA-256": "31d5287a2478923865e910c5d2fd8d1d5b84516a83b45a0c6793be63d7022cbd"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI029-native-locator-1-right.png",
+          "SHA-256": "af3ac30fe9b12c29426540ff280939c27064ad62b41458ffda0c07a2e7ba6841"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The opening correction list retains the single ascending-node sign before \\(=-34^{\\prime\\prime}37\\). Its upper arch and two lower looped ends agree with the native; the attached minus sign and double-prime value remain clear.",
+      "recorded UTC": "2026-12-13T22:22:44+00:00"
+    },
+    {
+      "source leaf": 35,
+      "actual PDF images": [
+        {
+          "source leaf": 35,
+          "PDF page": 35,
+          "clip points": [
+            43.0,
+            157.35000610351562,
+            425.0,
+            433.3500061035156
+          ],
+          "image": "reviews/VI/german/s0035_pdf0035_band01.png",
+          "SHA-256": "9d4f0a082f76ef40e2eb181ab91756a55804a24ef53d6fda6e8dc93e678f0f24",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 35,
+          "PDF page": 35,
+          "clip points": [
+            43.0,
+            421.3500061035156,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0035_pdf0035_band02.png",
+          "SHA-256": "dc81889abf75156314a5d15589172c4062b7b84d55b7a3d29995ae9a85b1596e",
+          "width": 1592,
+          "height": 937
+        },
+        {
+          "source leaf": 35,
+          "PDF page": 36,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            179.57000732421875
+          ],
+          "image": "reviews/VI/german/s0035_pdf0036_band01.png",
+          "SHA-256": "6b59e99b8020ee0a26f6ff242c07f359fe190bbf7a168208a6d36145a9a5f78e",
+          "width": 1592,
+          "height": 583
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI035-native-locator-1-left.png",
+          "SHA-256": "2165f4cbac76ccc80dc4a69c625698303f82704c22f663d8deee13dde82b403a"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI035-native-locator-1-right.png",
+          "SHA-256": "85e45c77a4677463d81f28ae86df8b7ec5fb611c1fca9b76427a4846fdf091fb"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI035-native-locator-2-left.png",
+          "SHA-256": "ecc2649aeffc8a290f89edf4b4db8c35c7fadba99509a8a18f7d2da16eb28810"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI035-native-locator-2-right.png",
+          "SHA-256": "e9f8b5642d4b97a813b87441a3040e689fc6647a248d11d0b6c718af6e749f82"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI035-native-locator-3-left.png",
+          "SHA-256": "e3496c0185275a702901421eb33e701fd4a092ef1efe622dda847fc82fbc8039"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI035-native-locator-3-right.png",
+          "SHA-256": "24b4f1a0d59bb5b6b29e1db7ee10526f65b285c29020968e64abb92dec736052"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/glyph_applied_receipt.json",
+          "SHA-256": "d42023e84cc55135c0c1eac6f51f4518b2c14a8468a7639e7db6fe73a2d61184"
+        }
+      ],
+      "finding": "All13 mapped beta signs show the curled head and closed lower loop in the native and the German output: three in the definitions, four in equations1–3, two in the following cosine denominators, two in the auxiliary cosine definitions, and two in the final radius-vector denominators. Their single/double primes and adjacent squared exponents remain separate and legible, including the combined double-prime-and-square superscripts.",
+      "recorded UTC": "2026-12-13T22:23:11+00:00"
+    },
+    {
+      "source leaf": 36,
+      "actual PDF images": [
+        {
+          "source leaf": 36,
+          "PDF page": 36,
+          "clip points": [
+            43.0,
+            143.57000732421875,
+            425.0,
+            419.57000732421875
+          ],
+          "image": "reviews/VI/german/s0036_pdf0036_band01.png",
+          "SHA-256": "c8933748528e2f7581f97d01c77c7e49a0fdfb833f9ffd61fbf9b9927be1e4ce",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 36,
+          "PDF page": 37,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            236.32000732421875
+          ],
+          "image": "reviews/VI/german/s0036_pdf0037_band01.png",
+          "SHA-256": "529ed3b36a08ae3871805e90a5a26794a80923b3ed2755a4aca3271e20fa27ec",
+          "width": 1592,
+          "height": 819
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI036-native-locator-1-left.png",
+          "SHA-256": "d7d12b1246e33ebc6f5b48948d7f8dd403885ef1ae437838149f664d58e9a478"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI036-native-locator-1-right.png",
+          "SHA-256": "3e0798d0b79ae18525a5bb2027481ca434b951a81370e7c9aad7edd71b9966fe"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI036-native-locator-3-right.png",
+          "SHA-256": "963e2cadfdf0f459f962da4f9fac7bff42bf0e4cfc0e87a1a30d4960e52ffc71"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/glyph_applied_receipt.json",
+          "SHA-256": "d42023e84cc55135c0c1eac6f51f4518b2c14a8468a7639e7db6fe73a2d61184"
+        }
+      ],
+      "finding": "Five curled beta forms agree: the pair in \\(M\\tan\\varbeta^{\\prime\\prime}-\\tan\\varbeta\\), then the unprimed, single-prime and double-prime labels in the three observed-latitude rows. The PDF preserves the head curl and lower loop at equation and table sizes; the table labels retain zero, one and two prime strokes respectively.",
+      "recorded UTC": "2026-12-13T22:23:25+00:00"
+    },
+    {
+      "source leaf": 37,
+      "actual PDF images": [
+        {
+          "source leaf": 37,
+          "PDF page": 37,
+          "clip points": [
+            43.0,
+            200.32000732421875,
+            425.0,
+            476.32000732421875
+          ],
+          "image": "reviews/VI/german/s0037_pdf0037_band01.png",
+          "SHA-256": "addd5d27957c8511c7ee1ced8c4e3e76e256ad7759694916cd540a4472123615",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 37,
+          "PDF page": 37,
+          "clip points": [
+            43.0,
+            464.32000732421875,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0037_pdf0037_band02.png",
+          "SHA-256": "b09fc6500cc4ad28f7d8e57dc0b7ab2fdd2077c750fe390fea71fd3622332bcc",
+          "width": 1592,
+          "height": 758
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI037-native-locator-1-left.png",
+          "SHA-256": "753f5c532d808c561b439bc4389df488a977d587b5b954550e0f63e426baf166"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI037-native-locator-1-right.png",
+          "SHA-256": "9e81a0da7ef5dead58adaed299b159ab734cd67133726383fab1fbb4db810708"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI037-native-locator-2-left.png",
+          "SHA-256": "e4cc3b3bd00d6b930442060a1d5ba349e5090829d2b838514978a010cfb7de26"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI037-native-locator-3-left.png",
+          "SHA-256": "c5e971a57223d72862192f41ad76e6d350d7c80b9ca967198196e7698e02dce5"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI037-native-locator-3-right.png",
+          "SHA-256": "10e0c24187cacc74e9ee4384b0d9ac4221bdd9e4d414fcb272743369e6e7c5a8"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/glyph_applied_receipt.json",
+          "SHA-256": "d42023e84cc55135c0c1eac6f51f4518b2c14a8468a7639e7db6fe73a2d61184"
+        }
+      ],
+      "finding": "The eight beta variants preserve their curled heads and closed lower loops: four in the fraction defining \\(M\\), two in the final auxiliary-angle equation, and two in the cosine definitions in stepIII. The numerator and denominator prime orders in \\(M\\) match the native, and the PDF fraction bars and following primes do not obscure the beta contours.",
+      "recorded UTC": "2026-12-13T22:23:41+00:00"
+    },
+    {
+      "source leaf": 38,
+      "actual PDF images": [
+        {
+          "source leaf": 38,
+          "PDF page": 38,
+          "clip points": [
+            43.0,
+            105.4000244140625,
+            425.0,
+            381.4000244140625
+          ],
+          "image": "reviews/VI/german/s0038_pdf0038_band01.png",
+          "SHA-256": "a3c74b76a3695cec7ba2f7043ea4c88634c6f598a770590b7e953bffe523a0db",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI038-native-locator-1-left.png",
+          "SHA-256": "1288af493b3d14538de5316a854564e6a48d37b4854e29410b7fb95b903d83e9"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/glyph_applied_receipt.json",
+          "SHA-256": "d42023e84cc55135c0c1eac6f51f4518b2c14a8468a7639e7db6fe73a2d61184"
+        }
+      ],
+      "finding": "The two beta variants in stepIV, \\(h\\cos\\varbeta=b\\) and \\(h\\cos\\varbeta^{\\prime\\prime}/M=b^{\\prime\\prime}\\), both retain the native curled head and lower loop. The second beta has two raised prime strokes and remains clear above the fraction bar.",
+      "recorded UTC": "2026-12-13T22:23:41+00:00"
+    },
+    {
+      "source leaf": 39,
+      "actual PDF images": [
+        {
+          "source leaf": 39,
+          "PDF page": 39,
+          "clip points": [
+            43.0,
+            381.15997314453125,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0039_pdf0039_band02.png",
+          "SHA-256": "09f578cf1f83bfd0044e4064819a38a078e9000f5571d6964c6c5ab84d349a62",
+          "width": 1592,
+          "height": 1104
+        },
+        {
+          "source leaf": 39,
+          "PDF page": 40,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            204.35000610351562
+          ],
+          "image": "reviews/VI/german/s0039_pdf0040_band01.png",
+          "SHA-256": "c9445bdeffe08515abee49d6fd262e19782688a609fc0fa42dd9204ccbd713ab",
+          "width": 1592,
+          "height": 686
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI039-native-locator-2-left.png",
+          "SHA-256": "0a4f7fadf63ff5a1c837ab4aa173feb34ec6a1026d37ceff2df3262f20323280"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI039-native-locator-2-right.png",
+          "SHA-256": "31d98e0dc7d7a55099e8f9fcb3cdeddd3e76de90565c4aeca6621743d1cc06fc"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI039-native-locator-3-left.png",
+          "SHA-256": "8a8d6dd67c555cf958a180460fcca19c86d1d1de1c4bcbb09d6af4df25442ce8"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI039-native-locator-3-right.png",
+          "SHA-256": "f750f7d9bf952d2ea94dbe0c02603b1f61f18f658128d0f3440f8eddbdb34431"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The definition list and six heliocentric-coordinate equations preserve eight descending-stem beta forms, two curled observed-latitude variants, and the one upper-arch ascending-node sign. The two forms coexist visibly in \\(\\rho\\tan\\varbeta=r\\sin\\beta\\) and its double-prime counterpart. Every double-prime pair is clear, and the native raised oval in \\(90^{0}\\) remains an oval zero in the German definition.",
+      "recorded UTC": "2026-12-13T22:23:56+00:00"
+    },
+    {
+      "source leaf": 40,
+      "actual PDF images": [
+        {
+          "source leaf": 40,
+          "PDF page": 40,
+          "clip points": [
+            43.0,
+            168.35000610351562,
+            425.0,
+            444.3500061035156
+          ],
+          "image": "reviews/VI/german/s0040_pdf0040_band01.png",
+          "SHA-256": "fcd0fcc329488d82d335c77d8eee652ae1acbf15eabd7e4ca56b2a393086f7e0",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 40,
+          "PDF page": 40,
+          "clip points": [
+            43.0,
+            432.3500061035156,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0040_pdf0040_band02.png",
+          "SHA-256": "a5bb478f11f263538795ce67d51523e2054bfb8ca3776d0ca345be5c69588539",
+          "width": 1592,
+          "height": 891
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI040-native-locator-1-left.png",
+          "SHA-256": "2f02637dc28b736cf87e13f433cdc1dbda4d8455a3012e3d1b7b0c5123d71aca"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI040-native-locator-1-right.png",
+          "SHA-256": "f5e58d59b75557ee91adae3088578851d8557acfcb4bad14345839b929fbf3dd"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI040-native-locator-2-left.png",
+          "SHA-256": "5eb91c34d7e9965b764b660faab76b148639ecb5c0e484549cda410755ba7f9a"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI040-native-locator-2-right.png",
+          "SHA-256": "cae98be4678349762d69181f5b969bbf09f8936a4c93d4c8e0c189a6519adbde"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI040-native-locator-3-left.png",
+          "SHA-256": "f6621c9abe15025015901d10b76eafaf3939253b61901fd533a9d6884c71c562"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The two numerical latitude labels and three beta factors in Article VIII retain the five descending-stem beta contours. The two initial trigonometric equations, the paired tangent fractions, the quadrant prose, and the final node value retain eleven upper-arch node signs with two lower loops. The raised oval zeros and paired prime marks beside the selected numerical and double-prime expressions remain visible and unclipped.",
+      "recorded UTC": "2026-12-13T22:25:32+00:00"
+    },
+    {
+      "source leaf": 53,
+      "actual PDF images": [
+        {
+          "source leaf": 53,
+          "PDF page": 53,
+          "clip points": [
+            43.0,
+            418.489990234375,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0053_pdf0053_band02.png",
+          "SHA-256": "77d52b0087083e4d1b657ef0f5ef1e9709eab2b6949673918f2c2582ba454b3e",
+          "width": 1592,
+          "height": 949
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI053-native-locator-3-right.png",
+          "SHA-256": "ca55fca99b6f5eb8e4e95ecce2afea221a0242e8639e007999534186047889d0"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        }
+      ],
+      "finding": "The deferred azimuth footnote is present at the bottom of PDF page 53. Its terminal \\(360^{0}\\) has the raised upright oval zero witnessed in the native note, and the complete printed superscript remains separated from the following prose.",
+      "recorded UTC": "2026-12-13T22:25:47+00:00"
+    },
+    {
+      "source leaf": 54,
+      "actual PDF images": [
+        {
+          "source leaf": 54,
+          "PDF page": 54,
+          "clip points": [
+            43.0,
+            89.6099853515625,
+            425.0,
+            365.6099853515625
+          ],
+          "image": "reviews/VI/german/s0054_pdf0054_band01.png",
+          "SHA-256": "239bf7e5462328458c493ca56c624e2eb0bf744185d13fb0ba92e639b93332eb",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI054-native-locator-1-left.png",
+          "SHA-256": "639e65f4548b92a2f3ec5227979622fd473d9cc475a4860a0fbe9c79241a0fcf"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI054-native-locator-1-right.png",
+          "SHA-256": "18481cc28f2d4bb37463933df23d47536dd7aa20e7daa95e4ebdf047400dbc87"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        }
+      ],
+      "finding": "Both radicands retain \\(\\mathrm dh^{\\prime 2}\\), with one prime followed by the numeral \\(2\\) in the same raised band. The unprimed square, addition and denominator \\(\\cos\\varphi\\) remain intact. The nearby \\(90^{0}\\) is an oval zero, and the selected seconds marks each remain two legible strokes.",
+      "recorded UTC": "2026-12-13T22:25:48+00:00"
+    },
+    {
+      "source leaf": 88,
+      "actual PDF images": [
+        {
+          "source leaf": 88,
+          "PDF page": 89,
+          "clip points": [
+            43.0,
+            332.989990234375,
+            425.0,
+            608.989990234375
+          ],
+          "image": "reviews/VI/german/s0088_pdf0089_band01.png",
+          "SHA-256": "070c9137f4968fe0902672c1d2287b636116d0daf85c312f23ca892b2b4cb4d0",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 88,
+          "PDF page": 90,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            247.54998779296875
+          ],
+          "image": "reviews/VI/german/s0088_pdf0090_band01.png",
+          "SHA-256": "c2fe54fd660523fc4f3a47afaa25be44a78f319bbd8444feb84c3e4c1728a74e",
+          "width": 1592,
+          "height": 866
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI088-native-locator-1-left.png",
+          "SHA-256": "9a86ef785c674c1c15b9b8dd61a2b9af49994cd0d343d3afa8782b7fc8eee02b"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI088-native-locator-2-left.png",
+          "SHA-256": "65c4d5f3e21d0e89fad958401c6f20b09453571f4c91dc4fcab422f703bbd0d9"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        }
+      ],
+      "finding": "The five Easter-rule labels \\(1^{0}\\) through \\(5^{0}\\) retain upright oval superscript zeros. The first four are visible on PDF page 89 and the fifth begins page 90; none of the five raised signs is clipped.",
+      "recorded UTC": "2026-12-13T22:25:59+00:00"
+    },
+    {
+      "source leaf": 92,
+      "actual PDF images": [
+        {
+          "source leaf": 92,
+          "PDF page": 94,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0092_pdf0094_band01.png",
+          "SHA-256": "77a908f48918495825324b95e3b99e2a4a230092814d0ce1ee5299650e4d6f53",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 92,
+          "PDF page": 94,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "image": "reviews/VI/german/s0092_pdf0094_band02.png",
+          "SHA-256": "2d87ac3c3d7c1f560e8fa0f7e00d62b2fec59c8fd089217cbe576ed8c1dd0c1b",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 92,
+          "PDF page": 94,
+          "clip points": [
+            43.0,
+            568.0,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0092_pdf0094_band03.png",
+          "SHA-256": "332778a4adadfec3baa54c689f7dc0ac93a4fbaeecd69f28ebeaf2c8dfbf7288",
+          "width": 1592,
+          "height": 326
+        },
+        {
+          "source leaf": 92,
+          "PDF page": 95,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            125.6099853515625
+          ],
+          "image": "reviews/VI/german/s0092_pdf0095_band01.png",
+          "SHA-256": "a033cab11741fdfb6710a5b707ed5e25956505ed269a9eb16da88eb90967a0b5",
+          "width": 1592,
+          "height": 358
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI092-native-locator-1-left.png",
+          "SHA-256": "c5c1011bacffd10a796680b7f8c5ba13d3a42a896ffc98894fe50a369f068c69"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI092-native-locator-1-right.png",
+          "SHA-256": "0bc39b392be4db78f143a46d8e66057d4438e16e4d25f46438b9c00128c353b5"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI092-native-locator-2-left.png",
+          "SHA-256": "bba1bf38ae4decd3134b23f648b7926b8767b073064427214b909fd958c0b27d"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI092-native-locator-2-right.png",
+          "SHA-256": "d5903ac30163a13e3583025648dfb0e24ff9603e1e6d4b2a1c0bddd6cb898965"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI092-native-locator-3-left.png",
+          "SHA-256": "5eec9ef699f45b1032ffe3a943b8ee532b6a53cc5ddc21019adad8303abfddbe"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI092-native-locator-3-right.png",
+          "SHA-256": "1f981693814c9db71372674db752d30a303ce6565d47f7eee42324b90ed760cc"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The definition table, four formula rows and opening angular note retain all seven curled beta forms and sixteen upper-arch node signs. Their loops remain open and legible in the PDF, including both beta factors in the second row. The four raised formula-label zeros and two \\(180^{0}\\) marks retain the narrow oval form shown by the native print.",
+      "recorded UTC": "2026-12-13T22:26:15+00:00"
+    },
+    {
+      "source leaf": 93,
+      "actual PDF images": [
+        {
+          "source leaf": 93,
+          "PDF page": 95,
+          "clip points": [
+            43.0,
+            89.6099853515625,
+            425.0,
+            365.6099853515625
+          ],
+          "image": "reviews/VI/german/s0093_pdf0095_band01.png",
+          "SHA-256": "a0fd37479e47605cfabbdad46d11a097c0c3e5735250fb8572df7af919577ec1",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 93,
+          "PDF page": 95,
+          "clip points": [
+            43.0,
+            353.6099853515625,
+            425.0,
+            629.6099853515625
+          ],
+          "image": "reviews/VI/german/s0093_pdf0095_band02.png",
+          "SHA-256": "ea58f91106fb81ec231f218b261b8390db4bd9799434062b5fae07991d5a9277",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 93,
+          "PDF page": 96,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0093_pdf0096_band01.png",
+          "SHA-256": "068b0e10318f06c3f3165807c62d5cbcb888331b51e1b38a00c9c026109c8e80",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 93,
+          "PDF page": 96,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "image": "reviews/VI/german/s0093_pdf0096_band02.png",
+          "SHA-256": "01901560cff7dcd65b8e8dde8df0cf2cc515d05f735a7585b683f06c0090339b",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI093-native-locator-1-left.png",
+          "SHA-256": "6d91b44fff63530a8e367877c341bf12814da8d9e3608868637090b33de50f9d"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI093-native-locator-1-right.png",
+          "SHA-256": "0a6f5d2e905218568d719955c949772a8031c008fea622457de3973fd658a491"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI093-native-locator-2-left.png",
+          "SHA-256": "5dd29f814cc5faf24fa414ae5a27d84e2185c404cd9fc2a7c82180aad2b36b12"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI093-native-locator-2-right.png",
+          "SHA-256": "c7431b9ccd4e907dd2a8f763887d385f4ab292f7e00f6b4072d2a05ea636dd68"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI093-native-locator-3-left.png",
+          "SHA-256": "2bfdcc16ef5965cf798b040ba39a9c8a34a817f3b32d48b17b7073fc267b5e41"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI093-native-locator-3-right.png",
+          "SHA-256": "4b5fc18c3ef0031a1a52cfd58a9c114362731be8b6aa6c9852793036d8f53b48"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The opening note, formulas \\(5^{0}\\) through \\(15^{0}\\), and the native footnote preserve twelve curled beta signs, thirty-seven upper-arch node signs, and two lower-arch node signs. The two orientations remain legible both in prose and in the paired footnote brace. All seventeen selected raised zeros remain upright ovals, including the final \\(13^{0}\\) reference. The long equalities in rows fourteen and fifteen wrap with their corresponding factors and signs intact.",
+      "recorded UTC": "2026-12-13T22:26:37+00:00"
+    },
+    {
+      "source leaf": 94,
+      "actual PDF images": [
+        {
+          "source leaf": 94,
+          "PDF page": 97,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0094_pdf0097_band01.png",
+          "SHA-256": "eedb2a7e5a62f111cf2208dc704f99e9345cb7a0605031969a23e1bb6e752a49",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 94,
+          "PDF page": 97,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            507.17999267578125
+          ],
+          "image": "reviews/VI/german/s0094_pdf0097_band02.png",
+          "SHA-256": "f8dede6963b26a44909cd7e808102f0bd0dae645584b73a6bfde1ec8632ddcf1",
+          "width": 1592,
+          "height": 848
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI094-native-locator-1-left.png",
+          "SHA-256": "46f821fcd650878e3974f66a4b6168b08405c785b718892ea16b537939e60368"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI094-native-locator-1-right.png",
+          "SHA-256": "f4718b415207194a0f23a8b9a775795fe6d6a3572959e922b305ad50631e742c"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI094-native-locator-2-left.png",
+          "SHA-256": "6d10d387fe5217b16ad9ca2a3505dc2e8f3a429bf6edb763399b704d0d50bb2b"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI094-native-locator-2-right.png",
+          "SHA-256": "3e094a35ff2e1c5f84be8d4d617c2676bcf86c21f0bc7fd604eae5d3e0702c33"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI094-native-locator-3-left.png",
+          "SHA-256": "501f72290c55fabbb38e33a493035966a833395fe81b49c612dd09d514accae8"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI094-native-locator-3-right.png",
+          "SHA-256": "01513fe5d187473995e53f107c1ea9140345ce81769f567a0448282bcaf55af4"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The opening numerical example and its two logarithmic schemes preserve six curled beta signs and ten upper-arch node signs. The node differences, beta additions and the negative beta value retain their native positions. The inspected angle zeros are upright ovals and the minute/seconds groups remain one/two strokes, with the values and logarithmic rows clear on both PDF bands.",
+      "recorded UTC": "2026-12-13T22:26:54+00:00"
+    },
+    {
+      "source leaf": 95,
+      "actual PDF images": [
+        {
+          "source leaf": 95,
+          "PDF page": 97,
+          "clip points": [
+            43.0,
+            471.17999267578125,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0095_pdf0097_band01.png",
+          "SHA-256": "78b6c333671bddcccac19a38d57c6e4405286b03dd09ea51212e82030d55db13",
+          "width": 1592,
+          "height": 729
+        },
+        {
+          "source leaf": 95,
+          "PDF page": 98,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0095_pdf0098_band01.png",
+          "SHA-256": "8e910c5ab870751f0c0fbb3cff12f18cde8101562979ab0f235bbf9df8d60bf7",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI095-native-locator-1-left.png",
+          "SHA-256": "eb0c087f6c66a4a971d1139f0fa4cf0e4db54f6fef9dc71068b66c716de2a63f"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI095-native-locator-1-right.png",
+          "SHA-256": "26e4b781d0c3034ea30c7ef1e998f40f3ec8c4e68dae5557a34e491833f8c976"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI095-native-locator-2-left.png",
+          "SHA-256": "6d7bfc6e46b0c601cc6012b76a64840ffdc4f989aa911a6e30c9f427c85a14ed"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI095-native-locator-3-left.png",
+          "SHA-256": "5462a0f649718a451f9b3daba6fbf7656a8ce20fcd1d1cbd6831364448932add"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The three logarithmic schemes numbered \\(3^{0},4^{0},5^{0}\\) preserve their three curled beta signs and eleven upper-arch node signs, including the node in the separate \\(C\\) angle expression. Every selected symbol remains separated from its neighboring subtraction sign, parenthesis and table rule. The raised labels and the inspected \\(C\\) angle minute/seconds groups are legible.",
+      "recorded UTC": "2026-12-13T22:27:14+00:00"
+    },
+    {
+      "source leaf": 96,
+      "actual PDF images": [
+        {
+          "source leaf": 96,
+          "PDF page": 98,
+          "clip points": [
+            43.0,
+            301.6199951171875,
+            425.0,
+            577.6199951171875
+          ],
+          "image": "reviews/VI/german/s0096_pdf0098_band01.png",
+          "SHA-256": "fcd3bf3bee3107daf73c321a8aae7cf57780e9c93ee5b1cca8823bb2526e5b1a",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 96,
+          "PDF page": 99,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            184.91998291015625
+          ],
+          "image": "reviews/VI/german/s0096_pdf0099_band01.png",
+          "SHA-256": "aa0268e3a79c75847a3fcc9de2a761a9f2f80eb757a165f2e55b2f4caac19178",
+          "width": 1592,
+          "height": 605
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI096-native-locator-1-left.png",
+          "SHA-256": "12293f2b52e368f3360ad566f4d4f8627808c44a6845d530486b98150b893a60"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI096-native-locator-1-right.png",
+          "SHA-256": "080cadc4825831b530547769581f939e96943029aec957114b024bd11e95924e"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI096-native-locator-2-left.png",
+          "SHA-256": "6b894603dd1efe821b21e2a3cfa9b6ef46676aca6449a8f3743d04bd7300f79d"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI096-native-locator-2-right.png",
+          "SHA-256": "382a85c0283607c5c1ee7e6845f9b0867fa2120b54f0f48cbea13df324facbc1"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI096-native-locator-3-left.png",
+          "SHA-256": "99e442fdabb69c94ee2745f6e4d137d9ef79d280c01835eee9161b9c77c6603f"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI096-native-locator-3-right.png",
+          "SHA-256": "0696c6cde52b061d16f3ad0eb661bec0694c2d883f9fb4f9b967e19d176d44d9"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The schemes \\(6^{0},7^{0},8^{0}\\) preserve three curled beta forms, including the separate \\(F-\\varbeta\\) value, and eleven upper-arch node signs. The nested \\(H-(v-\\AscendingNode)\\) and the separate \\(\\alpha-\\AscendingNode-G\\) counterpart retain their signs and grouping. The raised angle zeros and adjacent one/two-prime groups are visibly legible.",
+      "recorded UTC": "2026-12-13T22:27:24+00:00"
+    },
+    {
+      "source leaf": 97,
+      "actual PDF images": [
+        {
+          "source leaf": 97,
+          "PDF page": 99,
+          "clip points": [
+            43.0,
+            148.91998291015625,
+            425.0,
+            424.91998291015625
+          ],
+          "image": "reviews/VI/german/s0097_pdf0099_band01.png",
+          "SHA-256": "9806ceb1124bc5d141aebf988a5f116fbb39e125db6517b8cb2336014f426023",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 97,
+          "PDF page": 99,
+          "clip points": [
+            43.0,
+            412.91998291015625,
+            425.0,
+            623.5499877929688
+          ],
+          "image": "reviews/VI/german/s0097_pdf0099_band02.png",
+          "SHA-256": "f1bf4086ea18dcc5332545485ce63abfae0148d291515a0452d8b0a0852a3d5a",
+          "width": 1592,
+          "height": 879
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI097-native-locator-1-left.png",
+          "SHA-256": "d8cab3bb20705fe12eeefc1893fc93952b7263c74dca69b3809c97c84015fc6c"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI097-native-locator-1-right.png",
+          "SHA-256": "d4570464efff5b5ffdbac504e28d3fe35c2ed08ddc2466ac40ff0353dc3ed289"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI097-native-locator-2-left.png",
+          "SHA-256": "c0be3468851af321517d433f8ca92891f45b1444dc6bdc5aaa08f9316f52e2f3"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI097-native-locator-2-right.png",
+          "SHA-256": "d425603242830231bee3ff3bbb0a507c023015e5a10ffe4522cef6e677365817"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI097-native-locator-3-left.png",
+          "SHA-256": "a378373f1740cf9a36103e481cb69f078fa971153c0a9cda710471b9a808aca2"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI097-native-locator-3-right.png",
+          "SHA-256": "06ed8e6cdb65c17ccc7e90491e4c8d3283f76dfa7ec24ccbdc6d031f247c77e8"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The three continuing logarithmic schemes preserve four curled beta signs and twelve upper-arch node signs. In particular, both occurrences of \\(K-\\varbeta\\) and the separate node differences with \\(I\\) and \\(L\\) remain intact. The raised oval zeros in the scheme labels and angular results and the one/two-prime groups are visibly legible.",
+      "recorded UTC": "2026-12-13T22:27:42+00:00"
+    },
+    {
+      "source leaf": 98,
+      "actual PDF images": [
+        {
+          "source leaf": 98,
+          "PDF page": 100,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0098_pdf0100_band01.png",
+          "SHA-256": "93aa66cc407e4a1a7f1abb955abc97dad7a6845078f97482d30ce831581a51c9",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI098-native-locator-1-left.png",
+          "SHA-256": "f8030bb1ecf0aec8ea48e7bf6161a324d16986976de2ec2b9ffce58cf4f73cb1"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI098-native-locator-1-right.png",
+          "SHA-256": "2521afdf2fed08496ca3adc1d41f5db33afa004af8fe426c7579c0b0e5258d83"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI098-native-locator-2-left.png",
+          "SHA-256": "ff05e441b8d0f4653f029afeb5501bae1d938e3e6dae273c6285d4ddad6b5379"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI098-native-locator-2-right.png",
+          "SHA-256": "12984f524e296b726997a1d5cbf4b367e5e41de41b21ebafcc2f53082346b538"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The final two logarithmic schemes preserve four upper-arch node signs and the curled beta in the complement logarithm. The angular result \\(178^{0}\\,2^{\\prime}\\,31^{\\prime\\prime}738\\) retains an oval zero, one minute stroke and two seconds strokes. The labels \\(12^{0},13^{0}\\) and reference \\(11^{0}\\) remain upright oval zeros, with no clipping of their raised marks.",
+      "recorded UTC": "2026-12-13T22:27:57+00:00"
+    },
+    {
+      "source leaf": 103,
+      "actual PDF images": [
+        {
+          "source leaf": 103,
+          "PDF page": 105,
+          "clip points": [
+            43.0,
+            326.510009765625,
+            425.0,
+            602.510009765625
+          ],
+          "image": "reviews/VI/german/s0103_pdf0105_band02.png",
+          "SHA-256": "b24f51cde291c3a4ce45ef850e2f60a66fa70aeb225a02d3cef0e758ff7990a7",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI103-native-locator-2-left.png",
+          "SHA-256": "5d372a2d7aca86d73376a767a9e9fa122f7f97670e257904dce026e85692f0d3"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI103-native-locator-2-right.png",
+          "SHA-256": "111f0eee9033dea84969d3a0a468044631d1932ee097df36bc1216f736afcbd0"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI103-native-locator-3-left.png",
+          "SHA-256": "2b9dc9032b15977e59301ec0a4c65c144065c02b18f73ed712cfdbc9e0bf3f01"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI103-native-locator-3-right.png",
+          "SHA-256": "98a58736ff6caabd96b1f2e35e72362d11c107a427d286095bfe118022665ff9"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The node definition, two angular substitutions and three following equations retain all six upper-arch signs with two lower loops. The raised signs in \\(90^{0}\\) and \\(180^{0}\\) are narrow upright ovals in both native and output, and the final fraction containing the node is complete.",
+      "recorded UTC": "2026-12-13T22:29:44+00:00"
+    },
+    {
+      "source leaf": 104,
+      "actual PDF images": [
+        {
+          "source leaf": 104,
+          "PDF page": 106,
+          "clip points": [
+            43.0,
+            48.96002197265625,
+            425.0,
+            324.96002197265625
+          ],
+          "image": "reviews/VI/german/s0104_pdf0106_band01.png",
+          "SHA-256": "b07792f0d5f740e5f6d6457d575eaa2fe2462ca9bbf5827bb31a9061c0b25f79",
+          "width": 1592,
+          "height": 1150
+        },
+        {
+          "source leaf": 104,
+          "PDF page": 106,
+          "clip points": [
+            43.0,
+            312.96002197265625,
+            425.0,
+            588.9600219726562
+          ],
+          "image": "reviews/VI/german/s0104_pdf0106_band02.png",
+          "SHA-256": "93a8e2d1511ea36734a08a7d1674afec2c378470b5e8f9d90972edbfbda18a1d",
+          "width": 1592,
+          "height": 1150
+        },
+        {
+          "source leaf": 104,
+          "PDF page": 106,
+          "clip points": [
+            43.0,
+            576.9600219726562,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0104_pdf0106_band03.png",
+          "SHA-256": "51a0dce8156ca8680f34cec2a0c81c307b7468034885d1d69f8588e8361a0338",
+          "width": 1592,
+          "height": 288
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI104-native-locator-1-left.png",
+          "SHA-256": "381ea2c38c03e5a13b8d1893aa926baeff9eff8eacf880771c82c3b9eeea4788"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI104-native-locator-1-right.png",
+          "SHA-256": "8f1177e552070f3706211e7db3f810339342883a344d601906cb816eb29836e0"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI104-native-locator-2-left.png",
+          "SHA-256": "d404274d53a32d971a8e62c4f8e36c1579d61c8ac85baa1e1b1c1a8dcf29fe07"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI104-native-locator-2-right.png",
+          "SHA-256": "f696030549e0f1299854d2bdbf3c7dd8ac066c6f10512ace5b87a21f3c92dd8e"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI104-native-locator-3-left.png",
+          "SHA-256": "09f67c2049d01f05235a2095f419f19ab52b8df6aea92b60ffb21a9e07184c51"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI104-native-locator-3-right.png",
+          "SHA-256": "31f84718414a8912fbc16404d2098880b597960e988a6ec4354bb1ff3164dca3"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "All 27 node signs match the native upper arch with two lower loops: eight in the first six formulas, three in the quadrant discussion, and eight in each auxiliary-angle method. The paired fractions and the concluding \\(\\cos c\\) equality remain complete across the rendered bands.",
+      "recorded UTC": "2026-12-13T22:30:00+00:00"
+    },
+    {
+      "source leaf": 106,
+      "actual PDF images": [
+        {
+          "source leaf": 106,
+          "PDF page": 107,
+          "clip points": [
+            43.0,
+            487.47998046875,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0106_pdf0107_band01.png",
+          "SHA-256": "bf4bc8600cde427051269cf9761a3ebba77040f8021d666c8372e9e77b9219ab",
+          "width": 1592,
+          "height": 661
+        },
+        {
+          "source leaf": 106,
+          "PDF page": 108,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0106_pdf0108_band01.png",
+          "SHA-256": "2dcab93b7d76e496926a158d42fd617be0be21a73b98a4e20dd5aa793826fe0e",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI106-native-locator-1-left.png",
+          "SHA-256": "259338b3a48c4bd3fa0069a1a910e1a0b4aec011b927b0f0411884e49ab38579"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI106-native-locator-1-right.png",
+          "SHA-256": "57a1f7b3e07c90e6164efcb1c88f0414d5863eae3ad1faa364815ac2375b2cb4"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI106-native-locator-2-left.png",
+          "SHA-256": "bb7025b974e21e5e0eda5c55ff2f68dfd78d2ca90d99d552dfe1d7e57e40636f"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI106-native-locator-3-left.png",
+          "SHA-256": "48f7ecee80ea0314bd7957455e3c50fa529d1545cd88b725452ca8bf087df33e"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The parameter line and five logarithm labels retain six upper-arch node signs, each with two lower loops. The initial \\(i=34^{0}\\,38^{\\prime}\\,1^{\\prime\\prime}1\\) preserves the native oval zero and the one/two stroke sequence; the table node signs are clear at their smaller size.",
+      "recorded UTC": "2026-12-13T22:30:15+00:00"
+    },
+    {
+      "source leaf": 107,
+      "actual PDF images": [
+        {
+          "source leaf": 107,
+          "PDF page": 108,
+          "clip points": [
+            43.0,
+            348.8299865722656,
+            425.0,
+            624.8299865722656
+          ],
+          "image": "reviews/VI/german/s0107_pdf0108_band01.png",
+          "SHA-256": "84d113647f253befa83db234da0dc6637dfca3a2f9cd20df817bd75e223ebfb7",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI107-native-locator-1-left.png",
+          "SHA-256": "c6af80ad492b79f00c9fc0bac8efd5ef2779590e305fe4fd6d86c24c1d5a1da2"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI107-native-locator-2-left.png",
+          "SHA-256": "0d6e90ac26daa07d08b2bf702f7575409bee262a6db1ba387a10a200d16fe37c"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The node in the \\(\\log\\sin\\) line before the complement of \\(\\log\\sin B\\) retains its upper arch and two lower loops. The separate following \\(\\log\\sin n\\) line preserves the printed letter \\(n\\); the two neighboring logarithm values remain legible.",
+      "recorded UTC": "2026-12-13T22:30:23+00:00"
+    },
+    {
+      "source leaf": 108,
+      "actual PDF images": [
+        {
+          "source leaf": 108,
+          "PDF page": 109,
+          "clip points": [
+            43.0,
+            170.89999389648438,
+            425.0,
+            446.8999938964844
+          ],
+          "image": "reviews/VI/german/s0108_pdf0109_band01.png",
+          "SHA-256": "6c9999989de7c11df3474bacee407d1e4b2dc31a4a7e11634f851369be13baa8",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 108,
+          "PDF page": 109,
+          "clip points": [
+            43.0,
+            434.8999938964844,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0108_pdf0109_band02.png",
+          "SHA-256": "516d3053732fd22b0ad571aa76cf96306e7086ac25be177fc2ce3c7871edb22f",
+          "width": 1592,
+          "height": 880
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI108-native-locator-1-left.png",
+          "SHA-256": "eec6257f3c015e4e2b093b5caf8a652ac9f900d8122d31073ad5d9f42ba9987a"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI108-native-locator-1-right.png",
+          "SHA-256": "576ad645bd2a658ce3cb1fe976b3db4f0bacb1311ad8007013aff7c38495c431"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI108-native-locator-2-left.png",
+          "SHA-256": "21036184acce7696deb27c479161cc6e4a8801ce7f91e76082c8c52a0f50ffc3"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI108-native-locator-2-right.png",
+          "SHA-256": "a37b27722a98ea11df078dba73ed51a3e533d194a102f7d700283dd1dc7f719e"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI108-native-locator-3-left.png",
+          "SHA-256": "079560ea6834f7c4975431fe0f985cc452b8ec9863941a37bdaf0758633f4562"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The three prose node signs retain the upper arch and two lower loops in the secular-change list, the nutation discussion, and the interpolation inputs. The preceding \\(180^{0}\\) has the native tall oval superscript, and the inline signs have adequate spacing from the surrounding German text.",
+      "recorded UTC": "2026-12-13T22:30:35+00:00"
+    },
+    {
+      "source leaf": 109,
+      "actual PDF images": [
+        {
+          "source leaf": 109,
+          "PDF page": 110,
+          "clip points": [
+            43.0,
+            62.6300048828125,
+            425.0,
+            338.6300048828125
+          ],
+          "image": "reviews/VI/german/s0109_pdf0110_band01.png",
+          "SHA-256": "59ca15c2b5bc70a735b9f323055d160c48182ebf30df24cd800d335da523476b",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 109,
+          "PDF page": 110,
+          "clip points": [
+            43.0,
+            326.6300048828125,
+            425.0,
+            561.3699951171875
+          ],
+          "image": "reviews/VI/german/s0109_pdf0110_band02.png",
+          "SHA-256": "6aa428c6e0e9bb370f6a68125518e85d9265b2339db8c549b897eca651a2fdc6",
+          "width": 1592,
+          "height": 980
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G031/VI109-all-beta-upper-left-native.png",
+          "SHA-256": "a9d48d9d71576eef7aef503b0d5bab0916d22bdcf666471e524cb604381be5b3"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G031/VI109-all-beta-upper-right-native.png",
+          "SHA-256": "fe8a9b4f3d8c9c9c198e6193c02afe461c7b3394842337d9a4a44575819cebfb"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G031/VI109-all-beta-lower-left-native.png",
+          "SHA-256": "57dc4eb51209fdba0b7047410d8ba034576effad3ace0973ec63d2fedb292739"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G031/VI109-all-beta-lower-right-native.png",
+          "SHA-256": "8a6e9a019fcf80f86df713096c2616a8850aa687b65115bec649e98190321a72"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/glyph_applied_receipt.json",
+          "SHA-256": "d42023e84cc55135c0c1eac6f51f4518b2c14a8468a7639e7db6fe73a2d61184"
+        }
+      ],
+      "finding": "All 16 corrected beta letters have the native descending left stem and two right bowls: the definition, the subtraction from \\(90^{0}\\), six coordinate-formula factors, four signs in the following approximation sentence, three correction terms and the final prose sign. Both \\(90^{0}\\) superscripts remain upright oval zeros; all displayed and inline beta forms are complete and legible.",
+      "recorded UTC": "2026-12-13T22:30:48+00:00"
+    },
+    {
+      "source leaf": 110,
+      "actual PDF images": [
+        {
+          "source leaf": 110,
+          "PDF page": 110,
+          "clip points": [
+            43.0,
+            525.3699951171875,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0110_pdf0110_band01.png",
+          "SHA-256": "2fdd50d3ae6585d7d3f2856782a7690167053a74156acb4f9e984a2df8f12a02",
+          "width": 1592,
+          "height": 503
+        },
+        {
+          "source leaf": 110,
+          "PDF page": 111,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0110_pdf0111_band01.png",
+          "SHA-256": "2d19e9c424902d505f46ac86fe28b99c245701932fb5db61f3e19e92d21181aa",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 110,
+          "PDF page": 111,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "image": "reviews/VI/german/s0110_pdf0111_band02.png",
+          "SHA-256": "37bdcfc9da69cef6b0cf32ae73b1c37c5e2f2994fd5c7f3d46a0c9e2c9430064",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI110-native-locator-1-left.png",
+          "SHA-256": "713fd4b17cc3f567ee6345ec837222e90a4b7d21c8d58e194f0ab21f8b916d29"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI110-native-locator-1-right.png",
+          "SHA-256": "e0114c66164fd1fe4667e04a33fb1cebc8eb870c80c0c12da87edc7371bbc990"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI110-native-locator-2-left.png",
+          "SHA-256": "9c582ef4e255bed7b0eb6c5124454edd23161d1693adfe70ade21d3cf2b3cf46"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI110-native-locator-2-right.png",
+          "SHA-256": "e8a01c902cbd01b8dae81f01f80f2d9963fabdfeedf14486850349cb51126e07"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI110-native-locator-3-left.png",
+          "SHA-256": "bb33d869d100fa8d6ca42ba550d861c3f4e4a8b8f8fd4961aee3294380f60a6c"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI110-native-locator-3-right.png",
+          "SHA-256": "b2d8d3fbfccaa830b2e7674f059eb063996fcb7a6701b589b157065de9888883"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The three primed node signs each retain one separate raised stroke, and the five unprimed node signs retain their upper arches and two lower loops. All eight counterparts agree with the native formulas and prose; the three-line concluding system is fully visible.",
+      "recorded UTC": "2026-12-13T22:31:03+00:00"
+    },
+    {
+      "source leaf": 112,
+      "actual PDF images": [
+        {
+          "source leaf": 112,
+          "PDF page": 114,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0112_pdf0114_band01.png",
+          "SHA-256": "a2c8437375416f7d346b068bf60a5c3e685c21250542b8ab27b99766c1e6c67f",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI112-native-locator-2-left.png",
+          "SHA-256": "3c20d82f0b463be8612312b3d4ad15cc809d19500e9f0e2f55c18a7b5de58e55"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI112-native-locator-2-right.png",
+          "SHA-256": "1aefcd916663ce2fbec03599422fe65655f8a7dbc383a256826c9c972f39dda0"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI112-native-locator-3-left.png",
+          "SHA-256": "d469422a38884ded535b5af9c8973f20b3c099ccd2e7fe7f9ab3d31ae883c7dc"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI112-native-locator-3-right.png",
+          "SHA-256": "f4c59dadaa6806917f733ccef1b6dab8c68025dd256c24ffab7e6952ffdc38fa"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The three coordinate differences and two explanatory prose occurrences preserve five curled-head beta forms with closed lower bowls. The nearby \\(x^{\\prime},y^{\\prime},z^{\\prime}\\) retain one raised stroke each, and the coordinate equations remain complete.",
+      "recorded UTC": "2026-12-13T22:31:10+00:00"
+    },
+    {
+      "source leaf": 113,
+      "actual PDF images": [
+        {
+          "source leaf": 113,
+          "PDF page": 114,
+          "clip points": [
+            43.0,
+            315.2200012207031,
+            425.0,
+            591.2200012207031
+          ],
+          "image": "reviews/VI/german/s0113_pdf0114_band01.png",
+          "SHA-256": "0939eee12dc007ce9855396bc8c4d3b685cad23382a28092ef5f9e9a7f40a991",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 113,
+          "PDF page": 115,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0113_pdf0115_band01.png",
+          "SHA-256": "773a6ba05375908c1f26acb6635ca50b0fdd4d7aa3018f542ddf47fe1a295069",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI113-native-locator-1-left.png",
+          "SHA-256": "fb11211905d856e9b6e3eb0c6b8f6be065f565d64c5086bcbeb51d67cbd26ab9"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI113-native-locator-1-right.png",
+          "SHA-256": "a8cb1fd732b1b17f355fd2a33354b9584dc35a79d1f03b0eda91d3b4b3649db4"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI113-native-locator-2-left.png",
+          "SHA-256": "c0740f93ce81c38120740eb332c2b414db8e5c2b4ce76d479edfa2ba5d5d9001"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI113-native-locator-2-right.png",
+          "SHA-256": "4cb2e294078a00ce38e1d0e72dd1d2e981e85eef2e8fd09bdaa40c4ffbc86015"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI113-native-locator-3-left.png",
+          "SHA-256": "4f7b078cf94767c6cb5634a73943de42ab1b15484337b3e7d6b8dbc8decca786"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI113-native-locator-3-right.png",
+          "SHA-256": "673012ae6798677983f1298fb7ba67b735f92d3d4f2b4ef0bb7911e7d68740c6"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "All 31 curled beta signs agree in the function definitions, three coordinate differentials, combined differential identities, four partial-differential formulas and terminal elimination equation. Their upper curls and lower bowls are legible at both prose and display sizes. The primed coordinate and differential factors retain single raised strokes through the wrapped elimination line.",
+      "recorded UTC": "2026-12-13T22:31:25+00:00"
+    },
+    {
+      "source leaf": 119,
+      "actual PDF images": [
+        {
+          "source leaf": 119,
+          "PDF page": 120,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0119_pdf0120_band01.png",
+          "SHA-256": "250865b0409ebbff7fde5c6cde8c08c0cf55fe5d76528b6497beb7afe7b7d64c",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI119-native-locator-1-left.png",
+          "SHA-256": "ee319cb70ec7fd460a2af87dddb0cca2e931becc80a0d8cbabbb8a98caf98e05"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI119-native-locator-1-right.png",
+          "SHA-256": "a7b5ea67d9c713b6f05940a037daf7231c5495d594bba2e71db152c0b55c8bd0"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI119-native-locator-2-left.png",
+          "SHA-256": "00a95c433af0654d3f9efa5ae096af32bf08ea47cda7118aa6c2be2165bd40c7"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI119-native-locator-2-right.png",
+          "SHA-256": "cbb8bd1432a9ab1fa02d7d5747d3fcd2f42a0fe7157ebae9b6921dbca3a3e19e"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        }
+      ],
+      "finding": "The Pallas node parameter retains its upper arch and two lower loops beside \\(172\\ 28\\ 13.7\\). The four explicit angular zeros and the one/two-prime groups in the Pallas and Earth parameter blocks match the native upright ovals and stroke counts, including \\(0^{0}\\,57^{\\prime}\\,43^{\\prime\\prime}802\\).",
+      "recorded UTC": "2026-12-13T22:31:42+00:00"
+    },
+    {
+      "source leaf": 120,
+      "actual PDF images": [
+        {
+          "source leaf": 120,
+          "PDF page": 121,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0120_pdf0121_band01.png",
+          "SHA-256": "b4d2c4511eb99e9b163283c94b4459a746807118d02abe59d95a68f17401177b",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI120-native-locator-1-left.png",
+          "SHA-256": "db1f7fe51864fda1e072279d4a8e97d3cc73bc62b43f602e0536b74672ef9796"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI120-native-locator-1-right.png",
+          "SHA-256": "cb2fb128fc93742627302c39eacdf0319b42503362223037c299982eb4abd8d4"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI120-native-locator-2-left.png",
+          "SHA-256": "feaecda62785bb0396e7fa4e1e71d2ac90a8696aeb254ab81b19758f2f7319dc"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI120-native-locator-2-right.png",
+          "SHA-256": "ac2d177ce19cdbf707b0c7949b02e54d422af1f49f18ee54177207d1b8113db5"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        }
+      ],
+      "finding": "The first table row preserves all five circular rings after \\(0,148,12,196,7\\) and all four single minute strokes after \\(4,56,54,12\\). The native-to-output row association remains \\(0\\mid148\\ 4\\mid12\\ 56\\mid196\\ 54\\mid7\\ 12\\), with the northern and southern labels legible.",
+      "recorded UTC": "2026-12-13T22:32:02+00:00"
+    },
+    {
+      "source leaf": 121,
+      "actual PDF images": [
+        {
+          "source leaf": 121,
+          "PDF page": 122,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0121_pdf0122_band01.png",
+          "SHA-256": "2b544158fb000b6c7bb46b5f2ea23110571a0bd62a2a56db472067e14bc9502a",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI121-native-locator-1-left.png",
+          "SHA-256": "ee76e89710ca4a1cd7030594945f728cb17e0cd8daa56088efa0fbbc1ab8acb2"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI121-native-locator-1-right.png",
+          "SHA-256": "a1bddf345cebc263b21e369c1f7ed3e81e2270554f50362c7dabac12c5f28350"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        }
+      ],
+      "finding": "The first Pallas zodiac row preserves six circular rings: \\(0^{\\circ}\\), \\(6^{\\circ}48^{\\prime}\\), \\(17^{\\circ}56^{\\prime}\\), \\(180^{\\circ}\\), \\(20^{\\circ}38^{\\prime}\\), and \\(12^{\\circ}58^{\\prime}\\). Their northern/southern column associations and the four single minute strokes agree with the two native table halves.",
+      "recorded UTC": "2026-12-13T22:33:40+00:00"
+    },
+    {
+      "source leaf": 122,
+      "actual PDF images": [
+        {
+          "source leaf": 122,
+          "PDF page": 123,
+          "clip points": [
+            43.0,
+            48.96002197265625,
+            425.0,
+            324.96002197265625
+          ],
+          "image": "reviews/VI/german/s0122_pdf0123_band01.png",
+          "SHA-256": "78b0eeb9287ff132c4afbb94b3f992b46fd28af5e5083fbfa6a9fe2fdf59a39e",
+          "width": 1592,
+          "height": 1150
+        },
+        {
+          "source leaf": 122,
+          "PDF page": 123,
+          "clip points": [
+            43.0,
+            312.96002197265625,
+            425.0,
+            572.1900024414062
+          ],
+          "image": "reviews/VI/german/s0122_pdf0123_band02.png",
+          "SHA-256": "47e206f70ee97aaa578446af849c044fb5f560595752dfd60eb2dd90d0b74a96",
+          "width": 1592,
+          "height": 1081
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI122-native-locator-2-left.png",
+          "SHA-256": "1b1be3206021a3931f933fd39e5d8984911b841070dddd741944b9b595181c58"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI122-native-locator-2-right.png",
+          "SHA-256": "71cb588d75f5b657899ef2dcac21b1ca63df6d9ffd561ee7b5175ba5d2151659"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI122-native-locator-3-left.png",
+          "SHA-256": "e335bfe9fc54a0931f994d9d1a3149f4b24752b46cbb8820921df5bd755ddbee"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI122-native-locator-3-right.png",
+          "SHA-256": "7f21062f222c3a54629a40ec2579ef5f1b305c324bbe50bae3d452c53da97755"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The two changed beta forms, in the numerator of \\(y\\) and in \\(\\log\\varbeta\\), both retain the native upper curl and closed lower loop. The adjoining three coordinate fractions retain their full denominators, the raised oval zeros after \\(56,331,305\\), and the one/two-stroke minute/second signs; the constants row \\(a=79^{0}30^{\\prime}5^{\\prime\\prime}\\) also agrees.",
+      "recorded UTC": "2026-12-13T22:33:51+00:00"
+    },
+    {
+      "source leaf": 123,
+      "actual PDF images": [
+        {
+          "source leaf": 123,
+          "PDF page": 124,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0123_pdf0124_band01.png",
+          "SHA-256": "5c688ec54813bdf15b328728231b4b09c851dd5c4b6bdc6d595664d75ee93be2",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI123-native-locator-1-left.png",
+          "SHA-256": "e4bc0ccb234885f20a7ea16bb885c002c9915cf77e9e12e9a232fe7dd8e15712"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI123-native-locator-1-right.png",
+          "SHA-256": "6ef8cb88d0455dcb6c9082aca2b8ee37d66ceaf60aeab781061fbf17046d3d45"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI123-native-locator-2-left.png",
+          "SHA-256": "57cd9ed9abc2bb19912ab233ca984fc419c9ef4895e42bd6b4700979a58c628f"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI123-native-locator-2-right.png",
+          "SHA-256": "9ecabb9abe9c6a666d4ed7d3ccbe2c8fdff6d2af04842c4ad032f00ff0789a82"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        }
+      ],
+      "finding": "The six changed circular signs in the first Ceres zodiac row agree in position and contour: \\(0^{\\circ}\\), \\(8^{\\circ}37^{\\prime}\\), \\(17^{\\circ}29^{\\prime}\\), \\(180^{\\circ}\\), \\(18^{\\circ}49^{\\prime}\\), and \\(8^{\\circ}17^{\\prime}\\). The four minute strokes and the south/south versus north/north labels stay with their respective entries.",
+      "recorded UTC": "2026-12-13T22:34:02+00:00"
+    },
+    {
+      "source leaf": 125,
+      "actual PDF images": [
+        {
+          "source leaf": 125,
+          "PDF page": 127,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0125_pdf0127_band01.png",
+          "SHA-256": "96a1a1e7add2f2a88f2a965f2fdd75dfecce1a94ef89668d94d8bb8afe778042",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 125,
+          "PDF page": 127,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            416.3500061035156
+          ],
+          "image": "reviews/VI/german/s0125_pdf0127_band02.png",
+          "SHA-256": "83d1b2e7584a5f67a11ec2fab47428e2310c531d6a395c6315145b08ad38e6c1",
+          "width": 1592,
+          "height": 469
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI125-native-locator-2-left.png",
+          "SHA-256": "988046b16f37de8de32a6da5dbcd9d7ff7a1156c1aab0f75d13006fa3b78e7d7"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI125-native-locator-2-right.png",
+          "SHA-256": "117c87134267ad0e2d2d323fa7bb43f4d3028a087c6f1f3396664348bda94a6f"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI125-native-locator-3-left.png",
+          "SHA-256": "95881e0570537754f4c1febfef72cd7d470c5f07ac9f9f7bdaac10e2671e967c"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI125-native-locator-3-right.png",
+          "SHA-256": "52d9adc09efd083999100400eafaaf992aea3f9c6e5bd58fe412452e08f20d38"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "All three changed beta forms agree with the curled native contour: the numerator of \\(y\\), \\(\\varbeta=k\\sin b\\), and \\(\\log\\varbeta=0.389902\\). The coordinate fractions preserve their denominators and the adjacent \\(323^{0}37^{\\prime}41^{\\prime\\prime}\\), \\(234^{0}0^{\\prime}9^{\\prime\\prime}\\), and \\(222^{0}57^{\\prime}37^{\\prime\\prime}\\) readings with tall oval zeros and separate minute/second strokes.",
+      "recorded UTC": "2026-12-13T22:34:11+00:00"
+    },
+    {
+      "source leaf": 126,
+      "actual PDF images": [
+        {
+          "source leaf": 126,
+          "PDF page": 128,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0126_pdf0128_band01.png",
+          "SHA-256": "6a81b7338e7a647c07116fa7237ac9e8cb57442cd0dc9cc635d6aee11a4c49fa",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI126-native-locator-1-left.png",
+          "SHA-256": "cd84e9332d0e413d409f49ad2f55d07c932901a4c11c467b20bb37c118b4c583"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI126-native-locator-1-right.png",
+          "SHA-256": "0164b78ee43bba53bef965c0cba90fcbc4f4048743272367bbd28da11b7f4105"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        }
+      ],
+      "finding": "All six first-row Juno rings agree: \\(0^{\\circ}\\), \\(4^{\\circ}23^{\\prime}\\), \\(10^{\\circ}38^{\\prime}\\), \\(180^{\\circ}\\), \\(6^{\\circ}59^{\\prime}\\), and \\(3^{\\circ}9^{\\prime}\\). Their northern/southern column labels and four minute strokes remain paired with the same cells.",
+      "recorded UTC": "2026-12-13T22:34:19+00:00"
+    },
+    {
+      "source leaf": 129,
+      "actual PDF images": [
+        {
+          "source leaf": 129,
+          "PDF page": 132,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0129_pdf0132_band01.png",
+          "SHA-256": "4a53662a82336060c5d08b9a6f37aad08d10b61b3fda09ef176aa785c3d1e4e7",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI129-native-locator-1-left.png",
+          "SHA-256": "c35422a635457143de113276f8aa72c44d899105e05a3c3af5a5f439e4683f78"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI129-native-locator-1-right.png",
+          "SHA-256": "4d8af9c49762215b2c4db973cd535631c0e8b983e77f31b08b0ac087a9f89cde"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        }
+      ],
+      "finding": "The three changed rings in the first aberration-table row remain in \\(0^{\\circ}0^{\\prime}\\), \\(2^{\\circ}11^{\\prime}\\), and \\(2^{\\circ}6^{\\prime}\\). Each has the corresponding single minute stroke. The nearby raised \\(z\\) headings and the solar circle with its central dot remain legible and aligned above their table blocks.",
+      "recorded UTC": "2026-12-13T22:34:26+00:00"
+    },
+    {
+      "source leaf": 130,
+      "actual PDF images": [
+        {
+          "source leaf": 130,
+          "PDF page": 133,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0130_pdf0133_band01.png",
+          "SHA-256": "f787a41b81634e1332bdf1308de7f01b55ba1b90d51768701dc8efd9d61e9bb8",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI130-native-locator-1-left.png",
+          "SHA-256": "ac283869489a0650ea7551f4fc3815cdf1aad9bad32a1e05fc55b4aab204cae1"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI130-native-locator-1-right.png",
+          "SHA-256": "46ebf2b6751b53b59e85d850047c1a0e0ee61fbee9bf4fd03e0c28ac733ae1a4"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        }
+      ],
+      "finding": "The three first-row seconds groups are visibly two strokes each in both witnesses: \\(4^{\\prime\\prime}03\\), \\(3^{\\prime\\prime}49\\), and \\(2^{\\prime\\prime}02\\). Their three signed column blocks and raised \\(z\\) headings remain intact and legible.",
+      "recorded UTC": "2026-12-13T22:34:31+00:00"
+    },
+    {
+      "source leaf": 131,
+      "actual PDF images": [
+        {
+          "source leaf": 131,
+          "PDF page": 134,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0131_pdf0134_band01.png",
+          "SHA-256": "a42cafb972fd8fc3ca6e07c4ffa0d19371499ac3841ce49222f26efa903876f7",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI131-native-locator-1-left.png",
+          "SHA-256": "c0a0a75aed2229cc32f1c35f6babf9d24813c2adf0dfbe66d6fab248ba486d2c"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI131-native-locator-1-right.png",
+          "SHA-256": "9eb8cad823f305e6a10570132640e90646abb1dabcb1f301b9b6f0603c46239d"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The heading retains the ascending-node form with upper arch and two lower loops. The first nutation row preserves the three changed rings in \\(0^{\\circ}0^{\\prime}\\), \\(6^{\\circ}45^{\\prime}\\), and \\(7^{\\circ}48^{\\prime}\\); the neighboring seconds entries \\(0^{\\prime\\prime}00\\), \\(8^{\\prime\\prime}27\\), and \\(14^{\\prime\\prime}33\\) each retain two strokes.",
+      "recorded UTC": "2026-12-13T22:34:38+00:00"
+    },
+    {
+      "source leaf": 132,
+      "actual PDF images": [
+        {
+          "source leaf": 132,
+          "PDF page": 135,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0132_pdf0135_band01.png",
+          "SHA-256": "ba5dfc010796776c44c92ff56584ce83d8edb42ff39981ec5d545caa3a185db6",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 132,
+          "PDF page": 135,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "image": "reviews/VI/german/s0132_pdf0135_band02.png",
+          "SHA-256": "a7f0417efc76d16ed925ce1a4b6248c08965b06baafa1c78de3ecd5555d75f76",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI132-native-locator-2-left.png",
+          "SHA-256": "18203ec51dc6e1e0c48825d7d3bcf22083276807a550babb47d66760e43c8875"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI132-native-locator-2-right.png",
+          "SHA-256": "571935c09ec6efd8838a5a1d5a32920a7e860daa25856da916c6c25ebcfbcad1"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI132-native-locator-3-left.png",
+          "SHA-256": "b73cabfc5bb58182b66763c6cf648c84667ce625fee79945eb9b43f3e7156135"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI132-native-locator-3-right.png",
+          "SHA-256": "938111b6ccc246b2108441f91dd261f803affb4e5d777851e8ba7113033f4c35"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The three changed ascending-node forms in the right-ascension formula, its argument sentence, and the declination formula all show upper arches with two lower loops, matching the native forms. The surrounding \\(+B-\\alpha\\) and \\(+c\\) terms remain present. In the adjoining worked example the oval zeros, single minutes and paired seconds agree, including \\(308^{0}43^{\\prime}15^{\\prime\\prime}75\\) and \\(+44^{0}35^{\\prime}58^{\\prime\\prime}5\\).",
+      "recorded UTC": "2026-12-13T22:34:49+00:00"
+    },
+    {
+      "source leaf": 133,
+      "actual PDF images": [
+        {
+          "source leaf": 133,
+          "PDF page": 136,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0133_pdf0136_band01.png",
+          "SHA-256": "30c79ce0d95951a24c064e88d7f07be97c353110fe9b790ebd61209a41241185",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI133-native-locator-1-left.png",
+          "SHA-256": "54bb6148499052c598a3ed1b82fe8ecf21abfe6eed6ef89af934c171769581c5"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI133-native-locator-1-right.png",
+          "SHA-256": "a32d4bcc828b27277757b7fb728d86ce2ade382f99de16d925a801c7e0c355e1"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI133-native-locator-2-left.png",
+          "SHA-256": "cc34770f28b786851ec05f0a9ff416fb04a92ecacaad39b0de567bbbd26f37ae"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI133-native-locator-2-right.png",
+          "SHA-256": "3746c46bd6f16c8a5637fd868a26e4053c386c6906561d323f7d71402f047f56"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "All four ascending-node signs in the worked nutation example retain their upper arches and two lower loops: the initial value, the \\(+B-\\alpha\\) expression, and the cosine/sine logarithm labels. The adjacent \\(29^{0}18^{\\prime}\\), \\(-7^{0}55^{\\prime}\\), \\(282^{0}42^{\\prime}\\) and three paired-seconds results are legible and agree with the native entries.",
+      "recorded UTC": "2026-12-13T22:35:11+00:00"
+    },
+    {
+      "source leaf": 148,
+      "actual PDF images": [
+        {
+          "source leaf": 148,
+          "PDF page": 151,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            267.57000732421875
+          ],
+          "image": "reviews/VI/german/s0148_pdf0151_band01.png",
+          "SHA-256": "c90bba68814f48b117dee345305fa4b081e500593debae1be07ea9014afce437",
+          "width": 1592,
+          "height": 949
+        },
+        {
+          "source leaf": 148,
+          "PDF page": 151,
+          "clip points": [
+            43.0,
+            539.0,
+            425.0,
+            625.0
+          ],
+          "image": "reviews/VI/german/s0148_pdf0151_note06_vi_glyphs.png",
+          "SHA-256": "83fd063fef9d5ecca59631a125229f401e7c2c86d2292c0f106766cd7b68067c",
+          "width": 1592,
+          "height": 360,
+          "scope": "note06"
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI148-native-locator-3-left.png",
+          "SHA-256": "39a5d3fb3a07d437b192762f42f286728508f2300da847fcefbe376aad3a41cd"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI148-native-locator-3-right.png",
+          "SHA-256": "5e4cbc57dbfdf93977385b7d8ba7b4f627876067829e1a6393f3ad0ada73db17"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        }
+      ],
+      "finding": "The separately rendered handwritten-note region preserves all eight selected prime groups: one/two strokes on the second/third \\(t\\) arguments and one/two strokes on the two marked \\(A\\) terms in each of the three rows. The three \\(\\cos\\varphi/\\cos h\\) fractions and the signed cyclic \\(A\\) expressions agree with the native footnote. The two immediately preceding body alternatives \\(k+180^{0}\\) and \\(k-180^{0}\\) retain tall oval zeros.",
+      "recorded UTC": "2026-12-13T22:35:57+00:00"
+    },
+    {
+      "source leaf": 152,
+      "actual PDF images": [
+        {
+          "source leaf": 152,
+          "PDF page": 154,
+          "clip points": [
+            43.0,
+            607.0,
+            425.0,
+            628.0
+          ],
+          "image": "reviews/VI/german/s0152_pdf0154_note07_vi_glyphs.png",
+          "SHA-256": "09e02fd97273d5dd069a4be20cd34ee5f54cfb40e076734bdc33c1e39f883aa5",
+          "width": 1592,
+          "height": 88,
+          "scope": "note07"
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI152-native-locator-2-left.png",
+          "SHA-256": "e542587922e3de67fb6cf2a8035f63a4c17731a3e2b4ab49e5d5e76a30e95d6e"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI152-native-locator-2-right.png",
+          "SHA-256": "35daeb461a948deb0f7a014096ef81b35529dfa5e1d6c099842c44b133ea0567"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        }
+      ],
+      "finding": "The separately rendered sextant footnote preserves its three selected signs exactly: the tall oval zero in \\(105^{0}\\), one prime after \\(52\\), and two primes after \\(49\\). The complete value \\(105^{0}52^{\\prime}=-49^{\\prime\\prime}4\\), including the minus and final digit, matches the native footnote.",
+      "recorded UTC": "2026-12-13T22:36:05+00:00"
+    },
+    {
+      "source leaf": 163,
+      "actual PDF images": [
+        {
+          "source leaf": 163,
+          "PDF page": 165,
+          "clip points": [
+            43.0,
+            463.52001953125,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0163_pdf0165_band01.png",
+          "SHA-256": "272d69482be578ec919c48225db607e935a33a67c03fb3f0634a26082a4f397a",
+          "width": 1592,
+          "height": 761
+        },
+        {
+          "source leaf": 163,
+          "PDF page": 166,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0163_pdf0166_band01.png",
+          "SHA-256": "68634e97b417ae2f159c4b26f67b15d51257a0dc54890c8a955b15c5ec787a98",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 163,
+          "PDF page": 166,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            495.7799987792969
+          ],
+          "image": "reviews/VI/german/s0163_pdf0166_band02.png",
+          "SHA-256": "2837861e95229cfe118fe6074d64addea7bd8dffb6659d5f35f64839a236c55b",
+          "width": 1592,
+          "height": 800
+        },
+        {
+          "source leaf": 163,
+          "PDF page": 166,
+          "clip points": [
+            43.0,
+            593.0,
+            425.0,
+            634.0
+          ],
+          "image": "reviews/VI/german/s0163_pdf0166_note11_vi_glyphs.png",
+          "SHA-256": "d82f4c08c88eeb656c686cbbebc43942b325fcf402e65256b77facd9ffcb7504",
+          "width": 1592,
+          "height": 172,
+          "scope": "note11"
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI163-native-locator-1-left.png",
+          "SHA-256": "ed53ca5215f28dda2cc320232647cb7d403d471b0cc5429e6b97a392bca3fb75"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI163-native-locator-1-right.png",
+          "SHA-256": "3bd627dfb3107aadfab7041b68aa2f406fe1c5e0ccd9a4be27ad561377d974dc"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI163-native-locator-2-left.png",
+          "SHA-256": "d4f7c70c6038c106becc534ab0acd4663e89b9aee6cfe7addb3f61db578e8148"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI163-native-locator-2-right.png",
+          "SHA-256": "1d84861aa341b2d5ce07f38f1d7ff417b4563ea6f1754b5821b32dad3be282e5"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI163-native-locator-3-left.png",
+          "SHA-256": "317c134777cbfead24eb15b7dc6a95505ee0c8425177e12819725e8bc20708c5"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI163-native-locator-3-right.png",
+          "SHA-256": "2cc51b5317301cbb426eb1cf3b0142a08bb1c6ab93eca44faf21e5d9886a8784"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        }
+      ],
+      "finding": "The eight combined superscripts in the body each retain one prime followed by raised numeral 3: two early denominators, two approximate formulas, two reciprocal-difference denominators, and two in equation 7. The independent note crop retains five double-prime groups in \\([\\pi P\\pi^{\\prime\\prime}]\\), \\([\\pi P^{\\prime\\prime}\\pi^{\\prime\\prime}]\\), and \\(Ff^{\\prime\\prime}-F^{\\prime\\prime}f\\). Signs, fraction placements, and the selected one/two-prime factors agree with the actual native contexts.",
+      "recorded UTC": "2026-12-13T22:40:16+00:00"
+    },
+    {
+      "source leaf": 164,
+      "actual PDF images": [
+        {
+          "source leaf": 164,
+          "PDF page": 166,
+          "clip points": [
+            43.0,
+            459.7799987792969,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0164_pdf0166_band01.png",
+          "SHA-256": "30e0d2026835a37ea4263206e01b0febab203cf442bc98fb758ee5ca655ead05",
+          "width": 1592,
+          "height": 777
+        },
+        {
+          "source leaf": 164,
+          "PDF page": 167,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0164_pdf0167_band01.png",
+          "SHA-256": "90074cab4608f6bcf54999b01e7bc9d407f5ddf905239cc50713e05a8743d3c3",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI164-native-locator-1-left.png",
+          "SHA-256": "98692d79270c14d8181a70318f115b29752d0c27ccd0d00570a00b849028e9d5"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI164-native-locator-1-right.png",
+          "SHA-256": "cd6f467fc2cc14188fada0f6415d4d860e82bbb5e5ff714b3bd676306357dd79"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI164-native-locator-2-left.png",
+          "SHA-256": "5a5f8cbaae1e4967388d745ce51b94d5d79b84130443b1b5917e8ffe107752a1"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI164-native-locator-2-right.png",
+          "SHA-256": "d50c325b06eba170442c4c2b8686429a7fffbb26dfe642e883cd4850a8327d06"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/A0020_independent_beta_native_vi_glyphs.json",
+          "SHA-256": "2a4fe0217afb344cc9daf319df7d6a473e49a823de782befc77382725ccd8cfb"
+        }
+      ],
+      "finding": "The combined superscript in the radical retains the native one prime followed by raised numeral 2; the neighboring \\(180^{0}\\) remains an upright oval, and the fraction prime counts agree. This pre-A0020 PDF renders all six selected beta letters with the descending-stem contour; the six independently opened native positions have a curled upper stroke and closed lower bowl. The bounded A0020 correction is pending the final rebuild; this receipt preserves the observed current-PDF defect.",
+      "recorded UTC": "2026-12-13T22:40:25+00:00"
+    },
+    {
+      "source leaf": 165,
+      "actual PDF images": [
+        {
+          "source leaf": 165,
+          "PDF page": 167,
+          "clip points": [
+            43.0,
+            462.55999755859375,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0165_pdf0167_band01.png",
+          "SHA-256": "36f60a63b7b192bae4d615d762e7a53f6b688772ac8d17421baac9de6041a5b2",
+          "width": 1592,
+          "height": 765
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G031/VI165-node-context-left-native.png",
+          "SHA-256": "c01ccd44fb2b8c290bcc83bde6b6088f33d3a272fc358050564879c35fa7f9a9"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G031/VI165-node-context-right-native.png",
+          "SHA-256": "0bdeb644f95195136ff16861b1ad7ad844875aebf22ab0f75584c6a7b4998566"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The single ascending-node sign in the opening statement about the derived orbital longitude retains the upper arch and two lower loops seen in the native context. Its neighboring inclination and longitude wording remains attached to that sign.",
+      "recorded UTC": "2026-12-13T22:41:28+00:00"
+    },
+    {
+      "source leaf": 167,
+      "actual PDF images": [
+        {
+          "source leaf": 167,
+          "PDF page": 170,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            303.25
+          ],
+          "image": "reviews/VI/german/s0167_pdf0170_band01.png",
+          "SHA-256": "c5891072737c8689cef7e06f7fa237d99e55fabb420836002729e35d5451168a",
+          "width": 1592,
+          "height": 1098
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G031/VI167-ceres-pallas-left-native.png",
+          "SHA-256": "d81df0696f3c3c234a59d00241f74511a3fedaec48e041a2598e581e68d63ae4"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G031/VI167-ceres-pallas-right-native.png",
+          "SHA-256": "0505e9a1e3eb210552a66f97214674f2f87b225c09f80c9d2f56bb8c36844e78"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The paired Ceres and Pallas signs at the closing comparison render legibly: Ceres has a curled open upper head on a crossed stem, and Pallas has a closed pointed head on a crossed stem. Their order and the adjacent \\(\\tau^{\\prime\\prime}-\\tau\\), 41 and 42 days agree with the opened native strip.",
+      "recorded UTC": "2026-12-13T22:41:28+00:00"
+    },
+    {
+      "source leaf": 168,
+      "actual PDF images": [
+        {
+          "source leaf": 168,
+          "PDF page": 170,
+          "clip points": [
+            43.0,
+            267.25,
+            425.0,
+            543.25
+          ],
+          "image": "reviews/VI/german/s0168_pdf0170_band01.png",
+          "SHA-256": "7c125a185ee1198f9e2cb88ac7df3203ee51225fd40ab38055210370b556b2b3",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 168,
+          "PDF page": 170,
+          "clip points": [
+            43.0,
+            531.25,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0168_pdf0170_band02.png",
+          "SHA-256": "08d9e46eb71a084f3da734696a5a68cae24fbf5bc450bc16132f747022603cab",
+          "width": 1592,
+          "height": 479
+        },
+        {
+          "source leaf": 168,
+          "PDF page": 171,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            227.82000732421875
+          ],
+          "image": "reviews/VI/german/s0168_pdf0171_band01.png",
+          "SHA-256": "763331278773c4b91f33c6cd1fddf1eba25e8c6cdb1b030f5104dddc03a80608",
+          "width": 1592,
+          "height": 784
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI168-native-locator-2-left.png",
+          "SHA-256": "9d2a61004d9959f78cf5146976c306aceb897f722e093af6da8cd227d1149dcf"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI168-native-locator-2-right.png",
+          "SHA-256": "774006af2b578e34e3fca640b3776a054c14655d4dfe701ce9e6adc52ca5f631"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI168-native-locator-3-left.png",
+          "SHA-256": "393ffa34757f520c97c0c28b3c1ea60636b0a016dd3e0fe76ee02dd3b5ce608a"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI168-native-locator-3-right.png",
+          "SHA-256": "bd2146e9728a6e6a549e4de131cb2ed53a71109724fa2e1c70eaf246e19638c8"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/A0020_independent_beta_native_vi_glyphs.json",
+          "SHA-256": "2a4fe0217afb344cc9daf319df7d6a473e49a823de782befc77382725ccd8cfb"
+        }
+      ],
+      "finding": "The Pallas sign in the first-improvement paragraph retains the native closed pointed upper loop and crossed stem. The six beta counterparts currently have descending stems in this pre-A0020 PDF; the exact native positions independently read here have curled heads and closed lower bowls. Their one/two-prime counts and the displayed \\(\\varbeta,\\varbeta^{\\prime}-\\mathfrak{B},\\varbeta^{\\prime\\prime}\\) order agree. The A0020 contour repair awaits final rebuilt comparison.",
+      "recorded UTC": "2026-12-13T22:41:28+00:00"
+    },
+    {
+      "source leaf": 169,
+      "actual PDF images": [
+        {
+          "source leaf": 169,
+          "PDF page": 171,
+          "clip points": [
+            43.0,
+            191.82000732421875,
+            425.0,
+            467.82000732421875
+          ],
+          "image": "reviews/VI/german/s0169_pdf0171_band01.png",
+          "SHA-256": "2a50cf04149d639d14e53cfdb85d81f42ddfadcea317fe0d709b4fe934438390",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 169,
+          "PDF page": 171,
+          "clip points": [
+            43.0,
+            455.82000732421875,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0169_pdf0171_band02.png",
+          "SHA-256": "4e294305a3af137fb2ca59f23621bb32906252af5e68c2e3b0eba5dc97994d51",
+          "width": 1592,
+          "height": 793
+        },
+        {
+          "source leaf": 169,
+          "PDF page": 172,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            98.510009765625
+          ],
+          "image": "reviews/VI/german/s0169_pdf0172_band01.png",
+          "SHA-256": "501d7100e036c01f68340a6cf74836601c6636050e3fa48870c51dfb80e240a2",
+          "width": 1592,
+          "height": 245
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI169-native-locator-1-left.png",
+          "SHA-256": "5ab55cf0a321f644ca22325c24e9d7fbb6322744509255c4c2941b5c253ad22b"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI169-native-locator-1-right.png",
+          "SHA-256": "54dab4274da773dc1305706bc16f5695feaa84be54481755d6aa19476ce2546e"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI169-native-locator-2-left.png",
+          "SHA-256": "494fffa74efe0b87c152663e99424945c3b6a6536c795ff71ba6c640b0c417e9"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI169-native-locator-2-right.png",
+          "SHA-256": "568e9f6a05ec2f3c72a841bc07f6844b499d506edbf927db57701c2268be6062"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI169-native-locator-3-left.png",
+          "SHA-256": "e99e9cfabe7f5b94f29ffa6c3be4cf0f151242f7ddb468fada42a9891fefe723"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI169-native-locator-3-right.png",
+          "SHA-256": "377b403c56c815c433337116f1f7a7906a60cb735f38858aef7656bec439a1a4"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The four ascending-node signs in the method discussion retain upper arches and two lower loops: one in IIa, two in IIb, and one in the following interpolation paragraph. All four corresponding native signs were opened and counted; the review does not certify the surrounding full page.",
+      "recorded UTC": "2026-12-13T22:41:28+00:00"
+    },
+    {
+      "source leaf": 170,
+      "actual PDF images": [
+        {
+          "source leaf": 170,
+          "PDF page": 172,
+          "clip points": [
+            43.0,
+            62.510009765625,
+            425.0,
+            338.510009765625
+          ],
+          "image": "reviews/VI/german/s0170_pdf0172_band01.png",
+          "SHA-256": "cd27393b278c69ed4ca5d729bd442b6c84ef85de4e50c003f68c1eb50c3f31d0",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI170-native-locator-1-left.png",
+          "SHA-256": "0e778da14c716409c14e4a96f7db584398bf67f38337a2643954ce439b909239"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI170-native-locator-1-right.png",
+          "SHA-256": "1aa384c1c2197e6a990f62fe6b7939903b045342b757dbd549bea89f4f5a674a"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI170-native-locator-2-left.png",
+          "SHA-256": "a2ac6fb42c90c960940b9bacd167c659988cdcddf0cf818a730d0d5b10ea77a4"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI170-native-locator-2-right.png",
+          "SHA-256": "21268a1eeb512426c3ceee989309c2f610857dc6f0bc2bfd61235725216769d0"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "Both ascending-node signs in the continuation about small orbital changes retain the upper arch and two lower loops seen in the native first and second bands. The two rendered signs remain in their corresponding inclination/node phrases.",
+      "recorded UTC": "2026-12-13T22:41:41+00:00"
+    },
+    {
+      "source leaf": 193,
+      "actual PDF images": [
+        {
+          "source leaf": 193,
+          "PDF page": 196,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0193_pdf0196_band01.png",
+          "SHA-256": "cf8e719a4880c503af0a8e085d381906c963fb222f25d980aa04046f7f409f81",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI193-native-locator-1-left.png",
+          "SHA-256": "661c727fd812a5ef943a792a6a49ee03873b7fbd35e72339a4231e85b3405471"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI193-native-locator-1-right.png",
+          "SHA-256": "95c47f084fce6382dfffab0ea9432626288008efe02908e8b189a0fdb03c73fc"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        }
+      ],
+      "finding": "All five changed raised signs in the first row of the external-thermometer table render as open rings, matching the native \\(-12^{\\circ}0,-8^{\\circ}0,-4^{\\circ}0,+0^{\\circ}0,+4^{\\circ}0\\). The five adjoining values \\(+4152,+3264,+2395,+1542,+707\\) and their column pairing remain legible and agree in the opened row.",
+      "recorded UTC": "2026-12-13T22:42:27+00:00"
+    },
+    {
+      "source leaf": 194,
+      "actual PDF images": [
+        {
+          "source leaf": 194,
+          "PDF page": 197,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0194_pdf0197_band01.png",
+          "SHA-256": "3e27c9091d9646bcc26f6c703283c1147c71cd77b25043ba338ef6a7eae3af1d",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI194-native-locator-1-left.png",
+          "SHA-256": "b76b39601351a87c9166ae7f7de2b4579e941fe44009a8ae81076ba2d22044f7"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI194-native-locator-1-right.png",
+          "SHA-256": "fa43220ea9fd59d61e2979ef7b22a7b76c47cd5605fabb1dae5633fa21e39a3b"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        }
+      ],
+      "finding": "All four first-row thermometer signs render as open raised rings at \\(+8^{\\circ}0,+12^{\\circ}0,+16^{\\circ}0,+20^{\\circ}0\\), matching the native row. The neighboring \\(-113,-918,-1707,-2483\\) entries keep their order and signs.",
+      "recorded UTC": "2026-12-13T22:43:04+00:00"
+    },
+    {
+      "source leaf": 195,
+      "actual PDF images": [
+        {
+          "source leaf": 195,
+          "PDF page": 198,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0195_pdf0198_band01.png",
+          "SHA-256": "9f5fcffcf37583aa4bf9f35f826fd96acaaf2ad2099855e99255adc6805c0458",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI195-native-locator-1-left.png",
+          "SHA-256": "61f77a48a0a878ea195adc272a47300ce368b3f163afda5131ffeee130816a98"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI195-native-locator-1-right.png",
+          "SHA-256": "ae4ec2043a99559a59af60fb1d16915022d0bfbe7c9f9474b6c7264a46fe8157"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        }
+      ],
+      "finding": "All four marked first-row zenith-distance signs render as rings at \\(0^{\\circ},29^{\\circ},50^{\\circ},71^{\\circ}\\), matching the four native column groups. The adjacent \\(c\\) and \\(\\lambda\\) headings, and the single raised prime in \\(74\\ 20^{\\prime}\\), remain clear in the selected region.",
+      "recorded UTC": "2026-12-13T22:43:04+00:00"
+    },
+    {
+      "source leaf": 197,
+      "actual PDF images": [
+        {
+          "source leaf": 197,
+          "PDF page": 200,
+          "clip points": [
+            43.0,
+            424.3999938964844,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0197_pdf0200_band01.png",
+          "SHA-256": "5b23430f80179b3269a2017e8fcfbba4f385c96e62d19c30f8c19ba15c656dcb",
+          "width": 1592,
+          "height": 924
+        },
+        {
+          "source leaf": 197,
+          "PDF page": 201,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0197_pdf0201_band01.png",
+          "SHA-256": "f81afec7df0ae8b75619707ba3c0f7e9d6fc06678804cb844cb0887ce85714b0",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI197-native-locator-1-left.png",
+          "SHA-256": "be7ce5c725607a2ce79ec00dd610d02aedd41aba24253f14df64ebd9a996c308"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI197-native-locator-1-right.png",
+          "SHA-256": "1e43091ba5724c612bb670c936af1682f0eee655c08aa46bb3149d90855970a0"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI197-native-locator-2-left.png",
+          "SHA-256": "c58b6aad63795f22a86b0feeb053c01f0528947080b40e07f79484ed0151ca79"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI197-native-locator-2-right.png",
+          "SHA-256": "c57deb1ad90d2c378ff15e57b80ad6dff75cdadfeab57e566f569cd48f4df0b4"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI197-native-locator-3-left.png",
+          "SHA-256": "0b1213638da3bc7688ac7e1c5853e98d6a34898d7bea666335f9131db5f627ab"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI197-native-locator-3-right.png",
+          "SHA-256": "4572d356bc4879f64f8b736473126cc9983631ecd32a9d04e83767431695e97c"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        }
+      ],
+      "finding": "The three selected triple-prime groups match the actual native strokes: \\(C^{\\prime\\prime\\prime}\\) and \\(B^{\\prime\\prime\\prime}\\) in the iterative prose, followed by \\(C^{\\prime\\prime\\prime}=1.39608\\) in the numerical example. The neighboring one- and two-prime \\(B,C\\) stages and their displayed values remain correctly paired.",
+      "recorded UTC": "2026-12-13T22:43:27+00:00"
+    },
+    {
+      "source leaf": 205,
+      "actual PDF images": [
+        {
+          "source leaf": 205,
+          "PDF page": 210,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0205_pdf0210_band01.png",
+          "SHA-256": "6859eb44aa4560be3235098f3d701fa60379e70666db0bb27ec14181c151c0ae",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 205,
+          "PDF page": 210,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "image": "reviews/VI/german/s0205_pdf0210_band02.png",
+          "SHA-256": "95c92af17f7a1ed5232820b3814b54350d04fab7a65d74adb898c3cadda686b6",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 205,
+          "PDF page": 210,
+          "clip points": [
+            43.0,
+            568.0,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0205_pdf0210_band03.png",
+          "SHA-256": "70dc58ddd27e616c2e917c5f7969e254ac2bb1fe352bf1e8928b5f3348a4cf90",
+          "width": 1592,
+          "height": 326
+        },
+        {
+          "source leaf": 205,
+          "PDF page": 211,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0205_pdf0211_band01.png",
+          "SHA-256": "99fa7b2bed280bb130f5a576302d82d773a2dc6cbc6bde87549a883d6186a934",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI205-native-locator-1-left.png",
+          "SHA-256": "e75e7f85728cf825b58455a4c2d0384a3a616ed55ff3852cf9963b9190dd3aad"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI205-native-locator-1-right.png",
+          "SHA-256": "dceabb9f5f50626e9e2a80e8c8e11c4d405d614ea296e61137a84df4ccc88f58"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI205-native-locator-2-left.png",
+          "SHA-256": "e9020babb6eeb9565cc2d1a219f93e6ba391fda4b89505782988af941c8d5b66"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI205-native-locator-2-right.png",
+          "SHA-256": "bde973dbb105bbc318cf291b35f0e21646c06cef64adedcf51ece120a36c6c7c"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI205-native-locator-3-left.png",
+          "SHA-256": "341782e83a52d30f41a156ccebb47635da0ed54d74970560851a841b420e877e"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI205-native-locator-3-right.png",
+          "SHA-256": "e7cb6f84c538e2b547492c95e73d7ab654cfcbac4e37dd6288c662371911b92f"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        }
+      ],
+      "finding": "The two orbital-element blocks preserve the upper-arch node with two lower loops. The ten selected rings agree with the native positions: \\(330^{\\circ},77^{\\circ},9^{\\circ}\\), then \\(330^{\\circ},76^{\\circ},8^{\\circ}\\), and the first observation-row pairs \\(53^{\\circ},3^{\\circ}\\) and \\(53^{\\circ},1^{\\circ}\\). Adjacent single and double prime groups, the two movement values \\(781^{\\prime\\prime}.355\\) and \\(784^{\\prime\\prime}.25\\), and the table row associations remain legible and agree within these viewed regions.",
+      "recorded UTC": "2026-12-13T22:46:01+00:00"
+    },
+    {
+      "source leaf": 206,
+      "actual PDF images": [
+        {
+          "source leaf": 206,
+          "PDF page": 211,
+          "clip points": [
+            43.0,
+            357.8900146484375,
+            425.0,
+            633.8900146484375
+          ],
+          "image": "reviews/VI/german/s0206_pdf0211_band01.png",
+          "SHA-256": "acda85e3f4b3ec90e9aaba60d57bdce0f93814299a01feabcec7ec6bbdff6acd",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 206,
+          "PDF page": 212,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0206_pdf0212_band01.png",
+          "SHA-256": "dfb14e4890403472f95489c85513846df9e15a2ea50fffafdfbf034f8145544b",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 206,
+          "PDF page": 212,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            501.75
+          ],
+          "image": "reviews/VI/german/s0206_pdf0212_band02.png",
+          "SHA-256": "9746399c415b184dadf163d3ef92331f6a13aa90eeaad9be517547aeab53a0f3",
+          "width": 1592,
+          "height": 825
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI206-native-locator-1-left.png",
+          "SHA-256": "ac5fb0e0e18b69eb5df7ea61929bd3c926946d2391527cb0080a6ffdc7fb22f6"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI206-native-locator-1-right.png",
+          "SHA-256": "e133d5e757db0723f1ee662b4dba4f38da176c3332873856289c1078b4a4e5af"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI206-native-locator-2-left.png",
+          "SHA-256": "a5f93bbc93742f3ffe11923255d1ac1067e02a6a4f7beb6464a913d9ed2384a8"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI206-native-locator-2-right.png",
+          "SHA-256": "662297f2f2edd01033700ee8087fdb5ac1f4a4208deb9a3e0b405cf7c81364aa"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI206-native-locator-3-left.png",
+          "SHA-256": "f2077621f4eb48c1f301d994776c7801323b2462e2b88d52217721ee861b620b"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI206-native-locator-3-right.png",
+          "SHA-256": "722d5a291237f9503b7ac1fc5c49c0bca4e6eb56c1d2fd09dab87e3186c4f308"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        }
+      ],
+      "finding": "The five selected rings remain at \\(9^{\\circ}\\), \\(23^{\\circ}\\), and the third-element values \\(326^{\\circ},77^{\\circ},9^{\\circ}\\). The raised \\(z\\) in the solar longitude is retained separately from its following ring. The one node has an upper arch and two lower loops. The supplied notation exemplar retains the observed single/double-prime grouping in \\(9^z\\,23^{\\circ}\\,13^{\\prime}\\,13.^{\\prime\\prime}8\\); the neighboring third-element groups and \\(772^{\\prime\\prime}275\\) agree.",
+      "recorded UTC": "2026-12-13T22:46:25+00:00"
+    },
+    {
+      "source leaf": 207,
+      "actual PDF images": [
+        {
+          "source leaf": 207,
+          "PDF page": 212,
+          "clip points": [
+            43.0,
+            465.75,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0207_pdf0212_band01.png",
+          "SHA-256": "42d7d9d31a46a6f5c955659bba9a71758b853be186b2355337e868561b14e076",
+          "width": 1592,
+          "height": 752
+        },
+        {
+          "source leaf": 207,
+          "PDF page": 213,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0207_pdf0213_band01.png",
+          "SHA-256": "32bdc767870c87e89cf43aac378cae97e0a548f4e450d7349a36882264f16da1",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 207,
+          "PDF page": 213,
+          "clip points": [
+            43.0,
+            563.0,
+            425.0,
+            627.0
+          ],
+          "image": "reviews/VI/german/s0207_pdf0213_note17_vi_glyphs.png",
+          "SHA-256": "48caabdef0ebdfd63db0ad92187b5c1a13a99d28721d1401f5efdf817d84d66e",
+          "width": 1592,
+          "height": 268,
+          "scope": "note17"
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI207-native-locator-1-left.png",
+          "SHA-256": "c60fddc2294289ee7d5c306949028c53400ed73fb1ec21969cbd035317518c16"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI207-native-locator-1-right.png",
+          "SHA-256": "c01f6a8ce39662234894ba7f9142d8660f466eac3b2d07d7fc504246cacb0cb4"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI207-native-locator-2-left.png",
+          "SHA-256": "458c1208122edc43b612f53166984a532e05a26a04f97395c9e01ce6f8088476"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI207-native-locator-2-right.png",
+          "SHA-256": "6df24d1489ec8ef726f61efba4cab9462dbfff927a61aaca4bf37b0276bcf719"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI207-native-locator-3-left.png",
+          "SHA-256": "4a530a66bfdc9159e94b0308fa240d9910af7b56dab574608f219c38df6f553d"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI207-native-locator-3-right.png",
+          "SHA-256": "283d95018573b234812afdac580766f4066dff94bcbdbc08eea53c495dc363e4"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G031/VI207-first-row-prime-native.png",
+          "SHA-256": "7c793dabd7a23014452ee803304ef952f853c7987a4f66e1fe86bc47ed600972"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G031/VI207-second-first-row-prime-native.png",
+          "SHA-256": "699972df6d4863d624767128a03d680a5270535b84a5e733c39791cc307306e6"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G031/VI207-first-row-prime-grey-locator.png",
+          "SHA-256": "bc6028583d10b34f4694a0b379762fd2384c4fea99f75894b38137230619eed4"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        }
+      ],
+      "finding": "All eight selected rings agree: the first table pairs \\(53^{\\circ},3^{\\circ}\\) and \\(53^{\\circ},1^{\\circ}\\); prose \\(23^{\\circ},56^{\\circ},55^{\\circ}\\); and deferred-note \\(23^{\\circ}\\). The note preserves \\(10^{\\prime\\prime}\\) and \\(23^{\\circ}28^{\\prime}1^{\\prime\\prime}\\). The first longitude row has \\(23^{\\prime}\\): its principal crop contains a long stroke with a small detached ink fleck beside it, while the actual matched grey leaf 212, printed page 202, shows one clear stroke. Both witnesses likewise show one stroke after \\(44\\) in the second table. The rendered single/double-prime grouping agrees with this bounded second-witness reading; no correction is proposed.",
+      "recorded UTC": "2026-12-13T22:47:13+00:00"
+    },
+    {
+      "source leaf": 208,
+      "actual PDF images": [
+        {
+          "source leaf": 208,
+          "PDF page": 214,
+          "clip points": [
+            43.0,
+            225.10000610351562,
+            425.0,
+            501.1000061035156
+          ],
+          "image": "reviews/VI/german/s0208_pdf0214_band01.png",
+          "SHA-256": "8f97af6fcee3df112d7a287f3c52c076d208099c0afefe89fef162905d6e933a",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 208,
+          "PDF page": 214,
+          "clip points": [
+            43.0,
+            489.1000061035156,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0208_pdf0214_band02.png",
+          "SHA-256": "33580b3d254856a36f265e4b5693d01bb8c7d1ee62c5d9b7a587ac685079db60",
+          "width": 1592,
+          "height": 655
+        },
+        {
+          "source leaf": 208,
+          "PDF page": 215,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "image": "reviews/VI/german/s0208_pdf0215_band02.png",
+          "SHA-256": "2411b328a1d2ffeeb7b1dbd65c5c3270b7ece59b14449fecc91b64cd972d43a5",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 208,
+          "PDF page": 216,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            110.55999755859375
+          ],
+          "image": "reviews/VI/german/s0208_pdf0216_band01.png",
+          "SHA-256": "bc3d5140ecc43e0537412be627159cb9e2c1ad7a1975095f6a048bc66e931294",
+          "width": 1592,
+          "height": 295
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI208-native-locator-1-left.png",
+          "SHA-256": "4e71abc91486f5473ef351ba82aa75a826b8a04222e1b1deee35987c2ed68499"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI208-native-locator-1-right.png",
+          "SHA-256": "87455fa8d9220883719cdd9b1e74f8b652501ed4af4aae3d03787bd9209b169c"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI208-native-locator-2-left.png",
+          "SHA-256": "5cd2dc122fc9da7b05684b86de5507372922c053cbaec5f53a44e401b2c24212"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI208-native-locator-2-right.png",
+          "SHA-256": "66691c9577dd518b3c878f886d2190b1a18aa6b8a18ae4f6a8d481e6b82c508f"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI208-native-locator-3-left.png",
+          "SHA-256": "a5eda397f0e9d1fe7fc3953f5fb7a7fc963fd278f135b862601ef1928b0646ef"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI208-native-locator-3-right.png",
+          "SHA-256": "9a603fb4cc2b5dded29dc654fea197926de8106bb54d71fec50a8da798f42247"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        },
+        {
+          "file": "knowledge/CHEATSHEET/cases/G031/actual_native_views.json",
+          "SHA-256": "e02764a974933e2ee8cf34b2a57070c7e9acc5093b1a52a2b084552cdd69d30f"
+        }
+      ],
+      "finding": "The five rings at \\(326^{\\circ},77^{\\circ},9^{\\circ},20^{\\circ},9^{\\circ}\\) agree. The fourth-element node has the upper arch and two lower loops. Both Earth symbols—the distance-column header and the final light-aberration formula—preserve a cross above a circle; the adjoining Sun header preserves its central dot. The first table row retains the raised \\(z\\), the minutes, and its original column associations; the final formula keeps its \\(\\pm\\) and the two following plus signs.",
+      "recorded UTC": "2026-12-13T22:47:40+00:00"
+    },
+    {
+      "source leaf": 210,
+      "actual PDF images": [
+        {
+          "source leaf": 210,
+          "PDF page": 220,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            523.1199951171875
+          ],
+          "image": "reviews/VI/german/s0210_pdf0220_band02.png",
+          "SHA-256": "ab522fafad1e6126ae128fd499c7959fbe7d97961f62b92276ad283d091038c8",
+          "width": 1592,
+          "height": 914
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI210-native-locator-1-left.png",
+          "SHA-256": "10434df32819ad7ad2ea21c723c30c29aed0e61a14a709677e194399c96b881c"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI210-native-locator-1-right.png",
+          "SHA-256": "c090bcedf81331befb36804bdf64912ea66af575b56b9e0767a32c6ec374b30f"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI210-native-locator-3-left.png",
+          "SHA-256": "7af0c8da9a161e9243b71f51aa16991e721b855eb01383f7c8b1a3600c1cd64a"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI210-native-locator-3-right.png",
+          "SHA-256": "70c0b71317e8fdb17ac403297245e7d532fe19e5180ddbcd06a84a540b5b532d"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        }
+      ],
+      "finding": "The four updated element values retain rings at \\(81^{\\circ},326^{\\circ},77^{\\circ},10^{\\circ}\\), with their four minute single-primes and four seconds double-primes. The node precedes \\(81^{\\circ}0^{\\prime}13^{\\prime\\prime}39\\) and retains the upper curved arch and lower terminals. The order and neighboring values \\(41^{\\prime\\prime}93\\), \\(38^{\\prime\\prime}35\\), and \\(1^{\\prime\\prime}98\\) agree.",
+      "recorded UTC": "2026-12-13T22:47:55+00:00"
+    },
+    {
+      "source leaf": 211,
+      "actual PDF images": [
+        {
+          "source leaf": 211,
+          "PDF page": 220,
+          "clip points": [
+            43.0,
+            487.1199951171875,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/german/s0211_pdf0220_band01.png",
+          "SHA-256": "feb372ff73c0895266a0fc8a94730802e0954a0f64020ffe08764217d9c592bc",
+          "width": 1592,
+          "height": 663
+        },
+        {
+          "source leaf": 211,
+          "PDF page": 221,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0211_pdf0221_band01.png",
+          "SHA-256": "f54f114410a681a0e234cbcb5b68b6535d79e28226bde8649a2a9bf3ba7a262f",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 211,
+          "PDF page": 221,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "image": "reviews/VI/german/s0211_pdf0221_band02.png",
+          "SHA-256": "1395085a6b565db2c6c41795db4bcea671b58518618b6c5efe1387c5d0c8b27a",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 211,
+          "PDF page": 221,
+          "clip points": [
+            43,
+            490,
+            425,
+            545
+          ],
+          "image": "reviews/VI/german/VI211-equation-row-detail.png",
+          "SHA-256": "72e9580869f2ef545029293f4b8df61a636388442dfdc3cc02befcae1a9984dd",
+          "width": 1910,
+          "height": 275,
+          "dpi": 360,
+          "scope": "Magnified selected midpoint-equation row; actual image opened."
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI211-native-locator-1-left.png",
+          "SHA-256": "4c2bd69ef41d55a52beb39cb7219d7a0978b8aa48a1f2674047fba483df0c63a"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI211-native-locator-1-right.png",
+          "SHA-256": "dab3006400ec98c0dc931f176f68c01fc34367935c714f746afc972abdbda376"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI211-native-locator-2-left.png",
+          "SHA-256": "ce8da0d22d2ad0f27f1d75b4127556bf96fdbda9d2e6827504872dfae3488417"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI211-native-locator-2-right.png",
+          "SHA-256": "6b34157b6cfef0cfed0fab339b861a172f27987ceb8cff73971505b8d1c9b04a"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI211-native-locator-3-left.png",
+          "SHA-256": "4651537dc278c9d60ba0a054ee991f70139689978a0d57498db587b28cefc265"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI211-native-locator-3-right.png",
+          "SHA-256": "472357cd896c0f0199a3dddf56c4f6f04185d86203d2f14ffd91dd2afb22cfa8"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        }
+      ],
+      "finding": "The five rings in the fifth and sixth element blocks remain at \\(324^{\\circ},78^{\\circ},77^{\\circ},326^{\\circ},9^{\\circ}\\), and both node symbols retain their upper arch and two lower loops. The tighter actual PDF view confirms the complete final \\(9^{\\circ}16^{\\prime}23^{\\prime\\prime}\\) row, including its initial digit and ring. The epoch and movement groups retain their single/double-prime counts and decimal digits. The preceding three error groups also retain the native one/two strokes.",
+      "recorded UTC": "2026-12-13T22:48:31+00:00"
+    },
+    {
+      "source leaf": 212,
+      "actual PDF images": [
+        {
+          "source leaf": 212,
+          "PDF page": 222,
+          "clip points": [
+            43.0,
+            91.8499755859375,
+            425.0,
+            367.8499755859375
+          ],
+          "image": "reviews/VI/german/s0212_pdf0222_band01.png",
+          "SHA-256": "0dd45720fe80254491a81a465ffb4148640fc9cfa9fa62525cd694d834e64b1a",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 212,
+          "PDF page": 222,
+          "clip points": [
+            43.0,
+            355.8499755859375,
+            425.0,
+            631.8499755859375
+          ],
+          "image": "reviews/VI/german/s0212_pdf0222_band02.png",
+          "SHA-256": "1df282341f5f4f7e342e54d3984742df3539ec7c797c8c3d3421f8a00be09fd7",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 212,
+          "PDF page": 223,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            269.20001220703125
+          ],
+          "image": "reviews/VI/german/s0212_pdf0223_band01.png",
+          "SHA-256": "541bc08951e8778fcb59ad6b75f038e080ad0928de1881c0d524d11fd556ed6e",
+          "width": 1592,
+          "height": 956
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI212-native-locator-1-left.png",
+          "SHA-256": "96183d3f6b0411243a4fc9e09d6a7bfdbb51ebd0ecc9b877c3c352355aa3fec0"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI212-native-locator-1-right.png",
+          "SHA-256": "530a2ee61d49593d918d5dc878d96d17566b729e36e01afd78c87bc77bb2cb8d"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI212-native-locator-2-left.png",
+          "SHA-256": "62783cba9b4b182cb2123bc76e3759f235b7de0efef79915ccf8db4cea14fb81"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI212-native-locator-2-right.png",
+          "SHA-256": "a637e1b3f7c1c2865c9cedacbb9f0d63cc7d7fcf923b82eca5b71f36528ee39f"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI212-native-locator-3-left.png",
+          "SHA-256": "0fbad7458d596a1397f5bce0b6f48e11e18403430575d5518b4b880ff44b12d5"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI212-native-locator-3-right.png",
+          "SHA-256": "f1f8ff639747b7dd323dcb745bee55c0ab0b6303d1bd8d101251f2ce2aa35d95"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        }
+      ],
+      "finding": "The six rings agree in the three selected blocks: \\(178^{\\circ},11^{\\circ}\\), \\(77^{\\circ},325^{\\circ}\\), and \\(178^{\\circ},11^{\\circ}\\). The Ceres header preserves its curved head on the crossed upright, and the seventh-element node preserves its upper arch and two lower loops. The prime groups remain aligned with the same first-row values; the final comparison table keeps the first declination entry on January 25 and the neighboring difference \\(+35^{\\prime\\prime}4\\).",
+      "recorded UTC": "2026-12-13T22:48:46+00:00"
+    },
+    {
+      "source leaf": 213,
+      "actual PDF images": [
+        {
+          "source leaf": 213,
+          "PDF page": 224,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/german/s0213_pdf0224_band01.png",
+          "SHA-256": "e9e01de80f369d5ebc462401b45e268316f53b92882fe051b368367556a39084",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 213,
+          "PDF page": 224,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            546.2899780273438
+          ],
+          "image": "reviews/VI/german/s0213_pdf0224_band02.png",
+          "SHA-256": "b7e6d9281d2abd9c38b93c080ae6c48791b6c2a0b48ce7e2f2f7376961595ec3",
+          "width": 1592,
+          "height": 1011
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI213-native-locator-2-left.png",
+          "SHA-256": "400eea2eae1674915cfd915330ef391dda5081ab56ff9803c9708e9fdb4174f3"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI213-native-locator-2-right.png",
+          "SHA-256": "a75ba17d46ea259d44b2d1242636234ab4ba0e75afed3f162e59a8cac91001f1"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI213-native-locator-3-left.png",
+          "SHA-256": "9796e456574b1b883eb7ee6109cd44a4a087af4c9b357ddf0752fbe6b03d27b4"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI213-native-locator-3-right.png",
+          "SHA-256": "a5df41b9c3f577fcea8d8bdc81fa8cc2fbca04fc42455f174a4ee5fd48145a8d"
+        }
+      ],
+      "prior actual native receipts": [
+        {
+          "file": "knowledge/CHEATSHEET/cases/G030/native_readings.json",
+          "SHA-256": "250ad9081a94d57676dc22d71eea1cfe9fdd779250f3ee6f2c11a76257993e76"
+        }
+      ],
+      "finding": "The two ephemeris headings preserve Ceres with its curved upper head and crossed upright. Their first rows preserve the four rings \\(186^{\\circ},15^{\\circ},181^{\\circ},17^{\\circ}\\), each adjoining the same single-prime minute value. The raised time letters \\(u,m,s\\), north label, and final fractional declination \\(59\\frac12\\) remain legible in the same row associations.",
+      "recorded UTC": "2026-12-13T22:49:02+00:00"
+    }
+  ],
+  "source leaves": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    53,
+    54,
+    88,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    103,
+    104,
+    106,
+    107,
+    108,
+    109,
+    110,
+    112,
+    113,
+    119,
+    120,
+    121,
+    122,
+    123,
+    125,
+    126,
+    129,
+    130,
+    131,
+    132,
+    133,
+    148,
+    152,
+    163,
+    164,
+    165,
+    167,
+    168,
+    169,
+    170,
+    193,
+    194,
+    195,
+    197,
+    205,
+    206,
+    207,
+    208,
+    210,
+    211,
+    212,
+    213
+  ],
+  "actual PDF image count": 153,
+  "actual native image count": 323
+}

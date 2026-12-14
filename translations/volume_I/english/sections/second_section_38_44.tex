@@ -17,9 +17,9 @@ II. When $A$ is a power of a prime, say $=p^m$, none of the numbers divisible by
 
 III. The remaining cases are easily reduced to these by the following proposition: \emph{If $A$ is resolved into pairwise coprime factors $M,N,P$ etc., then}
 \[\phi A=\phi M.\,\phi N.\,\phi P\ \textit{etc.}\]
-The proof is as follows. Let the numbers coprime to $M$ and smaller than $M$ be $m,m'.m''$ etc., so their number is $=\phi M$. Similarly, let the numbers coprime to $N,P$ etc., respectively, and smaller than them be $n,n',n''$ etc., $p,p',p''$ etc., whose numbers are $\phi N,\phi P$ etc. Every number coprime to the product $A$ is also coprime to each of its factors $M,N,P$ etc., and conversely (Article 19). Also, every number congruent to one of $m,m',m''$ etc. modulo $M$ is coprime to $M$, and conversely; the same holds for $N,P$ etc. So the question becomes: how many numbers below $A$ are congruent, modulo $M$, to one of $m,m',m''$ etc., modulo $N$, to one of $n,n',n''$
+The proof is as follows. Let the numbers coprime to $M$ and smaller than $M$ be $m,m^{\prime}.m^{\prime\prime}$ etc., so their number is $=\phi M$. Similarly, let the numbers coprime to $N,P$ etc., respectively, and smaller than them be $n,n^{\prime},n^{\prime\prime}$ etc., $p,p^{\prime},p^{\prime\prime}$ etc., whose numbers are $\phi N,\phi P$ etc. Every number coprime to the product $A$ is also coprime to each of its factors $M,N,P$ etc., and conversely (Article 19). Also, every number congruent to one of $m,m^{\prime},m^{\prime\prime}$ etc. modulo $M$ is coprime to $M$, and conversely; the same holds for $N,P$ etc. So the question becomes: how many numbers below $A$ are congruent, modulo $M$, to one of $m,m^{\prime},m^{\prime\prime}$ etc., modulo $N$, to one of $n,n^{\prime},n^{\prime\prime}$
 \SourceLeaf{36}
-etc., and so on? By Article 32, all numbers giving specified residues modulo each of $M,N,P$ etc. are congruent modulo their product $A$. So below $A$ there is just one number congruent to given residues modulo each of $M,N,P$ etc. The number we seek is therefore the number of combinations of each of $m,m',m''$ with each of $n,n',n''$ and each of $p,p',p''$ etc. The theory of combinations shows that this number is $=\phi M.\,\phi N.\,\phi P$ etc. \mbox{\emph{Q. E. D.}}
+etc., and so on? By Article 32, all numbers giving specified residues modulo each of $M,N,P$ etc. are congruent modulo their product $A$. So below $A$ there is just one number congruent to given residues modulo each of $M,N,P$ etc. The number we seek is therefore the number of combinations of each of $m,m^{\prime},m^{\prime\prime}$ with each of $n,n^{\prime},n^{\prime\prime}$ and each of $p,p^{\prime},p^{\prime\prime}$ etc. The theory of combinations shows that this number is $=\phi M.\,\phi N.\,\phi P$ etc. \mbox{\emph{Q. E. D.}}
 
 IV. It is now easy to see how to apply this to the case in question. Resolve $A$ into its prime factors, or write it in the form $a^\alpha b^\beta c^\gamma$ etc., where $a,b,c$ etc. are distinct primes. Then
 \[
@@ -38,13 +38,13 @@ The first solution of this problem appears in the distinguished Euler's paper \e
 \Article{39}
 If we define the symbol $\phi$ so that $\phi A$ gives the number of numbers coprime to $A$ and \emph{not greater than} $A$, then clearly $\phi1$ is no longer $=0$, but $=1$. All other cases remain unchanged. Adopting this definition, we have the following theorem.
 
-\emph{If $a,a',a''$ etc. are all the divisors of $A$, including unity and $A$ itself, then}
-\[\phi a+\phi a'+\phi a''+\textit{etc.}=A\]
+\emph{If $a,a^{\prime},a^{\prime\prime}$ etc. are all the divisors of $A$, including unity and $A$ itself, then}
+\[\phi a+\phi a^{\prime}+\phi a^{\prime\prime}+\textit{etc.}=A\]
 
 \emph{Example.} Let $A=30$; then $\phi1+\phi2+\phi3+\phi5+\phi6+\phi10+\phi15+\phi30=1+1+2+4+2+4+8+8=30$.
 
-\emph{Proof.} Multiply all the numbers coprime to $a$ and not greater than $a$ by $\frac{A}{a}$, and likewise all those coprime to $a'$ by $\frac{A}{a'}$, and so on. This gives $\phi a+\phi a'
-+\phi a''+$ etc. numbers, none greater than $A$. Now
+\emph{Proof.} Multiply all the numbers coprime to $a$ and not greater than $a$ by $\frac{A}{a}$, and likewise all those coprime to $a^{\prime}$ by $\frac{A}{a^{\prime}}$, and so on. This gives $\phi a+\phi a^{\prime}
++\phi a^{\prime\prime}+$ etc. numbers, none greater than $A$. Now
 \SourceLeaf{37}
 
 1) these numbers are all distinct. Those generated from the \emph{same} divisor of $A$ are clearly distinct. If equal numbers were generated from different divisors $M,N$ and numbers $\mu,\nu$ coprime to them, respectively, that is, if $\frac{A}{M}\mu=\frac{A}{N}\nu$, then $\mu N=\nu M$. We may assume $M>N$. Since $M$ is coprime to $\mu$ and divides $\mu N$, it also divides $N$: the greater divides the smaller. \emph{Q. E. A.}
@@ -52,7 +52,7 @@ If we define the symbol $\phi$ so that $\phi A$ gives the number of numbers copr
 2) These numbers include every one of $1,2,3....A$. Let any number not exceeding $A$ be $t$, and let the greatest common divisor of $A,t$ be $\delta$. Then $\frac{A}{\delta}$ is a divisor of $A$ coprime to $\frac{t}{\delta}$. Clearly the number $t$ is among those generated from the divisor $\frac{A}{\delta}$.
 
 3) So the number of these numbers is $A$, and therefore
-\[\phi a+\phi a'+\phi a''+\mathrm{etc.}=A.\quad\emph{Q. E. D.}\]
+\[\phi a+\phi a^{\prime}+\phi a^{\prime\prime}+\mathrm{etc.}=A.\quad\emph{Q. E. D.}\]
 
 \Article{40}
 \emph{If the greatest common divisor of $A,B,C,D$ etc. is $=\mu$, numbers $a,b,c,d$ etc. can be found such that}
@@ -60,9 +60,9 @@ If we define the symbol $\phi$ so that $\phi A$ gives the number of numbers copr
 
 \emph{Proof.} First consider just two numbers $A,B$, with greatest common divisor $=\lambda$. The congruence $Ax\equiv\lambda\ (\mathrm{mod.}\ B)$ is then solvable (Article 30). Let a root be $\equiv\alpha$, and put $\frac{\lambda-A\alpha}{B}=\beta$. Then $\alpha A+\beta B=\lambda$, as required.
 
-On adding a third number $C$, let the greatest common divisor of the numbers $\lambda,C$ be $=\lambda'$. This is also the greatest common divisor of $A,B,C$\HistoricalNote{*)}{For $\lambda'$ clearly divides all of $A,B,C$. If it were not the \emph{greatest} common divisor, that divisor would be greater than $\lambda'$. But, since this greatest common divisor divides $A,B,C$, it also divides $k\alpha A+k\beta B+\gamma C$, that is, $\lambda'$: the greater divides the smaller. \emph{Q. E. A.} --- This follows even more easily from Article 18.}. Find numbers $k,\gamma$ such that $k\lambda+\gamma C=\lambda'$; then $k\alpha A+k\beta B+\gamma C=\lambda'$.
+On adding a third number $C$, let the greatest common divisor of the numbers $\lambda,C$ be $=\lambda^{\prime}$. This is also the greatest common divisor of $A,B,C$\HistoricalNote{*)}{For $\lambda^{\prime}$ clearly divides all of $A,B,C$. If it were not the \emph{greatest} common divisor, that divisor would be greater than $\lambda^{\prime}$. But, since this greatest common divisor divides $A,B,C$, it also divides $k\alpha A+k\beta B+\gamma C$, that is, $\lambda^{\prime}$: the greater divides the smaller. \emph{Q. E. A.} --- This follows even more easily from Article 18.}. Find numbers $k,\gamma$ such that $k\lambda+\gamma C=\lambda^{\prime}$; then $k\alpha A+k\beta B+\gamma C=\lambda^{\prime}$.
 
-On adding a fourth number $D$, let the greatest common divisor of $\lambda',D$, which is easily seen to be also the greatest common divisor of $A,B,C,D$, be $=\lambda''$, and put $k'\lambda'+\delta D=\lambda''$. Then $kk'\alpha A+kk'\beta B+k'\gamma C+\delta D=\lambda''$.
+On adding a fourth number $D$, let the greatest common divisor of $\lambda^{\prime},D$, which is easily seen to be also the greatest common divisor of $A,B,C,D$, be $=\lambda^{\prime\prime}$, and put $k^{\prime}\lambda^{\prime}+\delta D=\lambda^{\prime\prime}$. Then $kk^{\prime}\alpha A+kk^{\prime}\beta B+k^{\prime}\gamma C+\delta D=\lambda^{\prime\prime}$.
 
 \SourceLeaf{38}
 We can proceed in the same way however many other numbers are added.
@@ -118,18 +118,18 @@ x^\mu+ax^{\mu-1}+bx^{\mu-2}+cx^{\mu-3}\mathinner{\ldotp\ldotp\ldotp\ldotp\ldotp}
 
 There is clearly a fractional term in $(P)$ whose denominator contains a \emph{higher} power of $p$ than the denominators of all preceding fractional terms, and a power \emph{no lower} than the denominators of all following terms. Let this term be $=Gx^g$, and let the number of factors of $p$ in the denominator of $G$ be $=t$. There is a similar term in $\frac{(Q)}{p}$; let it be $=\varGamma x^\gamma$, and let the number of factors of $p$ in the denominator of $\varGamma$ be $=\tau$. Clearly $t+\tau$ is at least $=2$. With these preparations, the term $x^{g+\gamma}$ in the product of $(P)$ and $(Q)$ has a fractional coefficient whose denominator contains $t+\tau-1$ factors of $p$. The proof is as follows.
 
-In $(P)$, let the terms preceding $Gx^g$ be ${}'Gx^{g+1}$, ${}''Gx^{g+2}$ etc., and those following it $G'x^{g-1}$, $G''x^{g-2}$ etc. Similarly, in $\frac{(Q)}{p}$, let $\varGamma x^\gamma$ be preceded by ${}'\varGamma x^{\gamma+1}$, ${}''\varGamma x^{\gamma+2}$ etc. and followed by $\varGamma'x^{\gamma-1}$, $\varGamma''x^{\gamma-2}$ etc. Then, in the product of $(P)$, $\frac{(Q)}{p}$, the coefficient of $x^{g+\gamma}$ is
+In $(P)$, let the terms preceding $Gx^g$ be ${}^{\prime}Gx^{g+1}$, ${}^{\prime\prime}Gx^{g+2}$ etc., and those following it $G^{\prime}x^{g-1}$, $G^{\prime\prime}x^{g-2}$ etc. Similarly, in $\frac{(Q)}{p}$, let $\varGamma x^\gamma$ be preceded by ${}^{\prime}\varGamma x^{\gamma+1}$, ${}^{\prime\prime}\varGamma x^{\gamma+2}$ etc. and followed by $\varGamma^{\prime}x^{\gamma-1}$, $\varGamma^{\prime\prime}x^{\gamma-2}$ etc. Then, in the product of $(P)$, $\frac{(Q)}{p}$, the coefficient of $x^{g+\gamma}$ is
 
 \[
 \begin{aligned}
-&=G\varGamma+{}'G\varGamma'+{}''G\varGamma''+\text{etc.}\\
-&\phantom{=G\varGamma}\mathord{+}{}'\varGamma G'+{}''\varGamma G''+\text{etc.}
+&=G\varGamma+{}^{\prime}G\varGamma^{\prime}+{}^{\prime\prime}G\varGamma^{\prime\prime}+\text{etc.}\\
+&\phantom{=G\varGamma}\mathord{+}{}^{\prime}\varGamma G^{\prime}+{}^{\prime\prime}\varGamma G^{\prime\prime}+\text{etc.}
 \end{aligned}
 \]
 
-The term $G\varGamma$ is a fraction whose denominator, in lowest terms, contains $t+\tau$ factors of $p$. If fractional, the other terms have fewer factors of $p$ in their denominators, since each is a product of two factors, one involving no more than $t$ and the other fewer than $\tau$ factors of $p$, or one no more than $\tau$ and the other fewer than $t$. Thus $G\varGamma$ has the form $\frac{e}{fp^{t+\tau}}$, and the sum of the remaining terms has the form $\frac{e'}{f'p^{t+\tau-\delta}}$, where $\delta$ is positive and $e,f,f'$ are free of the factor $p$. Their total sum is therefore $=\frac{ef'+e'fp^\delta}{ff'p^{t+\tau}}$. Its numerator is not divisible by $p$, so no reduction can leave fewer than $t+\tau$ such factors in the denominator. The coefficient of $x^{g+\gamma}$ in the product of $(P),(Q)$ is consequently
+The term $G\varGamma$ is a fraction whose denominator, in lowest terms, contains $t+\tau$ factors of $p$. If fractional, the other terms have fewer factors of $p$ in their denominators, since each is a product of two factors, one involving no more than $t$ and the other fewer than $\tau$ factors of $p$, or one no more than $\tau$ and the other fewer than $t$. Thus $G\varGamma$ has the form $\frac{e}{fp^{t+\tau}}$, and the sum of the remaining terms has the form $\frac{e^{\prime}}{f^{\prime}p^{t+\tau-\delta}}$, where $\delta$ is positive and $e,f,f^{\prime}$ are free of the factor $p$. Their total sum is therefore $=\frac{ef^{\prime}+e^{\prime}fp^\delta}{ff^{\prime}p^{t+\tau}}$. Its numerator is not divisible by $p$, so no reduction can leave fewer than $t+\tau$ such factors in the denominator. The coefficient of $x^{g+\gamma}$ in the product of $(P),(Q)$ is consequently
 
-\[=\frac{ef'+e'fp^\delta}{ff'p^{t+\tau-1}}.\]
+\[=\frac{ef^{\prime}+e^{\prime}fp^\delta}{ff^{\prime}p^{t+\tau-1}}.\]
 
 \noindent\emph{that is, a fraction} whose denominator contains $t+\tau-1$ factors of $p$.\par
 \noindent\mbox{\emph{Q. E. D.}}
@@ -150,19 +150,19 @@ If anyone denies this, suppose that there are congruences of various degrees $m,
 
 \noindent therefore has at least $m+1$ roots, say $x\equiv\alpha,x\equiv\beta,x\equiv\gamma$ etc. We may suppose all the numbers $\alpha,\beta,\gamma$ etc. positive and smaller than $p$, with $\alpha$ the least. Substitute for $x$ the expression $y+\alpha$, so that the given congruence becomes
 
-\[A'y^m+B'y^{m-1}+C'y^{m-2}....+M'y+N'\equiv0\]
+\[A^{\prime}y^m+B^{\prime}y^{m-1}+C^{\prime}y^{m-2}....+M^{\prime}y+N^{\prime}\equiv0\]
 
-Clearly this is satisfied by setting $y\equiv0$, or $\equiv\beta-\alpha$, or $\equiv\gamma-\alpha$, etc. All these roots are distinct, and their number is $=m+1$. Since $y\equiv0$ is a root, $N'$ must be divisible by $p$. So the expression
+Clearly this is satisfied by setting $y\equiv0$, or $\equiv\beta-\alpha$, or $\equiv\gamma-\alpha$, etc. All these roots are distinct, and their number is $=m+1$. Since $y\equiv0$ is a root, $N^{\prime}$ must be divisible by $p$. So the expression
 
-\[y(A'y^{m-1}+B'y^{m-2}+\text{etc.}+M')\text{ is }\equiv0\ (\mathrm{mod.}p),\]
+\[y(A^{\prime}y^{m-1}+B^{\prime}y^{m-2}+\text{etc.}+M^{\prime})\text{ is }\equiv0\ (\mathrm{mod.}p),\]
 
 \noindent when $y$ is assigned one of the $m$ values $\beta-\alpha,\gamma-\alpha$ etc., all of which are $>0$ and $<p$. In each of these cases, therefore, we also have
 
-\[A'y^{m-1}+B'y^{m-2}+\text{etc.}+M'\text{ is }\equiv0\ \text{(Article 22)}\]
+\[A^{\prime}y^{m-1}+B^{\prime}y^{m-2}+\text{etc.}+M^{\prime}\text{ is }\equiv0\ \text{(Article 22)}\]
 
-\noindent\emph{that is}, the congruence \qquad $A'y^{m-1}+B'y^{m-2}+\text{etc.}+M'\equiv0$
+\noindent\emph{that is}, the congruence \qquad $A^{\prime}y^{m-1}+B^{\prime}y^{m-2}+\text{etc.}+M^{\prime}\equiv0$
 
-\noindent of degree $m-1$ has $m$ roots and so contradicts our theorem. For $A'$ is clearly $=A$ and therefore not divisible by $p$, as required. Yet we assumed that every congruence of degree lower than $m$ satisfies the theorem. \mbox{\emph{Q. E. A.}}
+\noindent of degree $m-1$ has $m$ roots and so contradicts our theorem. For $A^{\prime}$ is clearly $=A$ and therefore not divisible by $p$, as required. Yet we assumed that every congruence of degree lower than $m$ satisfies the theorem. \mbox{\emph{Q. E. A.}}
 
 \SourceLeaf{42}
 

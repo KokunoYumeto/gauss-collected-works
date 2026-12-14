@@ -1,0 +1,78 @@
+original data row	original event SHA-256	statement id	original type	canonical type	reason
+8136	38ffa54d8e16237238ddafaf378a7fefceeab19402162001f07c65bb589f1b1a	C3-I64-AB-COMPUTE	computation supporting source-slip reading	computation or formal certificate	finite residue/order computation
+8195	4e9dd3d24da8db7ef3e0cb432a237a6ac23df8583a5007f0500c3004e83ef221	C3-I-TEX-ENV	build environment check	computation or formal certificate	actual engine and font compilation
+8197	11ecf4c285da58531ac54e066c44935a89fe38f79ecc7ada6b2dcd1aeb530b1d	C3-I-EARLY-FLAGS-AUDIT	record and edit audit	used and rechecked in this run	inspection of exact records and edit counterparts
+8199	55951f1d50b3545e3989939d44677788beefa07c836d9a8457bdbd0dbe512618	P0849	paired translation accounting audit	used and rechecked in this run	inspection of physical edit ownership
+8200	26bf26f9e19fb05102e56209f4d40c178e630bd11f424643d190a98d0b18cda0	P0850	paired translation accounting audit	used and rechecked in this run	inspection of physical edit ownership
+8234	df9344b911ee0af72d52e4a8d52f1c60668bbb94af1c8feaa7c3337ecfe94583	C3-I-BETA-FONT	rendered glyph check	targeted proof check	actual visual glyph comparison
+8281	81550df65a0cc9eeec0bdfe95c13322e9467a2fd55ed9a602116b2421f3389dc	C3-I-BARE-ROOT-BOX	notation check	computation or formal certificate	exact TeX box and node comparison
+8283	15ab3974209a13e337dbf35e734bca8e15d909989b4cacacd310e6979b71f164	C3-BUILD-I-original	build	computation or formal certificate	actual compiler execution and diagnostic counts
+8284	797987c90a2f7b342d7b4861a1fbea4f8aad0b678a498761339031510341d799	C3-BUILD-I-english	build	computation or formal certificate	actual compiler execution and diagnostic counts
+8285	fe3d681f849b956a192c8696dde8da42d4c569efa7e906eb66e78f17f3f468ba	C3-BUILD-I-german	build	computation or formal certificate	actual compiler execution and diagnostic counts
+8301	d594f3f2a240689d11b911269466730cd27a73bb20c23336017559e38e521ff6	C3-BUILD-I-original	build	computation or formal certificate	actual compiler execution and diagnostic counts
+8302	9ce298d7dbf590308b3d29954aa4d0000e3bb4554e535f914ffc959d4a5b892d	C3-BUILD-I-english	build	computation or formal certificate	actual compiler execution and diagnostic counts
+8303	92549c6c0accb8d0477970c93a24223e977c9f191d236ca0d1b8b22e5b7d0042	C3-BUILD-I-german	build	computation or formal certificate	actual compiler execution and diagnostic counts
+8307	c8b813a2db6890a87f6ec02114c0ae5f0f5e9c881439b8e3f2ca45f8a4657243	C3-I-EN-REVIEW-087	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8308	0223203a912a7bf974e7430d401e4be6d55e7507fc1a0791c669aad2bf2d3e4b	C3-I-EN-REVIEW-088	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8309	153e886af4b3663bc6427596c0b83a47fb3986beb600baf9cc9da40d9ea88e35	C3-I-EN-REVIEW-127	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8311	25909153d5b41c769b7facdbb8b3b7a85e453f10821afa0f223486cea6ff0bc4	C3-BUILD-I-original	build	computation or formal certificate	actual compiler execution and diagnostic counts
+8312	569e1b780b339bea8da17a362990c7cdc84f7de9c94ff15977462b413b26c939	C3-BUILD-I-english	build	computation or formal certificate	actual compiler execution and diagnostic counts
+8313	e0f1031bea3b449e956a7b5a0bf583c3651c26e86a116f411d3e91ffe62a8941	C3-BUILD-I-german	build	computation or formal certificate	actual compiler execution and diagnostic counts
+8314	9cdd6f98b39d3af8944e4abdbcedb6f4fa6ea4efeca657c11ad2e1219715da1b	C3-I-EN-REVIEW-152	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8315	5099ed5397fd7bf94551abd54143707088c714c03f92e8a617919c40c3f05ca1	C3-I-EN-REVIEW-156	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8316	3735fa980154cdb47ec84945c83ce4661aa718888428009da41688bd3e89e249	C3-I-EN-REVIEW-362	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8317	bb6fcbe4eda4c98a7df378bf5264ad06639ba384b2c3bb0740b4e91e7859fcb8	C3-I-EN-REVIEW-363	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8318	26dc089adc2d36244506a05ff2c08d8768b6c692a8540bfa9ebb2bdab131f8e3	C3-I-EN-REVIEW-390	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8319	b41e7498fb6033f706e3ac70fba71ccf170b2df004a802e667fae4b38838a81b	C3-I-EN-REVIEW-424	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8321	932b2c43752a3d7be749644dcaaa9da4120d73c8f9260d127315d8395b1d69c0	C3-I-EN-REVIEW-435	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8322	6977d50755550b7d30f4f04bb433c73ffe97eeca6e9a59c2fd5273c4fab5078b	C3-I-EN-REVIEW-437	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8323	7d4c1c8ec15c90d9a5d1184b22f76308a5af74cc1853b473de79c2cdda69b040	C3-I-EN-REVIEW-438	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8324	d993d5ccbd31ec8607d26c1b6ea2fe257740071a662ea951bcd7666cc55e07e6	C3-I-EN-REVIEW-455	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8327	367aa76601cbb29833684cb58ce9ed0830b2b2e46f7b22b9e04e77c09cccdd1c	C3-I-EN-REVIEW-456	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8328	7466a62eab498097ae0a3939c87db1fc9df2b60d2778a1a73b50a13275ecc05b	C3-I-EN-REVIEW-457	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8330	358edc959f3f3beb3025b44b5f22991ae8647dfe619474b8f1d57ec4a72e548d	C3-I-EN-REVIEW-458	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8331	98acec9afe8580762d925cb52f156e787dc6af9c87fed242967a41505fde6522	C3-I-EN-REVIEW-459	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8332	d36a852e3c4cc45f6eeda4891e84a8b4831608a3e3adcb7ee38183654ed8266f	C3-I-EN-REVIEW-463	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8333	88f804b95e6f07a3e3d8b980994d06d3140481fde26e6fd9fc3131c588b938f2	C3-I-DE-PDF-REVIEW	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8334	9bb21429a21bd5c609a0464ba9a46a6427961c2717c924a79406c06792da7149	C3-I-RELEASE-DIAGNOSTICS-FINAL457	release diagnostic	computation or formal certificate	actual checker execution with scoped counts
+8335	9870cf2c0d991f26c34f1a184756286db4c385298740fd5b2f660444047bb155	C3-I-EN-REVIEW-477	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8336	e16cd8a84280f9aaebbdcc4296e9c09efb3a213da899ec9b972d8b238a6fde6b	C3-I-EN-REVIEW-CURRENT-HASH	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8337	4875b3cb9d37eec98c63bae052560049efa120e657bf99c2e4cd6933b22d5425	C3-I-EARLY-CROP-RECEIPT	evidence identity receipt	computation or formal certificate	exact evidence file identities and hashes
+8340	e1e9bdc6f1be25a80ff492595e2d87432917c644f2d498ff9c269d209f8f2f7d	C3-II-FIGURE-NOTES	note file reading	targeted proof check	actual whole note-file reading for marked places
+8402	bc6cd0f20474516b8de696a55e0fa702adac775fc9c6938f5a6df24606685a37	C3-II-ZERO-READ	native glyph reading	targeted proof check	actual source-crop reading
+8405	daa9cb789683eb02da49c4564d9ad9bfffe9f0c61583c78c92051e90eaf706a0	P0755	independent source glyph check	computation or formal certificate	independent exact-fragment inverse and forward verification; prior native readings remain separately recorded
+8409	577af0dab838e62946c001bddbb798056af1da3e9a3bb292f62b87611d0700ef	C3-II327-DECIDENT	refuted, with refined statement C3-II327-DECIDENT-COMPUTE	refuted, with the refined statement's id	the refined statement id C3-II327-DECIDENT-COMPUTE is retained verbatim in the original outcome
+8410	9a4e74de6a646cc747d226c374c01ae180f949337bb1227ad6e1f53137179b24	P0755	source glyph correction	computation or formal certificate	exact bounded text transaction and inverse byte check
+8412	3a089d6d7a6b56070b8bc756d6ccb02b1edf7d798553a02fcc68effaf69e98e6	P0517	independent source glyph check	computation or formal certificate	independent exact-fragment inverse and forward verification; prior native readings remain separately recorded
+8421	4a94df71c2fa4efa37a16026aa0e552b73aced628a883b3d62c8839cfa85b155	P0517	notation transaction	computation or formal certificate	exact section transformation with inverse and forward certificates
+8425	fe7ecf13f7cbf3da574727acb829d22ef45009d96cf757bc36cb60a3379f42aa	P0571	notation transaction	computation or formal certificate	exact section transformation with inverse and forward certificates
+8429	f749bb3ba43ae7e7be88d145c3183878cd3ef55883294c3a83d897d52087b01f	P0623	notation transaction	computation or formal certificate	exact section transformation with inverse and forward certificates
+8433	65f125cc751ccc1b411e57f75e23a3fe87a81d951241babf099bee016148c60c	P0662	notation transaction	computation or formal certificate	exact section transformation with inverse and forward certificates
+8437	02730d0acb0bd54c18a3820e6c01f1e3ab8fec047c98f55024204945699dd154	P0681	notation transaction	computation or formal certificate	exact section transformation with inverse and forward certificates
+8441	f7a68c38e055897040a046e9ea076b624808237c7d1cc2c5bddf2de6e54375ad	P0693	notation transaction	computation or formal certificate	exact section transformation with inverse and forward certificates
+8445	cac65b090f7f63a5e6cd52537c413a78be97deda4c10cef3f1dbbed4375e4d4c	P0755	notation transaction	computation or formal certificate	exact section transformation with inverse and forward certificates
+8449	676e99e64799fb88a2ccac31f8e9de4f7cdf7ae6a6df4017e29860e62ad9b4d4	P0705	notation transaction	computation or formal certificate	exact section transformation with inverse and forward certificates
+8469	8aadbe7d3a94a544a33e0a739d043d73cbe3e24f2e1642172ce4a297c21b09d1	C3-II-NOTATION-SECONDARY-LINKAGE	record audit	used and rechecked in this run	inspection and linkage of already existing evidence
+8476	573ca18d2aeb867f5be2b27a9c60b9a49c76ce4f5f7eef0bd4719e071c21a49f	C3-II-DE-NOTATION-REVIEW-021	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8477	9afc30bf4039bcfc2a92e793a86ef3998b8ddfab5da22192ba4df8d7d4e8c6e5	C3-II-DE-NOTATION-REVIEW-072	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8478	70d0ed04417af04b4e71c3a8b00fab7274b15d754075b7db9e3b1bb65cad9de9	C3-II-DE-NOTATION-REVIEW-086	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8480	94ac94a7aeef044a488dbd1b842c2c17952ce1549f0fbd422d95a6074da77845	C3-II-DE-NOTATION-REVIEW-091	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8481	db1362c2a64568550a3167dbe3c66c3dea570a050f5f93ac3d5dbbd4dca115af	C3-II-DE-NOTATION-REVIEW-129	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8482	ecd5a8ee6a7c3ff01bbd23e27648ca3850c3fd02ea29d4dbdb93fbc8daf72bf2	C3-II-DE-NOTATION-REVIEW-165	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8483	eda837b053b2349824a6f7012e244911487a55ab74659b348833cbaf58250489	C3-II-DE-NOTATION-REVIEW-216	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8484	ed446b43960768dd957c525b946fcb708f715adb1feaf055cbe031a4958ea645	C3-II-DE-NOTATION-REVIEW-237	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8486	13b340e752accd051bb6e9a8d17a05483fc5cc7a8baa2a213fcb1555d402bd3b	C3-II-DE-NOTATION-REVIEW-255	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8487	fdcb60db67aeb13fe49b43570a8ed44d47a0650debff6af28ebaf6cc337993aa	C3-II-DE-NOTATION-REVIEW-256	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8488	d44e4b49ee3ac6627abe9b1d48d3c072e48be84c310c437925c35219b40673cc	C3-II-DE-NOTATION-REVIEW-265	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8489	9088a986fcb75c1d0a788b148c146f79aaf026315925cf43b56d7332b1c194d5	C3-II-DE-NOTATION-REVIEW-272	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8490	ed61e899feee2f496a8c9f0f268033fcf49e733da1ef47e33757ec3df59ddf33	C3-II-DE-NOTATION-REVIEW-276	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8491	3be61f316d659799497017f1ce19bac799f9e5d4466040c59b6bf7e0bf83456c	C3-II-DE-NOTATION-REVIEW-277	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8493	913fca3409e7020fc330dbb13bd408742d20c500b35a2ece04e9397572e81a77	C3-II-FIGURE-PDF-REVIEW	targeted PDF figure check	targeted proof check	actual displayed figure/native comparison
+8494	8b95978f933c82c88fcb915a66c58bf6efa6249a89a412c246cf66c15dade2c8	C3-II-DE-NOTATION-REVIEW-303	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8495	57a5f9fdc3f8a4a2f6bf2e415a31fd5592ad186080636b09ee77ac88de2e79f5	C3-II-DE-NOTATION-REVIEW-315	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8497	9117fc09549daeda4eff8e7293ac148e563079a4f3d31a80ec831a59582f7b9a	C3-II-DE-NOTATION-REVIEW-353	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8498	9d31271a5d0c075afca827587274eeb47088a1a085604075d9ffc690b27ab714	C3-II-DE-NOTATION-REVIEW-364	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8499	90bb2e5b89377ce15a44f4659cff1e718a638da3c980ff04847430e97bccf39a	C3-II-DE-NOTATION-REVIEW-365	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8500	0e044e640f717ede59393b722f0e5cd5b97f7502aa54118a09a619659b9d6194	C3-II-DE-NOTATION-REVIEW-404	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8501	f07dd3e798f19523b9636b3f7c56ac438ec96f8e90e95edbce60929389f854e4	C3-II-DE-NOTATION-REVIEW-COMPLETE	rendered PDF comparison	targeted proof check	actual displayed PDF/native comparison
+8504	47aab6613a3110e933c0817098a02e7fd2623f3933a883a32d2e725fccf486a3	C3-II-A0002-PDF-REVIEW	targeted PDF retained-slip check	targeted proof check	actual displayed printed-slip/native comparison

@@ -9,26 +9,26 @@ Wir betrachten das Produkt aus $m(m-1)$ Faktoren
 &\text{usw.}
 \end{aligned}
 \]
-das wir mit $\pi$ bezeichnen. Da es die Unbestimmten $a,b,c$ usw. symmetrisch enthält, nehmen wir an, es sei auf die Form eines Polynoms in $\lambda',\lambda'',\lambda'''$ usw. gebracht. Dieses Polynom gehe in $p$ über, wenn anstelle von $\lambda',\lambda'',\lambda'''$ usw. jeweils $l',l'',l'''$ usw. eingesetzt werden. Danach nennen wir $p$ die \textit{Determinante} des Polynoms
+das wir mit $\pi$ bezeichnen. Da es die Unbestimmten $a,b,c$ usw. symmetrisch enthält, nehmen wir an, es sei auf die Form eines Polynoms in $\lambda^{\prime},\lambda^{\prime\prime},\lambda^{\prime\prime\prime}$ usw. gebracht. Dieses Polynom gehe in $p$ über, wenn anstelle von $\lambda^{\prime},\lambda^{\prime\prime},\lambda^{\prime\prime\prime}$ usw. jeweils $l^{\prime},l^{\prime\prime},l^{\prime\prime\prime}$ usw. eingesetzt werden. Danach nennen wir $p$ die \textit{Determinante} des Polynoms
 \[
-y=x^m-l'x^{m-1}+l''x^{m-2}-l'''x^{m-3}+\text{usw.}
+y=x^m-l^{\prime}x^{m-1}+l^{\prime\prime}x^{m-2}-l^{\prime\prime\prime}x^{m-3}+\text{usw.}
 \]
 \SourceLeaf{046}
 So haben wir zum Beispiel für $m=2$
 \[
-p=-{l'}^2+4l''
+p=-{l^{\prime}}^2+4l^{\prime\prime}
 \]
 Ebenso findet man für $m=3$
 \[
-p=-{l'}^2{l''}^2+4{l'}^3l'''+4{l''}^3-18l'l''l'''+27{l'''}^2
+p=-{l^{\prime}}^2{l^{\prime\prime}}^2+4{l^{\prime}}^3l^{\prime\prime\prime}+4{l^{\prime\prime}}^3-18l^{\prime}l^{\prime\prime}l^{\prime\prime\prime}+27{l^{\prime\prime\prime}}^2
 \]
-Die Determinante des Polynoms $y$ ist also ein Polynom in den Koeffizienten $l',l'',l'''$ usw., das durch die Substitutionen $l'=\lambda',l''=\lambda'',l'''=\lambda'''$ usw. in das Produkt aus allen Differenzen zwischen je zweien der Größen $a,b,c$ usw. übergeht. Im Fall $m=1$, wenn also nur eine einzige Unbestimmte $a$ und daher überhaupt keine Differenz vorhanden ist, empfiehlt es sich, die Zahl 1 selbst als Determinante des Polynoms $y$ anzunehmen.
+Die Determinante des Polynoms $y$ ist also ein Polynom in den Koeffizienten $l^{\prime},l^{\prime\prime},l^{\prime\prime\prime}$ usw., das durch die Substitutionen $l^{\prime}=\lambda^{\prime},l^{\prime\prime}=\lambda^{\prime\prime},l^{\prime\prime\prime}=\lambda^{\prime\prime\prime}$ usw. in das Produkt aus allen Differenzen zwischen je zweien der Größen $a,b,c$ usw. übergeht. Im Fall $m=1$, wenn also nur eine einzige Unbestimmte $a$ und daher überhaupt keine Differenz vorhanden ist, empfiehlt es sich, die Zahl 1 selbst als Determinante des Polynoms $y$ anzunehmen.
 
 \Needspace{8\baselineskip}Bei der Festlegung des Begriffs der Determinante mussten die Koeffizienten des Polynoms $y$ als unbestimmte Größen betrachtet werden. Die Determinante eines Polynoms mit bestimmten Koeffizienten,
 \[
-Y=x^m-L'x^{m-1}+L''x^{m-2}-L'''x^{m-3}+\text{usw.}
+Y=x^m-L^{\prime}x^{m-1}+L^{\prime\prime}x^{m-2}-L^{\prime\prime\prime}x^{m-3}+\text{usw.}
 \]
-ist eine bestimmte Zahl $P$, nämlich der Wert des Polynoms $p$ für $l'=L',l''=L''$, $l'''=L'''$ usw. Nehmen wir also an, $Y$ lasse sich in lineare Faktoren zerlegen,
+ist eine bestimmte Zahl $P$, nämlich der Wert des Polynoms $p$ für $l^{\prime}=L^{\prime},l^{\prime\prime}=L^{\prime\prime}$, $l^{\prime\prime\prime}=L^{\prime\prime\prime}$ usw. Nehmen wir also an, $Y$ lasse sich in lineare Faktoren zerlegen,
 \[
 Y=(x-A)(x-B)(x-C)\, .\, .\, .\, .\, .
 \]
@@ -36,7 +36,7 @@ oder $Y$ entstehe aus
 \[
 \upsilon=(x-a)(x-b)(x-c)\, .\, .\, .\, .\, .
 \]
-indem man $a=A,b=B,c=C$ usw. setzt, sodass dieselben Substitutionen $\lambda',\lambda'',\lambda'''$ usw. jeweils in $L',L'',L'''$ usw. überführen, so ist $P$ offenbar gleich dem Produkt aus den Faktoren
+indem man $a=A,b=B,c=C$ usw. setzt, sodass dieselben Substitutionen $\lambda^{\prime},\lambda^{\prime\prime},\lambda^{\prime\prime\prime}$ usw. jeweils in $L^{\prime},L^{\prime\prime},L^{\prime\prime\prime}$ usw. überführen, so ist $P$ offenbar gleich dem Produkt aus den Faktoren
 \[
 \begin{aligned}
 &(A-B)(A-C)(A-D)\, .\, .\, .\, .\, .\\
@@ -46,27 +46,27 @@ indem man $a=A,b=B,c=C$ usw. setzt, sodass dieselben Substitutionen $\lambda',\l
 &\text{usw.}
 \end{aligned}
 \]
-Ist also $P=0$, so müssen sich unter den Größen $A,B,C$ usw. wenigstens zwei gleiche befinden; ist dagegen nicht $P=0$, so sind sämtliche Größen $A,B,C$ usw. notwendig ungleich. Nun bemerken wir: Setzt man $\frac{\mathrm dY}{\mathrm dx}=Y'$, oder
+Ist also $P=0$, so müssen sich unter den Größen $A,B,C$ usw. wenigstens zwei gleiche befinden; ist dagegen nicht $P=0$, so sind sämtliche Größen $A,B,C$ usw. notwendig ungleich. Nun bemerken wir: Setzt man $\frac{\mathrm dY}{\mathrm dx}=Y^{\prime}$, oder
 
 \SourceLeaf{047}
 \[
-\begin{gathered}Y'=mx^{m-1}-(m-1)L'x^{m-2}+(m-2)L''x^{m-3}\\-(m-3)L'''x^{m-4}+\text{usw.}\end{gathered}
+\begin{gathered}Y^{\prime}=mx^{m-1}-(m-1)L^{\prime}x^{m-2}+(m-2)L^{\prime\prime}x^{m-3}\\-(m-3)L^{\prime\prime\prime}x^{m-4}+\text{usw.}\end{gathered}
 \]
 so gilt
 \[
 \begin{aligned}
-Y'={}&(x-B)(x-C)(x-D)\, .\, .\, .\, .\, .\\
+Y^{\prime}={}&(x-B)(x-C)(x-D)\, .\, .\, .\, .\, .\\
 &+(x-A)(x-C)(x-D)\, .\, .\, .\, .\, .\\
 &+(x-A)(x-B)(x-D)\, .\, .\, .\, .\, .\\
 &+(x-A)(x-B)(x-C)\, .\, .\, .\, .\, .\\
 &+\text{usw.}
 \end{aligned}
 \]
-\Needspace{16\baselineskip}Sind also zwei der Größen $A,B,C$ usw. gleich, etwa $A=B$, so ist $Y'$ durch $x-A$ teilbar; mit anderen Worten, $Y$ und $Y'$ enthalten den gemeinsamen Teiler $x-A$. Nimmt man umgekehrt an, $Y'$ habe mit $Y$ irgendeinen gemeinsamen Teiler, so muss $Y'$ einen der linearen Faktoren $x-A,x-B,x-C$ usw. enthalten, etwa den ersten, $x-A$. Dies kann offenbar nur geschehen, wenn $A$ einer der übrigen Größen $B,C,D$ usw. gleich ist. Aus alledem erhalten wir also zwei \textsc{Sätze}:
+\Needspace{16\baselineskip}Sind also zwei der Größen $A,B,C$ usw. gleich, etwa $A=B$, so ist $Y^{\prime}$ durch $x-A$ teilbar; mit anderen Worten, $Y$ und $Y^{\prime}$ enthalten den gemeinsamen Teiler $x-A$. Nimmt man umgekehrt an, $Y^{\prime}$ habe mit $Y$ irgendeinen gemeinsamen Teiler, so muss $Y^{\prime}$ einen der linearen Faktoren $x-A,x-B,x-C$ usw. enthalten, etwa den ersten, $x-A$. Dies kann offenbar nur geschehen, wenn $A$ einer der übrigen Größen $B,C,D$ usw. gleich ist. Aus alledem erhalten wir also zwei \textsc{Sätze}:
 
-I. \textit{Ist die Determinante des Polynoms $Y$ $=0$, so hat $Y$ gewiss mit $Y'$ einen gemeinsamen Teiler; haben also $Y$ und $Y'$ keinen gemeinsamen Teiler, so kann die Determinante des Polynoms $Y$ nicht $=0$ sein.}
+I. \textit{Ist die Determinante des Polynoms $Y$ $=0$, so hat $Y$ gewiss mit $Y^{\prime}$ einen gemeinsamen Teiler; haben also $Y$ und $Y^{\prime}$ keinen gemeinsamen Teiler, so kann die Determinante des Polynoms $Y$ nicht $=0$ sein.}
 
-II. \textit{Ist die Determinante des Polynoms $Y$ nicht $=0$, so können $Y$ und $Y'$ gewiss keinen gemeinsamen Teiler haben; oder, wenn $Y$ und $Y'$ einen gemeinsamen Teiler haben, muss die Determinante des Polynoms $Y$ notwendig $=0$ sein.}
+II. \textit{Ist die Determinante des Polynoms $Y$ nicht $=0$, so können $Y$ und $Y^{\prime}$ gewiss keinen gemeinsamen Teiler haben; oder, wenn $Y$ und $Y^{\prime}$ einen gemeinsamen Teiler haben, muss die Determinante des Polynoms $Y$ notwendig $=0$ sein.}
 
 \SecondArticle{7}
 Doch ist sorgfältig zu beachten, dass die ganze Kraft dieses sehr einfachen Beweises auf der Annahme beruht, das Polynom $Y$ lasse sich in lineare Faktoren zerlegen. Gerade hier, wo die allgemeine Möglichkeit dieser Zerlegung bewiesen werden soll, wäre diese Annahme nichts anderes als eine Vorwegnahme des zu Beweisenden. Dennoch haben sich nicht alle, die analytische Beweise des Hauptsatzes versucht haben, vor genau solchen Fehlschlüssen gehütet. Den Ursprung dieses täuschenden Anscheins haben wir schon in der Formulierung der Untersuchung selbst bemerkt: Alle haben nur nach der \textit{Form} der Wurzeln von Gleichungen gefragt, während sie deren voreilig angenommene \textit{Existenz} hätten beweisen müssen. Doch ist über dieses Vorgehen, das sich allzu weit von Strenge und Klarheit entfernt, schon in der oben angeführten Abhandlung genug gesagt worden. Wir werden daher nun die Sätze des vorigen Artikels,
@@ -84,33 +84,33 @@ Wir bezeichnen mit $\rho$ die Funktion
 &+\text{usw.}
 \end{aligned}
 \]
-die, weil $\pi$ durch jeden einzelnen Nenner teilbar ist, ein Polynom in den Unbestimmten $x,a,b,c$ usw. ist. Ferner setzen wir $\frac{\mathrm d\upsilon}{\mathrm dx}=\upsilon'$, sodass gilt
+die, weil $\pi$ durch jeden einzelnen Nenner teilbar ist, ein Polynom in den Unbestimmten $x,a,b,c$ usw. ist. Ferner setzen wir $\frac{\mathrm d\upsilon}{\mathrm dx}=\upsilon^{\prime}$, sodass gilt
 \[
 \begin{aligned}
-\upsilon'={}&(x-b)(x-c)(x-d)\, .\, .\, .\, .\, .\\
+\upsilon^{\prime}={}&(x-b)(x-c)(x-d)\, .\, .\, .\, .\, .\\
 &+(x-a)(x-c)(x-d)\, .\, .\, .\, .\, .\\
 &+(x-a)(x-b)(x-d)\, .\, .\, .\, .\, .\\
 &+(x-a)(x-b)(x-c)\, .\, .\, .\, .\, .\\
 &+\text{usw.}
 \end{aligned}
 \]
-Für $x=a$ gilt offenbar $\rho\upsilon'=\pi$. Daraus schließen wir, dass das Polynom $\pi-\rho\upsilon'$ identisch durch $x-a$ und ebenso durch $x-b,x-c$ usw. sowie durch ihr Produkt $\upsilon$ teilbar ist. Setzen wir also
+Für $x=a$ gilt offenbar $\rho\upsilon^{\prime}=\pi$. Daraus schließen wir, dass das Polynom $\pi-\rho\upsilon^{\prime}$ identisch durch $x-a$ und ebenso durch $x-b,x-c$ usw. sowie durch ihr Produkt $\upsilon$ teilbar ist. Setzen wir also
 \[
-\frac{\pi-\rho\upsilon'}{\upsilon}=\sigma
+\frac{\pi-\rho\upsilon^{\prime}}{\upsilon}=\sigma
 \]
-so ist $\sigma$ ein Polynom in den Unbestimmten $x,a,b,c$ usw., das wie $\rho$ hinsichtlich der Unbestimmten $a,b,c$ usw. symmetrisch ist. Es lassen sich daher zwei Polynome $r,s$ in den Unbestimmten $x,l',l'',l'''$ usw. finden, die durch die Substitutionen $l'=\lambda',l''=\lambda'',l'''=\lambda'''$ usw. jeweils in $\rho,\sigma$ übergehen. Bezeichnen wir nun entsprechend das Polynom
+so ist $\sigma$ ein Polynom in den Unbestimmten $x,a,b,c$ usw., das wie $\rho$ hinsichtlich der Unbestimmten $a,b,c$ usw. symmetrisch ist. Es lassen sich daher zwei Polynome $r,s$ in den Unbestimmten $x,l^{\prime},l^{\prime\prime},l^{\prime\prime\prime}$ usw. finden, die durch die Substitutionen $l^{\prime}=\lambda^{\prime},l^{\prime\prime}=\lambda^{\prime\prime},l^{\prime\prime\prime}=\lambda^{\prime\prime\prime}$ usw. jeweils in $\rho,\sigma$ übergehen. Bezeichnen wir nun entsprechend das Polynom
 \[
-\begin{gathered}mx^{m-1}-(m-1)l'x^{m-2}+(m-2)l''x^{m-3}\\-(m-3)l'''x^{m-4}+\text{usw.}\end{gathered}
+\begin{gathered}mx^{m-1}-(m-1)l^{\prime}x^{m-2}+(m-2)l^{\prime\prime}x^{m-3}\\-(m-3)l^{\prime\prime\prime}x^{m-4}+\text{usw.}\end{gathered}
 \]
-also die Ableitung $\frac{\mathrm dy}{\mathrm dx}$, mit $y'$, sodass $y'$ durch dieselben
+also die Ableitung $\frac{\mathrm dy}{\mathrm dx}$, mit $y^{\prime}$, sodass $y^{\prime}$ durch dieselben
 \SourceLeaf{049}
-Substitutionen in $\upsilon'$ übergeht, so geht offenbar $p-sy-ry'$ durch dieselben Substitutionen in $\pi-\sigma\upsilon-\rho\upsilon'$, also in 0 über und muss daher schon für sich identisch verschwinden (Artikel 5). Wir haben somit die identische Gleichung
+Substitutionen in $\upsilon^{\prime}$ übergeht, so geht offenbar $p-sy-ry^{\prime}$ durch dieselben Substitutionen in $\pi-\sigma\upsilon-\rho\upsilon^{\prime}$, also in 0 über und muss daher schon für sich identisch verschwinden (Artikel 5). Wir haben somit die identische Gleichung
 \[
-p=sy+ry'
+p=sy+ry^{\prime}
 \]
-Nehmen wir nun an, durch die Substitution $l'=L',l''=L'',l'''=L'''$ usw. ergebe sich $r=R,s=S$, so gilt ebenfalls identisch
+Nehmen wir nun an, durch die Substitution $l^{\prime}=L^{\prime},l^{\prime\prime}=L^{\prime\prime},l^{\prime\prime\prime}=L^{\prime\prime\prime}$ usw. ergebe sich $r=R,s=S$, so gilt ebenfalls identisch
 \[
-P=SY+RY'
+P=SY+RY^{\prime}
 \]
-Da hier $S,R$ Polynome in $x$ sind, $P$ dagegen eine bestimmte Größe oder Zahl ist, folgt von selbst, dass $Y$ und $Y'$ keinen gemeinsamen Teiler haben können, wenn nicht $P=0$ ist. Dies ist genau der zweite Satz von Artikel 6.
+Da hier $S,R$ Polynome in $x$ sind, $P$ dagegen eine bestimmte Größe oder Zahl ist, folgt von selbst, dass $Y$ und $Y^{\prime}$ keinen gemeinsamen Teiler haben können, wenn nicht $P=0$ ist. Dies ist genau der zweite Satz von Artikel 6.
 

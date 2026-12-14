@@ -12,14 +12,14 @@ T={}&A\\
 \]
 oder
 \[\begin{aligned}
-T&=A+A'(t-1)+A''(t-1)(t-2)\\&+A'''(t-1)(t-2)(t-3)+\mathinner{.\,.}
+T&=A+A^{\prime}(t-1)+A^{\prime\prime}(t-1)(t-2)\\&+A^{\prime\prime\prime}(t-1)(t-2)(t-3)+\mathinner{.\,.}
 \end{aligned}\]
-wobei \(A',A'',A'''\) usw. nach dem folgenden Algorithmus berechnet werden
+wobei \(A^{\prime},A^{\prime\prime},A^{\prime\prime\prime}\) usw. nach dem folgenden Algorithmus berechnet werden
 \[
 \begin{array}{lll}
-A'=B-A,&B'=C-B,&C'=D-C\quad\text{usw.}\\
-2A''=B'-A',&2B''=C'-B',&2C''=D'-C'\quad\text{usw.}\\
-3A'''=B''-A'',&3B'''=C''-B'',&3C'''=D''-C''\quad\text{usw.}
+A^{\prime}=B-A,&B^{\prime}=C-B,&C^{\prime}=D-C\quad\text{usw.}\\
+2A^{\prime\prime}=B^{\prime}-A^{\prime},&2B^{\prime\prime}=C^{\prime}-B^{\prime},&2C^{\prime\prime}=D^{\prime}-C^{\prime}\quad\text{usw.}\\
+3A^{\prime\prime\prime}=B^{\prime\prime}-A^{\prime\prime},&3B^{\prime\prime\prime}=C^{\prime\prime}-B^{\prime\prime},&3C^{\prime\prime\prime}=D^{\prime\prime}-C^{\prime\prime}\quad\text{usw.}
 \end{array}
 \]
 usw. Diese Formel stimmt mit der üblichen Interpolationsformel durch Differenzen vollständig überein.
@@ -59,7 +59,7 @@ Liegt in diesem Fall \(t\) genau in der Mitte zwischen zwei aufeinanderfolgenden
 der zu verwendenden Glieder gewählt wird.
 
 \InterpolationArticle{9}
-\emph{Beispiele.} I. Es sei \(\log.\sin 24^{0}30'\) zu bestimmen, wenn die Logarithmen der Sinus für jeden einzelnen Grad vorliegen, wobei die vierten und höheren Differenzen vernachlässigt werden. In
+\emph{Beispiele.} I. Es sei \(\log.\sin 24^{0}30^{\prime}\) zu bestimmen, wenn die Logarithmen der Sinus für jeden einzelnen Grad vorliegen, wobei die vierten und höheren Differenzen vernachlässigt werden. In
 diesem Fall verwenden wir also nach den Regeln des vorhergehenden Artikels die Logarithmen der Sinus
 der Bögen \(23^{0},24^{0},25^{0},26^{0}\). Bezeichnen wir diese mit \(A,B,C,D\), so ergibt sich nach der Formel von Artikel 3 der gesuchte Logarithmus
 \SourceLeaf{287}
@@ -95,7 +95,7 @@ zu berücksichtigen sind. In den Pariser Ephemeriden stehen für den wahren Mitt
 \begin{center}
 \begin{tabular}{r@{\qquad}rrr@{\qquad}rrr}
 &\multicolumn{3}{c}{Sonnenlänge}&\multicolumn{3}{c}{Mondlänge}\\
-1806 Juni 14&\(82^{0}\)&\(39'\)&\(12''\)&\(53^{0}\)&\(19'\)&\(15''\)\\
+1806 Juni 14&\(82^{0}\)&\(39^{\prime}\)&\(12^{\prime\prime}\)&\(53^{0}\)&\(19^{\prime}\)&\(15^{\prime\prime}\)\\
 15&83&36&30&67&29&43\\
 16&84&33&48&81&59&52\\
 17&85&31&7&96&44&9\\
@@ -107,7 +107,7 @@ Hier sind die gegebenen Werte von \(x\) die Differenzen zwischen der Sonnen- und
 \SourceLeaf{288}
 \[
 \begin{array}{r@{\;}c@{\;}r@{\;}r@{\;}r@{\quad}c@{\;}r@{\qquad}r@{\;}c@{\;}r}
-a&=&-29^{0}&19'&57''&=&-105596''&A&=&-2\\
+a&=&-29^{0}&19^{\prime}&57^{\prime\prime}&=&-105596^{\prime\prime}&A&=&-2\\
 b&=&-16&6&47&=&-58007&B&=&-1\\
 c&=&-2&33&56&=&-9236&C&=&0\\
 d&=&+11&13&2&=&+40382&D&=&+1\\
@@ -127,6 +127,6 @@ Hieraus wird berechnet
 \end{aligned}
 \]
 Werden diese Koeffizienten\HistoricalNote{23} der Reihe nach mit \(-2,-1,0,1,2\) multipliziert, so ist die Summe der Produkte
-\(=+0{,}1872069\); der Neumond ist daher am 16. Juni um \(4^{\mathrm h}29'34''7\) wahrer Pariser
-Zeit oder \(4^{\mathrm h}29'41''4\) mittlerer Zeit; die Connaissance des tems gibt \(4^{\mathrm h}27'42''\).
+\(=+0{,}1872069\); der Neumond ist daher am 16. Juni um \(4^{\mathrm h}29^{\prime}34^{\prime\prime}7\) wahrer Pariser
+Zeit oder \(4^{\mathrm h}29^{\prime}41^{\prime\prime}4\) mittlerer Zeit; die Connaissance des tems gibt \(4^{\mathrm h}27^{\prime}42^{\prime\prime}\).
 

@@ -10,16 +10,16 @@ so ergibt sich für $\int T^{(\mu)}\,\mathrm{d}t$, von $t=0$ bis $t=1$,
 \]
 Setzt man diese Größe $=M^{(\mu)}R^{(\mu)}$, so ergibt sich für das gesuchte Integral
 \[
-=\Delta(AR+A'R'+A''R''+A'''R'''+\text{usw.}+A^{(n)}R^{(n)})
+=\Delta(AR+A^{\prime}R^{\prime}+A^{\prime\prime}R^{\prime\prime}+A^{\prime\prime\prime}R^{\prime\prime\prime}+\text{usw.}+A^{(n)}R^{(n)})
 \]
-Als Beispiel geben wir die Berechnung des Koeffizienten $R''$ für $n=5$. Hier ergibt sich
+Als Beispiel geben wir die Berechnung des Koeffizienten $R^{\prime\prime}$ für $n=5$. Hier ergibt sich
 \[
 \begin{aligned}
-T''&=5^5t^5-13\, .\,5^4t^4+59\, .\,5^3t^3-107\, .\,5^2tt+60\, .\,5\, .\,t\\[5pt]
-M''&=2\times1\times(-1)\times(-2)\times(-3)=-12
+T^{\prime\prime}&=5^5t^5-13\, .\,5^4t^4+59\, .\,5^3t^3-107\, .\,5^2tt+60\, .\,5\, .\,t\\[5pt]
+M^{\prime\prime}&=2\times1\times(-1)\times(-2)\times(-3)=-12
 \end{aligned}
 \]
-Daher ist $-12R''=\allowbreak \frac{3125}{6}-1625+\allowbreak \frac{7375}{4}-\frac{2675}{3}+\allowbreak 150=\allowbreak -\frac{25}{12}$, und somit $R''=\frac{25}{144}$.
+Daher ist $-12R^{\prime\prime}=\allowbreak \frac{3125}{6}-1625+\allowbreak \frac{7375}{4}-\frac{2675}{3}+\allowbreak 150=\allowbreak -\frac{25}{12}$, und somit $R^{\prime\prime}=\frac{25}{144}$.
 
 Die Rechnung wird etwas kürzer, wenn $2t-1=u$ gesetzt wird. Dann ergibt sich
 \[
@@ -54,61 +54,61 @@ bei ungeradem $n$ dagegen
 \]
 \Needspace{8\baselineskip}In unserem Beispiel ergibt sich
 \[
-U''=(25uu-25)(25uu-9)=625u^4-850uu+225,\quad\text{daher}
+U^{\prime\prime}=(25uu-25)(25uu-9)=625u^4-850uu+225,\quad\text{daher}
 \]
 \[
--12R''=-\tfrac1{32}\left(125-\tfrac{850}{3}+225\right)=-\tfrac{25}{12}\quad\text{wie oben.}
+-12R^{\prime\prime}=-\tfrac1{32}\left(125-\tfrac{850}{3}+225\right)=-\tfrac{25}{12}\quad\text{wie oben.}
 \]
-Es ist zu beachten: $U^{(n-\mu)}=U^{(\mu)}$ und daher $\int T^{(n-\mu)}\,\mathrm{d}t=\pm\int T^{(\mu)}\,\mathrm{d}t$. Das obere Zeichen gilt bei geradem $n$, das untere bei ungeradem. Da ferner leicht einzusehen ist, dass ebenso $M^{(n-\mu)}=\pm M^{(\mu)}$ gilt, gilt stets $R^{(n-\mu)}=R^{(\mu)}$; das heißt, unter den Koeffizienten $R,R',R''\ldotp\ldotp\ldotp\ldotp R^{(n)}$ ist der letzte gleich dem ersten, der vorletzte gleich dem zweiten und so weiter.
+Es ist zu beachten: $U^{(n-\mu)}=U^{(\mu)}$ und daher $\int T^{(n-\mu)}\,\mathrm{d}t=\pm\int T^{(\mu)}\,\mathrm{d}t$. Das obere Zeichen gilt bei geradem $n$, das untere bei ungeradem. Da ferner leicht einzusehen ist, dass ebenso $M^{(n-\mu)}=\pm M^{(\mu)}$ gilt, gilt stets $R^{(n-\mu)}=R^{(\mu)}$; das heißt, unter den Koeffizienten $R,R^{\prime},R^{\prime\prime}\ldotp\ldotp\ldotp\ldotp R^{(n)}$ ist der letzte gleich dem ersten, der vorletzte gleich dem zweiten und so weiter.
 
 \SeventhArticle{4}
 Die von \textsc{Cotes} bis $n=10$ berechneten numerischen Werte dieser Koeffizienten schreiben wir hier aus der \textit{Harmonia Mensurarum} ab.
 
 Für $n=1$, also bei zwei Gliedern.
 \[
-R=R'=\tfrac12
+R=R^{\prime}=\tfrac12
 \]
 Für $n=2$, also bei drei Gliedern.
 \[
-R=R''=\tfrac16,\ R'=\tfrac23
+R=R^{\prime\prime}=\tfrac16,\ R^{\prime}=\tfrac23
 \]
 Für $n=3$, also bei vier Gliedern.
 \[
-R=R'''=\tfrac18,\ R'=R''=\tfrac38
+R=R^{\prime\prime\prime}=\tfrac18,\ R^{\prime}=R^{\prime\prime}=\tfrac38
 \]
 Für $n=4$, also bei fünf Gliedern.
 \[
 \begin{gathered}
-R=R''''=\tfrac7{90},\quad R'=R'''=\tfrac{16}{45},\\[5pt]
-R''=\tfrac2{15}
+R=R^{\prime\prime\prime\prime}=\tfrac7{90},\quad R^{\prime}=R^{\prime\prime\prime}=\tfrac{16}{45},\\[5pt]
+R^{\prime\prime}=\tfrac2{15}
 \end{gathered}
 \]
 Für $n=5$, also bei sechs Gliedern.
 \[
 \begin{gathered}
-R=R^{\mathrm{V}}=\tfrac{19}{288},\quad R'=R''''=\tfrac{25}{96},\\[5pt]
-R''=R'''=\tfrac{25}{144}
+R=R^{\mathrm{V}}=\tfrac{19}{288},\quad R^{\prime}=R^{\prime\prime\prime\prime}=\tfrac{25}{96},\\[5pt]
+R^{\prime\prime}=R^{\prime\prime\prime}=\tfrac{25}{144}
 \end{gathered}
 \]
 Für $n=6$, also bei sieben Gliedern.
 \[
 \begin{gathered}
-R=R^{\mathrm{VI}}=\tfrac{41}{840},\quad R'=R^{\mathrm{V}}=\tfrac9{35},\\[5pt]
-R''=R^{\mathrm{IV}}=\tfrac9{280},\quad R'''=\tfrac{34}{105}
+R=R^{\mathrm{VI}}=\tfrac{41}{840},\quad R^{\prime}=R^{\mathrm{V}}=\tfrac9{35},\\[5pt]
+R^{\prime\prime}=R^{\mathrm{IV}}=\tfrac9{280},\quad R^{\prime\prime\prime}=\tfrac{34}{105}
 \end{gathered}
 \]
 Für $n=7$, also bei acht Gliedern.
 \[
 \begin{gathered}
-R=R^{\mathrm{VII}}=\tfrac{751}{17280},\quad R'=R^{\mathrm{VI}}=\tfrac{3577}{17280},\\[5pt]
-R''=R^{\mathrm{V}}=\tfrac{49}{640},\quad R'''=R''''=\tfrac{2989}{17280}
+R=R^{\mathrm{VII}}=\tfrac{751}{17280},\quad R^{\prime}=R^{\mathrm{VI}}=\tfrac{3577}{17280},\\[5pt]
+R^{\prime\prime}=R^{\mathrm{V}}=\tfrac{49}{640},\quad R^{\prime\prime\prime}=R^{\prime\prime\prime\prime}=\tfrac{2989}{17280}
 \end{gathered}
 \]
 Für $n=8$, also bei neun Gliedern.
 \[
 \begin{gathered}
-R=R^{\mathrm{VIII}}=\tfrac{989}{28350},\quad R'=R^{\mathrm{VII}}=\tfrac{2944}{14175},\\[5pt]
-R''=R^{\mathrm{VI}}=-\tfrac{464}{14175},\quad R'''=R^{\mathrm{V}}=\tfrac{5248}{14175},\\[5pt]
+R=R^{\mathrm{VIII}}=\tfrac{989}{28350},\quad R^{\prime}=R^{\mathrm{VII}}=\tfrac{2944}{14175},\\[5pt]
+R^{\prime\prime}=R^{\mathrm{VI}}=-\tfrac{464}{14175},\quad R^{\prime\prime\prime}=R^{\mathrm{V}}=\tfrac{5248}{14175},\\[5pt]
 R^{\mathrm{IV}}=-\tfrac{454}{2835}
 \end{gathered}
 \]
@@ -116,17 +116,17 @@ R^{\mathrm{IV}}=-\tfrac{454}{2835}
 Für $n=9$, also bei zehn Gliedern.
 \[
 \begin{gathered}
-R=R^{\mathrm{IX}}=\frac{2857}{89600},\quad R'=R^{\mathrm{VIII}}=\frac{15741}{89600},\\[5pt]
-R''=R^{\mathrm{VII}}=\frac{27}{2240},\quad R'''=R^{\mathrm{VI}}=\frac{1209}{5600},\\[5pt]
+R=R^{\mathrm{IX}}=\frac{2857}{89600},\quad R^{\prime}=R^{\mathrm{VIII}}=\frac{15741}{89600},\\[5pt]
+R^{\prime\prime}=R^{\mathrm{VII}}=\frac{27}{2240},\quad R^{\prime\prime\prime}=R^{\mathrm{VI}}=\frac{1209}{5600},\\[5pt]
 R^{\mathrm{IV}}=R^{\mathrm{V}}=\frac{2889}{44800}
 \end{gathered}
 \]
 Für $n=10$, also bei elf Gliedern.
 \[
 \begin{gathered}
-R=R^{\mathrm{X}}=\frac{16067}{598752},\quad R'=R^{\mathrm{IX}}=\frac{26575}{149688}.\quad
-R''=R^{\mathrm{VIII}}=-\frac{16175}{199584},\\[5pt]
-R'''=R^{\mathrm{VII}}=\frac{5675}{12474},\quad R^{\mathrm{IV}}=R^{\mathrm{VI}}=-\frac{4825}{11088},\\[5pt]
+R=R^{\mathrm{X}}=\frac{16067}{598752},\quad R^{\prime}=R^{\mathrm{IX}}=\frac{26575}{149688}.\quad
+R^{\prime\prime}=R^{\mathrm{VIII}}=-\frac{16175}{199584},\\[5pt]
+R^{\prime\prime\prime}=R^{\mathrm{VII}}=\frac{5675}{12474},\quad R^{\mathrm{IV}}=R^{\mathrm{VI}}=-\frac{4825}{11088},\\[5pt]
 R^{\mathrm{V}}=\frac{17807}{24948}.
 \end{gathered}
 \]

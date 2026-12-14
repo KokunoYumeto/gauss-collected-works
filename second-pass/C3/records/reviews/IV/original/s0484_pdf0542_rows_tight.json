@@ -1,0 +1,17 @@
+{
+  "PDF": "builds/IV/original/IV_original.pdf",
+  "PDF SHA-256": "e7eabbfafffa47af683043dd5a1c51bce341671539428b4cf49ab42dbf5532f6",
+  "PDF page": 542,
+  "clip points": [
+    35.0,
+    492.2752380371094,
+    440.0,
+    526.641357421875
+  ],
+  "image": "reviews/IV/original/s0484_pdf0542_rows_tight.png",
+  "SHA-256": "f2c8836f344dc19991d94bf2fc5a64c0d7a4def09d65f7b868e631da1e6d87bb",
+  "native image": "knowledge/CHEATSHEET/cases/G028/IV484-review-native01.png",
+  "status": "Actually opened by iv_pages, with native context.",
+  "native image SHA-256": "8e4db274598293daaa2a79bddef8da0179aa1533e612bb51e1597184df17a639",
+  "finding": "Both complete rows are visually present in the tight original PDF crop: \\(152\\mid27\\mid43.147\\), Windmühle bei Altenwalde, and \\(152\\mid57\\mid9.453\\), Altenwalde. They match the actually opened native ordinal-3 context. Exact active original and German source lines 46–47 contain the same full values, as does original PDF text extraction. No source or PDF glyph is missing in these bounded rows; no edition change."
+}

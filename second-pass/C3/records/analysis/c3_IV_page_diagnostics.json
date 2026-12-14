@@ -1,0 +1,87 @@
+{
+  "volume": "IV",
+  "UTC": "2026-12-13T20:07:41.221302+00:00",
+  "previous selected rows": [
+    {
+      "volume": "IV",
+      "edition": "original",
+      "scan page": "4",
+      "kind": "image-unlisted",
+      "text": "assets/native004_original_portrait.png",
+      "exception": ""
+    },
+    {
+      "volume": "IV",
+      "edition": "original",
+      "scan page": "5",
+      "kind": "no-text",
+      "text": "nothing on the page but its marker",
+      "exception": ""
+    },
+    {
+      "volume": "IV",
+      "edition": "english",
+      "scan page": "4",
+      "kind": "image-unlisted",
+      "text": "assets/gauss_title_vignette_1870.jpg",
+      "exception": ""
+    },
+    {
+      "volume": "IV",
+      "edition": "german",
+      "scan page": "4",
+      "kind": "image-unlisted",
+      "text": "assets/gauss_title_vignette_1870.jpg",
+      "exception": ""
+    },
+    {
+      "volume": "IV",
+      "edition": "german",
+      "scan page": "353",
+      "kind": "not-translated",
+      "text": "old spelling kept: Theile, Theilen",
+      "exception": ""
+    },
+    {
+      "volume": "IV",
+      "edition": "german",
+      "scan page": "428",
+      "kind": "not-translated",
+      "text": "old spelling kept: Werther",
+      "exception": ""
+    }
+  ],
+  "current selected rows": [
+    {
+      "volume": "IV",
+      "edition": "original",
+      "scan page": "5",
+      "kind": "no-text",
+      "text": "nothing on the page but its marker",
+      "exception": "Scan 5 is blank of edition text. The two library ownership stamps do not supply a missing passage of the work. The original comment already records the blank verso, and its source marker remains present. This exception records that precise situation without changing earlier PAGE_RECORD entries."
+    },
+    {
+      "volume": "IV",
+      "edition": "german",
+      "scan page": "353",
+      "kind": "not-translated",
+      "text": "old spelling kept: Theile, Theilen",
+      "exception": "Translation rule 4 preserves quoted book and paper titles in their original language. Both detector words belong to the explicitly introduced historical title, whose complete string is identical in all three current counterparts. The ordinary German prose outside the quotation uses the modern spellings."
+    },
+    {
+      "volume": "IV",
+      "edition": "german",
+      "scan page": "428",
+      "kind": "not-translated",
+      "text": "old spelling kept: Werther",
+      "exception": "Translation rule 4 retains source place names. Werther is the name in this coordinate-register row, paired with \\(-61592.1\\), \\(+104841.6\\) and \\(5\\); the entire four-cell row is unchanged in the original, English and German. The flagged spelling therefore remains in the modern German edition."
+    }
+  ],
+  "other-volume rows preserved": 1910,
+  "remaining defects": {},
+  "parsed pages": {
+    "('IV', 'original')": 481,
+    "('IV', 'english')": 480,
+    "('IV', 'german')": 480
+  }
+}

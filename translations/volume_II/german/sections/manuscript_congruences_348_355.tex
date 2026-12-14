@@ -36,18 +36,18 @@ d. h. das Produkt ist gleich
 \]
 und hat somit die Form
 \[
-x^{\tau m}+A'x^{\tau(m-1)}+B'x^{\tau(m-2)}+\text{usw.}
+x^{\tau m}+A^{\prime}x^{\tau(m-1)}+B^{\prime}x^{\tau(m-2)}+\text{usw.}
 \]
 \Needspace{14\baselineskip}
 Schreibt man nun für $x^\tau$ die Größe $x$, so ist
 \[
-x^m+A'x^{m-1}+B'x^{m-2}+\text{usw.}=(x-a^\tau)(x-b^\tau)(x-c^\tau)\ldots
+x^m+A^{\prime}x^{m-1}+B^{\prime}x^{m-2}+\text{usw.}=(x-a^\tau)(x-b^\tau)(x-c^\tau)\ldots
 \]
 und damit
 \[
-x^m+A'x^{m-1}+B'x^{m-2}+\text{usw.}=0
+x^m+A^{\prime}x^{m-1}+B^{\prime}x^{m-2}+\text{usw.}=0
 \]
-die gesuchte Gleichung. Dass hier $A',B'$ usw. nicht nur rationale, sondern auch ganze Zahlen sind, folgt leicht aus der Theorie der Gleichung $x^\tau=1$.
+die gesuchte Gleichung. Dass hier $A^{\prime},B^{\prime}$ usw. nicht nur rationale, sondern auch ganze Zahlen sind, folgt leicht aus der Theorie der Gleichung $x^\tau=1$.
 
 Da wir diese Operation im Folgenden oft verwenden werden, bezeichnen wir mit $(P,\rho^\tau)$
 \SourceLeaf{234}
@@ -76,7 +76,7 @@ Betrachtet man nun $\theta$ als primitive Wurzel der Gleichung $x^\tau=1$, so ge
 (P,\rho^\tau)\equiv P\;(\mathit{mod.}\,\tau)
 \]
 
-\begingroup\postdisplaypenalty=10000\relax \emph{Beweis.} Es sei der Koeffizient des Terms $x^n$ in $(P,\rho^\tau)$ $=N'$, der Koeffizient desselben Terms in $P$ dagegen $=N$. Setzt man dann
+\begingroup\postdisplaypenalty=10000\relax \emph{Beweis.} Es sei der Koeffizient des Terms $x^n$ in $(P,\rho^\tau)$ $=N^{\prime}$, der Koeffizient desselben Terms in $P$ dagegen $=N$. Setzt man dann
 \[
 P=x^m+Ax^{m-1}+\text{usw.}+Nx^n+\text{usw.}
 \]
@@ -84,7 +84,7 @@ so gilt
 \[
 P^\tau\equiv x^{m\tau}+A^\tau x^{(m-1)\tau}+\text{usw.}+N^\tau x^{n\tau}+\text{usw.}\;(\mathrm{mod.}\,\tau)
 \]
-und daher nach dem vorigen Artikel $N'\equiv N^\tau\;(\mathrm{mod.}\,\tau)$. Wegen $N^\tau\equiv N$ ist somit $N'\equiv N$. Q.\,E.\,D.\par\endgroup
+und daher nach dem vorigen Artikel $N^{\prime}\equiv N^\tau\;(\mathrm{mod.}\,\tau)$. Wegen $N^\tau\equiv N$ ist somit $N^{\prime}\equiv N$. Q.\,E.\,D.\par\endgroup
 
 Hieraus ist auch ersichtlich, dass $(P,\rho^\alpha)\equiv(P,\rho^{\alpha\tau})$ und $(P,\rho^\tau)\equiv(P,\rho^{\tau\tau})$, also allgemein
 \[
@@ -115,7 +115,7 @@ Reste, die untereinander und von den Resten $A$ verschieden sind. Wäre nämlich
 
 \Needspace{10\baselineskip}
 \Article{353}
-Aus dem vorigen Satz und der Folgerung zu \textsection.\ 351 ergibt sich, dass jede Primfunktion vom Grad $n$ die Funktion $x^{p^n-1}-1$ nach dem Modul $p$ teilt. Daher teilen alle Funktionen ersten Grades mit der einzigen Ausnahme derjenigen, die $\equiv x$ ist, die Funktion $x^{p-1}-1$. Dies ist der \textsc{Fermatsche Satz}. Alle Primfunktionen zweiten Grades, d. h. von der Form $xx+Ax+B$, teilen die Funktion $x^{pp-1}-1$ usw. Die Zahl $n$ habe nun sämtliche Teiler $n,\delta,\delta',\delta''$ usw.\ .\ $1$. Offenbar ist $p^n-1$ auch durch $p^\delta-1$, $p^{\delta'}-1$, $p^{\delta''}-1$ usw. $p-1$ teilbar. Deshalb ist die Funktion $x^{p^n-1}-1$ durch \emph{alle Primfunktionen der Grade $n,\delta,\delta',\delta''$ usw. bis zu den Primfunktionen ersten Grades (unter Ausschluss der Funktion $x$)} teilbar und daher auch, da alle diese Funktionen an sich prim und somit untereinander teilerfremd sind, durch \emph{das Produkt aus allen}. Eben dieses Produkt hat aber den Grad $p^n-1$ (\textsection.\ 347), da die eine Funktion $x$ fehlt. Somit ist klar, dass \emph{dieses Produkt selbst $x^{p^n-1}-1\;(\mathrm{mod.}\,p)$ kongruent sein muss.}
+Aus dem vorigen Satz und der Folgerung zu \textsection.\ 351 ergibt sich, dass jede Primfunktion vom Grad $n$ die Funktion $x^{p^n-1}-1$ nach dem Modul $p$ teilt. Daher teilen alle Funktionen ersten Grades mit der einzigen Ausnahme derjenigen, die $\equiv x$ ist, die Funktion $x^{p-1}-1$. Dies ist der \textsc{Fermatsche Satz}. Alle Primfunktionen zweiten Grades, d. h. von der Form $xx+Ax+B$, teilen die Funktion $x^{pp-1}-1$ usw. Die Zahl $n$ habe nun sämtliche Teiler $n,\delta,\delta^{\prime},\delta^{\prime\prime}$ usw.\ .\ $1$. Offenbar ist $p^n-1$ auch durch $p^\delta-1$, $p^{\delta^{\prime}}-1$, $p^{\delta^{\prime\prime}}-1$ usw. $p-1$ teilbar. Deshalb ist die Funktion $x^{p^n-1}-1$ durch \emph{alle Primfunktionen der Grade $n,\delta,\delta^{\prime},\delta^{\prime\prime}$ usw. bis zu den Primfunktionen ersten Grades (unter Ausschluss der Funktion $x$)} teilbar und daher auch, da alle diese Funktionen an sich prim und somit untereinander teilerfremd sind, durch \emph{das Produkt aus allen}. Eben dieses Produkt hat aber den Grad $p^n-1$ (\textsection.\ 347), da die eine Funktion $x$ fehlt. Somit ist klar, dass \emph{dieses Produkt selbst $x^{p^n-1}-1\;(\mathrm{mod.}\,p)$ kongruent sein muss.}
 
 \Needspace{20\baselineskip}
 \Article{354}
@@ -148,7 +148,7 @@ Jenen Fall werden wir weiter unten betrachten.
 \Article{355}
 \textsc{Satz.} \emph{Sind in der Folge}
 \[
-(P,\rho^0),\quad(P,\rho)\quad(P,\rho^2),\quad(P,\rho^3)\text{ usw.}
+(P,\rho^{0}),\quad(P,\rho)\quad(P,\rho^2),\quad(P,\rho^3)\text{ usw.}
 \]
 \emph{die auf das Glied an der Stelle $\nu$ folgenden Glieder den ersten der Reihe nach kongruent, so ist $x^\nu-1$ durch $P$ teilbar, sofern $P$ keinen Faktor mehrfach enthält.}
 

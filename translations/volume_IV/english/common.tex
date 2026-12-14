@@ -1,6 +1,8 @@
 \documentclass[11pt,oneside,openany]{book}
 \usepackage[paperwidth=6.5in,paperheight=9.5in,inner=.72in,outer=.72in,top=.75in,bottom=.78in,headheight=14pt]{geometry}
 \usepackage{fontspec}
+\newfontfamily\GaussBetaFont{Noto Serif Italic}
+\newcommand{\varbeta}{\mathord{\text{\GaussBetaFont\symbol{"03D0}}}}
 \setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf,SmallCapsFont=lmromancaps10-regular.otf]
 \usepackage[main=english]{babel}
 \usepackage{amsmath,amssymb,graphicx,microtype,fancyhdr,needspace,longtable}
@@ -18,3 +20,11 @@
 \widowpenalty=10000\clubpenalty=10000\displaywidowpenalty=10000
 \raggedbottom
 \newcommand{\BareRoot}[2][]{\mathord{{}^{#1}\!\surd}#2}
+% Reader-level layout fix (14 Dec 2026): the tables of sections/witwen_IV_H.tex are scaled to the line width where wider.
+\newsavebox\ReaderWideBox
+\newif\ifReaderFit
+\newcount\ReaderTabDepth
+\AddToHook{file/witwen_IV_H.tex/before}{\ReaderFittrue}
+\AddToHook{file/witwen_IV_H.tex/after}{\ReaderFitfalse}
+\AddToHook{env/tabular/before}{\ifReaderFit\global\advance\ReaderTabDepth 1 \ifnum\ReaderTabDepth=1 \begin{lrbox}{\ReaderWideBox}\fi\fi}
+\AddToHook{env/tabular/after}{\ifReaderFit\ifnum\ReaderTabDepth=1 \end{lrbox}\ifdim\wd\ReaderWideBox>\linewidth\resizebox{\linewidth}{!}{\usebox\ReaderWideBox}\else\usebox\ReaderWideBox\fi\fi\global\advance\ReaderTabDepth -1 \fi}

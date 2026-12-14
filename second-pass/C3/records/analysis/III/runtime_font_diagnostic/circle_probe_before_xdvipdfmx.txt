@@ -1,0 +1,40 @@
+<FONTMAP:
+xdvipdfmx:warning: Couldn't open font map file "pdftex.map".
+<FONTMAP:
+xdvipdfmx:warning: Couldn't open font map file "kanjix.map".
+<FONTMAP:/usr/share/texlive/texmf-dist/fonts/map/dvipdfmx/ckx.map>DVI Comment:  XeTeX output 2026.12.13:1952
+circle_probe.xdv -> circle_probe_before.pdf
+<AGL:texglyphlist.txt><AGL:pdfglyphlist.txt><AGL:glyphlist.txt>[1<lcircle10@9.96pt(TFM:lcircle10[/usr/share/texlive/texmf-dist/fonts/tfm/public/latex-fonts/lcircle10.tfm])
+kpathsea: Running mktexpk --mfmode / --bdpi 600 --mag 1+0/600 --dpi 600 lcircle10
+
+kpathsea: Running mktexfmt mf.base
+mktexfmt: mktexfmt is using the following fmtutil.cnf files (in precedence order):
+mktexfmt: mktexfmt is using the following fmtutil.cnf file for writing changes:
+mktexfmt:   /workspace/scratch/fb4c0b56a585/work/texmf-c3/config/web2c/fmtutil.cnf
+mktexfmt [INFO]: writing formats under /workspace/scratch/fb4c0b56a585/work/texmf-c3/var/web2c
+mktexfmt [INFO]: Did not find entry for byfmt=mf skipped
+mktexfmt [INFO]: total formats: 0
+mktexfmt [INFO]: exiting with status 0
+mktexpk: Mismatched mode ljfour and resolution 600; ignoring mode.
+mktexpk: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1+0/600; nonstopmode; input lcircle10
+This is METAFONT, Version 2.71828182 (TeX Live 2025/dev/Debian) (preloaded base=mf)
+
+kpathsea: Running mktexfmt mf.base
+mktexfmt: mktexfmt is using the following fmtutil.cnf files (in precedence order):
+mktexfmt: mktexfmt is using the following fmtutil.cnf file for writing changes:
+mktexfmt:   /workspace/scratch/fb4c0b56a585/work/texmf-c3/config/web2c/fmtutil.cnf
+mktexfmt [INFO]: writing formats under /workspace/scratch/fb4c0b56a585/work/texmf-c3/var/web2c
+mktexfmt [INFO]: Did not find entry for byfmt=mf skipped
+mktexfmt [INFO]: total formats: 0
+mktexfmt [INFO]: exiting with status 0
+I can't find the base file `mf.base'!
+grep: lcircle10.log: No such file or directory
+mktexpk: `mf-nowin -progname=mf \mode:=ljfour; mag:=1+0/600; nonstopmode; input lcircle10' failed to make lcircle10.600pk.
+kpathsea: Appending font creation commands to missfont.log.
+
+xdvipdfmx:warning: Could not locate a virtual/physical font for TFM "lcircle10".
+xdvipdfmx:warning: >> There are no valid font mapping entry for this font.
+xdvipdfmx:warning: >> Font file name "lcircle10" was assumed but failed to locate that font.
+xdvipdfmx:fatal: Cannot proceed without .vf or "physical" font for PDF output...
+
+No output PDF file written.

@@ -15,13 +15,13 @@ wobei $A$, $B$, $C$, $D$, $E$, $F$ gegebene ganze Zahlen bezeichnen) werden dage
 \Article{267}
 Es wird sehr zur Klarheit beitragen, unter den drei Unbestimmten einer ternären Form ebenso wie bei den binären Formen eine feste Reihenfolge einzuführen, sodass die \textit{erste, zweite} und \textit{dritte Unbestimmte} voneinander unterschieden werden. Bei der Anordnung der einzelnen Glieder der Form werden wir stets folgende Reihenfolge einhalten: An erster Stelle steht das Glied mit dem Quadrat der ersten Unbestimmten; danach folgen nacheinander die Glieder mit dem Quadrat der zweiten, dem Quadrat der dritten, dem doppelten Produkt der zweiten und dritten, dem doppelten Produkt der ersten und dritten sowie dem doppelten Produkt der ersten und zweiten. Schließlich werden wir die bestimmten ganzen Zahlen, mit denen diese Quadrate und doppelten Produkte multipliziert sind, in derselben Reihenfolge den \textit{ersten, zweiten, dritten, vierten, fünften, sechsten Koeffizienten} nennen. So ist
 \[
-axx+a'x'x'+a''x''x''+2bx'x''+2b'xx''+2b''xx'
+axx+a^{\prime}x^{\prime}x^{\prime}+a^{\prime\prime}x^{\prime\prime}x^{\prime\prime}+2bx^{\prime}x^{\prime\prime}+2b^{\prime}xx^{\prime\prime}+2b^{\prime\prime}xx^{\prime}
 \]
-eine richtig angeordnete ternäre Form, deren erste Unbestimmte $x$, zweite $x'$, dritte $x''$, erster Koeffizient $a$ usw., vierter $b$ usw.\ ist. Es wird aber die Schreibweise sehr verkürzen, wenn wir die Unbestimmten einer ternären Form nicht immer durch besondere Buchstaben bezeichnen müssen. Deshalb werden wir dieselbe Form, wenn wir von den Unbestimmten absehen, auch so
+eine richtig angeordnete ternäre Form, deren erste Unbestimmte $x$, zweite $x^{\prime}$, dritte $x^{\prime\prime}$, erster Koeffizient $a$ usw., vierter $b$ usw.\ ist. Es wird aber die Schreibweise sehr verkürzen, wenn wir die Unbestimmten einer ternären Form nicht immer durch besondere Buchstaben bezeichnen müssen. Deshalb werden wir dieselbe Form, wenn wir von den Unbestimmten absehen, auch so
 \[
 \begin{pmatrix}
-a, & a', & a'' \\
-b, & b', & b''
+a, & a^{\prime}, & a^{\prime\prime} \\
+b, & b^{\prime}, & b^{\prime\prime}
 \end{pmatrix}
 \]
 bezeichnen.
@@ -30,40 +30,40 @@ bezeichnen.
 Setzt man
 \[
 \begin{array}{lll}
-bb-a'a''=A, & b'b'-aa''=A', & b''b''-aa'=A'' \\
-ab-b'b''=B, & a'b'-bb''=B', & a''b''-bb'=B''
+bb-a^{\prime}a^{\prime\prime}=A, & b^{\prime}b^{\prime}-aa^{\prime\prime}=A^{\prime}, & b^{\prime\prime}b^{\prime\prime}-aa^{\prime}=A^{\prime\prime} \\
+ab-b^{\prime}b^{\prime\prime}=B, & a^{\prime}b^{\prime}-bb^{\prime\prime}=B^{\prime}, & a^{\prime\prime}b^{\prime\prime}-bb^{\prime}=B^{\prime\prime}
 \end{array}
 \]
 so entsteht eine andere Form
 \[
 \begin{pmatrix}
-A, & A', & A'' \\
-B, & B', & B''
+A, & A^{\prime}, & A^{\prime\prime} \\
+B, & B^{\prime}, & B^{\prime\prime}
 \end{pmatrix}\ldots F
 \]
 die wir die \textit{der Form}
 \[
 \begin{pmatrix}
-a, & a', & a'' \\
-b, & b', & b''
+a, & a^{\prime}, & a^{\prime\prime} \\
+b, & b^{\prime}, & b^{\prime\prime}
 \end{pmatrix}\ldots f
 \]
 \textit{adjungierte} nennen werden. Bezeichnet man der Kürze halber die Zahl
 \[
-abb+a'b'b'+a''b''b''-aa'a''-2bb'b''\quad\text{mit}\quad D
+abb+a^{\prime}b^{\prime}b^{\prime}+a^{\prime\prime}b^{\prime\prime}b^{\prime\prime}-aa^{\prime}a^{\prime\prime}-2bb^{\prime}b^{\prime\prime}\quad\text{mit}\quad D
 \]
 so findet man wiederum
 \[
 \begin{array}{lll}
-BB-A'A''=aD, & B'B'-AA''=a'D, & B''B''-AA'=a''D \\
-AB-B'B''=bD, & A'B'-BB''=b'D, & A''B''-BB'=b''D
+BB-A^{\prime}A^{\prime\prime}=aD, & B^{\prime}B^{\prime}-AA^{\prime\prime}=a^{\prime}D, & B^{\prime\prime}B^{\prime\prime}-AA^{\prime}=a^{\prime\prime}D \\
+AB-B^{\prime}B^{\prime\prime}=bD, & A^{\prime}B^{\prime}-BB^{\prime\prime}=b^{\prime}D, & A^{\prime\prime}B^{\prime\prime}-BB^{\prime}=b^{\prime\prime}D
 \end{array}
 \]
 Daraus folgt, dass die der Form $F$ adjungierte Form die Form
 \[
 \begin{pmatrix}
-aD, & a'D, & a''D \\
-bD, & b'D, & b''D
+aD, & a^{\prime}D, & a^{\prime\prime}D \\
+bD, & b^{\prime}D, & b^{\prime\prime}D
 \end{pmatrix}
 \]
 ist. Die Zahl $D$, von deren Beschaffenheit die Eigenschaften der ternären Form $f$ vor allem abhängen, werden wir die \textit{Determinante} dieser Form nennen. Auf diese Weise wird die Determinante der Form $F$ $=DD$, also gleich dem Quadrat der Determinante der Form $f$, der sie adjungiert ist.
@@ -74,13 +74,13 @@ Ternäre Formen mit der Determinante $0$ werden aus der folgenden Untersuchung v
 
 \Needspace{8\baselineskip}
 \Article{268}
-Wird eine ternäre Form $f$ mit der Determinante $D$ und den Unbestimmten $x$, $x'$, $x''$ (die erste $=x$ usw.) in eine ternäre Form $g$ mit der Determinante $E$ und den Unbestimmten $y$, $y'$, $y''$ durch eine Substitution der Art
+Wird eine ternäre Form $f$ mit der Determinante $D$ und den Unbestimmten $x$, $x^{\prime}$, $x^{\prime\prime}$ (die erste $=x$ usw.) in eine ternäre Form $g$ mit der Determinante $E$ und den Unbestimmten $y$, $y^{\prime}$, $y^{\prime\prime}$ durch eine Substitution der Art
 \SourceLeaf{307}
 \[
 \begin{aligned}
-x&=\alpha y+\beta y'+\gamma y'' \\
-x'&=\alpha'y+\beta'y'+\gamma'y'' \\
-x''&=\alpha''y+\beta''y'+\gamma''y''
+x&=\alpha y+\beta y^{\prime}+\gamma y^{\prime\prime} \\
+x^{\prime}&=\alpha^{\prime}y+\beta^{\prime}y^{\prime}+\gamma^{\prime}y^{\prime\prime} \\
+x^{\prime\prime}&=\alpha^{\prime\prime}y+\beta^{\prime\prime}y^{\prime}+\gamma^{\prime\prime}y^{\prime\prime}
 \end{aligned}
 \]
 verwandelt, wobei alle neun Koeffizienten $\alpha$, $\beta$ usw.\ als ganze Zahlen vorausgesetzt werden, so werden wir der Kürze halber die Unbestimmten weglassen und einfach sagen, $f$ gehe in $g$ durch die Substitution
@@ -88,44 +88,44 @@ $(S)$
 \[
 \begin{array}{ccc}
 \alpha, & \beta, & \gamma \\
-\alpha', & \beta', & \gamma' \\
-\alpha'', & \beta'', & \gamma''
+\alpha^{\prime}, & \beta^{\prime}, & \gamma^{\prime} \\
+\alpha^{\prime\prime}, & \beta^{\prime\prime}, & \gamma^{\prime\prime}
 \end{array}
 \]
 über, und $f$ \textit{enthalte} $g$, oder $g$ \textit{sei in $f$ enthalten}. Aus dieser Voraussetzung folgen unmittelbar sechs Gleichungen für die sechs Koeffizienten in $g$, die wir nicht aufschreiben müssen. Eine leichte Rechnung liefert daraus die folgenden Schlüsse:
 
 I. Bezeichnet man der Kürze halber die Zahl
 \[
-\alpha\beta'\gamma''+\beta\gamma'\alpha''+\gamma\alpha'\beta''
--\gamma\beta'\alpha''-\alpha\gamma'\beta''-\beta\alpha'\gamma''\quad\text{mit }k
+\alpha\beta^{\prime}\gamma^{\prime\prime}+\beta\gamma^{\prime}\alpha^{\prime\prime}+\gamma\alpha^{\prime}\beta^{\prime\prime}
+-\gamma\beta^{\prime}\alpha^{\prime\prime}-\alpha\gamma^{\prime}\beta^{\prime\prime}-\beta\alpha^{\prime}\gamma^{\prime\prime}\quad\text{mit }k
 \]
 so findet man nach den nötigen Umformungen $E=kkD$. Also teilt $D$ die Zahl $E$, und der Quotient ist ein Quadrat. Die Zahl $k$ spielt somit bei den Transformationen ternärer Formen eine ähnliche Rolle wie die Zahl $\alpha\delta-\beta\gamma$ in Artikel 157 bei den Transformationen binärer Formen: Sie ist eine Quadratwurzel aus dem Quotienten der Determinanten. Daher könnten wir vermuten, dass der Unterschied im Vorzeichen von $k$ auch hier einen wesentlichen Unterschied zwischen eigentlichen und uneigentlichen Transformationen und Enthaltungen begründet. Bei näherer Betrachtung ist aber klar. $f$ geht in $g$ auch durch die Substitution
 \[
 \begin{array}{ccc}
 -\alpha, & -\beta, & -\gamma \\
--\alpha', & -\beta', & -\gamma' \\
--\alpha'', & -\beta'', & -\gamma''
+-\alpha^{\prime}, & -\beta^{\prime}, & -\gamma^{\prime} \\
+-\alpha^{\prime\prime}, & -\beta^{\prime\prime}, & -\gamma^{\prime\prime}
 \end{array}
 \]
 über; setzt man im Wert von $k$ für $\alpha$ den Wert $-\alpha$, für $\beta$ den Wert $-\beta$ usw., so erhält man $-k$. Diese Substitution wäre also der Substitution $S$ unähnlich, und jede ternäre Form, die eine andere auf die eine Art enthält, würde sie auch auf die andere Art enthalten. Eine solche \SourceLeaf{308}Unterscheidung wird deshalb hier ganz ausgeschlossen, da sie bei ternären Formen keinen Nutzen hat.
 
 II. Bezeichnet man mit $F$, $G$ die den Formen $f$, $g$ jeweils adjungierten Formen, so werden die Koeffizienten in $F$ durch die Koeffizienten in $f$ bestimmt, und die Koeffizienten in $G$ durch die Werte der Koeffizienten der Form $g$, die aus den Gleichungen der Substitution $S$ bekannt sind. Drückt man die Koeffizienten der Form $f$ durch Buchstaben aus und vergleicht die Werte der Koeffizienten der Formen $F$, $G$, so bestätigt sich ohne Mühe, dass $F$ die Form $G$ enthält und durch die Substitution
-$(S')$
+$(S^{\prime})$
 \[
 \begin{array}{ccc}
-\beta'\gamma''-\beta''\gamma', & \gamma'\alpha''-\gamma''\alpha', & \alpha'\beta''-\alpha''\beta' \\
-\beta''\gamma-\beta\gamma'', & \gamma''\alpha-\gamma\alpha'', & \alpha''\beta-\alpha\beta'' \\
-\beta\gamma'-\beta'\gamma, & \gamma\alpha'-\gamma'\alpha, & \alpha\beta'-\alpha'\beta
+\beta^{\prime}\gamma^{\prime\prime}-\beta^{\prime\prime}\gamma^{\prime}, & \gamma^{\prime}\alpha^{\prime\prime}-\gamma^{\prime\prime}\alpha^{\prime}, & \alpha^{\prime}\beta^{\prime\prime}-\alpha^{\prime\prime}\beta^{\prime} \\
+\beta^{\prime\prime}\gamma-\beta\gamma^{\prime\prime}, & \gamma^{\prime\prime}\alpha-\gamma\alpha^{\prime\prime}, & \alpha^{\prime\prime}\beta-\alpha\beta^{\prime\prime} \\
+\beta\gamma^{\prime}-\beta^{\prime}\gamma, & \gamma\alpha^{\prime}-\gamma^{\prime}\alpha, & \alpha\beta^{\prime}-\alpha^{\prime}\beta
 \end{array}
 \]
 in sie verwandelt wird. Die Rechnung selbst, die keinerlei Schwierigkeiten bietet, lassen wir weg.
 
-III. Die Form $g$ wird durch die Substitution $(S'')$
+III. Die Form $g$ wird durch die Substitution $(S^{\prime\prime})$
 \[
 \begin{array}{ccc}
-\beta'\gamma''-\beta''\gamma', & \beta''\gamma-\beta\gamma'', & \beta\gamma'-\beta'\gamma \\
-\gamma'\alpha''-\gamma''\alpha', & \gamma''\alpha-\gamma\alpha'', & \gamma\alpha'-\gamma'\alpha \\
-\alpha'\beta''-\alpha''\beta', & \alpha''\beta-\alpha\beta'', & \alpha\beta'-\alpha'\beta
+\beta^{\prime}\gamma^{\prime\prime}-\beta^{\prime\prime}\gamma^{\prime}, & \beta^{\prime\prime}\gamma-\beta\gamma^{\prime\prime}, & \beta\gamma^{\prime}-\beta^{\prime}\gamma \\
+\gamma^{\prime}\alpha^{\prime\prime}-\gamma^{\prime\prime}\alpha^{\prime}, & \gamma^{\prime\prime}\alpha-\gamma\alpha^{\prime\prime}, & \gamma\alpha^{\prime}-\gamma^{\prime}\alpha \\
+\alpha^{\prime}\beta^{\prime\prime}-\alpha^{\prime\prime}\beta^{\prime}, & \alpha^{\prime\prime}\beta-\alpha\beta^{\prime\prime}, & \alpha\beta^{\prime}-\alpha^{\prime}\beta
 \end{array}
 \]
 offenbar in dieselbe Form verwandelt, in die $f$ durch
@@ -136,41 +136,41 @@ k, & 0, & 0 \\
 0, & 0, & k
 \end{array}
 \]
-übergeht, also in die Form, die man erhält, indem man jeden Koeffizienten der Form $f$ mit $kk$ multipliziert. Diese Form werden wir mit $f'$ bezeichnen.
+übergeht, also in die Form, die man erhält, indem man jeden Koeffizienten der Form $f$ mit $kk$ multipliziert. Diese Form werden wir mit $f^{\prime}$ bezeichnen.
 
-IV. Auf genau dieselbe Weise beweist man, dass die Form $G$ durch die Substitution $(S''')$
+IV. Auf genau dieselbe Weise beweist man, dass die Form $G$ durch die Substitution $(S^{\prime\prime\prime})$
 \[
 \begin{array}{ccc}
-\alpha, & \alpha', & \alpha'' \\
-\beta, & \beta', & \beta'' \\
-\gamma, & \gamma', & \gamma''
+\alpha, & \alpha^{\prime}, & \alpha^{\prime\prime} \\
+\beta, & \beta^{\prime}, & \beta^{\prime\prime} \\
+\gamma, & \gamma^{\prime}, & \gamma^{\prime\prime}
 \end{array}
 \]
 \SourceLeaf{309}
-in die Form übergeht, die aus $F$ entsteht, indem man jeden Koeffizienten mit $kk$ multipliziert. Diese Form werden wir mit $F'$ bezeichnen.
+in die Form übergeht, die aus $F$ entsteht, indem man jeden Koeffizienten mit $kk$ multipliziert. Diese Form werden wir mit $F^{\prime}$ bezeichnen.
 
-Wir werden sagen, die Substitution $S'''$ entstehe \textit{durch Transposition} der Substitution $S$. Dann entsteht offenbar auch $S$ wieder durch Transposition der Substitution $S'''$, und $S'$, $S''$ entstehen jeweils durch Transposition der anderen. --- Die Substitution $S'$ kann zweckmäßig als die der Substitution $S$ \textit{adjungierte} bezeichnet werden; somit ist der Substitution $S'''$ die Substitution $S''$ adjungiert.
+Wir werden sagen, die Substitution $S^{\prime\prime\prime}$ entstehe \textit{durch Transposition} der Substitution $S$. Dann entsteht offenbar auch $S$ wieder durch Transposition der Substitution $S^{\prime\prime\prime}$, und $S^{\prime}$, $S^{\prime\prime}$ entstehen jeweils durch Transposition der anderen. --- Die Substitution $S^{\prime}$ kann zweckmäßig als die der Substitution $S$ \textit{adjungierte} bezeichnet werden; somit ist der Substitution $S^{\prime\prime\prime}$ die Substitution $S^{\prime\prime}$ adjungiert.
 
 \Needspace{8\baselineskip}
 \Article{269}
-Wenn nicht nur die Form $f$ die Form $g$ enthält, sondern auch diese jene, werden die Formen $f$, $g$ \textit{äquivalent} genannt. In diesem Fall teilt also nicht nur $D$ die Zahl $E$, sondern auch $E$ die Zahl $D$, woraus sich leicht ergibt, dass $D=E$ gelten muss. Enthält umgekehrt eine Form $f$ eine Form $g$ mit derselben Determinante, so sind diese beiden Formen äquivalent. Denn mit denselben Bezeichnungen wie im vorigen Artikel und unter Ausschluss des Falls $D=0$ gilt $k=\pm1$; somit ist die Form $f'$. in die $g$ durch die Substitution $S''$ übergeht, mit $f$ identisch, oder $f$ ist in $g$ enthalten. Ferner sind in diesem Fall offenbar auch die Formen $F$, $G$, die den Formen $f$, $g$ adjungiert sind, einander äquivalent, und die letztere geht durch die Substitution $S'''$ in die erstere über. Werden schließlich umgekehrt die Formen $F$, $G$ als äquivalent \textit{vorausgesetzt} und geht die erstere durch die Substitution $T$ in die letztere über, so sind auch die Formen $f$, $g$ äquivalent: $f$ geht in $g$ durch die der Substitution $T$ adjungierte Substitution über, und $g$ in $f$ durch die Substitution, die durch Transposition der Substitution $T$ entsteht. Denn durch diese beiden Substitutionen geht jeweils die der Form $F$ adjungierte Form in die der Form $G$ adjungierte Form und diese in jene über. Diese beiden Formen entstehen aber aus $f$, $g$, indem man jeden Koeffizienten mit $D$ multipliziert; daraus folgt ohne Mühe, dass durch dieselben Substitutionen jeweils $f$ in $g$. und $g$ in $f$ übergeht.
+Wenn nicht nur die Form $f$ die Form $g$ enthält, sondern auch diese jene, werden die Formen $f$, $g$ \textit{äquivalent} genannt. In diesem Fall teilt also nicht nur $D$ die Zahl $E$, sondern auch $E$ die Zahl $D$, woraus sich leicht ergibt, dass $D=E$ gelten muss. Enthält umgekehrt eine Form $f$ eine Form $g$ mit derselben Determinante, so sind diese beiden Formen äquivalent. Denn mit denselben Bezeichnungen wie im vorigen Artikel und unter Ausschluss des Falls $D=0$ gilt $k=\pm1$; somit ist die Form $f^{\prime}$. in die $g$ durch die Substitution $S^{\prime\prime}$ übergeht, mit $f$ identisch, oder $f$ ist in $g$ enthalten. Ferner sind in diesem Fall offenbar auch die Formen $F$, $G$, die den Formen $f$, $g$ adjungiert sind, einander äquivalent, und die letztere geht durch die Substitution $S^{\prime\prime\prime}$ in die erstere über. Werden schließlich umgekehrt die Formen $F$, $G$ als äquivalent \textit{vorausgesetzt} und geht die erstere durch die Substitution $T$ in die letztere über, so sind auch die Formen $f$, $g$ äquivalent: $f$ geht in $g$ durch die der Substitution $T$ adjungierte Substitution über, und $g$ in $f$ durch die Substitution, die durch Transposition der Substitution $T$ entsteht. Denn durch diese beiden Substitutionen geht jeweils die der Form $F$ adjungierte Form in die der Form $G$ adjungierte Form und diese in jene über. Diese beiden Formen entstehen aber aus $f$, $g$, indem man jeden Koeffizienten mit $D$ multipliziert; daraus folgt ohne Mühe, dass durch dieselben Substitutionen jeweils $f$ in $g$. und $g$ in $f$ übergeht.
 
 \Needspace{8\baselineskip}
 \Article{270}
-Wenn eine ternäre Form $f$ eine ternäre Form $f'$ enthält und diese eine Form $f''$: dann enthält auch $f$ die Form $f''$. Denn es ist sehr leicht zu sehen, dass, wenn die folgenden Übergänge stattfinden:
+Wenn eine ternäre Form $f$ eine ternäre Form $f^{\prime}$ enthält und diese eine Form $f^{\prime\prime}$: dann enthält auch $f$ die Form $f^{\prime\prime}$. Denn es ist sehr leicht zu sehen, dass, wenn die folgenden Übergänge stattfinden:
 \[
 \begin{array}{c|c}
-f\text{ in }f'\text{ durch Substitution} & f'\text{ in }f''\text{ durch Substitution} \\[2pt]
+f\text{ in }f^{\prime}\text{ durch Substitution} & f^{\prime}\text{ in }f^{\prime\prime}\text{ durch Substitution} \\[2pt]
 \begin{array}{ccc}
 \alpha, & \beta, & \gamma \\
-\alpha', & \beta', & \gamma' \\
-\alpha'', & \beta'', & \gamma''
+\alpha^{\prime}, & \beta^{\prime}, & \gamma^{\prime} \\
+\alpha^{\prime\prime}, & \beta^{\prime\prime}, & \gamma^{\prime\prime}
 \end{array}
 &
 \begin{array}{ccc}
 \delta, & \varepsilon, & \zeta \\
-\delta', & \varepsilon', & \zeta' \\
-\delta'', & \varepsilon'', & \zeta''
+\delta^{\prime}, & \varepsilon^{\prime}, & \zeta^{\prime} \\
+\delta^{\prime\prime}, & \varepsilon^{\prime\prime}, & \zeta^{\prime\prime}
 \end{array}
 \end{array}
 \]
@@ -178,11 +178,11 @@ f\text{ in }f'\text{ durch Substitution} & f'\text{ in }f''\text{ durch Substitu
 $f$ durch die Substitution
 \[
 \begin{array}{ccc}
-\alpha\delta+\beta\delta'+\gamma\delta'', & \alpha\varepsilon+\beta\varepsilon'+\gamma\varepsilon'', & \alpha\zeta+\beta\zeta'+\gamma\zeta'' \\
-\alpha'\delta+\beta'\delta'+\gamma'\delta'', & \alpha'\varepsilon+\beta'\varepsilon'+\gamma'\varepsilon'', & \alpha'\zeta+\beta'\zeta'+\gamma'\zeta'' \\
-\alpha''\delta+\beta''\delta'+\gamma''\delta'', & \alpha''\varepsilon+\beta''\varepsilon'+\gamma''\varepsilon'', & \alpha''\zeta+\beta''\zeta'+\gamma''\zeta''
+\alpha\delta+\beta\delta^{\prime}+\gamma\delta^{\prime\prime}, & \alpha\varepsilon+\beta\varepsilon^{\prime}+\gamma\varepsilon^{\prime\prime}, & \alpha\zeta+\beta\zeta^{\prime}+\gamma\zeta^{\prime\prime} \\
+\alpha^{\prime}\delta+\beta^{\prime}\delta^{\prime}+\gamma^{\prime}\delta^{\prime\prime}, & \alpha^{\prime}\varepsilon+\beta^{\prime}\varepsilon^{\prime}+\gamma^{\prime}\varepsilon^{\prime\prime}, & \alpha^{\prime}\zeta+\beta^{\prime}\zeta^{\prime}+\gamma^{\prime}\zeta^{\prime\prime} \\
+\alpha^{\prime\prime}\delta+\beta^{\prime\prime}\delta^{\prime}+\gamma^{\prime\prime}\delta^{\prime\prime}, & \alpha^{\prime\prime}\varepsilon+\beta^{\prime\prime}\varepsilon^{\prime}+\gamma^{\prime\prime}\varepsilon^{\prime\prime}, & \alpha^{\prime\prime}\zeta+\beta^{\prime\prime}\zeta^{\prime}+\gamma^{\prime\prime}\zeta^{\prime\prime}
 \end{array}
 \]
 verwandelt wird.
 
-In dem Fall also, dass $f$ zu $f'$ und $f'$ zu $f''$ äquivalent ist, ist auch die Form $f$ zur Form $f''$ äquivalent. --- Wie diese Sätze auf mehrere Formen anzuwenden sind, ist im Übrigen unmittelbar klar.
+In dem Fall also, dass $f$ zu $f^{\prime}$ und $f^{\prime}$ zu $f^{\prime\prime}$ äquivalent ist, ist auch die Form $f$ zur Form $f^{\prime\prime}$ äquivalent. --- Wie diese Sätze auf mehrere Formen anzuwenden sind, ist im Übrigen unmittelbar klar.

@@ -1,0 +1,21 @@
+{
+  "reason": "Missing German Babel definitions and hyphenation patterns; actual first-build logs retained before rebuilding. No valid original/German PDF was produced.",
+  "files": [
+    {
+      "file": "out/builds/II/failed_attempt_01/original/pass_1.txt",
+      "sha256": "0f50ea14dcbba292e05fd1b42ef4bfbf44cedc18846997487622e9a347069ec6"
+    },
+    {
+      "file": "out/builds/II/failed_attempt_01/original/build.log",
+      "sha256": "3d3d25e46f904d294398342143138da8ac3dd9b9eba71b6372bb28096c68288e"
+    },
+    {
+      "file": "out/builds/II/failed_attempt_01/german/pass_1.txt",
+      "sha256": "95c230d90374a00d8399d358d1525bc55b8fc54664e6d4e7f80a517101a79ded"
+    },
+    {
+      "file": "out/builds/II/failed_attempt_01/german/build.log",
+      "sha256": "cfbe9d5aaf76ed1d5882b54397d02d8b5fde69dae9e81315469d83ca260c8ae4"
+    }
+  ]
+}

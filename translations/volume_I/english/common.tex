@@ -18,7 +18,18 @@
 \newcommand{\Article}[1]{\par\smallskip\centerline{\textbf{#1.}}\nobreak\smallskip}
 \newcommand{\GaussFourDots}{\mathinner{\ldotp\ldotp\ldotp\ldotp}}
 \newcommand{\HistoricalNote}[2]{\begingroup\renewcommand{\thefootnote}{#1}\footnote{#2}\endgroup}
-\newcommand{\SourceUncertain}[2]{\ifmmode #2^{\dagger}\else #2\textsuperscript{\dagger}\fi}
+\newcommand{\SourceUncertain}[2]{#1}
+\newfontfamily\GaussBetaFont{Noto Serif Italic}
+\newcommand{\varbeta}{\mathord{\text{\GaussBetaFont\symbol{"03D0}}}}
+\newcommand{\BareRoot}[2][]{\mathord{\if\relax\detokenize{#1}\relax\surd\else{}^{#1}\!\surd\fi}{#2}}
+\newcommand{\HistoricalHead}[3]{%
+  \par\nobreak\smallskip\noindent
+  \hbox to \linewidth{\small
+    \if L#2\rlap{#1}\fi\hfil{\footnotesize #3}\hfil
+    \if R#2\llap{#1}\fi}\par\nobreak\smallskip}
+\newcommand{\HistoricalFoot}[2]{%
+  \par\nobreak\smallskip\noindent
+  \hbox to \linewidth{\footnotesize #1\hfil #2}\par}
 \newcommand{\HistoricalDisplayNote}[2]{\begingroup\renewcommand{\thefootnote}{#1}\footnotetext{#2}\endgroup}
 
 \newcommand{\ContentsEntry}[1]{\par\begingroup\leftskip=1.2em\parindent=0pt\hangindent=0.8em #1\par\endgroup}

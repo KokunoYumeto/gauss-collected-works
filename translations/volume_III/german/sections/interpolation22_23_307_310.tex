@@ -23,14 +23,14 @@ In der Formel von Artikel 11 für $T$ wird also der Koeffizient von $A$
 Ganz ähnliche Ausdrücke (wenn nur $a$ in $b,c,d$ usw. geändert wird) findet man für die Koeffizienten von $B,C,D$ usw. Schließlich wird der letzte Teil von $T$
 \[
 \begin{aligned}
-&2^{2m-1}i^{2m}\sin\frac12(t-a)\sin\frac12(t-b)\sin\frac12(t-c)\sin\frac12(t-d)\mathinner{.\,.\,.}\\[5pt]&\qquad\times\{\alpha^m\cos\frac12s+\beta^m\sin\frac12s\}
+&2^{2m-1}i^{2m}\sin\frac12(t-a)\sin\frac12(t-b)\sin\frac12(t-c)\sin\frac12(t-d)\mathinner{.\,.\,.}\\[5pt]&\qquad\times\{\alpha^m\cos\frac12s+\varbeta^m\sin\frac12s\}
 \end{aligned}
 \]
 zu
 \[
 \begin{aligned}
-&=-i^{2m}\sin m(t-a)\{\alpha^m\cos(ma+(2m-1)90^{0})\\[5pt]&\qquad{}+\beta^m\sin(ma+(2m-1)90^{0})\}\\[5pt]
-&=-\sin m(t-a)(\alpha^m\sin ma-\beta^m\cos ma)
+&=-i^{2m}\sin m(t-a)\{\alpha^m\cos(ma+(2m-1)90^{0})\\[5pt]&\qquad{}+\varbeta^m\sin(ma+(2m-1)90^{0})\}\\[5pt]
+&=-\sin m(t-a)(\alpha^m\sin ma-\varbeta^m\cos ma)
 \end{aligned}
 \]
 Daraus folgt schließlich
@@ -50,13 +50,13 @@ Daraus folgt schließlich
 Stellt man diesen Ausdruck nach Weglassung seines letzten Teils durch
 \[
 \begin{aligned}
-&\gamma+\gamma'\cos t+\gamma''\cos2t+\mathrm{usw.}+\gamma^m\cos mt\\[5pt]
-&\quad+\delta'\sin t+\delta''\sin2t+\mathrm{usw.}+\delta^m\sin mt
+&\gamma+\gamma^{\prime}\cos t+\gamma^{\prime\prime}\cos2t+\mathrm{usw.}+\gamma^m\cos mt\\[5pt]
+&\quad+\delta^{\prime}\sin t+\delta^{\prime\prime}\sin2t+\mathrm{usw.}+\delta^m\sin mt
 \end{aligned}
 \]
 \SourceLeaf{309}
-dar, so haben offenbar alle Koeffizienten $\gamma,\gamma',\delta',\gamma'',\delta''$ usw. genau dieselben Werte wie im vorigen Artikel, wo $\mu=2m+1$ war, mit Ausnahme der beiden letzten $\gamma^m,\delta^m$, die dort doppelt so groß waren. Ferner ist klar, dass alle Koeffizienten
-$\alpha,\alpha',\alpha''\mathinner{.\,.\,.}\alpha^{m-1},\beta',\beta''\mathinner{.\,.\,.}\beta^{m-1}$ jeweils gleich $\gamma,\gamma',\gamma''\mathinner{.\,.\,.}\gamma^{m-1},\delta',\delta''\mathinner{.\,.\,.}\delta^{m-1}$ und damit bekannt werden, während zwischen den beiden letzten $\alpha^m,\beta^m$ die Gleichungen
+dar, so haben offenbar alle Koeffizienten $\gamma,\gamma^{\prime},\delta^{\prime},\gamma^{\prime\prime},\delta^{\prime\prime}$ usw. genau dieselben Werte wie im vorigen Artikel, wo $\mu=2m+1$ war, mit Ausnahme der beiden letzten $\gamma^m,\delta^m$, die dort doppelt so groß waren. Ferner ist klar, dass alle Koeffizienten
+$\alpha,\alpha^{\prime},\alpha^{\prime\prime}\mathinner{.\,.\,.}\alpha^{m-1},\beta^{\prime},\beta^{\prime\prime}\mathinner{.\,.\,.}\beta^{m-1}$ jeweils gleich $\gamma,\gamma^{\prime},\gamma^{\prime\prime}\mathinner{.\,.\,.}\gamma^{m-1},\delta^{\prime},\delta^{\prime\prime}\mathinner{.\,.\,.}\delta^{m-1}$ und damit bekannt werden, während zwischen den beiden letzten $\alpha^m,\beta^m$ die Gleichungen
 \[
 \begin{aligned}
 &\alpha^m=\gamma^m+(\alpha^m\sin ma-\beta^m\cos ma)\sin ma\\[5pt]
@@ -93,9 +93,9 @@ enthalten sind. Es muss also außerdem eine weitere Beziehung zwischen $\alpha^m
 \Needspace{36\baselineskip}
 \InterpolationArticle{23}
 Bricht die Reihe $X$ nicht mit $\cos mx$ und $\sin mx$ ab, so wird der im vorigen Artikel gefundene Wert von $T$
-unvollständig sein, und die Koeffizienten $\gamma,\gamma',\delta'$ usw. werden von den wahren Werten
-$\alpha,\alpha',\beta'$ usw. abweichen. Man erkennt leicht, dass sich, wenn die Koeffizienten der folgenden Glieder in $X$ mit denselben Zeichen bezeichnet werden, die wir in Artikel 21 verwendet haben,
-für $\gamma,\gamma',\delta'$ usw. bis zu $\gamma^{m-1},\delta^{m-1}$ genau dieselben Werte ergeben,
+unvollständig sein, und die Koeffizienten $\gamma,\gamma^{\prime},\delta^{\prime}$ usw. werden von den wahren Werten
+$\alpha,\alpha^{\prime},\beta^{\prime}$ usw. abweichen. Man erkennt leicht, dass sich, wenn die Koeffizienten der folgenden Glieder in $X$ mit denselben Zeichen bezeichnet werden, die wir in Artikel 21 verwendet haben,
+für $\gamma,\gamma^{\prime},\delta^{\prime}$ usw. bis zu $\gamma^{m-1},\delta^{m-1}$ genau dieselben Werte ergeben,
 die wir dort hergeleitet haben; die beiden letzten werden dagegen
 \[
 \begin{aligned}
@@ -106,8 +106,8 @@ die wir dort hergeleitet haben; die beiden letzten werden dagegen
 \end{aligned}
 \]
 \SourceLeaf{310}
-In diesem Fall darf man also die Koeffizienten $\gamma,\gamma',\delta',\gamma'',\delta''\mathinner{.\,.\,.}\gamma^{m-1},\delta^{m-1}$ für die wahren Werte
-$\alpha,\alpha',\beta',\alpha'',\beta''\mathinner{.\,.\,.}\alpha^{m-1},\beta^{m-1}$ nehmen, soweit die folgenden Koeffizienten $\alpha^{m+1},\beta^{m+1}$ usw.
+In diesem Fall darf man also die Koeffizienten $\gamma,\gamma^{\prime},\delta^{\prime},\gamma^{\prime\prime},\delta^{\prime\prime}\mathinner{.\,.\,.}\gamma^{m-1},\delta^{m-1}$ für die wahren Werte
+$\alpha,\alpha^{\prime},\beta^{\prime},\alpha^{\prime\prime},\beta^{\prime\prime}\mathinner{.\,.\,.}\alpha^{m-1},\beta^{m-1}$ nehmen, soweit die folgenden Koeffizienten $\alpha^{m+1},\beta^{m+1}$ usw.
 vernachlässigt werden können; auf die beiden letzten $\gamma^m,\delta^m$ darf dieser Schluss jedoch nicht ausgedehnt werden, sofern sie nicht selbst als vernachlässigbar angesehen werden können.
 
 \endgroup

@@ -46,15 +46,15 @@ $x,y$ will correspond to a point of the system. Thus the number $m$ is simply th
 To carry out the count, we may proceed by computing, for each integer value of $x$ between the bounds $-\surd\frac{cM}D$ and $+\surd\frac{cM}D$, the two values of $y$ satisfying $F=M$; the number of integers lying between them is then obtained directly. Since this number is the same for opposite values of $x$, almost half the work is saved. The count can also be carried out by counting the values of $x$ corresponding to each value of $y$ between the bounds $-\surd\frac{aM}D$ and $+\surd\frac{aM}D$. A suitable combination of the two methods can reduce the work further, but we do not pursue this here at greater length; it will suffice to add a few observations on the simplest case.
 
 \Needspace{12\baselineskip}
-Let the form be $F=xx+yy$, so that the curve is a circle, and let $r,r',r'',r'''\ldots r^{(r)}$ denote the integers immediately below
+Let the form be $F=xx+yy$, so that the curve is a circle, and let $r,r^{\prime},r^{\prime\prime},r^{\prime\prime\prime}\ldots r^{(r)}$ denote the integers immediately below
 \[
 \surd M,\quad\surd(M-1),\quad\surd(M-4),\quad\surd(M-9)\ldots\surd(M-rr)
 \]
 or these quantities themselves, if any of them are integers. The required number will then be
 \[
 \begin{aligned}
-m&=2r+1+2(2r'+1)+2(2r''+1)+2(2r'''+1)+\text{etc.}+2(2r^{(r)}+1)\\
-&=1+4r+4r'+4r''+4r'''+\text{etc.}+4r^{(r)}
+m&=2r+1+2(2r^{\prime}+1)+2(2r^{\prime\prime}+1)+2(2r^{\prime\prime\prime}+1)+\text{etc.}+2(2r^{(r)}+1)\\
+&=1+4r+4r^{\prime}+4r^{\prime\prime}+4r^{\prime\prime\prime}+\text{etc.}+4r^{(r)}
 \end{aligned}
 \]
 
@@ -84,17 +84,17 @@ M&m&M&m&M&m\\\hline
 \Article{6}
 We give the theorem of Article 4 greater generality in the following way.
 
-\textsc{Theorem II.}\quad\emph{If we are to collect, not all combinations of integer values of $x,y$ for which $F$ does not exceed the value $M$, but only those taken at intervals, namely those for which $x$ is congruent to a given number $G$ to a given modulus $g$, and $y$ is congruent to a given number $H$ to a given modulus $h$, then the number $m'$ of these combinations will be expressed approximately by $\frac{\pi M}{gh\surd D}$, with the approximation improving indefinitely as $M$ increases indefinitely.}
+\textsc{Theorem II.}\quad\emph{If we are to collect, not all combinations of integer values of $x,y$ for which $F$ does not exceed the value $M$, but only those taken at intervals, namely those for which $x$ is congruent to a given number $G$ to a given modulus $g$, and $y$ is congruent to a given number $H$ to a given modulus $h$, then the number $m^{\prime}$ of these combinations will be expressed approximately by $\frac{\pi M}{gh\surd D}$, with the approximation improving indefinitely as $M$ increases indefinitely.}
 
 \Needspace{7\baselineskip}
-Indeed, on putting $x=gx'+G,y=hy'+H$, it is evident that $m'$ is the number of all combinations of integer values of $x',y'$ for which
+Indeed, on putting $x=gx^{\prime}+G,y=hy^{\prime}+H$, it is evident that $m^{\prime}$ is the number of all combinations of integer values of $x^{\prime},y^{\prime}$ for which
 \begingroup\postdisplaypenalty=10000
 \[
-agg(x'+\tfrac Gg)^2+2bgh(x'+\tfrac Gg)(y'+\tfrac Hh)+chh(y'+\tfrac Hh)^2
+agg(x^{\prime}+\tfrac Gg)^2+2bgh(x^{\prime}+\tfrac Gg)(y^{\prime}+\tfrac Hh)+chh(y^{\prime}+\tfrac Hh)^2
 \]
 does not exceed the value $M$.
 \endgroup
-Thus, if we suppose a system of points distributed in the plane as in Article 4, but so that the point with coordinates $p=\frac{G\lambda}g,q=\frac{H\lambda}h$, rather than the origin of the coordinates, coincides with a point of the system, then $m'$ will express the number of points lying inside the
+Thus, if we suppose a system of points distributed in the plane as in Article 4, but so that the point with coordinates $p=\frac{G\lambda}g,q=\frac{H\lambda}h$, rather than the origin of the coordinates, coincides with a point of the system, then $m^{\prime}$ will express the number of points lying inside the
 \SourceLeaf{291}
 ellipse whose equation is
 \begingroup\postdisplaypenalty=10000
@@ -102,7 +102,7 @@ ellipse whose equation is
 aggpp+2bghpq+chhqq=1
 \]
 with any points on the boundary itself always included.
-\endgroup The area of this ellipse $=\frac\pi{gh\surd(ac-bb)}=\frac\pi{gh\surd D}$ will be the limit which the product $m'\lambda\lambda=\frac{m'}M$ approaches indefinitely as $\lambda$ decreases or $M$ increases indefinitely.
+\endgroup The area of this ellipse $=\frac\pi{gh\surd(ac-bb)}=\frac\pi{gh\surd D}$ will be the limit which the product $m^{\prime}\lambda\lambda=\frac{m^{\prime}}M$ approaches indefinitely as $\lambda$ decreases or $M$ increases indefinitely.
 
 It is also evident that our theorem includes the case where only one of the indeterminates $x,y$ must proceed by intervals, while the value of the other is subject to no condition. Clearly, this is the same as putting either $h$ or $g$ $=1$.
 

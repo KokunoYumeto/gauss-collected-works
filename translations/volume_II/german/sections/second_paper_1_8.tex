@@ -40,24 +40,24 @@ Diese Summationen sind an der angeführten Stelle mit voller Strenge bewiesen wo
 
 Bevor wir weitergehen, wird es nützlich sein, einige Beispiele unserer Summation zahlenmäßig durchzurechnen; zuvor sollen jedoch einige allgemeine Beobachtungen stehen.
 
-I.\quad Im Fall, dass $n$ eine Primzahl von der Form $4m+1$ ist, seien alle quadratischen Reste von $n$ zwischen $1$ und $\frac12(n-1)$ einschließlich unbestimmt durch $a'$ und alle Nichtreste zwischen denselben Grenzen durch $b'$ dargestellt. Bekanntlich sind dann alle $n-a'$ unter den $a$ und alle $n-b'$ unter den $b$ enthalten. Da alle $a'$, $b'$, $n-a'$, $n-b'$ zusammen offenbar die gesamte Menge der Zahlen $1$, $2$, $3\dotsfour$ $n-1$ ausfüllen, umfassen alle $a'$ zusammen mit allen $n-a'$ sämtliche $a$; ebenso umfassen alle $b'$ zusammen mit allen $n-b'$ sämtliche $b$.\quad Daher ist
+I.\quad Im Fall, dass $n$ eine Primzahl von der Form $4m+1$ ist, seien alle quadratischen Reste von $n$ zwischen $1$ und $\frac12(n-1)$ einschließlich unbestimmt durch $a^{\prime}$ und alle Nichtreste zwischen denselben Grenzen durch $b^{\prime}$ dargestellt. Bekanntlich sind dann alle $n-a^{\prime}$ unter den $a$ und alle $n-b^{\prime}$ unter den $b$ enthalten. Da alle $a^{\prime}$, $b^{\prime}$, $n-a^{\prime}$, $n-b^{\prime}$ zusammen offenbar die gesamte Menge der Zahlen $1$, $2$, $3\dotsfour$ $n-1$ ausfüllen, umfassen alle $a^{\prime}$ zusammen mit allen $n-a^{\prime}$ sämtliche $a$; ebenso umfassen alle $b^{\prime}$ zusammen mit allen $n-b^{\prime}$ sämtliche $b$.\quad Daher ist
 
 \SourceLeaf{23}
 \[
 \begin{aligned}
-\Sigma\cos ak\omega&=\Sigma\cos a'k\omega+\Sigma\cos(n-a')k\omega\\
-\Sigma\cos bk\omega&=\Sigma\cos b'k\omega+\Sigma\cos(n-b')k\omega\\
-\Sigma\sin ak\omega&=\Sigma\sin a'k\omega+\Sigma\sin(n-a')k\omega\\
-\Sigma\sin bk\omega&=\Sigma\sin b'k\omega+\Sigma\sin(n-b')k\omega
+\Sigma\cos ak\omega&=\Sigma\cos a^{\prime}k\omega+\Sigma\cos(n-a^{\prime})k\omega\\
+\Sigma\cos bk\omega&=\Sigma\cos b^{\prime}k\omega+\Sigma\cos(n-b^{\prime})k\omega\\
+\Sigma\sin ak\omega&=\Sigma\sin a^{\prime}k\omega+\Sigma\sin(n-a^{\prime})k\omega\\
+\Sigma\sin bk\omega&=\Sigma\sin b^{\prime}k\omega+\Sigma\sin(n-b^{\prime})k\omega
 \end{aligned}
 \]
 
-Da nun $\cos(n-a')k\omega=\cos a'k\omega$, $\cos(n-b')k\omega=\cos b'k\omega$, $\sin(n-a')k\omega=-\sin a'k\omega$, $\sin(n-b')k\omega=-\sin b'k\omega$ gilt, ergibt sich unmittelbar
+Da nun $\cos(n-a^{\prime})k\omega=\cos a^{\prime}k\omega$, $\cos(n-b^{\prime})k\omega=\cos b^{\prime}k\omega$, $\sin(n-a^{\prime})k\omega=-\sin a^{\prime}k\omega$, $\sin(n-b^{\prime})k\omega=-\sin b^{\prime}k\omega$ gilt, ergibt sich unmittelbar
 
 \[
 \begin{aligned}
-\Sigma\sin ak\omega&=\Sigma\sin a'k\omega-\Sigma\sin a'k\omega=0\\
-\Sigma\sin bk\omega&=\Sigma\sin b'k\omega-\Sigma\sin b'k\omega=0
+\Sigma\sin ak\omega&=\Sigma\sin a^{\prime}k\omega-\Sigma\sin a^{\prime}k\omega=0\\
+\Sigma\sin bk\omega&=\Sigma\sin b^{\prime}k\omega-\Sigma\sin b^{\prime}k\omega=0
 \end{aligned}
 \]
 
@@ -65,8 +65,8 @@ Die Summation der Kosinus nimmt dagegen die Form
 
 \[
 \begin{aligned}
-\Sigma\cos ak\omega&=2\Sigma\cos a'k\omega\\
-\Sigma\cos bk\omega&=2\Sigma\cos b'k\omega
+\Sigma\cos ak\omega&=2\Sigma\cos a^{\prime}k\omega\\
+\Sigma\cos bk\omega&=2\Sigma\cos b^{\prime}k\omega
 \end{aligned}
 \]
 
@@ -74,9 +74,9 @@ an, sodass gelten muss:
 
 \[
 \begin{aligned}
-1+4\Sigma\cos a'k\omega&=\pm\surd n\\
-1+4\Sigma\cos b'k\omega&=\mp\surd n\\
-2\Sigma\cos a'k\omega-2\Sigma\cos b'k\omega&=\pm\surd n
+1+4\Sigma\cos a^{\prime}k\omega&=\pm\surd n\\
+1+4\Sigma\cos b^{\prime}k\omega&=\mp\surd n\\
+2\Sigma\cos a^{\prime}k\omega-2\Sigma\cos b^{\prime}k\omega&=\pm\surd n
 \end{aligned}
 \]
 
@@ -121,7 +121,7 @@ die eine von der anderen abhängt.
 
 Hier folgen nun die Zahlenrechnungen für einige Beispiele:
 
-I.\quad Für $n=5$ gibt es einen Wert von $a'$, nämlich $a'=1$, und einen Wert von $b'$, nämlich $b'=2$. Es ist
+I.\quad Für $n=5$ gibt es einen Wert von $a^{\prime}$, nämlich $a^{\prime}=1$, und einen Wert von $b^{\prime}$, nämlich $b^{\prime}=2$. Es ist
 
 \[
 \begin{aligned}
@@ -131,7 +131,7 @@ I.\quad Für $n=5$ gibt es einen Wert von $a'$, nämlich $a'=1$, und einen Wert 
 
 und somit $1+4\cos\omega=+\surd5$,\quad $1+4\cos2\omega=-\surd5$.
 
-II.\quad Für $n=13$ gibt es drei Werte von $a'$, nämlich $1$, $3$, $4$, und ebenso viele Werte von $b'$, nämlich $2$, $5$, $6$. Daraus berechnen wir
+II.\quad Für $n=13$ gibt es drei Werte von $a^{\prime}$, nämlich $1$, $3$, $4$, und ebenso viele Werte von $b^{\prime}$, nämlich $2$, $5$, $6$. Daraus berechnen wir
 
 {\small\setlength{\arraycolsep}{2.5pt}\renewcommand{\arraystretch}{1.15}
 \[
@@ -144,9 +144,9 @@ II.\quad Für $n=13$ gibt es drei Werte von $a'$, nämlich $1$, $3$, $4$, und eb
 \]
 }
 
-Daher $1+4\Sigma\cos a'\omega=+\surd13$,\quad $1+4\Sigma\cos b'\omega=-\surd13$.
+Daher $1+4\Sigma\cos a^{\prime}\omega=+\surd13$,\quad $1+4\Sigma\cos b^{\prime}\omega=-\surd13$.
 
-\Needspace{13\baselineskip}III.\quad Für $n=17$ haben wir vier Werte von $a'$, nämlich $1$, $2$, $4$, $8$, und ebenso viele Werte von $b'$, nämlich $3$, $5$, $6$, $7$.\quad Daraus berechnen sich die Kosinus:
+\Needspace{13\baselineskip}III.\quad Für $n=17$ haben wir vier Werte von $a^{\prime}$, nämlich $1$, $2$, $4$, $8$, und ebenso viele Werte von $b^{\prime}$, nämlich $3$, $5$, $6$, $7$.\quad Daraus berechnen sich die Kosinus:
 
 {\small\setlength{\arraycolsep}{2.5pt}\renewcommand{\arraystretch}{1.15}
 \[
@@ -160,7 +160,7 @@ Daher $1+4\Sigma\cos a'\omega=+\surd13$,\quad $1+4\Sigma\cos b'\omega=-\surd13$.
 \]
 }
 
-Daher $1+4\Sigma\cos a'\omega=+\surd17$,\quad $1+4\Sigma\cos b'\omega=-\surd17$.
+Daher $1+4\Sigma\cos a^{\prime}\omega=+\surd17$,\quad $1+4\Sigma\cos b^{\prime}\omega=-\surd17$.
 
 \SourceLeaf{25}
 IV.\quad Für $n=3$ gibt es nur einen Wert von $a$, nämlich $a=1$, dem
@@ -237,7 +237,7 @@ Unser Beweis geht aus der Betrachtung einer besonderen Art von Reihen hervor, de
 
 abhängen. Der Kürze halber bezeichnen wir einen solchen Bruch mit $(m,\mu)$ und schicken zunächst einige allgemeine Beobachtungen über solche Funktionen voraus.
 
-\Needspace{19\baselineskip}I.\quad Ist $m$ eine positive ganze Zahl kleiner als $\mu$, so verschwindet die Funktion $(m,\mu)$ offenbar, da der Zähler den Faktor $1-x^0$ enthält.\quad Für $m=\mu$ stimmen die Faktoren im Zähler in umgekehrter Reihenfolge mit denen im Nenner überein, woraus $(\mu,\mu)=1$ folgt. Für den Fall schließlich, dass $m$ eine positive ganze Zahl größer als $\mu$ ist, gelten die Formeln
+\Needspace{19\baselineskip}I.\quad Ist $m$ eine positive ganze Zahl kleiner als $\mu$, so verschwindet die Funktion $(m,\mu)$ offenbar, da der Zähler den Faktor $1-x^{0}$ enthält.\quad Für $m=\mu$ stimmen die Faktoren im Zähler in umgekehrter Reihenfolge mit denen im Nenner überein, woraus $(\mu,\mu)=1$ folgt. Für den Fall schließlich, dass $m$ eine positive ganze Zahl größer als $\mu$ ist, gelten die Formeln
 
 \[
 \begin{aligned}

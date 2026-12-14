@@ -40,24 +40,24 @@ These summations were proved with full rigor in the place cited, and the only di
 
 Before proceeding further, it will be useful to work out some examples of our summation numerically; we should, however, first make a few general observations.
 
-I.\quad In the case where $n$ is a prime number of the form $4m+1$, let all the quadratic residues of $n$ between $1$ and $\frac12(n-1)$ inclusive be represented by $a'$, and all the nonresidues between the same limits by $b'$. All the $n-a'$ are known to be among the $a$, and all the $n-b'$ among the $b$. Since all the $a'$, $b'$, $n-a'$, $n-b'$ together evidently make up the entire collection of numbers $1$, $2$, $3\dotsfour$ $n-1$, all the $a'$ together with all the $n-a'$ comprise all the $a$; likewise all the $b'$ together with all the $n-b'$ comprise all the $b$.\quad Hence
+I.\quad In the case where $n$ is a prime number of the form $4m+1$, let all the quadratic residues of $n$ between $1$ and $\frac12(n-1)$ inclusive be represented by $a^{\prime}$, and all the nonresidues between the same limits by $b^{\prime}$. All the $n-a^{\prime}$ are known to be among the $a$, and all the $n-b^{\prime}$ among the $b$. Since all the $a^{\prime}$, $b^{\prime}$, $n-a^{\prime}$, $n-b^{\prime}$ together evidently make up the entire collection of numbers $1$, $2$, $3\dotsfour$ $n-1$, all the $a^{\prime}$ together with all the $n-a^{\prime}$ comprise all the $a$; likewise all the $b^{\prime}$ together with all the $n-b^{\prime}$ comprise all the $b$.\quad Hence
 
 \SourceLeaf{23}
 \[
 \begin{aligned}
-\Sigma\cos ak\omega&=\Sigma\cos a'k\omega+\Sigma\cos(n-a')k\omega\\
-\Sigma\cos bk\omega&=\Sigma\cos b'k\omega+\Sigma\cos(n-b')k\omega\\
-\Sigma\sin ak\omega&=\Sigma\sin a'k\omega+\Sigma\sin(n-a')k\omega\\
-\Sigma\sin bk\omega&=\Sigma\sin b'k\omega+\Sigma\sin(n-b')k\omega
+\Sigma\cos ak\omega&=\Sigma\cos a^{\prime}k\omega+\Sigma\cos(n-a^{\prime})k\omega\\
+\Sigma\cos bk\omega&=\Sigma\cos b^{\prime}k\omega+\Sigma\cos(n-b^{\prime})k\omega\\
+\Sigma\sin ak\omega&=\Sigma\sin a^{\prime}k\omega+\Sigma\sin(n-a^{\prime})k\omega\\
+\Sigma\sin bk\omega&=\Sigma\sin b^{\prime}k\omega+\Sigma\sin(n-b^{\prime})k\omega
 \end{aligned}
 \]
 
-Now, since $\cos(n-a')k\omega=\cos a'k\omega$, $\cos(n-b')k\omega=\cos b'k\omega$, $\sin(n-a')k\omega=-\sin a'k\omega$, $\sin(n-b')k\omega=-\sin b'k\omega$, it follows at once that
+Now, since $\cos(n-a^{\prime})k\omega=\cos a^{\prime}k\omega$, $\cos(n-b^{\prime})k\omega=\cos b^{\prime}k\omega$, $\sin(n-a^{\prime})k\omega=-\sin a^{\prime}k\omega$, $\sin(n-b^{\prime})k\omega=-\sin b^{\prime}k\omega$, it follows at once that
 
 \[
 \begin{aligned}
-\Sigma\sin ak\omega&=\Sigma\sin a'k\omega-\Sigma\sin a'k\omega=0\\
-\Sigma\sin bk\omega&=\Sigma\sin b'k\omega-\Sigma\sin b'k\omega=0
+\Sigma\sin ak\omega&=\Sigma\sin a^{\prime}k\omega-\Sigma\sin a^{\prime}k\omega=0\\
+\Sigma\sin bk\omega&=\Sigma\sin b^{\prime}k\omega-\Sigma\sin b^{\prime}k\omega=0
 \end{aligned}
 \]
 
@@ -65,8 +65,8 @@ The summation of the cosines takes the form
 
 \[
 \begin{aligned}
-\Sigma\cos ak\omega&=2\Sigma\cos a'k\omega\\
-\Sigma\cos bk\omega&=2\Sigma\cos b'k\omega
+\Sigma\cos ak\omega&=2\Sigma\cos a^{\prime}k\omega\\
+\Sigma\cos bk\omega&=2\Sigma\cos b^{\prime}k\omega
 \end{aligned}
 \]
 
@@ -74,9 +74,9 @@ so that we must have
 
 \[
 \begin{aligned}
-1+4\Sigma\cos a'k\omega&=\pm\surd n\\
-1+4\Sigma\cos b'k\omega&=\mp\surd n\\
-2\Sigma\cos a'k\omega-2\Sigma\cos b'k\omega&=\pm\surd n
+1+4\Sigma\cos a^{\prime}k\omega&=\pm\surd n\\
+1+4\Sigma\cos b^{\prime}k\omega&=\mp\surd n\\
+2\Sigma\cos a^{\prime}k\omega-2\Sigma\cos b^{\prime}k\omega&=\pm\surd n
 \end{aligned}
 \]
 
@@ -121,7 +121,7 @@ depend on one another.
 
 Here are the numerical calculations for several examples:
 
-I.\quad For $n=5$ there is one value of $a'$, namely $a'=1$, and one value of $b'$, namely $b'=2$. We have
+I.\quad For $n=5$ there is one value of $a^{\prime}$, namely $a^{\prime}=1$, and one value of $b^{\prime}$, namely $b^{\prime}=2$. We have
 
 \[
 \begin{aligned}
@@ -131,7 +131,7 @@ I.\quad For $n=5$ there is one value of $a'$, namely $a'=1$, and one value of $b
 
 and hence $1+4\cos\omega=+\surd5$,\quad $1+4\cos2\omega=-\surd5$.
 
-II.\quad For $n=13$ there are three values of $a'$, namely $1$, $3$, $4$, and as many values of $b'$, namely $2$, $5$, $6$. We calculate
+II.\quad For $n=13$ there are three values of $a^{\prime}$, namely $1$, $3$, $4$, and as many values of $b^{\prime}$, namely $2$, $5$, $6$. We calculate
 
 {\small\setlength{\arraycolsep}{2.5pt}\renewcommand{\arraystretch}{1.15}
 \[
@@ -144,9 +144,9 @@ II.\quad For $n=13$ there are three values of $a'$, namely $1$, $3$, $4$, and as
 \]
 }
 
-Hence $1+4\Sigma\cos a'\omega=+\surd13$,\quad $1+4\Sigma\cos b'\omega=-\surd13$.
+Hence $1+4\Sigma\cos a^{\prime}\omega=+\surd13$,\quad $1+4\Sigma\cos b^{\prime}\omega=-\surd13$.
 
-\Needspace{13\baselineskip}III.\quad For $n=17$ we have four values of $a'$, namely $1$, $2$, $4$, $8$, and as many values of $b'$, namely $3$, $5$, $6$, $7$.\quad The cosines are therefore calculated as follows:
+\Needspace{13\baselineskip}III.\quad For $n=17$ we have four values of $a^{\prime}$, namely $1$, $2$, $4$, $8$, and as many values of $b^{\prime}$, namely $3$, $5$, $6$, $7$.\quad The cosines are therefore calculated as follows:
 
 {\small\setlength{\arraycolsep}{2.5pt}\renewcommand{\arraystretch}{1.15}
 \[
@@ -160,7 +160,7 @@ Hence $1+4\Sigma\cos a'\omega=+\surd13$,\quad $1+4\Sigma\cos b'\omega=-\surd13$.
 \]
 }
 
-Hence $1+4\Sigma\cos a'\omega=+\surd17$,\quad $1+4\Sigma\cos b'\omega=-\surd17$.
+Hence $1+4\Sigma\cos a^{\prime}\omega=+\surd17$,\quad $1+4\Sigma\cos b^{\prime}\omega=-\surd17$.
 
 \SourceLeaf{25}
 IV.\quad For $n=3$ there is just one value of $a$, namely $a=1$, to which corresponds
@@ -237,7 +237,7 @@ Our proof comes from considering a special kind of series whose terms depend on 
 
 For brevity we shall denote such a fraction by $(m,\mu)$, and first make a few general observations about functions of this kind.
 
-\Needspace{19\baselineskip}I.\quad Whenever $m$ is a positive integer less than $\mu$, the function $(m,\mu)$ evidently vanishes, since the numerator contains the factor $1-x^0$.\quad For $m=\mu$, the factors in the numerator are identical, in reverse order, to those in the denominator, so that $(\mu,\mu)=1$. Finally, for the case where $m$ is a positive integer greater than $\mu$, we have the formulas
+\Needspace{19\baselineskip}I.\quad Whenever $m$ is a positive integer less than $\mu$, the function $(m,\mu)$ evidently vanishes, since the numerator contains the factor $1-x^{0}$.\quad For $m=\mu$, the factors in the numerator are identical, in reverse order, to those in the denominator, so that $(\mu,\mu)=1$. Finally, for the case where $m$ is a positive integer greater than $\mu$, we have the formulas
 
 \[
 \begin{aligned}

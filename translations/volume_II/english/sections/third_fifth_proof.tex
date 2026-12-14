@@ -18,7 +18,7 @@ M,\ 2M,\ 3M,\ 4M\ \mathinner{.\,.\,.\,.\,.\,.}\ \tfrac12(m-1)M
 
 \textit{modulo $m$. Some will be less than $\tfrac12m$, and others greater; let the number of the latter be $=n$. Then $M$ is a quadratic residue or a nonresidue of $m$, according as $n$ is even or odd.}
 
-\textsc{Proof.}\quad Let those of these residues which are less than $\tfrac12m$ be $a,b,c,d$ etc., and the remaining ones, greater than $\tfrac12m$, be $a',\ b',\ c',\ d'$ etc. The complements of the latter to $m$, namely $m-a',\ m-b',\ m-c',\ m-d'$ etc., are evidently all less than $\tfrac12m$ and distinct both from one another and from the residues $a,\ b,\ c,\ d$ etc. Thus, taken together with these, they are precisely all the numbers $1,\ 2,\ 3,\ 4\dotsfour\tfrac12(m-1)$, though in a different order. Putting the product
+\textsc{Proof.}\quad Let those of these residues which are less than $\tfrac12m$ be $a,b,c,d$ etc., and the remaining ones, greater than $\tfrac12m$, be $a^{\prime},\ b^{\prime},\ c^{\prime},\ d^{\prime}$ etc. The complements of the latter to $m$, namely $m-a^{\prime},\ m-b^{\prime},\ m-c^{\prime},\ m-d^{\prime}$ etc., are evidently all less than $\tfrac12m$ and distinct both from one another and from the residues $a,\ b,\ c,\ d$ etc. Thus, taken together with these, they are precisely all the numbers $1,\ 2,\ 3,\ 4\dotsfour\tfrac12(m-1)$, though in a different order. Putting the product
 
 \[
 \begin{aligned}
@@ -30,7 +30,7 @@ we therefore have
 
 \[
 \begin{aligned}
-P=abcd\dotsfour\times(m-a')(m-b')(m-c')(m-d')\dotsfour
+P=abcd\dotsfour\times(m-a^{\prime})(m-b^{\prime})(m-c^{\prime})(m-d^{\prime})\dotsfour
 \end{aligned}
 \]
 
@@ -38,7 +38,7 @@ and hence
 
 \[
 \begin{aligned}
-(-1)^nP=abcd\dotsfour\times(a'-m)(b'-m)(c'-m)(d'-m)\dotsfour
+(-1)^nP=abcd\dotsfour\times(a^{\prime}-m)(b^{\prime}-m)(c^{\prime}-m)(d^{\prime}-m)\dotsfour
 \end{aligned}
 \]
 
@@ -46,7 +46,7 @@ Furthermore, modulo $m$, we have
 
 \[
 \begin{aligned}
-PM^{\frac12(m-1)}&\equiv abcd\dotstwo\times a'b'c'd'\dotstwo\\&\equiv abcd\dotstwo\times(a'-m)(b'-m)(c'-m)(d'-m)\dotstwo
+PM^{\frac12(m-1)}&\equiv abcd\dotstwo\times a^{\prime}b^{\prime}c^{\prime}d^{\prime}\dotstwo\\&\equiv abcd\dotstwo\times(a^{\prime}-m)(b^{\prime}-m)(c^{\prime}-m)(d^{\prime}-m)\dotstwo
 \end{aligned}
 \]
 
@@ -87,44 +87,44 @@ m,\ 2m,\ 3m\dotsfive\tfrac12(M-1)m
 \begin{center}\setlength{\tabcolsep}{3pt}
 \begin{tabular}{@{}lll@{}}
 by $f$ & the collection of numbers & $1,\ 2,\ 3\dotsfive\frac12(m-1)\mathord{.}$ \\
-by $f'$ & the collection of numbers & $m-1,\ m-2,\ m-3\dotsfive\frac12(m+1)$ \\
+by $f^{\prime}$ & the collection of numbers & $m-1,\ m-2,\ m-3\dotsfive\frac12(m+1)$ \\
 by $F$ & the collection of numbers & $1,\ 2,\ 3\dotsfive\frac12(M-1)$ \\
-by $F'$ & the collection of numbers & $M-1,\ M-2,\ M-3\dotsfive\frac12(M+1)$
+by $F^{\prime}$ & the collection of numbers & $M-1,\ M-2,\ M-3\dotsfive\frac12(M+1)$
 \end{tabular}\end{center}
 }
 
-Thus $n$ indicates how many numbers $Mf$ have their least positive residues modulo $m$ in the collection $f'$. Likewise, $N$ indicates how many numbers $mF$ have their least positive residues modulo $M$ in the collection $F'$. Finally, let
+Thus $n$ indicates how many numbers $Mf$ have their least positive residues modulo $m$ in the collection $f^{\prime}$. Likewise, $N$ indicates how many numbers $mF$ have their least positive residues modulo $M$ in the collection $F^{\prime}$. Finally, let
 
 {\small
 \begin{center}\setlength{\tabcolsep}{3pt}
 \begin{tabular}{@{}lll@{}}
 $\varphi$ & denote the collection of numbers & $1,\ 2,\ 3\dotsfive\frac12(mM-1)$ \\
-$\varphi'$ & denote the collection of numbers & $mM-1,\ mM-2,\ mM-3\dotsfive\frac12(mM+1)$
+$\varphi^{\prime}$ & denote the collection of numbers & $mM-1,\ mM-2,\ mM-3\dotsfive\frac12(mM+1)$
 \end{tabular}\end{center}
 }
 
-Every integer not divisible by $m$ must be congruent modulo $m$ either to a residue from $f$ or to one from $f'$. Likewise, every integer not divisible by $M$ is congruent modulo $M$ either to a residue from $F$ or to one from $F'$. Thus all the numbers in $\varphi$, among which evidently none is divisible by both $m$ and $M$, can be divided into eight classes as follows.
+Every integer not divisible by $m$ must be congruent modulo $m$ either to a residue from $f$ or to one from $f^{\prime}$. Likewise, every integer not divisible by $M$ is congruent modulo $M$ either to a residue from $F$ or to one from $F^{\prime}$. Thus all the numbers in $\varphi$, among which evidently none is divisible by both $m$ and $M$, can be divided into eight classes as follows.
 
 I.\quad The first class contains the numbers congruent modulo $m$ to a number from $f$, and modulo $M$ to a number from $F$.\quad We shall denote their number by $\alpha$.
 
 \SourceLeaf{63}
-II.\quad The numbers congruent modulo $m,M$, respectively, to numbers from $f,F'$; we put their number $=\beta$.
+II.\quad The numbers congruent modulo $m,M$, respectively, to numbers from $f,F^{\prime}$; we put their number $=\beta$.
 
-III.\quad The numbers congruent modulo $m,M$, respectively, to numbers from $f',F$; we put their number $=\gamma$.
+III.\quad The numbers congruent modulo $m,M$, respectively, to numbers from $f^{\prime},F$; we put their number $=\gamma$.
 
-IV.\quad The numbers congruent modulo $m,M$, respectively, to numbers from $f',F'$; let their number be $=\delta$.
+IV.\quad The numbers congruent modulo $m,M$, respectively, to numbers from $f^{\prime},F^{\prime}$; let their number be $=\delta$.
 
 V.\quad The numbers divisible by $m$, but congruent modulo $M$ to residues from $F$.
 
-VI.\quad The numbers divisible by $m$, but congruent modulo $M$ to residues from $F'$.
+VI.\quad The numbers divisible by $m$, but congruent modulo $M$ to residues from $F^{\prime}$.
 
 VII.\quad The numbers divisible by $M$, but congruent modulo $m$ to residues from $f$.
 
-VIII.\quad The numbers divisible by $M$, but congruent modulo $m$ to residues from $f'$.
+VIII.\quad The numbers divisible by $M$, but congruent modulo $m$ to residues from $f^{\prime}$.
 
 Evidently classes V and VI together contain all the numbers $mF$. The number contained in VI is $=N$, so the number contained in V is $\frac12(M-1)-N$.\quad Likewise, classes VII and VIII together contain all the numbers $Mf$; class VIII contains $n$ numbers, and class VII contains $\frac12(m-1)-n$.
 
-In just the same way, all the numbers in $\varphi'$ are divided into eight classes IX\,.\,.\,XVI. If we keep the same order in doing this, it is easy to see that the numbers in the classes
+In just the same way, all the numbers in $\varphi^{\prime}$ are divided into eight classes IX\,.\,.\,XVI. If we keep the same order in doing this, it is easy to see that the numbers in the classes
 
 \begin{center}IX, X, XI, XII, XIII, XIV, XV, XVI\end{center}
 
@@ -149,11 +149,11 @@ and by a similar argument we also have
 \end{aligned}
 \]
 
-Combining all the numbers of classes II, IV and VI evidently gives all the numbers below $\frac12mM$ which are congruent to a residue from $F'$ modulo $M$.\quad These same numbers can also be written as follows:
+Combining all the numbers of classes II, IV and VI evidently gives all the numbers below $\frac12mM$ which are congruent to a residue from $F^{\prime}$ modulo $M$.\quad These same numbers can also be written as follows:
 
 \[
 \begin{aligned}
-F',\ M+F',\ 2M+F',\ 3M+F'\dotsfour\tfrac12(m-3)M+F'
+F^{\prime},\ M+F^{\prime},\ 2M+F^{\prime},\ 3M+F^{\prime}\dotsfour\tfrac12(m-3)M+F^{\prime}
 \end{aligned}
 \]
 

@@ -1,17 +1,17 @@
 \Needspace{8\baselineskip}
 \Article{208}
-\textsc{Problem.} \textit{Given two properly equivalent forms $F$, $F'$ with determinant $hh$, find a proper transformation of one into the other.}
+\textsc{Problem.} \textit{Given two properly equivalent forms $F$, $F^{\prime}$ with determinant $hh$, find a proper transformation of one into the other.}
 
 \SourceLeaf{207}
-\textit{Solution.} Let $F$ be properly equivalent to a reduced form $\Phi$, which, by hypothesis, is therefore also properly equivalent to $F'$. By Article~206, find a proper transformation of $F$ into $\Phi$, say $\alpha,\beta,\gamma,\delta$, and also a proper transformation of $F'$ into $\Phi$, say $\alpha',\beta',\gamma',\delta'$. Then $\Phi$ passes into $F'$ by the proper substitution $\delta',-\beta',-\gamma',\alpha'$, and so $F$ passes into $F'$ by the proper substitution
+\textit{Solution.} Let $F$ be properly equivalent to a reduced form $\Phi$, which, by hypothesis, is therefore also properly equivalent to $F^{\prime}$. By Article~206, find a proper transformation of $F$ into $\Phi$, say $\alpha,\beta,\gamma,\delta$, and also a proper transformation of $F^{\prime}$ into $\Phi$, say $\alpha^{\prime},\beta^{\prime},\gamma^{\prime},\delta^{\prime}$. Then $\Phi$ passes into $F^{\prime}$ by the proper substitution $\delta^{\prime},-\beta^{\prime},-\gamma^{\prime},\alpha^{\prime}$, and so $F$ passes into $F^{\prime}$ by the proper substitution
 \[
-\alpha\delta'-\beta\gamma',\quad\beta\alpha'-\alpha\beta',\quad
-\gamma\delta'-\delta\gamma',\quad\delta\alpha'-\gamma\beta'
+\alpha\delta^{\prime}-\beta\gamma^{\prime},\quad\beta\alpha^{\prime}-\alpha\beta^{\prime},\quad
+\gamma\delta^{\prime}-\delta\gamma^{\prime},\quad\delta\alpha^{\prime}-\gamma\beta^{\prime}
 \]
 
-It is useful to develop another formula for this transformation of $F$ into $F'$, for which we need not even know the reduced form $\Phi$ itself. Let
+It is useful to develop another formula for this transformation of $F$ into $F^{\prime}$, for which we need not even know the reduced form $\Phi$ itself. Let
 \[
-F\text{ be }(a,b,c),\quad F'=(a',b',c'),\quad\Phi=(A,h,0)
+F\text{ be }(a,b,c),\quad F^{\prime}=(a^{\prime},b^{\prime},c^{\prime}),\quad\Phi=(A,h,0)
 \]
 Since the ratio in smallest terms equal to $h-b:a$ or $c:-(h+b)$ is $\beta:\delta$, we easily see that $\frac{h-b}{\beta}=\frac a\delta$ is an \textit{integer}; call it $f$. Likewise, $\frac c\beta=\frac{-h-b}{\delta}$ is an integer; put it $=g$. We have
 \[
@@ -40,40 +40,40 @@ So
 \]
 In exactly the same way, putting
 \[
-\frac{h-b'}{\beta'}=\frac{a'}{\delta'}=f',\qquad
-\frac{c'}{\beta'}=\frac{-h-b'}{\delta'}=g'
+\frac{h-b^{\prime}}{\beta^{\prime}}=\frac{a^{\prime}}{\delta^{\prime}}=f^{\prime},\qquad
+\frac{c^{\prime}}{\beta^{\prime}}=\frac{-h-b^{\prime}}{\delta^{\prime}}=g^{\prime}
 \]
 gives
 \[
-\alpha'=\tfrac{\beta' A-g'}{2h},\qquad\gamma'=\tfrac{\delta' A-f'}{2h}
+\alpha^{\prime}=\tfrac{\beta^{\prime} A-g^{\prime}}{2h},\qquad\gamma^{\prime}=\tfrac{\delta^{\prime} A-f^{\prime}}{2h}
 \]
 \SourceLeaf{208}
-Substituting these values of $\alpha,\gamma,\alpha',\gamma'$ into the formula just given for the transformation of $F$ into $F'$ turns it into
+Substituting these values of $\alpha,\gamma,\alpha^{\prime},\gamma^{\prime}$ into the formula just given for the transformation of $F$ into $F^{\prime}$ turns it into
 \[
-\tfrac{\beta f'-\delta'g}{2h},\quad
-\tfrac{\beta'g-\beta g'}{2h},\quad
-\tfrac{\delta f'-\delta'f}{2h},\quad
-\tfrac{\beta'f-\delta g'}{2h}
+\tfrac{\beta f^{\prime}-\delta^{\prime}g}{2h},\quad
+\tfrac{\beta^{\prime}g-\beta g^{\prime}}{2h},\quad
+\tfrac{\delta f^{\prime}-\delta^{\prime}f}{2h},\quad
+\tfrac{\beta^{\prime}f-\delta g^{\prime}}{2h}
 \]
 from which $A$ has disappeared entirely.
 
-If two improperly equivalent forms $F$, $F'$ are given and we seek an improper transformation of one into the other, let $G$ be the form opposite to $F$, and let a proper transformation of $G$ into $F'$ be $\alpha,\beta,\gamma.\ \delta$. Then clearly $\alpha,\beta,-\gamma,-\delta$ is an improper transformation of $F$ into $F'$.
+If two improperly equivalent forms $F$, $F^{\prime}$ are given and we seek an improper transformation of one into the other, let $G$ be the form opposite to $F$, and let a proper transformation of $G$ into $F^{\prime}$ be $\alpha,\beta,\gamma.\ \delta$. Then clearly $\alpha,\beta,-\gamma,-\delta$ is an improper transformation of $F$ into $F^{\prime}$.
 
 Finally, if the given forms are both properly and improperly equivalent, we can clearly find two transformations in this way, one proper and one improper.
 
 \Needspace{8\baselineskip}
 \Article{209}
-All that remains is to show how to derive all the other similar transformations from one transformation. This depends on solving the indeterminate equation $tt-hhuu=mm$, where $m$ denotes the greatest common divisor of $a,2b,c$, if $(a,b,c)$ is either of the equivalent forms. But this equation can always be solved in only two ways: either put $t=m$, $u=0$, or $t=-m$, $u=0$. For suppose there is another solution $t=T$, $u=U$, with $U$ not $=0$. Since $mm$ certainly divides $4hh$, we have $\frac{4TT}{mm}=\frac{4hhUU}{mm}+4$, and both $\frac{4TT}{mm}$ and $\frac{4hhUU}{mm}$ are integer squares. But we easily see that $4$ cannot be the difference of two integer squares unless the smaller square is $0$, \textit{i.e.}, $U=0$, contrary to the hypothesis. --- So if $F$ passes into $F'$ by the substitution $\alpha,\beta,\gamma,\delta$, there is no other transformation similar to this one except $-\alpha,-\beta,-\gamma,-\delta$. If two forms are equivalent only properly, or only improperly, there are therefore only \textit{two} transformations. If they are both properly and improperly equivalent, there are \textit{four}, namely two proper and two improper.
+All that remains is to show how to derive all the other similar transformations from one transformation. This depends on solving the indeterminate equation $tt-hhuu=mm$, where $m$ denotes the greatest common divisor of $a,2b,c$, if $(a,b,c)$ is either of the equivalent forms. But this equation can always be solved in only two ways: either put $t=m$, $u=0$, or $t=-m$, $u=0$. For suppose there is another solution $t=T$, $u=U$, with $U$ not $=0$. Since $mm$ certainly divides $4hh$, we have $\frac{4TT}{mm}=\frac{4hhUU}{mm}+4$, and both $\frac{4TT}{mm}$ and $\frac{4hhUU}{mm}$ are integer squares. But we easily see that $4$ cannot be the difference of two integer squares unless the smaller square is $0$, \textit{i.e.}, $U=0$, contrary to the hypothesis. --- So if $F$ passes into $F^{\prime}$ by the substitution $\alpha,\beta,\gamma,\delta$, there is no other transformation similar to this one except $-\alpha,-\beta,-\gamma,-\delta$. If two forms are equivalent only properly, or only improperly, there are therefore only \textit{two} transformations. If they are both properly and improperly equivalent, there are \textit{four}, namely two proper and two improper.
 
 \Needspace{8\baselineskip}
 \Article{210}
-\textsc{Theorem.} \textit{If two reduced forms $(a,h,0)$, $(a',h,0)$ are improperly equivalent, then $aa'\equiv mm\;(\mathit{mod.}\,2mh)$, where $m$ denotes the greatest common divisor of $a,2h$ or $a',2h$. Conversely, if $a,2h;\ a',2h$ have the same greatest common}
+\textsc{Theorem.} \textit{If two reduced forms $(a,h,0)$, $(a^{\prime},h,0)$ are improperly equivalent, then $aa^{\prime}\equiv mm\;(\mathit{mod.}\,2mh)$, where $m$ denotes the greatest common divisor of $a,2h$ or $a^{\prime},2h$. Conversely, if $a,2h;\ a^{\prime},2h$ have the same greatest common}
 \SourceLeaf{209}
-\textit{divisor $m$ and $aa'\equiv mm\;(\mathit{mod.}\,2mh)$, then the forms $(a,h,0)$, $(a',h,0)$ are improperly equivalent.}
+\textit{divisor $m$ and $aa^{\prime}\equiv mm\;(\mathit{mod.}\,2mh)$, then the forms $(a,h,0)$, $(a^{\prime},h,0)$ are improperly equivalent.}
 
-\textit{Proof.} I. Let $(a,h,0)$ pass into $(a',h,0)$ by the improper substitution $\alpha,\beta,\gamma,\delta$, so that we have four equations:
+\textit{Proof.} I. Let $(a,h,0)$ pass into $(a^{\prime},h,0)$ by the improper substitution $\alpha,\beta,\gamma,\delta$, so that we have four equations:
 \begin{align*}
-a\alpha\alpha+2h\alpha\gamma&=a'\tag*{. . . . . . . . . . . . [1]}\\
+a\alpha\alpha+2h\alpha\gamma&=a^{\prime}\tag*{. . . . . . . . . . . . [1]}\\
 a\alpha\beta+h(\alpha\delta+\beta\gamma)&=h\tag*{. . . . . . . . . . [2]}\\
 a\beta\beta+2h\beta\delta&=0\tag*{. . . . . . . . . . . . [3]}\\
 \alpha\delta-\beta\gamma&=-1\tag*{. . . . . . . . . . . . . [4]}
@@ -86,17 +86,17 @@ Similarly, from $\gamma\delta[2]-\gamma\gamma[3]-(a+a\beta\gamma+h\gamma\delta)[
 \begin{equation*}
 -a\alpha\delta=a+2h\gamma\delta,\quad\text{or}\quad -(a\alpha+2h\gamma)\delta=a\tag*{. . [6]}
 \end{equation*}
-Finally, we get $a[1]\ldots a\alpha(a\alpha+2h\gamma)=aa'$, or
+Finally, we get $a[1]\ldots a\alpha(a\alpha+2h\gamma)=aa^{\prime}$, or
 \[
-(a\alpha+2h\gamma)^2-aa'=2h\gamma(a\alpha+2h\gamma)
+(a\alpha+2h\gamma)^2-aa^{\prime}=2h\gamma(a\alpha+2h\gamma)
 \]
 or
 \begin{equation*}
-(a\alpha+2h\gamma)^2\equiv aa'\;(\mathrm{mod.}\,2h(a\alpha+2h\gamma))\tag*{. . . . . [7]}
+(a\alpha+2h\gamma)^2\equiv aa^{\prime}\;(\mathrm{mod.}\,2h(a\alpha+2h\gamma))\tag*{. . . . . [7]}
 \end{equation*}
-Now [5] and [6] show that $a\alpha+2h\gamma$ divides $2h$ and $a$, and therefore also $m$, the greatest common divisor of $a,2h$. But clearly $m$ also divides $a\alpha+2h\gamma$. So $a\alpha+2h\gamma$ must be either $=+m$ or $=-m$. It follows at once from [7] that $mm\equiv aa'\;(\mathrm{mod.}\,2mh)$. \textit{This proves the claim.}
+Now [5] and [6] show that $a\alpha+2h\gamma$ divides $2h$ and $a$, and therefore also $m$, the greatest common divisor of $a,2h$. But clearly $m$ also divides $a\alpha+2h\gamma$. So $a\alpha+2h\gamma$ must be either $=+m$ or $=-m$. It follows at once from [7] that $mm\equiv aa^{\prime}\;(\mathrm{mod.}\,2mh)$. \textit{This proves the claim.}
 
-II. If $a,2h;\ a',2h$ have the same greatest common divisor $m$ and, in addition, $aa'\equiv mm\;(\mathrm{mod.}\,2mh)$, then $\frac a m$, $\frac{2h}{m}$, $\frac{a'}{m}$, $\frac{aa'-mm}{2mh}$ are integers. It is easy to check that $(a,h,0)$ passes into $(a',h,0)$ by the substitution $-\frac{a'}{m},-\frac{2h}{m},\frac{aa'-mm}{2mh},\frac a m$, and that this transformation is improper. So these forms are improperly equivalent. \textit{This proves the claim.}
+II. If $a,2h;\ a^{\prime},2h$ have the same greatest common divisor $m$ and, in addition, $aa^{\prime}\equiv mm\;(\mathrm{mod.}\,2mh)$, then $\frac a m$, $\frac{2h}{m}$, $\frac{a^{\prime}}{m}$, $\frac{aa^{\prime}-mm}{2mh}$ are integers. It is easy to check that $(a,h,0)$ passes into $(a^{\prime},h,0)$ by the substitution $-\frac{a^{\prime}}{m},-\frac{2h}{m},\frac{aa^{\prime}-mm}{2mh},\frac a m$, and that this transformation is improper. So these forms are improperly equivalent. \textit{This proves the claim.}
 
 From this we can also decide at once whether a given reduced form $(a,h,0)$ is improperly equivalent to itself. If $a,2h$ have greatest common divisor $m$, the required condition is $aa\equiv mm\;(\mathrm{mod.}\,2mh)$.
 

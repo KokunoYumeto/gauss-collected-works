@@ -1,67 +1,67 @@
 \SourceLeaf{186}
 \SeventhArticle{11}
-Whenever some or all of $a, a', a''$, etc., are irrational, it will be useful to transform the rational function from which we derive the numbers $R, R', R''$, etc., into a polynomial. Since the principles of such a transformation are not found in algebraic textbooks, we shall explain them briefly here. Given three polynomials $Z,\zeta,\zeta'$ in the indeterminate $z$, we seek a polynomial that can take the place of the fraction $\frac Z\zeta$ when $z$ is taken as any root of the equation $\zeta'=0$. We shall assume, however, that $\zeta$ vanishes for none of these values of $z$, or equivalently, that $\zeta$ and $\zeta'$ have no common nonconstant divisor. We shall denote the exponents of the highest powers of $z$ in $\zeta$ and $\zeta'$ by $k,k'$.
+Whenever some or all of $a, a^{\prime}, a^{\prime\prime}$, etc., are irrational, it will be useful to transform the rational function from which we derive the numbers $R, R^{\prime}, R^{\prime\prime}$, etc., into a polynomial. Since the principles of such a transformation are not found in algebraic textbooks, we shall explain them briefly here. Given three polynomials $Z,\zeta,\zeta^{\prime}$ in the indeterminate $z$, we seek a polynomial that can take the place of the fraction $\frac Z\zeta$ when $z$ is taken as any root of the equation $\zeta^{\prime}=0$. We shall assume, however, that $\zeta$ vanishes for none of these values of $z$, or equivalently, that $\zeta$ and $\zeta^{\prime}$ have no common nonconstant divisor. We shall denote the exponents of the highest powers of $z$ in $\zeta$ and $\zeta^{\prime}$ by $k,k^{\prime}$.
 
-Divide $\zeta$ by $\zeta'$ in the usual way until the degree of the remainder is less than $k'$. Let the remainder be $=\frac{\zeta''}{\lambda}$ and its degree $=k''$, so that $\frac1\lambda z^{k''}$ is its highest term; we shall put the quotient of the division $=\frac p\lambda$. Likewise, let the division of the function $\zeta'$ by $\zeta''$ give the remainder $\frac{\zeta'''}{\lambda'}$ of degree $k'''$ and the quotient $\frac{p'}{\lambda'}$; then let the division of the function $\zeta''$ by $\zeta'''$ give the remainder $\frac{\zeta''''}{\lambda''}$ of degree $k''''$ and the quotient $\frac{p''}{\lambda''}$, and so on, until in the sequence of functions $\zeta'',\ \zeta'''.\ \zeta''''$, etc., each of which has $1$ as the coefficient of its highest term, we reach $\zeta^{(m)}=1$. It is easy to see that this must eventually happen, since none of the functions $\zeta,\ \zeta'\ \zeta'',\ \zeta'''$, etc., can have a common nonconstant divisor with the preceding one. Thus division without a remainder certainly cannot occur while the degree of the divisor is greater than $0$. We shall therefore have the sequence of equations
+Divide $\zeta$ by $\zeta^{\prime}$ in the usual way until the degree of the remainder is less than $k^{\prime}$. Let the remainder be $=\frac{\zeta^{\prime\prime}}{\lambda}$ and its degree $=k^{\prime\prime}$, so that $\frac1\lambda z^{k^{\prime\prime}}$ is its highest term; we shall put the quotient of the division $=\frac p\lambda$. Likewise, let the division of the function $\zeta^{\prime}$ by $\zeta^{\prime\prime}$ give the remainder $\frac{\zeta^{\prime\prime\prime}}{\lambda^{\prime}}$ of degree $k^{\prime\prime\prime}$ and the quotient $\frac{p^{\prime}}{\lambda^{\prime}}$; then let the division of the function $\zeta^{\prime\prime}$ by $\zeta^{\prime\prime\prime}$ give the remainder $\frac{\zeta^{\prime\prime\prime\prime}}{\lambda^{\prime\prime}}$ of degree $k^{\prime\prime\prime\prime}$ and the quotient $\frac{p^{\prime\prime}}{\lambda^{\prime\prime}}$, and so on, until in the sequence of functions $\zeta^{\prime\prime},\ \zeta^{\prime\prime\prime}.\ \zeta^{\prime\prime\prime\prime}$, etc., each of which has $1$ as the coefficient of its highest term, we reach $\zeta^{(m)}=1$. It is easy to see that this must eventually happen, since none of the functions $\zeta,\ \zeta^{\prime}\ \zeta^{\prime\prime},\ \zeta^{\prime\prime\prime}$, etc., can have a common nonconstant divisor with the preceding one. Thus division without a remainder certainly cannot occur while the degree of the divisor is greater than $0$. We shall therefore have the sequence of equations
 \[
 \begin{aligned}
-\zeta''&=\lambda\zeta-p\zeta'\\
-\zeta'''&=\lambda'\zeta'-p'\zeta''\\
-\zeta''''&=\lambda''\zeta''-p''\zeta'''\\
-\zeta'''''&=\lambda'''\zeta'''-p'''\zeta''''\\
+\zeta^{\prime\prime}&=\lambda\zeta-p\zeta^{\prime}\\
+\zeta^{\prime\prime\prime}&=\lambda^{\prime}\zeta^{\prime}-p^{\prime}\zeta^{\prime\prime}\\
+\zeta^{\prime\prime\prime\prime}&=\lambda^{\prime\prime}\zeta^{\prime\prime}-p^{\prime\prime}\zeta^{\prime\prime\prime}\\
+\zeta^{\prime\prime\prime\prime\prime}&=\lambda^{\prime\prime\prime}\zeta^{\prime\prime\prime}-p^{\prime\prime\prime}\zeta^{\prime\prime\prime\prime}\\
 &\text{etc., up to}\\
 \zeta^{(m)}&=\lambda^{(m-2)}\zeta^{(m-2)}-p^{(m-2)}\zeta^{(m-1)}
 \end{aligned}
 \]
-where $\zeta'',\allowbreak \ \zeta''',\allowbreak \ \zeta''''\ldotp\ldotp\ldotp\ldotp\zeta^{(m)}$ are polynomials in $z$ of degrees $k'',\allowbreak \ k''',\allowbreak \ k''''\allowbreak\ldotp\ldotp\ldotp\ldotp k^{(m)}$; the numbers $k',\allowbreak \ k'',\allowbreak \ k'''\ldotp\ldotp\ldotp\ldotp k^{(m)}$ decrease steadily down to the last, $k^{(m)}=0$; and $p,\allowbreak p',\allowbreak p'',\allowbreak p'''$, etc., are also polynomials in $z$, of degrees $k-k',\allowbreak \ k'-k'',\allowbreak \ k''-k''',\allowbreak \ k'''-k''''$, etc. (except when $k<k'$, in which case $p=0$ must evidently be set).
+where $\zeta^{\prime\prime},\allowbreak \ \zeta^{\prime\prime\prime},\allowbreak \ \zeta^{\prime\prime\prime\prime}\ldotp\ldotp\ldotp\ldotp\zeta^{(m)}$ are polynomials in $z$ of degrees $k^{\prime\prime},\allowbreak \ k^{\prime\prime\prime},\allowbreak \ k^{\prime\prime\prime\prime}\allowbreak\ldotp\ldotp\ldotp\ldotp k^{(m)}$; the numbers $k^{\prime},\allowbreak \ k^{\prime\prime},\allowbreak \ k^{\prime\prime\prime}\ldotp\ldotp\ldotp\ldotp k^{(m)}$ decrease steadily down to the last, $k^{(m)}=0$; and $p,\allowbreak p^{\prime},\allowbreak p^{\prime\prime},\allowbreak p^{\prime\prime\prime}$, etc., are also polynomials in $z$, of degrees $k-k^{\prime},\allowbreak \ k^{\prime}-k^{\prime\prime},\allowbreak \ k^{\prime\prime}-k^{\prime\prime\prime},\allowbreak \ k^{\prime\prime\prime}-k^{\prime\prime\prime\prime}$, etc. (except when $k<k^{\prime}$, in which case $p=0$ must evidently be set).
 
-With these preparations, we form a \textit{second} sequence of polynomials in $z$, namely $\eta,\ \eta',\ \eta'',\ \eta'''\ldotp\ldotp\ldotp\ldotp\eta^{(m)}$. We shall set $\eta=1,\ \eta'=0$, and derive each of the remaining terms\SourceLeaf{187} from the two preceding ones by the same rule that connects the functions $\zeta,\zeta',\zeta'',\zeta'''$, etc., namely by the equations
+With these preparations, we form a \textit{second} sequence of polynomials in $z$, namely $\eta,\ \eta^{\prime},\ \eta^{\prime\prime},\ \eta^{\prime\prime\prime}\ldotp\ldotp\ldotp\ldotp\eta^{(m)}$. We shall set $\eta=1,\ \eta^{\prime}=0$, and derive each of the remaining terms\SourceLeaf{187} from the two preceding ones by the same rule that connects the functions $\zeta,\zeta^{\prime},\zeta^{\prime\prime},\zeta^{\prime\prime\prime}$, etc., namely by the equations
 \[
 \begin{aligned}
-\eta''&=\lambda\eta-p\eta'\\
-\eta'''&=\lambda'\eta'-p'\eta''\\
-\eta''''&=\lambda''\eta''-p''\eta'''\\
-\eta'''''&=\lambda'''\eta'''-p'''\eta''''\quad\text{etc., up to}\\
+\eta^{\prime\prime}&=\lambda\eta-p\eta^{\prime}\\
+\eta^{\prime\prime\prime}&=\lambda^{\prime}\eta^{\prime}-p^{\prime}\eta^{\prime\prime}\\
+\eta^{\prime\prime\prime\prime}&=\lambda^{\prime\prime}\eta^{\prime\prime}-p^{\prime\prime}\eta^{\prime\prime\prime}\\
+\eta^{\prime\prime\prime\prime\prime}&=\lambda^{\prime\prime\prime}\eta^{\prime\prime\prime}-p^{\prime\prime\prime}\eta^{\prime\prime\prime\prime}\quad\text{etc., up to}\\
 \eta^{(m)}&=\lambda^{(m-2)}\eta^{(m-2)}-p^{(m-2)}\eta^{(m-1)}
 \end{aligned}
 \]
-Evidently $\eta''=\lambda$ here has degree $0$; $\eta'''=-\lambda p'$ has degree $k'-k''$; and likewise the following functions $\eta'''',\eta'''''$, etc., have degrees $k'-k''',\ k'-k''''$, etc., respectively, so that the last, $\eta^{(m)}$, reaches degree $k'-k^{(m-1)}$.
+Evidently $\eta^{\prime\prime}=\lambda$ here has degree $0$; $\eta^{\prime\prime\prime}=-\lambda p^{\prime}$ has degree $k^{\prime}-k^{\prime\prime}$; and likewise the following functions $\eta^{\prime\prime\prime\prime},\eta^{\prime\prime\prime\prime\prime}$, etc., have degrees $k^{\prime}-k^{\prime\prime\prime},\ k^{\prime}-k^{\prime\prime\prime\prime}$, etc., respectively, so that the last, $\eta^{(m)}$, reaches degree $k^{\prime}-k^{(m-1)}$.
 
-Let us further consider the \textit{third} sequence of functions, $\zeta-\zeta\eta,\ \zeta'-\zeta\eta',\ \zeta''-\zeta\eta'',\ \zeta'''-\zeta\eta'''$, etc. A similar relation evidently holds between any three successive terms of this sequence, namely
+Let us further consider the \textit{third} sequence of functions, $\zeta-\zeta\eta,\ \zeta^{\prime}-\zeta\eta^{\prime},\ \zeta^{\prime\prime}-\zeta\eta^{\prime\prime},\ \zeta^{\prime\prime\prime}-\zeta\eta^{\prime\prime\prime}$, etc. A similar relation evidently holds between any three successive terms of this sequence, namely
 \[
 \begin{aligned}
-\zeta''-\zeta\eta''&=\lambda(\zeta-\zeta\eta)-p(\zeta'-\zeta\eta')\\
-\zeta'''-\zeta\eta'''&=\lambda'(\zeta'-\zeta\eta')-p'(\zeta''-\zeta\eta'')\\
-\zeta''''-\zeta\eta''''&=\lambda''(\zeta''-\zeta\eta'')-p''(\zeta'''-\zeta\eta''')
+\zeta^{\prime\prime}-\zeta\eta^{\prime\prime}&=\lambda(\zeta-\zeta\eta)-p(\zeta^{\prime}-\zeta\eta^{\prime})\\
+\zeta^{\prime\prime\prime}-\zeta\eta^{\prime\prime\prime}&=\lambda^{\prime}(\zeta^{\prime}-\zeta\eta^{\prime})-p^{\prime}(\zeta^{\prime\prime}-\zeta\eta^{\prime\prime})\\
+\zeta^{\prime\prime\prime\prime}-\zeta\eta^{\prime\prime\prime\prime}&=\lambda^{\prime\prime}(\zeta^{\prime\prime}-\zeta\eta^{\prime\prime})-p^{\prime\prime}(\zeta^{\prime\prime\prime}-\zeta\eta^{\prime\prime\prime})
 \end{aligned}
 \]
-The first of these functions gives $=0$, the second $=\zeta'$; hence it is easily inferred that each is divisible by $\zeta'$.
+The first of these functions gives $=0$, the second $=\zeta^{\prime}$; hence it is easily inferred that each is divisible by $\zeta^{\prime}$.
 
-It now follows without difficulty that the fraction $\frac Z\zeta$ can be replaced by the polynomial $Z\eta^{(m)}$, provided that $z$ is assigned only values that are roots of the equation $\zeta'=0$. Indeed, the difference $\frac{Z(1-\zeta\eta^{(m)})}{\zeta}$ must vanish for such a value of $z$, since $1-\zeta\eta^{(m)}=\zeta^{(m)}-\zeta\eta^{(m)}$ is divisible by $\zeta'$.
+It now follows without difficulty that the fraction $\frac Z\zeta$ can be replaced by the polynomial $Z\eta^{(m)}$, provided that $z$ is assigned only values that are roots of the equation $\zeta^{\prime}=0$. Indeed, the difference $\frac{Z(1-\zeta\eta^{(m)})}{\zeta}$ must vanish for such a value of $z$, since $1-\zeta\eta^{(m)}=\zeta^{(m)}-\zeta\eta^{(m)}$ is divisible by $\zeta^{\prime}$.
 
-In place of the function $Z\eta^{(m)}$, one may also take its remainder on division by $\zeta'$; the degree of this remainder will be less than the degree of the \mbox{function $\zeta'$}.
+In place of the function $Z\eta^{(m)}$, one may also take its remainder on division by $\zeta^{\prime}$; the degree of this remainder will be less than the degree of the \mbox{function $\zeta^{\prime}$}.
 
 This remainder, however, can be obtained directly and more conveniently by the following algorithm. Form the equations
 \[
 \begin{aligned}
-Z&=q'\zeta'+Z'\\
-Z'&=q''\zeta''+Z''\\
-Z''&=q'''\zeta'''+Z'''\\
-Z'''&=q''''\zeta''''+Z''''\quad\text{etc., up to}\\
+Z&=q^{\prime}\zeta^{\prime}+Z^{\prime}\\
+Z^{\prime}&=q^{\prime\prime}\zeta^{\prime\prime}+Z^{\prime\prime}\\
+Z^{\prime\prime}&=q^{\prime\prime\prime}\zeta^{\prime\prime\prime}+Z^{\prime\prime\prime}\\
+Z^{\prime\prime\prime}&=q^{\prime\prime\prime\prime}\zeta^{\prime\prime\prime\prime}+Z^{\prime\prime\prime\prime}\quad\text{etc., up to}\\
 Z^{(m-1)}&=q^{(m)}\zeta^{(m)}+Z^{(m)}
 \end{aligned}
 \]
-\SourceLeaf{188}by dividing $Z$ successively by $\zeta'$, then the remainder of the first division, $Z'$, by $\zeta''$, then the remainder of the second division by $\zeta'''$, and so on. Since the remainder always has a lower degree than the divisor, the degrees of the functions $Z',Z'',Z''',Z''''$, etc., will be less than $k',k'',k''',k''''$, etc., respectively. The last, $Z^{(m)}$, necessarily becomes $=0$, since the divisor $\zeta^{(m)}$ $=1$. We therefore have
+\SourceLeaf{188}by dividing $Z$ successively by $\zeta^{\prime}$, then the remainder of the first division, $Z^{\prime}$, by $\zeta^{\prime\prime}$, then the remainder of the second division by $\zeta^{\prime\prime\prime}$, and so on. Since the remainder always has a lower degree than the divisor, the degrees of the functions $Z^{\prime},Z^{\prime\prime},Z^{\prime\prime\prime},Z^{\prime\prime\prime\prime}$, etc., will be less than $k^{\prime},k^{\prime\prime},k^{\prime\prime\prime},k^{\prime\prime\prime\prime}$, etc., respectively. The last, $Z^{(m)}$, necessarily becomes $=0$, since the divisor $\zeta^{(m)}$ $=1$. We therefore have
 \[
-Z=q'\zeta'+q''\zeta''+q'''\zeta'''+q''''\zeta''''+\text{etc.}+q^{(m)}\zeta^{(m)}
+Z=q^{\prime}\zeta^{\prime}+q^{\prime\prime}\zeta^{\prime\prime}+q^{\prime\prime\prime}\zeta^{\prime\prime\prime}+q^{\prime\prime\prime\prime}\zeta^{\prime\prime\prime\prime}+\text{etc.}+q^{(m)}\zeta^{(m)}
 \]
-When $z$ is taken only as a root of the equation $\zeta'=0$, we have $\zeta'=0$, $\zeta''=\zeta\eta''$, $\zeta'''=\zeta\eta'''$, $\zeta''''=\zeta\eta''''$, etc.; hence, under the same restriction,
+When $z$ is taken only as a root of the equation $\zeta^{\prime}=0$, we have $\zeta^{\prime}=0$, $\zeta^{\prime\prime}=\zeta\eta^{\prime\prime}$, $\zeta^{\prime\prime\prime}=\zeta\eta^{\prime\prime\prime}$, $\zeta^{\prime\prime\prime\prime}=\zeta\eta^{\prime\prime\prime\prime}$, etc.; hence, under the same restriction,
 \[
-\frac{Z}{\zeta}=q''\eta''+q'''\eta'''+q''''\eta''''+\text{etc.}+q^{(m)}\eta^{(m)}
+\frac{Z}{\zeta}=q^{\prime\prime}\eta^{\prime\prime}+q^{\prime\prime\prime}\eta^{\prime\prime\prime}+q^{\prime\prime\prime\prime}\eta^{\prime\prime\prime\prime}+\text{etc.}+q^{(m)}\eta^{(m)}
 \]
-The degree of this expression must be less than $k'$. For, since the degrees of the quotients $q'',q''',q''''$, etc., must be less than $k'-k''$, $k''-k'''$, $k'''-k''''$, etc., the degrees of the individual parts $q''\eta''$, $q'''\eta'''$, $q''''\eta''''$, etc., will be less than $k'-k''$, $k'-k'''$, $k'-k''''$, etc.
+The degree of this expression must be less than $k^{\prime}$. For, since the degrees of the quotients $q^{\prime\prime},q^{\prime\prime\prime},q^{\prime\prime\prime\prime}$, etc., must be less than $k^{\prime}-k^{\prime\prime}$, $k^{\prime\prime}-k^{\prime\prime\prime}$, $k^{\prime\prime\prime}-k^{\prime\prime\prime\prime}$, etc., the degrees of the individual parts $q^{\prime\prime}\eta^{\prime\prime}$, $q^{\prime\prime\prime}\eta^{\prime\prime\prime}$, $q^{\prime\prime\prime\prime}\eta^{\prime\prime\prime\prime}$, etc., will be less than $k^{\prime}-k^{\prime\prime}$, $k^{\prime}-k^{\prime\prime\prime}$, $k^{\prime}-k^{\prime\prime\prime\prime}$, etc.
 
-Finally, we observe that if, among the values of the indeterminate $z$ to be substituted in the fraction $\frac{Z}{\zeta}$, rational values happen to occur together with irrational ones, it will be more advantageous to separate the former from the latter and include only the latter in the equation $\zeta'=0$. For rational values, such a shortcut in the calculation will not be needed; for irrational values, however, the calculation will be simpler, the lower the degree of the polynomial to which the rational function can be reduced.
+Finally, we observe that if, among the values of the indeterminate $z$ to be substituted in the fraction $\frac{Z}{\zeta}$, rational values happen to occur together with irrational ones, it will be more advantageous to separate the former from the latter and include only the latter in the equation $\zeta^{\prime}=0$. For rational values, such a shortcut in the calculation will not be needed; for irrational values, however, the calculation will be simpler, the lower the degree of the polynomial to which the rational function can be reduced.
 
 \SeventhArticle{12}
 Here is an example of the transformation explained in the preceding article. Let the rational function be
@@ -80,28 +80,28 @@ In this way, we can readily foresee that a polynomial of degree four will result
 \[
 \begin{aligned}
 \zeta&=7z^6-\frac{105}{13}z^4+\frac{315}{143}zz-\frac{35}{429}\\[5pt]
-\zeta'&=z^6-\frac{21}{13}z^4+\frac{105}{143}zz-\frac{35}{429}\\[5pt]
-\zeta''&=z^4-\frac{10}{11}zz+\frac{5}{33}\\[5pt]
-\zeta'''&=zz-\frac{3}{7}\\[5pt]
-\zeta''''&=1
+\zeta^{\prime}&=z^6-\frac{21}{13}z^4+\frac{105}{143}zz-\frac{35}{429}\\[5pt]
+\zeta^{\prime\prime}&=z^4-\frac{10}{11}zz+\frac{5}{33}\\[5pt]
+\zeta^{\prime\prime\prime}&=zz-\frac{3}{7}\\[5pt]
+\zeta^{\prime\prime\prime\prime}&=1
 \end{aligned}\]
 \[\begin{aligned}
 \lambda&=\frac{13}{42}&p&=\frac{13}{6}\\[5pt]
-\lambda'&=-\frac{4719}{280}&p'&=-\frac{4719}{280}zz+\frac{3333}{280}\\[5pt]
-\lambda''&=-\frac{147}{8}&p''&=-\frac{147}{8}zz+\frac{777}{88}
+\lambda^{\prime}&=-\frac{4719}{280}&p^{\prime}&=-\frac{4719}{280}zz+\frac{3333}{280}\\[5pt]
+\lambda^{\prime\prime}&=-\frac{147}{8}&p^{\prime\prime}&=-\frac{147}{8}zz+\frac{777}{88}
 \end{aligned}\]
 \[\begin{aligned}
 \eta&=1\\[5pt]
-\eta'&=0\\[5pt]
-\eta''&=\frac{13}{42}\\[5pt]
-\eta'''&=\frac{20449}{3920}zz-\frac{14443}{3920}\\[5pt]
-\eta''''&=\frac{61347}{640}z^4-\frac{127413}{1120}zz+\frac{120263}{4480}
+\eta^{\prime}&=0\\[5pt]
+\eta^{\prime\prime}&=\frac{13}{42}\\[5pt]
+\eta^{\prime\prime\prime}&=\frac{20449}{3920}zz-\frac{14443}{3920}\\[5pt]
+\eta^{\prime\prime\prime\prime}&=\frac{61347}{640}z^4-\frac{127413}{1120}zz+\frac{120263}{4480}
 \end{aligned}\]
 \[\begin{aligned}
-Z&=z^6-\frac{50}{39}z^4+\frac{283}{715}zz-\frac{256}{15015};&q'&=1\\[5pt]
-Z'&=\frac{1}{3}z^4-\frac{22}{65}zz+\frac{323}{5005}&q''&=\frac{1}{3}\\[5pt]
-Z''&=-\frac{76}{2145}zz+\frac{632}{45045}&q'''&=-\frac{76}{2145}\\[5pt]
-Z'''&=-\frac{4}{3465}&q''''&=-\frac{4}{3465}
+Z&=z^6-\frac{50}{39}z^4+\frac{283}{715}zz-\frac{256}{15015};&q^{\prime}&=1\\[5pt]
+Z^{\prime}&=\frac{1}{3}z^4-\frac{22}{65}zz+\frac{323}{5005}&q^{\prime\prime}&=\frac{1}{3}\\[5pt]
+Z^{\prime\prime}&=-\frac{76}{2145}zz+\frac{632}{45045}&q^{\prime\prime\prime}&=-\frac{76}{2145}\\[5pt]
+Z^{\prime\prime\prime}&=-\frac{4}{3465}&q^{\prime\prime\prime\prime}&=-\frac{4}{3465}
 \end{aligned}
 \]
 Finally, the following polynomial, equivalent to the given fraction, is obtained:

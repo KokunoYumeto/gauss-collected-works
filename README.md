@@ -4,6 +4,8 @@ Original-language LaTeX editions and modern English and German translations of G
 
 **Read in translation:** [English collection — 4997 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-english-german-2026-11-11g/Gauss_Collected_English.pdf) · [German collection — 5144 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-english-german-2026-11-11g/Gauss_Werke_Deutsch.pdf)
 
+**Second pass (December 2026).** The sources of Volumes I–IV now carry the corrections of the second pass's run C3 (13 December 2026), which checked every place marked for a second look against the scans: see [second-pass/C3](second-pass/C3/README.md). The reader PDFs linked below predate it; new ones are being built. Volume VI's second pass is on the branch [second-pass-c3](https://github.com/KokunoYumeto/gauss-collected-works/tree/second-pass-c3) until it is finished.
+
 ## On Hexagon
 
 Each volume is also deposited on [Hexagon](https://hexagonmath.org), one deposit per volume: the original text with its English and modern German translations, in one PDF. Texts whose rights belong to their authors or heirs (see [Rights](#rights)) are left out of the deposits and stay here.

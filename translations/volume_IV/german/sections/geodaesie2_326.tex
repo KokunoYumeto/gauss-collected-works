@@ -1,25 +1,25 @@
 \SourceLeaf{326}%
 \[
 \begin{aligned}
-\mathrm{d}x&=x'\mathrm{d}X+x''\mathrm{d}Y\\
-\mathrm{d}y&=y'\mathrm{d}X+y''\mathrm{d}Y\\
-\mathrm{d}z&=z'\mathrm{d}X+z''\mathrm{d}Y
+\mathrm{d}x&=x^{\prime}\mathrm{d}X+x^{\prime\prime}\mathrm{d}Y\\
+\mathrm{d}y&=y^{\prime}\mathrm{d}X+y^{\prime\prime}\mathrm{d}Y\\
+\mathrm{d}z&=z^{\prime}\mathrm{d}X+z^{\prime\prime}\mathrm{d}Y
 \end{aligned}
 \]
 und dann durch nochmaliges Differenzieren
 \[
 \begin{aligned}
-\mathrm{d}x'&=x'''\mathrm{d}X+x''''\mathrm{d}Y,&\qquad \mathrm{d}x''&=x''''\mathrm{d}X+x^{\mathrm{v}}\mathrm{d}Y\\
-\mathrm{d}y'&=y'''\mathrm{d}X+y''''\mathrm{d}Y,&\mathrm{d}y''&=y''''\mathrm{d}X+y^{\mathrm{v}}\mathrm{d}Y\\
-\mathrm{d}z'&=z'''\mathrm{d}X+z''''\mathrm{d}Y,&\mathrm{d}z''&=z''''\mathrm{d}X+z^{\mathrm{v}}\mathrm{d}Y
+\mathrm{d}x^{\prime}&=x^{\prime\prime\prime}\mathrm{d}X+x^{\prime\prime\prime\prime}\mathrm{d}Y,&\qquad \mathrm{d}x^{\prime\prime}&=x^{\prime\prime\prime\prime}\mathrm{d}X+x^{\mathrm{v}}\mathrm{d}Y\\
+\mathrm{d}y^{\prime}&=y^{\prime\prime\prime}\mathrm{d}X+y^{\prime\prime\prime\prime}\mathrm{d}Y,&\mathrm{d}y^{\prime\prime}&=y^{\prime\prime\prime\prime}\mathrm{d}X+y^{\mathrm{v}}\mathrm{d}Y\\
+\mathrm{d}z^{\prime}&=z^{\prime\prime\prime}\mathrm{d}X+z^{\prime\prime\prime\prime}\mathrm{d}Y,&\mathrm{d}z^{\prime\prime}&=z^{\prime\prime\prime\prime}\mathrm{d}X+z^{\mathrm{v}}\mathrm{d}Y
 \end{aligned}
 \]
 Soweit \(Z\) implizit nur von \(u\) abhängt, ergibt sich demnach
 \[
 \begin{aligned}
 \frac{\mathrm{d}Z}{\mathrm{d}u}&=z\\
-\frac{\mathrm{dd}Z}{\mathrm{d}u^2}&=xz'+yz''\\
-\frac{\mathrm{d}^3Z}{\mathrm{d}u^3}&=xx'z'+xy'z''+x''yz'+yy''z''+xxz'''+2xyz''''+yyz^{\mathrm{v}}
+\frac{\mathrm{dd}Z}{\mathrm{d}u^2}&=xz^{\prime}+yz^{\prime\prime}\\
+\frac{\mathrm{d}^3Z}{\mathrm{d}u^3}&=xx^{\prime}z^{\prime}+xy^{\prime}z^{\prime\prime}+x^{\prime\prime}yz^{\prime}+yy^{\prime\prime}z^{\prime\prime}+xxz^{\prime\prime\prime}+2xyz^{\prime\prime\prime\prime}+yyz^{\mathrm{v}}
 \end{aligned}
 \]
 
@@ -38,8 +38,8 @@ und ebenso seien ihre Werte an dem Punkt der geodätischen Linie, der zwischen b
 Ferner sollen die achtzehn unbestimmten Größen, die als Funktionen von \(X\) und \(Y\) auftreten,
 \[
 \begin{aligned}
-&x,\ x',\ x'',\ x''',\ x'''',\ x^{\mathrm{v}}\\
-&y,\ y',\ y'',\ y''',\ y'''',\ y^{\mathrm{v}}\\
-&z,\ z',\ z'',\ z''',\ z'''',\ z^{\mathrm{v}}
+&x,\ x^{\prime},\ x^{\prime\prime},\ x^{\prime\prime\prime},\ x^{\prime\prime\prime\prime},\ x^{\mathrm{v}}\\
+&y,\ y^{\prime},\ y^{\prime\prime},\ y^{\prime\prime\prime},\ y^{\prime\prime\prime\prime},\ y^{\mathrm{v}}\\
+&z,\ z^{\prime},\ z^{\prime\prime},\ z^{\prime\prime\prime},\ z^{\prime\prime\prime\prime},\ z^{\mathrm{v}}
 \end{aligned}
 \]

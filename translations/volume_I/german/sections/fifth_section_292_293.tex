@@ -4,9 +4,9 @@ Die Zerlegungen von Zahlen in drei Quadrate unterscheiden wir (wie
 oben bei den binären Formen) von den Darstellungen durch die Form
 $xx+yy+zz$ so, dass wir bei jenen nur die Größe der Quadrate, bei diesen
 aber auch ihre Reihenfolge und die Vorzeichen ihrer Wurzeln betrachten.
-Wir halten also die Darstellungen $x=a$, $y=b$, $z=c$ und $x=a'$,
-$y=b'$, $z=c'$ für verschieden, sofern nicht zugleich $a=a'$, $b=b'$,
-$c=c'$ gilt. Die Zerlegungen in $aa+bb+cc$ und in $a'a'+b'b'+c'c'$ gelten dagegen
+Wir halten also die Darstellungen $x=a$, $y=b$, $z=c$ und $x=a^{\prime}$,
+$y=b^{\prime}$, $z=c^{\prime}$ für verschieden, sofern nicht zugleich $a=a^{\prime}$, $b=b^{\prime}$,
+$c=c^{\prime}$ gilt. Die Zerlegungen in $aa+bb+cc$ und in $a^{\prime}a^{\prime}+b^{\prime}b^{\prime}+c^{\prime}c^{\prime}$ gelten dagegen
 als eine, wenn diese Quadrate jenen ohne Rücksicht auf die Reihenfolge
 gleich sind. Daraus folgt:
 
@@ -23,17 +23,17 @@ vorkommen, sofern die Darstellungen eigentlich sein sollen. Diese
 Fälle seien ausgeschlossen. Die Anzahl aller Zerlegungen der Zahl
 $M$ in drei Quadrate (ohne gemeinsamen Teiler) sei $E$, und
 darunter seien $e$, in denen ein Quadrat $0$ ist, sowie
-$e'$, in denen zwei Quadrate gleich sind. Jene kann man auch als
+$e^{\prime}$, in denen zwei Quadrate gleich sind. Jene kann man auch als
 Zerlegungen in zwei Quadrate, diese als Zerlegungen in ein Quadrat
 und das Doppelte eines Quadrats ansehen. Dann ist die Anzahl aller
 eigentlichen Darstellungen der Zahl $M$ durch $xx+yy+zz$
 \[
-=24(e+e')+48(E-e-e')=48E-24(e+e')
+=24(e+e^{\prime})+48(E-e-e^{\prime})=48E-24(e+e^{\prime})
 \]
 \SourceLeaf{351}
 Aus der Theorie der binären Formen folgt aber leicht, dass $e$
 entweder $=0$ oder $=2^{\mu-1}$ ist, je nachdem $-1$ quadratischer
-Nichtrest oder Rest von $M$ ist; ebenso $e'=0$ oder $=2^{\mu-1}$,
+Nichtrest oder Rest von $M$ ist; ebenso $e^{\prime}=0$ oder $=2^{\mu-1}$,
 je nachdem $-2$ Nichtrest oder Rest von $M$ ist. Dabei bezeichnet
 $\mu$ die Anzahl der (ungeraden) Primfaktoren von $M$ (vgl.\
 Art.\ 182; eine ausführlichere Darstellung lassen wir hier weg).
@@ -60,7 +60,7 @@ entgegengesetzte Klassen zusammengefasst hat.
 
 II.\ Um alle Zerlegungen der Zahl $M$ in drei Quadrate (ohne
 gemeinsamen Teiler) zu finden, braucht man nicht sämtliche eigentlichen
-Darstellungen aller Formen $\varphi$, $\varphi'$, $\varphi''$ zu bestimmen.
+Darstellungen aller Formen $\varphi$, $\varphi^{\prime}$, $\varphi^{\prime\prime}$ zu bestimmen.
 Zunächst bestätigt man leicht, dass alle $(48)$ Darstellungen der
 Form $\varphi$, die zu demselben Wert des Ausdrucks $\surd{}-(p,-q,r)$ gehören
 (wobei $\varphi=(p,q,r)$ gesetzt wird), dieselbe Zerlegung der Zahl $M$
@@ -69,22 +69,22 @@ hinausläuft, nur alle verschiedenen Zerlegungen\HistoricalNote{*)}{Dabei
 ist stets \textit{eigentliche} mitzudenken, wenn man diesen Ausdruck
 von den Darstellungen auf die Zerlegungen übertragen will.} der
 Form $\varphi$ in drei Quadrate aufzuschreiben; ebenso bei den übrigen
-$\varphi'$, $\varphi''$ usw.\ Gehört ferner $\varphi$ zu einer nichtambigen
+$\varphi^{\prime}$, $\varphi^{\prime\prime}$ usw.\ Gehört ferner $\varphi$ zu einer nichtambigen
 Klasse, so darf man die aus der entgegengesetzten Klasse gewählte
 Form ganz übergehen; von zwei entgegengesetzten Klassen genügt es
 also, eine einzige zu betrachten. Da die Wahl der Form aus jeder
 Klasse ganz beliebig ist, nehmen wir an, aus der zur Klasse von
 $\varphi$ entgegengesetzten Klasse werde die zu $\varphi$ entgegengesetzte
-Form gewählt, und diese sei $=\varphi'$. Dann sieht man ohne Mühe:
+Form gewählt, und diese sei $=\varphi^{\prime}$. Dann sieht man ohne Mühe:
 Werden
 \SourceLeaf{352}
 die eigentlichen Zerlegungen der Form \(\varphi\) allgemein durch
 \[
-(gt+hu)^2+(g't+h'u)^2+(g''t+h''u)^2
+(gt+hu)^2+(g^{\prime}t+h^{\prime}u)^2+(g^{\prime\prime}t+h^{\prime\prime}u)^2
 \]
-gegeben, so werden alle Zerlegungen der Form \(\varphi'\) durch
+gegeben, so werden alle Zerlegungen der Form \(\varphi^{\prime}\) durch
 \[
-(gt-hu)^2+(g't-h'u)^2+(g''t-h''u)^2
+(gt-hu)^2+(g^{\prime}t-h^{\prime}u)^2+(g^{\prime\prime}t-h^{\prime\prime}u)^2
 \]
 ausgedrückt, und aus diesen folgen dieselben Zerlegungen der Zahl
 \(M\) wie aus jenen. Ist schließlich \(\varphi\) eine Form aus einer
@@ -98,7 +98,7 @@ von \(M\) durch \(xx+yy+zz\) gesucht sind, da sich diese sehr leicht
 aus den Zerlegungen ergeben.
 
 Als Beispiel suchen wir alle Zerlegungen der Zahl \(770\) in drei
-Quadrate. Hier ist \(\mu=3\), \(e=e'=0\), also \(E=2k\). Aus der Klassifikation
+Quadrate. Hier ist \(\mu=3\), \(e=e^{\prime}=0\), also \(E=2k\). Aus der Klassifikation
 der positiven binären Formen mit der Determinante \(-770\), die
 wir der Kürze wegen weglassen, da sie jeder nach Art.\ 231 leicht
 aufstellen kann, ergibt sich die Anzahl der positiven Klassen

@@ -1,0 +1,500 @@
+{
+  "worker": "iii_figures",
+  "date UTC": "2026-12-13T19:07:39+00:00",
+  "PDF": "builds/III/original/III_original.pdf",
+  "PDF SHA-256": "e2a031f493b433465829fdcd4e062b71456987f6224e8df80750e4f529b20131",
+  "PDF pages": 542,
+  "manifest": "reviews/III/original/render_manifest.json",
+  "manifest SHA-256": "2173c68ee4cef730b41065c9568003407f3e68b279677bfdc05a442cf8f6db19",
+  "scope": "Five assigned notation regions; ten actually opened original-PDF bands plus one PDF detail, eighteen existing native crops plus five native details. No whole-page certification. Navigation locators receive no reading credit.",
+  "new mismatch": null,
+  "status": "Final-build comparison complete. The two changed original III333 bands were actually reopened; all fifteen new looped beta signs, four earlier ones, selected prime counts and raised-zero forms agree. Eight other previously opened notation bands have exactly identical bytes. No unresolved mismatch in this assigned scope.",
+  "initial exponent suspicion": "Withdrawn after the actual tight comparison: first exponent \\(m\\) in both witnesses, second \\(3m\\). No exponent correction.",
+  "edition source edits by this receipt": 0,
+  "readings": [
+    {
+      "source leaf": 306,
+      "actually opened PDF bands": [
+        {
+          "source leaf": 306,
+          "PDF page": 289,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/III/original/s0306_pdf0289_band01.png",
+          "SHA-256": "e2a01f4aaa95b38889c0f21bfce04866851e82cd0a92edb4e15d1bdd0e4c7104",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 306,
+          "PDF page": 289,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            444.79998779296875
+          ],
+          "image": "reviews/III/original/s0306_pdf0289_band02.png",
+          "SHA-256": "0b072eec2b4991400424ce417ac4cfd81c83130a0e86652aa36d4304df16e9dc",
+          "width": 1592,
+          "height": 588
+        }
+      ],
+      "actually opened existing native crops": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G025/III306-middle-left-iii-pages.png",
+          "SHA-256": "49cf34cc526a0fd1a23730470cb93a49fd6115be8e4004b8a33a37e1f25dbdcb",
+          "dimensions": [
+            1400,
+            600
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G025/III306-middle-right-iii-pages.png",
+          "SHA-256": "c5822bcc2ef895386016391d72fe84bde9aca22c5038e07fb954bda62234fa89",
+          "dimensions": [
+            1368,
+            600
+          ]
+        }
+      ],
+      "finding": "The one assigned beta in \\(\\alpha^m\\cos mx+\\varbeta^m\\sin mx\\) has the native looped form in the PDF. The adjacent \\(360^{0}\\) has the same raised-zero atom. The first prime line clipped at the lower end of the second band belongs to the following source leaf \\(307\\), as the exact SourceLeaf boundary confirms; it receives no reading credit in this five-leaf review."
+    },
+    {
+      "source leaf": 308,
+      "actually opened PDF bands": [
+        {
+          "source leaf": 308,
+          "PDF page": 292,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/III/original/s0308_pdf0292_band01.png",
+          "SHA-256": "bb66953fa7c01a9277a470042a50fb0f300188644893a7ec2defcb30a6a301bf",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actually opened existing native crops": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G025/III308-middle-left-iii-pages.png",
+          "SHA-256": "c50c2784ab63601acc88358d9365603d8ed30d9e480eb14cc6fdd1e67f9d3872",
+          "dimensions": [
+            1400,
+            600
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G025/III308-middle-right-iii-pages.png",
+          "SHA-256": "5aa3c21fc18a0e2bb20dd14c69106c875e0b7a49b7561211cf689b2c5bb2eee3",
+          "dimensions": [
+            1368,
+            600
+          ]
+        }
+      ],
+      "finding": "All three assigned looped beta signs match: the product coefficient \\(\\varbeta^m\\sin\\tfrac12s\\), the following \\(\\varbeta^m\\sin(ma+(2m-1)90^{0})\\), and the terminal \\(-\\varbeta^m\\cos ma\\) inside its parenthesis. Both displayed \\(90^{0}\\) atoms remain raised zeros. No mismatch was found within this native product/transformation context."
+    },
+    {
+      "source leaf": 333,
+      "actually opened PDF bands": [
+        {
+          "source leaf": 333,
+          "PDF page": 318,
+          "clip points": [
+            43.0,
+            541.489990234375,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/III/original/s0333_pdf0318_band01.png",
+          "SHA-256": "c673af78492e3aafc251e82981613dffcc6d61dcf674518d897df7924572dd30",
+          "width": 1592,
+          "height": 436
+        },
+        {
+          "source leaf": 333,
+          "PDF page": 319,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/III/original/s0333_pdf0319_band01.png",
+          "SHA-256": "550e0285151917ab4530563a9c0289bac3436e9a74e68acb534f8a8bc3cd783f",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 333,
+          "PDF page": 319,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            517.7899780273438
+          ],
+          "image": "reviews/III/original/s0333_pdf0319_band02.png",
+          "SHA-256": "f3111c4935943598e14de7340606476ec821c1d7036488e7a343ec1edf9eea07",
+          "width": 1592,
+          "height": 892
+        }
+      ],
+      "actually opened existing native crops": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G025/III333-top-left-iii-pages.png",
+          "SHA-256": "a1edf2cdee5b2adf2924685ce77e8761997ca6f4191bfb84a6ff89df9d75bdd2",
+          "dimensions": [
+            1400,
+            450
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G025/III333-top-right-iii-pages.png",
+          "SHA-256": "6954af237a69d6091be45513c37e5cd2461b71c43e5e6134a21488cdb7dc29a5",
+          "dimensions": [
+            1368,
+            450
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G025/III333-middle-left-iii-pages.png",
+          "SHA-256": "0a11297eeebaf15da51667787a288bee53bf0427ac49bd6af1281bdd9644e849",
+          "dimensions": [
+            1400,
+            420
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G025/III333-middle-right-iii-pages.png",
+          "SHA-256": "9821540a70dc9dbeae9cf70cddfa443fda4e48c0fd0844423f8f6bc9daa95ca2",
+          "dimensions": [
+            1368,
+            420
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G025/III333-bottom-left-iii-pages.png",
+          "SHA-256": "bada912dd57ce013add4a8edef047af2f675ee11449f9d5dbd72f062f75a1470",
+          "dimensions": [
+            1400,
+            370
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G025/III333-bottom-right-iii-pages.png",
+          "SHA-256": "fe0d00304474249b3afdfb5e8281aec156b6613536334731541f02dcc5089cd1",
+          "dimensions": [
+            1368,
+            370
+          ]
+        }
+      ],
+      "finding": "The two rebuilt PDF bands were actually reopened. All fifteen newly corrected beta signs in the three Article 40 coefficient rows now have the native looped form: five per row, retaining the one-/two-/three-prime coefficient and powers \\(\\mu-j,\\mu+j,2\\mu-j,2\\mu+j\\) in the displayed rows \\(j=1,2,3\\). The four earlier looped signs remain in \\(\\delta^m=\\varbeta^m-\\varbeta^{3m}+\\varbeta^{5m}-\\varbeta^{7m}+\\mathrm{etc.}\\); the first exponent is visibly \\(m\\), the second \\(3m\\). The one-, two-, and three-prime runs on the displayed \\(\\delta\\) and looped beta retain their native counts and placement. The one-/two-prime \\(X\\) and \\(g\\) forms, one-prime \\(\\lambda\\) forms, both \\(180^{0}/\\mu\\) expressions, and all displayed operators remain legible and agree with the prior actual native readings. The separate top-angle band containing \\(180^{0},360^{0},540^{0}\\) is byte-identical to its prior actual reading. The prior fifteen-glyph counterpart mismatch is resolved. No further mismatch was found within this assigned notation scope.",
+      "pre-repair finding": "The four previously corrected looped beta signs in \\(\\delta^m=\\varbeta^m-\\varbeta^{3m}+\\varbeta^{5m}-\\varbeta^{7m}+\\mathrm{etc.}\\) agree. An initial visual suspicion about the first exponent was withdrawn after opening the two tight details: both native and PDF show \\(m\\) alone, followed by \\(3m\\) on the second term, and the active source agrees. The three top angle values \\(180^{0},360^{0},540^{0}\\), and both instances of \\(180^{0}/\\mu\\), retain the native raised-zero form. The one-, two-, and three-prime runs on the displayed \\(\\delta\\) and \\(\\beta\\), the one-/two-prime \\(X\\) and \\(g\\) forms, and the checked one-prime \\(\\lambda\\) forms agree in count and placement. The new native prime-context crops show fifteen additional looped beta signs in the three Article 40 coefficient rows: five in each row, on the primed beta and the powers \\(\\mu-j,\\mu+j,2\\mu-j,2\\mu+j\\) for the three displayed values \\(j=1,2,3\\). This PDF renders all fifteen with conventional beta. Root independently opened the two new native crops and the PDF band and confirmed this bounded counterpart mismatch. A fifteen-token-per-edition repair is authorized under the existing notation place; no additional place is needed."
+    },
+    {
+      "source leaf": 369,
+      "actually opened PDF bands": [
+        {
+          "source leaf": 369,
+          "PDF page": 356,
+          "clip points": [
+            43.0,
+            332.0899963378906,
+            425.0,
+            608.0899963378906
+          ],
+          "image": "reviews/III/original/s0369_pdf0356_band01.png",
+          "SHA-256": "5007f1e6bc9727e1cfeb9b6ea45c576cfdd2d924a5fc6ce30e15daaffc5c0ab7",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 369,
+          "PDF page": 356,
+          "clip points": [
+            43.0,
+            596.0899963378906,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/III/original/s0369_pdf0356_band02.png",
+          "SHA-256": "dcf1a71e9306041296bfddd4ae0bcba5ca2890d52808536e91310dc5f5ed62ae",
+          "width": 1592,
+          "height": 209
+        }
+      ],
+      "actually opened existing native crops": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G025/III369-top-left-iii-pages.png",
+          "SHA-256": "50015ba2881b4ea3f14dd4eee666801a4c091db4615a7bb9be8058f150b7c284",
+          "dimensions": [
+            1400,
+            440
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G025/III369-top-right-iii-pages.png",
+          "SHA-256": "d5cfe02d733a475fcccca19f921697202793c296b0b7efa6fd4a77348ca36b3f",
+          "dimensions": [
+            1368,
+            440
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G025/III369-iii_figures-prime-left.png",
+          "SHA-256": "64b9091bd995b1af1be0d6c545a462e02d17ce6e9e09468a1ce9766df8a2026c",
+          "dimensions": [
+            1190,
+            220
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G025/III369-iii_figures-prime-right.png",
+          "SHA-256": "7fd30fed5d227873ac134cac0374686c10f20bde40900bcf390dc9c7a129dd6c",
+          "dimensions": [
+            1140,
+            220
+          ]
+        }
+      ],
+      "finding": "Both beta signs in \\(m=\\surd(\\alpha+\\varbeta)\\) and \\(n=\\surd(\\alpha-\\varbeta)\\) have the native looped form in the PDF; the adjacent \\(360^{0}\\) retains its raised zero. The perimeter expression agrees through the actual one-, two-, three-, and four-prime runs on its \\(m\\) and \\(n\\) factors. Those runs are shown across the two opened PDF bands and the native prime-left/right pair. No mismatch was found in the selected formulas."
+    },
+    {
+      "source leaf": 424,
+      "actually opened PDF bands": [
+        {
+          "source leaf": 424,
+          "PDF page": 434,
+          "clip points": [
+            43.0,
+            303.2099914550781,
+            425.0,
+            579.2099914550781
+          ],
+          "image": "reviews/III/original/s0424_pdf0434_band01.png",
+          "SHA-256": "45a7518a489f3703bb9b18c4a2f0e17622f58f3e790b66fe3497c3a4f4ed1702",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 424,
+          "PDF page": 435,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/III/original/s0424_pdf0435_band01.png",
+          "SHA-256": "58042c96b8ab392476ee5cc2db2ed5f089f8365d082fae84fed69857c02a4646",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actually opened existing native crops": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G025/III424-case1-left-iii-pages.png",
+          "SHA-256": "3b7274f6bb182038da147100d48f0c903a88b5337307a6d545ff374497a075e3",
+          "dimensions": [
+            1400,
+            770
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G025/III424-case1-right-iii-pages.png",
+          "SHA-256": "4c2f8087e3e1784a4b865c49a83cb21275f8e733161e75d49122a414b0f257ae",
+          "dimensions": [
+            1368,
+            770
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G025/III424-case2-left-iii-pages.png",
+          "SHA-256": "8171698305586ff882a553ea0fe909f7fba8e5c3d4b3e8416ff96f1a708f30e3",
+          "dimensions": [
+            1400,
+            750
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G025/III424-case2-right-iii-pages.png",
+          "SHA-256": "27fc874b34053f9d9f3b47acbc53a38f86c251ba13754626d27d065357ae05b9",
+          "dimensions": [
+            1368,
+            750
+          ]
+        }
+      ],
+      "finding": "Each of cases I and II has three correctly looped beta signs: one in the angle sum and two in the sine/cosine definitions. The sums retain \\(180^{0}\\) and \\(90^{0}\\) with raised-zero atoms. The assigned six signs and their immediately surrounding formula tokens agree with the four native case crops. Body material following these case definitions receives no credit from this receipt."
+    }
+  ],
+  "actually opened extra details": [
+    {
+      "image": "reviews/III/before_333_fix/reviews/original/detail_iii_figures_s0333_beta_power_3x.png",
+      "SHA-256": "f32da01ac32953a2b4470eec7c89f35feb779a99384fee3097f3b784f6590847",
+      "dimensions": [
+        795,
+        285
+      ],
+      "source": "out/reviews/III/before_333_fix/reviews/original/s0333_pdf0319_band01.png",
+      "source SHA-256": "264fdb55b1a2e0d1b8e0efa8c8e8b018319fe0766e23c186592ff9dc20bef041",
+      "source pixel box": [
+        135,
+        805,
+        400,
+        900
+      ],
+      "scale": 3,
+      "resampling": "NEAREST",
+      "kind": "PDF detail",
+      "actually opened": true,
+      "scope": "Historical detail retained solely for the resolved initial exponent suspicion; the final full PDF bands were actually reopened."
+    },
+    {
+      "image": "reviews/III/original/detail_iii_figures_s0333_native_beta_power_3x.png",
+      "SHA-256": "afa88e43cd507299d1545ba96decf324fd03cc845fdd4a91b9eb99c58c26efe5",
+      "dimensions": [
+        1380,
+        285
+      ],
+      "source": "out/knowledge/CHEATSHEET/cases/G025/III333-middle-left-iii-pages.png",
+      "source SHA-256": "0a11297eeebaf15da51667787a288bee53bf0427ac49bd6af1281bdd9644e849",
+      "source pixel box": [
+        290,
+        315,
+        750,
+        410
+      ],
+      "scale": 3,
+      "resampling": "NEAREST",
+      "kind": "native detail",
+      "actually opened": true
+    },
+    {
+      "image": "reviews/III/original/detail_iii_figures_s0333_prime_context_left.png",
+      "SHA-256": "15e25826e21e072302caab12d701e170955159fc4c45a37b2fdd3b67e7d8d9c3",
+      "dimensions": [
+        1400,
+        610
+      ],
+      "source": "scans/III/III_s0333.png",
+      "source SHA-256": "fb22374118382f852decaadd792de1346322a43e4a9332ae5623a44781ddb854",
+      "source pixel box": [
+        100,
+        900,
+        1500,
+        1510
+      ],
+      "scale": 1,
+      "resampling": "NEAREST",
+      "kind": "native detail",
+      "actually opened": true
+    },
+    {
+      "image": "reviews/III/original/detail_iii_figures_s0333_prime_context_right.png",
+      "SHA-256": "1dda143ea654597ed0f50b3393b251c3cf648715a5eb9f69477c43bd8eb98668",
+      "dimensions": [
+        1368,
+        610
+      ],
+      "source": "scans/III/III_s0333.png",
+      "source SHA-256": "fb22374118382f852decaadd792de1346322a43e4a9332ae5623a44781ddb854",
+      "source pixel box": [
+        1400,
+        900,
+        2768,
+        1510
+      ],
+      "scale": 1,
+      "resampling": "NEAREST",
+      "kind": "native detail",
+      "actually opened": true
+    },
+    {
+      "image": "reviews/III/original/detail_iii_figures_s0333_prime_continuation_left.png",
+      "SHA-256": "ff88c4ea0ce19435591501506b930d1a7f1bb2ec90180fd213cc3b3d64d8c639",
+      "dimensions": [
+        1400,
+        1280
+      ],
+      "source": "scans/III/III_s0333.png",
+      "source SHA-256": "fb22374118382f852decaadd792de1346322a43e4a9332ae5623a44781ddb854",
+      "source pixel box": [
+        100,
+        1900,
+        1500,
+        3180
+      ],
+      "scale": 1,
+      "resampling": "NEAREST",
+      "kind": "native detail",
+      "actually opened": true
+    },
+    {
+      "image": "reviews/III/original/detail_iii_figures_s0333_prime_continuation_right.png",
+      "SHA-256": "d9e33f0047cd94b809d2a94889e7caacf8cf930e498e9686c4ba4a7d06919765",
+      "dimensions": [
+        1368,
+        1280
+      ],
+      "source": "scans/III/III_s0333.png",
+      "source SHA-256": "fb22374118382f852decaadd792de1346322a43e4a9332ae5623a44781ddb854",
+      "source pixel box": [
+        1400,
+        1900,
+        2768,
+        3180
+      ],
+      "scale": 1,
+      "resampling": "NEAREST",
+      "kind": "native detail",
+      "actually opened": true
+    }
+  ],
+  "reconciled UTC": "2026-12-13T19:19:09+00:00",
+  "historical actual-reading receipt": "reviews/III/before_333_fix/reviews/original/original_iii_figures_notation_review.json",
+  "historical actual-reading receipt SHA-256": "67d8c448a3b456829c4163f29485fa2877644966a9dc4d2a36ffd10348ecabfd",
+  "reconciliation certificate": "reviews/III/iii_figures_final_reconciliation.json",
+  "final images actually reopened": [
+    {
+      "source leaf": 333,
+      "PDF page": 319,
+      "clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "image": "reviews/III/original/s0333_pdf0319_band01.png",
+      "SHA-256": "550e0285151917ab4530563a9c0289bac3436e9a74e68acb534f8a8bc3cd783f",
+      "width": 1592,
+      "height": 1151
+    },
+    {
+      "source leaf": 333,
+      "PDF page": 319,
+      "clip points": [
+        43.0,
+        304.0,
+        425.0,
+        517.7899780273438
+      ],
+      "image": "reviews/III/original/s0333_pdf0319_band02.png",
+      "SHA-256": "f3111c4935943598e14de7340606476ec821c1d7036488e7a343ec1edf9eea07",
+      "width": 1592,
+      "height": 892
+    }
+  ],
+  "source repair receipt": "knowledge/CHEATSHEET/cases/G025/beta333_article40_receipt.json",
+  "source repair receipt SHA-256": "7ae3c1ed4ae4248f7232541f76dec3272c4648ba762268cc4ba80241ad9b886f"
+}

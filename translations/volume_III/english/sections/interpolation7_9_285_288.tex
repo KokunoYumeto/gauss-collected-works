@@ -12,14 +12,14 @@ T={}&A\\
 \]
 or
 \[\begin{aligned}
-T&=A+A'(t-1)+A''(t-1)(t-2)\\&+A'''(t-1)(t-2)(t-3)+\mathinner{.\,.}
+T&=A+A^{\prime}(t-1)+A^{\prime\prime}(t-1)(t-2)\\&+A^{\prime\prime\prime}(t-1)(t-2)(t-3)+\mathinner{.\,.}
 \end{aligned}\]
-where \(A',A'',A'''\) etc. are calculated by the following algorithm
+where \(A^{\prime},A^{\prime\prime},A^{\prime\prime\prime}\) etc. are calculated by the following algorithm
 \[
 \begin{array}{lll}
-A'=B-A,&B'=C-B,&C'=D-C\quad\text{etc.}\\
-2A''=B'-A',&2B''=C'-B',&2C''=D'-C'\quad\text{etc.}\\
-3A'''=B''-A'',&3B'''=C''-B'',&3C'''=D''-C''\quad\text{etc.}
+A^{\prime}=B-A,&B^{\prime}=C-B,&C^{\prime}=D-C\quad\text{etc.}\\
+2A^{\prime\prime}=B^{\prime}-A^{\prime},&2B^{\prime\prime}=C^{\prime}-B^{\prime},&2C^{\prime\prime}=D^{\prime}-C^{\prime}\quad\text{etc.}\\
+3A^{\prime\prime\prime}=B^{\prime\prime}-A^{\prime\prime},&3B^{\prime\prime\prime}=C^{\prime\prime}-B^{\prime\prime},&3C^{\prime\prime\prime}=D^{\prime\prime}-C^{\prime\prime}\quad\text{etc.}
 \end{array}
 \]
 etc. This formula agrees completely with the usual formula for interpolation by differences.
@@ -59,7 +59,7 @@ Whenever, in this case, \(t\) is exactly midway between two consecutive values o
 of those to be used.
 
 \InterpolationArticle{9}
-\emph{Examples.} I. Suppose \(\log.\sin 24^{0}30'\) is to be found, when the logarithms of the sines are available for each degree, with fourth and higher differences neglected. In
+\emph{Examples.} I. Suppose \(\log.\sin 24^{0}30^{\prime}\) is to be found, when the logarithms of the sines are available for each degree, with fourth and higher differences neglected. In
 this case, then, following the rules of the preceding article, we shall use the logarithms of the sines
 of the arcs \(23^{0},24^{0},25^{0},26^{0}\). Denoting these by \(A,B,C,D\), the desired logarithm is obtained from the formula of Article 3 as
 \SourceLeaf{287}
@@ -94,7 +94,7 @@ The Paris ephemerides give the following for local true noon
 \begin{center}
 \begin{tabular}{r@{\qquad}rrr@{\qquad}rrr}
 &\multicolumn{3}{c}{Sun's longitude}&\multicolumn{3}{c}{Moon's longitude}\\
-1806 June 14&\(82^{0}\)&\(39'\)&\(12''\)&\(53^{0}\)&\(19'\)&\(15''\)\\
+1806 June 14&\(82^{0}\)&\(39^{\prime}\)&\(12^{\prime\prime}\)&\(53^{0}\)&\(19^{\prime}\)&\(15^{\prime\prime}\)\\
 15&83&36&30&67&29&43\\
 16&84&33&48&81&59&52\\
 17&85&31&7&96&44&9\\
@@ -107,7 +107,7 @@ Here the given values of \(x\) are the differences between the longitudes of the
 \SourceLeaf{288}
 \[
 \begin{array}{r@{\;}c@{\;}r@{\;}r@{\;}r@{\quad}c@{\;}r@{\qquad}r@{\;}c@{\;}r}
-a&=&-29^{0}&19'&57''&=&-105596''&A&=&-2\\
+a&=&-29^{0}&19^{\prime}&57^{\prime\prime}&=&-105596^{\prime\prime}&A&=&-2\\
 b&=&-16&6&47&=&-58007&B&=&-1\\
 c&=&-2&33&56&=&-9236&C&=&0\\
 d&=&+11&13&2&=&+40382&D&=&+1\\
@@ -127,6 +127,6 @@ From this is calculated
 \end{aligned}
 \]
 Multiplying these coefficients\HistoricalNote{23} respectively by \(-2,-1,0,1,2\), the sum of the products
-is \(=+0{,}1872069\); hence the new moon will be on 16 June, at \(4^{\mathrm h}29'34''7\) Paris true
-time, or \(4^{\mathrm h}29'41''4\) mean time; the Connaissance des tems gives \(4^{\mathrm h}27'42''\).
+is \(=+0{,}1872069\); hence the new moon will be on 16 June, at \(4^{\mathrm h}29^{\prime}34^{\prime\prime}7\) Paris true
+time, or \(4^{\mathrm h}29^{\prime}41^{\prime\prime}4\) mean time; the Connaissance des tems gives \(4^{\mathrm h}27^{\prime}42^{\prime\prime}\).
 

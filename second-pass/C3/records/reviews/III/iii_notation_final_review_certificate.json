@@ -1,0 +1,1807 @@
+{
+  "worker": "iii_notation",
+  "scope": "Only the 71 German and 25 original unique image identities actually opened by this worker in the earlier bounded review. Two changed German images were actually reopened; unchanged images are carried by exact SHA-256 identity, without a new visual-reading claim.",
+  "comparison file": "reviews/III/post_333_render_comparison.json",
+  "comparison SHA-256": "0323c1a5bcbe8c2974e699a4f32d789350a82daa9de8456deb26f409466e283d",
+  "newly reopened native images": [
+    {
+      "file": "reviews/III/original/detail_iii_figures_s0333_prime_context_left.png",
+      "SHA-256": "15e25826e21e072302caab12d701e170955159fc4c45a37b2fdd3b67e7d8d9c3"
+    },
+    {
+      "file": "reviews/III/original/detail_iii_figures_s0333_prime_context_right.png",
+      "SHA-256": "1dda143ea654597ed0f50b3393b251c3cf648715a5eb9f69477c43bd8eb98668"
+    },
+    {
+      "file": "knowledge/CHEATSHEET/cases/G025/III333-middle-left-iii-pages.png",
+      "SHA-256": "0a11297eeebaf15da51667787a288bee53bf0427ac49bd6af1281bdd9644e849"
+    }
+  ],
+  "editions": [
+    {
+      "edition": "german",
+      "historical receipt": "reviews/III/before_333_fix/reviews/german/german_iii_notation_review.json",
+      "historical receipt SHA-256": "11161530126c7731a8f4fb4427c4d8bf42cbc06fcb6a721e181eb8c381c20a47",
+      "current receipt": "reviews/III/german/german_iii_notation_review.json",
+      "current receipt SHA-256": "9e83fffa8c2cd38385d59c78897b0e0a221323783120391779bd7ab11ebe30f1",
+      "current Markdown receipt": "reviews/III/german/german_iii_notation_receipt.md",
+      "current Markdown receipt SHA-256": "3da9849e64798b39f821cd195d377632d5b06c1ad08d63ed39870780a436eff0",
+      "old PDF": "reviews/III/before_333_fix/builds/german/III_german.pdf",
+      "old PDF SHA-256": "bf13de3d6973a76934ab4254babeec04dc740b715de783acf113100a378c6ba8",
+      "new PDF": "builds/III/german/III_german.pdf",
+      "new PDF SHA-256": "a87916ea6c7444df749699ae4b80604e28c88d96933bc2b4b0fd24fd797b0058",
+      "current manifests": [
+        {
+          "file": "reviews/III/german/render_manifest.json",
+          "SHA-256": "1b939c50c9e4e90bfcbfc6ad7ec0c21215a76ae2fe23cceedb7f2b5a23703705"
+        },
+        {
+          "file": "reviews/III/german/notation_supplemental_manifest.json",
+          "SHA-256": "f600defe6a75da144aeca85a7f81908467c6af1e3444aedd45a754853d306b6b"
+        }
+      ],
+      "source-leaf scopes": 35,
+      "unique image identities": 71,
+      "unchanged unique images": 69,
+      "changed images actually reopened": 2,
+      "images": [
+        {
+          "image": "reviews/III/german/s0028_pdf0036_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0028_pdf0036_band01.png",
+          "receipt source-leaf associations": [
+            28
+          ],
+          "PDF page": 36,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "99a832f7e6fc8962cb6553b740cfb9de55f49aaf0dcaa6b928775f23d2d84aca",
+          "new SHA-256": "99a832f7e6fc8962cb6553b740cfb9de55f49aaf0dcaa6b928775f23d2d84aca",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0028_pdf0036_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0028_pdf0036_band02.png",
+          "receipt source-leaf associations": [
+            28
+          ],
+          "PDF page": 36,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            444.6000061035156
+          ],
+          "old SHA-256": "6842050c7ea5923cf8956f9dcc68dec55c76d9b0c476b8617d4088201fbd4a8b",
+          "new SHA-256": "6842050c7ea5923cf8956f9dcc68dec55c76d9b0c476b8617d4088201fbd4a8b",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0029_pdf0036_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0029_pdf0036_band01.png",
+          "receipt source-leaf associations": [
+            29
+          ],
+          "PDF page": 36,
+          "clip points": [
+            43.0,
+            408.6000061035156,
+            425.0,
+            646.0
+          ],
+          "old SHA-256": "821aed4ad8b1175ccfca0dcd55c1e8aa0b4115a1eca848feb0104df446d7d100",
+          "new SHA-256": "821aed4ad8b1175ccfca0dcd55c1e8aa0b4115a1eca848feb0104df446d7d100",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0029_pdf0037_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0029_pdf0037_band01.png",
+          "receipt source-leaf associations": [
+            29
+          ],
+          "PDF page": 37,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "16ed9de7897be6e0fb8f2e6f900eb4e4184bd3b205570657379db1b6c2d3b8a6",
+          "new SHA-256": "16ed9de7897be6e0fb8f2e6f900eb4e4184bd3b205570657379db1b6c2d3b8a6",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0030_pdf0037_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0030_pdf0037_band01.png",
+          "receipt source-leaf associations": [
+            30
+          ],
+          "PDF page": 37,
+          "clip points": [
+            43.0,
+            328.9100036621094,
+            425.0,
+            604.9100036621094
+          ],
+          "old SHA-256": "33e1fec9edd071e23e80c544dbdc598305041adb2a183bb58874a18af8527cfa",
+          "new SHA-256": "33e1fec9edd071e23e80c544dbdc598305041adb2a183bb58874a18af8527cfa",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0030_pdf0038_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0030_pdf0038_band01.png",
+          "receipt source-leaf associations": [
+            30
+          ],
+          "PDF page": 38,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "2d687d5407071a414e166d7ec9aabb373413444742e52a29e74c7eb3cb4a6625",
+          "new SHA-256": "2d687d5407071a414e166d7ec9aabb373413444742e52a29e74c7eb3cb4a6625",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0052_pdf0057_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0052_pdf0057_band01.png",
+          "receipt source-leaf associations": [
+            52
+          ],
+          "PDF page": 57,
+          "clip points": [
+            43.0,
+            187.92999267578125,
+            425.0,
+            463.92999267578125
+          ],
+          "old SHA-256": "c06235d82952e163dacc3ea363ae4c1920df28ee63e5e386a91289c686476f38",
+          "new SHA-256": "c06235d82952e163dacc3ea363ae4c1920df28ee63e5e386a91289c686476f38",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0052_pdf0057_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0052_pdf0057_band02.png",
+          "receipt source-leaf associations": [
+            52
+          ],
+          "PDF page": 57,
+          "clip points": [
+            43.0,
+            451.92999267578125,
+            425.0,
+            646.0
+          ],
+          "old SHA-256": "18de1078a9ea40280dd024468cb7b423cf53e2def997807fc1eeb57918482442",
+          "new SHA-256": "18de1078a9ea40280dd024468cb7b423cf53e2def997807fc1eeb57918482442",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0052_pdf0058_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0052_pdf0058_band01.png",
+          "receipt source-leaf associations": [
+            52
+          ],
+          "PDF page": 58,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            174.6199951171875
+          ],
+          "old SHA-256": "0a6f29a8302efda60100c87590374328a6e97611771eed55a87ced7adfd8901a",
+          "new SHA-256": "0a6f29a8302efda60100c87590374328a6e97611771eed55a87ced7adfd8901a",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0053_pdf0058_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0053_pdf0058_band01.png",
+          "receipt source-leaf associations": [
+            53
+          ],
+          "PDF page": 58,
+          "clip points": [
+            43.0,
+            138.6199951171875,
+            425.0,
+            414.6199951171875
+          ],
+          "old SHA-256": "dccbc7e6bce44d7857fecd2331bcb5baf659638062ad7d1fce8c0e2ff5be13d4",
+          "new SHA-256": "dccbc7e6bce44d7857fecd2331bcb5baf659638062ad7d1fce8c0e2ff5be13d4",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0067_pdf0071_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0067_pdf0071_band02.png",
+          "receipt source-leaf associations": [
+            67
+          ],
+          "PDF page": 71,
+          "clip points": [
+            43.0,
+            312.96002197265625,
+            425.0,
+            588.9600219726562
+          ],
+          "old SHA-256": "fca1df6bed92f5542c89ecf0241befd521c14cd1b6c2235e849309b4ebb7d4be",
+          "new SHA-256": "fca1df6bed92f5542c89ecf0241befd521c14cd1b6c2235e849309b4ebb7d4be",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0067_pdf0072_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0067_pdf0072_band01.png",
+          "receipt source-leaf associations": [
+            67
+          ],
+          "PDF page": 72,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "a364b8ee0c2caad39bcad00ae4f8fde96657d786c08b5c388403a9da51e61f63",
+          "new SHA-256": "a364b8ee0c2caad39bcad00ae4f8fde96657d786c08b5c388403a9da51e61f63",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0067_pdf0072_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0067_pdf0072_band02.png",
+          "receipt source-leaf associations": [
+            67
+          ],
+          "PDF page": 72,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            409.2900085449219
+          ],
+          "old SHA-256": "809506af56903215e097b33c362fbf6fe97442c581011cabee5459381133cc73",
+          "new SHA-256": "809506af56903215e097b33c362fbf6fe97442c581011cabee5459381133cc73",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0068_pdf0072_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0068_pdf0072_band01.png",
+          "receipt source-leaf associations": [
+            68
+          ],
+          "PDF page": 72,
+          "clip points": [
+            43.0,
+            373.2900085449219,
+            425.0,
+            646.0
+          ],
+          "old SHA-256": "b68f24dbca9944bc09293c2740c15c34308930f132406da2db2a08facd7cd643",
+          "new SHA-256": "b68f24dbca9944bc09293c2740c15c34308930f132406da2db2a08facd7cd643",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0068_pdf0073_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0068_pdf0073_band01.png",
+          "receipt source-leaf associations": [
+            68
+          ],
+          "PDF page": 73,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "89f508af4f96d8e886354ef53433ac5935987f50193df11b7fb94c969e060d51",
+          "new SHA-256": "89f508af4f96d8e886354ef53433ac5935987f50193df11b7fb94c969e060d51",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0068_pdf0073_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0068_pdf0073_band02.png",
+          "receipt source-leaf associations": [
+            68
+          ],
+          "PDF page": 73,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            457.3999938964844
+          ],
+          "old SHA-256": "ca8430c8019408bc7714eae9a4b44499386631b101439be3c436974feac50baf",
+          "new SHA-256": "ca8430c8019408bc7714eae9a4b44499386631b101439be3c436974feac50baf",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0069_pdf0073_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0069_pdf0073_band01.png",
+          "receipt source-leaf associations": [
+            69
+          ],
+          "PDF page": 73,
+          "clip points": [
+            43.0,
+            421.3999938964844,
+            425.0,
+            646.0
+          ],
+          "old SHA-256": "079b91ba1ea7b187d1c8649daa11aea87110210cd541626932d02885fddfce87",
+          "new SHA-256": "079b91ba1ea7b187d1c8649daa11aea87110210cd541626932d02885fddfce87",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0069_pdf0074_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0069_pdf0074_band01.png",
+          "receipt source-leaf associations": [
+            69
+          ],
+          "PDF page": 74,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "1373b8e132270b06574c2abfcec7f291e1b88cddbd71a9eff60bfd3c5f0c7fa6",
+          "new SHA-256": "1373b8e132270b06574c2abfcec7f291e1b88cddbd71a9eff60bfd3c5f0c7fa6",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0069_pdf0074_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0069_pdf0074_band02.png",
+          "receipt source-leaf associations": [
+            69
+          ],
+          "PDF page": 74,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            371.0899963378906
+          ],
+          "old SHA-256": "c984b5f0ccab9d00cdc266243ffd729755c49f5e18d25ee9960d251af40917ce",
+          "new SHA-256": "c984b5f0ccab9d00cdc266243ffd729755c49f5e18d25ee9960d251af40917ce",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0070_pdf0074_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0070_pdf0074_band01.png",
+          "receipt source-leaf associations": [
+            69
+          ],
+          "PDF page": 74,
+          "clip points": [
+            43.0,
+            335.0899963378906,
+            425.0,
+            611.0899963378906
+          ],
+          "old SHA-256": "558821c9b8d4b35e91d7d99d9d6bc95a0be8e73edf7e36cf7d9478560d9b55fb",
+          "new SHA-256": "558821c9b8d4b35e91d7d99d9d6bc95a0be8e73edf7e36cf7d9478560d9b55fb",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0070_pdf0074_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0070_pdf0074_band02.png",
+          "receipt source-leaf associations": [
+            69
+          ],
+          "PDF page": 74,
+          "clip points": [
+            43.0,
+            599.0899963378906,
+            425.0,
+            646.0
+          ],
+          "old SHA-256": "9d569ea7c1e842c58a66facdef825b09cd1226bd301dc942e4339e0d618ea4b8",
+          "new SHA-256": "9d569ea7c1e842c58a66facdef825b09cd1226bd301dc942e4339e0d618ea4b8",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0070_pdf0075_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0070_pdf0075_band01.png",
+          "receipt source-leaf associations": [
+            70
+          ],
+          "PDF page": 75,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "b32a11ba9df579fe052522871ef0d173f24500c76b03f0edc46db557d6543610",
+          "new SHA-256": "b32a11ba9df579fe052522871ef0d173f24500c76b03f0edc46db557d6543610",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0117_pdf0114_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0117_pdf0114_band01.png",
+          "receipt source-leaf associations": [
+            117
+          ],
+          "PDF page": 114,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "066b4ac9602f103a647d377667864a3f2458732bed03792eeb5d0da7975ee220",
+          "new SHA-256": "066b4ac9602f103a647d377667864a3f2458732bed03792eeb5d0da7975ee220",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0117_pdf0114_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0117_pdf0114_band02.png",
+          "receipt source-leaf associations": [
+            117
+          ],
+          "PDF page": 114,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            497.08001708984375
+          ],
+          "old SHA-256": "8b29f3cc7cf64301b18bb5670a0fad1ce0affd9c120dbef26b89689687d9c507",
+          "new SHA-256": "8b29f3cc7cf64301b18bb5670a0fad1ce0affd9c120dbef26b89689687d9c507",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0121_pdf0117_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0121_pdf0117_band01.png",
+          "receipt source-leaf associations": [
+            121
+          ],
+          "PDF page": 117,
+          "clip points": [
+            43.0,
+            116.70001220703125,
+            425.0,
+            392.70001220703125
+          ],
+          "old SHA-256": "e9763195f7153a98ba6e64eb8205f8e012ace9e0a053df877631850c6aba6bd2",
+          "new SHA-256": "e9763195f7153a98ba6e64eb8205f8e012ace9e0a053df877631850c6aba6bd2",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0121_pdf0117_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0121_pdf0117_band02.png",
+          "receipt source-leaf associations": [
+            121
+          ],
+          "PDF page": 117,
+          "clip points": [
+            43.0,
+            380.70001220703125,
+            425.0,
+            646.0
+          ],
+          "old SHA-256": "0177957bf0e6b8a9768dd09d4c38cd87e12529c40cef0e0802488addb4ad4d17",
+          "new SHA-256": "0177957bf0e6b8a9768dd09d4c38cd87e12529c40cef0e0802488addb4ad4d17",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0141_pdf0134_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0141_pdf0134_band02.png",
+          "receipt source-leaf associations": [
+            141
+          ],
+          "PDF page": 134,
+          "clip points": [
+            43.0,
+            410.72998046875,
+            425.0,
+            646.0
+          ],
+          "old SHA-256": "c8ad5e18a30d851fcebe8b923bb58922068bd50074527a9981871fd52912c772",
+          "new SHA-256": "c8ad5e18a30d851fcebe8b923bb58922068bd50074527a9981871fd52912c772",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0141_pdf0135_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0141_pdf0135_band01.png",
+          "receipt source-leaf associations": [
+            141
+          ],
+          "PDF page": 135,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            165.25
+          ],
+          "old SHA-256": "55f745f5559cb1da80e903048c7ad0bd134015b15a49b53695793e7fcff17ede",
+          "new SHA-256": "55f745f5559cb1da80e903048c7ad0bd134015b15a49b53695793e7fcff17ede",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0142_pdf0135_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0142_pdf0135_band01.png",
+          "receipt source-leaf associations": [
+            142
+          ],
+          "PDF page": 135,
+          "clip points": [
+            43.0,
+            129.25,
+            425.0,
+            405.25
+          ],
+          "old SHA-256": "e1025f1fbd0d4344bd8698a4b099027f06f4835df170b96ac40954664d45012f",
+          "new SHA-256": "e1025f1fbd0d4344bd8698a4b099027f06f4835df170b96ac40954664d45012f",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0183_pdf0180_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0183_pdf0180_band02.png",
+          "receipt source-leaf associations": [
+            183
+          ],
+          "PDF page": 180,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            428.1199951171875
+          ],
+          "old SHA-256": "d9629271b22375cdf43a043441c0bf9720ce7e9f2c903a09f38b475e039c6dfc",
+          "new SHA-256": "d9629271b22375cdf43a043441c0bf9720ce7e9f2c903a09f38b475e039c6dfc",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0183_pdf0180_note19_supplement.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0183_pdf0180_note19_supplement.png",
+          "receipt source-leaf associations": [
+            183
+          ],
+          "PDF page": 180,
+          "clip points": [
+            43,
+            599,
+            425,
+            636
+          ],
+          "old SHA-256": "db6746f9f74671bad973b8730ff7436f86481558fa39c867001bc518e3bf31b3",
+          "new SHA-256": "db6746f9f74671bad973b8730ff7436f86481558fa39c867001bc518e3bf31b3",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0185_pdf0181_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0185_pdf0181_band01.png",
+          "receipt source-leaf associations": [
+            185
+          ],
+          "PDF page": 181,
+          "clip points": [
+            43.0,
+            354.5199890136719,
+            425.0,
+            630.5199890136719
+          ],
+          "old SHA-256": "fc7ffbaa85989fa737386519f45c8ae0f34b7653df9673e2bb6ad2357ab2fae9",
+          "new SHA-256": "fc7ffbaa85989fa737386519f45c8ae0f34b7653df9673e2bb6ad2357ab2fae9",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0185_pdf0182_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0185_pdf0182_band01.png",
+          "receipt source-leaf associations": [
+            185
+          ],
+          "PDF page": 182,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "3202b7965b865c3de1b1108d96e3a3ea58a39d09b85e0159d8e1c808d601d67b",
+          "new SHA-256": "3202b7965b865c3de1b1108d96e3a3ea58a39d09b85e0159d8e1c808d601d67b",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0186_pdf0183_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0186_pdf0183_band01.png",
+          "receipt source-leaf associations": [
+            186
+          ],
+          "PDF page": 183,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "b2837767ab5f50f4a5a904259763cc13791e02a04f10f56d9649edd31f8fac1f",
+          "new SHA-256": "b2837767ab5f50f4a5a904259763cc13791e02a04f10f56d9649edd31f8fac1f",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0186_pdf0183_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0186_pdf0183_band02.png",
+          "receipt source-leaf associations": [
+            186
+          ],
+          "PDF page": 183,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            442.8999938964844
+          ],
+          "old SHA-256": "83af1abd1201f3e83428c8317b34863fedd51d10c59d193667f3f17ea21b9238",
+          "new SHA-256": "83af1abd1201f3e83428c8317b34863fedd51d10c59d193667f3f17ea21b9238",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0204_pdf0205_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0204_pdf0205_band01.png",
+          "receipt source-leaf associations": [
+            204
+          ],
+          "PDF page": 205,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "15b317ddfdd3a9e1a3aacf06dba13689ce199f3a8fde8ad06f3da0e24f659ff4",
+          "new SHA-256": "15b317ddfdd3a9e1a3aacf06dba13689ce199f3a8fde8ad06f3da0e24f659ff4",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0204_pdf0205_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0204_pdf0205_band02.png",
+          "receipt source-leaf associations": [
+            204
+          ],
+          "PDF page": 205,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "old SHA-256": "91062c0acaf2ccf15add9a099364c7b8005e93779401cded178a31abf1ea4d8f",
+          "new SHA-256": "91062c0acaf2ccf15add9a099364c7b8005e93779401cded178a31abf1ea4d8f",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0208_pdf0209_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0208_pdf0209_band01.png",
+          "receipt source-leaf associations": [
+            208
+          ],
+          "PDF page": 209,
+          "clip points": [
+            43.0,
+            414.78997802734375,
+            425.0,
+            646.0
+          ],
+          "old SHA-256": "9d8618c19e3343b70578f43d8db370cdc67d5192d56798525f0c06d8d698e975",
+          "new SHA-256": "9d8618c19e3343b70578f43d8db370cdc67d5192d56798525f0c06d8d698e975",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0208_pdf0210_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0208_pdf0210_band01.png",
+          "receipt source-leaf associations": [
+            208
+          ],
+          "PDF page": 210,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "94e7f19e4bc6a826e070839009a1ee5039e8e50812d78c2b576e4c10b4131b4f",
+          "new SHA-256": "94e7f19e4bc6a826e070839009a1ee5039e8e50812d78c2b576e4c10b4131b4f",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0213_pdf0214_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0213_pdf0214_band01.png",
+          "receipt source-leaf associations": [
+            213
+          ],
+          "PDF page": 214,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "3b9f0d34e2094bf45fd067be0017d6eb21e4cf7f0fd15043eb7b4fb3f3b1b2b4",
+          "new SHA-256": "3b9f0d34e2094bf45fd067be0017d6eb21e4cf7f0fd15043eb7b4fb3f3b1b2b4",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0213_pdf0214_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0213_pdf0214_band02.png",
+          "receipt source-leaf associations": [
+            213
+          ],
+          "PDF page": 214,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            538.6799926757812
+          ],
+          "old SHA-256": "a15cd2a7772cb14d897fda6dd6491d2217213f0704bed90bbd882f8e9a3b474e",
+          "new SHA-256": "a15cd2a7772cb14d897fda6dd6491d2217213f0704bed90bbd882f8e9a3b474e",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0236_pdf0239_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0236_pdf0239_band01.png",
+          "receipt source-leaf associations": [
+            236
+          ],
+          "PDF page": 239,
+          "clip points": [
+            43.0,
+            432.05999755859375,
+            425.0,
+            646.0
+          ],
+          "old SHA-256": "e44481a5c2fbcf02065babe4fda3ee50be9338a4c9710b39f6f2e7ad2328ed41",
+          "new SHA-256": "e44481a5c2fbcf02065babe4fda3ee50be9338a4c9710b39f6f2e7ad2328ed41",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0239_pdf0244_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0239_pdf0244_band02.png",
+          "receipt source-leaf associations": [
+            239
+          ],
+          "PDF page": 244,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "old SHA-256": "2f546b1317c53ec63e859e710935bd8358aebbbb029828df9d4aabcf1e3ef2dd",
+          "new SHA-256": "2f546b1317c53ec63e859e710935bd8358aebbbb029828df9d4aabcf1e3ef2dd",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0246_pdf0250_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0246_pdf0250_band01.png",
+          "receipt source-leaf associations": [
+            246
+          ],
+          "PDF page": 250,
+          "clip points": [
+            43.0,
+            326.0,
+            425.0,
+            602.0
+          ],
+          "old SHA-256": "a0b615b2be9dfd848ccffb9a3c1ac550b75c0b25c767a35f05e99cf4176b9c29",
+          "new SHA-256": "a0b615b2be9dfd848ccffb9a3c1ac550b75c0b25c767a35f05e99cf4176b9c29",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0268_pdf0272_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0268_pdf0272_band01.png",
+          "receipt source-leaf associations": [
+            268
+          ],
+          "PDF page": 272,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            234.0
+          ],
+          "old SHA-256": "f5ddfcc853e2d05fc11202bf28f56aacdc3f208b0a98de05951961188eb3f49e",
+          "new SHA-256": "f5ddfcc853e2d05fc11202bf28f56aacdc3f208b0a98de05951961188eb3f49e",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0268_pdf0272_note21_supplement.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0268_pdf0272_note21_supplement.png",
+          "receipt source-leaf associations": [
+            268
+          ],
+          "PDF page": 272,
+          "clip points": [
+            43,
+            578,
+            425,
+            636
+          ],
+          "old SHA-256": "9458662b670e325fd257a24c98dccc5f330923d81b6aa563b436c409ca888411",
+          "new SHA-256": "9458662b670e325fd257a24c98dccc5f330923d81b6aa563b436c409ca888411",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0306_pdf0318_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0306_pdf0318_band02.png",
+          "receipt source-leaf associations": [
+            306
+          ],
+          "PDF page": 318,
+          "clip points": [
+            43.0,
+            356.5999755859375,
+            425.0,
+            632.5999755859375
+          ],
+          "old SHA-256": "9f65fa7ea902bdd157ac264e47d2c5a52c5d4db5b1918fce70cf811b7b4cb499",
+          "new SHA-256": "9f65fa7ea902bdd157ac264e47d2c5a52c5d4db5b1918fce70cf811b7b4cb499",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0306_pdf0319_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0306_pdf0319_band01.png",
+          "receipt source-leaf associations": [
+            306
+          ],
+          "PDF page": 319,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            180.280029296875
+          ],
+          "old SHA-256": "b35b5a709a7eb9ddce41935c8673209b340563a91cd2a7876ee9a2ae5f857125",
+          "new SHA-256": "b35b5a709a7eb9ddce41935c8673209b340563a91cd2a7876ee9a2ae5f857125",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0308_pdf0322_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0308_pdf0322_band01.png",
+          "receipt source-leaf associations": [
+            308
+          ],
+          "PDF page": 322,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "4b4a07a0ee479a714a5d808b0637c4440db060cff465efbdffa1414f1067295f",
+          "new SHA-256": "4b4a07a0ee479a714a5d808b0637c4440db060cff465efbdffa1414f1067295f",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0308_pdf0322_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0308_pdf0322_band02.png",
+          "receipt source-leaf associations": [
+            308
+          ],
+          "PDF page": 322,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "old SHA-256": "3bf5bd84683839ba15aadbebec1a966feef806f5c75462057e122fa313feb36d",
+          "new SHA-256": "3bf5bd84683839ba15aadbebec1a966feef806f5c75462057e122fa313feb36d",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0333_pdf0364_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0333_pdf0364_band01.png",
+          "receipt source-leaf associations": [
+            333
+          ],
+          "PDF page": 364,
+          "clip points": [
+            43.0,
+            311.8900146484375,
+            425.0,
+            587.8900146484375
+          ],
+          "old SHA-256": "d416ae6f08e26a28eb45ce5f8cdd1d698481526aec4e0d9d879dce05e2af07c6",
+          "new SHA-256": "d416ae6f08e26a28eb45ce5f8cdd1d698481526aec4e0d9d879dce05e2af07c6",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0333_pdf0365_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0333_pdf0365_band01.png",
+          "receipt source-leaf associations": [
+            333
+          ],
+          "PDF page": 365,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "462dabd0da16cf8e6ce11ff938f0289c88c24d58cd3a2fd3e5097ca71e1f1a88",
+          "new SHA-256": "a5ecf7b9774f40f149ede2fa1271569191d007e16cc31559c0315e0c18bc2b6c",
+          "identical": false,
+          "review basis": "Actually reopened after the final rebuild. The three Article40 coefficient rows each display five looped beta bases. The delta and beta labels retain one, two and three primes, and the powers retain their printed exponents. The later four looped beta powers m, 3m, 5m and 7m and the raised zero in the numerator 180 agree with the reopened native scope."
+        },
+        {
+          "image": "reviews/III/german/s0333_pdf0365_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0333_pdf0365_band02.png",
+          "receipt source-leaf associations": [
+            333
+          ],
+          "PDF page": 365,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "old SHA-256": "75c02174dac6fc66599dd5a1237a9bcd026a1f87462b56a381a41f697a5d9c2d",
+          "new SHA-256": "ee9481532ed9f6eb578a9ea23db960cb677907d16f80156357e029ddd6da07fb",
+          "identical": false,
+          "review basis": "Actually reopened after the final rebuild. The continuing X double-prime forms and the four q/g series retain their one- and two-prime labels. This band contains the continuation below the corrected coefficient display."
+        },
+        {
+          "image": "reviews/III/german/s0333_pdf0366_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0333_pdf0366_band01.png",
+          "receipt source-leaf associations": [
+            333
+          ],
+          "PDF page": 366,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            180.94000244140625
+          ],
+          "old SHA-256": "93b4f4bdd3e9ee520848c529845e8d25d50a5219b38399b7683093d1f9b79bc6",
+          "new SHA-256": "93b4f4bdd3e9ee520848c529845e8d25d50a5219b38399b7683093d1f9b79bc6",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0352_pdf0399_note26_supplement.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0352_pdf0399_note26_supplement.png",
+          "receipt source-leaf associations": [
+            352
+          ],
+          "PDF page": 399,
+          "clip points": [
+            43,
+            532,
+            425,
+            636
+          ],
+          "old SHA-256": "273d99056d055d01a21b46ddbff80617981d8f80fbaca02c66e5ad7d4d1cd200",
+          "new SHA-256": "273d99056d055d01a21b46ddbff80617981d8f80fbaca02c66e5ad7d4d1cd200",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0369_pdf0432_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0369_pdf0432_band01.png",
+          "receipt source-leaf associations": [
+            369
+          ],
+          "PDF page": 432,
+          "clip points": [
+            43.0,
+            185.489990234375,
+            425.0,
+            461.489990234375
+          ],
+          "old SHA-256": "b50755cb4708fae416a8cde8a96a955381f1f1e83a817fd8a4ea416f0085d3c9",
+          "new SHA-256": "b50755cb4708fae416a8cde8a96a955381f1f1e83a817fd8a4ea416f0085d3c9",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0369_pdf0433_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0369_pdf0433_band01.png",
+          "receipt source-leaf associations": [
+            369
+          ],
+          "PDF page": 433,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "5ce8eb3d88db09822b5d8fd38c8564738af67fa4778a9220e20b18a76808fafc",
+          "new SHA-256": "5ce8eb3d88db09822b5d8fd38c8564738af67fa4778a9220e20b18a76808fafc",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0372_pdf0438_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0372_pdf0438_band01.png",
+          "receipt source-leaf associations": [
+            372
+          ],
+          "PDF page": 438,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "bb3a244bf0f57139091fe5ca23e7c4820570fcfd3fbebdb48358de64d1fb8a1c",
+          "new SHA-256": "bb3a244bf0f57139091fe5ca23e7c4820570fcfd3fbebdb48358de64d1fb8a1c",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0372_pdf0438_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0372_pdf0438_band02.png",
+          "receipt source-leaf associations": [
+            372
+          ],
+          "PDF page": 438,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "old SHA-256": "3b6310f19a7a04c490a12f63ac78a399d16a97cf7df76d0a2a987bc4aff4c986",
+          "new SHA-256": "3b6310f19a7a04c490a12f63ac78a399d16a97cf7df76d0a2a987bc4aff4c986",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0382_pdf0462_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0382_pdf0462_band01.png",
+          "receipt source-leaf associations": [
+            382
+          ],
+          "PDF page": 462,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "448f8b0f7f191523305f15decc77cf855aa178e8848c9236da30625e3c72bb09",
+          "new SHA-256": "448f8b0f7f191523305f15decc77cf855aa178e8848c9236da30625e3c72bb09",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0382_pdf0462_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0382_pdf0462_band02.png",
+          "receipt source-leaf associations": [
+            382
+          ],
+          "PDF page": 462,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "old SHA-256": "cc01b3ba2e40628c06dc4e34c1e500cd4212c883db5b4bf2049758de1a3e362a",
+          "new SHA-256": "cc01b3ba2e40628c06dc4e34c1e500cd4212c883db5b4bf2049758de1a3e362a",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0382_pdf0462_note30_supplement.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0382_pdf0462_note30_supplement.png",
+          "receipt source-leaf associations": [
+            382
+          ],
+          "PDF page": 462,
+          "clip points": [
+            43,
+            599,
+            425,
+            639
+          ],
+          "old SHA-256": "e39dd4d008a87031af47305ee2b7a30fce650e40a1113489c4565bb354d62cb4",
+          "new SHA-256": "e39dd4d008a87031af47305ee2b7a30fce650e40a1113489c4565bb354d62cb4",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0383_pdf0464_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0383_pdf0464_band01.png",
+          "receipt source-leaf associations": [
+            383
+          ],
+          "PDF page": 464,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "1cb5d72c49afd173a18505301ebd472577b2b0bb8bbf569994d9e1aee5e6282c",
+          "new SHA-256": "1cb5d72c49afd173a18505301ebd472577b2b0bb8bbf569994d9e1aee5e6282c",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0383_pdf0465_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0383_pdf0465_band01.png",
+          "receipt source-leaf associations": [
+            383
+          ],
+          "PDF page": 465,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "b295af0d7b078207c9d368d8c8e019e0ac81ed8e8745862da805686c6f996f2e",
+          "new SHA-256": "b295af0d7b078207c9d368d8c8e019e0ac81ed8e8745862da805686c6f996f2e",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0388_pdf0474_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0388_pdf0474_band01.png",
+          "receipt source-leaf associations": [
+            388
+          ],
+          "PDF page": 474,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "51ed2966bde71516ec89dba98d7464397451285687c1389e51af1e9fe8ce780b",
+          "new SHA-256": "51ed2966bde71516ec89dba98d7464397451285687c1389e51af1e9fe8ce780b",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0388_pdf0474_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0388_pdf0474_band02.png",
+          "receipt source-leaf associations": [
+            388
+          ],
+          "PDF page": 474,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "old SHA-256": "ccdd05f5d5dafbc89657959bed9912dd120a185c079f642104a22cc90051d0c1",
+          "new SHA-256": "ccdd05f5d5dafbc89657959bed9912dd120a185c079f642104a22cc90051d0c1",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0424_pdf0547_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0424_pdf0547_band01.png",
+          "receipt source-leaf associations": [
+            424
+          ],
+          "PDF page": 547,
+          "clip points": [
+            43.0,
+            51.21002197265625,
+            425.0,
+            327.21002197265625
+          ],
+          "old SHA-256": "2aac0179e03e71865ad11eef7aac6fead927a6a3e50d822f81c545de871757f8",
+          "new SHA-256": "2aac0179e03e71865ad11eef7aac6fead927a6a3e50d822f81c545de871757f8",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0424_pdf0548_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0424_pdf0548_band01.png",
+          "receipt source-leaf associations": [
+            424
+          ],
+          "PDF page": 548,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "3e7525b7e24101ad7cc90633cf7894f777b20a0b38214b12687bc15979a6b406",
+          "new SHA-256": "3e7525b7e24101ad7cc90633cf7894f777b20a0b38214b12687bc15979a6b406",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0432_pdf0566_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0432_pdf0566_band01.png",
+          "receipt source-leaf associations": [
+            432
+          ],
+          "PDF page": 566,
+          "clip points": [
+            43.0,
+            334.75,
+            425.0,
+            610.75
+          ],
+          "old SHA-256": "b6b8af02f8125169694514f322056c5fb67b355a41f1b5ba76819e66affac9ee",
+          "new SHA-256": "b6b8af02f8125169694514f322056c5fb67b355a41f1b5ba76819e66affac9ee",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0494_pdf0699_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0494_pdf0699_band01.png",
+          "receipt source-leaf associations": [
+            494
+          ],
+          "PDF page": 699,
+          "clip points": [
+            43.0,
+            51.08001708984375,
+            425.0,
+            327.08001708984375
+          ],
+          "old SHA-256": "afa4afa6ec5c80bbb20f0abe63175095d0ac743e02a69fb5976bb8d7ceef76df",
+          "new SHA-256": "afa4afa6ec5c80bbb20f0abe63175095d0ac743e02a69fb5976bb8d7ceef76df",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/german/s0494_pdf0699_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/german/s0494_pdf0699_band02.png",
+          "receipt source-leaf associations": [
+            494
+          ],
+          "PDF page": 699,
+          "clip points": [
+            43.0,
+            315.08001708984375,
+            425.0,
+            591.0800170898438
+          ],
+          "old SHA-256": "e0198472c176144420861774bb73e4d394fbc4e615e55b24889004ffebeb7b7d",
+          "new SHA-256": "e0198472c176144420861774bb73e4d394fbc4e615e55b24889004ffebeb7b7d",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        }
+      ],
+      "historical source333 finding": "Historical pre-repair PDF: the five selected angle zeros and four later looped beta factors in \\(\\delta^{m}\\) agree. A bounded discrepancy remains in Article40: all 15 beta bases of its three-row display are conventional in this PDF, while the two actually reopened native halves show five looped forms per row. Root/iii_figures are applying the independently confirmed repair; this historical finding does not release the build. The affected band must be reopened after rebuild.",
+      "final source333 finding": "The two changed final PDF365 bands were actually reopened. Article40 now displays 15 looped beta bases, five in each coefficient row, matching the two reopened native halves. The one-, two- and three-prime marks on \\(\\delta\\) and \\(\\varbeta\\), the powers \\(\\mu-j,\\mu+j,2\\mu-j,2\\mu+j\\) for the three printed rows, and their operators agree. The later four looped beta powers \\(m,3m,5m,7m\\) and the raised zero in \\(180^{0}/\\mu\\) agree with the reopened native middle crop. The continuing four q/g series retain their one- and two-prime labels. The other two previously opened source333 bands are byte-identical to their historical images; together these preserve the previously reviewed five-zero scope. The historical 15-beta discrepancy is resolved in this final PDF; its original finding remains in the retained historical receipt."
+    },
+    {
+      "edition": "original",
+      "historical receipt": "reviews/III/before_333_fix/reviews/original/original_iii_notation_review.json",
+      "historical receipt SHA-256": "1400a21c0cbcaa6b2934db844dfd92c266407c73732c0a4a454b0aeb43371932",
+      "current receipt": "reviews/III/original/original_iii_notation_review.json",
+      "current receipt SHA-256": "6b08f2cbae4be71500c505401d4cc510f35116ec9e033ef1b30d58b3fbb8ffc9",
+      "current Markdown receipt": "reviews/III/original/original_iii_notation_receipt.md",
+      "current Markdown receipt SHA-256": "b5fbea4d57a53e8fa1deb25beb02f1abfeaa09e5aeb29415297edee1819c58ca",
+      "old PDF": "reviews/III/before_333_fix/builds/original/III_original.pdf",
+      "old PDF SHA-256": "dec71a035af9c21c2a8187803d45b86e8411289071601f23447a91071c10df1d",
+      "new PDF": "builds/III/original/III_original.pdf",
+      "new PDF SHA-256": "e2a031f493b433465829fdcd4e062b71456987f6224e8df80750e4f529b20131",
+      "current manifests": [
+        {
+          "file": "reviews/III/original/render_manifest.json",
+          "SHA-256": "2173c68ee4cef730b41065c9568003407f3e68b279677bfdc05a442cf8f6db19"
+        }
+      ],
+      "source-leaf scopes": 12,
+      "unique image identities": 25,
+      "unchanged unique images": 25,
+      "changed images actually reopened": 0,
+      "images": [
+        {
+          "image": "reviews/III/original/s0052_pdf0041_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/original/s0052_pdf0041_band01.png",
+          "receipt source-leaf associations": [
+            52
+          ],
+          "PDF page": 41,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "e90d6ff36b17fbc5f6f641abef2066a3c2865294d36bea75b767141243443c90",
+          "new SHA-256": "e90d6ff36b17fbc5f6f641abef2066a3c2865294d36bea75b767141243443c90",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/original/s0052_pdf0041_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/original/s0052_pdf0041_band02.png",
+          "receipt source-leaf associations": [
+            52
+          ],
+          "PDF page": 41,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            470.510009765625
+          ],
+          "old SHA-256": "527d7b9932b8131e4227aea40bc124cf18f0dbf3c1b74f4438f4410e38f94cfd",
+          "new SHA-256": "527d7b9932b8131e4227aea40bc124cf18f0dbf3c1b74f4438f4410e38f94cfd",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/original/s0053_pdf0041_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/original/s0053_pdf0041_band01.png",
+          "receipt source-leaf associations": [
+            53
+          ],
+          "PDF page": 41,
+          "clip points": [
+            43.0,
+            434.510009765625,
+            425.0,
+            646.0
+          ],
+          "old SHA-256": "ee4591f0289619b2c95c63467c7409a4654eedee5e7794305174f48ad9976d32",
+          "new SHA-256": "ee4591f0289619b2c95c63467c7409a4654eedee5e7794305174f48ad9976d32",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/original/s0183_pdf0160_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/original/s0183_pdf0160_band02.png",
+          "receipt source-leaf associations": [
+            183
+          ],
+          "PDF page": 160,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "old SHA-256": "43d4eaf5b24da9fc0312045e5dc602b5ba95cadeac3f1786ce73c4b8caa874c5",
+          "new SHA-256": "43d4eaf5b24da9fc0312045e5dc602b5ba95cadeac3f1786ce73c4b8caa874c5",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/original/s0183_pdf0160_band03.png",
+          "historical image": "reviews/III/before_333_fix/reviews/original/s0183_pdf0160_band03.png",
+          "receipt source-leaf associations": [
+            183
+          ],
+          "PDF page": 160,
+          "clip points": [
+            43.0,
+            568.0,
+            425.0,
+            646.0
+          ],
+          "old SHA-256": "1755a13e3ba341890ed862175da949537d7682ac909fc574a00c0c16ded25eac",
+          "new SHA-256": "1755a13e3ba341890ed862175da949537d7682ac909fc574a00c0c16ded25eac",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/original/s0183_pdf0161_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/original/s0183_pdf0161_band01.png",
+          "receipt source-leaf associations": [
+            183
+          ],
+          "PDF page": 161,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            84.96002197265625
+          ],
+          "old SHA-256": "bcb45b001897ad343ca854098d8341c34282b5a224f8ca24cb6537d192eb330d",
+          "new SHA-256": "bcb45b001897ad343ca854098d8341c34282b5a224f8ca24cb6537d192eb330d",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/original/s0185_pdf0162_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/original/s0185_pdf0162_band01.png",
+          "receipt source-leaf associations": [
+            185
+          ],
+          "PDF page": 162,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "fcfe1a514973d99ae53289e78cf44b9d81cb2150928319e20ab7404abb3f5b5e",
+          "new SHA-256": "fcfe1a514973d99ae53289e78cf44b9d81cb2150928319e20ab7404abb3f5b5e",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/original/s0185_pdf0162_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/original/s0185_pdf0162_band02.png",
+          "receipt source-leaf associations": [
+            185
+          ],
+          "PDF page": 162,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "old SHA-256": "6060a3b90adf747611e963d465a4a477c94f8d4c52ab3c37cb4dcb91c26ffd7c",
+          "new SHA-256": "6060a3b90adf747611e963d465a4a477c94f8d4c52ab3c37cb4dcb91c26ffd7c",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/original/s0186_pdf0163_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/original/s0186_pdf0163_band01.png",
+          "receipt source-leaf associations": [
+            186
+          ],
+          "PDF page": 163,
+          "clip points": [
+            43.0,
+            77.28997802734375,
+            425.0,
+            353.28997802734375
+          ],
+          "old SHA-256": "7bf97e5ff3f5da0adc009b307f944731ff56d67f4292c91a4f5f00ad3ae14246",
+          "new SHA-256": "7bf97e5ff3f5da0adc009b307f944731ff56d67f4292c91a4f5f00ad3ae14246",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/original/s0186_pdf0163_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/original/s0186_pdf0163_band02.png",
+          "receipt source-leaf associations": [
+            186
+          ],
+          "PDF page": 163,
+          "clip points": [
+            43.0,
+            341.28997802734375,
+            425.0,
+            617.2899780273438
+          ],
+          "old SHA-256": "913b2e295af6971189ef1f6c07f1c723ed9c7f1fcd2d09640c5863aea0b03e17",
+          "new SHA-256": "913b2e295af6971189ef1f6c07f1c723ed9c7f1fcd2d09640c5863aea0b03e17",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/original/s0204_pdf0184_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/original/s0204_pdf0184_band01.png",
+          "receipt source-leaf associations": [
+            204
+          ],
+          "PDF page": 184,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "c69941c082655c4e5cc312928743c115df3b7551687ceaf9ef7c4993d895fb17",
+          "new SHA-256": "c69941c082655c4e5cc312928743c115df3b7551687ceaf9ef7c4993d895fb17",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/original/s0204_pdf0184_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/original/s0204_pdf0184_band02.png",
+          "receipt source-leaf associations": [
+            204
+          ],
+          "PDF page": 184,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "old SHA-256": "c21687d090cca6015cd34a820c5b290c234fc2d475e155820dafec6095acb6e7",
+          "new SHA-256": "c21687d090cca6015cd34a820c5b290c234fc2d475e155820dafec6095acb6e7",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/original/s0204_pdf0184_band03.png",
+          "historical image": "reviews/III/before_333_fix/reviews/original/s0204_pdf0184_band03.png",
+          "receipt source-leaf associations": [
+            204
+          ],
+          "PDF page": 184,
+          "clip points": [
+            43.0,
+            568.0,
+            425.0,
+            646.0
+          ],
+          "old SHA-256": "92ddd82e220b9bd4c08e59d6defef9c95e40e1cd045016edf478c6af77f11e75",
+          "new SHA-256": "92ddd82e220b9bd4c08e59d6defef9c95e40e1cd045016edf478c6af77f11e75",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/original/s0204_pdf0185_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/original/s0204_pdf0185_band01.png",
+          "receipt source-leaf associations": [
+            204
+          ],
+          "PDF page": 185,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "d0269633552a336ff284c8633f059a5e608a30dd76d88b3e188f39b2f5a2d348",
+          "new SHA-256": "d0269633552a336ff284c8633f059a5e608a30dd76d88b3e188f39b2f5a2d348",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/original/s0268_pdf0248_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/original/s0268_pdf0248_band02.png",
+          "receipt source-leaf associations": [
+            268
+          ],
+          "PDF page": 248,
+          "clip points": [
+            43.0,
+            394.25,
+            425.0,
+            646.0
+          ],
+          "old SHA-256": "ac89b4862b719e12a7332d7b4d5c590be4e225e361a1994d2480057feacf8106",
+          "new SHA-256": "ac89b4862b719e12a7332d7b4d5c590be4e225e361a1994d2480057feacf8106",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/original/s0372_pdf0359_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/original/s0372_pdf0359_band01.png",
+          "receipt source-leaf associations": [
+            372
+          ],
+          "PDF page": 359,
+          "clip points": [
+            43.0,
+            463.989990234375,
+            425.0,
+            646.0
+          ],
+          "old SHA-256": "e51b06eeec2a6057adaf768adf4f8528daf46014c15fe4814ffe1b458ba48d30",
+          "new SHA-256": "e51b06eeec2a6057adaf768adf4f8528daf46014c15fe4814ffe1b458ba48d30",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/original/s0372_pdf0360_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/original/s0372_pdf0360_band01.png",
+          "receipt source-leaf associations": [
+            372
+          ],
+          "PDF page": 360,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "caf3d3fc8a0a76904ae10fd1c0e4e8a9dbc8201ae70c7bedd8fc391f464b3010",
+          "new SHA-256": "caf3d3fc8a0a76904ae10fd1c0e4e8a9dbc8201ae70c7bedd8fc391f464b3010",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/original/s0382_pdf0372_band03.png",
+          "historical image": "reviews/III/before_333_fix/reviews/original/s0382_pdf0372_band03.png",
+          "receipt source-leaf associations": [
+            382
+          ],
+          "PDF page": 372,
+          "clip points": [
+            43.0,
+            568.0,
+            425.0,
+            646.0
+          ],
+          "old SHA-256": "0b5162f19e7d5e92a7d636d6adf0179879e5c8a7a9f2e8fecc2b998179572095",
+          "new SHA-256": "0b5162f19e7d5e92a7d636d6adf0179879e5c8a7a9f2e8fecc2b998179572095",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/original/s0382_pdf0373_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/original/s0382_pdf0373_band02.png",
+          "receipt source-leaf associations": [
+            382
+          ],
+          "PDF page": 373,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            418.8599853515625
+          ],
+          "old SHA-256": "e07690408b89e9392c3e1d7123f0a559669901c355027c6a9a4dafb34152fc86",
+          "new SHA-256": "e07690408b89e9392c3e1d7123f0a559669901c355027c6a9a4dafb34152fc86",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/original/s0383_pdf0373_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/original/s0383_pdf0373_band01.png",
+          "receipt source-leaf associations": [
+            382,
+            383
+          ],
+          "PDF page": 373,
+          "clip points": [
+            43.0,
+            382.8599853515625,
+            425.0,
+            646.0
+          ],
+          "old SHA-256": "22c1daf6b91901138221e83c3d052ac86804d94de24c92a5841b7bf8be40d6b8",
+          "new SHA-256": "22c1daf6b91901138221e83c3d052ac86804d94de24c92a5841b7bf8be40d6b8",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/original/s0383_pdf0374_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/original/s0383_pdf0374_band01.png",
+          "receipt source-leaf associations": [
+            383
+          ],
+          "PDF page": 374,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "old SHA-256": "f13a0f22a74c6cc4a88e76b2e943e503642f5b98ff4d9febaf7c1703d9207b98",
+          "new SHA-256": "f13a0f22a74c6cc4a88e76b2e943e503642f5b98ff4d9febaf7c1703d9207b98",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/original/s0383_pdf0374_band02.png",
+          "historical image": "reviews/III/before_333_fix/reviews/original/s0383_pdf0374_band02.png",
+          "receipt source-leaf associations": [
+            383
+          ],
+          "PDF page": 374,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "old SHA-256": "2727f1875a9372e490f3c12c9e7ccbf40c12b09ef5fe9ac554ff64ed3cfbf5db",
+          "new SHA-256": "2727f1875a9372e490f3c12c9e7ccbf40c12b09ef5fe9ac554ff64ed3cfbf5db",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/original/s0388_pdf0379_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/original/s0388_pdf0379_band01.png",
+          "receipt source-leaf associations": [
+            388
+          ],
+          "PDF page": 379,
+          "clip points": [
+            43.0,
+            394.70001220703125,
+            425.0,
+            646.0
+          ],
+          "old SHA-256": "a39685a91be0a4b82432cea3d295137e4f84f70769bc162961a6cb4416e68240",
+          "new SHA-256": "a39685a91be0a4b82432cea3d295137e4f84f70769bc162961a6cb4416e68240",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/original/s0388_pdf0380_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/original/s0388_pdf0380_band01.png",
+          "receipt source-leaf associations": [
+            388
+          ],
+          "PDF page": 380,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            313.57000732421875
+          ],
+          "old SHA-256": "f0badc1097c8d978f4bb2f6fb5d9007b0bff1f6fc761713eff444ef8e869c689",
+          "new SHA-256": "f0badc1097c8d978f4bb2f6fb5d9007b0bff1f6fc761713eff444ef8e869c689",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        },
+        {
+          "image": "reviews/III/original/s0432_pdf0445_band01.png",
+          "historical image": "reviews/III/before_333_fix/reviews/original/s0432_pdf0445_band01.png",
+          "receipt source-leaf associations": [
+            432
+          ],
+          "PDF page": 445,
+          "clip points": [
+            43.0,
+            48.96002197265625,
+            425.0,
+            324.96002197265625
+          ],
+          "old SHA-256": "75fdfb2aa8eb1776ee44887ca6539201465ae088c6bf3b67127a0ae53e458608",
+          "new SHA-256": "75fdfb2aa8eb1776ee44887ca6539201465ae088c6bf3b67127a0ae53e458608",
+          "identical": true,
+          "review basis": "Historical actual visual review, carried by exact image-byte identity; no new opening claimed."
+        }
+      ]
+    }
+  ]
+}

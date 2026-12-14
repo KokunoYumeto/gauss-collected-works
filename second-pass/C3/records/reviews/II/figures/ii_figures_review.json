@@ -1,0 +1,1040 @@
+{
+  "volume": "II",
+  "worker": "ii_figures",
+  "completed UTC": "2026-12-13T18:02:24+00:00",
+  "scope": "Eight figure assets on seven source leaves in all three editions; exact adjacent seven-beta scope on 320.",
+  "extent": "Targeted figures and named labels only. Locator and blank bands are recorded without figure credit. No whole-source-page or whole-PDF certification.",
+  "source leaf set": [
+    320,
+    326,
+    327,
+    328,
+    332,
+    334,
+    369
+  ],
+  "editions": {
+    "english": {
+      "PDF": "builds/II/english/II_english.pdf",
+      "PDF SHA-256": "14c6e1ad4eee0f021d9b0b6d379effa4acf2ad50c840f2878cafa50e5e847825",
+      "shared manifest": "reviews/II/english/render_manifest.json",
+      "shared manifest SHA-256": "1f2023500f24f511b889d2d03441c1f98b34476d5ff416a5fb94b92ba8d9ae6e",
+      "shared bands actually viewed": [
+        {
+          "source leaf": 320,
+          "PDF page": 304,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/II/english/s0320_pdf0304_band01.png",
+          "SHA-256": "671a25ccfda369525c4dcffca838bd7c98a09d97184a59fa0377b6b399079c67",
+          "width": 1592,
+          "height": 1151,
+          "reading scope": "Both figures, equation and seven-beta scope",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 326,
+          "PDF page": 310,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/II/english/s0326_pdf0310_band01.png",
+          "SHA-256": "9b973f3bd16a8f750acea51ffb72a9429ce1058e61e5f34d518ea73accc93acf",
+          "width": 1592,
+          "height": 1151,
+          "reading scope": "Both boundary diamonds",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 327,
+          "PDF page": 311,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            295.010009765625
+          ],
+          "image": "reviews/II/english/s0327_pdf0311_band01.png",
+          "SHA-256": "568e268c503800429245680675f0e8cbb14174176390282b1499ee0153ec49d9",
+          "width": 1592,
+          "height": 1064,
+          "reading scope": "Class diamond",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 328,
+          "PDF page": 311,
+          "clip points": [
+            43.0,
+            259.010009765625,
+            425.0,
+            535.010009765625
+          ],
+          "image": "reviews/II/english/s0328_pdf0311_band01.png",
+          "SHA-256": "ae8220238421166099d6b3dfbf846442a225e9bd020f695c5152fa479db52127",
+          "width": 1592,
+          "height": 1151,
+          "reading scope": "Upper class-diamond boundary and labels",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 328,
+          "PDF page": 311,
+          "clip points": [
+            43.0,
+            523.010009765625,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/II/english/s0328_pdf0311_band02.png",
+          "SHA-256": "beaece65d3b025cc16aa67681bc2a4964ea412a03fb00f0e174ad33bc6db565d",
+          "width": 1592,
+          "height": 513,
+          "reading scope": "Class diamond remainder and fractional triangle",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 332,
+          "PDF page": 316,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/II/english/s0332_pdf0316_band01.png",
+          "SHA-256": "ea356075669b5ab27bfc6112e2034c9d234a6d011cf3a010344015fa4f2138ed",
+          "width": 1592,
+          "height": 1151,
+          "reading scope": "All three schemata",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 334,
+          "PDF page": 318,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/II/english/s0334_pdf0318_band01.png",
+          "SHA-256": "d3d02cf111b4418b00286936a29838c74c926302ab49d927645074d8c1789173",
+          "width": 1592,
+          "height": 1151,
+          "reading scope": "Locator/context only; triangle not present",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 334,
+          "PDF page": 318,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            408.9800109863281
+          ],
+          "image": "reviews/II/english/s0334_pdf0318_band02.png",
+          "SHA-256": "0d805633c84aadb56a90b95720f1627c94000c296065fd79644a738a41151f96",
+          "width": 1592,
+          "height": 439,
+          "reading scope": "Triangle",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 369,
+          "PDF page": 356,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/II/english/s0369_pdf0356_band01.png",
+          "SHA-256": "3680fe8b8c0a9def278d9480e17121b8fed25da1a540d22b30545b0347ec08b8",
+          "width": 1592,
+          "height": 1151,
+          "reading scope": "Lattice upper region",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 369,
+          "PDF page": 356,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            510.29998779296875
+          ],
+          "image": "reviews/II/english/s0369_pdf0356_band02.png",
+          "SHA-256": "fbd7167f6ea7700e48b5b8dddbb1a1e99fcd208496fb344dd2c05b0d65866cdb",
+          "width": 1592,
+          "height": 861,
+          "reading scope": "Lattice lower region",
+          "read by": "ii_figures",
+          "actually viewed": true
+        }
+      ],
+      "supplemental images actually viewed": [
+        {
+          "source leaf": 328,
+          "PDF page": 311,
+          "clip points": [
+            285,
+            540,
+            415,
+            625
+          ],
+          "dpi": 600,
+          "image": "reviews/II/english/figures/s0328_triangle_detail_600dpi.png",
+          "SHA-256": "c3c37574fcb653b6783f2559047df1e894d464c1ad8798d9a860faec365d8b8c",
+          "width": 1084,
+          "height": 709,
+          "read by": "ii_figures",
+          "reading scope": "Both small filled points and the literal triangle labels",
+          "actually viewed": true
+        }
+      ],
+      "findings": [
+        {
+          "source leaf": 320,
+          "result": "reviewed; no figure discrepancy",
+          "finding": "The triangle has its three edges and interior \\(pqr\\); the adjacent equation is \\(px+qy+rz=1\\). The Hexakis figure has all six boundary sides, three opposite diagonals, and the same corner/centre labels. In upper-left, upper-right, middle-left, middle-right, lower-left and lower-right order, its six regions render \\(\\varbeta\\alpha\\gamma,\\alpha\\varbeta\\gamma,\\gamma\\alpha\\varbeta,\\alpha\\gamma\\varbeta,\\gamma\\varbeta\\alpha,\\varbeta\\gamma\\alpha\\). The seventh looped beta remains in \\(\\alpha<\\varbeta<\\gamma\\). Each rendered beta occupies the same variable position as the native crop. The bent branch remains omitted under the qualified D0052 decision. The coordinate table and other surrounding body formulas receive no reading credit from this figure review."
+        },
+        {
+          "source leaf": 326,
+          "result": "reviewed; no figure discrepancy",
+          "finding": "Both boundary diamonds retain \\(m,(1+i)m,im,0\\) at their four corners. The left has four rings and the right thirteen rings, including its bottom-vertex ring. Their recorded major line gaps match the native figure."
+        },
+        {
+          "source leaf": 327,
+          "result": "reviewed; no figure discrepancy",
+          "finding": "The regions render two primes above, one at the left, three at the right and zero below. The right-hand count was compared to the complete 1863 crop: two descending feet separated within the joined left pair plus the separate right stroke. The principal's locally joined patch remains the qualified source observation in G019. Eight outer rings, four paired ticks, the interior cross, corner labels and recorded major gaps remain in their corresponding positions."
+        },
+        {
+          "source leaf": 328,
+          "result": "reviewed; no figure discrepancy",
+          "finding": "The class diamond retains upper-left one, upper-right two, lower-left zero and lower-right three primes, with eight outer rings, four inner rings and four boundary ticks. The adjacent triangle retains the literal labels \\((\\frac14+\\frac34 i)m\\), \\(m\\), \\((\\frac12+\\frac12 i)m\\), \\(\\frac12m\\), \\((\\frac14+\\frac14i)m\\), and \\(0\\). Both small filled points on the top and right sides are present. The English 600 dpi detail supplies the closer view of those two points; both are directly visible in the original and German shared bands."
+        },
+        {
+          "source leaf": 332,
+          "result": "reviewed; no figure discrepancy",
+          "finding": "The left and middle arrangements each retain sixteen positions. The left region labels are \\(2,3,2\\), \\(1,0,1\\), \\(2,3,2\\) by rows; the middle upper labels are \\(1,2,2,3\\) and its lower labels \\(-1,-2,-2,-3\\). Each of the two small right rectangles has six points and labels \\(1,2,2,3\\), with a minus for the upper and a plus for the lower. The lower small rectangle retains the literal \\(\\frac12\\) alone below its left corner. The recorded major gaps remain visible."
+        },
+        {
+          "source leaf": 334,
+          "result": "reviewed; no figure discrepancy",
+          "finding": "The three triangle edges and labels \\(\\frac12(1+i)m\\), \\((-1+i)m\\), and \\(0\\) agree with the native crop."
+        },
+        {
+          "source leaf": 369,
+          "result": "reviewed; no figure discrepancy",
+          "finding": "All fifteen rows of eleven positions were compared across the listed bands, accounting for 165 grid positions. Stars remain at row/column \\((1,4),(7,10),(9,10),(13,4)\\); rings remain at \\((3,2),(5,4),(5,8),(7,2),(11,4),(13,8)\\). All four parallelograms and the two recorded major edge gaps remain. The first theta is plain; the upper label has two primes, the next lower-left label one, and the bottom label three. The detached below-row dot remains omitted under the qualified D0052 decision. The final row and immediate below-row band were viewed in each edition."
+        }
+      ],
+      "PDF SHA-256 at actual visual opening": "c2fa565fe19d26cd9097be2cee13f654f040ea1a9b0893c693207107a1b3a2cf",
+      "current build binding": "Exact PNG byte equality to the prior actually opened images; no additional visual opening."
+    },
+    "original": {
+      "PDF": "builds/II/original/II_original.pdf",
+      "PDF SHA-256": "eebaedb99e38962fe682dbcc8f5fb46dc661ec2048c76e89a24e02e8c8ce56eb",
+      "shared manifest": "reviews/II/original/render_manifest.json",
+      "shared manifest SHA-256": "676fb7d4c2fbde3c7679a814ca8dabd190668139cba06ee8d92f8f9b9ba99a70",
+      "shared bands actually viewed": [
+        {
+          "source leaf": 320,
+          "PDF page": 273,
+          "clip points": [
+            43.0,
+            497.47998046875,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/II/original/s0320_pdf0273_band01.png",
+          "SHA-256": "6f8561a5eb45477af6ad844c68c9e5adb001446d8a6fe7a3161252dbc6768a16",
+          "width": 1592,
+          "height": 620,
+          "reading scope": "Triangle and adjacent equation",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 320,
+          "PDF page": 274,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/II/original/s0320_pdf0274_band01.png",
+          "SHA-256": "9cb9895d1fb0f2171159239838e3d25ddb2e56cce43371c74a1d93661a796060",
+          "width": 1592,
+          "height": 1151,
+          "reading scope": "Hexakis figure and seven-beta scope",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 326,
+          "PDF page": 280,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/II/original/s0326_pdf0280_band01.png",
+          "SHA-256": "f7c50cf35d91f3fed7a49814c582063f258422f1ab6c38831b4135cafe8fc85f",
+          "width": 1592,
+          "height": 1151,
+          "reading scope": "Both boundary diamonds",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 327,
+          "PDF page": 281,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/II/original/s0327_pdf0281_band01.png",
+          "SHA-256": "aa6d24bec8cf95556fd3c3bcfb393f5bc7a201078dc962c8f78d423a0d346a09",
+          "width": 1592,
+          "height": 1151,
+          "reading scope": "Upper class-diamond boundary and labels",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 327,
+          "PDF page": 281,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            488.47998046875
+          ],
+          "image": "reviews/II/original/s0327_pdf0281_band02.png",
+          "SHA-256": "87039add49063fa9158623d1a232e121321397f22981b1ab8b3207e73c290e4f",
+          "width": 1592,
+          "height": 770,
+          "reading scope": "Class diamond remainder",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 328,
+          "PDF page": 282,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/II/original/s0328_pdf0282_band01.png",
+          "SHA-256": "387be070995627fd6e1f187d1145c640317eb9ce061cc5cdbd081975ca42002d",
+          "width": 1592,
+          "height": 1151,
+          "reading scope": "Class diamond and fractional triangle",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 332,
+          "PDF page": 286,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/II/original/s0332_pdf0286_band01.png",
+          "SHA-256": "4b19257502e1164a3f8850aaa6b52d8d7189e60c4636552b4d554c17ef6e6335",
+          "width": 1592,
+          "height": 1151,
+          "reading scope": "Locator/context only; schemata not present",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 332,
+          "PDF page": 286,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "image": "reviews/II/original/s0332_pdf0286_band02.png",
+          "SHA-256": "a48a1318df3d0554971e25ea3fd31b8d2b1c6edd9495fd9b5b678af0230e4d3e",
+          "width": 1592,
+          "height": 1151,
+          "reading scope": "All three schemata",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 334,
+          "PDF page": 288,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "image": "reviews/II/original/s0334_pdf0288_band02.png",
+          "SHA-256": "d413d2a2ebed1c559c21400a6a93887a8baf790fb2f4e13e135568623cebabfb",
+          "width": 1592,
+          "height": 1151,
+          "reading scope": "Locator/context only; triangle not present",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 334,
+          "PDF page": 288,
+          "clip points": [
+            43.0,
+            568.0,
+            425.0,
+            643.5599975585938
+          ],
+          "image": "reviews/II/original/s0334_pdf0288_band03.png",
+          "SHA-256": "13836ff1e9174b8cadf7daf6e65d9c60fbe32ba65b914757c6b5ad6d44b20ac2",
+          "width": 1592,
+          "height": 316,
+          "reading scope": "Triangle",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 369,
+          "PDF page": 321,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/II/original/s0369_pdf0321_band01.png",
+          "SHA-256": "cd9fbd6642f87a7bf9a983754e7146a19afe004f9528d8872b0657fae1e39b36",
+          "width": 1592,
+          "height": 1151,
+          "reading scope": "Lattice upper region",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 369,
+          "PDF page": 321,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "image": "reviews/II/original/s0369_pdf0321_band02.png",
+          "SHA-256": "7e26f563a42d9bf2afd6b7d74a0a807f197a6d9dccaeaf08830e3795fa62be6d",
+          "width": 1592,
+          "height": 1151,
+          "reading scope": "Lattice middle and lower regions",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 369,
+          "PDF page": 321,
+          "clip points": [
+            43.0,
+            568.0,
+            425.0,
+            632.5899658203125
+          ],
+          "image": "reviews/II/original/s0369_pdf0321_band03.png",
+          "SHA-256": "cf3dd63cd024f6625d1226f6292da25b942ae559e5af6f2513846e8d2c605ba6",
+          "width": 1592,
+          "height": 270,
+          "reading scope": "Lattice final row and immediate below-row band",
+          "read by": "ii_figures",
+          "actually viewed": true
+        }
+      ],
+      "supplemental images actually viewed": [],
+      "findings": [
+        {
+          "source leaf": 320,
+          "result": "reviewed; no figure discrepancy",
+          "finding": "The triangle has its three edges and interior \\(pqr\\); the adjacent equation is \\(px+qy+rz=1\\). The Hexakis figure has all six boundary sides, three opposite diagonals, and the same corner/centre labels. In upper-left, upper-right, middle-left, middle-right, lower-left and lower-right order, its six regions render \\(\\varbeta\\alpha\\gamma,\\alpha\\varbeta\\gamma,\\gamma\\alpha\\varbeta,\\alpha\\gamma\\varbeta,\\gamma\\varbeta\\alpha,\\varbeta\\gamma\\alpha\\). The seventh looped beta remains in \\(\\alpha<\\varbeta<\\gamma\\). Each rendered beta occupies the same variable position as the native crop. The bent branch remains omitted under the qualified D0052 decision. The coordinate table and other surrounding body formulas receive no reading credit from this figure review."
+        },
+        {
+          "source leaf": 326,
+          "result": "reviewed; no figure discrepancy",
+          "finding": "Both boundary diamonds retain \\(m,(1+i)m,im,0\\) at their four corners. The left has four rings and the right thirteen rings, including its bottom-vertex ring. Their recorded major line gaps match the native figure."
+        },
+        {
+          "source leaf": 327,
+          "result": "reviewed; no figure discrepancy",
+          "finding": "The regions render two primes above, one at the left, three at the right and zero below. The right-hand count was compared to the complete 1863 crop: two descending feet separated within the joined left pair plus the separate right stroke. The principal's locally joined patch remains the qualified source observation in G019. Eight outer rings, four paired ticks, the interior cross, corner labels and recorded major gaps remain in their corresponding positions."
+        },
+        {
+          "source leaf": 328,
+          "result": "reviewed; no figure discrepancy",
+          "finding": "The class diamond retains upper-left one, upper-right two, lower-left zero and lower-right three primes, with eight outer rings, four inner rings and four boundary ticks. The adjacent triangle retains the literal labels \\((\\frac14+\\frac34 i)m\\), \\(m\\), \\((\\frac12+\\frac12 i)m\\), \\(\\frac12m\\), \\((\\frac14+\\frac14i)m\\), and \\(0\\). Both small filled points on the top and right sides are present. The English 600 dpi detail supplies the closer view of those two points; both are directly visible in the original and German shared bands."
+        },
+        {
+          "source leaf": 332,
+          "result": "reviewed; no figure discrepancy",
+          "finding": "The left and middle arrangements each retain sixteen positions. The left region labels are \\(2,3,2\\), \\(1,0,1\\), \\(2,3,2\\) by rows; the middle upper labels are \\(1,2,2,3\\) and its lower labels \\(-1,-2,-2,-3\\). Each of the two small right rectangles has six points and labels \\(1,2,2,3\\), with a minus for the upper and a plus for the lower. The lower small rectangle retains the literal \\(\\frac12\\) alone below its left corner. The recorded major gaps remain visible."
+        },
+        {
+          "source leaf": 334,
+          "result": "reviewed; no figure discrepancy",
+          "finding": "The three triangle edges and labels \\(\\frac12(1+i)m\\), \\((-1+i)m\\), and \\(0\\) agree with the native crop."
+        },
+        {
+          "source leaf": 369,
+          "result": "reviewed; no figure discrepancy",
+          "finding": "All fifteen rows of eleven positions were compared across the listed bands, accounting for 165 grid positions. Stars remain at row/column \\((1,4),(7,10),(9,10),(13,4)\\); rings remain at \\((3,2),(5,4),(5,8),(7,2),(11,4),(13,8)\\). All four parallelograms and the two recorded major edge gaps remain. The first theta is plain; the upper label has two primes, the next lower-left label one, and the bottom label three. The detached below-row dot remains omitted under the qualified D0052 decision. The final row and immediate below-row band were viewed in each edition."
+        }
+      ],
+      "PDF SHA-256 at actual visual opening": "c7a77d1feb1520bb9ace39c26371b4c85c555e0708c9693b7c54d3210411fffc",
+      "current build binding": "Exact PNG byte equality to the prior actually opened images; no additional visual opening."
+    },
+    "german": {
+      "PDF": "builds/II/german/II_german.pdf",
+      "PDF SHA-256": "c0a9f71e934c4fa3c49949299dccc97e1c30e2c7c46285db02980bb69161e880",
+      "shared manifest": "reviews/II/german/render_manifest.json",
+      "shared manifest SHA-256": "31343a8737f3b079f6c2b82b406e8d6aa590e3ff80fe630f55bb333f393b0960",
+      "shared bands actually viewed": [
+        {
+          "source leaf": 320,
+          "PDF page": 311,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/II/german/s0320_pdf0311_band01.png",
+          "SHA-256": "e69ebfc43581659b7568384fd166012ee07167444ab4540c42b04e7f16c3e9d3",
+          "width": 1592,
+          "height": 1151,
+          "reading scope": "Both figures, equation and seven-beta scope",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 326,
+          "PDF page": 317,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/II/german/s0326_pdf0317_band01.png",
+          "SHA-256": "eed9c200de87ef65f85d7d53223a58d14bac93311f9d97dc27c8046730a856c1",
+          "width": 1592,
+          "height": 1151,
+          "reading scope": "Both boundary diamonds",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 327,
+          "PDF page": 318,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/II/german/s0327_pdf0318_band01.png",
+          "SHA-256": "47636d4117e8f441f1d19e257cc3c1821f64adf31ccce382265ed7024f16e2ec",
+          "width": 1592,
+          "height": 1151,
+          "reading scope": "Upper class-diamond boundary and labels",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 327,
+          "PDF page": 318,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            461.3800048828125
+          ],
+          "image": "reviews/II/german/s0327_pdf0318_band02.png",
+          "SHA-256": "15b93ccd78204a19fdb30e820bad7bfd4d0bd94043cbd3a8dbd951df5ae6e472",
+          "width": 1592,
+          "height": 657,
+          "reading scope": "Class diamond remainder",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 328,
+          "PDF page": 319,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/II/german/s0328_pdf0319_band01.png",
+          "SHA-256": "df65d664e8753800a7c76a1b8a554e88b442a31b666647c53f34cfd7b77277dd",
+          "width": 1592,
+          "height": 1151,
+          "reading scope": "Class diamond and fractional triangle",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 332,
+          "PDF page": 323,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "image": "reviews/II/german/s0332_pdf0323_band02.png",
+          "SHA-256": "7a29e30835559a48770f696810a1654975dd9d402548a6c1f3841f8e878a16e1",
+          "width": 1592,
+          "height": 1151,
+          "reading scope": "All three schemata",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 334,
+          "PDF page": 325,
+          "clip points": [
+            43.0,
+            568.0,
+            425.0,
+            643.489990234375
+          ],
+          "image": "reviews/II/german/s0334_pdf0325_band03.png",
+          "SHA-256": "48eef4834a7966917d49cf21597bbd4e9ebb35d797ff6e0835cc8753adfea277",
+          "width": 1592,
+          "height": 316,
+          "reading scope": "Triangle",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 369,
+          "PDF page": 363,
+          "clip points": [
+            43.0,
+            506.32000732421875,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/II/german/s0369_pdf0363_band02.png",
+          "SHA-256": "962fbef2834a564eb376b80f08f2885d2cfdcd93733c57a1f1d9be19adaa0911",
+          "width": 1592,
+          "height": 583,
+          "reading scope": "Blank locator; no figure reading credit",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 369,
+          "PDF page": 364,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/II/german/s0369_pdf0364_band01.png",
+          "SHA-256": "3680fe8b8c0a9def278d9480e17121b8fed25da1a540d22b30545b0347ec08b8",
+          "width": 1592,
+          "height": 1151,
+          "reading scope": "Lattice upper region",
+          "read by": "ii_figures",
+          "actually viewed": true
+        },
+        {
+          "source leaf": 369,
+          "PDF page": 364,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            509.70001220703125
+          ],
+          "image": "reviews/II/german/s0369_pdf0364_band02.png",
+          "SHA-256": "3f69f301445da3f1e54f87043ce109d5fa94f424715168796fcaf5245e0bce3c",
+          "width": 1592,
+          "height": 858,
+          "reading scope": "Lattice lower region and immediate below-row band",
+          "read by": "ii_figures",
+          "actually viewed": true
+        }
+      ],
+      "supplemental images actually viewed": [],
+      "findings": [
+        {
+          "source leaf": 320,
+          "result": "reviewed; no figure discrepancy",
+          "finding": "The triangle has its three edges and interior \\(pqr\\); the adjacent equation is \\(px+qy+rz=1\\). The Hexakis figure has all six boundary sides, three opposite diagonals, and the same corner/centre labels. In upper-left, upper-right, middle-left, middle-right, lower-left and lower-right order, its six regions render \\(\\varbeta\\alpha\\gamma,\\alpha\\varbeta\\gamma,\\gamma\\alpha\\varbeta,\\alpha\\gamma\\varbeta,\\gamma\\varbeta\\alpha,\\varbeta\\gamma\\alpha\\). The seventh looped beta remains in \\(\\alpha<\\varbeta<\\gamma\\). Each rendered beta occupies the same variable position as the native crop. The bent branch remains omitted under the qualified D0052 decision. The coordinate table and other surrounding body formulas receive no reading credit from this figure review."
+        },
+        {
+          "source leaf": 326,
+          "result": "reviewed; no figure discrepancy",
+          "finding": "Both boundary diamonds retain \\(m,(1+i)m,im,0\\) at their four corners. The left has four rings and the right thirteen rings, including its bottom-vertex ring. Their recorded major line gaps match the native figure."
+        },
+        {
+          "source leaf": 327,
+          "result": "reviewed; no figure discrepancy",
+          "finding": "The regions render two primes above, one at the left, three at the right and zero below. The right-hand count was compared to the complete 1863 crop: two descending feet separated within the joined left pair plus the separate right stroke. The principal's locally joined patch remains the qualified source observation in G019. Eight outer rings, four paired ticks, the interior cross, corner labels and recorded major gaps remain in their corresponding positions."
+        },
+        {
+          "source leaf": 328,
+          "result": "reviewed; no figure discrepancy",
+          "finding": "The class diamond retains upper-left one, upper-right two, lower-left zero and lower-right three primes, with eight outer rings, four inner rings and four boundary ticks. The adjacent triangle retains the literal labels \\((\\frac14+\\frac34 i)m\\), \\(m\\), \\((\\frac12+\\frac12 i)m\\), \\(\\frac12m\\), \\((\\frac14+\\frac14i)m\\), and \\(0\\). Both small filled points on the top and right sides are present. The English 600 dpi detail supplies the closer view of those two points; both are directly visible in the original and German shared bands."
+        },
+        {
+          "source leaf": 332,
+          "result": "reviewed; no figure discrepancy",
+          "finding": "The left and middle arrangements each retain sixteen positions. The left region labels are \\(2,3,2\\), \\(1,0,1\\), \\(2,3,2\\) by rows; the middle upper labels are \\(1,2,2,3\\) and its lower labels \\(-1,-2,-2,-3\\). Each of the two small right rectangles has six points and labels \\(1,2,2,3\\), with a minus for the upper and a plus for the lower. The lower small rectangle retains the literal \\(\\frac12\\) alone below its left corner. The recorded major gaps remain visible."
+        },
+        {
+          "source leaf": 334,
+          "result": "reviewed; no figure discrepancy",
+          "finding": "The three triangle edges and labels \\(\\frac12(1+i)m\\), \\((-1+i)m\\), and \\(0\\) agree with the native crop."
+        },
+        {
+          "source leaf": 369,
+          "result": "reviewed; no figure discrepancy",
+          "finding": "All fifteen rows of eleven positions were compared across the listed bands, accounting for 165 grid positions. Stars remain at row/column \\((1,4),(7,10),(9,10),(13,4)\\); rings remain at \\((3,2),(5,4),(5,8),(7,2),(11,4),(13,8)\\). All four parallelograms and the two recorded major edge gaps remain. The first theta is plain; the upper label has two primes, the next lower-left label one, and the bottom label three. The detached below-row dot remains omitted under the qualified D0052 decision. The final row and immediate below-row band were viewed in each edition."
+        }
+      ],
+      "PDF SHA-256 at actual visual opening": "495128871fa28e6cd347d5752edf94c5034b34eb857b5d26effadb99a7b945e1",
+      "current build binding": "Exact PNG byte equality to the prior actually opened images; no additional visual opening."
+    }
+  },
+  "source images actually reopened": [
+    {
+      "source leaf": 320,
+      "image": "knowledge/CHEATSHEET/cases/G019/II320_triangle_native2x.png",
+      "SHA-256": "a3dcd3d5e838c7f8e5f335ff660a0996e348de09f01a75c1992ae9e638d69eb6",
+      "width": 420,
+      "height": 520,
+      "witness": "1876 principal",
+      "read by": "ii_figures"
+    },
+    {
+      "source leaf": 320,
+      "image": "knowledge/CHEATSHEET/cases/G019/II320_hexakis_native2x.png",
+      "SHA-256": "5ad7735f87c8fc4b15439ed9e3a73a9ab54edaa9e83675967ea1b0da179af69b",
+      "width": 1060,
+      "height": 1010,
+      "witness": "1876 principal",
+      "read by": "ii_figures"
+    },
+    {
+      "source leaf": 320,
+      "image": "knowledge/CHEATSHEET/cases/G019/II320_inequality_native4x.png",
+      "SHA-256": "17ef3d9fc11d766c142d910288af73d66ce833959b7854f4e8a5ffa79f76ce3d",
+      "width": 1500,
+      "height": 420,
+      "witness": "1876 principal",
+      "read by": "ii_figures"
+    },
+    {
+      "source leaf": 326,
+      "image": "knowledge/CHEATSHEET/cases/G019/II326_boundaries_native.png",
+      "SHA-256": "a0c198f7063cd7240b0c61eb509c788e721c713785193ed44ac950f6441cc52b",
+      "width": 1270,
+      "height": 440,
+      "witness": "1876 principal",
+      "read by": "ii_figures"
+    },
+    {
+      "source leaf": 327,
+      "image": "knowledge/CHEATSHEET/cases/G019/II327_diamond_native.png",
+      "SHA-256": "446c7b6c0c788ebef704e42b7196783c51170bdf347267429a9b2d220883b2d9",
+      "width": 620,
+      "height": 640,
+      "witness": "1876 principal",
+      "read by": "ii_figures"
+    },
+    {
+      "source leaf": 327,
+      "image": "knowledge/CHEATSHEET/cases/G019/II1863_p317_right_label12x.png",
+      "SHA-256": "f988de4a12299850c3e1cfc185a8d782fa25b35624758fca8d8b2217673bcdad",
+      "width": 960,
+      "height": 660,
+      "witness": "Göttingen 1863 impression",
+      "read by": "ii_figures"
+    },
+    {
+      "source leaf": 328,
+      "image": "knowledge/CHEATSHEET/cases/G019/II328_figures_native.png",
+      "SHA-256": "9be1c113996717430c711c3faf406ec29bafef69e3affec95f0859f7bc76c036",
+      "width": 1345,
+      "height": 520,
+      "witness": "1876 principal",
+      "read by": "ii_figures"
+    },
+    {
+      "source leaf": 332,
+      "image": "knowledge/CHEATSHEET/cases/G019/II332_schemata_left_native2x.png",
+      "SHA-256": "d5f785e44a0d37dcb0f701c02c34873b2af383b150efe19be12e766088fe1981",
+      "width": 1210,
+      "height": 1000,
+      "witness": "1876 principal",
+      "read by": "ii_figures"
+    },
+    {
+      "source leaf": 332,
+      "image": "knowledge/CHEATSHEET/cases/G019/II332_schemata_middle_native2x.png",
+      "SHA-256": "60a9e04b7a5cfddc29f46f7576df14096daffd3e599286bc09c3f13edfae92fe",
+      "width": 1160,
+      "height": 1000,
+      "witness": "1876 principal",
+      "read by": "ii_figures"
+    },
+    {
+      "source leaf": 332,
+      "image": "knowledge/CHEATSHEET/cases/G019/II332_schemata_right_native2x.png",
+      "SHA-256": "9897e2b4d07586c7ace7a9ae3d1c7ce5bbed35ec5d1d915b390fa1afeafcfc77",
+      "width": 940,
+      "height": 1000,
+      "witness": "1876 principal",
+      "read by": "ii_figures"
+    },
+    {
+      "source leaf": 334,
+      "image": "knowledge/CHEATSHEET/cases/G019/II334_triangle_native2x.png",
+      "SHA-256": "c9fee8a3aff20e896dd50759d27fa349b38d44488146b133fdc845e3e33184e8",
+      "width": 1430,
+      "height": 520,
+      "witness": "1876 principal",
+      "read by": "ii_figures"
+    },
+    {
+      "source leaf": 369,
+      "image": "knowledge/CHEATSHEET/cases/G019/II369_lattice_rows1_left_native2x.png",
+      "SHA-256": "42833a84f3a6774f7b15f17c2b086bf472c9b5f2b41b67db723071c8674714ee",
+      "width": 1300,
+      "height": 1100,
+      "witness": "1876 principal",
+      "read by": "ii_figures"
+    },
+    {
+      "source leaf": 369,
+      "image": "knowledge/CHEATSHEET/cases/G019/II369_lattice_rows1_right_native2x.png",
+      "SHA-256": "d41433a450da53e8f6b0ad600b9bcca86b43e4871135fc83f6d69f7b5bde5f21",
+      "width": 1300,
+      "height": 1100,
+      "witness": "1876 principal",
+      "read by": "ii_figures"
+    },
+    {
+      "source leaf": 369,
+      "image": "knowledge/CHEATSHEET/cases/G019/II369_lattice_rows2_left_native2x.png",
+      "SHA-256": "f5c184febe242b17999f3462387af3cc4c535bcfbb2345e972f63a501eaa5d6c",
+      "width": 1300,
+      "height": 1120,
+      "witness": "1876 principal",
+      "read by": "ii_figures"
+    },
+    {
+      "source leaf": 369,
+      "image": "knowledge/CHEATSHEET/cases/G019/II369_lattice_rows2_right_native2x.png",
+      "SHA-256": "9cebfd55ef9ede6041247df9abc4d79c0eb81a37be657ef0e52f2937869c218f",
+      "width": 1300,
+      "height": 1120,
+      "witness": "1876 principal",
+      "read by": "ii_figures"
+    },
+    {
+      "source leaf": 369,
+      "image": "knowledge/CHEATSHEET/cases/G019/II369_lattice_rows3_left_native2x.png",
+      "SHA-256": "80775cd6571cd9f510691ad8fe6a2db4fff9aef2bb610fb72f809aec5e53f928",
+      "width": 1300,
+      "height": 1140,
+      "witness": "1876 principal",
+      "read by": "ii_figures"
+    },
+    {
+      "source leaf": 369,
+      "image": "knowledge/CHEATSHEET/cases/G019/II369_lattice_rows3_right_native2x.png",
+      "SHA-256": "ef614313950cf3840e9965991042211e224ea43d34fffd349652d5608d13fe4c",
+      "width": 1300,
+      "height": 1140,
+      "witness": "1876 principal",
+      "read by": "ii_figures"
+    },
+    {
+      "source leaf": 369,
+      "image": "knowledge/CHEATSHEET/cases/G019/II369_upper_label_native4x.png",
+      "SHA-256": "cc3ba6486bc0d98fbc5a340e400e484732776cc38ab4b4f81adc802bfada8dc6",
+      "width": 520,
+      "height": 312,
+      "witness": "1876 principal",
+      "read by": "ii_figures"
+    }
+  ],
+  "findings": [
+    {
+      "source leaf": 320,
+      "assets": [
+        "native320_triangle.tex",
+        "native320_hexakis.tex"
+      ],
+      "finding": "The triangle has its three edges and interior \\(pqr\\); the adjacent equation is \\(px+qy+rz=1\\). The Hexakis figure has all six boundary sides, three opposite diagonals, and the same corner/centre labels. In upper-left, upper-right, middle-left, middle-right, lower-left and lower-right order, its six regions render \\(\\varbeta\\alpha\\gamma,\\alpha\\varbeta\\gamma,\\gamma\\alpha\\varbeta,\\alpha\\gamma\\varbeta,\\gamma\\varbeta\\alpha,\\varbeta\\gamma\\alpha\\). The seventh looped beta remains in \\(\\alpha<\\varbeta<\\gamma\\). Each rendered beta occupies the same variable position as the native crop. The bent branch remains omitted under the qualified D0052 decision. The coordinate table and other surrounding body formulas receive no reading credit from this figure review.",
+      "source crops actually reopened": [
+        "II320_triangle_native2x.png",
+        "II320_hexakis_native2x.png",
+        "II320_inequality_native4x.png"
+      ],
+      "editions reviewed": [
+        "original",
+        "english",
+        "german"
+      ]
+    },
+    {
+      "source leaf": 326,
+      "assets": [
+        "native326_boundaries.tex"
+      ],
+      "finding": "Both boundary diamonds retain \\(m,(1+i)m,im,0\\) at their four corners. The left has four rings and the right thirteen rings, including its bottom-vertex ring. Their recorded major line gaps match the native figure.",
+      "source crops actually reopened": [
+        "II326_boundaries_native.png"
+      ],
+      "editions reviewed": [
+        "original",
+        "english",
+        "german"
+      ]
+    },
+    {
+      "source leaf": 327,
+      "assets": [
+        "native327_classes.tex"
+      ],
+      "finding": "The regions render two primes above, one at the left, three at the right and zero below. The right-hand count was compared to the complete 1863 crop: two descending feet separated within the joined left pair plus the separate right stroke. The principal's locally joined patch remains the qualified source observation in G019. Eight outer rings, four paired ticks, the interior cross, corner labels and recorded major gaps remain in their corresponding positions.",
+      "source crops actually reopened": [
+        "II327_diamond_native.png",
+        "II1863_p317_right_label12x.png"
+      ],
+      "editions reviewed": [
+        "original",
+        "english",
+        "german"
+      ]
+    },
+    {
+      "source leaf": 328,
+      "assets": [
+        "native328_classes.tex"
+      ],
+      "finding": "The class diamond retains upper-left one, upper-right two, lower-left zero and lower-right three primes, with eight outer rings, four inner rings and four boundary ticks. The adjacent triangle retains the literal labels \\((\\frac14+\\frac34 i)m\\), \\(m\\), \\((\\frac12+\\frac12 i)m\\), \\(\\frac12m\\), \\((\\frac14+\\frac14i)m\\), and \\(0\\). Both small filled points on the top and right sides are present. The English 600 dpi detail supplies the closer view of those two points; both are directly visible in the original and German shared bands.",
+      "source crops actually reopened": [
+        "II328_figures_native.png"
+      ],
+      "editions reviewed": [
+        "original",
+        "english",
+        "german"
+      ]
+    },
+    {
+      "source leaf": 332,
+      "assets": [
+        "native332_schemata.tex"
+      ],
+      "finding": "The left and middle arrangements each retain sixteen positions. The left region labels are \\(2,3,2\\), \\(1,0,1\\), \\(2,3,2\\) by rows; the middle upper labels are \\(1,2,2,3\\) and its lower labels \\(-1,-2,-2,-3\\). Each of the two small right rectangles has six points and labels \\(1,2,2,3\\), with a minus for the upper and a plus for the lower. The lower small rectangle retains the literal \\(\\frac12\\) alone below its left corner. The recorded major gaps remain visible.",
+      "source crops actually reopened": [
+        "II332_schemata_left_native2x.png",
+        "II332_schemata_middle_native2x.png",
+        "II332_schemata_right_native2x.png"
+      ],
+      "editions reviewed": [
+        "original",
+        "english",
+        "german"
+      ]
+    },
+    {
+      "source leaf": 334,
+      "assets": [
+        "native334_triangle.tex"
+      ],
+      "finding": "The three triangle edges and labels \\(\\frac12(1+i)m\\), \\((-1+i)m\\), and \\(0\\) agree with the native crop.",
+      "source crops actually reopened": [
+        "II334_triangle_native2x.png"
+      ],
+      "editions reviewed": [
+        "original",
+        "english",
+        "german"
+      ]
+    },
+    {
+      "source leaf": 369,
+      "assets": [
+        "native369_lattice.tex"
+      ],
+      "finding": "All fifteen rows of eleven positions were compared across the listed bands, accounting for 165 grid positions. Stars remain at row/column \\((1,4),(7,10),(9,10),(13,4)\\); rings remain at \\((3,2),(5,4),(5,8),(7,2),(11,4),(13,8)\\). All four parallelograms and the two recorded major edge gaps remain. The first theta is plain; the upper label has two primes, the next lower-left label one, and the bottom label three. The detached below-row dot remains omitted under the qualified D0052 decision. The final row and immediate below-row band were viewed in each edition.",
+      "source crops actually reopened": [
+        "II369_lattice_rows1_left_native2x.png",
+        "II369_lattice_rows1_right_native2x.png",
+        "II369_lattice_rows2_left_native2x.png",
+        "II369_lattice_rows2_right_native2x.png",
+        "II369_lattice_rows3_left_native2x.png",
+        "II369_lattice_rows3_right_native2x.png",
+        "II369_upper_label_native4x.png"
+      ],
+      "editions reviewed": [
+        "original",
+        "english",
+        "german"
+      ]
+    }
+  ],
+  "outcome": "All 24 asset/edition comparisons completed; no discrepancy found in the named figure scopes.",
+  "counts": {
+    "figure assets": 8,
+    "asset/edition comparisons": 24,
+    "source leaves": 7,
+    "source images actually reopened": 18,
+    "shared PDF bands actually viewed": 33,
+    "supplemental PDF images actually viewed": 1,
+    "edition files changed during PDF review": 0
+  },
+  "hash reconciliation UTC": "2026-12-13T18:08:35+00:00",
+  "prior visual receipt": "reviews/II/before_353_fix/figures/ii_figures_review.json",
+  "hash reconciliation certificate": "reviews/II/figures/post_353_hash_certificate.json",
+  "hash reconciliation certificate SHA-256": "4bcdb4745c09f9c56a5a0f9947bec171449c9d2bccaeb60c4dc493a1fdae8bf4",
+  "new visual readings during reconciliation": 0
+}

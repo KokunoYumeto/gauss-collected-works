@@ -11,9 +11,9 @@ Then
 \[
 \begin{aligned}
 4\Theta&=R=0\\
-4\Theta'&=-g+G-h-H+R'\\
-4\Theta''&=-2g+2G+R''\\
-4\Theta'''&=-g+G+h+H+R'''
+4\Theta^{\prime}&=-g+G-h-H+R^{\prime}\\
+4\Theta^{\prime\prime}&=-2g+2G+R^{\prime\prime}\\
+4\Theta^{\prime\prime\prime}&=-g+G+h+H+R^{\prime\prime\prime}
 \end{aligned}
 \]
 
@@ -21,12 +21,12 @@ In our example
 \[
 \begin{gathered}
 G=0,\quad g=-1,\quad H=-1,\quad h=+2,\\
-R'=0,\quad R''=+2,\quad R'''=-2\\
-4\Theta=0,\quad4\Theta'=+1-1+0=0,\\
-4\Theta''=+2+2=+4,\quad4\Theta'''=+1+1-2=0
+R^{\prime}=0,\quad R^{\prime\prime}=+2,\quad R^{\prime\prime\prime}=-2\\
+4\Theta=0,\quad4\Theta^{\prime}=+1-1+0=0,\\
+4\Theta^{\prime\prime}=+2+2=+4,\quad4\Theta^{\prime\prime\prime}=+1+1-2=0
 \end{gathered}
 \]
-and the corrections $R,R'$ etc. are determined as follows:
+and the corrections $R,R^{\prime}$ etc. are determined as follows:
 
 \[
 R=\left\{\begin{array}{l}
@@ -38,7 +38,7 @@ R=\left\{\begin{array}{l}
 \]
 
 \[
-R'=\left\{\begin{array}{l}
+R^{\prime}=\left\{\begin{array}{l}
 +(\alpha)-\frac12(\alpha\beta)+\frac12(\alpha\beta abAB)\\
 -\frac12(b)-\frac12(A)\\
 0\\
@@ -47,7 +47,7 @@ R'=\left\{\begin{array}{l}
 \]
 
 \[
-R''=\left\{\begin{array}{l}
+R^{\prime\prime}=\left\{\begin{array}{l}
 +(\beta)+\frac12(\alpha\beta)+\frac12(\alpha\beta abAB)\\
 -\frac12(b)+\frac12(B)\\
 +(\beta)+\frac12(\alpha\beta)+\frac12(\alpha\beta abAB)\\
@@ -56,7 +56,7 @@ R''=\left\{\begin{array}{l}
 \]
 
 \[
-R'''=\left\{\begin{array}{l}
+R^{\prime\prime\prime}=\left\{\begin{array}{l}
 -(\alpha)-\frac12(\alpha\beta)+\frac12(\alpha\beta abAB)\\
 -\frac12(b)+\frac12(A)\\
 0\\
@@ -68,12 +68,12 @@ where the quantities in parentheses supply only the signs.
 \SourceLeaf{371}
 Thus
 \[
-R+R'+R''+R'''=2(\alpha\beta abAB)-2(b)+2(B)+2(\beta)
+R+R^{\prime}+R^{\prime\prime}+R^{\prime\prime\prime}=2(\alpha\beta abAB)-2(b)+2(B)+2(\beta)
 \]
 consequently
 \[
 \begin{aligned}
-\Theta+\Theta'+\Theta''+\Theta'''={}&-g+G+\tfrac12(\alpha\beta abAB)\\
+\Theta+\Theta^{\prime}+\Theta^{\prime\prime}+\Theta^{\prime\prime\prime}={}&-g+G+\tfrac12(\alpha\beta abAB)\\
 &+\tfrac12(\beta)-\tfrac12(b)+\tfrac12(B)\\
 ={}&-g+G+S
 \end{aligned}
@@ -191,13 +191,13 @@ The second method is as follows:
 &-4\Sigma\varepsilon,\ \text{among these, where also }y\text{ integer, }[x]\text{ even}\\
 &\text{II.}\;+\Sigma\lambda\varepsilon,\ \text{where }Y\text{ integer, }[X]\text{ even;}\\
 &\qquad\lambda\text{ is the intensor of }p\\
-&\text{II.}\;-\Sigma\lambda'\varepsilon,\ \text{where }X\text{ integer, }[Y]\text{ odd}\\
-&\qquad\lambda'\text{ the intensor of }ip=1,\,2,\,3,\,0\\
+&\text{II.}\;-\Sigma\lambda^{\prime}\varepsilon,\ \text{where }X\text{ integer, }[Y]\text{ odd}\\
+&\qquad\lambda^{\prime}\text{ the intensor of }ip=1,\,2,\,3,\,0\\
 &\qquad\qquad\text{when }\lambda=0,\,1,\,2,\,3\\
 &\text{IV.}\;+\Sigma\lambda\varepsilon,\ \text{where }Y\text{ integer, }[X]\text{ even,}\\
 &\qquad\lambda\text{ the intensor of }p\\
-&\text{IV.}\;+\Sigma\lambda'\varepsilon,\ \text{where }X\text{ integer, }[Y]\text{ even}\\
-&\qquad\lambda'\text{ the intensor of }im-ip=0\quad3\quad2\quad1\\
+&\text{IV.}\;+\Sigma\lambda^{\prime}\varepsilon,\ \text{where }X\text{ integer, }[Y]\text{ even}\\
+&\qquad\lambda^{\prime}\text{ the intensor of }im-ip=0\quad3\quad2\quad1\\
 &\qquad\qquad\text{when Int. }p=0\quad1\quad2\quad3\\
 &+q
 \end{aligned}
@@ -238,7 +238,7 @@ II. Absent.
 \begingroup\small\setlength{\arraycolsep}{2pt}
 \[
 \begin{array}{rc|r|r|r|r|r|r|r}
-\mathrm{IV.}&X&12x&12y&12Y&\varepsilon&\lambda&\lambda'&\lambda'\varepsilon\\
+\mathrm{IV.}&X&12x&12y&12Y&\varepsilon&\lambda&\lambda^{\prime}&\lambda^{\prime}\varepsilon\\
 &0&+20+20\omega&-9&-37&-1&2&2&-2\\
 &+1&+24+20\omega&-3&-39&+1&3&1&+1\\
 &+2&+28+20\omega&+3&-41&-1&0&0&0\\
@@ -254,9 +254,9 @@ The contributions from II combine into the following result:
 \mathrm{II.}\;&-\Sigma\varepsilon,\ \text{where }Y\text{ integer, }[X]\text{ even}\\
 &+4\Sigma\varepsilon,\ \text{from these same ones, when also }[x]\text{ even,}\\
 &\qquad[y]\text{ odd}\\
-\mathrm{II.}\;&+\Sigma\lambda'\varepsilon,\ \text{where }Y\text{ integer, }[X]\text{ even}\\
-&-\Sigma\lambda'\varepsilon,\ \text{where }X\text{ integer, }[Y]\text{ odd,}\\
-&\qquad\lambda'\text{ the intensor of }ip
+\mathrm{II.}\;&+\Sigma\lambda^{\prime}\varepsilon,\ \text{where }Y\text{ integer, }[X]\text{ even}\\
+&-\Sigma\lambda^{\prime}\varepsilon,\ \text{where }X\text{ integer, }[Y]\text{ odd,}\\
+&\qquad\lambda^{\prime}\text{ the intensor of }ip
 \end{aligned}
 \]
 
@@ -287,9 +287,9 @@ The contributions from IV combine into the following result:
 \begin{aligned}
 \mathrm{IV.}\;&+4\Sigma\varepsilon,\ \text{where }Y\text{ integer, }[X]\text{ even and not both}\\
 &\qquad[x]\text{ even, }[y]\text{ even}\\
-&-\Sigma\lambda'\varepsilon,\ \text{where }Y\text{ integer, }[X]\text{ even}\\
-&+\Sigma\lambda'\varepsilon,\ \text{where }X\text{ integer, }[Y]\text{ even}\\
-&\qquad\text{where }\lambda'\text{ Int. of }im-ip
+&-\Sigma\lambda^{\prime}\varepsilon,\ \text{where }Y\text{ integer, }[X]\text{ even}\\
+&+\Sigma\lambda^{\prime}\varepsilon,\ \text{where }X\text{ integer, }[Y]\text{ even}\\
+&\qquad\text{where }\lambda^{\prime}\text{ Int. of }im-ip
 \end{aligned}
 \]
 

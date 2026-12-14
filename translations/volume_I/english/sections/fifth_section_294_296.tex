@@ -72,52 +72,52 @@ to both \(Bb\) and \(Cc\)), and similarly to
 \SourceLeaf{356}
 \(b\) and \(c\). So \(\mu\) would also have to divide \(A,B,C\),
 contrary to the hypothesis. We can therefore find integers \(\alpha,\beta,\gamma\)
-such that \(\alpha Aa+\beta Bb+\gamma Cc=1\). Find, further, six integers \(\alpha',\beta',\gamma',\alpha'',\beta'',\gamma''\) such that
+such that \(\alpha Aa+\beta Bb+\gamma Cc=1\). Find, further, six integers \(\alpha^{\prime},\beta^{\prime},\gamma^{\prime},\alpha^{\prime\prime},\beta^{\prime\prime},\gamma^{\prime\prime}\) such that
 \[
-\beta'\gamma''-\gamma'\beta''=Aa,\quad
-\gamma'\alpha''-\alpha'\gamma''=Bb,\quad
-\alpha'\beta''-\beta'\alpha''=Cc
+\beta^{\prime}\gamma^{\prime\prime}-\gamma^{\prime}\beta^{\prime\prime}=Aa,\quad
+\gamma^{\prime}\alpha^{\prime\prime}-\alpha^{\prime}\gamma^{\prime\prime}=Bb,\quad
+\alpha^{\prime}\beta^{\prime\prime}-\beta^{\prime}\alpha^{\prime\prime}=Cc
 \]
 Now let \(f\) go by the substitution
 \[
 \begin{array}{ccc}
-\alpha,&\alpha',&\alpha''\\
-\beta,&\beta',&\beta''\\
-\gamma,&\gamma',&\gamma''
+\alpha,&\alpha^{\prime},&\alpha^{\prime\prime}\\
+\beta,&\beta^{\prime},&\beta^{\prime\prime}\\
+\gamma,&\gamma^{\prime},&\gamma^{\prime\prime}
 \end{array}
 \]
-into \(\left(\begin{smallmatrix}m,m',m''\\n,n',n''\end{smallmatrix}\right)=g\) (which will be equivalent to \(f\)). I say that
-\(m',m'',n\) will be divisible by \(abc\). For set
+into \(\left(\begin{smallmatrix}m,m^{\prime},m^{\prime\prime}\\n,n^{\prime},n^{\prime\prime}\end{smallmatrix}\right)=g\) (which will be equivalent to \(f\)). I say that
+\(m^{\prime},m^{\prime\prime},n\) will be divisible by \(abc\). For set
 \[
 \begin{aligned}
-\beta''\gamma-\gamma''\beta&=A',&\gamma''\alpha-\alpha''\gamma&=B',&\alpha''\beta-\beta''\alpha&=C'\\
-\beta\gamma'-\gamma\beta'&=A'',&\gamma\alpha'-\alpha\gamma'&=B'',&\alpha\beta'-\beta\alpha'&=C''
+\beta^{\prime\prime}\gamma-\gamma^{\prime\prime}\beta&=A^{\prime},&\gamma^{\prime\prime}\alpha-\alpha^{\prime\prime}\gamma&=B^{\prime},&\alpha^{\prime\prime}\beta-\beta^{\prime\prime}\alpha&=C^{\prime}\\
+\beta\gamma^{\prime}-\gamma\beta^{\prime}&=A^{\prime\prime},&\gamma\alpha^{\prime}-\alpha\gamma^{\prime}&=B^{\prime\prime},&\alpha\beta^{\prime}-\beta\alpha^{\prime}&=C^{\prime\prime}
 \end{aligned}
 \]
 and we have
 \[
 \begin{aligned}
-\alpha'&=B''Cc-C''Bb,&\beta'&=C''Aa-A''Cc,&\gamma'&=A''Bb-B''Aa\\
-\alpha''&=C'Bb-B'Cc,&\beta''&=A'Cc-C'Aa,&\gamma''&=B'Aa-A'Bb
+\alpha^{\prime}&=B^{\prime\prime}Cc-C^{\prime\prime}Bb,&\beta^{\prime}&=C^{\prime\prime}Aa-A^{\prime\prime}Cc,&\gamma^{\prime}&=A^{\prime\prime}Bb-B^{\prime\prime}Aa\\
+\alpha^{\prime\prime}&=C^{\prime}Bb-B^{\prime}Cc,&\beta^{\prime\prime}&=A^{\prime}Cc-C^{\prime}Aa,&\gamma^{\prime\prime}&=B^{\prime}Aa-A^{\prime}Bb
 \end{aligned}
 \]
 Substituting these values into the equations
 \[
 \begin{aligned}
-m'&=a\alpha'\alpha'+b\beta'\beta'+c\gamma'\gamma'\\
-m''&=a\alpha''\alpha''+b\beta''\beta''+c\gamma''\gamma''\\
-n&=a\alpha'\alpha''+b\beta'\beta''+c\gamma'\gamma''
+m^{\prime}&=a\alpha^{\prime}\alpha^{\prime}+b\beta^{\prime}\beta^{\prime}+c\gamma^{\prime}\gamma^{\prime}\\
+m^{\prime\prime}&=a\alpha^{\prime\prime}\alpha^{\prime\prime}+b\beta^{\prime\prime}\beta^{\prime\prime}+c\gamma^{\prime\prime}\gamma^{\prime\prime}\\
+n&=a\alpha^{\prime}\alpha^{\prime\prime}+b\beta^{\prime}\beta^{\prime\prime}+c\gamma^{\prime}\gamma^{\prime\prime}
 \end{aligned}
 \]
 gives, modulo \(a\),
 \[
 \begin{aligned}
-m'&\equiv bcA''A''(BBb+CCc)\equiv0\\
-m''&\equiv bcA'A'(BBb+CCc)\equiv0\\
-n&\equiv bcA'A''(BBb+CCc)\equiv0
+m^{\prime}&\equiv bcA^{\prime\prime}A^{\prime\prime}(BBb+CCc)\equiv0\\
+m^{\prime\prime}&\equiv bcA^{\prime}A^{\prime}(BBb+CCc)\equiv0\\
+n&\equiv bcA^{\prime}A^{\prime\prime}(BBb+CCc)\equiv0
 \end{aligned}
 \]
-that is, \(m',m'',n\) will be divisible by \(a\). In the same way,
+that is, \(m^{\prime},m^{\prime\prime},n\) will be divisible by \(a\). In the same way,
 these numbers are found to be divisible by \(b,c\), and therefore
 also by \(abc\), as claimed.
 \SourceLeaf{357}
@@ -125,41 +125,41 @@ also by \(abc\), as claimed.
 III.\ For convenience, write the determinant of the forms \(f,g\)
 as \(-abc=d\), and set
 \[
-md=M,\quad m'=M'd,\quad m''=M''d,\quad n=Nd,\quad n'=N',\quad n''=N''
+md=M,\quad m^{\prime}=M^{\prime}d,\quad m^{\prime\prime}=M^{\prime\prime}d,\quad n=Nd,\quad n^{\prime}=N^{\prime},\quad n^{\prime\prime}=N^{\prime\prime}
 \]
 Clearly \(f\) goes by the substitution \((S)\)
 \[
 \begin{array}{ccc}
-\alpha d,&\alpha',&\alpha''\\
-\beta d,&\beta',&\beta''\\
-\gamma d,&\gamma',&\gamma''
+\alpha d,&\alpha^{\prime},&\alpha^{\prime\prime}\\
+\beta d,&\beta^{\prime},&\beta^{\prime\prime}\\
+\gamma d,&\gamma^{\prime},&\gamma^{\prime\prime}
 \end{array}
 \]
-into the ternary form \(\left(\begin{smallmatrix}Md,M'd,M''d\\Nd,N'd,N''d\end{smallmatrix}\right)=g'\) of determinant \(d^3\), which will
+into the ternary form \(\left(\begin{smallmatrix}Md,M^{\prime}d,M^{\prime\prime}d\\Nd,N^{\prime}d,N^{\prime\prime}d\end{smallmatrix}\right)=g^{\prime}\) of determinant \(d^3\), which will
 therefore be contained under \(f\). I now say that this form
-\(g'\) is necessarily equivalent to \(\left(\begin{smallmatrix}d,0,0\\d,0,0\end{smallmatrix}\right)=g''\). For \(\left(\begin{smallmatrix}M,M',M''\\N,N',N''\end{smallmatrix}\right)=g'''\) is
+\(g^{\prime}\) is necessarily equivalent to \(\left(\begin{smallmatrix}d,0,0\\d,0,0\end{smallmatrix}\right)=g^{\prime\prime}\). For \(\left(\begin{smallmatrix}M,M^{\prime},M^{\prime\prime}\\N,N^{\prime},N^{\prime\prime}\end{smallmatrix}\right)=g^{\prime\prime\prime}\) is
 clearly a ternary form of determinant \(1\). Further, since by
 the hypothesis \(a,b,c\) do not all have the same sign, \(f\)
 will be an indefinite form, from which it follows readily that
-\(g'\) and \(g'''\) must also be indefinite. So \(g'''\) will
+\(g^{\prime}\) and \(g^{\prime\prime\prime}\) must also be indefinite. So \(g^{\prime\prime\prime}\) will
 be equivalent to the form \(\left(\begin{smallmatrix}1,0,0\\1,0,0\end{smallmatrix}\right)\) (Article 277), and we can find
-a transformation \((S')\) of the former into the latter. But clearly
-\((S')\) takes the form \(g'\) into \(g''\). Thus \(g''\), too,
+a transformation \((S^{\prime})\) of the former into the latter. But clearly
+\((S^{\prime})\) takes the form \(g^{\prime}\) into \(g^{\prime\prime}\). Thus \(g^{\prime\prime}\), too,
 will be contained under \(f\), and combining the substitutions
-\((S),(S')\) gives a transformation of the form \(f\) into \(g''\).
+\((S),(S^{\prime})\) gives a transformation of the form \(f\) into \(g^{\prime\prime}\).
 If this is
 \[
 \begin{array}{ccc}
-\delta,&\delta',&\delta''\\
-\varepsilon,&\varepsilon',&\varepsilon''\\
-\zeta,&\zeta',&\zeta''
+\delta,&\delta^{\prime},&\delta^{\prime\prime}\\
+\varepsilon,&\varepsilon^{\prime},&\varepsilon^{\prime\prime}\\
+\zeta,&\zeta^{\prime},&\zeta^{\prime\prime}
 \end{array}
 \]
 we clearly have two solutions of the equation \((\Omega)\), namely
-\(x=\delta',y=\varepsilon',z=\zeta'\) and \(x=\delta'',y=\varepsilon'',z=\zeta''\). Neither set of values can all be \(=0\),
+\(x=\delta^{\prime},y=\varepsilon^{\prime},z=\zeta^{\prime}\) and \(x=\delta^{\prime\prime},y=\varepsilon^{\prime\prime},z=\zeta^{\prime\prime}\). Neither set of values can all be \(=0\),
 since necessarily
 \[
-\delta\varepsilon'\zeta''+\delta'\varepsilon''\zeta+\delta''\varepsilon\zeta'-\delta\varepsilon''\zeta'-\delta'\varepsilon\zeta''-\delta''\varepsilon'\zeta=d.\quad\text{As required.}
+\delta\varepsilon^{\prime}\zeta^{\prime\prime}+\delta^{\prime}\varepsilon^{\prime\prime}\zeta+\delta^{\prime\prime}\varepsilon\zeta^{\prime}-\delta\varepsilon^{\prime\prime}\zeta^{\prime}-\delta^{\prime}\varepsilon\zeta^{\prime\prime}-\delta^{\prime\prime}\varepsilon^{\prime}\zeta=d.\quad\text{As required.}
 \]
 
 \emph{Example.} Let the given equation be \(7xx-15yy+23zz=0\), which is solvable
@@ -171,15 +171,15 @@ setting \(\mathfrak a=\mathfrak b=\mathfrak c=1\) gives \(A=98,B=-39,C=-8\). Fro
 which takes \(f\) into \(\left(\begin{smallmatrix}1520,14490,-7245\\-2415,-1246,4735\end{smallmatrix}\right)=g\). This gives
 \[
 (S)=\left\{\begin{array}{rrr}7245,&5,&22\\-2415,&2,&-28\\19320,&25,&-7\end{array}\right\},\quad
-g'''=\left(\begin{smallmatrix}3670800,6,-3\\-1,-1246,4735\end{smallmatrix}\right).
+g^{\prime\prime\prime}=\left(\begin{smallmatrix}3670800,6,-3\\-1,-1246,4735\end{smallmatrix}\right).
 \]
 \SourceLeaf{358}
-The form \(g'''\) is found to go into \(\left(\begin{smallmatrix}1,0,0\\1,0,0\end{smallmatrix}\right)\) by the substitution
+The form \(g^{\prime\prime\prime}\) is found to go into \(\left(\begin{smallmatrix}1,0,0\\1,0,0\end{smallmatrix}\right)\) by the substitution
 \[
-\left\{\begin{array}{rrr}3,&5,&1\\-2440,&-4066,&-813\\-433,&-722,&-144\end{array}\right\}\ldots(S')
+\left\{\begin{array}{rrr}3,&5,&1\\-2440,&-4066,&-813\\-433,&-722,&-144\end{array}\right\}\ldots(S^{\prime})
 \]
 Combining this with \((S)\) gives \(\left\{\begin{smallmatrix}9,11.12\\-1,9,-9\\-9,4,3\end{smallmatrix}\right\}\), which takes \(f\)
-into \(g''\). So we have two solutions of the given equation,
+into \(g^{\prime\prime}\). So we have two solutions of the given equation,
 \(x=11,y=9,z=4\) and \(x=12,y=-9,z=3\). The latter becomes simpler on dividing the
 values by the common divisor \(3\), giving \(x=4,y=-3,z=1\).
 
@@ -193,26 +193,26 @@ the binary form \((ac,ah,i)\ldots\varphi\). This form certainly will not be posi
 (since by the hypothesis \(a,b,c\) do not all have the same sign,
 \(ab\) and \(ac\) cannot both be positive). Further, it will
 have characteristic number \(-1\), which we prove synthetically
-as follows. Determine integers \(e,e'\) such that
+as follows. Determine integers \(e,e^{\prime}\) such that
 \[
 \begin{aligned}
 e&\equiv0\pmod a\text{ and }\equiv\mathfrak B\pmod b;\\
-ce'&\equiv\mathfrak A\pmod a\text{ and }\equiv h\mathfrak B\pmod b
+ce^{\prime}&\equiv\mathfrak A\pmod a\text{ and }\equiv h\mathfrak B\pmod b
 \end{aligned}
 \]
-Then \((e,e')\) will be a value of the expression \(\surd-(ac,ah,i)\pmod{-ab}\). For modulo
+Then \((e,e^{\prime})\) will be a value of the expression \(\surd-(ac,ah,i)\pmod{-ab}\). For modulo
 \(a\) we have
 \[
 \begin{aligned}
-ee&\equiv0\equiv-ac,\quad ee'\equiv0\equiv-ah\\
-cce'e'&\equiv\mathfrak A\mathfrak A\equiv-bc\equiv-cci\quad\text{so }e'e'\equiv-i
+ee&\equiv0\equiv-ac,\quad ee^{\prime}\equiv0\equiv-ah\\
+cce^{\prime}e^{\prime}&\equiv\mathfrak A\mathfrak A\equiv-bc\equiv-cci\quad\text{so }e^{\prime}e^{\prime}\equiv-i
 \end{aligned}
 \]
 and modulo \(b\) we have
 \[
 \begin{aligned}
-ee&\equiv\mathfrak B\mathfrak B\equiv-ac,\quad cee'\equiv h\mathfrak B\mathfrak B\equiv-ach\quad\text{so }ee'\equiv-ah\\
-cce'e'&\equiv hh\mathfrak B\mathfrak B\equiv-achh\equiv-cci\quad\text{so }e'e'\equiv-i
+ee&\equiv\mathfrak B\mathfrak B\equiv-ac,\quad cee^{\prime}\equiv h\mathfrak B\mathfrak B\equiv-ach\quad\text{so }ee^{\prime}\equiv-ah\\
+cce^{\prime}e^{\prime}&\equiv hh\mathfrak B\mathfrak B\equiv-achh\equiv-cci\quad\text{so }e^{\prime}e^{\prime}\equiv-i
 \end{aligned}
 \]
 These same three congruences, which hold for both moduli \(a,b\),

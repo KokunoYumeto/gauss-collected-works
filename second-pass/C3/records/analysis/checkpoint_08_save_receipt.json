@@ -1,0 +1,360 @@
+{
+  "captured_at": "2026-12-13T22:03:23Z",
+  "paths": [
+    "/workspace/scratch/fb4c0b56a585/deliverables/GAUSS_STANDARD_CHECK_C3_checkpoint_08_part1.zip",
+    "/workspace/scratch/fb4c0b56a585/deliverables/GAUSS_STANDARD_CHECK_C3_checkpoint_08_part2.zip",
+    "/workspace/scratch/fb4c0b56a585/deliverables/GAUSS_STANDARD_CHECK_C3_checkpoint_08_part3.zip",
+    "/workspace/scratch/fb4c0b56a585/deliverables/GAUSS_STANDARD_CHECK_C3_checkpoint_08_part4.zip"
+  ],
+  "uploads": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Action completed."
+          }
+        ],
+        "structuredContent": {
+          "results": [
+            {
+              "operation": "create_library_file",
+              "status": "succeeded",
+              "path": "/GAUSS_STANDARD_CHECK_C3_checkpoint_08_part1.zip",
+              "file_id": "file_000000000f3c81f4a18cdd0503d31f38",
+              "library_file_id": "libfile_6f7b0500e4788191ac6dee1bc27b8c77",
+              "file_name": "GAUSS_STANDARD_CHECK_C3_checkpoint_08_part1.zip",
+              "current_version_number": 0,
+              "restored_from_version_number": null,
+              "xattrs": [
+                {
+                  "name": "user.library-file-version",
+                  "value": "0"
+                }
+              ],
+              "directory_id": "libdir_4ed3d07a88888191aec1601433705b6a",
+              "mime_type": "application/zip",
+              "library_artifact_type": "other",
+              "file_size_bytes": 29747803
+            },
+            {
+              "operation": "create_library_file",
+              "status": "succeeded",
+              "path": "/GAUSS_STANDARD_CHECK_C3_checkpoint_08_part2.zip",
+              "file_id": "file_00000000925c8210aa1a791e5bb6e298",
+              "library_file_id": "libfile_2672a76aed2c81918d9ff36d35a4438c",
+              "file_name": "GAUSS_STANDARD_CHECK_C3_checkpoint_08_part2.zip",
+              "current_version_number": 0,
+              "restored_from_version_number": null,
+              "xattrs": [
+                {
+                  "name": "user.library-file-version",
+                  "value": "0"
+                }
+              ],
+              "directory_id": "libdir_4ed3d07a88888191aec1601433705b6a",
+              "mime_type": "application/zip",
+              "library_artifact_type": "other",
+              "file_size_bytes": 4407242
+            },
+            {
+              "operation": "create_library_file",
+              "status": "succeeded",
+              "path": "/GAUSS_STANDARD_CHECK_C3_checkpoint_08_part3.zip",
+              "file_id": "file_00000000483c81f496f5a96689b9e1a3",
+              "library_file_id": "libfile_63282a9c184881918b4aceda48fb6f3a",
+              "file_name": "GAUSS_STANDARD_CHECK_C3_checkpoint_08_part3.zip",
+              "current_version_number": 0,
+              "restored_from_version_number": null,
+              "xattrs": [
+                {
+                  "name": "user.library-file-version",
+                  "value": "0"
+                }
+              ],
+              "directory_id": "libdir_4ed3d07a88888191aec1601433705b6a",
+              "mime_type": "application/zip",
+              "library_artifact_type": "other",
+              "file_size_bytes": 11456819
+            },
+            {
+              "operation": "create_library_file",
+              "status": "succeeded",
+              "path": "/GAUSS_STANDARD_CHECK_C3_checkpoint_08_part4.zip",
+              "file_id": "file_0000000046f081f4a624d0d065fe1d1a",
+              "library_file_id": "libfile_40daad4432c88191b68c73a252eeff47",
+              "file_name": "GAUSS_STANDARD_CHECK_C3_checkpoint_08_part4.zip",
+              "current_version_number": 0,
+              "restored_from_version_number": null,
+              "xattrs": [
+                {
+                  "name": "user.library-file-version",
+                  "value": "0"
+                }
+              ],
+              "directory_id": "libdir_4ed3d07a88888191aec1601433705b6a",
+              "mime_type": "application/zip",
+              "library_artifact_type": "other",
+              "file_size_bytes": 35193737
+            }
+          ],
+          "warnings": [],
+          "external_connectors_accessed": false
+        },
+        "isError": false
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Action completed."
+          }
+        ],
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1WGsTuhokGeJ7lYPTw8Hj3xImxcU6Qjdr",
+          "title": "GAUSS_STANDARD_CHECK_C3_checkpoint_08_part1.zip",
+          "file_name": "GAUSS_STANDARD_CHECK_C3_checkpoint_08_part1.zip",
+          "mime_type": "application/zip",
+          "url": "https://drive.google.com/file/d/1WGsTuhokGeJ7lYPTw8Hj3xImxcU6Qjdr/view?usp=drivesdk",
+          "parent_id": null,
+          "structuredContent": {
+            "accepted_input": "file_uri",
+            "success": true,
+            "id": "1WGsTuhokGeJ7lYPTw8Hj3xImxcU6Qjdr",
+            "title": "GAUSS_STANDARD_CHECK_C3_checkpoint_08_part1.zip",
+            "file_name": "GAUSS_STANDARD_CHECK_C3_checkpoint_08_part1.zip",
+            "mime_type": "application/zip",
+            "url": "https://drive.google.com/file/d/1WGsTuhokGeJ7lYPTw8Hj3xImxcU6Qjdr/view?usp=drivesdk",
+            "parent_id": null
+          }
+        },
+        "isError": false
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Action completed."
+          }
+        ],
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1aOw6LxP7S3x4sRdGKT52DzqICNOcyrUz",
+          "title": "GAUSS_STANDARD_CHECK_C3_checkpoint_08_part2.zip",
+          "file_name": "GAUSS_STANDARD_CHECK_C3_checkpoint_08_part2.zip",
+          "mime_type": "application/zip",
+          "url": "https://drive.google.com/file/d/1aOw6LxP7S3x4sRdGKT52DzqICNOcyrUz/view?usp=drivesdk",
+          "parent_id": null,
+          "structuredContent": {
+            "accepted_input": "file_uri",
+            "success": true,
+            "id": "1aOw6LxP7S3x4sRdGKT52DzqICNOcyrUz",
+            "title": "GAUSS_STANDARD_CHECK_C3_checkpoint_08_part2.zip",
+            "file_name": "GAUSS_STANDARD_CHECK_C3_checkpoint_08_part2.zip",
+            "mime_type": "application/zip",
+            "url": "https://drive.google.com/file/d/1aOw6LxP7S3x4sRdGKT52DzqICNOcyrUz/view?usp=drivesdk",
+            "parent_id": null
+          }
+        },
+        "isError": false
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Action completed."
+          }
+        ],
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "16pd_38dFRkCpB6cyhXBAgWUCHdnIqfOt",
+          "title": "GAUSS_STANDARD_CHECK_C3_checkpoint_08_part3.zip",
+          "file_name": "GAUSS_STANDARD_CHECK_C3_checkpoint_08_part3.zip",
+          "mime_type": "application/zip",
+          "url": "https://drive.google.com/file/d/16pd_38dFRkCpB6cyhXBAgWUCHdnIqfOt/view?usp=drivesdk",
+          "parent_id": null,
+          "structuredContent": {
+            "accepted_input": "file_uri",
+            "success": true,
+            "id": "16pd_38dFRkCpB6cyhXBAgWUCHdnIqfOt",
+            "title": "GAUSS_STANDARD_CHECK_C3_checkpoint_08_part3.zip",
+            "file_name": "GAUSS_STANDARD_CHECK_C3_checkpoint_08_part3.zip",
+            "mime_type": "application/zip",
+            "url": "https://drive.google.com/file/d/16pd_38dFRkCpB6cyhXBAgWUCHdnIqfOt/view?usp=drivesdk",
+            "parent_id": null
+          }
+        },
+        "isError": false
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Action completed."
+          }
+        ],
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1FSGWILRxWhxS6rhzkzKECRGTTt-rhdlT",
+          "title": "GAUSS_STANDARD_CHECK_C3_checkpoint_08_part4.zip",
+          "file_name": "GAUSS_STANDARD_CHECK_C3_checkpoint_08_part4.zip",
+          "mime_type": "application/zip",
+          "url": "https://drive.google.com/file/d/1FSGWILRxWhxS6rhzkzKECRGTTt-rhdlT/view?usp=drivesdk",
+          "parent_id": null,
+          "structuredContent": {
+            "accepted_input": "file_uri",
+            "success": true,
+            "id": "1FSGWILRxWhxS6rhzkzKECRGTTt-rhdlT",
+            "title": "GAUSS_STANDARD_CHECK_C3_checkpoint_08_part4.zip",
+            "file_name": "GAUSS_STANDARD_CHECK_C3_checkpoint_08_part4.zip",
+            "mime_type": "application/zip",
+            "url": "https://drive.google.com/file/d/1FSGWILRxWhxS6rhzkzKECRGTTt-rhdlT/view?usp=drivesdk",
+            "parent_id": null
+          }
+        },
+        "isError": false
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Action completed."
+          }
+        ],
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "17tCRQEz46eHysIbmMdE1ov3GTyga8pK-",
+          "title": "GAUSS_STANDARD_CHECK_C3_checkpoint_08_out.md",
+          "file_name": "GAUSS_STANDARD_CHECK_C3_checkpoint_08_out.md",
+          "mime_type": "text/markdown",
+          "url": "https://docs.google.com/document/d/17tCRQEz46eHysIbmMdE1ov3GTyga8pK-/edit?usp=drivesdk&ouid=111737243072443632470&rtpof=true&sd=true",
+          "parent_id": null,
+          "structuredContent": {
+            "accepted_input": "file_uri",
+            "success": true,
+            "id": "17tCRQEz46eHysIbmMdE1ov3GTyga8pK-",
+            "title": "GAUSS_STANDARD_CHECK_C3_checkpoint_08_out.md",
+            "file_name": "GAUSS_STANDARD_CHECK_C3_checkpoint_08_out.md",
+            "mime_type": "text/markdown",
+            "url": "https://docs.google.com/document/d/17tCRQEz46eHysIbmMdE1ov3GTyga8pK-/edit?usp=drivesdk&ouid=111737243072443632470&rtpof=true&sd=true",
+            "parent_id": null
+          }
+        },
+        "isError": false
+      }
+    }
+  ],
+  "telegram": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Action completed."
+      }
+    ],
+    "structuredContent": {
+      "files": [
+        {
+          "id": "1uU8tU8qy_-5kCIJqjqrqVTGnL6VJHdLX",
+          "title": "GAUSS_STANDARD_CHECK_C3_in_001.md",
+          "mime_type": "text/markdown",
+          "size": "2440",
+          "url": "https://docs.google.com/document/d/1uU8tU8qy_-5kCIJqjqrqVTGnL6VJHdLX/edit?usp=drivesdk&ouid=111737243072443632470&rtpof=true&sd=true",
+          "file_or_folder": "file",
+          "created_time": "2026-12-13T21:05:46.357Z",
+          "modified_time": "2026-12-13T21:05:43.888Z",
+          "parent_ids": null,
+          "drive_id": null,
+          "current_user_can_share": null,
+          "has_augmented_permissions": null,
+          "shared": false,
+          "permissions": null,
+          "source_visibility_status": "not_shared",
+          "can_download": true,
+          "can_list_children": false
+        }
+      ]
+    },
+    "isError": false
+  },
+  "verification": {
+    "files": [
+      {
+        "path": "/workspace/scratch/fb4c0b56a585/deliverables/GAUSS_STANDARD_CHECK_C3_checkpoint_08_part1.zip",
+        "bytes": 29747803,
+        "SHA-256": "6f1a7781f40c830aeaf92bc87b4bc2c566b643d838a81a0e55d6f5837d2e582d",
+        "members": 1061
+      },
+      {
+        "path": "/workspace/scratch/fb4c0b56a585/deliverables/GAUSS_STANDARD_CHECK_C3_checkpoint_08_part2.zip",
+        "bytes": 4407242,
+        "SHA-256": "b5ed4a6c926047478cef2adbcbe30e9518df1a0fa5ff9c09251fd351337ec29b",
+        "members": 118
+      },
+      {
+        "path": "/workspace/scratch/fb4c0b56a585/deliverables/GAUSS_STANDARD_CHECK_C3_checkpoint_08_part3.zip",
+        "bytes": 11456819,
+        "SHA-256": "295ad6f8770401abb04672bfa2c98f02f5887aac8da363ef74f972f5f7dfca3d",
+        "members": 2182
+      },
+      {
+        "path": "/workspace/scratch/fb4c0b56a585/deliverables/GAUSS_STANDARD_CHECK_C3_checkpoint_08_part4.zip",
+        "bytes": 35193737,
+        "SHA-256": "c5504d651c9c74b3495d2fd2e4d4606edf96373fad652064305f303b161da2d4",
+        "members": 7644
+      }
+    ],
+    "all current edition inputs present": 10319,
+    "unique members": 11005,
+    "library xattrs verified": true,
+    "current build PDFs": [
+      "out/builds/I/english/I_english.pdf",
+      "out/builds/I/german/I_german.pdf",
+      "out/builds/I/original/I_original.pdf",
+      "out/builds/II/english/II_english.pdf",
+      "out/builds/II/german/II_german.pdf",
+      "out/builds/II/original/II_original.pdf",
+      "out/builds/III/english/III_english.pdf",
+      "out/builds/III/german/III_german.pdf",
+      "out/builds/III/original/III_original.pdf",
+      "out/builds/IV/english/IV_english.pdf",
+      "out/builds/IV/german/IV_german.pdf",
+      "out/builds/IV/original/IV_original.pdf"
+    ],
+    "current build logs": [
+      "out/builds/I/english/build.log",
+      "out/builds/I/german/build.log",
+      "out/builds/I/original/build.log",
+      "out/builds/II/english/build.log",
+      "out/builds/II/german/build.log",
+      "out/builds/II/original/build.log",
+      "out/builds/III/english/build.log",
+      "out/builds/III/german/build.log",
+      "out/builds/III/original/build.log",
+      "out/builds/IV/english/build.log",
+      "out/builds/IV/german/build.log",
+      "out/builds/IV/original/build.log"
+    ]
+  }
+}

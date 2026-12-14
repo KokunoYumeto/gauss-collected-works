@@ -18,7 +18,7 @@ M,\ 2M,\ 3M,\ 4M\ \mathinner{.\,.\,.\,.\,.\,.}\ \tfrac12(m-1)M
 
 \textit{modulo $m$. Diese sind teils kleiner als $\tfrac12m$, teils größer; die Anzahl der Letzteren sei $=n$. Dann ist $M$ ein quadratischer Rest oder Nichtrest von $m$, je nachdem, ob $n$ gerade oder ungerade ist.}
 
-{\rightskip=0pt plus1fil \textsc{Beweis.}\quad Diejenigen unter diesen Resten, die kleiner als $\tfrac12m$ sind, seien $a,b,c,d$ usw., die übrigen, die größer als $\tfrac12m$ sind, dagegen $a',\ b',\ c',\ d'$ usw. Die Ergänzungen der Letzteren zu $m$, nämlich \mbox{$m-a',\ m-b',\ m-c',\ m-d'$} usw., sind offenbar sämtlich kleiner als $\tfrac12m$ und sowohl untereinander als auch von den Resten $a,\ b,\ c,\ d$ usw. verschieden. Zusammen mit diesen bilden sie daher, wenn auch in anderer Reihenfolge, genau alle Zahlen $1,\ 2,\ 3,\ 4\dotsfour\tfrac12(m-1)$. Setzen wir also das Produkt\par}
+{\rightskip=0pt plus1fil \textsc{Beweis.}\quad Diejenigen unter diesen Resten, die kleiner als $\tfrac12m$ sind, seien $a,b,c,d$ usw., die übrigen, die größer als $\tfrac12m$ sind, dagegen $a^{\prime},\ b^{\prime},\ c^{\prime},\ d^{\prime}$ usw. Die Ergänzungen der Letzteren zu $m$, nämlich \mbox{$m-a^{\prime},\ m-b^{\prime},\ m-c^{\prime},\ m-d^{\prime}$} usw., sind offenbar sämtlich kleiner als $\tfrac12m$ und sowohl untereinander als auch von den Resten $a,\ b,\ c,\ d$ usw. verschieden. Zusammen mit diesen bilden sie daher, wenn auch in anderer Reihenfolge, genau alle Zahlen $1,\ 2,\ 3,\ 4\dotsfour\tfrac12(m-1)$. Setzen wir also das Produkt\par}
 
 \[
 \begin{aligned}
@@ -30,7 +30,7 @@ so gilt
 
 \[
 \begin{aligned}
-P=abcd\dotsfour\times(m-a')(m-b')(m-c')(m-d')\dotsfour
+P=abcd\dotsfour\times(m-a^{\prime})(m-b^{\prime})(m-c^{\prime})(m-d^{\prime})\dotsfour
 \end{aligned}
 \]
 
@@ -38,7 +38,7 @@ und damit
 
 \[
 \begin{aligned}
-(-1)^nP=abcd\dotsfour\times(a'-m)(b'-m)(c'-m)(d'-m)\dotsfour
+(-1)^nP=abcd\dotsfour\times(a^{\prime}-m)(b^{\prime}-m)(c^{\prime}-m)(d^{\prime}-m)\dotsfour
 \end{aligned}
 \]
 
@@ -46,7 +46,7 @@ Ferner gilt modulo $m$
 
 \[
 \begin{aligned}
-PM^{\frac12(m-1)}&\equiv abcd\dotstwo\times a'b'c'd'\dotstwo\\&\equiv abcd\dotstwo\times(a'-m)(b'-m)(c'-m)(d'-m)\dotstwo
+PM^{\frac12(m-1)}&\equiv abcd\dotstwo\times a^{\prime}b^{\prime}c^{\prime}d^{\prime}\dotstwo\\&\equiv abcd\dotstwo\times(a^{\prime}-m)(b^{\prime}-m)(c^{\prime}-m)(d^{\prime}-m)\dotstwo
 \end{aligned}
 \]
 
@@ -87,44 +87,44 @@ m,\ 2m,\ 3m\dotsfive\tfrac12(M-1)m
 \begin{center}\setlength{\tabcolsep}{3pt}
 \begin{tabular}{@{}lll@{}}
 mit $f$ & die Sammlung der Zahlen & $1,\ 2,\ 3\dotsfive\frac12(m-1)\mathord{.}$ \\
-mit $f'$ & die Sammlung der Zahlen & $m-1,\ m-2,\ m-3\dotsfive\frac12(m+1)$ \\
+mit $f^{\prime}$ & die Sammlung der Zahlen & $m-1,\ m-2,\ m-3\dotsfive\frac12(m+1)$ \\
 mit $F$ & die Sammlung der Zahlen & $1,\ 2,\ 3\dotsfive\frac12(M-1)$ \\
-mit $F'$ & die Sammlung der Zahlen & $M-1,\ M-2,\ M-3\dotsfive\frac12(M+1)$
+mit $F^{\prime}$ & die Sammlung der Zahlen & $M-1,\ M-2,\ M-3\dotsfive\frac12(M+1)$
 \end{tabular}\end{center}
 }
 
-Damit gibt $n$ an, wie viele Zahlen $Mf$ ihre kleinsten positiven Reste modulo $m$ in der Sammlung $f'$ haben. Ebenso gibt $N$ an, wie viele Zahlen $mF$ ihre kleinsten positiven Reste modulo $M$ in der Sammlung $F'$ haben. Schließlich bezeichne
+Damit gibt $n$ an, wie viele Zahlen $Mf$ ihre kleinsten positiven Reste modulo $m$ in der Sammlung $f^{\prime}$ haben. Ebenso gibt $N$ an, wie viele Zahlen $mF$ ihre kleinsten positiven Reste modulo $M$ in der Sammlung $F^{\prime}$ haben. Schließlich bezeichne
 
 {\small
 \begin{center}\setlength{\tabcolsep}{3pt}
 \begin{tabular}{@{}lll@{}}
 $\varphi$ & die Sammlung der Zahlen & $1,\ 2,\ 3\dotsfive\frac12(mM-1)$ \\
-$\varphi'$ & die Sammlung der Zahlen & $mM-1,\ mM-2,\ mM-3\dotsfive\frac12(mM+1)$
+$\varphi^{\prime}$ & die Sammlung der Zahlen & $mM-1,\ mM-2,\ mM-3\dotsfive\frac12(mM+1)$
 \end{tabular}\end{center}
 }
 
-Jede ganze, durch $m$ nicht teilbare Zahl muss modulo $m$ entweder einem Rest aus $f$ oder einem Rest aus $f'$ kongruent sein. Ebenso ist jede ganze, durch $M$ nicht teilbare Zahl modulo $M$ entweder einem Rest aus $F$ oder einem Rest aus $F'$ kongruent. Daher lassen sich alle Zahlen in $\varphi$, unter denen offenbar keine zugleich durch $m$ und $M$ teilbar ist, folgendermaßen in acht Klassen einteilen.
+Jede ganze, durch $m$ nicht teilbare Zahl muss modulo $m$ entweder einem Rest aus $f$ oder einem Rest aus $f^{\prime}$ kongruent sein. Ebenso ist jede ganze, durch $M$ nicht teilbare Zahl modulo $M$ entweder einem Rest aus $F$ oder einem Rest aus $F^{\prime}$ kongruent. Daher lassen sich alle Zahlen in $\varphi$, unter denen offenbar keine zugleich durch $m$ und $M$ teilbar ist, folgendermaßen in acht Klassen einteilen.
 
 I.\quad Die erste Klasse enthält die Zahlen, die modulo $m$ einer Zahl aus $f$, modulo $M$ aber einer Zahl aus $F$ kongruent sind.\quad Ihre Anzahl bezeichnen wir mit $\alpha$.
 
 \SourceLeaf{63}
-II.\quad Die Zahlen, die modulo $m,M$ jeweils Zahlen aus $f,F'$ kongruent sind; ihre Anzahl setzen wir $=\beta$.
+II.\quad Die Zahlen, die modulo $m,M$ jeweils Zahlen aus $f,F^{\prime}$ kongruent sind; ihre Anzahl setzen wir $=\beta$.
 
-III.\quad Die Zahlen, die modulo $m,M$ jeweils Zahlen aus $f',F$ kongruent sind; ihre Anzahl setzen wir $=\gamma$.
+III.\quad Die Zahlen, die modulo $m,M$ jeweils Zahlen aus $f^{\prime},F$ kongruent sind; ihre Anzahl setzen wir $=\gamma$.
 
-IV.\quad Die Zahlen, die modulo $m,M$ jeweils Zahlen aus $f',F'$ kongruent sind; ihre Anzahl sei $=\delta$.
+IV.\quad Die Zahlen, die modulo $m,M$ jeweils Zahlen aus $f^{\prime},F^{\prime}$ kongruent sind; ihre Anzahl sei $=\delta$.
 
 V.\quad Die Zahlen, die durch $m$ teilbar, modulo $M$ aber Resten aus $F$ kongruent sind.
 
-VI.\quad Die Zahlen, die durch $m$ teilbar, modulo $M$ aber Resten aus $F'$ kongruent sind.
+VI.\quad Die Zahlen, die durch $m$ teilbar, modulo $M$ aber Resten aus $F^{\prime}$ kongruent sind.
 
 VII.\quad Die Zahlen, die durch $M$ teilbar, modulo $m$ aber Resten aus $f$ kongruent sind.
 
-VIII.\quad Die Zahlen, die durch $M$ teilbar, modulo $m$ aber Resten aus $f'$ kongruent sind.
+VIII.\quad Die Zahlen, die durch $M$ teilbar, modulo $m$ aber Resten aus $f^{\prime}$ kongruent sind.
 
 Offenbar umfassen die Klassen V und VI zusammen alle Zahlen $mF$. Die Anzahl der in VI enthaltenen Zahlen ist $=N$, also ist die Anzahl der in V enthaltenen Zahlen $\frac12(M-1)-N$.\quad Ebenso enthalten die Klassen VII und VIII zusammen alle Zahlen $Mf$; in der Klasse VIII finden sich $n$ Zahlen, in der Klasse VII dagegen $\frac12(m-1)-n$.
 
-Auf genau dieselbe Weise werden alle Zahlen in $\varphi'$ in acht Klassen IX\,.\,.\,XVI eingeteilt. Behalten wir dabei dieselbe Reihenfolge bei, so sieht man leicht, dass die Zahlen in den Klassen
+Auf genau dieselbe Weise werden alle Zahlen in $\varphi^{\prime}$ in acht Klassen IX\,.\,.\,XVI eingeteilt. Behalten wir dabei dieselbe Reihenfolge bei, so sieht man leicht, dass die Zahlen in den Klassen
 
 \begin{center}IX, X, XI, XII, XIII, XIV, XV, XVI\end{center}
 
@@ -150,11 +150,11 @@ und aus ähnlichem Grund gilt auch
 \]
 
 \Needspace{9\baselineskip}
-Nehmen wir alle Zahlen der Klassen II, IV und VI zusammen, so erhalten wir offenbar alle Zahlen unterhalb $\frac12mM$, die einem Rest aus $F'$ modulo $M$ kongruent sind.\quad Dieselben Zahlen lassen sich aber auch so darstellen:
+Nehmen wir alle Zahlen der Klassen II, IV und VI zusammen, so erhalten wir offenbar alle Zahlen unterhalb $\frac12mM$, die einem Rest aus $F^{\prime}$ modulo $M$ kongruent sind.\quad Dieselben Zahlen lassen sich aber auch so darstellen:
 
 \[
 \begin{aligned}
-F',\ M+F',\ 2M+F',\ 3M+F'\dotsfour\tfrac12(m-3)M+F'
+F^{\prime},\ M+F^{\prime},\ 2M+F^{\prime},\ 3M+F^{\prime}\dotsfour\tfrac12(m-3)M+F^{\prime}
 \end{aligned}
 \]
 

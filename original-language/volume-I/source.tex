@@ -65,7 +65,7 @@
 \input{sections/source/physical332_341.tex}%
 \input{sections/source/physical342_351.tex}%
 \newcommand{\ContentsEntry}[1]{\par\begingroup\leftskip=1.2em\parindent=0pt\hangindent=0.8em #1\par\endgroup}%
-\newcommand{\ContentsHeading}[2]{\par\medskip\Needspace{4\baselineskip}\noindent\parbox[t]{\dimexpr\linewidth-3.8em\relax}{\raggedright #1\dotfill}\hfill\makebox[3.8em][r]{#2}\par\smallskip}%
+\newcommand{\ContentsHeading}[2]{\par\medskip\Needspace{4\baselineskip}\noindent\parbox[b]{\dimexpr\linewidth-3.8em\relax}{\raggedright #1\nobreak\cleaders\hbox to .44em{\hss.\hss}\hskip 1.5em plus 1fill\kern0pt}\hfill\makebox[3.8em][r]{#2}\par\smallskip}%
 \renewcommand{\Article}[1]{\par\smallskip\pdfbookmark[1]{Art. #1}{article-#1}\centerline{\textbf{#1.}}\nobreak\smallskip}%
 \let\OriginalSourceLeaf\SourceLeaf%
 \renewcommand{\SourceLeaf}[1]{\OriginalSourceLeaf{#1}%

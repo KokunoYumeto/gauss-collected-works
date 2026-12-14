@@ -108,23 +108,23 @@ denotante $\omega$ quantitatem infinite parvam.
 denotante $e$ basin logarithmorum hyperbolicorum, $k$ numerum infinite magnum.
 \[
 \begin{array}{rl}
-\mathrm{IX.}&e^t+e^{-t}=2F(k,k',\frac{1}{2},\frac{tt}{4kk'})
+\mathrm{IX.}&e^t+e^{-t}=2F(k,k^{\prime},\frac{1}{2},\frac{tt}{4kk^{\prime}})
 \end{array}
 \]
-denotantibus $k$, $k'$ numeros infinite magnos.
+denotantibus $k$, $k^{\prime}$ numeros infinite magnos.
 \[
 \begin{array}{rl}
-\mathrm{X.}&e^t-e^{-t}=2tF(k,k',\frac{3}{2},\frac{tt}{4kk'})
-\end{array}
-\]
-\[
-\begin{array}{rl}
-\mathrm{XI.}&\sin t=tF(k,k',\frac{3}{2},-\frac{tt}{4kk'})
+\mathrm{X.}&e^t-e^{-t}=2tF(k,k^{\prime},\frac{3}{2},\frac{tt}{4kk^{\prime}})
 \end{array}
 \]
 \[
 \begin{array}{rl}
-\mathrm{XII.}&\cos t=F(k,k',\frac{1}{2},-\frac{tt}{4kk'})
+\mathrm{XI.}&\sin t=tF(k,k^{\prime},\frac{3}{2},-\frac{tt}{4kk^{\prime}})
+\end{array}
+\]
+\[
+\begin{array}{rl}
+\mathrm{XII.}&\cos t=F(k,k^{\prime},\frac{1}{2},-\frac{tt}{4kk^{\prime}})
 \end{array}
 \]
 \[
@@ -190,7 +190,7 @@ $(aa+bb-2ab\cos\varphi)^{-n}$ in seriem secundum cosinus angulorum $\varphi$, $2
 progredientem orti, de quibus \textit{in specie} alia occasione fusius agemus. Ad formam
 seriei nostrae autem illi co\"efficientes pluribus modis reduci possunt. Scilicet statuendo
 \[
-(aa+bb-2ab\cos\varphi)^{-n}=\Omega=A+2A'\cos\varphi+2A''\cos2\varphi+2A'''\cos3\varphi+\mbox{etc.}
+(aa+bb-2ab\cos\varphi)^{-n}=\Omega=A+2A^{\prime}\cos\varphi+2A^{\prime\prime}\cos2\varphi+2A^{\prime\prime\prime}\cos3\varphi+\mbox{etc.}
 \]
 habemus \textit{primo}
 \[
@@ -200,17 +200,17 @@ A&=a^{-2n}F(n,n,1,\frac{bb}{aa})
 \]
 \[
 \begin{array}{rl}
-A'&=na^{-2n-1}bF(n,n+1,2,\frac{bb}{aa})
+A^{\prime}&=na^{-2n-1}bF(n,n+1,2,\frac{bb}{aa})
 \end{array}
 \]
 \[
 \begin{array}{rl}
-A''&=\frac{n(n+1)}{1\mathbin{.}2}a^{-2n-2}bbF(n,n+2,3,\frac{bb}{aa})
+A^{\prime\prime}&=\frac{n(n+1)}{1\mathbin{.}2}a^{-2n-2}bbF(n,n+2,3,\frac{bb}{aa})
 \end{array}
 \]
 \[
 \begin{array}{rl}
-A'''&=\frac{n(n+1)(n+2)}{1\mathbin{.}2\mathbin{.}3}a^{-2n-3}b^3F(n,n+3,4.\ \frac{bb}{aa})
+A^{\prime\prime\prime}&=\frac{n(n+1)(n+2)}{1\mathbin{.}2\mathbin{.}3}a^{-2n-3}b^3F(n,n+3,4.\ \frac{bb}{aa})
 \end{array}
 \]
 \begin{center}etc.\end{center}
@@ -233,7 +233,7 @@ $a-br^{-1}$ (designante $r$ quantitatem $\cos\varphi+\sin\varphi.\BareRoot{-1}$)
 \]
 Quod productum quum identicum esse debeat cum
 \[
-A+A'(r+r^{-1})+A''(rr+r^{-2})+A'''(r^3+r^{-3})
+A+A^{\prime}(r+r^{-1})+A^{\prime\prime}(rr+r^{-2})+A^{\prime\prime\prime}(r^3+r^{-3})
 \]
 valores supra dati sponte prodeunt.
 
@@ -246,17 +246,17 @@ A&=(aa+bb)^{-n}F(\frac12 n,\frac12 n+\frac12 .\,1,\frac{4aabb}{(aa+bb)^2})
 \]
 \[
 \begin{array}{rl}
-A'&=n(aa+bb)^{-n-1}abF(\frac12 n+\frac12,\frac12 n+1,2,\frac{4aabb}{(aa+bb)^2})
+A^{\prime}&=n(aa+bb)^{-n-1}abF(\frac12 n+\frac12,\frac12 n+1,2,\frac{4aabb}{(aa+bb)^2})
 \end{array}
 \]
 \[
 \begin{array}{rl}
-A''&=\frac{n(n+1)}{1\mathbin{.}2}(aa+bb)^{-n-2}aabbF(\frac12 n+1,\frac12 n+\frac32,3,\frac{4aabb}{(aa+bb)^2})
+A^{\prime\prime}&=\frac{n(n+1)}{1\mathbin{.}2}(aa+bb)^{-n-2}aabbF(\frac12 n+1,\frac12 n+\frac32,3,\frac{4aabb}{(aa+bb)^2})
 \end{array}
 \]
 \[
 \begin{array}{rl}
-A'''&=\frac{n(n+1)(n+2)}{1\mathbin{.}2\mathbin{.}3}(aa+bb)^{-n-3}a^3b^3F(\frac12 n+\frac32,\frac12 n+2,4,\frac{4aabb}{(aa+bb)^2})
+A^{\prime\prime\prime}&=\frac{n(n+1)(n+2)}{1\mathbin{.}2\mathbin{.}3}(aa+bb)^{-n-3}a^3b^3F(\frac12 n+\frac32,\frac12 n+2,4,\frac{4aabb}{(aa+bb)^2})
 \end{array}
 \]
 \begin{center}etc.\end{center}
@@ -272,17 +272,17 @@ A&=(a+b)^{-2n}F(n,\frac12,1,\frac{4ab}{(a+b)^2})
 \]
 \[
 \begin{array}{rl}
-A'&=n(a+b)^{-2n-2}abF(n+1,\frac32,3,\frac{4ab}{(a+b)^2})
+A^{\prime}&=n(a+b)^{-2n-2}abF(n+1,\frac32,3,\frac{4ab}{(a+b)^2})
 \end{array}
 \]
 \[
 \begin{array}{rl}
-A''&=\frac{n(n+1)}{1\mathbin{.}2}(a+b)^{-2n-4}aabbF(n+2,\frac52,5,\frac{4ab}{(a+b)^2})
+A^{\prime\prime}&=\frac{n(n+1)}{1\mathbin{.}2}(a+b)^{-2n-4}aabbF(n+2,\frac52,5,\frac{4ab}{(a+b)^2})
 \end{array}
 \]
 \[
 \begin{array}{rl}
-A'''&=\frac{n(n+1)(n+2)}{1\mathbin{.}2\mathbin{.}3}(a+b)^{-2n-6}a^3b^3F(n+3,\frac72,7,\frac{4ab}{(a+b)^2})
+A^{\prime\prime\prime}&=\frac{n(n+1)(n+2)}{1\mathbin{.}2\mathbin{.}3}(a+b)^{-2n-6}a^3b^3F(n+3,\frac72,7,\frac{4ab}{(a+b)^2})
 \end{array}
 \]
 \begin{center}etc.\end{center}
@@ -294,17 +294,17 @@ A&=(a-b)^{-2n}F(n,\frac12,1,-\frac{4ab}{(a-b)^2})
 \]
 \[
 \begin{array}{rl}
-A'&=n(a-b)^{-2n-2}abF(n+1,\frac32,3,-\frac{4ab}{(a-b)^2})
+A^{\prime}&=n(a-b)^{-2n-2}abF(n+1,\frac32,3,-\frac{4ab}{(a-b)^2})
 \end{array}
 \]
 \[
 \begin{array}{rl}
-A''&=\frac{n(n+1)}{1\mathbin{.}2}(a-b)^{-2n-4}aabbF(n+2,\frac52,5,-\frac{4ab}{(a-b)^2})
+A^{\prime\prime}&=\frac{n(n+1)}{1\mathbin{.}2}(a-b)^{-2n-4}aabbF(n+2,\frac52,5,-\frac{4ab}{(a-b)^2})
 \end{array}
 \]
 \[
 \begin{array}{rl}
-A'''&=\frac{n(n+1)(n+2)}{1\mathbin{.}2\mathbin{.}3}(a-b)^{2n-6}a^3b^3F(n+3,\frac72,7,-\frac{4ab}{(a-b)^2})
+A^{\prime\prime\prime}&=\frac{n(n+1)(n+2)}{1\mathbin{.}2\mathbin{.}3}(a-b)^{2n-6}a^3b^3F(n+3,\frac72,7,-\frac{4ab}{(a-b)^2})
 \end{array}
 \]
 \begin{center}etc.\end{center}
@@ -461,14 +461,14 @@ Mutando vero in formula 9 tantummodo $\gamma$ in $\gamma+1$, fit
 E subtractione harum formularum statim oritur 8, atque hinc per permutationem 13. Ex 1 et 8 prodit 4, hincque permutando 11. Denique ex 8 et 9
 deducitur 15.
 \SixthArticle{9}
-Si $\alpha'-\alpha$, $\beta'-\beta$, $\gamma'-\gamma$, nec non $\alpha''-\alpha$, $\beta''-\beta$, $\gamma''-\gamma$ sunt numeri integri (positivi seu negativi), a functione $F(\alpha,\beta,\gamma)$ ad functionem $F(\alpha',\beta',\gamma')$,
-et perinde ab hac usque ad functionem $F(\alpha'',\beta'',\gamma'')$ transire licet per seriem similium functionum, ita ut quaelibet contigua sit antecedenti et consequenti, mutando scilicet primo elementum unum e.g. $\alpha$ continuo unitate, donec a $F(\alpha,\beta,\gamma)$
-perventum sit ad $F(\alpha',\beta,\gamma)$, dein mutando elementum secundum, donec perven\SourceLeaf{141}%
-tum sit ad $F(\alpha',\beta',\gamma)$, denique mutando elementum tertium, donec perventum sit
-ad $F(\alpha',\beta',\gamma')$, et perinde ab hac usque ad $F(\alpha'',\beta'',\gamma'')$. Quum itaque per art. 7
+Si $\alpha^{\prime}-\alpha$, $\beta^{\prime}-\beta$, $\gamma^{\prime}-\gamma$, nec non $\alpha^{\prime\prime}-\alpha$, $\beta^{\prime\prime}-\beta$, $\gamma^{\prime\prime}-\gamma$ sunt numeri integri (positivi seu negativi), a functione $F(\alpha,\beta,\gamma)$ ad functionem $F(\alpha^{\prime},\beta^{\prime},\gamma^{\prime})$,
+et perinde ab hac usque ad functionem $F(\alpha^{\prime\prime},\beta^{\prime\prime},\gamma^{\prime\prime})$ transire licet per seriem similium functionum, ita ut quaelibet contigua sit antecedenti et consequenti, mutando scilicet primo elementum unum e.g. $\alpha$ continuo unitate, donec a $F(\alpha,\beta,\gamma)$
+perventum sit ad $F(\alpha^{\prime},\beta,\gamma)$, dein mutando elementum secundum, donec perven\SourceLeaf{141}%
+tum sit ad $F(\alpha^{\prime},\beta^{\prime},\gamma)$, denique mutando elementum tertium, donec perventum sit
+ad $F(\alpha^{\prime},\beta^{\prime},\gamma^{\prime})$, et perinde ab hac usque ad $F(\alpha^{\prime\prime},\beta^{\prime\prime},\gamma^{\prime\prime})$. Quum itaque per art. 7
 habeantur aequationes lineares inter functionem primam, secundam atque tertiam,
 et generaliter inter ternas quascunque consequentes huius seriei, facile perspicitur, hinc per eliminationem deduci posse aequationem linearem inter functiones
-$F(\alpha,\beta,\gamma)$, $F(\alpha',\beta',\gamma')$, $F(\alpha'',\beta'',\gamma'')$, ita ut generaliter loquendo e duabus functionibus, quarum tria elementa prima numeris integris differunt, quamlibet aliam
+$F(\alpha,\beta,\gamma)$, $F(\alpha^{\prime},\beta^{\prime},\gamma^{\prime})$, $F(\alpha^{\prime\prime},\beta^{\prime\prime},\gamma^{\prime\prime})$, ita ut generaliter loquendo e duabus functionibus, quarum tria elementa prima numeris integris differunt, quamlibet aliam
 functionem eadem proprietate gaudentem derivare liceat, siquidem elementum
 quartum idem maneat. Ceterum hic nobis sufficit, hanc veritatem insignem generaliter stabilivisse, neque hic compendiis immoramur, per quae operationes ad
 hunc finem necessariae quam brevissimae reddantur.
@@ -480,64 +480,64 @@ F(\alpha,\beta,\gamma),\ F(\alpha+1,\beta+1,\gamma+1),\ F(\alpha+2,\beta+2,\gamm
 inter quas aequationem linearem invenire oporteat. Iungamus ipsas per functiones contiguas sequenti modo:
 \[
 \begin{array}{rl}
-F(\alpha,\beta,\gamma)&=F
+F(\alpha,\varbeta,\gamma)&=F
 \end{array}
 \]
 \[
 \begin{array}{rl}
-F(\alpha+1,\beta,\gamma)&=F'
+F(\alpha+1,\varbeta,\gamma)&=F^{\prime}
 \end{array}
 \]
 \[
 \begin{array}{rl}
-F(\alpha+1,\beta+1,\gamma)&=F''
+F(\alpha+1,\varbeta+1,\gamma)&=F^{\prime\prime}
 \end{array}
 \]
 \[
 \begin{array}{rl}
-F(\alpha+1,\beta+1,\gamma+1)&=F'''
+F(\alpha+1,\varbeta+1,\gamma+1)&=F^{\prime\prime\prime}
 \end{array}
 \]
 \[
 \begin{array}{rl}
-F(\alpha+2,\beta+1,\gamma+1)&=F''''
+F(\alpha+2,\varbeta+1,\gamma+1)&=F^{\prime\prime\prime\prime}
 \end{array}
 \]
 \[
 \begin{array}{rl}
-F(\alpha+2,\beta+2,\gamma+1)&=F'''''
+F(\alpha+2,\varbeta+2,\gamma+1)&=F^{\prime\prime\prime\prime\prime}
 \end{array}
 \]
 \[
 \begin{array}{rl}
-F(\alpha+2,\beta+2,\gamma+2)&=F''''''
+F(\alpha+2,\varbeta+2,\gamma+2)&=F^{\prime\prime\prime\prime\prime\prime}
 \end{array}
 \]
 Habemus itaque quinque aequationes lineares (e formulis 6, 13, 5 art. 7):
 \[
 \begin{array}{rcl}
-\mathrm{I.}&0=&(\gamma-\alpha-1)F-(\gamma-\alpha-1-\beta)F'-\beta(1-x)F''
+\mathrm{I.}&0=&(\gamma-\alpha-1)F-(\gamma-\alpha-1-\varbeta)F^{\prime}-\varbeta(1-x)F^{\prime\prime}
 \end{array}
 \]
 \[
 \begin{array}{rcl}
-\mathrm{II.}&0=&\gamma F'-\gamma(1-x)F''-(\gamma-\alpha-1)xF'''
+\mathrm{II.}&0=&\gamma F^{\prime}-\gamma(1-x)F^{\prime\prime}-(\gamma-\alpha-1)xF^{\prime\prime\prime}
 \end{array}
 \]
 \[
 \begin{array}{rcl}
-\mathrm{III.}&0=&\gamma F''-(\gamma-\alpha-1)F'''-(\alpha+1)F''''
+\mathrm{III.}&0=&\gamma F^{\prime\prime}-(\gamma-\alpha-1)F^{\prime\prime\prime}-(\alpha+1)F^{\prime\prime\prime\prime}
 \end{array}
 \]
 \[
 \begin{array}{rcl}
-\mathrm{IV.}&0=&(\gamma-\alpha-1)F'''-(\gamma-\alpha-2-\beta)F''''-(\beta+1)(1-x)F'''''
+\mathrm{IV.}&0=&(\gamma-\alpha-1)F^{\prime\prime\prime}-(\gamma-\alpha-2-\varbeta)F^{\prime\prime\prime\prime}-(\varbeta+1)(1-x)F^{\prime\prime\prime\prime\prime}
 \end{array}
 \]
 \[
 \begin{array}{rcl}
-\mathrm{V.}&0=&(\gamma+1)F''''-(\gamma+1)(1-x)F'''''-(\gamma-\alpha-1)xF''''''
+\mathrm{V.}&0=&(\gamma+1)F^{\prime\prime\prime\prime}-(\gamma+1)(1-x)F^{\prime\prime\prime\prime\prime}-(\gamma-\alpha-1)xF^{\prime\prime\prime\prime\prime\prime}
 \end{array}
 \]
-Ex I et II prodit, eliminando $F'$
+Ex I et II prodit, eliminando $F^{\prime}$
 

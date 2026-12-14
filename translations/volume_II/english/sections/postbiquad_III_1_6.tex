@@ -11,17 +11,17 @@ If $aa+bb$ is odd, $aa+bb$ is of the form $4n+1$. On excluding the least residue
 \SourceLeaf{342}
 \[
 \begin{array}{lcll}
-\text{the second}&f'&\text{where }x>\tfrac12,&y<\tfrac12\\
-\text{third}&f''&x>\tfrac12,&y>\tfrac12\\
-\text{fourth}&f'''&x<\tfrac12,&y>\tfrac12
+\text{the second}&f^{\prime}&\text{where }x>\tfrac12,&y<\tfrac12\\
+\text{third}&f^{\prime\prime}&x>\tfrac12,&y>\tfrac12\\
+\text{fourth}&f^{\prime\prime\prime}&x<\tfrac12,&y>\tfrac12
 \end{array}
 \]
 All the residues are obtained
 \[
 \begin{array}{rcl}
-f'&\text{from}&if+m\\
-f''&\text{from}&-f+(1+i)m\\
-f'''&\text{from}&-if+im
+f^{\prime}&\text{from}&if+m\\
+f^{\prime\prime}&\text{from}&-f+(1+i)m\\
+f^{\prime\prime\prime}&\text{from}&-if+im
 \end{array}
 \]
 
@@ -37,23 +37,23 @@ Multiply all the numbers $f$ by $M$ and find their least residues for the modulu
 \[
 \begin{array}{cll}
 \alpha&\text{belonging to }f&\text{}\\
-\beta&f'&\\
-\gamma&f''&\\
-\delta&f'''&
+\beta&f^{\prime}&\\
+\gamma&f^{\prime\prime}&\\
+\delta&f^{\prime\prime\prime}&
 \end{array}
 \]
 then $\varepsilon\equiv\beta+2\gamma+3\delta\ (\mathrm{mod.}\ 4)$.
 
 \SourceLeaf{343}
-Proof. Let the collection of those numbers in $f$ whose products with $M$ give residues belonging to $f$ be $g$; let the collection of those whose products give residues from $f'$ be $g'$, and similarly $g''\pdot g'''$. Then the least residues of
+Proof. Let the collection of those numbers in $f$ whose products with $M$ give residues belonging to $f$ be $g$; let the collection of those whose products give residues from $f^{\prime}$ be $g^{\prime}$, and similarly $g^{\prime\prime}\pdot g^{\prime\prime\prime}$. Then the least residues of
 \[
--ig'M,\quad -g''M,\quad ig'''M
+-ig^{\prime}M,\quad -g^{\prime\prime}M,\quad ig^{\prime\prime\prime}M
 \]
 are all contained in $f$ and are distinct both from one another and from the least residues of the products $gM$. Consequently the product of all
 \[
-gM,\quad -ig'M,\quad -g''M,\quad +ig'''M
+gM,\quad -ig^{\prime}M,\quad -g^{\prime\prime}M,\quad +ig^{\prime\prime\prime}M
 \]
-is congruent to the product of all $f$, and hence also to the product of all $g,g',g'',g'''$. But that product equals the product of all $g,g',g'',g'''$ multiplied by
+is congruent to the product of all $f$, and hence also to the product of all $g,g^{\prime},g^{\prime\prime},g^{\prime\prime\prime}$. But that product equals the product of all $g,g^{\prime},g^{\prime\prime},g^{\prime\prime\prime}$ multiplied by
 \[
 M^{\alpha}\pdot(-iM)^{\beta}\pdot(-M)^{\gamma}\pdot(iM)^{\delta}
 \]
@@ -67,7 +67,7 @@ so this last product is $\equiv1$
 from which the theorem follows directly.
 
 \Article{5}
-It is easy to decide whether the least residue of a number $N$ for the modulus $m$ belongs to the class $f,f',f''$ or $f'''$. If $\omega$ is the integer contained in $\frac{N}{m}$, that residue is $=N-\omega m$ and therefore belongs to $f,f',f''$, according as, on putting
+It is easy to decide whether the least residue of a number $N$ for the modulus $m$ belongs to the class $f,f^{\prime},f^{\prime\prime}$ or $f^{\prime\prime\prime}$. If $\omega$ is the integer contained in $\frac{N}{m}$, that residue is $=N-\omega m$ and therefore belongs to $f,f^{\prime},f^{\prime\prime}$, according as, on putting
 \[
 \frac{N}{m}-\omega=x+iy
 \]
@@ -90,7 +90,7 @@ In these $4$ cases the integer contained in $\frac{2N}{m}$ is, in the same order
 2\omega+i
 \end{array}
 \]
-It follows that the least residue of $N$ for the modulus $m$ belongs to $f,f',f'',f'''$ according as, on writing the integer contained in $\frac{2N}{m}$ as $=\xi+\eta i$, we have
+It follows that the least residue of $N$ for the modulus $m$ belongs to $f,f^{\prime},f^{\prime\prime},f^{\prime\prime\prime}$ according as, on writing the integer contained in $\frac{2N}{m}$ as $=\xi+\eta i$, we have
 \[
 \begin{array}{ll}
 \xi\ \text{even}&\eta\ \text{even}\\
@@ -113,8 +113,8 @@ where $[\frac{2fM}{m}]=x+yi$, and we put $n=0$ when $x$ is even and $y$ even
 3&x\ \text{even}&y\ \text{odd}
 \end{array}
 \]
-For brevity we shall denote $n$ by the characteristic $\Theta$, $n=\Theta\frac{2fM}{m}$\begingroup\renewcommand{\thefootnote}{*)}\footnote{To decide which class $M$ belongs to with respect to $m$, choose those values of $k$ (among the numbers $1,2,3\ldots p-1$) for which $[\frac{2km'M}{p}]$ is even, and add $-\Sigma[\frac{2km'}{p}]^2$. If $k$ is taken only up to $\frac12p$, the sum to be taken is
+For brevity we shall denote $n$ by the characteristic $\Theta$, $n=\Theta\frac{2fM}{m}$\begingroup\renewcommand{\thefootnote}{*)}\footnote{To decide which class $M$ belongs to with respect to $m$, choose those values of $k$ (among the numbers $1,2,3\ldots p-1$) for which $[\frac{2km^{\prime}M}{p}]$ is even, and add $-\Sigma[\frac{2km^{\prime}}{p}]^2$. If $k$ is taken only up to $\frac12p$, the sum to be taken is
 \[
--\Sigma\{[\frac{2km'M}{p}]^2+[\frac{2km'}{p}]^2\}
+-\Sigma\{[\frac{2km^{\prime}M}{p}]^2+[\frac{2km^{\prime}}{p}]^2\}
 \]
-for those values of $[\frac{2km'M}{p}]$ that are divisible by $1+i$.}\endgroup.
+for those values of $[\frac{2km^{\prime}M}{p}]$ that are divisible by $1+i$.}\endgroup.

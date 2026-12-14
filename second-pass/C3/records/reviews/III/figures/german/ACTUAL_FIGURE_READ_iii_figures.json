@@ -1,0 +1,342 @@
+{
+  "worker": "iii_figures",
+  "date UTC": "2026-12-13T18:58:42+00:00",
+  "edition": "german",
+  "PDF": "builds/III/german/III_german.pdf",
+  "PDF SHA-256": "a87916ea6c7444df749699ae4b80604e28c88d96933bc2b4b0fd24fd797b0058",
+  "PDF pages": 722,
+  "render manifest": "reviews/III/figures/german/render_manifest.json",
+  "manifest SHA-256": "805cd1ce9d7f8d623210792bae74c1c8c3a7436c139bc59c2f5c4dc574d307ad",
+  "native reading receipt": "reviews/III/before_333_fix/reviews/figures/original/ACTUAL_FIGURE_READ_iii_figures.json",
+  "native reading receipt SHA-256": "28e1dde09dd815073a9c62f2ae92f6353988fc5e006b7818e8a60a2087d477a3",
+  "scope": "Actual visual comparison of six figure leaves only; eleven PDF bands. The fourteen native crops had been actually reopened immediately beforehand for the original comparison and were reused here. No new native-opening claim is made for these target reviews. Reduced locators and seventeen other generated bands receive no reading credit. Surrounding body text and formulas outside the figure/cosine-definition scope receive no credit.",
+  "new mismatch found": false,
+  "edition source edits": 0,
+  "readings": [
+    {
+      "source leaf": 36,
+      "actually opened PDF images": [
+        {
+          "source leaf": 36,
+          "PDF page": 43,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/III/figures/german/s0036_pdf0043_band01.png",
+          "SHA-256": "9209ced23c2eebf36745c9f5a48b1938785248c75f328d745f89f4e019a0ed66",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 36,
+          "PDF page": 43,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "image": "reviews/III/figures/german/s0036_pdf0043_band02.png",
+          "SHA-256": "31f17baa389305436c4ae1a874dd2bd25006617ad4eeb0fa91bcd398e7417641",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "native comparison images previously opened": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G023/III036_fig1_native.png",
+          "SHA-256": "9f1292d6df650062fe886f1c4fccbba33e0f893e7533fdecb9329eb7a47973b1",
+          "dimensions": [
+            970,
+            850
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G023/III036_fig2_native.png",
+          "SHA-256": "80be8961ccba71d2f84f8f50ad27be5a087c3fa8f34af630121460f9c37f1ec8",
+          "dimensions": [
+            1110,
+            1320
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G023/III036_fig4_native.png",
+          "SHA-256": "60a34609c517ac8e627de4f9ad0d87f09a36080351858bff8080c4c107cd9627",
+          "dimensions": [
+            1150,
+            1390
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G023/III036_fig3_native.png",
+          "SHA-256": "2618d8ff6f2d3ae73f3b183e96796a82a2e9bcf80911a818f5c0693f29692398",
+          "dimensions": [
+            910,
+            1250
+          ]
+        }
+      ],
+      "native reading provenance": "reviews/III/before_333_fix/reviews/figures/original/ACTUAL_FIGURE_READ_iii_figures.json",
+      "finding": "Both opened bands contain all four figure regions. Figure 1 has the principal witness's two unprimed \\(G\\) labels and \\(P,C\\). Figure 2 contains the numbered boundary positions \\(0\\) through \\(15\\), centre \\(C\\), diameter, and the six inward curves at \\(2,4,6,10,12,14\\). Figure 4 has \\(G,M,C,N,P\\), its branches and separated vertical pieces; the close \\(C,N\\) labels remain legible. Figure 3 has \\(0,1,2,3,4,C\\), its circle, diameter, spiral and short branch at \\(4\\). The four captions retain the principal forms. The recorded qualifications about the detached stroke near \\(7\\), the figure-4 crescent, and modern curved contours remain in force; this review found no new mismatch in the recorded figure mapping."
+    },
+    {
+      "source leaf": 110,
+      "actually opened PDF images": [
+        {
+          "source leaf": 110,
+          "PDF page": 108,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/III/figures/german/s0110_pdf0108_band01.png",
+          "SHA-256": "90ac43fbaed230ac0f709719036f43e8f1b4d8b6746ff2019b55f5b8f90587dc",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 110,
+          "PDF page": 108,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "image": "reviews/III/figures/german/s0110_pdf0108_band02.png",
+          "SHA-256": "2a515589b094b1a989c4d1013ea8d434f7bff0a39ba1ec2eb5c6e9a49629871b",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "native comparison images previously opened": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G023/III110_region_native.png",
+          "SHA-256": "3255e08ef658643f767031aa9ed21b57b3d4119f10120321b0f423b7190974b1",
+          "dimensions": [
+            1060,
+            1120
+          ]
+        }
+      ],
+      "native reading provenance": "reviews/III/before_333_fix/reviews/figures/original/ACTUAL_FIGURE_READ_iii_figures.json",
+      "finding": "The two opened bands together show the numbered labels \\(0\\) through \\(13\\), five \\(+\\) labels, five \\(-\\) labels, four open markers at \\(0,11,12,13\\), and the separate filled interior dot. The principal gaps and marker types are visible and legible. The additional dotted outer circle seen in the later witness is not introduced. This is the recorded principal-witness figure mapping, with its printing-intent qualification retained."
+    },
+    {
+      "source leaf": 486,
+      "actually opened PDF images": [
+        {
+          "source leaf": 486,
+          "PDF page": 686,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/III/figures/german/s0486_pdf0686_band01.png",
+          "SHA-256": "cae40acf9831fc6b2e7c5f186933e6437df086210b451ecb0a39479c8498af59",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "native comparison images previously opened": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G023/III486_strip_native.png",
+          "SHA-256": "4ab9336c5e265c3e3cb40a0c901836477e09a158c8596d810b4ace61b3f3e086",
+          "dimensions": [
+            850,
+            340
+          ]
+        }
+      ],
+      "native reading provenance": "reviews/III/before_333_fix/reviews/figures/original/ACTUAL_FIGURE_READ_iii_figures.json",
+      "finding": "The opened figure band shows the continuous repaired lower horizontal boundary, vertical boundary, separate curved bracket pieces, and labels \\(i,1+i,0,t,1/t\\). The translated words 'Bereich für' and 'und' are legible. The exact lower-line correction agrees with the uninterrupted principal and grey native line previously read; this target has no residual gap at that site."
+    },
+    {
+      "source leaf": 487,
+      "actually opened PDF images": [
+        {
+          "source leaf": 487,
+          "PDF page": 687,
+          "clip points": [
+            43.0,
+            66.27001953125,
+            425.0,
+            342.27001953125
+          ],
+          "image": "reviews/III/figures/german/s0487_pdf0687_band01.png",
+          "SHA-256": "3d1b91f82fff31581b17cff3221327d2d29ecfc8d64669b63e42b50935fa7072",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 487,
+          "PDF page": 687,
+          "clip points": [
+            43.0,
+            330.27001953125,
+            425.0,
+            606.27001953125
+          ],
+          "image": "reviews/III/figures/german/s0487_pdf0687_band02.png",
+          "SHA-256": "53dc3e1c732fa5f96c1c78a0978ae59abd4142bbf0a9cb375d8bfef30f225c57",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "native comparison images previously opened": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G023/III487_strip_native.png",
+          "SHA-256": "9c48fc279b267bea38a33b286ba910aafe4f6b02823f9d506bf8d5f48508b748",
+          "dimensions": [
+            850,
+            290
+          ]
+        }
+      ],
+      "native reading provenance": "reviews/III/before_333_fix/reviews/figures/original/ACTUAL_FIGURE_READ_iii_figures.json",
+      "finding": "The figure has \\(\\tfrac12 i,0,t\\), the two continuous horizontal boundaries, the vertical boundary, and the separate curved brackets. These labels and paths agree with the opened native strip. The body prose and body formulas outside the figure have no reading credit from this receipt."
+    },
+    {
+      "source leaf": 490,
+      "actually opened PDF images": [
+        {
+          "source leaf": 490,
+          "PDF page": 692,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/III/figures/german/s0490_pdf0692_band01.png",
+          "SHA-256": "ea39b3e9eb083e7a30dbacfdfe81a57ed7d986583169c1373b78ecf84b2f7c80",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 490,
+          "PDF page": 692,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "image": "reviews/III/figures/german/s0490_pdf0692_band02.png",
+          "SHA-256": "deb109cfc79706caa52c730db037f497c87c6e03b6de903a33c0db75d8db6cb1",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "native comparison images previously opened": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G023/III490_top_band_native.png",
+          "SHA-256": "3cb78b1311ead9faa889f49466d45a186b065005f36cd34ab629aa06f0713e71",
+          "dimensions": [
+            1270,
+            620
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G023/III490_lower_left_native.png",
+          "SHA-256": "0ea47657bb13c915bbc5e9e2737eb34b14df806cca4ddb016558c4e22b14d5c3",
+          "dimensions": [
+            900,
+            1280
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G023/III490_lower_right_native.png",
+          "SHA-256": "0cf0dd20953dc4bbce7d5e1320c24efbed9642d2287b9f953af704e1941ccf59",
+          "dimensions": [
+            890,
+            1280
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G023/III490_upper_left_native.png",
+          "SHA-256": "a022b2835cc595f90af7a1c180656f9437177f46eae008205c34625f37c0bc2c",
+          "dimensions": [
+            900,
+            1300
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G023/III490_upper_right_native.png",
+          "SHA-256": "8022a45f7ad720625c3fb5df8fdd38998395be3f4209bffe393f02fb564c94b8",
+          "dimensions": [
+            890,
+            1300
+          ]
+        }
+      ],
+      "native reading provenance": "reviews/III/before_333_fix/reviews/figures/original/ACTUAL_FIGURE_READ_iii_figures.json",
+      "finding": "Both bands together retain the five interior labels, ten outer labels, ten \\(R\\)-labels and five paired crossing labels recorded in G023. The principal label \\(R\\;5\\) retains its empty intervening space; the other recorded \\(R-k\\) labels retain their minuses. The upper pair of \\(4\\) labels, lower pairs of \\(1\\) and \\(2\\), and the remaining crossing labels are legible. The isolated short stroke above the broken outer arc is present. The comparison uses the native images actually reopened during the immediately preceding original-PDF review, whose unchanged hashes are listed here."
+    },
+    {
+      "source leaf": 492,
+      "actually opened PDF images": [
+        {
+          "source leaf": 492,
+          "PDF page": 695,
+          "clip points": [
+            43.0,
+            135.489990234375,
+            425.0,
+            411.489990234375
+          ],
+          "image": "reviews/III/figures/german/s0492_pdf0695_band01.png",
+          "SHA-256": "9680551a79ace2ee3674acc839f84089d03e05742b4a01ebb6690f30ade1464f",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 492,
+          "PDF page": 695,
+          "clip points": [
+            43.0,
+            399.489990234375,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/III/figures/german/s0492_pdf0695_band02.png",
+          "SHA-256": "c068b0c8e9841eed91cbe70f7f70d36735480623973254b3791f91b24bf9100e",
+          "width": 1592,
+          "height": 1028
+        }
+      ],
+      "native comparison images previously opened": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G023/III492_pentagon_native.png",
+          "SHA-256": "7d80364169804bd686dbbccd132ac6bb3f0958caf7c80e035d518707eed20472",
+          "dimensions": [
+            1000,
+            1060
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G023/III492_cosines_native.png",
+          "SHA-256": "5b483af9c0cdaa1c6b8bc6a12fb65b1e34c7aba7fcf91b3ace1843f214b11cfb",
+          "dimensions": [
+            1890,
+            120
+          ]
+        }
+      ],
+      "native reading provenance": "reviews/III/before_333_fix/reviews/figures/original/ACTUAL_FIGURE_READ_iii_figures.json",
+      "finding": "The two opened bands together contain the complete pentagon and all five cosine definitions; the second band supplies the last two cosine definitions. Clockwise from the upper ray, the ten products are \\(\\delta\\varepsilon,\\delta\\varepsilon\\alpha,\\varepsilon\\alpha,\\varepsilon\\alpha\\varbeta,\\alpha\\varbeta,\\alpha\\varbeta\\gamma,\\varbeta\\gamma,\\varbeta\\gamma\\delta,\\gamma\\delta,\\gamma\\delta\\varepsilon\\). The ten Latin labels are \\(C,A,D,B,E,C,A,D,B,E\\). All five product beta signs and the sixth in \\(\\cos B=\\varbeta\\) visibly have the corrected looped form. The other four cosine labels \\(\\alpha,\\gamma,\\delta,\\varepsilon\\) and their Latin letters agree with the native cosine strip."
+    }
+  ],
+  "reconciled UTC": "2026-12-13T19:19:09+00:00",
+  "historical actual-reading receipt": "reviews/III/before_333_fix/reviews/figures/german/ACTUAL_FIGURE_READ_iii_figures.json",
+  "historical actual-reading receipt SHA-256": "a168711af3359becb98daf9824c961b0fc8e2ca4eb2c0811db997b9c49c4e411",
+  "final-build reconciliation": "Every listed figure band has exactly the same bytes as its historically recorded actual opening. No additional visual reading is claimed for this reconciliation. The original source-reading scope and qualifications remain unchanged.",
+  "reconciliation certificate": "reviews/III/iii_figures_final_reconciliation.json"
+}

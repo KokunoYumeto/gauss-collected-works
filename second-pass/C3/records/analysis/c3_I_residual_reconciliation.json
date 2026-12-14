@@ -1,0 +1,3642 @@
+{
+  "date": "2026-12-13T17:01:12.065854+00:00",
+  "scope": "Volume I only; current formula residuals; no edition mutations",
+  "active_parsed_page_counts": {
+    "original": 480,
+    "english": 480,
+    "german": 480
+  },
+  "base_parsed_page_counts": {
+    "original": 479,
+    "english": 479,
+    "german": 479
+  },
+  "meaning_of_base": "repo/ before the existing out/repo overlay; old reports are separately retained",
+  "comparison_count": 105,
+  "identical_complete_counters": 85,
+  "exactly_mapped_complete_counters": 20,
+  "unmapped": [],
+  "now_matching_old_report_pages": {
+    "english": [
+      "page 87",
+      "page 88",
+      "page 127",
+      "page 152",
+      "page 156",
+      "page 390",
+      "page 477"
+    ],
+    "german": [
+      "page 87",
+      "page 88",
+      "page 127",
+      "page 152",
+      "page 156",
+      "page 390",
+      "page 477"
+    ]
+  },
+  "notation_evidence": "knowledge/CHEATSHEET/cases/G016/case.md and scripts/c3_i_notation.py",
+  "native_reading_evidence": "PLACES_DONE.tsv and REPORT_EXCEPTIONS.md, at each listed place",
+  "diagnostic_limit": "Counters retain the supplied checker word/whitespace projection. Actual TeX spans remain in c3_I_math_deltas.json. This audit gives no new visual reading credit and creates no new exception.",
+  "comparisons": [
+    {
+      "edition": "english",
+      "scan_page": 37,
+      "marked_places": [
+        "P0829"
+      ],
+      "current_outcomes": {
+        "P0829": "exception recorded"
+      },
+      "relation": "exact recorded rewrite",
+      "source_before": {
+        "\\lambda,C,=\\lambda'": 1
+      },
+      "target_before": {
+        "\\lambda,C": 1,
+        "=\\lambda'": 1
+      },
+      "source_current": {
+        "\\lambda,C,=\\lambda^{\\prime}": 1
+      },
+      "target_current": {
+        "\\lambda,C": 1,
+        "=\\lambda^{\\prime}": 1
+      },
+      "source_signature_mapping": [
+        {
+          "before_signature": "\\lambda,C,=\\lambda'",
+          "after_signature": "\\lambda,C,=\\lambda^{\\prime}",
+          "multiplicity": 1,
+          "notation_steps": [
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            }
+          ],
+          "beta_glyph_steps": 0,
+          "beta_primary_place": null
+        }
+      ],
+      "target_signature_mapping": [
+        {
+          "before_signature": "=\\lambda'",
+          "after_signature": "=\\lambda^{\\prime}",
+          "multiplicity": 1,
+          "notation_steps": [
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            }
+          ],
+          "beta_glyph_steps": 0,
+          "beta_primary_place": null
+        }
+      ],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 39,
+      "marked_places": [
+        "P0830"
+      ],
+      "current_outcomes": {
+        "P0830": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "n+1^{#}": 2,
+        "n+2^{#}": 1,
+        "2n+1^{#}": 1,
+        "3n+1^{#}": 1,
+        "kn+m^{#}": 1,
+        "m^{#}": 2,
+        "m+1^{#}": 1
+      },
+      "target_before": {
+        "n+1": 2,
+        "n+2": 1,
+        "2n+1": 1,
+        "3n+1": 1,
+        "kn+m": 1,
+        "m": 2,
+        "m+1": 1
+      },
+      "source_current": {
+        "n+1^{#}": 2,
+        "n+2^{#}": 1,
+        "2n+1^{#}": 1,
+        "3n+1^{#}": 1,
+        "kn+m^{#}": 1,
+        "m^{#}": 2,
+        "m+1^{#}": 1
+      },
+      "target_current": {
+        "n+1": 2,
+        "n+2": 1,
+        "2n+1": 1,
+        "3n+1": 1,
+        "kn+m": 1,
+        "m": 2,
+        "m+1": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 40,
+      "marked_places": [
+        "P0831"
+      ],
+      "current_outcomes": {
+        "P0831": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "G,=t": 1,
+        "\\varGamma,=\\tau": 1
+      },
+      "target_before": {
+        "G": 1,
+        "=t": 1,
+        "\\varGamma": 1,
+        "=\\tau": 1
+      },
+      "source_current": {
+        "G,=t": 1,
+        "\\varGamma,=\\tau": 1
+      },
+      "target_current": {
+        "G": 1,
+        "=t": 1,
+        "\\varGamma": 1,
+        "=\\tau": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 41,
+      "marked_places": [
+        "P0832"
+      ],
+      "current_outcomes": {
+        "P0832": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "m^{ti}": 1,
+        "m-1^{#}": 1,
+        "m^{#}": 1
+      },
+      "target_before": {
+        "m": 2,
+        "m-1": 1
+      },
+      "source_current": {
+        "m^{ti}": 1,
+        "m-1^{#}": 1,
+        "m^{#}": 1
+      },
+      "target_current": {
+        "m": 2,
+        "m-1": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 43,
+      "marked_places": [
+        "P0833"
+      ],
+      "current_outcomes": {
+        "P0833": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "p-1^{#}": 1
+      },
+      "target_before": {
+        "p-1": 1
+      },
+      "source_current": {
+        "p-1^{#}": 1
+      },
+      "target_current": {
+        "p-1": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 47,
+      "marked_places": [
+        "P0834"
+      ],
+      "current_outcomes": {
+        "P0834": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "p^{ta}": 1,
+        "p^{#}": 1
+      },
+      "target_before": {
+        "p": 2
+      },
+      "source_current": {
+        "p^{ta}": 1,
+        "p^{#}": 1
+      },
+      "target_current": {
+        "p": 2
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 48,
+      "marked_places": [
+        "P0835"
+      ],
+      "current_outcomes": {
+        "P0835": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "d^{#}": 3
+      },
+      "target_before": {
+        "d": 3
+      },
+      "source_current": {
+        "d^{#}": 3
+      },
+      "target_current": {
+        "d": 3
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 49,
+      "marked_places": [
+        "P0836"
+      ],
+      "current_outcomes": {
+        "P0836": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "e^{#}": 1,
+        "{\\frac{d}{\\delta}}^{#}": 1
+      },
+      "target_before": {
+        "e": 1,
+        "{\\frac{d}{\\delta}}": 1
+      },
+      "source_current": {
+        "e^{#}": 1,
+        "{\\frac{d}{\\delta}}^{#}": 1
+      },
+      "target_current": {
+        "e": 1,
+        "{\\frac{d}{\\delta}}": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 50,
+      "marked_places": [
+        "P0837"
+      ],
+      "current_outcomes": {
+        "P0837": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "p-1^{ta}": 1,
+        "{\\frac{p-1}{a^\\alpha}}^{#}": 1,
+        "a^{\\alpha\\,#}": 1,
+        "p-1^{#}": 1,
+        "a^{\\alpha-1\\,#}": 1,
+        "{\\frac{p-1}{a}}^{#}": 1,
+        "a^{\\alpha-2},\\a^{\\alpha-3\\,#}": 1
+      },
+      "target_before": {
+        "p-1": 2,
+        "{\\frac{p-1}{a^\\alpha}}": 1,
+        "a^{\\alpha}": 1,
+        "a^{\\alpha-1}": 1,
+        "{\\frac{p-1}{a}}": 1,
+        "a^{\\alpha-2},\\a^{\\alpha-3}": 1
+      },
+      "source_current": {
+        "p-1^{ta}": 1,
+        "{\\frac{p-1}{a^\\alpha}}^{#}": 1,
+        "a^{\\alpha\\,#}": 1,
+        "p-1^{#}": 1,
+        "a^{\\alpha-1\\,#}": 1,
+        "{\\frac{p-1}{a}}^{#}": 1,
+        "a^{\\alpha-2},\\a^{\\alpha-3\\,#}": 1
+      },
+      "target_current": {
+        "p-1": 2,
+        "{\\frac{p-1}{a^\\alpha}}": 1,
+        "a^{\\alpha}": 1,
+        "a^{\\alpha-1}": 1,
+        "{\\frac{p-1}{a}}": 1,
+        "a^{\\alpha-2},\\a^{\\alpha-3}": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 51,
+      "marked_places": [
+        "P0838"
+      ],
+      "current_outcomes": {
+        "P0838": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "{\\frac{p-1}{a}}^{#}": 2
+      },
+      "target_before": {
+        "{\\frac{p-1}{a}}": 2
+      },
+      "source_current": {
+        "{\\frac{p-1}{a}}^{#}": 2
+      },
+      "target_current": {
+        "{\\frac{p-1}{a}}": 2
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 56,
+      "marked_places": [
+        "P0839"
+      ],
+      "current_outcomes": {
+        "P0839": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "A=k": 1
+      },
+      "target_before": {
+        "A": 1,
+        "k": 1
+      },
+      "source_current": {
+        "A=k": 1
+      },
+      "target_current": {
+        "A": 1,
+        "k": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 57,
+      "marked_places": [
+        "P0840"
+      ],
+      "current_outcomes": {
+        "P0840": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "n^{#}": 1
+      },
+      "target_before": {
+        "n": 1
+      },
+      "source_current": {
+        "n^{#}": 1
+      },
+      "target_current": {
+        "n": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 58,
+      "marked_places": [
+        "P0841"
+      ],
+      "current_outcomes": {
+        "P0841": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "\\frac{p-1}{n}^{#}": 1
+      },
+      "target_before": {
+        "\\frac{p-1}{n}": 1
+      },
+      "source_current": {
+        "\\frac{p-1}{n}^{#}": 1
+      },
+      "target_current": {
+        "\\frac{p-1}{n}": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 59,
+      "marked_places": [
+        "P0842"
+      ],
+      "current_outcomes": {
+        "P0842": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "n^{#}": 1,
+        "d^{#}": 1
+      },
+      "target_before": {
+        "n": 1,
+        "d": 1
+      },
+      "source_current": {
+        "n^{#}": 1,
+        "d^{#}": 1
+      },
+      "target_current": {
+        "n": 1,
+        "d": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 61,
+      "marked_places": [
+        "P0843"
+      ],
+      "current_outcomes": {
+        "P0843": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "a\\equiv\\alpha": 1
+      },
+      "target_before": {
+        "a": 1,
+        "\\equiv\\alpha": 1
+      },
+      "source_current": {
+        "a\\equiv\\alpha": 1
+      },
+      "target_current": {
+        "a": 1,
+        "\\equiv\\alpha": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 63,
+      "marked_places": [
+        "P0844"
+      ],
+      "current_outcomes": {
+        "P0844": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "\\frac{t}{m}^{#}": 1
+      },
+      "target_before": {
+        "\\frac{t}{m}": 1
+      },
+      "source_current": {
+        "\\frac{t}{m}^{#}": 1
+      },
+      "target_current": {
+        "\\frac{t}{m}": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 64,
+      "marked_places": [
+        "P0845"
+      ],
+      "current_outcomes": {
+        "P0845": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "\\frac{u}{n}^{#}": 1
+      },
+      "target_before": {
+        "\\frac{u}{n}": 1
+      },
+      "source_current": {
+        "\\frac{u}{n}^{#}": 1
+      },
+      "target_current": {
+        "\\frac{u}{n}": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 196,
+      "marked_places": [
+        "P0851"
+      ],
+      "current_outcomes": {
+        "P0851": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "D\\mathfrak{UU}+mm,\\Du^nu^n+mm,\\Du^{n+1}u^{n+1}+mm": 1
+      },
+      "target_before": {
+        "D\\mathfrak{UU}+mm,\\allowbreak\\Du^nu^n+mm,\\allowbreak\\Du^{n+1}u^{n+1}+mm": 1
+      },
+      "source_current": {
+        "D\\mathfrak{UU}+mm,\\Du^nu^n+mm,\\Du^{n+1}u^{n+1}+mm": 1
+      },
+      "target_current": {
+        "D\\mathfrak{UU}+mm,\\allowbreak\\Du^nu^n+mm,\\allowbreak\\Du^{n+1}u^{n+1}+mm": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 217,
+      "marked_places": [
+        "P0852"
+      ],
+      "current_outcomes": {
+        "P0852": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "m(gx\\pmhy)^2#=axx+2bxy+cyy": 1
+      },
+      "target_before": {
+        "m(gx\\pmhy)^2=axx+2bxy+cyy": 1
+      },
+      "source_current": {
+        "m(gx\\pmhy)^2#=axx+2bxy+cyy": 1
+      },
+      "target_current": {
+        "m(gx\\pmhy)^2=axx+2bxy+cyy": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 381,
+      "marked_places": [
+        "P0853"
+      ],
+      "current_outcomes": {
+        "P0853": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "a^{#}": 1
+      },
+      "target_before": {
+        "a": 1
+      },
+      "source_current": {
+        "a^{#}": 1
+      },
+      "target_current": {
+        "a": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 382,
+      "marked_places": [
+        "P0854"
+      ],
+      "current_outcomes": {
+        "P0854": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "a^{#}": 1
+      },
+      "target_before": {
+        "a": 1
+      },
+      "source_current": {
+        "a^{#}": 1
+      },
+      "target_current": {
+        "a": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 387,
+      "marked_places": [
+        "P0855"
+      ],
+      "current_outcomes": {
+        "P0855": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "k^{#}": 1
+      },
+      "target_before": {
+        "k": 1
+      },
+      "source_current": {
+        "k^{#}": 1
+      },
+      "target_current": {
+        "k": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 388,
+      "marked_places": [
+        "P0856"
+      ],
+      "current_outcomes": {
+        "P0856": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "k^{#}": 1
+      },
+      "target_before": {
+        "k": 1
+      },
+      "source_current": {
+        "k^{#}": 1
+      },
+      "target_current": {
+        "k": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 418,
+      "marked_places": [
+        "P0858"
+      ],
+      "current_outcomes": {
+        "P0858": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "p^{#}": 3,
+        "17^{#}": 1
+      },
+      "target_before": {
+        "p": 3,
+        "17": 1
+      },
+      "source_current": {
+        "p^{#}": 3,
+        "17^{#}": 1
+      },
+      "target_current": {
+        "p": 3,
+        "17": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 419,
+      "marked_places": [
+        "P0859"
+      ],
+      "current_outcomes": {
+        "P0859": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "n^{#}": 1,
+        "m^{#}": 1
+      },
+      "target_before": {
+        "n": 1,
+        "m": 1
+      },
+      "source_current": {
+        "n^{#}": 1,
+        "m^{#}": 1
+      },
+      "target_current": {
+        "n": 1,
+        "m": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 420,
+      "marked_places": [
+        "P0860"
+      ],
+      "current_outcomes": {
+        "P0860": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "\\lambda^{tae}": 1
+      },
+      "target_before": {
+        "\\lambda": 1
+      },
+      "source_current": {
+        "\\lambda^{tae}": 1
+      },
+      "target_current": {
+        "\\lambda": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 423,
+      "marked_places": [
+        "P0861"
+      ],
+      "current_outcomes": {
+        "P0861": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "n-1^{tae}": 1
+      },
+      "target_before": {
+        "n-1": 1
+      },
+      "source_current": {
+        "n-1^{tae}": 1
+      },
+      "target_current": {
+        "n-1": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 424,
+      "marked_places": [
+        "P0862"
+      ],
+      "current_outcomes": {
+        "P0862": "corrected"
+      },
+      "relation": "exact recorded rewrite",
+      "source_before": {
+        "\\alpha^{#}": 1,
+        "\\beta^{#}": 1,
+        "\\alpha^{#},\\allowbreak\\beta^{#},\\allowbreak\\gamma^{#}": 1
+      },
+      "target_before": {
+        "\\alpha,\\allowbreak\\beta,\\allowbreak\\gamma": 1,
+        "\\alpha": 1,
+        "\\beta": 1
+      },
+      "source_current": {
+        "\\alpha^{#}": 1,
+        "\\varbeta^{#}": 1,
+        "\\alpha^{#},\\allowbreak\\varbeta^{#},\\allowbreak\\gamma^{#}": 1
+      },
+      "target_current": {
+        "\\alpha,\\allowbreak\\varbeta,\\allowbreak\\gamma": 1,
+        "\\alpha": 1,
+        "\\varbeta": 1
+      },
+      "source_signature_mapping": [
+        {
+          "before_signature": "\\beta^{#}",
+          "after_signature": "\\varbeta^{#}",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0862"
+        },
+        {
+          "before_signature": "\\alpha^{#},\\allowbreak\\beta^{#},\\allowbreak\\gamma^{#}",
+          "after_signature": "\\alpha^{#},\\allowbreak\\varbeta^{#},\\allowbreak\\gamma^{#}",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0862"
+        }
+      ],
+      "target_signature_mapping": [
+        {
+          "before_signature": "\\alpha,\\allowbreak\\beta,\\allowbreak\\gamma",
+          "after_signature": "\\alpha,\\allowbreak\\varbeta,\\allowbreak\\gamma",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0862"
+        },
+        {
+          "before_signature": "\\beta",
+          "after_signature": "\\varbeta",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0862"
+        }
+      ],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 425,
+      "marked_places": [
+        "P0863"
+      ],
+      "current_outcomes": {
+        "P0863": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "[\\lambda],[\\lambdag],[\\lambdagg]\\ldots[\\lambdag^{n-2}]\\quad#\\quad\\Omega": 1,
+        "\\begin{gathered}[\\lambda],[\\lambdah],[\\lambdahh]\\ldots[\\lambdah^{f-1}]\\\\#\\quad[\\lambda],[\\lambdaH],[\\lambdaH^2]\\ldots[\\lambdaH^{f-1}]\\end{gathered}": 1
+      },
+      "target_before": {
+        "\\relax[\\lambda],[\\lambdag],[\\lambdagg]\\ldots[\\lambdag^{n-2}]\\quad#\\quad\\Omega": 1,
+        "\\begin{gathered}\\relax[\\lambda],[\\lambdah],[\\lambdahh]\\ldots[\\lambdah^{f-1}]\\\\#\\quad[\\lambda],[\\lambdaH],[\\lambdaH^2]\\ldots[\\lambdaH^{f-1}]\\end{gathered}": 1
+      },
+      "source_current": {
+        "[\\lambda],[\\lambdag],[\\lambdagg]\\ldots[\\lambdag^{n-2}]\\quad#\\quad\\Omega": 1,
+        "\\begin{gathered}[\\lambda],[\\lambdah],[\\lambdahh]\\ldots[\\lambdah^{f-1}]\\\\#\\quad[\\lambda],[\\lambdaH],[\\lambdaH^2]\\ldots[\\lambdaH^{f-1}]\\end{gathered}": 1
+      },
+      "target_current": {
+        "\\relax[\\lambda],[\\lambdag],[\\lambdagg]\\ldots[\\lambdag^{n-2}]\\quad#\\quad\\Omega": 1,
+        "\\begin{gathered}\\relax[\\lambda],[\\lambdah],[\\lambdahh]\\ldots[\\lambdah^{f-1}]\\\\#\\quad[\\lambda],[\\lambdaH],[\\lambdaH^2]\\ldots[\\lambdaH^{f-1}]\\end{gathered}": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 429,
+      "marked_places": [
+        "P0864"
+      ],
+      "current_outcomes": {
+        "P0864": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "e-1^{#}": 1
+      },
+      "target_before": {
+        "e-1": 1
+      },
+      "source_current": {
+        "e-1^{#}": 1
+      },
+      "target_current": {
+        "e-1": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 430,
+      "marked_places": [
+        "P0865"
+      ],
+      "current_outcomes": {
+        "P0865": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "e-1^{#}": 1
+      },
+      "target_before": {
+        "e-1": 1
+      },
+      "source_current": {
+        "e-1^{#}": 1
+      },
+      "target_current": {
+        "e-1": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 432,
+      "marked_places": [
+        "P0866"
+      ],
+      "current_outcomes": {
+        "P0866": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "(f,g),\\allowbreak(f,kg)": 1,
+        "(f,p),\\allowbreak(f,kp)": 1
+      },
+      "target_before": {
+        "(f,g)": 1,
+        "(f,kg)": 1,
+        "(f,p)": 1,
+        "(f,kp)": 1
+      },
+      "source_current": {
+        "(f,g),\\allowbreak(f,kg)": 1,
+        "(f,p),\\allowbreak(f,kp)": 1
+      },
+      "target_current": {
+        "(f,g)": 1,
+        "(f,kg)": 1,
+        "(f,p)": 1,
+        "(f,kp)": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 434,
+      "marked_places": [
+        "P0867"
+      ],
+      "current_outcomes": {
+        "P0867": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "\\alpha+1^{#},\\allowbreak\\alpha+2^{#},\\allowbreak\\alpha+3^{#}": 1,
+        "\\mu+1^{#},\\allowbreak\\alpha+\\mu+1^{#},\\allowbreak2\\alpha+\\mu+1^{#}\\ldots\\nu\\alpha+\\mu+1^{#}": 1
+      },
+      "target_before": {
+        "\\alpha+1,\\allowbreak\\alpha+2,\\allowbreak\\alpha+3": 1,
+        "\\mu+1,\\allowbreak\\alpha+\\mu+1,\\allowbreak2\\alpha+\\mu+1\\ldots\\nu\\alpha+\\mu+1": 1
+      },
+      "source_current": {
+        "\\alpha+1^{#},\\allowbreak\\alpha+2^{#},\\allowbreak\\alpha+3^{#}": 1,
+        "\\mu+1^{#},\\allowbreak\\alpha+\\mu+1^{#},\\allowbreak2\\alpha+\\mu+1^{#}\\ldots\\nu\\alpha+\\mu+1^{#}": 1
+      },
+      "target_current": {
+        "\\alpha+1,\\allowbreak\\alpha+2,\\allowbreak\\alpha+3": 1,
+        "\\mu+1,\\allowbreak\\alpha+\\mu+1,\\allowbreak2\\alpha+\\mu+1\\ldots\\nu\\alpha+\\mu+1": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 435,
+      "marked_places": [
+        "P0868"
+      ],
+      "current_outcomes": {
+        "P0868": "corrected"
+      },
+      "relation": "exact recorded rewrite",
+      "source_before": {
+        "\\beta^{#}": 1
+      },
+      "target_before": {
+        "\\beta": 1
+      },
+      "source_current": {
+        "\\varbeta^{#}": 1
+      },
+      "target_current": {
+        "\\varbeta": 1
+      },
+      "source_signature_mapping": [
+        {
+          "before_signature": "\\beta^{#}",
+          "after_signature": "\\varbeta^{#}",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0868"
+        }
+      ],
+      "target_signature_mapping": [
+        {
+          "before_signature": "\\beta",
+          "after_signature": "\\varbeta",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0868"
+        }
+      ],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 437,
+      "marked_places": [
+        "P0869"
+      ],
+      "current_outcomes": {
+        "P0869": "corrected"
+      },
+      "relation": "exact recorded rewrite",
+      "source_before": {
+        "\\alpha^{#}": 1,
+        "\\beta^{#}": 1
+      },
+      "target_before": {
+        "\\alpha": 1,
+        "\\beta": 1
+      },
+      "source_current": {
+        "\\alpha^{#}": 1,
+        "\\varbeta^{#}": 1
+      },
+      "target_current": {
+        "\\alpha": 1,
+        "\\varbeta": 1
+      },
+      "source_signature_mapping": [
+        {
+          "before_signature": "\\beta^{#}",
+          "after_signature": "\\varbeta^{#}",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0869"
+        }
+      ],
+      "target_signature_mapping": [
+        {
+          "before_signature": "\\beta",
+          "after_signature": "\\varbeta",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0869"
+        }
+      ],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 438,
+      "marked_places": [
+        "P0870"
+      ],
+      "current_outcomes": {
+        "P0870": "corrected"
+      },
+      "relation": "exact recorded rewrite",
+      "source_before": {
+        "\\beta^{#}": 1,
+        "\\gamma^{#}": 3,
+        "\\zeta^{#}": 1
+      },
+      "target_before": {
+        "\\beta": 1,
+        "\\gamma": 3,
+        "\\zeta": 1
+      },
+      "source_current": {
+        "\\varbeta^{#}": 1,
+        "\\gamma^{#}": 3,
+        "\\zeta^{#}": 1
+      },
+      "target_current": {
+        "\\varbeta": 1,
+        "\\gamma": 3,
+        "\\zeta": 1
+      },
+      "source_signature_mapping": [
+        {
+          "before_signature": "\\beta^{#}",
+          "after_signature": "\\varbeta^{#}",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0870"
+        }
+      ],
+      "target_signature_mapping": [
+        {
+          "before_signature": "\\beta",
+          "after_signature": "\\varbeta",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0870"
+        }
+      ],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 439,
+      "marked_places": [
+        "P0871"
+      ],
+      "current_outcomes": {
+        "P0871": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "\\zeta^{#}": 1
+      },
+      "target_before": {
+        "\\zeta": 1
+      },
+      "source_current": {
+        "\\zeta^{#}": 1
+      },
+      "target_current": {
+        "\\zeta": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 448,
+      "marked_places": [
+        "P0872"
+      ],
+      "current_outcomes": {
+        "P0872": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "m^{#}": 1
+      },
+      "target_before": {
+        "m": 1
+      },
+      "source_current": {
+        "m^{#}": 1
+      },
+      "target_current": {
+        "m": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 453,
+      "marked_places": [
+        "P0873"
+      ],
+      "current_outcomes": {
+        "P0873": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "27^{#}": 2
+      },
+      "target_before": {
+        "27": 2
+      },
+      "source_current": {
+        "27^{#}": 2
+      },
+      "target_current": {
+        "27": 2
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 455,
+      "marked_places": [
+        "P0874"
+      ],
+      "current_outcomes": {
+        "P0874": "corrected"
+      },
+      "relation": "exact recorded rewrite",
+      "source_before": {
+        "e^{#}": 1,
+        "1+R^\\lambda+R^{2\\lambda}\\ldots+R^{\\lambda(e-1)}\\#\\=0": 1,
+        "\\beta^{#}": 1
+      },
+      "target_before": {
+        "e": 1,
+        "1+R^\\lambda+R^{2\\lambda}\\ldots+R^{\\lambda(e-1)}\\=0": 1,
+        "\\beta": 1
+      },
+      "source_current": {
+        "e^{#}": 1,
+        "1+R^\\lambda+R^{2\\lambda}\\ldots+R^{\\lambda(e-1)}\\#\\=0": 1,
+        "\\varbeta^{#}": 1
+      },
+      "target_current": {
+        "e": 1,
+        "1+R^\\lambda+R^{2\\lambda}\\ldots+R^{\\lambda(e-1)}\\=0": 1,
+        "\\varbeta": 1
+      },
+      "source_signature_mapping": [
+        {
+          "before_signature": "\\beta^{#}",
+          "after_signature": "\\varbeta^{#}",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0874"
+        }
+      ],
+      "target_signature_mapping": [
+        {
+          "before_signature": "\\beta",
+          "after_signature": "\\varbeta",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0874"
+        }
+      ],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 456,
+      "marked_places": [
+        "P0875"
+      ],
+      "current_outcomes": {
+        "P0875": "corrected"
+      },
+      "relation": "exact recorded rewrite",
+      "source_before": {
+        "\\beta^{#}": 2
+      },
+      "target_before": {
+        "\\beta": 2
+      },
+      "source_current": {
+        "\\varbeta^{#}": 2
+      },
+      "target_current": {
+        "\\varbeta": 2
+      },
+      "source_signature_mapping": [
+        {
+          "before_signature": "\\beta^{#}",
+          "after_signature": "\\varbeta^{#}",
+          "multiplicity": 2,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0875"
+        }
+      ],
+      "target_signature_mapping": [
+        {
+          "before_signature": "\\beta",
+          "after_signature": "\\varbeta",
+          "multiplicity": 2,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0875"
+        }
+      ],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 457,
+      "marked_places": [
+        "P0876"
+      ],
+      "current_outcomes": {
+        "P0876": "corrected"
+      },
+      "relation": "exact recorded rewrite",
+      "source_before": {
+        "\\beta^{#}": 1,
+        "i.\\e.": 1
+      },
+      "target_before": {
+        "\\beta": 1,
+        "#": 1
+      },
+      "source_current": {
+        "\\varbeta^{#}": 1,
+        "i.\\e.": 1
+      },
+      "target_current": {
+        "\\varbeta": 1,
+        "#": 1
+      },
+      "source_signature_mapping": [
+        {
+          "before_signature": "\\beta^{#}",
+          "after_signature": "\\varbeta^{#}",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0876"
+        }
+      ],
+      "target_signature_mapping": [
+        {
+          "before_signature": "\\beta",
+          "after_signature": "\\varbeta",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0876"
+        }
+      ],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 458,
+      "marked_places": [
+        "P0877"
+      ],
+      "current_outcomes": {
+        "P0877": "corrected"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "e.\\g.": 1
+      },
+      "target_before": {
+        "#": 1
+      },
+      "source_current": {
+        "e.\\g.": 1
+      },
+      "target_current": {
+        "#": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 459,
+      "marked_places": [
+        "P0878"
+      ],
+      "current_outcomes": {
+        "P0878": "corrected"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "n-1^{#}": 1,
+        "i.\\e.": 1
+      },
+      "target_before": {
+        "n-1": 1,
+        "#": 1
+      },
+      "source_current": {
+        "n-1^{#}": 1,
+        "i.\\e.": 1
+      },
+      "target_current": {
+        "n-1": 1,
+        "#": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 462,
+      "marked_places": [
+        "P0879"
+      ],
+      "current_outcomes": {
+        "P0879": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "n-1^{#}": 1
+      },
+      "target_before": {
+        "n-1": 1
+      },
+      "source_current": {
+        "n-1^{#}": 1
+      },
+      "target_current": {
+        "n-1": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 463,
+      "marked_places": [
+        "P0880"
+      ],
+      "current_outcomes": {
+        "P0880": "corrected"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "Y=0\\quadi.\\e.": 1
+      },
+      "target_before": {
+        "Y=0\\quad#": 1
+      },
+      "source_current": {
+        "Y=0\\quadi.\\e.": 1
+      },
+      "target_current": {
+        "Y=0\\quad#": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 467,
+      "marked_places": [
+        "P0881"
+      ],
+      "current_outcomes": {
+        "P0881": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "e.\\g.": 1,
+        "e.g.": 1
+      },
+      "target_before": {
+        "#": 2
+      },
+      "source_current": {
+        "e.\\g.": 1,
+        "e.g.": 1
+      },
+      "target_current": {
+        "#": 2
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 468,
+      "marked_places": [
+        "P0882"
+      ],
+      "current_outcomes": {
+        "P0882": "exception recorded"
+      },
+      "relation": "exact recorded rewrite",
+      "source_before": {
+        "a^{#}": 1,
+        "p^{#},\\allowbreakp'^{#}": 1
+      },
+      "target_before": {
+        "a": 1,
+        "p,\\allowbreakp'": 1
+      },
+      "source_current": {
+        "a^{#}": 1,
+        "p^{#},\\allowbreakp^{\\prime#}": 1
+      },
+      "target_current": {
+        "a": 1,
+        "p,\\allowbreakp^{\\prime}": 1
+      },
+      "source_signature_mapping": [
+        {
+          "before_signature": "p^{#},\\allowbreakp'^{#}",
+          "after_signature": "p^{#},\\allowbreakp^{\\prime#}",
+          "multiplicity": 1,
+          "notation_steps": [
+            {
+              "old": "'^{#}",
+              "new": "^{\\prime#}",
+              "family": "p1"
+            }
+          ],
+          "beta_glyph_steps": 0,
+          "beta_primary_place": null
+        }
+      ],
+      "target_signature_mapping": [
+        {
+          "before_signature": "p,\\allowbreakp'",
+          "after_signature": "p,\\allowbreakp^{\\prime}",
+          "multiplicity": 1,
+          "notation_steps": [
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            }
+          ],
+          "beta_glyph_steps": 0,
+          "beta_primary_place": null
+        }
+      ],
+      "matches_exactly": true
+    },
+    {
+      "edition": "english",
+      "scan_page": 470,
+      "marked_places": [
+        "P0883"
+      ],
+      "current_outcomes": {
+        "P0883": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "17^{#}": 1
+      },
+      "target_before": {
+        "17": 1
+      },
+      "source_current": {
+        "17^{#}": 1
+      },
+      "target_current": {
+        "17": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 37,
+      "marked_places": [
+        "P0885"
+      ],
+      "current_outcomes": {
+        "P0885": "exception recorded"
+      },
+      "relation": "exact recorded rewrite",
+      "source_before": {
+        "\\lambda,C,=\\lambda'": 1
+      },
+      "target_before": {
+        "\\lambda,C": 1,
+        "=\\lambda'": 1
+      },
+      "source_current": {
+        "\\lambda,C,=\\lambda^{\\prime}": 1
+      },
+      "target_current": {
+        "\\lambda,C": 1,
+        "=\\lambda^{\\prime}": 1
+      },
+      "source_signature_mapping": [
+        {
+          "before_signature": "\\lambda,C,=\\lambda'",
+          "after_signature": "\\lambda,C,=\\lambda^{\\prime}",
+          "multiplicity": 1,
+          "notation_steps": [
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            }
+          ],
+          "beta_glyph_steps": 0,
+          "beta_primary_place": null
+        }
+      ],
+      "target_signature_mapping": [
+        {
+          "before_signature": "=\\lambda'",
+          "after_signature": "=\\lambda^{\\prime}",
+          "multiplicity": 1,
+          "notation_steps": [
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            }
+          ],
+          "beta_glyph_steps": 0,
+          "beta_primary_place": null
+        }
+      ],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 39,
+      "marked_places": [
+        "P0886"
+      ],
+      "current_outcomes": {
+        "P0886": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "n+1^{#}": 2,
+        "n+2^{#}": 1,
+        "2n+1^{#}": 1,
+        "3n+1^{#}": 1,
+        "kn+m^{#}": 1,
+        "m^{#}": 2,
+        "m+1^{#}": 1
+      },
+      "target_before": {
+        "n+1": 2,
+        "n+2": 1,
+        "2n+1": 1,
+        "3n+1": 1,
+        "kn+m": 1,
+        "m": 2,
+        "m+1": 1
+      },
+      "source_current": {
+        "n+1^{#}": 2,
+        "n+2^{#}": 1,
+        "2n+1^{#}": 1,
+        "3n+1^{#}": 1,
+        "kn+m^{#}": 1,
+        "m^{#}": 2,
+        "m+1^{#}": 1
+      },
+      "target_current": {
+        "n+1": 2,
+        "n+2": 1,
+        "2n+1": 1,
+        "3n+1": 1,
+        "kn+m": 1,
+        "m": 2,
+        "m+1": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 40,
+      "marked_places": [
+        "P0887"
+      ],
+      "current_outcomes": {
+        "P0887": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "G,=t": 1,
+        "\\varGamma,=\\tau": 1
+      },
+      "target_before": {
+        "G": 1,
+        "=t": 1,
+        "\\varGamma": 1,
+        "=\\tau": 1
+      },
+      "source_current": {
+        "G,=t": 1,
+        "\\varGamma,=\\tau": 1
+      },
+      "target_current": {
+        "G": 1,
+        "=t": 1,
+        "\\varGamma": 1,
+        "=\\tau": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 41,
+      "marked_places": [
+        "P0888"
+      ],
+      "current_outcomes": {
+        "P0888": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "m^{ti}": 1,
+        "m-1^{#}": 1,
+        "m^{#}": 1
+      },
+      "target_before": {
+        "m": 2,
+        "m-1": 1
+      },
+      "source_current": {
+        "m^{ti}": 1,
+        "m-1^{#}": 1,
+        "m^{#}": 1
+      },
+      "target_current": {
+        "m": 2,
+        "m-1": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 43,
+      "marked_places": [
+        "P0889"
+      ],
+      "current_outcomes": {
+        "P0889": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "p-1^{#}": 1
+      },
+      "target_before": {
+        "p-1": 1
+      },
+      "source_current": {
+        "p-1^{#}": 1
+      },
+      "target_current": {
+        "p-1": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 47,
+      "marked_places": [
+        "P0890"
+      ],
+      "current_outcomes": {
+        "P0890": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "p^{ta}": 1,
+        "p^{#}": 1
+      },
+      "target_before": {
+        "p": 2
+      },
+      "source_current": {
+        "p^{ta}": 1,
+        "p^{#}": 1
+      },
+      "target_current": {
+        "p": 2
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 48,
+      "marked_places": [
+        "P0891"
+      ],
+      "current_outcomes": {
+        "P0891": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "d^{#}": 3
+      },
+      "target_before": {
+        "d": 3
+      },
+      "source_current": {
+        "d^{#}": 3
+      },
+      "target_current": {
+        "d": 3
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 49,
+      "marked_places": [
+        "P0892"
+      ],
+      "current_outcomes": {
+        "P0892": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "e^{#}": 1,
+        "{\\frac{d}{\\delta}}^{#}": 1
+      },
+      "target_before": {
+        "e": 1,
+        "{\\frac{d}{\\delta}}": 1
+      },
+      "source_current": {
+        "e^{#}": 1,
+        "{\\frac{d}{\\delta}}^{#}": 1
+      },
+      "target_current": {
+        "e": 1,
+        "{\\frac{d}{\\delta}}": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 50,
+      "marked_places": [
+        "P0893"
+      ],
+      "current_outcomes": {
+        "P0893": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "p-1^{ta}": 1,
+        "{\\frac{p-1}{a^\\alpha}}^{#}": 1,
+        "a^{\\alpha\\,#}": 1,
+        "p-1^{#}": 1,
+        "a^{\\alpha-1\\,#}": 1,
+        "{\\frac{p-1}{a}}^{#}": 1,
+        "a^{\\alpha-2},\\a^{\\alpha-3\\,#}": 1
+      },
+      "target_before": {
+        "p-1": 2,
+        "{\\frac{p-1}{a^\\alpha}}": 1,
+        "a^{\\alpha}": 1,
+        "a^{\\alpha-1}": 1,
+        "{\\frac{p-1}{a}}": 1,
+        "a^{\\alpha-2},\\a^{\\alpha-3}": 1
+      },
+      "source_current": {
+        "p-1^{ta}": 1,
+        "{\\frac{p-1}{a^\\alpha}}^{#}": 1,
+        "a^{\\alpha\\,#}": 1,
+        "p-1^{#}": 1,
+        "a^{\\alpha-1\\,#}": 1,
+        "{\\frac{p-1}{a}}^{#}": 1,
+        "a^{\\alpha-2},\\a^{\\alpha-3\\,#}": 1
+      },
+      "target_current": {
+        "p-1": 2,
+        "{\\frac{p-1}{a^\\alpha}}": 1,
+        "a^{\\alpha}": 1,
+        "a^{\\alpha-1}": 1,
+        "{\\frac{p-1}{a}}": 1,
+        "a^{\\alpha-2},\\a^{\\alpha-3}": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 51,
+      "marked_places": [
+        "P0894"
+      ],
+      "current_outcomes": {
+        "P0894": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "{\\frac{p-1}{a}}^{#}": 2
+      },
+      "target_before": {
+        "{\\frac{p-1}{a}}": 2
+      },
+      "source_current": {
+        "{\\frac{p-1}{a}}^{#}": 2
+      },
+      "target_current": {
+        "{\\frac{p-1}{a}}": 2
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 56,
+      "marked_places": [
+        "P0895"
+      ],
+      "current_outcomes": {
+        "P0895": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "A=k": 1
+      },
+      "target_before": {
+        "A": 1,
+        "k": 1
+      },
+      "source_current": {
+        "A=k": 1
+      },
+      "target_current": {
+        "A": 1,
+        "k": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 57,
+      "marked_places": [
+        "P0896"
+      ],
+      "current_outcomes": {
+        "P0896": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "n^{#}": 1
+      },
+      "target_before": {
+        "n": 1
+      },
+      "source_current": {
+        "n^{#}": 1
+      },
+      "target_current": {
+        "n": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 58,
+      "marked_places": [
+        "P0897"
+      ],
+      "current_outcomes": {
+        "P0897": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "\\frac{p-1}{n}^{#}": 1
+      },
+      "target_before": {
+        "\\frac{p-1}{n}": 1
+      },
+      "source_current": {
+        "\\frac{p-1}{n}^{#}": 1
+      },
+      "target_current": {
+        "\\frac{p-1}{n}": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 59,
+      "marked_places": [
+        "P0898"
+      ],
+      "current_outcomes": {
+        "P0898": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "n^{#}": 1,
+        "d^{#}": 1
+      },
+      "target_before": {
+        "n": 1,
+        "d": 1
+      },
+      "source_current": {
+        "n^{#}": 1,
+        "d^{#}": 1
+      },
+      "target_current": {
+        "n": 1,
+        "d": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 61,
+      "marked_places": [
+        "P0899"
+      ],
+      "current_outcomes": {
+        "P0899": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "a\\equiv\\alpha": 1
+      },
+      "target_before": {
+        "a": 1,
+        "\\equiv\\alpha": 1
+      },
+      "source_current": {
+        "a\\equiv\\alpha": 1
+      },
+      "target_current": {
+        "a": 1,
+        "\\equiv\\alpha": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 63,
+      "marked_places": [
+        "P0900"
+      ],
+      "current_outcomes": {
+        "P0900": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "\\frac{t}{m}^{#}": 1
+      },
+      "target_before": {
+        "\\frac{t}{m}": 1
+      },
+      "source_current": {
+        "\\frac{t}{m}^{#}": 1
+      },
+      "target_current": {
+        "\\frac{t}{m}": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 64,
+      "marked_places": [
+        "P0901"
+      ],
+      "current_outcomes": {
+        "P0901": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "\\frac{u}{n}^{#}": 1
+      },
+      "target_before": {
+        "\\frac{u}{n}": 1
+      },
+      "source_current": {
+        "\\frac{u}{n}^{#}": 1
+      },
+      "target_current": {
+        "\\frac{u}{n}": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 144,
+      "marked_places": [
+        "P0905"
+      ],
+      "current_outcomes": {
+        "P0905": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "M(b\\mu\\mu-2a\\mu\\nu-c\\nu\\nu)=2Nr.\\quadQ.\\E.\\D.": 1
+      },
+      "target_before": {
+        "M(b\\mu\\mu-2a\\mu\\nu-c\\nu\\nu)=2Nr.\\quad#": 1
+      },
+      "source_current": {
+        "M(b\\mu\\mu-2a\\mu\\nu-c\\nu\\nu)=2Nr.\\quadQ.\\E.\\D.": 1
+      },
+      "target_current": {
+        "M(b\\mu\\mu-2a\\mu\\nu-c\\nu\\nu)=2Nr.\\quad#": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 145,
+      "marked_places": [
+        "P0906"
+      ],
+      "current_outcomes": {
+        "P0906": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "Q.\\E.\\D.": 1
+      },
+      "target_before": {
+        "#": 1
+      },
+      "source_current": {
+        "Q.\\E.\\D.": 1
+      },
+      "target_current": {
+        "#": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 148,
+      "marked_places": [
+        "P0907"
+      ],
+      "current_outcomes": {
+        "P0907": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "Q.\\E.\\D.": 1
+      },
+      "target_before": {
+        "#": 1
+      },
+      "source_current": {
+        "Q.\\E.\\D.": 1
+      },
+      "target_current": {
+        "#": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 149,
+      "marked_places": [
+        "P0908"
+      ],
+      "current_outcomes": {
+        "P0908": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "Q.\\E.\\D.": 1
+      },
+      "target_before": {
+        "#": 1
+      },
+      "source_current": {
+        "Q.\\E.\\D.": 1
+      },
+      "target_current": {
+        "#": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 217,
+      "marked_places": [
+        "P0911"
+      ],
+      "current_outcomes": {
+        "P0911": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "m(gx\\pmhy)^2#=axx+2bxy+cyy": 1
+      },
+      "target_before": {
+        "m(gx\\pmhy)^2=axx+2bxy+cyy": 1
+      },
+      "source_current": {
+        "m(gx\\pmhy)^2#=axx+2bxy+cyy": 1
+      },
+      "target_current": {
+        "m(gx\\pmhy)^2=axx+2bxy+cyy": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 251,
+      "marked_places": [
+        "P0912"
+      ],
+      "current_outcomes": {
+        "P0912": "exception recorded"
+      },
+      "relation": "exact recorded rewrite",
+      "source_before": {
+        "aa',2ab',ac',2ba',4bb',2bc',ca',2cb',cc',2bb'+2\\Delta,2bb'-2\\Delta": 1
+      },
+      "target_before": {
+        "aa',\\allowbreak2ab',\\allowbreakac',\\allowbreak2ba',\\allowbreak4bb',\\allowbreak2bc',\\allowbreakca',\\allowbreak2cb',\\allowbreakcc',\\allowbreak2bb'+2\\Delta,\\allowbreak2bb'-2\\Delta": 1
+      },
+      "source_current": {
+        "aa^{\\prime},2ab^{\\prime},ac^{\\prime},2ba^{\\prime},4bb^{\\prime},2bc^{\\prime},ca^{\\prime},2cb^{\\prime},cc^{\\prime},2bb^{\\prime}+2\\Delta,2bb^{\\prime}-2\\Delta": 1
+      },
+      "target_current": {
+        "aa^{\\prime},\\allowbreak2ab^{\\prime},\\allowbreakac^{\\prime},\\allowbreak2ba^{\\prime},\\allowbreak4bb^{\\prime},\\allowbreak2bc^{\\prime},\\allowbreakca^{\\prime},\\allowbreak2cb^{\\prime},\\allowbreakcc^{\\prime},\\allowbreak2bb^{\\prime}+2\\Delta,\\allowbreak2bb^{\\prime}-2\\Delta": 1
+      },
+      "source_signature_mapping": [
+        {
+          "before_signature": "aa',2ab',ac',2ba',4bb',2bc',ca',2cb',cc',2bb'+2\\Delta,2bb'-2\\Delta",
+          "after_signature": "aa^{\\prime},2ab^{\\prime},ac^{\\prime},2ba^{\\prime},4bb^{\\prime},2bc^{\\prime},ca^{\\prime},2cb^{\\prime},cc^{\\prime},2bb^{\\prime}+2\\Delta,2bb^{\\prime}-2\\Delta",
+          "multiplicity": 1,
+          "notation_steps": [
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            },
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            },
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            },
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            },
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            },
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            },
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            },
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            },
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            },
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            },
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            }
+          ],
+          "beta_glyph_steps": 0,
+          "beta_primary_place": null
+        }
+      ],
+      "target_signature_mapping": [
+        {
+          "before_signature": "aa',\\allowbreak2ab',\\allowbreakac',\\allowbreak2ba',\\allowbreak4bb',\\allowbreak2bc',\\allowbreakca',\\allowbreak2cb',\\allowbreakcc',\\allowbreak2bb'+2\\Delta,\\allowbreak2bb'-2\\Delta",
+          "after_signature": "aa^{\\prime},\\allowbreak2ab^{\\prime},\\allowbreakac^{\\prime},\\allowbreak2ba^{\\prime},\\allowbreak4bb^{\\prime},\\allowbreak2bc^{\\prime},\\allowbreakca^{\\prime},\\allowbreak2cb^{\\prime},\\allowbreakcc^{\\prime},\\allowbreak2bb^{\\prime}+2\\Delta,\\allowbreak2bb^{\\prime}-2\\Delta",
+          "multiplicity": 1,
+          "notation_steps": [
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            },
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            },
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            },
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            },
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            },
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            },
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            },
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            },
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            },
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            },
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            }
+          ],
+          "beta_glyph_steps": 0,
+          "beta_primary_place": null
+        }
+      ],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 253,
+      "marked_places": [
+        "P0913"
+      ],
+      "current_outcomes": {
+        "P0913": "exception recorded"
+      },
+      "relation": "exact recorded rewrite",
+      "source_before": {
+        "a,2b,c;\\a',2b',c'": 1
+      },
+      "target_before": {
+        "a,\\allowbreak2b,\\allowbreakc;\\allowbreak\\a',\\allowbreak2b',\\allowbreakc'": 1
+      },
+      "source_current": {
+        "a,2b,c;\\a^{\\prime},2b^{\\prime},c^{\\prime}": 1
+      },
+      "target_current": {
+        "a,\\allowbreak2b,\\allowbreakc;\\allowbreak\\a^{\\prime},\\allowbreak2b^{\\prime},\\allowbreakc^{\\prime}": 1
+      },
+      "source_signature_mapping": [
+        {
+          "before_signature": "a,2b,c;\\a',2b',c'",
+          "after_signature": "a,2b,c;\\a^{\\prime},2b^{\\prime},c^{\\prime}",
+          "multiplicity": 1,
+          "notation_steps": [
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            },
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            },
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            }
+          ],
+          "beta_glyph_steps": 0,
+          "beta_primary_place": null
+        }
+      ],
+      "target_signature_mapping": [
+        {
+          "before_signature": "a,\\allowbreak2b,\\allowbreakc;\\allowbreak\\a',\\allowbreak2b',\\allowbreakc'",
+          "after_signature": "a,\\allowbreak2b,\\allowbreakc;\\allowbreak\\a^{\\prime},\\allowbreak2b^{\\prime},\\allowbreakc^{\\prime}",
+          "multiplicity": 1,
+          "notation_steps": [
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            },
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            },
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            }
+          ],
+          "beta_glyph_steps": 0,
+          "beta_primary_place": null
+        }
+      ],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 285,
+      "marked_places": [
+        "P0914"
+      ],
+      "current_outcomes": {
+        "P0914": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "\\begin{aligned}N&=1\\quad(#\\nu=0)#N=2^{\\nu-1}\\(#\\nu>0)\\\\P&=p^\\pi\\quad(#\\tfrac{D}{aa}#p)#\\\\P&=(p-1)p^{\\pi-1}\\quad(#\\tfrac{D}{aa}#p#)#\\\\P&=(p-2)p^{\\pi-1}\\quad(#\\tfrac{D}{aa}#p\\\\&\\qquad#p#)\\end{aligned}": 1
+      },
+      "target_before": {
+        "\\begin{aligned}N&=1\\quad(#\\nu=0)#N=2^{\\nu-1}\\(#\\nu>0)\\\\P&=p^\\pi\\quad(#\\tfrac{D}{aa}#p#)#\\\\P&=(p-1)p^{\\pi-1}\\quad(#\\tfrac{D}{aa}#p#)#\\\\P&=(p-2)p^{\\pi-1}\\quad(#\\tfrac{D}{aa}#p\\\\&\\qquad#p#)\\end{aligned}": 1
+      },
+      "source_current": {
+        "\\begin{aligned}N&=1\\quad(#\\nu=0)#N=2^{\\nu-1}\\(#\\nu>0)\\\\P&=p^\\pi\\quad(#\\tfrac{D}{aa}#p)#\\\\P&=(p-1)p^{\\pi-1}\\quad(#\\tfrac{D}{aa}#p#)#\\\\P&=(p-2)p^{\\pi-1}\\quad(#\\tfrac{D}{aa}#p\\\\&\\qquad#p#)\\end{aligned}": 1
+      },
+      "target_current": {
+        "\\begin{aligned}N&=1\\quad(#\\nu=0)#N=2^{\\nu-1}\\(#\\nu>0)\\\\P&=p^\\pi\\quad(#\\tfrac{D}{aa}#p#)#\\\\P&=(p-1)p^{\\pi-1}\\quad(#\\tfrac{D}{aa}#p#)#\\\\P&=(p-2)p^{\\pi-1}\\quad(#\\tfrac{D}{aa}#p\\\\&\\qquad#p#)\\end{aligned}": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 286,
+      "marked_places": [
+        "P0915"
+      ],
+      "current_outcomes": {
+        "P0915": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "\\begin{aligned}\\mathfrakn&=1\\(#\\tfrac{4D}{AA}\\equiv1,\\#\\,8),#\\\\\\mathfrakn&=2\\(#\\tfrac{D}{AA}#),#\\\\\\mathfrakn&=3\\(#\\tfrac{4D}{AA}\\equiv5,\\#\\,8);#\\\\\\mathfraka&=\\mathfrakA\\(#\\mathfrakA#\\tfrac{4D}{AA}#),#\\\\\\mathfraka&=\\mathfrakA\\pm1\\(#\\mathfrakA#\\tfrac{4D}{AA}#\\\\&\\qquad#\\\\&\\qquad#\\tfrac{4D}{AA}#\\\\&\\qquad#\\mathfrakA)\\end{aligned}": 1
+      },
+      "target_before": {
+        "\\begin{aligned}\\mathfrakn&=1\\(#\\tfrac{4D}{AA}\\equiv1,\\#\\,8),#\\\\\\mathfrakn&=2\\(#\\tfrac{D}{AA}#),#\\\\\\mathfrakn&=3\\(#\\tfrac{4D}{AA}\\equiv5,\\#\\,8);#\\\\\\mathfraka&=\\mathfrakA\\(#\\mathfrakA#\\tfrac{4D}{AA}#),#\\\\\\mathfraka&=\\mathfrakA\\pm1\\(#\\mathfrakA#\\tfrac{4D}{AA}#\\\\&\\qquad#\\\\&\\qquad#\\tfrac{4D}{AA}#\\\\&\\qquad#\\mathfrakA#)\\end{aligned}": 1
+      },
+      "source_current": {
+        "\\begin{aligned}\\mathfrakn&=1\\(#\\tfrac{4D}{AA}\\equiv1,\\#\\,8),#\\\\\\mathfrakn&=2\\(#\\tfrac{D}{AA}#),#\\\\\\mathfrakn&=3\\(#\\tfrac{4D}{AA}\\equiv5,\\#\\,8);#\\\\\\mathfraka&=\\mathfrakA\\(#\\mathfrakA#\\tfrac{4D}{AA}#),#\\\\\\mathfraka&=\\mathfrakA\\pm1\\(#\\mathfrakA#\\tfrac{4D}{AA}#\\\\&\\qquad#\\\\&\\qquad#\\tfrac{4D}{AA}#\\\\&\\qquad#\\mathfrakA)\\end{aligned}": 1
+      },
+      "target_current": {
+        "\\begin{aligned}\\mathfrakn&=1\\(#\\tfrac{4D}{AA}\\equiv1,\\#\\,8),#\\\\\\mathfrakn&=2\\(#\\tfrac{D}{AA}#),#\\\\\\mathfrakn&=3\\(#\\tfrac{4D}{AA}\\equiv5,\\#\\,8);#\\\\\\mathfraka&=\\mathfrakA\\(#\\mathfrakA#\\tfrac{4D}{AA}#),#\\\\\\mathfraka&=\\mathfrakA\\pm1\\(#\\mathfrakA#\\tfrac{4D}{AA}#\\\\&\\qquad#\\\\&\\qquad#\\tfrac{4D}{AA}#\\\\&\\qquad#\\mathfrakA#)\\end{aligned}": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 381,
+      "marked_places": [
+        "P0916"
+      ],
+      "current_outcomes": {
+        "P0916": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "a^{#}": 1
+      },
+      "target_before": {
+        "a": 1
+      },
+      "source_current": {
+        "a^{#}": 1
+      },
+      "target_current": {
+        "a": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 382,
+      "marked_places": [
+        "P0917"
+      ],
+      "current_outcomes": {
+        "P0917": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "a^{#}": 1
+      },
+      "target_before": {
+        "a": 1
+      },
+      "source_current": {
+        "a^{#}": 1
+      },
+      "target_current": {
+        "a": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 387,
+      "marked_places": [
+        "P0918"
+      ],
+      "current_outcomes": {
+        "P0918": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "k^{#}": 1
+      },
+      "target_before": {
+        "k": 1
+      },
+      "source_current": {
+        "k^{#}": 1
+      },
+      "target_current": {
+        "k": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 388,
+      "marked_places": [
+        "P0919"
+      ],
+      "current_outcomes": {
+        "P0919": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "k^{#}": 1
+      },
+      "target_before": {
+        "k": 1
+      },
+      "source_current": {
+        "k^{#}": 1
+      },
+      "target_current": {
+        "k": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 418,
+      "marked_places": [
+        "P0921"
+      ],
+      "current_outcomes": {
+        "P0921": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "p^{#}": 3,
+        "17^{#}": 1
+      },
+      "target_before": {
+        "p": 3,
+        "17": 1
+      },
+      "source_current": {
+        "p^{#}": 3,
+        "17^{#}": 1
+      },
+      "target_current": {
+        "p": 3,
+        "17": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 419,
+      "marked_places": [
+        "P0922"
+      ],
+      "current_outcomes": {
+        "P0922": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "n^{#}": 1,
+        "m^{#}": 1
+      },
+      "target_before": {
+        "n": 1,
+        "m": 1
+      },
+      "source_current": {
+        "n^{#}": 1,
+        "m^{#}": 1
+      },
+      "target_current": {
+        "n": 1,
+        "m": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 420,
+      "marked_places": [
+        "P0923"
+      ],
+      "current_outcomes": {
+        "P0923": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "\\lambda^{tae}": 1
+      },
+      "target_before": {
+        "\\lambda": 1
+      },
+      "source_current": {
+        "\\lambda^{tae}": 1
+      },
+      "target_current": {
+        "\\lambda": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 423,
+      "marked_places": [
+        "P0924"
+      ],
+      "current_outcomes": {
+        "P0924": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "n-1^{tae}": 1
+      },
+      "target_before": {
+        "n-1": 1
+      },
+      "source_current": {
+        "n-1^{tae}": 1
+      },
+      "target_current": {
+        "n-1": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 424,
+      "marked_places": [
+        "P0925"
+      ],
+      "current_outcomes": {
+        "P0925": "exception recorded"
+      },
+      "relation": "exact recorded rewrite",
+      "source_before": {
+        "\\alpha^{#}": 1,
+        "\\beta^{#}": 1,
+        "\\alpha^{#},\\allowbreak\\beta^{#},\\allowbreak\\gamma^{#}": 1
+      },
+      "target_before": {
+        "\\alpha,\\allowbreak\\beta,\\allowbreak\\gamma": 1,
+        "\\alpha": 1,
+        "\\beta": 1
+      },
+      "source_current": {
+        "\\alpha^{#}": 1,
+        "\\varbeta^{#}": 1,
+        "\\alpha^{#},\\allowbreak\\varbeta^{#},\\allowbreak\\gamma^{#}": 1
+      },
+      "target_current": {
+        "\\alpha,\\allowbreak\\varbeta,\\allowbreak\\gamma": 1,
+        "\\alpha": 1,
+        "\\varbeta": 1
+      },
+      "source_signature_mapping": [
+        {
+          "before_signature": "\\beta^{#}",
+          "after_signature": "\\varbeta^{#}",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0862"
+        },
+        {
+          "before_signature": "\\alpha^{#},\\allowbreak\\beta^{#},\\allowbreak\\gamma^{#}",
+          "after_signature": "\\alpha^{#},\\allowbreak\\varbeta^{#},\\allowbreak\\gamma^{#}",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0862"
+        }
+      ],
+      "target_signature_mapping": [
+        {
+          "before_signature": "\\alpha,\\allowbreak\\beta,\\allowbreak\\gamma",
+          "after_signature": "\\alpha,\\allowbreak\\varbeta,\\allowbreak\\gamma",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0862"
+        },
+        {
+          "before_signature": "\\beta",
+          "after_signature": "\\varbeta",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0862"
+        }
+      ],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 425,
+      "marked_places": [
+        "P0926"
+      ],
+      "current_outcomes": {
+        "P0926": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "[\\lambda],[\\lambdag],[\\lambdagg]\\ldots[\\lambdag^{n-2}]\\quad#\\quad\\Omega": 1,
+        "\\begin{gathered}[\\lambda],[\\lambdah],[\\lambdahh]\\ldots[\\lambdah^{f-1}]\\\\#\\quad[\\lambda],[\\lambdaH],[\\lambdaH^2]\\ldots[\\lambdaH^{f-1}]\\end{gathered}": 1
+      },
+      "target_before": {
+        "\\relax[\\lambda],[\\lambdag],[\\lambdagg]\\ldots[\\lambdag^{n-2}]\\quad#\\quad\\Omega": 1,
+        "\\begin{gathered}\\relax[\\lambda],[\\lambdah],[\\lambdahh]\\ldots[\\lambdah^{f-1}]\\\\#\\quad[\\lambda],[\\lambdaH],[\\lambdaH^2]\\ldots[\\lambdaH^{f-1}]\\end{gathered}": 1
+      },
+      "source_current": {
+        "[\\lambda],[\\lambdag],[\\lambdagg]\\ldots[\\lambdag^{n-2}]\\quad#\\quad\\Omega": 1,
+        "\\begin{gathered}[\\lambda],[\\lambdah],[\\lambdahh]\\ldots[\\lambdah^{f-1}]\\\\#\\quad[\\lambda],[\\lambdaH],[\\lambdaH^2]\\ldots[\\lambdaH^{f-1}]\\end{gathered}": 1
+      },
+      "target_current": {
+        "\\relax[\\lambda],[\\lambdag],[\\lambdagg]\\ldots[\\lambdag^{n-2}]\\quad#\\quad\\Omega": 1,
+        "\\begin{gathered}\\relax[\\lambda],[\\lambdah],[\\lambdahh]\\ldots[\\lambdah^{f-1}]\\\\#\\quad[\\lambda],[\\lambdaH],[\\lambdaH^2]\\ldots[\\lambdaH^{f-1}]\\end{gathered}": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 429,
+      "marked_places": [
+        "P0927"
+      ],
+      "current_outcomes": {
+        "P0927": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "e-1^{#}": 1
+      },
+      "target_before": {
+        "e-1": 1
+      },
+      "source_current": {
+        "e-1^{#}": 1
+      },
+      "target_current": {
+        "e-1": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 430,
+      "marked_places": [
+        "P0928"
+      ],
+      "current_outcomes": {
+        "P0928": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "e-1^{#}": 1
+      },
+      "target_before": {
+        "e-1": 1
+      },
+      "source_current": {
+        "e-1^{#}": 1
+      },
+      "target_current": {
+        "e-1": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 432,
+      "marked_places": [
+        "P0929"
+      ],
+      "current_outcomes": {
+        "P0929": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "(f,g),\\allowbreak(f,kg)": 1,
+        "(f,p),\\allowbreak(f,kp)": 1
+      },
+      "target_before": {
+        "(f,g)": 1,
+        "(f,kg)": 1,
+        "(f,p)": 1,
+        "(f,kp)": 1
+      },
+      "source_current": {
+        "(f,g),\\allowbreak(f,kg)": 1,
+        "(f,p),\\allowbreak(f,kp)": 1
+      },
+      "target_current": {
+        "(f,g)": 1,
+        "(f,kg)": 1,
+        "(f,p)": 1,
+        "(f,kp)": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 434,
+      "marked_places": [
+        "P0930"
+      ],
+      "current_outcomes": {
+        "P0930": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "\\alpha+1^{#},\\allowbreak\\alpha+2^{#},\\allowbreak\\alpha+3^{#}": 1,
+        "\\mu+1^{#},\\allowbreak\\alpha+\\mu+1^{#},\\allowbreak2\\alpha+\\mu+1^{#}\\ldots\\nu\\alpha+\\mu+1^{#}": 1
+      },
+      "target_before": {
+        "\\alpha+1,\\allowbreak\\alpha+2,\\allowbreak\\alpha+3": 1,
+        "\\mu+1,\\allowbreak\\alpha+\\mu+1,\\allowbreak2\\alpha+\\mu+1\\ldots\\nu\\alpha+\\mu+1": 1
+      },
+      "source_current": {
+        "\\alpha+1^{#},\\allowbreak\\alpha+2^{#},\\allowbreak\\alpha+3^{#}": 1,
+        "\\mu+1^{#},\\allowbreak\\alpha+\\mu+1^{#},\\allowbreak2\\alpha+\\mu+1^{#}\\ldots\\nu\\alpha+\\mu+1^{#}": 1
+      },
+      "target_current": {
+        "\\alpha+1,\\allowbreak\\alpha+2,\\allowbreak\\alpha+3": 1,
+        "\\mu+1,\\allowbreak\\alpha+\\mu+1,\\allowbreak2\\alpha+\\mu+1\\ldots\\nu\\alpha+\\mu+1": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 435,
+      "marked_places": [
+        "P0931"
+      ],
+      "current_outcomes": {
+        "P0931": "exception recorded"
+      },
+      "relation": "exact recorded rewrite",
+      "source_before": {
+        "\\beta^{#}": 1
+      },
+      "target_before": {
+        "\\beta": 1
+      },
+      "source_current": {
+        "\\varbeta^{#}": 1
+      },
+      "target_current": {
+        "\\varbeta": 1
+      },
+      "source_signature_mapping": [
+        {
+          "before_signature": "\\beta^{#}",
+          "after_signature": "\\varbeta^{#}",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0868"
+        }
+      ],
+      "target_signature_mapping": [
+        {
+          "before_signature": "\\beta",
+          "after_signature": "\\varbeta",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0868"
+        }
+      ],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 437,
+      "marked_places": [
+        "P0932"
+      ],
+      "current_outcomes": {
+        "P0932": "exception recorded"
+      },
+      "relation": "exact recorded rewrite",
+      "source_before": {
+        "\\alpha^{#}": 1,
+        "\\beta^{#}": 1
+      },
+      "target_before": {
+        "\\alpha": 1,
+        "\\beta": 1
+      },
+      "source_current": {
+        "\\alpha^{#}": 1,
+        "\\varbeta^{#}": 1
+      },
+      "target_current": {
+        "\\alpha": 1,
+        "\\varbeta": 1
+      },
+      "source_signature_mapping": [
+        {
+          "before_signature": "\\beta^{#}",
+          "after_signature": "\\varbeta^{#}",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0869"
+        }
+      ],
+      "target_signature_mapping": [
+        {
+          "before_signature": "\\beta",
+          "after_signature": "\\varbeta",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0869"
+        }
+      ],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 438,
+      "marked_places": [
+        "P0933"
+      ],
+      "current_outcomes": {
+        "P0933": "exception recorded"
+      },
+      "relation": "exact recorded rewrite",
+      "source_before": {
+        "\\beta^{#}": 1,
+        "\\gamma^{#}": 3,
+        "\\zeta^{#}": 1
+      },
+      "target_before": {
+        "\\beta": 1,
+        "\\gamma": 3,
+        "\\zeta": 1
+      },
+      "source_current": {
+        "\\varbeta^{#}": 1,
+        "\\gamma^{#}": 3,
+        "\\zeta^{#}": 1
+      },
+      "target_current": {
+        "\\varbeta": 1,
+        "\\gamma": 3,
+        "\\zeta": 1
+      },
+      "source_signature_mapping": [
+        {
+          "before_signature": "\\beta^{#}",
+          "after_signature": "\\varbeta^{#}",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0870"
+        }
+      ],
+      "target_signature_mapping": [
+        {
+          "before_signature": "\\beta",
+          "after_signature": "\\varbeta",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0870"
+        }
+      ],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 439,
+      "marked_places": [
+        "P0934"
+      ],
+      "current_outcomes": {
+        "P0934": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "\\zeta^{#}": 1
+      },
+      "target_before": {
+        "\\zeta": 1
+      },
+      "source_current": {
+        "\\zeta^{#}": 1
+      },
+      "target_current": {
+        "\\zeta": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 448,
+      "marked_places": [
+        "P0935"
+      ],
+      "current_outcomes": {
+        "P0935": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "m^{#}": 1
+      },
+      "target_before": {
+        "m": 1
+      },
+      "source_current": {
+        "m^{#}": 1
+      },
+      "target_current": {
+        "m": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 453,
+      "marked_places": [
+        "P0936"
+      ],
+      "current_outcomes": {
+        "P0936": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "27^{#}": 2
+      },
+      "target_before": {
+        "27": 2
+      },
+      "source_current": {
+        "27^{#}": 2
+      },
+      "target_current": {
+        "27": 2
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 455,
+      "marked_places": [
+        "P0937"
+      ],
+      "current_outcomes": {
+        "P0937": "exception recorded"
+      },
+      "relation": "exact recorded rewrite",
+      "source_before": {
+        "e^{#}": 1,
+        "1+R^\\lambda+R^{2\\lambda}\\ldots+R^{\\lambda(e-1)}\\#\\=0": 1,
+        "\\beta^{#}": 1
+      },
+      "target_before": {
+        "e": 1,
+        "1+R^\\lambda+R^{2\\lambda}\\ldots+R^{\\lambda(e-1)}\\=0": 1,
+        "\\beta": 1
+      },
+      "source_current": {
+        "e^{#}": 1,
+        "1+R^\\lambda+R^{2\\lambda}\\ldots+R^{\\lambda(e-1)}\\#\\=0": 1,
+        "\\varbeta^{#}": 1
+      },
+      "target_current": {
+        "e": 1,
+        "1+R^\\lambda+R^{2\\lambda}\\ldots+R^{\\lambda(e-1)}\\=0": 1,
+        "\\varbeta": 1
+      },
+      "source_signature_mapping": [
+        {
+          "before_signature": "\\beta^{#}",
+          "after_signature": "\\varbeta^{#}",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0874"
+        }
+      ],
+      "target_signature_mapping": [
+        {
+          "before_signature": "\\beta",
+          "after_signature": "\\varbeta",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0874"
+        }
+      ],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 456,
+      "marked_places": [
+        "P0938"
+      ],
+      "current_outcomes": {
+        "P0938": "exception recorded"
+      },
+      "relation": "exact recorded rewrite",
+      "source_before": {
+        "\\beta^{#}": 2
+      },
+      "target_before": {
+        "\\beta": 2
+      },
+      "source_current": {
+        "\\varbeta^{#}": 2
+      },
+      "target_current": {
+        "\\varbeta": 2
+      },
+      "source_signature_mapping": [
+        {
+          "before_signature": "\\beta^{#}",
+          "after_signature": "\\varbeta^{#}",
+          "multiplicity": 2,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0875"
+        }
+      ],
+      "target_signature_mapping": [
+        {
+          "before_signature": "\\beta",
+          "after_signature": "\\varbeta",
+          "multiplicity": 2,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0875"
+        }
+      ],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 457,
+      "marked_places": [
+        "P0939"
+      ],
+      "current_outcomes": {
+        "P0939": "exception recorded"
+      },
+      "relation": "exact recorded rewrite",
+      "source_before": {
+        "\\beta^{#}": 1,
+        "i.\\e.": 1
+      },
+      "target_before": {
+        "\\beta": 1,
+        "#": 1
+      },
+      "source_current": {
+        "\\varbeta^{#}": 1,
+        "i.\\e.": 1
+      },
+      "target_current": {
+        "\\varbeta": 1,
+        "#": 1
+      },
+      "source_signature_mapping": [
+        {
+          "before_signature": "\\beta^{#}",
+          "after_signature": "\\varbeta^{#}",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0876"
+        }
+      ],
+      "target_signature_mapping": [
+        {
+          "before_signature": "\\beta",
+          "after_signature": "\\varbeta",
+          "multiplicity": 1,
+          "notation_steps": [],
+          "beta_glyph_steps": 1,
+          "beta_primary_place": "P0876"
+        }
+      ],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 458,
+      "marked_places": [
+        "P0940"
+      ],
+      "current_outcomes": {
+        "P0940": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "e.\\g.": 1
+      },
+      "target_before": {
+        "#": 1
+      },
+      "source_current": {
+        "e.\\g.": 1
+      },
+      "target_current": {
+        "#": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 459,
+      "marked_places": [
+        "P0941"
+      ],
+      "current_outcomes": {
+        "P0941": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "n-1^{#}": 1,
+        "i.\\e.": 1
+      },
+      "target_before": {
+        "n-1": 1,
+        "#": 1
+      },
+      "source_current": {
+        "n-1^{#}": 1,
+        "i.\\e.": 1
+      },
+      "target_current": {
+        "n-1": 1,
+        "#": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 462,
+      "marked_places": [
+        "P0942"
+      ],
+      "current_outcomes": {
+        "P0942": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "n-1^{#}": 1
+      },
+      "target_before": {
+        "n-1": 1
+      },
+      "source_current": {
+        "n-1^{#}": 1
+      },
+      "target_current": {
+        "n-1": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 463,
+      "marked_places": [
+        "P0943"
+      ],
+      "current_outcomes": {
+        "P0943": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "Y=0\\quadi.\\e.": 1
+      },
+      "target_before": {
+        "Y=0\\quad#": 1
+      },
+      "source_current": {
+        "Y=0\\quadi.\\e.": 1
+      },
+      "target_current": {
+        "Y=0\\quad#": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 467,
+      "marked_places": [
+        "P0944"
+      ],
+      "current_outcomes": {
+        "P0944": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "e.\\g.": 1,
+        "e.g.": 1
+      },
+      "target_before": {
+        "#": 2
+      },
+      "source_current": {
+        "e.\\g.": 1,
+        "e.g.": 1
+      },
+      "target_current": {
+        "#": 2
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 468,
+      "marked_places": [
+        "P0945"
+      ],
+      "current_outcomes": {
+        "P0945": "exception recorded"
+      },
+      "relation": "exact recorded rewrite",
+      "source_before": {
+        "a^{#}": 1,
+        "p^{#},\\allowbreakp'^{#}": 1
+      },
+      "target_before": {
+        "a": 1,
+        "p,\\allowbreakp'": 1
+      },
+      "source_current": {
+        "a^{#}": 1,
+        "p^{#},\\allowbreakp^{\\prime#}": 1
+      },
+      "target_current": {
+        "a": 1,
+        "p,\\allowbreakp^{\\prime}": 1
+      },
+      "source_signature_mapping": [
+        {
+          "before_signature": "p^{#},\\allowbreakp'^{#}",
+          "after_signature": "p^{#},\\allowbreakp^{\\prime#}",
+          "multiplicity": 1,
+          "notation_steps": [
+            {
+              "old": "'^{#}",
+              "new": "^{\\prime#}",
+              "family": "p1"
+            }
+          ],
+          "beta_glyph_steps": 0,
+          "beta_primary_place": null
+        }
+      ],
+      "target_signature_mapping": [
+        {
+          "before_signature": "p,\\allowbreakp'",
+          "after_signature": "p,\\allowbreakp^{\\prime}",
+          "multiplicity": 1,
+          "notation_steps": [
+            {
+              "old": "'",
+              "new": "^{\\prime}",
+              "family": "p1"
+            }
+          ],
+          "beta_glyph_steps": 0,
+          "beta_primary_place": null
+        }
+      ],
+      "matches_exactly": true
+    },
+    {
+      "edition": "german",
+      "scan_page": 470,
+      "marked_places": [
+        "P0946"
+      ],
+      "current_outcomes": {
+        "P0946": "exception recorded"
+      },
+      "relation": "identity of full residual Counters",
+      "source_before": {
+        "17^{#}": 1
+      },
+      "target_before": {
+        "17": 1
+      },
+      "source_current": {
+        "17^{#}": 1
+      },
+      "target_current": {
+        "17": 1
+      },
+      "source_signature_mapping": [],
+      "target_signature_mapping": [],
+      "matches_exactly": true
+    }
+  ]
+}

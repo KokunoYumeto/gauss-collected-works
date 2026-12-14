@@ -3,67 +3,67 @@
 \textsc{Aufgabe.} \emph{Gegeben ist eine Folge von Formen, in der jede ihrer Vorgängerin nach rechts benachbart ist. Gesucht ist eine eigentliche Transformation der ersten Form in eine beliebige Form der Folge.}
 
 \SourceLeaf{158}
-\emph{Lösung.} Die Formen seien $(a,b,a')=F$; $(a',b',a'')=F'$; $(a'',b'',a''')=F''$; $(a''',b''',a'''')=F'''$ usw. Wir bezeichnen $\frac{b+b'}{a'}$, $\frac{b'+b''}{a''}$, $\frac{b''+b'''}{a'''}$ usw. jeweils mit $h',h'',h'''$ usw. Die Unbestimmten der Formen $F,F',F''$ usw. seien $x,y$; $x',y'$; $x'',y''$ usw. Wir nehmen an, dass $F$ übergeht
+\emph{Lösung.} Die Formen seien $(a,b,a^{\prime})=F$; $(a^{\prime},b^{\prime},a^{\prime\prime})=F^{\prime}$; $(a^{\prime\prime},b^{\prime\prime},a^{\prime\prime\prime})=F^{\prime\prime}$; $(a^{\prime\prime\prime},b^{\prime\prime\prime},a^{\prime\prime\prime\prime})=F^{\prime\prime\prime}$ usw. Wir bezeichnen $\frac{b+b^{\prime}}{a^{\prime}}$, $\frac{b^{\prime}+b^{\prime\prime}}{a^{\prime\prime}}$, $\frac{b^{\prime\prime}+b^{\prime\prime\prime}}{a^{\prime\prime\prime}}$ usw. jeweils mit $h^{\prime},h^{\prime\prime},h^{\prime\prime\prime}$ usw. Die Unbestimmten der Formen $F,F^{\prime},F^{\prime\prime}$ usw. seien $x,y$; $x^{\prime},y^{\prime}$; $x^{\prime\prime},y^{\prime\prime}$ usw. Wir nehmen an, dass $F$ übergeht
 \[
 \begin{array}{ll@{\qquad}l@{\qquad}l}
-\text{in }F'&\text{bei}&x=\alpha'x'+\beta'y',&y=\gamma'x'+\delta'y'\\
-F''&\ldots&x=\alpha''x''+\beta''y'',&y=\gamma''x''+\delta''y''\\
-F'''&\ldots&x=\alpha'''x'''+\beta'''y''',&y=\gamma'''x'''+\delta'''y'''\\
+\text{in }F^{\prime}&\text{bei}&x=\alpha^{\prime}x^{\prime}+\beta^{\prime}y^{\prime},&y=\gamma^{\prime}x^{\prime}+\delta^{\prime}y^{\prime}\\
+F^{\prime\prime}&\ldots&x=\alpha^{\prime\prime}x^{\prime\prime}+\beta^{\prime\prime}y^{\prime\prime},&y=\gamma^{\prime\prime}x^{\prime\prime}+\delta^{\prime\prime}y^{\prime\prime}\\
+F^{\prime\prime\prime}&\ldots&x=\alpha^{\prime\prime\prime}x^{\prime\prime\prime}+\beta^{\prime\prime\prime}y^{\prime\prime\prime},&y=\gamma^{\prime\prime\prime}x^{\prime\prime\prime}+\delta^{\prime\prime\prime}y^{\prime\prime\prime}\\
 &&\text{usw.}&
 \end{array}
 \]
 {\small\setlength{\arraycolsep}{3pt}
 \[
 \begin{array}{l@{\enspace}l@{\enspace}l}
-\text{Da nun }F\text{ in }F'\text{ übergeht bei}&x=-y',&y=x'+h'y'\\
-\hfill F'\text{ in }F''\text{ bei}&x'=-y'',&y'=x''+h''y''\\
-\hfill F''\text{ in }F'''\text{ bei}&x''=-y''',&y''=x'''+h'''y'''\text{ usw. (Artikel\ 160)}
+\text{Da nun }F\text{ in }F^{\prime}\text{ übergeht bei}&x=-y^{\prime},&y=x^{\prime}+h^{\prime}y^{\prime}\\
+\hfill F^{\prime}\text{ in }F^{\prime\prime}\text{ bei}&x^{\prime}=-y^{\prime\prime},&y^{\prime}=x^{\prime\prime}+h^{\prime\prime}y^{\prime\prime}\\
+\hfill F^{\prime\prime}\text{ in }F^{\prime\prime\prime}\text{ bei}&x^{\prime\prime}=-y^{\prime\prime\prime},&y^{\prime\prime}=x^{\prime\prime\prime}+h^{\prime\prime\prime}y^{\prime\prime\prime}\text{ usw. (Artikel\ 160)}
 \end{array}
 \]
 }
 so ergibt sich leicht folgender Algorithmus (Artikel 159):
 \[
 \begin{array}{ll@{\qquad}ll}
-\alpha'=0&\beta'=-1&\gamma'=1&\delta'=h'\\
-\alpha''=\beta'&\beta''=h''\beta'-\alpha'&\gamma''=\delta'&\delta''=h''\delta'-\gamma'\\
-\alpha'''=\beta''&\beta'''=h'''\beta''-\alpha''&\gamma'''=\delta''&\delta'''=h'''\delta''-\gamma''\\
-\alpha''''=\beta'''&\beta''''=h''''\beta'''-\alpha'''&\gamma''''=\delta'''&\delta''''=h''''\delta'''-\gamma'''\\
+\alpha^{\prime}=0&\beta^{\prime}=-1&\gamma^{\prime}=1&\delta^{\prime}=h^{\prime}\\
+\alpha^{\prime\prime}=\beta^{\prime}&\beta^{\prime\prime}=h^{\prime\prime}\beta^{\prime}-\alpha^{\prime}&\gamma^{\prime\prime}=\delta^{\prime}&\delta^{\prime\prime}=h^{\prime\prime}\delta^{\prime}-\gamma^{\prime}\\
+\alpha^{\prime\prime\prime}=\beta^{\prime\prime}&\beta^{\prime\prime\prime}=h^{\prime\prime\prime}\beta^{\prime\prime}-\alpha^{\prime\prime}&\gamma^{\prime\prime\prime}=\delta^{\prime\prime}&\delta^{\prime\prime\prime}=h^{\prime\prime\prime}\delta^{\prime\prime}-\gamma^{\prime\prime}\\
+\alpha^{\prime\prime\prime\prime}=\beta^{\prime\prime\prime}&\beta^{\prime\prime\prime\prime}=h^{\prime\prime\prime\prime}\beta^{\prime\prime\prime}-\alpha^{\prime\prime\prime}&\gamma^{\prime\prime\prime\prime}=\delta^{\prime\prime\prime}&\delta^{\prime\prime\prime\prime}=h^{\prime\prime\prime\prime}\delta^{\prime\prime\prime}-\gamma^{\prime\prime\prime}\\
 &\text{usw.}&&
 \end{array}
 \]
 oder
 \[
 \begin{array}{ll@{\qquad}ll}
-\alpha'=0&\beta'=-1&\gamma'=1&\delta'=h'\\
-\alpha''=\beta'&\beta''=h''\beta'&\gamma''=\delta'&\delta''=h''\delta'-1\\
-\alpha'''=\beta''&\beta'''=h'''\beta''-\beta'&\gamma'''=\delta''&\delta'''=h'''\delta''-\delta'\\
-\alpha''''=\beta'''&\beta''''=h''''\beta'''-\beta''&\gamma''''=\delta'''&\delta''''=h''''\delta'''-\delta''\\
+\alpha^{\prime}=0&\beta^{\prime}=-1&\gamma^{\prime}=1&\delta^{\prime}=h^{\prime}\\
+\alpha^{\prime\prime}=\beta^{\prime}&\beta^{\prime\prime}=h^{\prime\prime}\beta^{\prime}&\gamma^{\prime\prime}=\delta^{\prime}&\delta^{\prime\prime}=h^{\prime\prime}\delta^{\prime}-1\\
+\alpha^{\prime\prime\prime}=\beta^{\prime\prime}&\beta^{\prime\prime\prime}=h^{\prime\prime\prime}\beta^{\prime\prime}-\beta^{\prime}&\gamma^{\prime\prime\prime}=\delta^{\prime\prime}&\delta^{\prime\prime\prime}=h^{\prime\prime\prime}\delta^{\prime\prime}-\delta^{\prime}\\
+\alpha^{\prime\prime\prime\prime}=\beta^{\prime\prime\prime}&\beta^{\prime\prime\prime\prime}=h^{\prime\prime\prime\prime}\beta^{\prime\prime\prime}-\beta^{\prime\prime}&\gamma^{\prime\prime\prime\prime}=\delta^{\prime\prime\prime}&\delta^{\prime\prime\prime\prime}=h^{\prime\prime\prime\prime}\delta^{\prime\prime\prime}-\delta^{\prime\prime}\\
 &\text{usw.}&&
 \end{array}
 \]
 
 Dass alle diese Transformationen eigentlich sind, folgt ohne Mühe sowohl aus ihrer Konstruktion als auch aus Artikel 159.
 
-Dieser sehr einfache und für die Rechnung praktische Algorithmus ist dem in Artikel 27 beschriebenen Algorithmus analog und lässt sich auch auf ihn zurückführen\HistoricalNote{*)}{In der Bezeichnung von Artikel 27 gilt nämlich $\beta^n=\pm[-h'',h''',-h''''\ldots\pm h^n]$, wobei für die jeweils zur Wahl stehenden Vorzeichen $-\,-$; $-\,+$; $+\,-$; $+\,+$ zu nehmen sind, je nachdem, ob $n$ die Form $4k+0$; $1$; $2$; $3$ hat, und
+Dieser sehr einfache und für die Rechnung praktische Algorithmus ist dem in Artikel 27 beschriebenen Algorithmus analog und lässt sich auch auf ihn zurückführen\HistoricalNote{*)}{In der Bezeichnung von Artikel 27 gilt nämlich $\beta^n=\pm[-h^{\prime\prime},h^{\prime\prime\prime},-h^{\prime\prime\prime\prime}\ldots\pm h^n]$, wobei für die jeweils zur Wahl stehenden Vorzeichen $-\,-$; $-\,+$; $+\,-$; $+\,+$ zu nehmen sind, je nachdem, ob $n$ die Form $4k+0$; $1$; $2$; $3$ hat, und
 \[
-\delta^n=\pm[h',-h'',h'''\ldotp\ldotp\ldotp\ldotp\ldotp\pm h^n]
+\delta^n=\pm[h^{\prime},-h^{\prime\prime},h^{\prime\prime\prime}\ldotp\ldotp\ldotp\ldotp\ldotp\pm h^n]
 \]
 wobei die zur Wahl stehenden Vorzeichen $+\,-$; $+\,+$; $-\,-$; $-\,+$ sein müssen, je nachdem, ob $n$ die Form $4k+0$; $1$; $2$; $3$ hat. Um uns kurz zu halten, können wir dies hier nicht ausführlicher entwickeln; jeder kann es aber leicht selbst nachprüfen.}. Diese Lösung
 \SourceLeaf{159}
-ist nicht auf Formen mit negativer Determinante beschränkt, sondern gilt in allen Fällen, sofern keine der Zahlen $a',a'',a'''$ usw. $=0$ ist.
+ist nicht auf Formen mit negativer Determinante beschränkt, sondern gilt in allen Fällen, sofern keine der Zahlen $a^{\prime},a^{\prime\prime},a^{\prime\prime\prime}$ usw. $=0$ ist.
 
 \Needspace{8\baselineskip}
 \Article{178}
 \textsc{Aufgabe.} \emph{Zu zwei gegebenen, eigentlich äquivalenten Formen $F$, $f$ mit derselben negativen Determinante eine eigentliche Transformation der einen in die andere finden.}
 
-\emph{Lösung.} Wir nehmen an, dass die Form $F$ gleich $(A,B,A')$ ist und man mit der Methode von Artikel 171 die Folge der Formen $(A',B',A'')$, $(A'',B'',A''')$ usw. bis zu $(A^m,B^m,A^{m+1})$ gefunden hat, wobei die letzte Form reduziert ist. Ebenso sei $f$ gleich $(a,b,a')$, und mit derselben Methode sei die Folge $(a',b',a'')$, $(a'',b'',a''')$ bis zu $(a^n,b^n,a^{n+1})$ gefunden worden, wobei die letzte Form reduziert ist. Dann sind zwei Fälle möglich.
+\emph{Lösung.} Wir nehmen an, dass die Form $F$ gleich $(A,B,A^{\prime})$ ist und man mit der Methode von Artikel 171 die Folge der Formen $(A^{\prime},B^{\prime},A^{\prime\prime})$, $(A^{\prime\prime},B^{\prime\prime},A^{\prime\prime\prime})$ usw. bis zu $(A^m,B^m,A^{m+1})$ gefunden hat, wobei die letzte Form reduziert ist. Ebenso sei $f$ gleich $(a,b,a^{\prime})$, und mit derselben Methode sei die Folge $(a^{\prime},b^{\prime},a^{\prime\prime})$, $(a^{\prime\prime},b^{\prime\prime},a^{\prime\prime\prime})$ bis zu $(a^n,b^n,a^{n+1})$ gefunden worden, wobei die letzte Form reduziert ist. Dann sind zwei Fälle möglich.
 
 \begingroup\rightskip=0pt plus 3em\relax
-I. Die Formen $(A^m,B^m,A^{m+1})$, $(a^n,b^n,a^{n+1})$ sind entweder identisch oder entgegengesetzt und zugleich ambig. Dann sind die Formen $(A^{m-1},B^{m-1},A^m)$, $(a^n,-b^{n-1},a^{n-1})$ benachbart (dabei bezeichnet $A^{m-1}$ den vorletzten Term der Folge $A,A',A''\ldots A^m$, und $B^{m-1}$, $a^{n-1}$, $b^{n-1}$ haben entsprechende Bedeutungen). Denn $A^m=a^n$, $B^{m-1}\equiv-B^m\ (\mathrm{mod.}\ A^m)$, $b^{n-1}\equiv-b^n\ (\mathrm{mod.}\ a^n\text{ oder }A^m)$, also $B^{m-1}-b^{n-1}\equiv b^n-B^m$ und damit $\equiv0$, wenn die Formen $(A^m,B^m,A^{m+1})$, $(a^n,b^n,a^{n+1})$ identisch sind, und $\equiv2b^n$, also $\equiv0$, wenn sie entgegengesetzt und ambig sind. Somit ist in der Folge der Formen
+I. Die Formen $(A^m,B^m,A^{m+1})$, $(a^n,b^n,a^{n+1})$ sind entweder identisch oder entgegengesetzt und zugleich ambig. Dann sind die Formen $(A^{m-1},B^{m-1},A^m)$, $(a^n,-b^{n-1},a^{n-1})$ benachbart (dabei bezeichnet $A^{m-1}$ den vorletzten Term der Folge $A,A^{\prime},A^{\prime\prime}\ldots A^m$, und $B^{m-1}$, $a^{n-1}$, $b^{n-1}$ haben entsprechende Bedeutungen). Denn $A^m=a^n$, $B^{m-1}\equiv-B^m\ (\mathrm{mod.}\ A^m)$, $b^{n-1}\equiv-b^n\ (\mathrm{mod.}\ a^n\text{ oder }A^m)$, also $B^{m-1}-b^{n-1}\equiv b^n-B^m$ und damit $\equiv0$, wenn die Formen $(A^m,B^m,A^{m+1})$, $(a^n,b^n,a^{n+1})$ identisch sind, und $\equiv2b^n$, also $\equiv0$, wenn sie entgegengesetzt und ambig sind. Somit ist in der Folge der Formen
 \[
 \begin{gathered}
-(A,B,A'),\ (A',B',A'')\ldotp\ldotp\ldotp\ldotp(A^{m-1},B^{m-1},A^m),\\
-(a^n,-b^{n-1},a^{n-1}),\ (a^{n-1},-b^{n-2},a^{n-2})\ldots(a',-b,a),\ (a,b,a')
+(A,B,A^{\prime}),\ (A^{\prime},B^{\prime},A^{\prime\prime})\ldotp\ldotp\ldotp\ldotp(A^{m-1},B^{m-1},A^m),\\
+(a^n,-b^{n-1},a^{n-1}),\ (a^{n-1},-b^{n-2},a^{n-2})\ldots(a^{\prime},-b,a),\ (a,b,a^{\prime})
 \end{gathered}
 \]
 jede Form ihrer Vorgängerin benachbart. Nach dem vorigen Artikel lässt sich also eine eigentliche Transformation der ersten Form $F$ in die letzte $f$ finden.
@@ -72,8 +72,8 @@ jede Form ihrer Vorgängerin benachbart. Nach dem vorigen Artikel lässt sich al
 II. Die Formen $(A^m,B^m,A^{m+1})$, $(a^n,b^n,a^{n+1})$ sind nicht identisch, sondern entgegengesetzt, und zugleich gilt $A^m=A^{m+1}=a^n=a^{n+1}$. Dann besitzt die Folge der Formen
 \[
 \begin{gathered}
-(A,B,A'),\ (A',B',A'')\ldotp\ldotp\ldotp\ldotp(A^m,B^m,A^{m+1}),\\
-(a^n,-b^{n-1},a^{n-1}),\ (a^{n-1},-b^{n-2},a^{n-2})\ldotp\ldotp\ldotp\ldotp(a',-b,a),\ (a,b,a')
+(A,B,A^{\prime}),\ (A^{\prime},B^{\prime},A^{\prime\prime})\ldotp\ldotp\ldotp\ldotp(A^m,B^m,A^{m+1}),\\
+(a^n,-b^{n-1},a^{n-1}),\ (a^{n-1},-b^{n-2},a^{n-2})\ldotp\ldotp\ldotp\ldotp(a^{\prime},-b,a),\ (a,b,a^{\prime})
 \end{gathered}
 \]
 dieselbe Eigenschaft. Denn $A^{m+1}=a^n$, und $B^m-b^{n-1}=-(b^n+b^{n-1})$ ist durch $a^n$ teilbar. Nach dem vorigen Artikel findet man also eine eigentliche Transformation der ersten Form $F$ in die letzte $f$.
@@ -88,12 +88,12 @@ dieselbe Eigenschaft. Denn $A^{m+1}=a^n$, und $B^m-b^{n-1}=-(b^n+b^{n-1})$ ist d
 \]
 und damit
 \[
-h'=1,\quad h''=3,\quad h'''=2,\quad h''''=-3,\quad h'''''=-1,\quad h''''''=0.
+h^{\prime}=1,\quad h^{\prime\prime}=3,\quad h^{\prime\prime\prime}=2,\quad h^{\prime\prime\prime\prime}=-3,\quad h^{\prime\prime\prime\prime\prime}=-1,\quad h^{\prime\prime\prime\prime\prime\prime}=0.
 \]
 Daraus folgt diese Transformation der Form $23xx+76xy+63yy$ in $15tt+40tu+27uu$: $x=-13t-18u$, $y=8t+11u$.
 
 \Needspace{12\baselineskip}
-Aus dieser Lösung folgt ohne Mühe die Lösung der Aufgabe: \emph{Sind die Formen $F,f$ uneigentlich äquivalent, so soll eine uneigentliche Transformation der Form $F$ in $f$ gefunden werden.} Sei nämlich $f=att+2btu+a'uu$. Dann ist die entgegengesetzte Form $app-2bpq+a'qq$ der Form $F$ eigentlich äquivalent. Man sucht eine eigentliche Transformation der Form $F$ in jene, $x=\alpha p+\beta q$, $y=\gamma p+\delta q$. Offenbar geht dann $F$ in $f$ über, wenn man $x=\alpha t-\beta u$, $y=\gamma t-\delta u$ setzt, und diese Transformation ist uneigentlich.
+Aus dieser Lösung folgt ohne Mühe die Lösung der Aufgabe: \emph{Sind die Formen $F,f$ uneigentlich äquivalent, so soll eine uneigentliche Transformation der Form $F$ in $f$ gefunden werden.} Sei nämlich $f=att+2btu+a^{\prime}uu$. Dann ist die entgegengesetzte Form $app-2bpq+a^{\prime}qq$ der Form $F$ eigentlich äquivalent. Man sucht eine eigentliche Transformation der Form $F$ in jene, $x=\alpha p+\beta q$, $y=\gamma p+\delta q$. Offenbar geht dann $F$ in $f$ über, wenn man $x=\alpha t-\beta u$, $y=\gamma t-\delta u$ setzt, und diese Transformation ist uneigentlich.
 
 Sind die Formen $F,f$ also sowohl eigentlich als auch uneigentlich äquivalent, so lässt sich sowohl eine eigentliche als auch eine uneigentliche Transformation finden.
 
@@ -109,44 +109,44 @@ Es gilt aber $D=AC-BB$, $4D=4AC-4BB$, also ist $\frac{4D}{mm}=4\frac{AC}{mm}-(\f
 \SourceLeaf{161}
 Sind $F$, $f$ nur auf eine Art äquivalent, und ist eine Transformation
 \[
-x=\alpha x'+\beta y',\quad y=\gamma x'+\delta y'
+x=\alpha x^{\prime}+\beta y^{\prime},\quad y=\gamma x^{\prime}+\delta y^{\prime}
 \]
 gegeben, so gibt es außer dieser, die aus $t=m$ entsteht (Artikel 162), und der folgenden
 \[
-x=-\alpha x'-\beta y',\quad y=-\gamma x'-\delta y'
+x=-\alpha x^{\prime}-\beta y^{\prime},\quad y=-\gamma x^{\prime}-\delta y^{\prime}
 \]
 keine weiteren. Sind dagegen $F$, $f$ sowohl eigentlich als auch uneigentlich äquivalent, und hat man eine eigentliche Transformation
 \[
-x=\alpha x'+\beta y',\quad y=\gamma x'+\delta y'
+x=\alpha x^{\prime}+\beta y^{\prime},\quad y=\gamma x^{\prime}+\delta y^{\prime}
 \]
 und eine uneigentliche
 \[
-x=\alpha'x'+\beta'y',\quad y=\gamma'x'+\delta'y'
+x=\alpha^{\prime}x^{\prime}+\beta^{\prime}y^{\prime},\quad y=\gamma^{\prime}x^{\prime}+\delta^{\prime}y^{\prime}
 \]
 so gibt es außer der ersten (aus $t=m$) und dieser
 \[
-x=-\alpha x'-\beta y',\ y=-\gamma x'-\delta y'\ (\text{aus }t=-m)
+x=-\alpha x^{\prime}-\beta y^{\prime},\ y=-\gamma x^{\prime}-\delta y^{\prime}\ (\text{aus }t=-m)
 \]
 keine weitere eigentliche; ebenso gibt es keine weitere uneigentliche außer
 \[
 \begin{gathered}
-x=\alpha'x'+\beta'y',\quad y=\gamma'x'+\delta'y';\\
-\text{und }x=-\alpha'x'-\beta'y',\quad y'=-\gamma'x'-\delta'y'
+x=\alpha^{\prime}x^{\prime}+\beta^{\prime}y^{\prime},\quad y=\gamma^{\prime}x^{\prime}+\delta^{\prime}y^{\prime};\\
+\text{und }x=-\alpha^{\prime}x^{\prime}-\beta^{\prime}y^{\prime},\quad y^{\prime}=-\gamma^{\prime}x^{\prime}-\delta^{\prime}y^{\prime}
 \end{gathered}
 \]
 
 2) Ist $\frac{4D}{mm}=4$ oder $D=mm$, so hat die Gleichung $tt+Duu=mm$ vier Lösungen $t,u;=m,0;\ -m,0;\ 0,1;\ 0,-1$. Sind also $F$, $f$ nur auf eine Art äquivalent, und ist eine Transformation
 \[
-x=\alpha x'+\beta y',\quad y=\gamma x'+\delta y'
+x=\alpha x^{\prime}+\beta y^{\prime},\quad y=\gamma x^{\prime}+\delta y^{\prime}
 \]
 gegeben, so gibt es insgesamt \emph{vier} Transformationen,
 \[
-x=\pm\alpha x'\pm\beta y',\quad y=\pm\gamma x'\pm\delta y'
+x=\pm\alpha x^{\prime}\pm\beta y^{\prime},\quad y=\pm\gamma x^{\prime}\pm\delta y^{\prime}
 \]
 \[
 \begin{aligned}
-x&=\mp\frac{\alpha B+\gamma C}{m}x'\mp\frac{\beta B+\delta C}{m}y',\\
-y&=\pm\frac{\alpha A+\gamma B}{m}x'\pm\frac{\beta A+\delta B}{m}y'
+x&=\mp\frac{\alpha B+\gamma C}{m}x^{\prime}\mp\frac{\beta B+\delta C}{m}y^{\prime},\\
+y&=\pm\frac{\alpha A+\gamma B}{m}x^{\prime}\pm\frac{\beta A+\delta B}{m}y^{\prime}
 \end{aligned}
 \]
 
@@ -161,27 +161,27 @@ t,u;=m,0;\;-m,0;\;\tfrac12m,1;\;-\tfrac12m,-1;\;\tfrac12m,-1;\;-\tfrac12m,1
 Hat man also zwei ungleichartige Transformationen der Form $F$ in $f$,
 \[
 \begin{aligned}
-x&=\alpha x'+\beta y',& y&=\gamma x'+\delta y'\\
-x&=\alpha'x'+\beta'y',& y&=\gamma'x'+\delta'y'
+x&=\alpha x^{\prime}+\beta y^{\prime},& y&=\gamma x^{\prime}+\delta y^{\prime}\\
+x&=\alpha^{\prime}x^{\prime}+\beta^{\prime}y^{\prime},& y&=\gamma^{\prime}x^{\prime}+\delta^{\prime}y^{\prime}
 \end{aligned}
 \]
 so erhält man zwölf Transformationen, nämlich sechs, die der ersten gleichartig sind,
 \[
-x=\pm\alpha x'\pm\beta y',\quad y=\pm\gamma x'\pm\delta y'
+x=\pm\alpha x^{\prime}\pm\beta y^{\prime},\quad y=\pm\gamma x^{\prime}\pm\delta y^{\prime}
 \]
 \[
 \begin{aligned}
-x&=\pm(\tfrac12\alpha-\tfrac{\alpha B+\gamma C}{m})x'\pm(\tfrac12\beta-\tfrac{\beta B+\delta C}{m})y'\\
-y&=\pm(\tfrac12\gamma+\tfrac{\alpha A+\gamma B}{m})x'\pm(\tfrac12\delta+\tfrac{\beta A+\delta B}{m})y'
+x&=\pm(\tfrac12\alpha-\tfrac{\alpha B+\gamma C}{m})x^{\prime}\pm(\tfrac12\beta-\tfrac{\beta B+\delta C}{m})y^{\prime}\\
+y&=\pm(\tfrac12\gamma+\tfrac{\alpha A+\gamma B}{m})x^{\prime}\pm(\tfrac12\delta+\tfrac{\beta A+\delta B}{m})y^{\prime}
 \end{aligned}
 \]
 \[
 \begin{aligned}
-x&=\pm(\tfrac12\alpha+\tfrac{\alpha B+\gamma C}{m})x'\pm(\tfrac12\beta+\tfrac{\beta B+\delta C}{m})y'\\
-y&=\pm(\tfrac12\gamma-\tfrac{\alpha A+\gamma B}{m})x'\pm(\tfrac12\delta-\tfrac{\beta A+\delta B}{m})y'
+x&=\pm(\tfrac12\alpha+\tfrac{\alpha B+\gamma C}{m})x^{\prime}\pm(\tfrac12\beta+\tfrac{\beta B+\delta C}{m})y^{\prime}\\
+y&=\pm(\tfrac12\gamma-\tfrac{\alpha A+\gamma B}{m})x^{\prime}\pm(\tfrac12\delta-\tfrac{\beta A+\delta B}{m})y^{\prime}
 \end{aligned}
 \]
-und sechs, die der zweiten gleichartig sind. Diese entstehen aus den vorstehenden, indem man für $\alpha$, $\beta$, $\gamma$, $\delta$ die Werte $\alpha'$, $\beta'$, $\gamma'$, $\delta'$ setzt.
+und sechs, die der zweiten gleichartig sind. Diese entstehen aus den vorstehenden, indem man für $\alpha$, $\beta$, $\gamma$, $\delta$ die Werte $\alpha^{\prime}$, $\beta^{\prime}$, $\gamma^{\prime}$, $\delta^{\prime}$ setzt.
 
 \Needspace{11\baselineskip}
 Dass in diesem Fall $F,f$ immer auf beide Arten äquivalent sind, beweisen wir so: Die Form $(\frac{2A}{m},\frac{2B}{m},\frac{2C}{m})$ hat die Determinante $=-\frac{4D}{mm}=-3$ und ist deshalb (Artikel 176) entweder der Form $(\pm1,0,\pm3)$ oder dieser $(\pm2,\pm1,\pm2)$ äquivalent. Daraus erkennt man leicht, dass die Form $(A,B,C)$ entweder der Form $(\pm\tfrac12m,0,\pm\tfrac32m)$ oder dieser $(\pm m,\tfrac12m,\pm m)$\HistoricalNote{*)}{Man kann beweisen, dass die Form $(A,B,C)$ notwendig der zweiten äquivalent ist; das ist hier aber nicht nötig.} äquivalent ist. Beide sind ambig, also ist sie jeder äquivalenten Form auf beide Arten äquivalent.
@@ -198,15 +198,15 @@ Da außerdem $D$ weder $=0$ noch negativ ist, gibt es keine anderen als die aufg
 \Article{180}
 \textsc{Aufgabe.} \textit{Alle Darstellungen einer gegebenen Zahl $M$ durch die Form $axx+2bxy+cyy\ldots F$ mit negativer Determinante $-D$ finden, in denen $x,y$ teilerfremde Werte annehmen.}
 
-\textit{Lösung.} Aus Artikel 154 folgt, dass $M$ nur dann auf die verlangte Art dargestellt werden kann, wenn $-D$ ein quadratischer Rest von $M$ ist. Man bestimmt also zuerst alle verschiedenen (\textit{das heißt} inkongruenten) Werte des Ausdrucks $\surd-D\ (\mathrm{mod.}\ M)$. Diese seien $N,-N,N',-N',N'',-N''$ usw. Um die Rechnung einfacher zu machen, kann man alle $N,N'$ usw. so wählen, dass sie nicht $>\tfrac12M$ sind. Da jede Darstellung zu einem dieser Werte gehören muss, betrachten wir die Werte einzeln.
+\textit{Lösung.} Aus Artikel 154 folgt, dass $M$ nur dann auf die verlangte Art dargestellt werden kann, wenn $-D$ ein quadratischer Rest von $M$ ist. Man bestimmt also zuerst alle verschiedenen (\textit{das heißt} inkongruenten) Werte des Ausdrucks $\surd-D\ (\mathrm{mod.}\ M)$. Diese seien $N,-N,N^{\prime},-N^{\prime},N^{\prime\prime},-N^{\prime\prime}$ usw. Um die Rechnung einfacher zu machen, kann man alle $N,N^{\prime}$ usw. so wählen, dass sie nicht $>\tfrac12M$ sind. Da jede Darstellung zu einem dieser Werte gehören muss, betrachten wir die Werte einzeln.
 
 Sind die Formen $F,(M,N,\frac{D+NN}{M})$ nicht eigentlich äquivalent, so gibt es keine Darstellung von $M$, die zum Wert $N$ gehört (Artikel 168). Sind sie es dagegen, so sucht man eine eigentliche Transformation der Form $F$ in
 \[
-Mx'x'+2Nx'y'+\frac{D+NN}{M}y'y'
+Mx^{\prime}x^{\prime}+2Nx^{\prime}y^{\prime}+\frac{D+NN}{M}y^{\prime}y^{\prime}
 \]
 und zwar sei diese
 \[
-x=\alpha x'+\beta y',\quad y=\gamma x'+\delta y'
+x=\alpha x^{\prime}+\beta y^{\prime},\quad y=\gamma x^{\prime}+\delta y^{\prime}
 \]
 Dann ist $x=\alpha,y=\gamma$ eine Darstellung der Zahl $M$ durch $F$, die zu $N$ gehört. Sei der größte gemeinsame Teiler der Zahlen $A,2B,C,=m$; wir unterscheiden drei Fälle (voriger Artikel):
 
@@ -225,7 +225,7 @@ x&=\pm(\tfrac12\alpha-\tfrac{\alpha B+\gamma C}{m}),&y&=\pm(\tfrac12\gamma+\tfra
 x&=\pm(\tfrac12\alpha+\tfrac{\alpha B+\gamma C}{m}),&y&=\pm(\tfrac12\gamma-\tfrac{\alpha A+\gamma B}{m})
 \end{aligned}
 \]
-Ebenso sind die Darstellungen zu bestimmen, die zu den Werten $-N.N',-N'$ usw. gehören.
+Ebenso sind die Darstellungen zu bestimmen, die zu den Werten $-N.N^{\prime},-N^{\prime}$ usw. gehören.
 
 \Needspace{8\baselineskip}
 \Article{181}

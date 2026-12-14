@@ -29,7 +29,7 @@ This theorem gives a shortcut for finding residues of powers, however large thei
 
 \Article{48}
 
-If $a^t$ is the \emph{lowest} power congruent to unity, apart from $a^0=1$, which we leave out of consideration here, the $t$ terms making up the period of residues are all distinct, as the proof of Article 45 readily shows. We can then reverse the proposition of Article 46: if $a^m\equiv a^n\ (\mathrm{mod.}p)$, then $m\equiv n\ (\mathrm{mod.}t)$. For if $m,n$ were incongruent modulo $t$, their least residues $\mu,\nu$ would differ. But $a^\mu\equiv a^m,a^\nu\equiv a^n$, so $a^\mu\equiv a^\nu$: \emph{that is}, the powers below $a^t$ would not all be incongruent, contrary to the hypothesis.
+If $a^t$ is the \emph{lowest} power congruent to unity, apart from $a^{0}=1$, which we leave out of consideration here, the $t$ terms making up the period of residues are all distinct, as the proof of Article 45 readily shows. We can then reverse the proposition of Article 46: if $a^m\equiv a^n\ (\mathrm{mod.}p)$, then $m\equiv n\ (\mathrm{mod.}t)$. For if $m,n$ were incongruent modulo $t$, their least residues $\mu,\nu$ would differ. But $a^\mu\equiv a^m,a^\nu\equiv a^n$, so $a^\mu\equiv a^\nu$: \emph{that is}, the powers below $a^t$ would not all be incongruent, contrary to the hypothesis.
 
 So, if $a^k\equiv1\ (\mathrm{mod.}p)$, then $k\equiv0\ (\mathrm{mod.}t)$, \emph{that is}, $k$ is divisible by $t$.
 
@@ -45,11 +45,11 @@ Compare the examples in Article 45.
 
 \emph{Proof.} We have already shown that $t$ is either $=p-1$ or $<p-1$. It remains to prove that in the latter case $t$ always divides $p-1$.
 
-I. Take the least positive residues of all the terms $1,a,aa....a^{t-1}$ and denote them by $\alpha,\alpha',\alpha''$ etc., so that $\alpha=1,\alpha'\equiv a,\alpha''\equiv aa$ etc. They are clearly all distinct: if two terms $a^m,a^n$ gave the same residue, then, assuming $m>n$, we would have $a^{m-n}\equiv1$ with $m-n<t$, \mbox{\emph{Q. E. A.}}, since no power below $a^t$ is congruent to unity (\emph{by hypothesis}). All the numbers $\alpha,\alpha',\alpha''$ etc. are in the sequence $1,2,3...p-1$, but do not exhaust it, since $t<p-1$. Denote the collection of all $\alpha,\alpha',\alpha''$ etc. by $(A)$. Thus $(A)$ contains $t$ terms.
+I. Take the least positive residues of all the terms $1,a,aa....a^{t-1}$ and denote them by $\alpha,\alpha^{\prime},\alpha^{\prime\prime}$ etc., so that $\alpha=1,\alpha^{\prime}\equiv a,\alpha^{\prime\prime}\equiv aa$ etc. They are clearly all distinct: if two terms $a^m,a^n$ gave the same residue, then, assuming $m>n$, we would have $a^{m-n}\equiv1$ with $m-n<t$, \mbox{\emph{Q. E. A.}}, since no power below $a^t$ is congruent to unity (\emph{by hypothesis}). All the numbers $\alpha,\alpha^{\prime},\alpha^{\prime\prime}$ etc. are in the sequence $1,2,3...p-1$, but do not exhaust it, since $t<p-1$. Denote the collection of all $\alpha,\alpha^{\prime},\alpha^{\prime\prime}$ etc. by $(A)$. Thus $(A)$ contains $t$ terms.
 
-II. Choose any number $\beta$ from $1,2,3...p-1$ that is absent from $(A)$. Multiply $\beta$ by all of $\alpha,\alpha',\alpha''$ etc., and let the resulting least residues be $\beta,\beta',\beta''$ etc. Their number is again $t$. These residues are distinct both from each other and from all of $\alpha,\alpha',\alpha''$ etc. If the \emph{first} assertion were false, we would have $\beta a^m\equiv\beta a^n$, and division by $\beta$ would give $a^m\equiv a^n$, contrary to what we just proved. If the \emph{second} were false, we would have $\beta a^m\equiv a^n$. When $m<n$, this gives $\beta\equiv a^{n-m}$, \emph{that is}, $\beta$ would be congruent to one of $\alpha,\alpha',\alpha''$ etc., contrary to the hypothesis. When $m>n$, multiplication by $a^{t-m}$ gives $\beta a^t\equiv a^{t+n-m}$, or, since $a^t\equiv1$, $\beta\equiv a^{t+n-m}$, the same contradiction. Denote the collection of all $\beta,\beta',\beta''$ etc., whose number is $=t$, by $(B)$. We now have $2t$ numbers from $1,2,3...p-1$. If $(A)$ and $(B)$ include all these numbers, then $\frac{p-1}{2}=t$, and the theorem is proved.
+II. Choose any number $\beta$ from $1,2,3...p-1$ that is absent from $(A)$. Multiply $\beta$ by all of $\alpha,\alpha^{\prime},\alpha^{\prime\prime}$ etc., and let the resulting least residues be $\beta,\beta^{\prime},\beta^{\prime\prime}$ etc. Their number is again $t$. These residues are distinct both from each other and from all of $\alpha,\alpha^{\prime},\alpha^{\prime\prime}$ etc. If the \emph{first} assertion were false, we would have $\beta a^m\equiv\beta a^n$, and division by $\beta$ would give $a^m\equiv a^n$, contrary to what we just proved. If the \emph{second} were false, we would have $\beta a^m\equiv a^n$. When $m<n$, this gives $\beta\equiv a^{n-m}$, \emph{that is}, $\beta$ would be congruent to one of $\alpha,\alpha^{\prime},\alpha^{\prime\prime}$ etc., contrary to the hypothesis. When $m>n$, multiplication by $a^{t-m}$ gives $\beta a^t\equiv a^{t+n-m}$, or, since $a^t\equiv1$, $\beta\equiv a^{t+n-m}$, the same contradiction. Denote the collection of all $\beta,\beta^{\prime},\beta^{\prime\prime}$ etc., whose number is $=t$, by $(B)$. We now have $2t$ numbers from $1,2,3...p-1$. If $(A)$ and $(B)$ include all these numbers, then $\frac{p-1}{2}=t$, and the theorem is proved.
 
-III. If some numbers are still missing, let $\gamma$ be one of them. Multiply all of $\alpha,\alpha',\alpha''$ etc. by it, and let the least residues of the products be $\gamma,\gamma',\gamma''$ etc. Denote their collection by $(C$. Then $(C)$ contains $t$ numbers from $1,2,3...p-1$, all distinct from each other and from the numbers in $(A)$ and $(B)$.
+III. If some numbers are still missing, let $\gamma$ be one of them. Multiply all of $\alpha,\alpha^{\prime},\alpha^{\prime\prime}$ etc. by it, and let the least residues of the products be $\gamma,\gamma^{\prime},\gamma^{\prime\prime}$ etc. Denote their collection by $(C$. Then $(C)$ contains $t$ numbers from $1,2,3...p-1$, all distinct from each other and from the numbers in $(A)$ and $(B)$.
 \SourceLeaf{46}
 The first two assertions are proved as in II; the third as follows. If $\gamma a^m\equiv\beta a^n$, then $\gamma\equiv\beta a^{n-m}$ or $\equiv\beta a^{t+n-m}$, according as $m<n$ or $>n$. In either case $\gamma$ would be congruent to a member of $(B)$, contrary to the hypothesis. We thus have $3t$ numbers from $1,2,3...p-1$. If none are missing, $t=\frac{p-1}{3}$, and the theorem is proved.
 
@@ -110,15 +110,15 @@ I. Suppose we have a number $a$ \emph{belonging} to exponent $d$, \emph{that is}
 
 \Article{54}
 
-II. Let all the divisors of $p-1$ be $d,d',d''$ etc. Since all numbers $1,2,3\GaussFourDots p-1$ are distributed among these, we have
+II. Let all the divisors of $p-1$ be $d,d^{\prime},d^{\prime\prime}$ etc. Since all numbers $1,2,3\GaussFourDots p-1$ are distributed among these, we have
 
-\[\psi d+\psi d'+\psi d''+\text{etc.}=p-1\]
+\[\psi d+\psi d^{\prime}+\psi d^{\prime\prime}+\text{etc.}=p-1\]
 
 But in Article 40 we proved that
 
-\[\phi d+\phi d'+\phi d''+\text{etc.}=p-1\]
+\[\phi d+\phi d^{\prime}+\phi d^{\prime\prime}+\text{etc.}=p-1\]
 
-The preceding article shows that $\psi d$ is equal to or smaller than $\phi d$, and cannot be larger. The same holds for $\psi d'$ and $\phi d'$, etc. If any of $\psi d,\psi d',\psi d''$ etc. were smaller than the corresponding term among $\phi d,\phi d',\phi d''$, or if several were, the two sums could not be equal. We finally conclude that $\psi d$ \emph{is always equal to $\phi d$}, and therefore does not depend on the size of $p-1$.
+The preceding article shows that $\psi d$ is equal to or smaller than $\phi d$, and cannot be larger. The same holds for $\psi d^{\prime}$ and $\phi d^{\prime}$, etc. If any of $\psi d,\psi d^{\prime},\psi d^{\prime\prime}$ etc. were smaller than the corresponding term among $\phi d,\phi d^{\prime},\phi d^{\prime\prime}$, or if several were, the two sums could not be equal. We finally conclude that $\psi d$ \emph{is always equal to $\phi d$}, and therefore does not depend on the size of $p-1$.
 
 \Article{55}
 

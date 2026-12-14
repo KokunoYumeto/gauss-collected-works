@@ -1,0 +1,1351 @@
+{
+  "worker": "iii_figures",
+  "date UTC": "2026-12-13T19:19:09+00:00",
+  "final PDFs": {
+    "original": {
+      "PDF": "builds/III/original/III_original.pdf",
+      "SHA-256": "e2a031f493b433465829fdcd4e062b71456987f6224e8df80750e4f529b20131",
+      "pages": 542,
+      "prior PDF": "reviews/III/before_333_fix/builds/original/III_original.pdf",
+      "prior PDF SHA-256": "dec71a035af9c21c2a8187803d45b86e8411289071601f23447a91071c10df1d"
+    },
+    "english": {
+      "PDF": "builds/III/english/III_english.pdf",
+      "SHA-256": "4542cddab08318b62678f2ffc786996461f0673a0dfa2feffa4295a583087bcb",
+      "pages": 706,
+      "prior PDF": "reviews/III/before_333_fix/builds/english/III_english.pdf",
+      "prior PDF SHA-256": "5d099b3884785d4dab808d76dbd41d154f49529e0c2a5cb8b82333f187496805"
+    },
+    "german": {
+      "PDF": "builds/III/german/III_german.pdf",
+      "SHA-256": "a87916ea6c7444df749699ae4b80604e28c88d96933bc2b4b0fd24fd797b0058",
+      "pages": 722,
+      "prior PDF": "reviews/III/before_333_fix/builds/german/III_german.pdf",
+      "prior PDF SHA-256": "bf13de3d6973a76934ab4254babeec04dc740b715de783acf113100a378c6ba8"
+    }
+  },
+  "root render comparison": "reviews/III/post_333_render_comparison.json",
+  "root comparison SHA-256": "0323c1a5bcbe8c2974e699a4f32d789350a82daa9de8456deb26f409466e283d",
+  "scope": "Only this worker's thirty-one prior figure bands across all three editions and ten prior original notation bands. Thirty-nine byte-identical images carry their historical actual-reading evidence; the two changed original III333 bands were actually reopened.",
+  "figure bands identical": 31,
+  "notation bands identical": 8,
+  "changed notation bands actually reopened": 2,
+  "final III333 actual reading": "The two rebuilt PDF bands were actually reopened. All fifteen newly corrected beta signs in the three Article 40 coefficient rows now have the native looped form: five per row, retaining the one-/two-/three-prime coefficient and powers \\(\\mu-j,\\mu+j,2\\mu-j,2\\mu+j\\) in the displayed rows \\(j=1,2,3\\). The four earlier looped signs remain in \\(\\delta^m=\\varbeta^m-\\varbeta^{3m}+\\varbeta^{5m}-\\varbeta^{7m}+\\mathrm{etc.}\\); the first exponent is visibly \\(m\\), the second \\(3m\\). The one-, two-, and three-prime runs on the displayed \\(\\delta\\) and looped beta retain their native counts and placement. The one-/two-prime \\(X\\) and \\(g\\) forms, one-prime \\(\\lambda\\) forms, both \\(180^{0}/\\mu\\) expressions, and all displayed operators remain legible and agree with the prior actual native readings. The separate top-angle band containing \\(180^{0},360^{0},540^{0}\\) is byte-identical to its prior actual reading. The prior fifteen-glyph counterpart mismatch is resolved. No further mismatch was found within this assigned notation scope.",
+  "one clip adjustment": "The actually reread original333 band02 lower edge follows the changed native-334 anchor: 517.5700073242188 to517.7899780273438 points, with image height891 to892 pixels. Both exact rectangles are retained; all other selected rectangles are identical.",
+  "source edits": 0,
+  "proof reruns": 0,
+  "image correspondences": [
+    {
+      "group": "figure original",
+      "image": "reviews/III/figures/original/s0036_pdf0028_band01.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/original/s0036_pdf0028_band01.png",
+      "source leaf": 36,
+      "PDF page": 28,
+      "prior clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "final clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "9209ced23c2eebf36745c9f5a48b1938785248c75f328d745f89f4e019a0ed66",
+      "final SHA-256": "9209ced23c2eebf36745c9f5a48b1938785248c75f328d745f89f4e019a0ed66",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure original",
+      "image": "reviews/III/figures/original/s0036_pdf0028_band02.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/original/s0036_pdf0028_band02.png",
+      "source leaf": 36,
+      "PDF page": 28,
+      "prior clip points": [
+        43.0,
+        304.0,
+        425.0,
+        580.0
+      ],
+      "final clip points": [
+        43.0,
+        304.0,
+        425.0,
+        580.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "1766a91966dfc138f3a519593fa2deae6a2acfe345a16b70177ca9ef9ddb9087",
+      "final SHA-256": "1766a91966dfc138f3a519593fa2deae6a2acfe345a16b70177ca9ef9ddb9087",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure original",
+      "image": "reviews/III/figures/original/s0110_pdf0091_band01.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/original/s0110_pdf0091_band01.png",
+      "source leaf": 110,
+      "PDF page": 91,
+      "prior clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "final clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "90ac43fbaed230ac0f709719036f43e8f1b4d8b6746ff2019b55f5b8f90587dc",
+      "final SHA-256": "90ac43fbaed230ac0f709719036f43e8f1b4d8b6746ff2019b55f5b8f90587dc",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure original",
+      "image": "reviews/III/figures/original/s0110_pdf0091_band02.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/original/s0110_pdf0091_band02.png",
+      "source leaf": 110,
+      "PDF page": 91,
+      "prior clip points": [
+        43.0,
+        304.0,
+        425.0,
+        580.0
+      ],
+      "final clip points": [
+        43.0,
+        304.0,
+        425.0,
+        580.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "6affead54f0af4fb31f1b90710c5ea7a031f7b467110403c12575b781fd095b5",
+      "final SHA-256": "6affead54f0af4fb31f1b90710c5ea7a031f7b467110403c12575b781fd095b5",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure original",
+      "image": "reviews/III/figures/original/s0486_pdf0517_band02.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/original/s0486_pdf0517_band02.png",
+      "source leaf": 486,
+      "PDF page": 517,
+      "prior clip points": [
+        43.0,
+        304.0,
+        425.0,
+        580.0
+      ],
+      "final clip points": [
+        43.0,
+        304.0,
+        425.0,
+        580.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "4a7a3a69a92f5a09ef597c68b4336ff2942779953b272374507e46adacba11fa",
+      "final SHA-256": "4a7a3a69a92f5a09ef597c68b4336ff2942779953b272374507e46adacba11fa",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure original",
+      "image": "reviews/III/figures/original/s0487_pdf0518_band01.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/original/s0487_pdf0518_band01.png",
+      "source leaf": 487,
+      "PDF page": 518,
+      "prior clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "final clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "d5c28a1e0949b18726f86793b2758206e86f8aac9fda7c62390f266e433ac73f",
+      "final SHA-256": "d5c28a1e0949b18726f86793b2758206e86f8aac9fda7c62390f266e433ac73f",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure original",
+      "image": "reviews/III/figures/original/s0490_pdf0521_band01.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/original/s0490_pdf0521_band01.png",
+      "source leaf": 490,
+      "PDF page": 521,
+      "prior clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "final clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "216317fd0cf1fe4ffc6fa340b08871c2fe22ea9e25f1a7b56f3321493c2c3854",
+      "final SHA-256": "216317fd0cf1fe4ffc6fa340b08871c2fe22ea9e25f1a7b56f3321493c2c3854",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure original",
+      "image": "reviews/III/figures/original/s0490_pdf0521_band02.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/original/s0490_pdf0521_band02.png",
+      "source leaf": 490,
+      "PDF page": 521,
+      "prior clip points": [
+        43.0,
+        304.0,
+        425.0,
+        443.2799987792969
+      ],
+      "final clip points": [
+        43.0,
+        304.0,
+        425.0,
+        443.2799987792969
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        581
+      ],
+      "final image dimensions": [
+        1592,
+        581
+      ],
+      "prior SHA-256": "7418281dda3975fc2f86cfcbc0907833a655b17a6f942b80cf87ac23d0d4a2e5",
+      "final SHA-256": "7418281dda3975fc2f86cfcbc0907833a655b17a6f942b80cf87ac23d0d4a2e5",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure original",
+      "image": "reviews/III/figures/original/s0492_pdf0523_band01.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/original/s0492_pdf0523_band01.png",
+      "source leaf": 492,
+      "PDF page": 523,
+      "prior clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "final clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "318cd24a8c20ad2dfea812c3595babedc3bd4d3f29921bcc9df2c8c0e404e28c",
+      "final SHA-256": "318cd24a8c20ad2dfea812c3595babedc3bd4d3f29921bcc9df2c8c0e404e28c",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure english",
+      "image": "reviews/III/figures/english/s0036_pdf0041_band01.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/english/s0036_pdf0041_band01.png",
+      "source leaf": 36,
+      "PDF page": 41,
+      "prior clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "final clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "9209ced23c2eebf36745c9f5a48b1938785248c75f328d745f89f4e019a0ed66",
+      "final SHA-256": "9209ced23c2eebf36745c9f5a48b1938785248c75f328d745f89f4e019a0ed66",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure english",
+      "image": "reviews/III/figures/english/s0036_pdf0041_band02.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/english/s0036_pdf0041_band02.png",
+      "source leaf": 36,
+      "PDF page": 41,
+      "prior clip points": [
+        43.0,
+        304.0,
+        425.0,
+        580.0
+      ],
+      "final clip points": [
+        43.0,
+        304.0,
+        425.0,
+        580.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "249601f0d9aff53f78e02771c1bda36e2a7b8e943cf2cadb3e42d116ad4282af",
+      "final SHA-256": "249601f0d9aff53f78e02771c1bda36e2a7b8e943cf2cadb3e42d116ad4282af",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure english",
+      "image": "reviews/III/figures/english/s0110_pdf0103_band01.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/english/s0110_pdf0103_band01.png",
+      "source leaf": 110,
+      "PDF page": 103,
+      "prior clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "final clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "90ac43fbaed230ac0f709719036f43e8f1b4d8b6746ff2019b55f5b8f90587dc",
+      "final SHA-256": "90ac43fbaed230ac0f709719036f43e8f1b4d8b6746ff2019b55f5b8f90587dc",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure english",
+      "image": "reviews/III/figures/english/s0110_pdf0103_band02.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/english/s0110_pdf0103_band02.png",
+      "source leaf": 110,
+      "PDF page": 103,
+      "prior clip points": [
+        43.0,
+        304.0,
+        425.0,
+        580.0
+      ],
+      "final clip points": [
+        43.0,
+        304.0,
+        425.0,
+        580.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "b71d374d17ea2dee1493be6204df067f6eb55fc640256475ff01e3afd1b9b35f",
+      "final SHA-256": "b71d374d17ea2dee1493be6204df067f6eb55fc640256475ff01e3afd1b9b35f",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure english",
+      "image": "reviews/III/figures/english/s0486_pdf0671_band01.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/english/s0486_pdf0671_band01.png",
+      "source leaf": 486,
+      "PDF page": 671,
+      "prior clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "final clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "c55615601013c735a08d04424c0764939e86592968495104fb6b5b1225d1a6b3",
+      "final SHA-256": "c55615601013c735a08d04424c0764939e86592968495104fb6b5b1225d1a6b3",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure english",
+      "image": "reviews/III/figures/english/s0487_pdf0672_band01.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/english/s0487_pdf0672_band01.png",
+      "source leaf": 487,
+      "PDF page": 672,
+      "prior clip points": [
+        43.0,
+        66.27001953125,
+        425.0,
+        342.27001953125
+      ],
+      "final clip points": [
+        43.0,
+        66.27001953125,
+        425.0,
+        342.27001953125
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "5eb6a48536ea5f423d013ffafc2e742c06fa888882b50490b5c7824d05975c51",
+      "final SHA-256": "5eb6a48536ea5f423d013ffafc2e742c06fa888882b50490b5c7824d05975c51",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure english",
+      "image": "reviews/III/figures/english/s0487_pdf0672_band02.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/english/s0487_pdf0672_band02.png",
+      "source leaf": 487,
+      "PDF page": 672,
+      "prior clip points": [
+        43.0,
+        330.27001953125,
+        425.0,
+        606.27001953125
+      ],
+      "final clip points": [
+        43.0,
+        330.27001953125,
+        425.0,
+        606.27001953125
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "01d31336c18fb79ee7ed4102c079e7beeae612588668bb05c018701a44d69238",
+      "final SHA-256": "01d31336c18fb79ee7ed4102c079e7beeae612588668bb05c018701a44d69238",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure english",
+      "image": "reviews/III/figures/english/s0490_pdf0677_band01.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/english/s0490_pdf0677_band01.png",
+      "source leaf": 490,
+      "PDF page": 677,
+      "prior clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "final clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "0cacc958f64b1bd98100278cc5fa67bac6ae30dafc79b4c279b0393531987364",
+      "final SHA-256": "0cacc958f64b1bd98100278cc5fa67bac6ae30dafc79b4c279b0393531987364",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure english",
+      "image": "reviews/III/figures/english/s0490_pdf0677_band02.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/english/s0490_pdf0677_band02.png",
+      "source leaf": 490,
+      "PDF page": 677,
+      "prior clip points": [
+        43.0,
+        304.0,
+        425.0,
+        580.0
+      ],
+      "final clip points": [
+        43.0,
+        304.0,
+        425.0,
+        580.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "deb109cfc79706caa52c730db037f497c87c6e03b6de903a33c0db75d8db6cb1",
+      "final SHA-256": "deb109cfc79706caa52c730db037f497c87c6e03b6de903a33c0db75d8db6cb1",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure english",
+      "image": "reviews/III/figures/english/s0492_pdf0680_band01.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/english/s0492_pdf0680_band01.png",
+      "source leaf": 492,
+      "PDF page": 680,
+      "prior clip points": [
+        43.0,
+        121.80999755859375,
+        425.0,
+        397.80999755859375
+      ],
+      "final clip points": [
+        43.0,
+        121.80999755859375,
+        425.0,
+        397.80999755859375
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "300c104a4cb14c9706ce91b82ea11da8683d566e4fea3398ad3ad8e817a213ea",
+      "final SHA-256": "300c104a4cb14c9706ce91b82ea11da8683d566e4fea3398ad3ad8e817a213ea",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure english",
+      "image": "reviews/III/figures/english/s0492_pdf0680_band02.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/english/s0492_pdf0680_band02.png",
+      "source leaf": 492,
+      "PDF page": 680,
+      "prior clip points": [
+        43.0,
+        385.80999755859375,
+        425.0,
+        646.0
+      ],
+      "final clip points": [
+        43.0,
+        385.80999755859375,
+        425.0,
+        646.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1085
+      ],
+      "final image dimensions": [
+        1592,
+        1085
+      ],
+      "prior SHA-256": "f4a2713b9cfffc4d7d3bac36c74a1f5e16c710a797f9242bfb59c2cc73731bf4",
+      "final SHA-256": "f4a2713b9cfffc4d7d3bac36c74a1f5e16c710a797f9242bfb59c2cc73731bf4",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure german",
+      "image": "reviews/III/figures/german/s0036_pdf0043_band01.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/german/s0036_pdf0043_band01.png",
+      "source leaf": 36,
+      "PDF page": 43,
+      "prior clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "final clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "9209ced23c2eebf36745c9f5a48b1938785248c75f328d745f89f4e019a0ed66",
+      "final SHA-256": "9209ced23c2eebf36745c9f5a48b1938785248c75f328d745f89f4e019a0ed66",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure german",
+      "image": "reviews/III/figures/german/s0036_pdf0043_band02.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/german/s0036_pdf0043_band02.png",
+      "source leaf": 36,
+      "PDF page": 43,
+      "prior clip points": [
+        43.0,
+        304.0,
+        425.0,
+        580.0
+      ],
+      "final clip points": [
+        43.0,
+        304.0,
+        425.0,
+        580.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "31f17baa389305436c4ae1a874dd2bd25006617ad4eeb0fa91bcd398e7417641",
+      "final SHA-256": "31f17baa389305436c4ae1a874dd2bd25006617ad4eeb0fa91bcd398e7417641",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure german",
+      "image": "reviews/III/figures/german/s0110_pdf0108_band01.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/german/s0110_pdf0108_band01.png",
+      "source leaf": 110,
+      "PDF page": 108,
+      "prior clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "final clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "90ac43fbaed230ac0f709719036f43e8f1b4d8b6746ff2019b55f5b8f90587dc",
+      "final SHA-256": "90ac43fbaed230ac0f709719036f43e8f1b4d8b6746ff2019b55f5b8f90587dc",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure german",
+      "image": "reviews/III/figures/german/s0110_pdf0108_band02.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/german/s0110_pdf0108_band02.png",
+      "source leaf": 110,
+      "PDF page": 108,
+      "prior clip points": [
+        43.0,
+        304.0,
+        425.0,
+        580.0
+      ],
+      "final clip points": [
+        43.0,
+        304.0,
+        425.0,
+        580.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "2a515589b094b1a989c4d1013ea8d434f7bff0a39ba1ec2eb5c6e9a49629871b",
+      "final SHA-256": "2a515589b094b1a989c4d1013ea8d434f7bff0a39ba1ec2eb5c6e9a49629871b",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure german",
+      "image": "reviews/III/figures/german/s0486_pdf0686_band01.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/german/s0486_pdf0686_band01.png",
+      "source leaf": 486,
+      "PDF page": 686,
+      "prior clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "final clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "cae40acf9831fc6b2e7c5f186933e6437df086210b451ecb0a39479c8498af59",
+      "final SHA-256": "cae40acf9831fc6b2e7c5f186933e6437df086210b451ecb0a39479c8498af59",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure german",
+      "image": "reviews/III/figures/german/s0487_pdf0687_band01.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/german/s0487_pdf0687_band01.png",
+      "source leaf": 487,
+      "PDF page": 687,
+      "prior clip points": [
+        43.0,
+        66.27001953125,
+        425.0,
+        342.27001953125
+      ],
+      "final clip points": [
+        43.0,
+        66.27001953125,
+        425.0,
+        342.27001953125
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "3d1b91f82fff31581b17cff3221327d2d29ecfc8d64669b63e42b50935fa7072",
+      "final SHA-256": "3d1b91f82fff31581b17cff3221327d2d29ecfc8d64669b63e42b50935fa7072",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure german",
+      "image": "reviews/III/figures/german/s0487_pdf0687_band02.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/german/s0487_pdf0687_band02.png",
+      "source leaf": 487,
+      "PDF page": 687,
+      "prior clip points": [
+        43.0,
+        330.27001953125,
+        425.0,
+        606.27001953125
+      ],
+      "final clip points": [
+        43.0,
+        330.27001953125,
+        425.0,
+        606.27001953125
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "53dc3e1c732fa5f96c1c78a0978ae59abd4142bbf0a9cb375d8bfef30f225c57",
+      "final SHA-256": "53dc3e1c732fa5f96c1c78a0978ae59abd4142bbf0a9cb375d8bfef30f225c57",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure german",
+      "image": "reviews/III/figures/german/s0490_pdf0692_band01.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/german/s0490_pdf0692_band01.png",
+      "source leaf": 490,
+      "PDF page": 692,
+      "prior clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "final clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "ea39b3e9eb083e7a30dbacfdfe81a57ed7d986583169c1373b78ecf84b2f7c80",
+      "final SHA-256": "ea39b3e9eb083e7a30dbacfdfe81a57ed7d986583169c1373b78ecf84b2f7c80",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure german",
+      "image": "reviews/III/figures/german/s0490_pdf0692_band02.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/german/s0490_pdf0692_band02.png",
+      "source leaf": 490,
+      "PDF page": 692,
+      "prior clip points": [
+        43.0,
+        304.0,
+        425.0,
+        580.0
+      ],
+      "final clip points": [
+        43.0,
+        304.0,
+        425.0,
+        580.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "deb109cfc79706caa52c730db037f497c87c6e03b6de903a33c0db75d8db6cb1",
+      "final SHA-256": "deb109cfc79706caa52c730db037f497c87c6e03b6de903a33c0db75d8db6cb1",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure german",
+      "image": "reviews/III/figures/german/s0492_pdf0695_band01.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/german/s0492_pdf0695_band01.png",
+      "source leaf": 492,
+      "PDF page": 695,
+      "prior clip points": [
+        43.0,
+        135.489990234375,
+        425.0,
+        411.489990234375
+      ],
+      "final clip points": [
+        43.0,
+        135.489990234375,
+        425.0,
+        411.489990234375
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "9680551a79ace2ee3674acc839f84089d03e05742b4a01ebb6690f30ade1464f",
+      "final SHA-256": "9680551a79ace2ee3674acc839f84089d03e05742b4a01ebb6690f30ade1464f",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "figure german",
+      "image": "reviews/III/figures/german/s0492_pdf0695_band02.png",
+      "prior image": "reviews/III/before_333_fix/reviews/figures/german/s0492_pdf0695_band02.png",
+      "source leaf": 492,
+      "PDF page": 695,
+      "prior clip points": [
+        43.0,
+        399.489990234375,
+        425.0,
+        646.0
+      ],
+      "final clip points": [
+        43.0,
+        399.489990234375,
+        425.0,
+        646.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1028
+      ],
+      "final image dimensions": [
+        1592,
+        1028
+      ],
+      "prior SHA-256": "c068b0c8e9841eed91cbe70f7f70d36735480623973254b3791f91b24bf9100e",
+      "final SHA-256": "c068b0c8e9841eed91cbe70f7f70d36735480623973254b3791f91b24bf9100e",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "five original notation leaves",
+      "image": "reviews/III/original/s0306_pdf0289_band01.png",
+      "prior image": "reviews/III/before_333_fix/reviews/original/s0306_pdf0289_band01.png",
+      "source leaf": 306,
+      "PDF page": 289,
+      "prior clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "final clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "e2a01f4aaa95b38889c0f21bfce04866851e82cd0a92edb4e15d1bdd0e4c7104",
+      "final SHA-256": "e2a01f4aaa95b38889c0f21bfce04866851e82cd0a92edb4e15d1bdd0e4c7104",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "five original notation leaves",
+      "image": "reviews/III/original/s0306_pdf0289_band02.png",
+      "prior image": "reviews/III/before_333_fix/reviews/original/s0306_pdf0289_band02.png",
+      "source leaf": 306,
+      "PDF page": 289,
+      "prior clip points": [
+        43.0,
+        304.0,
+        425.0,
+        444.79998779296875
+      ],
+      "final clip points": [
+        43.0,
+        304.0,
+        425.0,
+        444.79998779296875
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        588
+      ],
+      "final image dimensions": [
+        1592,
+        588
+      ],
+      "prior SHA-256": "0b072eec2b4991400424ce417ac4cfd81c83130a0e86652aa36d4304df16e9dc",
+      "final SHA-256": "0b072eec2b4991400424ce417ac4cfd81c83130a0e86652aa36d4304df16e9dc",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "five original notation leaves",
+      "image": "reviews/III/original/s0308_pdf0292_band01.png",
+      "prior image": "reviews/III/before_333_fix/reviews/original/s0308_pdf0292_band01.png",
+      "source leaf": 308,
+      "PDF page": 292,
+      "prior clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "final clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "bb66953fa7c01a9277a470042a50fb0f300188644893a7ec2defcb30a6a301bf",
+      "final SHA-256": "bb66953fa7c01a9277a470042a50fb0f300188644893a7ec2defcb30a6a301bf",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "five original notation leaves",
+      "image": "reviews/III/original/s0333_pdf0318_band01.png",
+      "prior image": "reviews/III/before_333_fix/reviews/original/s0333_pdf0318_band01.png",
+      "source leaf": 333,
+      "PDF page": 318,
+      "prior clip points": [
+        43.0,
+        541.489990234375,
+        425.0,
+        646.0
+      ],
+      "final clip points": [
+        43.0,
+        541.489990234375,
+        425.0,
+        646.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        436
+      ],
+      "final image dimensions": [
+        1592,
+        436
+      ],
+      "prior SHA-256": "c673af78492e3aafc251e82981613dffcc6d61dcf674518d897df7924572dd30",
+      "final SHA-256": "c673af78492e3aafc251e82981613dffcc6d61dcf674518d897df7924572dd30",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "five original notation leaves",
+      "image": "reviews/III/original/s0333_pdf0319_band01.png",
+      "prior image": "reviews/III/before_333_fix/reviews/original/s0333_pdf0319_band01.png",
+      "source leaf": 333,
+      "PDF page": 319,
+      "prior clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "final clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "264fdb55b1a2e0d1b8e0efa8c8e8b018319fe0766e23c186592ff9dc20bef041",
+      "final SHA-256": "550e0285151917ab4530563a9c0289bac3436e9a74e68acb534f8a8bc3cd783f",
+      "actual bytes identical": false,
+      "reading basis": "new final image actually reopened by iii_figures"
+    },
+    {
+      "group": "five original notation leaves",
+      "image": "reviews/III/original/s0333_pdf0319_band02.png",
+      "prior image": "reviews/III/before_333_fix/reviews/original/s0333_pdf0319_band02.png",
+      "source leaf": 333,
+      "PDF page": 319,
+      "prior clip points": [
+        43.0,
+        304.0,
+        425.0,
+        517.5700073242188
+      ],
+      "final clip points": [
+        43.0,
+        304.0,
+        425.0,
+        517.7899780273438
+      ],
+      "clip coordinates identical": false,
+      "prior image dimensions": [
+        1592,
+        891
+      ],
+      "final image dimensions": [
+        1592,
+        892
+      ],
+      "prior SHA-256": "9cf1105ef4a005fa3de0648989e283b66fbabd0d1ace4eccab6641fd62756db9",
+      "final SHA-256": "f3111c4935943598e14de7340606476ec821c1d7036488e7a343ec1edf9eea07",
+      "actual bytes identical": false,
+      "reading basis": "new final image actually reopened by iii_figures"
+    },
+    {
+      "group": "five original notation leaves",
+      "image": "reviews/III/original/s0369_pdf0356_band01.png",
+      "prior image": "reviews/III/before_333_fix/reviews/original/s0369_pdf0356_band01.png",
+      "source leaf": 369,
+      "PDF page": 356,
+      "prior clip points": [
+        43.0,
+        332.0899963378906,
+        425.0,
+        608.0899963378906
+      ],
+      "final clip points": [
+        43.0,
+        332.0899963378906,
+        425.0,
+        608.0899963378906
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "5007f1e6bc9727e1cfeb9b6ea45c576cfdd2d924a5fc6ce30e15daaffc5c0ab7",
+      "final SHA-256": "5007f1e6bc9727e1cfeb9b6ea45c576cfdd2d924a5fc6ce30e15daaffc5c0ab7",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "five original notation leaves",
+      "image": "reviews/III/original/s0369_pdf0356_band02.png",
+      "prior image": "reviews/III/before_333_fix/reviews/original/s0369_pdf0356_band02.png",
+      "source leaf": 369,
+      "PDF page": 356,
+      "prior clip points": [
+        43.0,
+        596.0899963378906,
+        425.0,
+        646.0
+      ],
+      "final clip points": [
+        43.0,
+        596.0899963378906,
+        425.0,
+        646.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        209
+      ],
+      "final image dimensions": [
+        1592,
+        209
+      ],
+      "prior SHA-256": "dcf1a71e9306041296bfddd4ae0bcba5ca2890d52808536e91310dc5f5ed62ae",
+      "final SHA-256": "dcf1a71e9306041296bfddd4ae0bcba5ca2890d52808536e91310dc5f5ed62ae",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "five original notation leaves",
+      "image": "reviews/III/original/s0424_pdf0434_band01.png",
+      "prior image": "reviews/III/before_333_fix/reviews/original/s0424_pdf0434_band01.png",
+      "source leaf": 424,
+      "PDF page": 434,
+      "prior clip points": [
+        43.0,
+        303.2099914550781,
+        425.0,
+        579.2099914550781
+      ],
+      "final clip points": [
+        43.0,
+        303.2099914550781,
+        425.0,
+        579.2099914550781
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "45a7518a489f3703bb9b18c4a2f0e17622f58f3e790b66fe3497c3a4f4ed1702",
+      "final SHA-256": "45a7518a489f3703bb9b18c4a2f0e17622f58f3e790b66fe3497c3a4f4ed1702",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    },
+    {
+      "group": "five original notation leaves",
+      "image": "reviews/III/original/s0424_pdf0435_band01.png",
+      "prior image": "reviews/III/before_333_fix/reviews/original/s0424_pdf0435_band01.png",
+      "source leaf": 424,
+      "PDF page": 435,
+      "prior clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "final clip points": [
+        43.0,
+        40.0,
+        425.0,
+        316.0
+      ],
+      "clip coordinates identical": true,
+      "prior image dimensions": [
+        1592,
+        1151
+      ],
+      "final image dimensions": [
+        1592,
+        1151
+      ],
+      "prior SHA-256": "58042c96b8ab392476ee5cc2db2ed5f089f8365d082fae84fed69857c02a4646",
+      "final SHA-256": "58042c96b8ab392476ee5cc2db2ed5f089f8365d082fae84fed69857c02a4646",
+      "actual bytes identical": true,
+      "reading basis": "prior actual opening plus exact byte identity"
+    }
+  ]
+}

@@ -50,22 +50,22 @@ Im Folgenden verwenden wir der Kürze wegen das in \textit{Comment. Gotting. Vol
 
 \Article{3}
 
-\textsc{Aufgabe.}\quad \textit{Es seien $a,\ b$ positive, zueinander teilerfremde ganze Zahlen, und es sei $[\frac12a]=a'$ gesetzt. Gesucht ist die Summe}
+\textsc{Aufgabe.}\quad \textit{Es seien $a,\ b$ positive, zueinander teilerfremde ganze Zahlen, und es sei $[\frac12a]=a^{\prime}$ gesetzt. Gesucht ist die Summe}
 
 \[
-\gbr{\frac ba}+\gbr{\frac{2b}a}+\gbr{\frac{3b}a}+\gbr{\frac{4b}a}+\text{usw.}+\gbr{\frac{a'b}a}
+\gbr{\frac ba}+\gbr{\frac{2b}a}+\gbr{\frac{3b}a}+\gbr{\frac{4b}a}+\text{usw.}+\gbr{\frac{a^{\prime}b}a}
 \]
 
 \textsc{Lösung.}\quad Bezeichnen wir eine solche Summe der Kürze wegen mit $\varphi(a,b)$, so gilt auch
 
 \[
-\varphi(b,a)=\gbr{\frac ab}+\gbr{\frac{2a}b}+\gbr{\frac{3a}b}+\text{usw.}+\gbr{\frac{b'a}b}
+\varphi(b,a)=\gbr{\frac ab}+\gbr{\frac{2a}b}+\gbr{\frac{3a}b}+\text{usw.}+\gbr{\frac{b^{\prime}a}b}
 \]
 
-wenn wir $[\frac12b]=b'$ setzen. Im dritten Beweis des Fundamentaltheorems wurde gezeigt, dass für ungerade $a$ und $b$ gilt:
+wenn wir $[\frac12b]=b^{\prime}$ setzen. Im dritten Beweis des Fundamentaltheorems wurde gezeigt, dass für ungerade $a$ und $b$ gilt:
 
 \[
-\varphi(a,b)+\varphi(b,a)=a'b'
+\varphi(a,b)+\varphi(b,a)=a^{\prime}b^{\prime}
 \]
 
 Mit derselben Methode lässt sich die Gültigkeit dieses Satzes leicht auch auf den Fall ausdehnen, dass eine der Zahlen $a,\ b$ ungerade ist, wie wir dort bereits angedeutet haben. Man teile $a$ durch $b$, wie bei dem Verfahren zur Bestimmung des größten gemeinsamen Teilers zweier ganzer Zahlen; dabei sei $\beta$ der Quotient und $c$ der Rest. Dann teile man $b$ durch $c$ usw., so dass die folgenden Gleichungen entstehen:
@@ -90,48 +90,48 @@ Da offenbar
 
 \[
 \begin{aligned}
-\gbr{\frac ab}&=\gbr{\beta+\frac cb}=\beta+\gbr{\frac cb}\\
-\gbr{\frac{2a}b}&=\gbr{2\beta+\frac{2c}b}=2\beta+\gbr{\frac{2c}b}\\
-\gbr{\frac{3a}b}&=\gbr{3\beta+\frac{3c}b}=3\beta+\gbr{\frac{3c}b}
+\gbr{\frac ab}&=\gbr{\varbeta+\frac cb}=\varbeta+\gbr{\frac cb}\\
+\gbr{\frac{2a}b}&=\gbr{2\varbeta+\frac{2c}b}=2\varbeta+\gbr{\frac{2c}b}\\
+\gbr{\frac{3a}b}&=\gbr{3\varbeta+\frac{3c}b}=3\varbeta+\gbr{\frac{3c}b}
 \end{aligned}
 \]
 
 usw.. gilt, erhalten wir
 
 \[
-\varphi(b,a)=\varphi(b,c)+\tfrac12\beta(b'b'+b')
+\varphi(b,a)=\varphi(b,c)+\tfrac12\varbeta(b^{\prime}b^{\prime}+b^{\prime})
 \]
 
 und damit
 
 \[
-\varphi(a,b)=a'b'-\tfrac12\beta(b'b'+b')-\varphi(b,c)
+\varphi(a,b)=a^{\prime}b^{\prime}-\tfrac12\varbeta(b^{\prime}b^{\prime}+b^{\prime})-\varphi(b,c)
 \]
 
 \Needspace{10\baselineskip}
-Setzen wir $[\frac12c]=c',\ [\frac12d]=d'\ [\frac12e]=e'$ usw., so ergibt sich durch ähnliche Überlegungen
+Setzen wir $[\frac12c]=c^{\prime},\ [\frac12d]=d^{\prime}\ [\frac12e]=e^{\prime}$ usw., so ergibt sich durch ähnliche Überlegungen
 
 \[
 \begin{aligned}
-\varphi(b,c)&=b'c'-\tfrac12\gamma(c'c'+c')-\varphi(c,d)\\
-\varphi(c,d)&=c'd'-\tfrac12\delta(d'd'+d')-\varphi(d,e)\mathord{.}\\
-\varphi(d,e)&=d'e'-\tfrac12\varepsilon(e'e'+e')-\varphi(e,f)
+\varphi(b,c)&=b^{\prime}c^{\prime}-\tfrac12\gamma(c^{\prime}c^{\prime}+c^{\prime})-\varphi(c,d)\\
+\varphi(c,d)&=c^{\prime}d^{\prime}-\tfrac12\delta(d^{\prime}d^{\prime}+d^{\prime})-\varphi(d,e)\mathord{.}\\
+\varphi(d,e)&=d^{\prime}e^{\prime}-\tfrac12\varepsilon(e^{\prime}e^{\prime}+e^{\prime})-\varphi(e,f)
 \end{aligned}
 \]
 
 usw., bis hin zu
 
 \[
-\varphi(k,l)=k'l'-\tfrac12\lambda(l'l'+l')-\varphi(l,1)
+\varphi(k,l)=k^{\prime}l^{\prime}-\tfrac12\lambda(l^{\prime}l^{\prime}+l^{\prime})-\varphi(l,1)
 \]
 
 Da offenbar $\varphi(l,1)=0$ ist, erhalten wir hieraus die Formel
 
 \[
 \begin{aligned}
-\varphi(a,b)&=a'b'-b'c'+c'd'-d'e'+\text{usw.}\pm k'l'\\
-&\quad-\tfrac12\beta(b'b'+b')+\tfrac12\gamma(c'c'+c')-\tfrac12\delta(d'd'+d')\\
-&\quad+\tfrac12\varepsilon(e'e'+e')-\text{usw.}\mp\tfrac12\lambda(l'l'+l')
+\varphi(a,b)&=a^{\prime}b^{\prime}-b^{\prime}c^{\prime}+c^{\prime}d^{\prime}-d^{\prime}e^{\prime}+\text{usw.}\pm k^{\prime}l^{\prime}\\
+&\quad-\tfrac12\beta(b^{\prime}b^{\prime}+b^{\prime})+\tfrac12\gamma(c^{\prime}c^{\prime}+c^{\prime})-\tfrac12\delta(d^{\prime}d^{\prime}+d^{\prime})\\
+&\quad+\tfrac12\varepsilon(e^{\prime}e^{\prime}+e^{\prime})-\text{usw.}\mp\tfrac12\lambda(l^{\prime}l^{\prime}+l^{\prime})
 \end{aligned}
 \]
 
@@ -152,11 +152,11 @@ All dies folgt sehr leicht aus Artikel 4 des dritten Beweises.
 
 \[
 \begin{array}{r|r|l}
-a=379&a'=189&\\
-b=103&b'=51&\beta=3\\
-c=70&c'=35&\gamma=1\\
-d=33&d'=16&\delta=2\\
-e=4&e'=2&\varepsilon=8
+a=379&a^{\prime}=189&\\
+b=103&b^{\prime}=51&\beta=3\\
+c=70&c^{\prime}=35&\gamma=1\\
+d=33&d^{\prime}=16&\delta=2\\
+e=4&e^{\prime}=2&\varepsilon=8
 \end{array}
 \]
 
@@ -198,8 +198,8 @@ Somit ist $103$ ein quadratischer Rest der Zahl $379$.
 
 Um die Beziehung der Zahl $b$ zu $a$ zu entscheiden, brauchen die einzelnen Glieder der Summe $\varphi(a,b)$ nicht berechnet zu werden; es genügt zu wissen, wie viele von ihnen ungerade sind. Unsere Regel lässt sich daher auch so angeben:
 
-Es sei wie oben $a=\beta b+c,\ b=\gamma c+d,\ c=\delta d+e$ usw., bis in der Folge der Zahlen $a,\ b,\ c,\ d,\ e$ usw. die Eins erreicht ist. Man setze $[\frac12a]=a',\ [\frac12b]=b',\ [\frac12c]=c'$ usw. Ferner sei $\mu$ die Anzahl der ungeraden Zahlen in der Folge $a',b',c'$ usw., auf die unmittelbar eine ungerade Zahl folgt, und $\nu$ die Anzahl der ungeraden Zahlen in der Folge $\beta,\gamma,\delta$ usw., denen in der Folge $b',c',d'$ usw. jeweils eine Zahl der Form $4n+1$ oder $4n+2$ entspricht. Dann ist $b$ ein quadratischer Rest oder Nichtrest von $a$, je nachdem, ob $\mu+\nu$ gerade oder ungerade ist. Ausgenommen ist allein der Fall, dass zugleich $b$ gerade ist und $a$ die Form $8n+3$ oder $8n+5$ hat; hier gilt die entgegengesetzte Regel.
+Es sei wie oben $a=\beta b+c,\ b=\gamma c+d,\ c=\delta d+e$ usw., bis in der Folge der Zahlen $a,\ b,\ c,\ d,\ e$ usw. die Eins erreicht ist. Man setze $[\frac12a]=a^{\prime},\ [\frac12b]=b^{\prime},\ [\frac12c]=c^{\prime}$ usw. Ferner sei $\mu$ die Anzahl der ungeraden Zahlen in der Folge $a^{\prime},b^{\prime},c^{\prime}$ usw., auf die unmittelbar eine ungerade Zahl folgt, und $\nu$ die Anzahl der ungeraden Zahlen in der Folge $\beta,\gamma,\delta$ usw., denen in der Folge $b^{\prime},c^{\prime},d^{\prime}$ usw. jeweils eine Zahl der Form $4n+1$ oder $4n+2$ entspricht. Dann ist $b$ ein quadratischer Rest oder Nichtrest von $a$, je nachdem, ob $\mu+\nu$ gerade oder ungerade ist. Ausgenommen ist allein der Fall, dass zugleich $b$ gerade ist und $a$ die Form $8n+3$ oder $8n+5$ hat; hier gilt die entgegengesetzte Regel.
 
-In unserem Beispiel folgt in der Folge $a',b',c',d',e'$ zweimal unmittelbar auf eine ungerade Zahl wieder eine ungerade; also ist $\mu=2$; in der Folge $\beta',\gamma',\delta',\varepsilon'$ kommen zwar zwei ungerade Zahlen vor, ihnen entsprechen jedoch in der Folge $b',c',d',e'$ Zahlen der Form $4n+3$, so dass $\nu=0$ ist. Damit ist $\mu+\nu$ gerade, und folglich ist $103$ ein quadratischer Rest der Zahl $379$.
+In unserem Beispiel folgt in der Folge $a^{\prime},b^{\prime},c^{\prime},d^{\prime},e^{\prime}$ zweimal unmittelbar auf eine ungerade Zahl wieder eine ungerade; also ist $\mu=2$; in der Folge $\beta^{\prime},\gamma^{\prime},\delta^{\prime},\varepsilon^{\prime}$ kommen zwar zwei ungerade Zahlen vor, ihnen entsprechen jedoch in der Folge $b^{\prime},c^{\prime},d^{\prime},e^{\prime}$ Zahlen der Form $4n+3$, so dass $\nu=0$ ist. Damit ist $\mu+\nu$ gerade, und folglich ist $103$ ein quadratischer Rest der Zahl $379$.
 
 \BookRule{42mm}

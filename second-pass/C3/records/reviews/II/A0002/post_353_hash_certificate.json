@@ -1,0 +1,126 @@
+{
+  "type": "formal certificate",
+  "worker": "ii_figures",
+  "UTC": "2026-12-13T18:08:58+00:00",
+  "scope": "A0002",
+  "method": "Read both retained and current PNG byte strings and assert exact equality, then verify both SHA-256 values against their manifests and prior visual receipt. Verify PDF hashes separately. No new visual reading is asserted.",
+  "prior JSON receipt": "reviews/II/before_353_fix/A0002/review.json",
+  "prior JSON receipt SHA-256": "7506eb43009cb79d89feffea1a419abe4285c48173216016bfd55f7fe6dba2df",
+  "prior Markdown receipt": "reviews/II/before_353_fix/A0002/receipt.md",
+  "prior Markdown receipt SHA-256": "73ec09073dacaf836fee7935ab3f54c4b015363c62a4350b848d62f60415e6de",
+  "editions": {
+    "original": {
+      "previous PDF": "reviews/II/before_353_fix/original/II_original.pdf",
+      "previous PDF SHA-256": "c7a77d1feb1520bb9ace39c26371b4c85c555e0708c9693b7c54d3210411fffc",
+      "current PDF": "builds/II/original/II_original.pdf",
+      "current PDF SHA-256": "eebaedb99e38962fe682dbcc8f5fb46dc661ec2048c76e89a24e02e8c8ce56eb",
+      "previous manifest SHA-256": "14d79be19018a32e51627cd72f47b33dbb600f96bf33b5c180a6f4979d0641da",
+      "current manifest SHA-256": "676fb7d4c2fbde3c7679a814ca8dabd190668139cba06ee8d92f8f9b9ba99a70",
+      "band equality checks": [
+        {
+          "previous image": "reviews/II/before_353_fix/original/s0327_pdf0281_band01.png",
+          "current image": "reviews/II/original/s0327_pdf0281_band01.png",
+          "previous SHA-256": "aa6d24bec8cf95556fd3c3bcfb393f5bc7a201078dc962c8f78d423a0d346a09",
+          "current SHA-256": "aa6d24bec8cf95556fd3c3bcfb393f5bc7a201078dc962c8f78d423a0d346a09",
+          "byte strings identical": true,
+          "manifest location identical": true,
+          "source leaf": 327,
+          "PDF page": 281,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "retained snapshot also byte-identical": true
+    },
+    "english": {
+      "previous PDF": "reviews/II/before_353_fix/english/II_english.pdf",
+      "previous PDF SHA-256": "c2fa565fe19d26cd9097be2cee13f654f040ea1a9b0893c693207107a1b3a2cf",
+      "current PDF": "builds/II/english/II_english.pdf",
+      "current PDF SHA-256": "14c6e1ad4eee0f021d9b0b6d379effa4acf2ad50c840f2878cafa50e5e847825",
+      "previous manifest SHA-256": "8f7d8e1212f6566ce7352730059ce4bd82375a4c6cd852f96a97e2c5076823b1",
+      "current manifest SHA-256": "1f2023500f24f511b889d2d03441c1f98b34476d5ff416a5fb94b92ba8d9ae6e",
+      "band equality checks": [
+        {
+          "previous image": "reviews/II/before_353_fix/english/s0327_pdf0310_band01.png",
+          "current image": "reviews/II/english/s0327_pdf0310_band01.png",
+          "previous SHA-256": "a335d9523bfc2f28267b211e3019bbf33589a84da55b8a5a69169d15ce0d0c99",
+          "current SHA-256": "a335d9523bfc2f28267b211e3019bbf33589a84da55b8a5a69169d15ce0d0c99",
+          "byte strings identical": true,
+          "manifest location identical": true,
+          "source leaf": 327,
+          "PDF page": 310,
+          "clip points": [
+            43.0,
+            370.1400146484375,
+            425.0,
+            646.0
+          ],
+          "width": 1592,
+          "height": 1150
+        }
+      ],
+      "retained snapshot also byte-identical": true
+    },
+    "german": {
+      "previous PDF": "reviews/II/before_353_fix/german/II_german.pdf",
+      "previous PDF SHA-256": "495128871fa28e6cd347d5752edf94c5034b34eb857b5d26effadb99a7b945e1",
+      "current PDF": "builds/II/german/II_german.pdf",
+      "current PDF SHA-256": "c0a9f71e934c4fa3c49949299dccc97e1c30e2c7c46285db02980bb69161e880",
+      "previous manifest SHA-256": "2d7bf72d5cf6b694dd30adf9c331b820d5553ee96f7b3cbd0ca0674f3f9430bb",
+      "current manifest SHA-256": "31343a8737f3b079f6c2b82b406e8d6aa590e3ff80fe630f55bb333f393b0960",
+      "band equality checks": [
+        {
+          "previous image": "reviews/II/before_353_fix/german/s0327_pdf0318_band01.png",
+          "current image": "reviews/II/german/s0327_pdf0318_band01.png",
+          "previous SHA-256": "47636d4117e8f441f1d19e257cc3c1821f64adf31ccce382265ed7024f16e2ec",
+          "current SHA-256": "47636d4117e8f441f1d19e257cc3c1821f64adf31ccce382265ed7024f16e2ec",
+          "byte strings identical": true,
+          "manifest location identical": true,
+          "source leaf": 327,
+          "PDF page": 318,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "retained snapshot also byte-identical": true
+    }
+  },
+  "source hash checks": [
+    {
+      "image": "knowledge/CHEATSHEET/cases/G022/II327_article14_1_left.png",
+      "prior SHA-256": "5784a99794b51d4ef781b935f09283a3100f524694b44c0550f4570f3af0bdb0",
+      "current SHA-256": "5784a99794b51d4ef781b935f09283a3100f524694b44c0550f4570f3af0bdb0",
+      "same bytes identified by SHA-256": true,
+      "new image views": 0
+    },
+    {
+      "image": "knowledge/CHEATSHEET/cases/G022/II327_article14_2_left.png",
+      "prior SHA-256": "40729844d348f9e395df4a3f35bf80636c2db2b1b9e3a8655b0fe1dc93a9f3d6",
+      "current SHA-256": "40729844d348f9e395df4a3f35bf80636c2db2b1b9e3a8655b0fe1dc93a9f3d6",
+      "same bytes identified by SHA-256": true,
+      "new image views": 0
+    },
+    {
+      "image": "knowledge/CHEATSHEET/cases/G022/II327_article14_2_right.png",
+      "prior SHA-256": "a8eea5a75f62aa79e9224b9eedf8dc8a23ed966b4ea6644b9e1ed89909fc21c0",
+      "current SHA-256": "a8eea5a75f62aa79e9224b9eedf8dc8a23ed966b4ea6644b9e1ed89909fc21c0",
+      "same bytes identified by SHA-256": true,
+      "new image views": 0
+    }
+  ],
+  "new image views": 0,
+  "shared band equality check count": 3,
+  "result": "Every previously reviewed band in this receipt is byte-identical in the current build; the prior exact source comparison applies to those identical rendered image bytes."
+}

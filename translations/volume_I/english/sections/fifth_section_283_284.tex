@@ -15,15 +15,15 @@ explaining this in detail here. We only note that, whenever $\Delta$ is
 relatively prime to $D$, the expression $\Delta(p,-q,r)$ cannot be a quadratic
 residue of $D$ unless $\varphi$ is a primitive form. For if we suppose
 \[
-\Delta p=BB-DA',\qquad -\Delta q=BB'-DB'',\qquad \Delta r=B'B'-DA
+\Delta p=BB-DA^{\prime},\qquad -\Delta q=BB^{\prime}-DB^{\prime\prime},\qquad \Delta r=B^{\prime}B^{\prime}-DA
 \]
 we get
 \[
-(DB''-\Delta q)^2=(DA'+\Delta p)(DA+\Delta r)
+(DB^{\prime\prime}-\Delta q)^2=(DA^{\prime}+\Delta p)(DA+\Delta r)
 \]
 Expanding and substituting $qq-pr$ for $D$ then gives
 \[
-(qq-pr)(B''B''-AA')-\Delta(Ap+2B''q+A'r)+\Delta\Delta=0
+(qq-pr)(B^{\prime\prime}B^{\prime\prime}-AA^{\prime})-\Delta(Ap+2B^{\prime\prime}q+A^{\prime}r)+\Delta\Delta=0
 \]
 From this we easily conclude that, if $p,q,r$ had a common divisor, it
 would also divide $\Delta\Delta$; but then $\Delta$ could not be relatively prime
@@ -40,7 +40,7 @@ $\surd-1(19,-3,41)$
 \SourceLeaf{332}
 $(\mathrm{mod.}\,770)$, namely $(39,237)$, $(171,-27)$, $(269,-83)$, $(291,-127)$, $(-39,-237)$, $(-171,27)$, $(-269,83)$,
 $(-291,127)$, the last four are to be discarded as opposite to the first four.
-Further, if $(B,B')$ is a value opposite to itself, clearly $2B$, $2B'$,
+Further, if $(B,B^{\prime})$ is a value opposite to itself, clearly $2B$, $2B^{\prime}$,
 and therefore also $2\Delta p$, $2\Delta q$, $2\Delta r$, will be divisible by $D$.
 So, if $\Delta$, $D$ are relatively prime, $2p$, $2q$, $2r$
 will also be divisible by $D$. Since, by I, in this case $p$,
@@ -53,27 +53,27 @@ III.\ Once this is done, every proper representation of the form $\varphi$
 by $f$ must clearly belong to one of the remaining values, and to
 exactly one. So we must go through these values in turn and find the
 representations belonging to each. To find the representations belonging
-to a \textit{given} value $(B,B')$, first determine the ternary form $g=\left(\begin{smallmatrix}a,\,a',\,a''\\b,\,b',\,b''\end{smallmatrix}\right)$
-whose determinant $=\Delta$ and in which $a=p$, $b''=q$, $a'=r$, $ab-b'b''=B$,
-$a'b'-bb''=B'$. The values of $a''$, $b$, $b'$ are then found with the
+to a \textit{given} value $(B,B^{\prime})$, first determine the ternary form $g=\left(\begin{smallmatrix}a,\,a^{\prime},\,a^{\prime\prime}\\b,\,b^{\prime},\,b^{\prime\prime}\end{smallmatrix}\right)$
+whose determinant $=\Delta$ and in which $a=p$, $b^{\prime\prime}=q$, $a^{\prime}=r$, $ab-b^{\prime}b^{\prime\prime}=B$,
+$a^{\prime}b^{\prime}-bb^{\prime\prime}=B^{\prime}$. The values of $a^{\prime\prime}$, $b$, $b^{\prime}$ are then found with the
 help of the equations in II of Article 276. These readily show that, in
-the case where $\Delta$, $D$ are relatively prime, $b,b'\,a''$ must be
+the case where $\Delta$, $D$ are relatively prime, $b,b^{\prime}\,a^{\prime\prime}$ must be
 integers (since these three numbers give integers when multiplied both
 by $D$ and by $\Delta$). Now, if either one of the coefficients
-$b,b',b''$ is fractional, or the forms $f$, $g$ are not equivalent,
+$b,b^{\prime},b^{\prime\prime}$ is fractional, or the forms $f$, $g$ are not equivalent,
 there can be no representations of the form $\varphi$ by $f$ belonging
-to $(B,B')$. But if $b,b',a''$ are integers and the forms $f$, $g$
+to $(B,B^{\prime})$. But if $b,b^{\prime},a^{\prime\prime}$ are integers and the forms $f$, $g$
 are equivalent, every transformation of the former into the latter, such as
 \[
 \begin{array}{ccc}
 \alpha,&\beta,&\gamma\\
-\alpha',&\beta',&\gamma'\\
-\alpha'',&\beta'',&\gamma''
+\alpha^{\prime},&\beta^{\prime},&\gamma^{\prime}\\
+\alpha^{\prime\prime},&\beta^{\prime\prime},&\gamma^{\prime\prime}
 \end{array}
 \]
 gives such a representation, namely
 \[
-x=\alpha t+\beta u,\quad x'=\alpha't+\beta'u,\quad x''=\alpha''t+\beta''u
+x=\alpha t+\beta u,\quad x^{\prime}=\alpha^{\prime}t+\beta^{\prime}u,\quad x^{\prime\prime}=\alpha^{\prime\prime}t+\beta^{\prime\prime}u
 \]
 Clearly there can be no representation of this kind that cannot be
 derived from some transformation. In this way, the part of the second
@@ -83,28 +83,28 @@ been reduced to the third problem.
 
 IV.\ Further, different transformations of the form $f$ into $g$
 always produce different representations, except in the single case
-where the value $(B,B')$ is opposite to itself. In that case two
+where the value $(B,B^{\prime})$ is opposite to itself. In that case two
 transformations always give a single representation. For suppose that
 $f$ is also transformed into $g$ by the substitution
 \[
 \begin{array}{ccc}
 \alpha,&\beta,&\delta\\
-\alpha',&\beta',&\delta'\\
-\alpha'',&\beta'',&\delta''
+\alpha^{\prime},&\beta^{\prime},&\delta^{\prime}\\
+\alpha^{\prime\prime},&\beta^{\prime\prime},&\delta^{\prime\prime}
 \end{array}
 \]
 (which gives the same representation as the preceding transformation).
 Denoting by $k$, $\mathfrak{k}$, $\zeta$, $\eta$ the same numbers as in
 II of the preceding article, we will have
 \[
-B=k\mathfrak{k}B+\eta\mathfrak{k}D,\quad B'=k\mathfrak{k}B'+\zeta\mathfrak{k}D
+B=k\mathfrak{k}B+\eta\mathfrak{k}D,\quad B^{\prime}=k\mathfrak{k}B^{\prime}+\zeta\mathfrak{k}D
 \]
 So, if $k$, $\mathfrak{k}$ are supposed to be both $=+1$ or both
 $=-1$, we will have (since we excluded the case $D=0$) $\zeta=0$,
-$\eta=0$. This readily gives $\delta=\gamma$, $\delta'=\gamma'$, $\delta''=\gamma''$. Thus the two
+$\eta=0$. This readily gives $\delta=\gamma$, $\delta^{\prime}=\gamma^{\prime}$, $\delta^{\prime\prime}=\gamma^{\prime\prime}$. Thus the two
 transformations can differ only when one of the numbers $k$, $\mathfrak{k}$
-is $+1$ and the other $-1$. Then $B\equiv-B$, $B'\equiv-B'$, $(\mathrm{mod.}\,D)$,
-or the value $(B,B')$ is opposite to itself.
+is $+1$ and the other $-1$. Then $B\equiv-B$, $B^{\prime}\equiv-B^{\prime}$, $(\mathrm{mod.}\,D)$,
+or the value $(B,B^{\prime})$ is opposite to itself.
 
 V.\ From the criteria for definite and indefinite forms given above
 (Article 271), it readily follows that, if $\Delta$ is positive, $D$
@@ -131,14 +131,14 @@ $F$, are those from which improper representations
 of the number $D$ by the form $F$ follow, $\varphi$ clearly cannot
 be improperly represented by $f$ unless $D$ has square factors.
 Suppose that all squares dividing $D$ (other than $1$) are
-$ee$, $e'e'$, $e''e''$, and so on (there will be finitely many,
+$ee$, $e^{\prime}e^{\prime}$, $e^{\prime\prime}e^{\prime\prime}$, and so on (there will be finitely many,
 since we suppose that $D=0$ does not hold). Every improper representation
 of the form $\varphi$ by $f$ will give a representation of the number
 $D$ by $F$ in which the values of the indeterminates have one
-of the numbers $e$, $e'$, $e''$, and so on as their greatest
+of the numbers $e$, $e^{\prime}$, $e^{\prime\prime}$, and so on as their greatest
 common divisor. In this respect, for brevity, we will say that each
 improper representation of the form $\varphi$ \textit{belongs} to the square
-divisor $ee$ or $e'e'$ or $e''e''$, and so on. Now all representations
+divisor $ee$ or $e^{\prime}e^{\prime}$ or $e^{\prime\prime}e^{\prime\prime}$, and so on. Now all representations
 of the form $\varphi$ belonging to the same \textit{given} square divisor
 $ee$ (whose root $e$ we take to be positive) are found by the
 following rules. Their synthetic proof, which we prefer here for brevity,
@@ -168,17 +168,17 @@ $\varphi$ by the substitution $T=\kappa t+\lambda u$, $U=\mu u$. Find all \texti
 representations of the form $\Phi$ by $f$ (if there are any),
 and express them generally by
 \[
-x=\mathfrak{A}T+\mathfrak{B}U,\quad x'=\mathfrak{A}'T+\mathfrak{B}'U,\quad x''=\mathfrak{A}''T+\mathfrak{B}''U\quad\ldots\quad(\mathfrak{R})
+x=\mathfrak{A}T+\mathfrak{B}U,\quad x^{\prime}=\mathfrak{A}^{\prime}T+\mathfrak{B}^{\prime}U,\quad x^{\prime\prime}=\mathfrak{A}^{\prime\prime}T+\mathfrak{B}^{\prime\prime}U\quad\ldots\quad(\mathfrak{R})
 \]
 Finally, from each $(\mathfrak{R})$ derive the representation
 \[
-x=\alpha t+\beta u,\quad x'=\alpha't+\beta'u,\quad x''=\alpha''t+\beta''u\quad\ldots\quad(\rho)
+x=\alpha t+\beta u,\quad x^{\prime}=\alpha^{\prime}t+\beta^{\prime}u,\quad x^{\prime\prime}=\alpha^{\prime\prime}t+\beta^{\prime\prime}u\quad\ldots\quad(\rho)
 \]
 by the equations
 \[
 \begin{array}{llll}
-\alpha=\kappa\mathfrak{A},&\alpha'=\kappa\mathfrak{A}',&\alpha''=\kappa\mathfrak{A}''&\ldots\quad(R)\\
-\beta=\lambda\mathfrak{A}+\mu\mathfrak{B},&\beta'=\lambda\mathfrak{A}'+\mu\mathfrak{B}',&\beta''=\lambda\mathfrak{A}''+\mu\mathfrak{B}''&
+\alpha=\kappa\mathfrak{A},&\alpha^{\prime}=\kappa\mathfrak{A}^{\prime},&\alpha^{\prime\prime}=\kappa\mathfrak{A}^{\prime\prime}&\ldots\quad(R)\\
+\beta=\lambda\mathfrak{A}+\mu\mathfrak{B},&\beta^{\prime}=\lambda\mathfrak{A}^{\prime}+\mu\mathfrak{B}^{\prime},&\beta^{\prime\prime}=\lambda\mathfrak{A}^{\prime\prime}+\mu\mathfrak{B}^{\prime\prime}&
 \end{array}
 \]
 Treat the other forms found by the first rule (if there are more) in exactly
@@ -190,40 +190,40 @@ and each exactly once.
 \textit{Proof.} I.\ That the ternary form $f$ is indeed transformed
 by any substitution $(\rho)$ into $\varphi$ is so obvious that it needs
 no further explanation. That each representation $(\rho)$ is improper
-and belongs to the divisor $ee$ follows because the numbers $\alpha'\beta''-\alpha''\beta'$,
-$\alpha''\beta-\alpha\beta''$, $\alpha\beta'-\alpha'\beta$ become $=e(\mathfrak{A}'\mathfrak{B}''-\mathfrak{A}''\mathfrak{B}')$, $e(\mathfrak{A}''\mathfrak{B}-\mathfrak{A}\mathfrak{B}'')$, $e(\mathfrak{A}\mathfrak{B}'-\mathfrak{A}'\mathfrak{B})$, respectively.
+and belongs to the divisor $ee$ follows because the numbers $\alpha^{\prime}\beta^{\prime\prime}-\alpha^{\prime\prime}\beta^{\prime}$,
+$\alpha^{\prime\prime}\beta-\alpha\beta^{\prime\prime}$, $\alpha\beta^{\prime}-\alpha^{\prime}\beta$ become $=e(\mathfrak{A}^{\prime}\mathfrak{B}^{\prime\prime}-\mathfrak{A}^{\prime\prime}\mathfrak{B}^{\prime})$, $e(\mathfrak{A}^{\prime\prime}\mathfrak{B}-\mathfrak{A}\mathfrak{B}^{\prime\prime})$, $e(\mathfrak{A}\mathfrak{B}^{\prime}-\mathfrak{A}^{\prime}\mathfrak{B})$, respectively.
 Their greatest common divisor is therefore clearly $e$ (since
 $(\mathfrak{R})$ is a proper representation).
 
 II.\ We will show that, from any given representation $(\rho)$ of the
 form $\varphi$, we can find a proper representation of a form of determinant
 $\frac{D}{ee}$ included among the forms found by the first rule. In other words,
-the given values of $\alpha,\allowbreak \alpha',\allowbreak \alpha'',\allowbreak \beta,\allowbreak \beta',\allowbreak \beta''$ determine integer values of $\kappa$, $\lambda$,
+the given values of $\alpha,\allowbreak \alpha^{\prime},\allowbreak \alpha^{\prime\prime},\allowbreak \beta,\allowbreak \beta^{\prime},\allowbreak \beta^{\prime\prime}$ determine integer values of $\kappa$, $\lambda$,
 $\mu$ satisfying the prescribed conditions, and values of $\mathfrak{A}$,
-$\mathfrak{A}'$, $\mathfrak{A}''$, $\mathfrak{B}$, $\mathfrak{B}'$, $\mathfrak{B}''$ satisfying the equations
+$\mathfrak{A}^{\prime}$, $\mathfrak{A}^{\prime\prime}$, $\mathfrak{B}$, $\mathfrak{B}^{\prime}$, $\mathfrak{B}^{\prime\prime}$ satisfying the equations
 $(R)$, in exactly one way. First, the first three equations in $(R)$
 immediately show that we must take $\kappa$ to be the positive greatest
-common divisor of $\alpha$, $\alpha'$, $\alpha''$ (for since $\mathfrak{A}'\mathfrak{B}''-\mathfrak{A}''\mathfrak{B}'$,
-$\mathfrak{A}''\mathfrak{B}-\mathfrak{A}\mathfrak{B}''$, $\mathfrak{A}\mathfrak{B}'-\mathfrak{A}'\mathfrak{B}$ must have no common divisor, $\mathfrak{A}$, $\mathfrak{A}'$,
-$\mathfrak{A}''$ cannot have one either). This also determines $\mathfrak{A}$, $\mathfrak{A}'$,
-$\mathfrak{A}''$, as well as $\mu=\frac{e}{\kappa}$ (which is readily seen to be an integer).
-Suppose that three integers $\mathfrak{a}$, $\mathfrak{a}'$, $\mathfrak{a}''$ are chosen so
-that $\mathfrak{a}\mathfrak{A}+\mathfrak{a}'\mathfrak{A}'+\mathfrak{a}''\mathfrak{A}''=1$, and for brevity write $k$ for $\mathfrak{a}\mathfrak{B}+\mathfrak{a}'\mathfrak{B}'+\mathfrak{a}''\mathfrak{B}''$.
+common divisor of $\alpha$, $\alpha^{\prime}$, $\alpha^{\prime\prime}$ (for since $\mathfrak{A}^{\prime}\mathfrak{B}^{\prime\prime}-\mathfrak{A}^{\prime\prime}\mathfrak{B}^{\prime}$,
+$\mathfrak{A}^{\prime\prime}\mathfrak{B}-\mathfrak{A}\mathfrak{B}^{\prime\prime}$, $\mathfrak{A}\mathfrak{B}^{\prime}-\mathfrak{A}^{\prime}\mathfrak{B}$ must have no common divisor, $\mathfrak{A}$, $\mathfrak{A}^{\prime}$,
+$\mathfrak{A}^{\prime\prime}$ cannot have one either). This also determines $\mathfrak{A}$, $\mathfrak{A}^{\prime}$,
+$\mathfrak{A}^{\prime\prime}$, as well as $\mu=\frac{e}{\kappa}$ (which is readily seen to be an integer).
+Suppose that three integers $\mathfrak{a}$, $\mathfrak{a}^{\prime}$, $\mathfrak{a}^{\prime\prime}$ are chosen so
+that $\mathfrak{a}\mathfrak{A}+\mathfrak{a}^{\prime}\mathfrak{A}^{\prime}+\mathfrak{a}^{\prime\prime}\mathfrak{A}^{\prime\prime}=1$, and for brevity write $k$ for $\mathfrak{a}\mathfrak{B}+\mathfrak{a}^{\prime}\mathfrak{B}^{\prime}+\mathfrak{a}^{\prime\prime}\mathfrak{B}^{\prime\prime}$.
 \SourceLeaf{336}
-The last three equations in $(R)$ then give $\mathfrak{a}\beta+\mathfrak{a}'\beta'+\mathfrak{a}''\beta''=\lambda+\mu k$. So there is
+The last three equations in $(R)$ then give $\mathfrak{a}\beta+\mathfrak{a}^{\prime}\beta^{\prime}+\mathfrak{a}^{\prime\prime}\beta^{\prime\prime}=\lambda+\mu k$. So there is
 clearly just one value of $\lambda$ between the limits $0$ and $\mu-1$.
-Since this also gives $\mathfrak{B}$, $\mathfrak{B}'$, $\mathfrak{B}''$ fixed values, all that
+Since this also gives $\mathfrak{B}$, $\mathfrak{B}^{\prime}$, $\mathfrak{B}^{\prime\prime}$ fixed values, all that
 remains is to show that these are always integers. But we have
 \[
 \begin{aligned}
 \mathfrak{B}=\frac{1}{\mu}(\beta-\lambda\mathfrak{A})
-&=\frac{1}{\mu}(\beta(1-\mathfrak{a}\mathfrak{A})-\mathfrak{A}(\mathfrak{a}'\beta'+\mathfrak{a}''\beta''))+\mathfrak{A}k\\
-&=\frac{1}{\mu}(\mathfrak{a}''(\mathfrak{A}''\beta-\mathfrak{A}\beta'')-\mathfrak{a}'(\mathfrak{A}\beta'-\mathfrak{A}'\beta))+\mathfrak{A}k\\
-&=\frac{1}{e}(\mathfrak{a}''(\alpha''\beta-\alpha\beta'')-\mathfrak{a}'(\alpha\beta'-\alpha'\beta))+\mathfrak{A}k
+&=\frac{1}{\mu}(\beta(1-\mathfrak{a}\mathfrak{A})-\mathfrak{A}(\mathfrak{a}^{\prime}\beta^{\prime}+\mathfrak{a}^{\prime\prime}\beta^{\prime\prime}))+\mathfrak{A}k\\
+&=\frac{1}{\mu}(\mathfrak{a}^{\prime\prime}(\mathfrak{A}^{\prime\prime}\beta-\mathfrak{A}\beta^{\prime\prime})-\mathfrak{a}^{\prime}(\mathfrak{A}\beta^{\prime}-\mathfrak{A}^{\prime}\beta))+\mathfrak{A}k\\
+&=\frac{1}{e}(\mathfrak{a}^{\prime\prime}(\alpha^{\prime\prime}\beta-\alpha\beta^{\prime\prime})-\mathfrak{a}^{\prime}(\alpha\beta^{\prime}-\alpha^{\prime}\beta))+\mathfrak{A}k
 \end{aligned}
 \]
 so it is clearly an integer. In the same way we readily confirm that
-$\mathfrak{B}'$, $\mathfrak{B}''$ also take integer values. --- These arguments show
+$\mathfrak{B}^{\prime}$, $\mathfrak{B}^{\prime\prime}$ also take integer values. --- These arguments show
 that there can be no improper representation of the form $\varphi$ by
 $f$ belonging to the divisor $ee$ which the method given either
 fails to produce or produces more than once.
@@ -237,7 +237,7 @@ representations at the end of the preceding article extends to improper
 ones as well: in general, no positive binary form of negative determinant
 can be represented by a negative ternary form, and so on. For if $\varphi$
 is a binary form that cannot be properly represented by $f$ because
-of that theorem, then none of the forms of determinants $\frac{D}{ee}$, $\frac{D}{e'e'}$,
+of that theorem, then none of the forms of determinants $\frac{D}{ee}$, $\frac{D}{e^{\prime}e^{\prime}}$,
 and so on that contain $\varphi$ can be properly represented by $f$
 either. All these forms have determinants of the same sign as $\varphi$.
 Whenever these determinants are negative, they are all positive or all

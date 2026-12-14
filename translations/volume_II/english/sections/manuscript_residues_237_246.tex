@@ -75,7 +75,7 @@ Thus, in our example, solving the congruence $x^7\equiv1$ depends on a congruenc
 \[
 x^m+Ax^{m-1}+Bx^{m-2}+\dotsfour+N\equiv0\;(\text{prime modulus})
 \]
-\emph{is such that, when the product of the $m$ factors $x-r$, $x-r'$, $x-r''$, $x-r'''\ldots$ is expanded to give $x^m+ax^{m-1}+bx^{m-2}\ldots+n$, we have $A\equiv a$, $B\equiv b$, $C\equiv c$, and so on, modulo $p$. Then the quantities $r,r',r''\ldots$ will be roots of the proposed congruence, and it will have no others.}
+\emph{is such that, when the product of the $m$ factors $x-r$, $x-r^{\prime}$, $x-r^{\prime\prime}$, $x-r^{\prime\prime\prime}\ldots$ is expanded to give $x^m+ax^{m-1}+bx^{m-2}\ldots+n$, we have $A\equiv a$, $B\equiv b$, $C\equiv c$, and so on, modulo $p$. Then the quantities $r,r^{\prime},r^{\prime\prime}\ldots$ will be roots of the proposed congruence, and it will have no others.}
 
 \emph{Proof.}\quad I. We always have
 \[
@@ -84,22 +84,22 @@ x^m+Ax^{m-1}+Bx^{m-2}+\dotsfour+N\equiv0\;(\text{prime modulus})
 &\qquad\equiv x^m+ax^{m-1}+bx^{m-2}+\ldots\;(\mathrm{mod.}\,p)
 \end{aligned}
 \]
-But the latter side of the congruence becomes $=0$ on setting $x=r$, $x=r'$, $x=r''$, and so on; therefore, for these values of $x$, the former side becomes $\equiv0\;(\mathrm{mod.}\,p)$. This proves the first part.
+But the latter side of the congruence becomes $=0$ on setting $x=r$, $x=r^{\prime}$, $x=r^{\prime\prime}$, and so on; therefore, for these values of $x$, the former side becomes $\equiv0\;(\mathrm{mod.}\,p)$. This proves the first part.
 
-II. If another value $\rho$, congruent to none of $r,r'$, and so on, also satisfied the proposed congruence, we would have
+II. If another value $\rho$, congruent to none of $r,r^{\prime}$, and so on, also satisfied the proposed congruence, we would have
 \[
 \begin{aligned}
 0&\equiv\rho^m+A\rho^{m-1}+B\rho^{m-2}+\ldots\\
 &\equiv\rho^m+a\rho^{m-1}+b\rho^{m-2}+\ldots\\
-&\equiv(\rho-r)(\rho-r')(\rho-r'')(\rho-r''')\ldots
+&\equiv(\rho-r)(\rho-r^{\prime})(\rho-r^{\prime\prime})(\rho-r^{\prime\prime\prime})\ldots
 \end{aligned}
 \]
-But since none of the factors $\rho-r$, $\rho-r'$, $\rho-r''$, and so on, is $\equiv0$, their product being $\equiv0$ is impossible, because $p$ is prime. There are therefore no roots besides $r,r'$, and so on. This proves the second part.
+But since none of the factors $\rho-r$, $\rho-r^{\prime}$, $\rho-r^{\prime\prime}$, and so on, is $\equiv0$, their product being $\equiv0$ is impossible, because $p$ is prime. There are therefore no roots besides $r,r^{\prime}$, and so on. This proves the second part.
 
 \Needspace{12\baselineskip}\Article{244}
-\textsc{Problem.}\quad\emph{Let $r,r',r''\ldots$ be unknown quantities, whose number is $=m$, whose sum is $=\alpha$, sum of squares $=\beta$, sum of cubes $=\gamma\ldots$, and sum of powers with exponent $m$ is $=\mu$. Suppose that these numbers, also $=m$ in number, are not themselves given, but instead other numbers $\alpha',\beta',\gamma'$, and so on, congruent to them individually modulo $p$, where this is a prime and $>m$. Find a congruence of degree $m$ whose roots are $r,r',r''$, and so on.}
+\textsc{Problem.}\quad\emph{Let $r,r^{\prime},r^{\prime\prime}\ldots$ be unknown quantities, whose number is $=m$, whose sum is $=\alpha$, sum of squares $=\beta$, sum of cubes $=\gamma\ldots$, and sum of powers with exponent $m$ is $=\mu$. Suppose that these numbers, also $=m$ in number, are not themselves given, but instead other numbers $\alpha^{\prime},\beta^{\prime},\gamma^{\prime}$, and so on, congruent to them individually modulo $p$, where this is a prime and $>m$. Find a congruence of degree $m$ whose roots are $r,r^{\prime},r^{\prime\prime}$, and so on.}
 
-\emph{Solution.}\quad Regard $r,r',r''$, and so on, as the roots of an equation
+\emph{Solution.}\quad Regard $r,r^{\prime},r^{\prime\prime}$, and so on, as the roots of an equation
 \[
 x^m+Ax^{m-1}+Bx^{m-2}+Cx^{m-3}+\ldots=0
 \]
@@ -107,12 +107,12 @@ and determine its coefficients $A,B,C$, and so on, by the known method, using co
 \SourceLeaf{213}
 \[
 \begin{aligned}
--A&\equiv\alpha'\\
--2B&\equiv\beta'+A\alpha'\\
--3C&\equiv\gamma'+A\beta'+B\alpha'\\
--4D&\equiv\delta'+A\gamma'+B\beta'+C\alpha'\\
+-A&\equiv\alpha^{\prime}\\
+-2B&\equiv\beta^{\prime}+A\alpha^{\prime}\\
+-3C&\equiv\gamma^{\prime}+A\beta^{\prime}+B\alpha^{\prime}\\
+-4D&\equiv\delta^{\prime}+A\gamma^{\prime}+B\beta^{\prime}+C\alpha^{\prime}\\
 &\text{etc.}\\
--mN&\equiv\mu'+A\lambda'+\text{etc.}
+-mN&\equiv\mu^{\prime}+A\lambda^{\prime}+\text{etc.}
 \end{aligned}
 \]
 \begingroup\rightskip=0pt plus2em\relax These coefficients cannot be undetermined, since all the numbers \mbox{$1,2,3\ldots m<p$}. I say that the congruence
@@ -121,7 +121,7 @@ x^m+Ax^{m-1}+Bx^{m-2}+\ldots+N\equiv0
 \]
 is the one required.\par\endgroup
 
-\emph{Proof.}\quad Let the equation whose roots are $r,r',r'',r'''$, and so on, be
+\emph{Proof.}\quad Let the equation whose roots are $r,r^{\prime},r^{\prime\prime},r^{\prime\prime\prime}$, and so on, be
 \[
 x^m+ax^{m-1}+bx^{m-2}+\ldots=0
 \]
@@ -139,7 +139,7 @@ Then
 \[
 a\equiv A,\quad b\equiv B,\quad c\equiv C\ \text{etc.}\;(\mathrm{mod.}\,p)
 \]
-so, by the preceding section, the numbers $r,r',r''$, and so on, which are roots of the \emph{equation}
+so, by the preceding section, the numbers $r,r^{\prime},r^{\prime\prime}$, and so on, which are roots of the \emph{equation}
 \[
 x^m+ax^{m-1}+bx^{m-2}+\ldots=0
 \]
@@ -170,12 +170,12 @@ $efg$, and so on, the primitive roots of the congruence $x^n\equiv1$, whose numb
 
 Before entering into this exposition itself, however, we shall show that, although the formation of such a period depends on the two somewhat arbitrary quantities $r,\rho$, it contains nothing indeterminate: however these quantities are chosen, the same terms always come together in the same period, provided that the number of terms the period is to contain has been prescribed.
 
-The criterion that two terms $A,B$ belong to the same period is that each is contained in a form $(\rho^{ke+\alpha})$ of this kind, or that $A\equiv r^{\rho^{ke+\alpha}}$, $B\equiv r^{\rho^{k'e+\alpha}}\;(\mathrm{mod.}\,p)$. Here $r$ is a primitive root of the congruence $x^n\equiv1\;(\mathrm{mod.}\,p)$, and $\rho$ a primitive root of the congruence $x^\lambda\equiv1\;(\mathrm{mod.}\,n)$; see above.
+The criterion that two terms $A,B$ belong to the same period is that each is contained in a form $(\rho^{ke+\alpha})$ of this kind, or that $A\equiv r^{\rho^{ke+\alpha}}$, $B\equiv r^{\rho^{k^{\prime}e+\alpha}}\;(\mathrm{mod.}\,p)$. Here $r$ is a primitive root of the congruence $x^n\equiv1\;(\mathrm{mod.}\,p)$, and $\rho$ a primitive root of the congruence $x^\lambda\equiv1\;(\mathrm{mod.}\,n)$; see above.
 
-We must show that, if, in place of the numbers $r,\rho$, other numbers, say $s,\sigma$, are chosen, then $A$ and $B$ are contained in similar forms $s^{\sigma^{le+\beta}}$, $s^{\sigma^{l'e+\beta}}$.
+We must show that, if, in place of the numbers $r,\rho$, other numbers, say $s,\sigma$, are chosen, then $A$ and $B$ are contained in similar forms $s^{\sigma^{le+\beta}}$, $s^{\sigma^{l^{\prime}e+\beta}}$.
 
 \SourceLeaf{215}
 Let $s^m\equiv r\;(\mathrm{mod.}\,p)$; $\sigma^\mu\equiv\rho\;(\mathrm{mod.}\,n)$ and $m\equiv\sigma^\zeta\;(\mathrm{mod.}\,n)$, which is possible because $r,\rho$ are primitive roots. Moreover, $m$ will be coprime to $n$, and $\mu$ to $\lambda$ (Chapter \textsc{iii}). By the appropriate substitutions we obtain
 \[
-A\equiv s^{\sigma^{\mu ke+\mu\alpha+\zeta}},\qquad B=s^{\sigma^{\mu k'e+\mu\alpha+\zeta}}\qquad\text{Q. E. D.}
+A\equiv s^{\sigma^{\mu ke+\mu\alpha+\zeta}},\qquad B=s^{\sigma^{\mu k^{\prime}e+\mu\alpha+\zeta}}\qquad\text{Q. E. D.}
 \]

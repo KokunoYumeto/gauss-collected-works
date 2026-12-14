@@ -16,21 +16,21 @@ Die Hauptaufgabe besteht nun in einer Transformation der Funktion \(T\), ähnlic
 etc. etc. Setzen wir dann\footnote{Im Vorangehenden konnten für die verschiedenen Systeme von Größen, die auf die ersten drei Bedingungsgleichungen zu beziehen sind, jeweils drei Buchstaben genügen; hier erschien es jedoch angebracht, einen vierten hinzuzufügen, damit die Regel des Algorithmus deutlicher hervortritt. Da auf die Buchstaben \(a,b,c;\ A,B,C;\ \mathfrak A,\mathfrak B,\mathfrak C\) in der natürlichen Reihenfolge von selbst \(d,D,\mathfrak D\) folgen, in der Reihe \(x,y,z\) aber das Alphabet erschöpft ist, haben wir \(w\) angefügt und ebenso an die Reihe \(\xi,\eta,\zeta\) den Buchstaben \(\varphi\).}
 \[
 \begin{aligned}\relax
-[bb,1]y+[bc,1]z+[bd,1]w+\text{etc.}&=\eta'\\
-[cc,2]z.+[cd,2]w+\text{etc.}&=\zeta''\\
-[dd,3]w+\text{etc.}&=\varphi'''
+[bb,1]y+[bc,1]z+[bd,1]w+\text{etc.}&=\eta^{\prime}\\
+[cc,2]z.+[cd,2]w+\text{etc.}&=\zeta^{\prime\prime}\\
+[dd,3]w+\text{etc.}&=\varphi^{\prime\prime\prime}
 \end{aligned}
 \]
 \begin{center}etc., so ist\end{center}
 \[
-T=\frac{\xi\xi}{[aa]}+\frac{\eta'\eta'}{[bb,1]}+\frac{\zeta''\zeta''}{[cc,2]}+\frac{\varphi'''\varphi'''}{[dd,3]}+\text{etc.}
+T=\frac{\xi\xi}{[aa]}+\frac{\eta^{\prime}\eta^{\prime}}{[bb,1]}+\frac{\zeta^{\prime\prime}\zeta^{\prime\prime}}{[cc,2]}+\frac{\varphi^{\prime\prime\prime}\varphi^{\prime\prime\prime}}{[dd,3]}+\text{etc.}
 \]
-und die Größen \(\eta',\zeta'',\varphi'''\) etc. hängen von \(\xi,\eta,\zeta,\varphi\) etc. durch die folgenden Gleichungen ab:
+und die Größen \(\eta^{\prime},\zeta^{\prime\prime},\varphi^{\prime\prime\prime}\) etc. hängen von \(\xi,\eta,\zeta,\varphi\) etc. durch die folgenden Gleichungen ab:
 \[
 \begin{aligned}
-\eta'&=\eta-\frac{[ab]}{[aa]}\xi\\[5pt]
-\zeta''&=\zeta-\frac{[ac]}{[aa]}\xi-\frac{[bc,1]}{[bb,1]}\eta'\\[5pt]
-\varphi'''&=\varphi-\frac{[ad]}{[aa]}\xi-\frac{[bd,1]}{[bb,1]}\eta'-\frac{[cd,2]}{[cc,2]}\zeta''\\
+\eta^{\prime}&=\eta-\frac{[ab]}{[aa]}\xi\\[5pt]
+\zeta^{\prime\prime}&=\zeta-\frac{[ac]}{[aa]}\xi-\frac{[bc,1]}{[bb,1]}\eta^{\prime}\\[5pt]
+\varphi^{\prime\prime\prime}&=\varphi-\frac{[ad]}{[aa]}\xi-\frac{[bd,1]}{[bb,1]}\eta^{\prime}-\frac{[cd,2]}{[cc,2]}\zeta^{\prime\prime}\\
 \text{etc.}&
 \end{aligned}
 \]
@@ -38,25 +38,25 @@ und die Größen \(\eta',\zeta'',\varphi'''\) etc. hängen von \(\xi,\eta,\zeta,
 Alle für unseren Zweck erforderlichen Formeln lassen sich nun leicht daraus entnehmen. Zur Bestimmung der Korrelate \(A,B,C\) etc. setzen wir nämlich (18)
 \[
 \begin{aligned}
-\mathfrak B'&=\mathfrak B-\frac{[ab]}{[aa]}\mathfrak A\\[5pt]
-\mathfrak C''&=\mathfrak C-\frac{[ac]}{[aa]}\mathfrak A-\frac{[bc,1]}{[bb,1]}\mathfrak B'\\[5pt]
-\mathfrak D'''&=\mathfrak D-\frac{[ad]}{[aa]}\mathfrak A-\frac{[bd,1]}{[bb,1]}\mathfrak B'-\frac{[cd,2]}{[cc,2]}\mathfrak C''
+\mathfrak B^{\prime}&=\mathfrak B-\frac{[ab]}{[aa]}\mathfrak A\\[5pt]
+\mathfrak C^{\prime\prime}&=\mathfrak C-\frac{[ac]}{[aa]}\mathfrak A-\frac{[bc,1]}{[bb,1]}\mathfrak B^{\prime}\\[5pt]
+\mathfrak D^{\prime\prime\prime}&=\mathfrak D-\frac{[ad]}{[aa]}\mathfrak A-\frac{[bd,1]}{[bb,1]}\mathfrak B^{\prime}-\frac{[cd,2]}{[cc,2]}\mathfrak C^{\prime\prime}
 \end{aligned}
 \]
 etc.; dann werden \(A,B,C,D\) etc. durch die folgenden Formeln ermittelt, und zwar in umgekehrter Reihenfolge, beginnend mit der letzten,
 \[
 \left.\begin{aligned}\relax
 [aa]A+[ab]B+[ac]C+[ad]D+\text{etc.}&=\mathfrak A\\
-[bb,1]B+[bc,1]C+[bd,1]D+\text{etc.}&=\mathfrak B'\\
-[cc,2]C+[cd,2]D+\text{etc.}&=\mathfrak C''\\
-[dd,3]D+\text{etc.}&=\mathfrak D'''
+[bb,1]B+[bc,1]C+[bd,1]D+\text{etc.}&=\mathfrak B^{\prime}\\
+[cc,2]C+[cd,2]D+\text{etc.}&=\mathfrak C^{\prime\prime}\\
+[dd,3]D+\text{etc.}&=\mathfrak D^{\prime\prime\prime}
 \end{aligned}\right\}\ (19)
 \]
 \begin{center}etc.\end{center}
 \SourceLeaf{076}
 Für die Summe \(S\) haben wir hingegen die neue Formel (20)
 \[
-S=\frac{\mathfrak A\mathfrak A}{[aa]}+\frac{\mathfrak B'\mathfrak B'}{[bb,1]}+\frac{\mathfrak C''\mathfrak C''}{[cc,2]}+\frac{\mathfrak D'''\mathfrak D'''}{[dd,3]}\quad\text{etc.}
+S=\frac{\mathfrak A\mathfrak A}{[aa]}+\frac{\mathfrak B^{\prime}\mathfrak B^{\prime}}{[bb,1]}+\frac{\mathfrak C^{\prime\prime}\mathfrak C^{\prime\prime}}{[cc,2]}+\frac{\mathfrak D^{\prime\prime\prime}\mathfrak D^{\prime\prime\prime}}{[dd,3]}\quad\text{etc.}
 \]
 Wird schließlich das Gewicht \(P\) gesucht, das der plausibelsten Bestimmung der durch die Funktion \(u\) ausgedrückten Größe zuzuweisen ist, so setzen wir (21)
 \[
@@ -94,36 +94,36 @@ etc.; setzen wir daher
 \[
 \begin{aligned}
 \alpha a+\beta b+\gamma c+\text{etc.}&=p\theta\\
-\alpha a'+\beta b'+\gamma c'+\text{etc.}&=p'\theta'\\
-\alpha a''+\beta b''+\gamma c''+\text{etc.}&=p''\theta''
+\alpha a^{\prime}+\beta b^{\prime}+\gamma c^{\prime}+\text{etc.}&=p^{\prime}\theta^{\prime}\\
+\alpha a^{\prime\prime}+\beta b^{\prime\prime}+\gamma c^{\prime\prime}+\text{etc.}&=p^{\prime\prime}\theta^{\prime\prime}
 \end{aligned}
 \]
 \Needspace{12\baselineskip}
 etc., so folgt von selbst
 \[
 \begin{aligned}
-a\theta+a'\theta'+a''\theta''+\text{etc.}&=0\\
-b\theta+b'\theta'+b''\theta''+\text{etc.}&=0\\
-c\theta+c'\theta'+c''\theta''+\text{etc.}&=0
+a\theta+a^{\prime}\theta^{\prime}+a^{\prime\prime}\theta^{\prime\prime}+\text{etc.}&=0\\
+b\theta+b^{\prime}\theta^{\prime}+b^{\prime\prime}\theta^{\prime\prime}+\text{etc.}&=0\\
+c\theta+c^{\prime}\theta^{\prime}+c^{\prime\prime}\theta^{\prime\prime}+\text{etc.}&=0
 \end{aligned}
 \]
 etc. sowie
 \[
-p\theta\theta+p'\theta'\theta'+p''\theta''\theta''+\text{etc.}=0
+p\theta\theta+p^{\prime}\theta^{\prime}\theta^{\prime}+p^{\prime\prime}\theta^{\prime\prime}\theta^{\prime\prime}+\text{etc.}=0
 \]
-Da alle \(p,p',p''\) etc. ihrer Natur nach positive Größen sind, kann diese Gleichung offenbar nur bestehen, wenn \(\theta=0,\ \theta'=0,\ \theta''=0\) etc. gilt.
+Da alle \(p,p^{\prime},p^{\prime\prime}\) etc. ihrer Natur nach positive Größen sind, kann diese Gleichung offenbar nur bestehen, wenn \(\theta=0,\ \theta^{\prime}=0,\ \theta^{\prime\prime}=0\) etc. gilt.
 
-Betrachten wir nun die Werte der totalen Differentiale \(\mathrm dX,\mathrm dY,\mathrm dZ\) etc., die denjenigen Werten der Größen \(v,v',v''\) etc. entsprechen, auf die sich die Beobachtungen beziehen. Diese Differentiale, nämlich
+Betrachten wir nun die Werte der totalen Differentiale \(\mathrm dX,\mathrm dY,\mathrm dZ\) etc., die denjenigen Werten der Größen \(v,v^{\prime},v^{\prime\prime}\) etc. entsprechen, auf die sich die Beobachtungen beziehen. Diese Differentiale, nämlich
 \[
 \begin{aligned}
-&a\mathrm dv+a'\mathrm dv'+a''\mathrm dv''+\text{etc.}\\
-&b\mathrm dv+b'\mathrm dv'+b''\mathrm dv''+\text{etc.}\\
-&c\mathrm dv+c'\mathrm dv'+c''\mathrm dv''+\text{etc.}
+&a\mathrm dv+a^{\prime}\mathrm dv^{\prime}+a^{\prime\prime}\mathrm dv^{\prime\prime}+\text{etc.}\\
+&b\mathrm dv+b^{\prime}\mathrm dv^{\prime}+b^{\prime\prime}\mathrm dv^{\prime\prime}+\text{etc.}\\
+&c\mathrm dv+c^{\prime}\mathrm dv^{\prime}+c^{\prime\prime}\mathrm dv^{\prime\prime}+\text{etc.}
 \end{aligned}
 \]
 etc., hängen nach dem eben erreichten Schluss so voneinander ab, dass sie, jeweils mit \(\alpha,\beta,\gamma\) etc. multipliziert, eine identisch verschwindende Summe ergeben; oder, was dasselbe ist, jedes von ihnen, dessen zugehöriger Multiplikator \(\alpha,\beta,\gamma\) etc. nicht verschwindet, verschwindet von selbst, sobald alle übrigen als verschwindend vorausgesetzt werden. Daher ist mindestens eine der Bedingungsgleichungen \(X=0,\ Y=0,\ Z=0\) etc. als \textit{überflüssig} anzusehen, da sie von selbst erfüllt ist, sobald die übrigen erfüllt sind.
 
-Betrachtet man die Sache jedoch genauer, so zeigt sich, dass dieser Schluss für sich genommen nur für einen unendlich kleinen Veränderungsbereich der Unbestimmten gilt. Genau genommen sind nämlich zwei Fälle zu unterscheiden: der eine, in dem eine der Bedingungsgleichungen \(X=0,\ Y=0,\ Z=0\) etc. schlechthin und allgemein bereits in den übrigen enthalten ist, was sich in jedem Fall leicht vermeiden lässt; der andere, in dem gleichsam zufällig bei denjenigen konkreten Werten der Größen \(v,v',v''\) etc., auf die sich die Beobachtungen bezie\SourceLeaf{078}%
-hen, eine der Funktionen \(X,Y,Z\) etc., etwa die erste, \(X\), einen größten oder kleinsten Wert (oder allgemeiner einen stationären Wert) hinsichtlich aller Änderungen annimmt, die wir an den Größen \(v,v',v''\) etc. unter Wahrung der Gleichungen \(Y=0,\ Z=0\) etc. vornehmen könnten. Da jedoch in unserer Untersuchung die Veränderlichkeit der Größen nur innerhalb so enger Grenzen betrachtet wird, dass sie wie eine unendlich kleine behandelt werden kann, hat dieser zweite Fall (der in der Praxis kaum jemals vorkommen wird) dieselbe Wirkung wie der erste: Eine der Bedingungsgleichungen ist nämlich als überflüssig zu verwerfen. Wir können sicher sein, dass die Elimination notwendig möglich ist, wenn alle beibehaltenen Bedingungsgleichungen in dem hier gemeinten Sinn voneinander unabhängig sind. Eine ausführlichere Untersuchung müssen wir jedoch einer anderen Gelegenheit vorbehalten; dieser Gegenstand ist ihrer wegen seiner theoretischen Feinheit eher als wegen seines praktischen Nutzens nicht unwürdig.
+Betrachtet man die Sache jedoch genauer, so zeigt sich, dass dieser Schluss für sich genommen nur für einen unendlich kleinen Veränderungsbereich der Unbestimmten gilt. Genau genommen sind nämlich zwei Fälle zu unterscheiden: der eine, in dem eine der Bedingungsgleichungen \(X=0,\ Y=0,\ Z=0\) etc. schlechthin und allgemein bereits in den übrigen enthalten ist, was sich in jedem Fall leicht vermeiden lässt; der andere, in dem gleichsam zufällig bei denjenigen konkreten Werten der Größen \(v,v^{\prime},v^{\prime\prime}\) etc., auf die sich die Beobachtungen bezie\SourceLeaf{078}%
+hen, eine der Funktionen \(X,Y,Z\) etc., etwa die erste, \(X\), einen größten oder kleinsten Wert (oder allgemeiner einen stationären Wert) hinsichtlich aller Änderungen annimmt, die wir an den Größen \(v,v^{\prime},v^{\prime\prime}\) etc. unter Wahrung der Gleichungen \(Y=0,\ Z=0\) etc. vornehmen könnten. Da jedoch in unserer Untersuchung die Veränderlichkeit der Größen nur innerhalb so enger Grenzen betrachtet wird, dass sie wie eine unendlich kleine behandelt werden kann, hat dieser zweite Fall (der in der Praxis kaum jemals vorkommen wird) dieselbe Wirkung wie der erste: Eine der Bedingungsgleichungen ist nämlich als überflüssig zu verwerfen. Wir können sicher sein, dass die Elimination notwendig möglich ist, wenn alle beibehaltenen Bedingungsgleichungen in dem hier gemeinten Sinn voneinander unabhängig sind. Eine ausführlichere Untersuchung müssen wir jedoch einer anderen Gelegenheit vorbehalten; dieser Gegenstand ist ihrer wegen seiner theoretischen Feinheit eher als wegen seines praktischen Nutzens nicht unwürdig.
 
 \clearpage

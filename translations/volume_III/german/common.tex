@@ -1,6 +1,8 @@
 \documentclass[11pt,oneside,openany]{book}
 \usepackage[paperwidth=6.5in,paperheight=9.5in,inner=.72in,outer=.72in,top=.75in,bottom=.78in,headheight=14pt]{geometry}
 \usepackage{fontspec}
+\newfontfamily\GaussBetaFont{Noto Serif Italic}
+\newcommand{\varbeta}{\mathord{\text{\GaussBetaFont\symbol{"03D0}}}}
 \setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf,SmallCapsFont=lmromancaps10-regular.otf]
 \usepackage[ngerman]{babel}
 \usepackage{amsmath,amssymb,graphicx,microtype,fancyhdr,needspace,longtable}
@@ -41,3 +43,4 @@
 \newcommand{\LemnArticle}[1]{\par\medskip\Needspace{4\baselineskip}\pdfbookmark[1]{Art. #1}{lemn-i-art-#1}\centerline{\textbf{[#1.]}}\nobreak\smallskip}
 
 \newcommand{\CurvaArticle}[2]{\par\medskip\Needspace{4\baselineskip}\pdfbookmark[1]{Art. #1}{lemn-ii-art-#1}\centerline{#2}\nobreak\smallskip}
+\newcommand{\SourceUncertain}[2]{#1}

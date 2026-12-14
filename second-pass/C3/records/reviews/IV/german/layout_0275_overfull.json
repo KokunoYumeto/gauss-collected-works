@@ -1,0 +1,15 @@
+{
+  "PDF": "builds/IV/german/IV_german.pdf",
+  "PDF SHA-256": "4e4a8901888a1a423bb8a75ce2775c5db8742a0d82a853434c20626f84d52eb9",
+  "PDF page": 275,
+  "clip": [
+    0.0,
+    200.0,
+    468.0,
+    265.0
+  ],
+  "image": "reviews/IV/german/layout_0275_overfull.png",
+  "SHA-256": "915aef79545543671e8014b3d8ebef908292ccfa481d95c7d4e081f500c61184",
+  "status": "Actually opened by iv_pages for bounded legibility inspection.",
+  "finding": "The line at source scan 260 / German PDF page 275 extends beyond the normal right text edge but remains wholly inside the page. The terminal minus is visible; the final a continues at the start of the next line, followed by einsetzen. No glyph is clipped or overlapped in the viewed line, so the 43.79881pt warning is retained without an edition edit."
+}

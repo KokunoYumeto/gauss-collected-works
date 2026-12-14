@@ -1,7 +1,7 @@
 \Article{11}
-Wenden wir uns nun unserem eigentlichen Gegenstand näher zu. Sind für den Modul $m=a+bi$ die Zahlen $f,f',f''$ usw. so beschaffen, dass sie erstens alle modulo $m$ paarweise inkongruent sind und zweitens jede ganze Zahl notwendig einer von ihnen kongruent sein muss, so nennen wir die
+Wenden wir uns nun unserem eigentlichen Gegenstand näher zu. Sind für den Modul $m=a+bi$ die Zahlen $f,f^{\prime},f^{\prime\prime}$ usw. so beschaffen, dass sie erstens alle modulo $m$ paarweise inkongruent sind und zweitens jede ganze Zahl notwendig einer von ihnen kongruent sein muss, so nennen wir die
 \SourceLeaf{326}
-Gesamtheit der Zahlen $f,f',f''$ usw. das System der Primitivreste von $m$. Ihre Anzahl ist stets $=aa+bb$.
+Gesamtheit der Zahlen $f,f^{\prime},f^{\prime\prime}$ usw. das System der Primitivreste von $m$. Ihre Anzahl ist stets $=aa+bb$.
 
 \Article{12}
 Das System der Primitivreste kann auf viele Arten gebildet werden. Am einfachsten wählt man die Punkte innerhalb des Quadrats $0,m,(1+i)m,im$; hinzuzufügen sind jedoch noch
@@ -37,12 +37,12 @@ und damit stets durch $4$ teilbar.
 
 \SourceLeaf{327}
 \Article{14}
-Diese eigentlichen Primitivpunkte lassen sich in $4$ Klassen $F,F',F'',F'''$ aufteilen, sodass
+Diese eigentlichen Primitivpunkte lassen sich in $4$ Klassen $F,F^{\prime},F^{\prime\prime},F^{\prime\prime\prime}$ aufteilen, sodass
 \[
 \begin{array}{llll}
-iF\equiv F'&iF'\equiv F''&iF''\equiv F'''&iF'''\equiv F\\
--F\equiv F''&-F'\equiv F'''&-F''\equiv F&-F'''\equiv F'\\
--iF\equiv F'''&-iF'\equiv F&-iF''\equiv F'&-iF'''\equiv F''
+iF\equiv F^{\prime}&iF^{\prime}\equiv F^{\prime\prime}&iF^{\prime\prime}\equiv F^{\prime\prime\prime}&iF^{\prime\prime\prime}\equiv F\\
+-F\equiv F^{\prime\prime}&-F^{\prime}\equiv F^{\prime\prime\prime}&-F^{\prime\prime}\equiv F&-F^{\prime\prime\prime}\equiv F^{\prime}\\
+-iF\equiv F^{\prime\prime\prime}&-iF^{\prime}\equiv F&-iF^{\prime\prime}\equiv F^{\prime}&-iF^{\prime\prime\prime}\equiv F^{\prime\prime}
 \end{array}
 \]
 \Needspace{17\baselineskip}
@@ -50,9 +50,9 @@ Dabei gilt nun der folgende äußerst wichtige Satz.
 
 Es sei $M$ eine Zahl, die mit $m$ keinen Faktor gemeinsam hat. Von den Zahlen $MF$ gehören zur Klasse $F$ eine Anzahl von $n$,
 \[
-\begin{array}{cc}F'&n'\\F''&n''\\F'''&n'''\end{array}
+\begin{array}{cc}F^{\prime}&n^{\prime}\\F^{\prime\prime}&n^{\prime\prime}\\F^{\prime\prime\prime}&n^{\prime\prime\prime}\end{array}
 \]
-und der kleinste Rest von $n'+2n''+3n''$ modulo $4$ sei $=N$, also $N$ gleich einer der $4$ Zahlen $0,1,2,3$. Unter dieser Voraussetzung ist $N$ \emph{unabhängig} von der Aufteilung der Primitivreste in Klassen. Wir nennen ihn den Dezidenten des biquadratischen Verhältnisses der Zahl $M$ zu $m$.
+und der kleinste Rest von $n^{\prime}+2n^{\prime\prime}+3n^{\prime\prime}$ modulo $4$ sei $=N$, also $N$ gleich einer der $4$ Zahlen $0,1,2,3$. Unter dieser Voraussetzung ist $N$ \emph{unabhängig} von der Aufteilung der Primitivreste in Klassen. Wir nennen ihn den Dezidenten des biquadratischen Verhältnisses der Zahl $M$ zu $m$.
 
 \Article{15}
 Die einfachste Art der Aufteilung ist allerdings die folgende:
@@ -60,14 +60,14 @@ Die einfachste Art der Aufteilung ist allerdings die folgende:
 In besonderen Fällen kann jedoch eine andere Aufteilung vorteilhafter sein.
 
 \Article{16}
-Sind $f,f',f''$ usw. sämtliche Primitivreste des Moduls $m$, so gilt
+Sind $f,f^{\prime},f^{\prime\prime}$ usw. sämtliche Primitivreste des Moduls $m$, so gilt
 \SourceLeaf{328}
 \[
 \begin{aligned}
-&S(z+\tfrac fm,\ z'+\tfrac fm,\ z''+\tfrac fm,\ \text{usw.})\\
-&+S(z+\tfrac{f'}m,\ z'+\tfrac{f'}m,\ z''+\tfrac{f'}m,\ \text{usw.})\\
-&+S(z+\tfrac{f''}m,\ z'+\tfrac{f''}m,\ z''+\tfrac{f''}m,\ \text{usw.})\\
+&S(z+\tfrac fm,\ z^{\prime}+\tfrac fm,\ z^{\prime\prime}+\tfrac fm,\ \text{usw.})\\
+&+S(z+\tfrac{f^{\prime}}m,\ z^{\prime}+\tfrac{f^{\prime}}m,\ z^{\prime\prime}+\tfrac{f^{\prime}}m,\ \text{usw.})\\
+&+S(z+\tfrac{f^{\prime\prime}}m,\ z^{\prime}+\tfrac{f^{\prime\prime}}m,\ z^{\prime\prime}+\tfrac{f^{\prime\prime}}m,\ \text{usw.})\\
 &+\text{usw.}\\
-&=S(mz,mz',mz'',\ \text{usw.}
+&=S(mz,mz^{\prime},mz^{\prime\prime},\ \text{usw.}
 \end{aligned}
 \]

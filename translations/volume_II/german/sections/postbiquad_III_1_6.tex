@@ -11,17 +11,17 @@ Ist $aa+bb$ ungerade, so hat $aa+bb$ die Form $4n+1$. Lässt man den kleinsten R
 \SourceLeaf{342}
 \[
 \begin{array}{lcll}
-\text{die zweite}&f'&\text{bei denen }x>\tfrac12,&y<\tfrac12\\
-\text{dritte}&f''&x>\tfrac12,&y>\tfrac12\\
-\text{vierte}&f'''&x<\tfrac12,&y>\tfrac12
+\text{die zweite}&f^{\prime}&\text{bei denen }x>\tfrac12,&y<\tfrac12\\
+\text{dritte}&f^{\prime\prime}&x>\tfrac12,&y>\tfrac12\\
+\text{vierte}&f^{\prime\prime\prime}&x<\tfrac12,&y>\tfrac12
 \end{array}
 \]
 Man erhält alle Reste
 \[
 \begin{array}{rcl}
-f'&\text{aus}&if+m\\
-f''&\text{aus}&-f+(1+i)m\\
-f'''&\text{aus}&-if+im
+f^{\prime}&\text{aus}&if+m\\
+f^{\prime\prime}&\text{aus}&-f+(1+i)m\\
+f^{\prime\prime\prime}&\text{aus}&-if+im
 \end{array}
 \]
 
@@ -37,24 +37,24 @@ Man multipliziere alle Zahlen $f$ mit $M$ und bestimme ihre kleinsten Reste zum 
 \[
 \begin{array}{cll}
 \alpha&\text{zu }f&\text{gehörig}\\
-\beta&f'&\\
-\gamma&f''&\\
-\delta&f'''&
+\beta&f^{\prime}&\\
+\gamma&f^{\prime\prime}&\\
+\delta&f^{\prime\prime\prime}&
 \end{array}
 \]
 so ist $\varepsilon\equiv\beta+2\gamma+3\delta\ (\mathrm{mod.}\ 4)$.
 
 \SourceLeaf{343}
-Beweis. Die Gesamtheit derjenigen Zahlen aus $f$, deren Produkte mit $M$ Reste aus $f$ ergeben, sei $g$; die Gesamtheit derjenigen, deren Produkte Reste aus $f'$ ergeben, sei $g'$, und ebenso $g''\pdot g'''$. Dann sind die kleinsten Reste von
+Beweis. Die Gesamtheit derjenigen Zahlen aus $f$, deren Produkte mit $M$ Reste aus $f$ ergeben, sei $g$; die Gesamtheit derjenigen, deren Produkte Reste aus $f^{\prime}$ ergeben, sei $g^{\prime}$, und ebenso $g^{\prime\prime}\pdot g^{\prime\prime\prime}$. Dann sind die kleinsten Reste von
 \begingroup\postdisplaypenalty=10000
 \[
--ig'M,\quad -g''M,\quad ig'''M
+-ig^{\prime}M,\quad -g^{\prime\prime}M,\quad ig^{\prime\prime\prime}M
 \]
 sämtlich in $f$ enthalten und sowohl voneinander als auch von den kleinsten Resten der Produkte $gM$ verschieden. Folglich ist das Produkt aller
 \[
-gM,\quad -ig'M,\quad -g''M,\quad +ig'''M
+gM,\quad -ig^{\prime}M,\quad -g^{\prime\prime}M,\quad +ig^{\prime\prime\prime}M
 \]
-zum Produkt aller $f$ kongruent, also auch zum Produkt aller $g,g',g'',g'''$. Jenes Produkt ist aber gleich dem Produkt aller $g,g',g'',g'''$ multipliziert mit
+zum Produkt aller $f$ kongruent, also auch zum Produkt aller $g,g^{\prime},g^{\prime\prime},g^{\prime\prime\prime}$. Jenes Produkt ist aber gleich dem Produkt aller $g,g^{\prime},g^{\prime\prime},g^{\prime\prime\prime}$ multipliziert mit
 \[
 M^{\alpha}\pdot(-iM)^{\beta}\pdot(-M)^{\gamma}\pdot(iM)^{\delta}
 \]
@@ -68,7 +68,7 @@ also ist dieses letzte Produkt $\equiv1$
 woraus der Satz unmittelbar folgt.\endgroup
 
 \Needspace{19\baselineskip}\Article{5}
-Ob der kleinste Rest einer Zahl $N$ zum Modul $m$ zur Klasse $f,f',f''$ oder $f'''$ gehört, lässt sich leicht entscheiden. Ist nämlich $\omega$ die in $\frac{N}{m}$ enthaltene ganze Zahl, so ist jener Rest $=N-\omega m$ und gehört somit zu $f,f',f''$, je nachdem nach dem Ansatz
+Ob der kleinste Rest einer Zahl $N$ zum Modul $m$ zur Klasse $f,f^{\prime},f^{\prime\prime}$ oder $f^{\prime\prime\prime}$ gehört, lässt sich leicht entscheiden. Ist nämlich $\omega$ die in $\frac{N}{m}$ enthaltene ganze Zahl, so ist jener Rest $=N-\omega m$ und gehört somit zu $f,f^{\prime},f^{\prime\prime}$, je nachdem nach dem Ansatz
 \[
 \frac{N}{m}-\omega=x+iy
 \]
@@ -91,7 +91,7 @@ In diesen $4$ Fällen ist die in $\frac{2N}{m}$ enthaltene ganze Zahl der Reihe 
 2\omega+i
 \end{array}
 \]
-Daraus ist ersichtlich, dass der kleinste Rest von $N$ zum Modul $m$ zu $f,f',f'',f'''$ gehört, je nachdem die folgenden Bedingungen gelten, wenn man die in $\frac{2N}{m}$ enthaltene ganze Zahl $=\xi+\eta i$ setzt:
+Daraus ist ersichtlich, dass der kleinste Rest von $N$ zum Modul $m$ zu $f,f^{\prime},f^{\prime\prime},f^{\prime\prime\prime}$ gehört, je nachdem die folgenden Bedingungen gelten, wenn man die in $\frac{2N}{m}$ enthaltene ganze Zahl $=\xi+\eta i$ setzt:
 \[
 \begin{array}{ll}
 \xi\ \text{gerade}&\eta\ \text{gerade}\\
@@ -114,8 +114,8 @@ wobei $[\frac{2fM}{m}]=x+yi$ und $n=0$ zu setzen ist, wenn $x$ gerade und $y$ ge
 3&x\ \text{gerade}&y\ \text{ungerade}
 \end{array}
 \]
-Der Kürze halber wollen wir $n$ mit der Charakteristik $\Theta$ bezeichnen, \mbox{$n=\Theta\frac{2fM}{m}$}\begingroup\renewcommand{\thefootnote}{*)}\footnote{Um zu entscheiden, zu welcher Klasse $M$ bezüglich $m$ gehört, wählt man diejenigen Werte von $k$ (unter den Zahlen $1,2,3\ldots p-1$) aus, für die $[\frac{2km'M}{p}]$ gerade wird, und addiert $-\Sigma[\frac{2km'}{p}]^2$. Nimmt man $k$ nur bis $\frac12p$, so ist zu summieren
+Der Kürze halber wollen wir $n$ mit der Charakteristik $\Theta$ bezeichnen, \mbox{$n=\Theta\frac{2fM}{m}$}\begingroup\renewcommand{\thefootnote}{*)}\footnote{Um zu entscheiden, zu welcher Klasse $M$ bezüglich $m$ gehört, wählt man diejenigen Werte von $k$ (unter den Zahlen $1,2,3\ldots p-1$) aus, für die $[\frac{2km^{\prime}M}{p}]$ gerade wird, und addiert $-\Sigma[\frac{2km^{\prime}}{p}]^2$. Nimmt man $k$ nur bis $\frac12p$, so ist zu summieren
 \[
--\Sigma\{[\frac{2km'M}{p}]^2+[\frac{2km'}{p}]^2\}
+-\Sigma\{[\frac{2km^{\prime}M}{p}]^2+[\frac{2km^{\prime}}{p}]^2\}
 \]
-für diejenigen Werte von $[\frac{2km'M}{p}]$, die durch $1+i$ teilbar sind.}\endgroup.
+für diejenigen Werte von $[\frac{2km^{\prime}M}{p}]$, die durch $1+i$ teilbar sind.}\endgroup.

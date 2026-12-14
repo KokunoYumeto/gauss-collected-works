@@ -1,9 +1,9 @@
 \SourceLeaf{399}%
 \[
 \begin{array}{ll}
-x+n\tfrac12(x'+x''-2x),&y+n\tfrac12(y'+y''-2y)\\
-x'+n\tfrac12(x''+x-2x'),&y'+n\tfrac12(y''+y-2y')\\
-x''+n\tfrac12(x+x'-2x''),&y''+n\tfrac12(y+y'-2y'')
+x+n\tfrac12(x^{\prime}+x^{\prime\prime}-2x),&y+n\tfrac12(y^{\prime}+y^{\prime\prime}-2y)\\
+x^{\prime}+n\tfrac12(x^{\prime\prime}+x-2x^{\prime}),&y^{\prime}+n\tfrac12(y^{\prime\prime}+y-2y^{\prime})\\
+x^{\prime\prime}+n\tfrac12(x+x^{\prime}-2x^{\prime\prime}),&y^{\prime\prime}+n\tfrac12(y+y^{\prime}-2y^{\prime\prime})
 \end{array}
 \]
 oder, wenn man
@@ -13,13 +13,13 @@ oder, wenn man
 setzt,
 \[
 \begin{array}{ll}
-\alpha x+\beta(x'+x''),&\alpha y+\beta(y'+y'')\\
-\alpha x'+\beta(x''+x),&\alpha y'+\beta(y''+y)\\
-\alpha x''+\beta(x+x'),&\alpha y''+\beta(y+y')
+\alpha x+\beta(x^{\prime}+x^{\prime\prime}),&\alpha y+\beta(y^{\prime}+y^{\prime\prime})\\
+\alpha x^{\prime}+\beta(x^{\prime\prime}+x),&\alpha y^{\prime}+\beta(y^{\prime\prime}+y)\\
+\alpha x^{\prime\prime}+\beta(x+x^{\prime}),&\alpha y^{\prime\prime}+\beta(y+y^{\prime})
 \end{array}
 \]
 \par
-Von den Punkten \(C,C',C''\) fällt man Senkrechte auf \(A'A'',A''A,AA'\) und sucht die Lage der drei Schnittpunkte dieser Senkrechten. Die Koordinaten des Schnittpunkts der beiden letzten Senkrechten seien
+Von den Punkten \(C,C^{\prime},C^{\prime\prime}\) fällt man Senkrechte auf \(A^{\prime}A^{\prime\prime},A^{\prime\prime}A,AA^{\prime}\) und sucht die Lage der drei Schnittpunkte dieser Senkrechten. Die Koordinaten des Schnittpunkts der beiden letzten Senkrechten seien
 \[
 \xi,\quad\eta
 \]
@@ -28,20 +28,20 @@ Sie lassen sich mithilfe des folgenden Lehrsatzes bestimmen.
 Wenn
 \[
 \begin{array}{ll}
-a,&b\\a',&b'\\a'',&b''\\a''',&b'''
+a,&b\\a^{\prime},&b^{\prime}\\a^{\prime\prime},&b^{\prime\prime}\\a^{\prime\prime\prime},&b^{\prime\prime\prime}
 \end{array}
 \]
 die Koordinaten von vier Punkten sind und die Gerade durch den ersten und zweiten Punkt senkrecht auf der Geraden durch den dritten und vierten Punkt steht, gilt
 \begingroup\small
 \[
 \begin{aligned}
-\tfrac{b'-b}{a'-a}&=\text{Tangente der Neigung der ersten Geraden gegen die Abszissenachse}\\
-\tfrac{b'''-b''}{a'''-a''}&=\text{Tangente der Neigung der zweiten Geraden gegen die Abszissenachse}
+\tfrac{b^{\prime}-b}{a^{\prime}-a}&=\text{Tangente der Neigung der ersten Geraden gegen die Abszissenachse}\\
+\tfrac{b^{\prime\prime\prime}-b^{\prime\prime}}{a^{\prime\prime\prime}-a^{\prime\prime}}&=\text{Tangente der Neigung der zweiten Geraden gegen die Abszissenachse}
 \end{aligned}
 \]
 \endgroup
-Da die eine Neigung um \(90^0\) größer als die andere ist, ist das Produkt der beiden Tangenten folglich \(=-1\), also
+Da die eine Neigung um \(90^{0}\) größer als die andere ist, ist das Produkt der beiden Tangenten folglich \(=-1\), also
 \[
-\tfrac{b'-b}{a'-a}.\tfrac{b'''-b''}{a'''-a''}=-1
+\tfrac{b^{\prime}-b}{a^{\prime}-a}.\tfrac{b^{\prime\prime\prime}-b^{\prime\prime}}{a^{\prime\prime\prime}-a^{\prime\prime}}=-1
 \]
 In unserem Fall gilt also

@@ -1,23 +1,23 @@
 \SeventhArticle{5}
 
-Since the formula $\Delta(AR+\allowbreak A'R'+\allowbreak A'R'+\allowbreak A''R''+\allowbreak \text{etc.}+\allowbreak A^{(n)}R^{(n)})$ gives the integral $\int y\,\mathrm{d}x$ from $x=g$ to $x=g+\Delta$, or the integral $\Delta\int y\,\mathrm{d}t$ from $t=0$ to $t=1$, exactly whenever $y$, expanded in a series, does not go beyond the power $t^n$, but only approximately whenever $y$ goes further, we still have to show how to determine the error introduced by the immediately following terms. Let us denote in general by $k^{(m)}$ the difference between the true value of the integral $\int t^m\,\mathrm{d}t$ from $t=0$ to $t=1$ and the value yielded by the formula, so that
+Since the formula $\Delta(AR+\allowbreak A^{\prime}R^{\prime}+\allowbreak A^{\prime}R^{\prime}+\allowbreak A^{\prime\prime}R^{\prime\prime}+\allowbreak \text{etc.}+\allowbreak A^{(n)}R^{(n)})$ gives the integral $\int y\,\mathrm{d}x$ from $x=g$ to $x=g+\Delta$, or the integral $\Delta\int y\,\mathrm{d}t$ from $t=0$ to $t=1$, exactly whenever $y$, expanded in a series, does not go beyond the power $t^n$, but only approximately whenever $y$ goes further, we still have to show how to determine the error introduced by the immediately following terms. Let us denote in general by $k^{(m)}$ the difference between the true value of the integral $\int t^m\,\mathrm{d}t$ from $t=0$ to $t=1$ and the value yielded by the formula, so that
 \[
 \begin{aligned}
-k&=1-R-R'-R''-R'''-\text{etc.}-R^{(n)}\\
-k'&=\frac12-\frac1n(R'+2R''+3R'''+\text{etc.}+nR^{(n)})\\
-k''&=\frac13-\frac1{nn}(R'+4R''+9R'''+\text{etc.}+nnR^{(n)})\\
-k'''&=\frac14-\frac1{n^2}(R'+8R''+27R'''+\text{etc.}\ n^3R^{(n)})
+k&=1-R-R^{\prime}-R^{\prime\prime}-R^{\prime\prime\prime}-\text{etc.}-R^{(n)}\\
+k^{\prime}&=\frac12-\frac1n(R^{\prime}+2R^{\prime\prime}+3R^{\prime\prime\prime}+\text{etc.}+nR^{(n)})\\
+k^{\prime\prime}&=\frac13-\frac1{nn}(R^{\prime}+4R^{\prime\prime}+9R^{\prime\prime\prime}+\text{etc.}+nnR^{(n)})\\
+k^{\prime\prime\prime}&=\frac14-\frac1{n^2}(R^{\prime}+8R^{\prime\prime}+27R^{\prime\prime\prime}+\text{etc.}\ n^3R^{(n)})
 \end{aligned}
 \]
 etc. It is therefore clear that if $y$ is expanded in the series
 \[
-K+K't+K''tt+K'''t^3+\text{etc.}
+K+K^{\prime}t+K^{\prime\prime}tt+K^{\prime\prime\prime}t^3+\text{etc.}
 \]
 the difference between the true value of the integral $\int y\,\mathrm{d}t$ and the approximate value supplied by the formula is expressed by
 \[
-Kk+K'k'+K''k''+K'''k'''+\text{etc.}
+Kk+K^{\prime}k^{\prime}+K^{\prime\prime}k^{\prime\prime}+K^{\prime\prime\prime}k^{\prime\prime\prime}+\text{etc.}
 \]
-But $k$, $k'$, $k''$, etc., up to $k^{(n)}$, evidently vanish automatically ($=0$); the correction to the approximate formula will therefore be
+But $k$, $k^{\prime}$, $k^{\prime\prime}$, etc., up to $k^{(n)}$, evidently vanish automatically ($=0$); the correction to the approximate formula will therefore be
 \[
 K^{(n+1)}k^{(n+1)}+K^{(n+2)}k^{(n+2)}+K^{(n+3)}k^{(n+3)}+\text{etc.}
 \]
@@ -26,9 +26,9 @@ We shall investigate the nature of the quantities $k^{(n+1}$, $k^{(n+2)}$, etc.,
 \SourceLeaf{179}
 
 \begin{longtable}{@{}l@{\quad}l@{}}
-$\text{For }n=1\ \text{we have }$ & $k''=-\frac16,\quad k'''=-\frac14,\quad k''''=-\frac3{10}$ \\[16pt]
-$\text{For }n=2\ \text{we find }$ & $k'''=0,\quad k''''=-\frac1{120},\quad k^{\mathrm{V}}=-\frac1{48}$ \\[16pt]
-$\text{For }n=3\ \text{one obtains }$ & $k''''=-\frac1{270},\quad k^{\mathrm{V}}=-\frac1{108}$ \\[16pt]
+$\text{For }n=1\ \text{we have }$ & $k^{\prime\prime}=-\frac16,\quad k^{\prime\prime\prime}=-\frac14,\quad k^{\prime\prime\prime\prime}=-\frac3{10}$ \\[16pt]
+$\text{For }n=2\ \text{we find }$ & $k^{\prime\prime\prime}=0,\quad k^{\prime\prime\prime\prime}=-\frac1{120},\quad k^{\mathrm{V}}=-\frac1{48}$ \\[16pt]
+$\text{For }n=3\ \text{one obtains }$ & $k^{\prime\prime\prime\prime}=-\frac1{270},\quad k^{\mathrm{V}}=-\frac1{108}$ \\[16pt]
 $\text{For }n=4\ldotp\ldotp\ldotp\ $ & $k^{\mathrm{V}}=0,\quad k^{\mathrm{VI}}=-\frac1{2688},\quad k^{\mathrm{VII}}=-\frac1{768}$ \\[16pt]
 $\text{For }n=5\ldotp\ldotp\ldotp\ $ & $k^{\mathrm{VI}}=-\frac{11}{52500},\quad k^{\mathrm{VII}}=-\frac{11}{15000}$ \\[16pt]
 $\text{For }n=6\ldotp\ldotp\ldotp\ $ & $k^{\mathrm{VII}}=0,\quad k^{\mathrm{VIII}}=-\frac1{38880},\quad k^{\mathrm{IX}}=-\frac1{8640}$ \\[16pt]
@@ -47,16 +47,16 @@ Let us denote in general by $l^{(m)}$ the difference between the true value of t
 \[
 \begin{aligned}
 l^{(m)}={}&\int(t-\tfrac12)^m\,\mathrm{d}t
--\bigl[(-\tfrac12)^mR+(\tfrac1n-\tfrac12)^mR'
-\\ &\qquad +(\tfrac2n-\tfrac12)^mR''+(\tfrac3n-\tfrac12)^mR'''+\text{etc.}\\
+-\bigl[(-\tfrac12)^mR+(\tfrac1n-\tfrac12)^mR^{\prime}
+\\ &\qquad +(\tfrac2n-\tfrac12)^mR^{\prime\prime}+(\tfrac3n-\tfrac12)^mR^{\prime\prime\prime}+\text{etc.}\\
 &\qquad +(\tfrac12-\tfrac1n)^mR^{(n-1)}+(\tfrac12)^mR^{(n)}\bigr]
 \end{aligned}
 \]
-the integral being taken from $t=0$ to $t=1$. Evidently, for an odd value of $m$, both the true and the approximate values of the integral vanish. Thus $l'=0$, $l'''=0$, $l^{\mathrm{V}}=0$, $l^{\mathrm{VII}}=0$, etc.; or, in general, $l^{(m)}=0$ for an odd value of $m$. For an even value of $m$, however, we give the formula the following form
+the integral being taken from $t=0$ to $t=1$. Evidently, for an odd value of $m$, both the true and the approximate values of the integral vanish. Thus $l^{\prime}=0$, $l^{\prime\prime\prime}=0$, $l^{\mathrm{V}}=0$, $l^{\mathrm{VII}}=0$, etc.; or, in general, $l^{(m)}=0$ for an odd value of $m$. For an even value of $m$, however, we give the formula the following form
 \[
 \begin{aligned}
 l^{(m)}={}&\frac1{2^m(m+1)}-\frac2{n^m}\bigl((\tfrac12n)^mR
-+(\tfrac12n-1)^mR'\\ &\qquad +(\tfrac12n-2)^mR''+\text{etc.}\\
++(\tfrac12n-1)^mR^{\prime}\\ &\qquad +(\tfrac12n-2)^mR^{\prime\prime}+\text{etc.}\\
 &\qquad +2^mR^{(\frac12n-2)}+R^{(\frac12n-1)}\bigr)
 \end{aligned}
 \]
@@ -64,7 +64,7 @@ if $n$ is also even; or the following form
 \[
 \begin{aligned}
 l^{(m)}={}&\frac1{2^m}\bigl(\frac1{m+1}-\frac2{n^m}\bigl(n^mR
-+(n-2)^mR'\\ &\qquad +(n-4)^mR''+\text{etc.}\\
++(n-2)^mR^{\prime}\\ &\qquad +(n-4)^mR^{\prime\prime}+\text{etc.}\\
 &\qquad +3^mR^{(\frac12n-\frac32)}+R^{(\frac12n-\frac12)}\bigr)\bigr)
 \end{aligned}
 \]
@@ -72,11 +72,11 @@ if $n$ is also odd.
 \par\SourceLeaf{180}
 Thus, if the expansion of $y$ in a series in powers of $t-\frac12$ gives
 \[
-y=L+L'(t-\tfrac12)+L''(t-\tfrac12)^2+L'''(t-\tfrac12)^3+\text{etc.}
+y=L+L^{\prime}(t-\tfrac12)+L^{\prime\prime}(t-\tfrac12)^2+L^{\prime\prime\prime}(t-\tfrac12)^3+\text{etc.}
 \]
 the correction to be applied to the approximate value of the integral $\int y\,\mathrm{d}t$ from $t=0$ to $t=1$ will be
 \[
-Ll+L''l''+L''''l''''+L^{\mathrm{VI}}l^{\mathrm{VI}}+\text{etc.}
+Ll+L^{\prime\prime}l^{\prime\prime}+L^{\prime\prime\prime\prime}l^{\prime\prime\prime\prime}+L^{\mathrm{VI}}l^{\mathrm{VI}}+\text{etc.}
 \]
 \Needspace{14\baselineskip}or rather, since $l^{(m)}$ necessarily vanishes for any integer value of $m$ not greater than $n$, the correction will be
 \[
@@ -126,20 +126,20 @@ Generally speaking, therefore, when applying the method of Cotes, it will be pre
 
 \SeventhArticle{7}
 
-After these preliminary remarks on the method of Cotes, we proceed to a general investigation, abandoning the condition that the values of $x$ form an arithmetic progression. We therefore undertake the problem of determining the value of the integral $\int y\,\mathrm{d}x$ between given limits from a number of given values of $y$, either exactly or as closely as possible. Let us suppose that the integral is to be taken from $x=g$ to $x=g+\Delta$, and let us introduce, in place of $x$, another variable $t=\frac{x-g}{\Delta}$, so that we must investigate the integral $\Delta\int y\,\mathrm{d}t$ from $t=0$ to $t=1$. Let the $n+1$ given values of $y$, namely $A,\ A',\ A'',\ A'''\ldotp\ldotp\ldotp\ldotp A^{(n)}$, correspond to the distinct values of $t$, namely $a,\ a',\ a'',\ a'''\ldotp\ldotp\ldotp\ldotp a^{(n)}$; and let us denote by $Y$ the following polynomial of degree $n$:
+After these preliminary remarks on the method of Cotes, we proceed to a general investigation, abandoning the condition that the values of $x$ form an arithmetic progression. We therefore undertake the problem of determining the value of the integral $\int y\,\mathrm{d}x$ between given limits from a number of given values of $y$, either exactly or as closely as possible. Let us suppose that the integral is to be taken from $x=g$ to $x=g+\Delta$, and let us introduce, in place of $x$, another variable $t=\frac{x-g}{\Delta}$, so that we must investigate the integral $\Delta\int y\,\mathrm{d}t$ from $t=0$ to $t=1$. Let the $n+1$ given values of $y$, namely $A,\ A^{\prime},\ A^{\prime\prime},\ A^{\prime\prime\prime}\ldotp\ldotp\ldotp\ldotp A^{(n)}$, correspond to the distinct values of $t$, namely $a,\ a^{\prime},\ a^{\prime\prime},\ a^{\prime\prime\prime}\ldotp\ldotp\ldotp\ldotp a^{(n)}$; and let us denote by $Y$ the following polynomial of degree $n$:
 \[
 \begin{aligned}
-& A\;\frac{(t-a')(t-a'')(t-a''')\ldotp\ldotp\ldotp\ldotp(t-a^{(n)})}
-{(a-a')(a-a'')(a-a''')\ldotp\ldotp\ldotp\ldotp(a-a^{(n)})}\\[6pt]
-&{}+A'\;\frac{(t-a)(t-a'')(t-a''')\ldotp\ldotp\ldotp\ldotp(t-a^{(n)})}
-{(a'-a)(a'-a'')(a'-a''')\ldotp\ldotp\ldotp\ldotp(a'-a^{(n)})}\\[6pt]
-&{}+A''\;\frac{(t-a)(t-a')(t-a''')\ldotp\ldotp\ldotp\ldotp(t-a^{(n)})}
-{(a''-a)(a''-a')(a''-a''')\ldotp\ldotp\ldotp\ldotp(a''-a^{(n)})}\\[6pt]
+& A\;\frac{(t-a^{\prime})(t-a^{\prime\prime})(t-a^{\prime\prime\prime})\ldotp\ldotp\ldotp\ldotp(t-a^{(n)})}
+{(a-a^{\prime})(a-a^{\prime\prime})(a-a^{\prime\prime\prime})\ldotp\ldotp\ldotp\ldotp(a-a^{(n)})}\\[6pt]
+&{}+A^{\prime}\;\frac{(t-a)(t-a^{\prime\prime})(t-a^{\prime\prime\prime})\ldotp\ldotp\ldotp\ldotp(t-a^{(n)})}
+{(a^{\prime}-a)(a^{\prime}-a^{\prime\prime})(a^{\prime}-a^{\prime\prime\prime})\ldotp\ldotp\ldotp\ldotp(a^{\prime}-a^{(n)})}\\[6pt]
+&{}+A^{\prime\prime}\;\frac{(t-a)(t-a^{\prime})(t-a^{\prime\prime\prime})\ldotp\ldotp\ldotp\ldotp(t-a^{(n)})}
+{(a^{\prime\prime}-a)(a^{\prime\prime}-a^{\prime})(a^{\prime\prime}-a^{\prime\prime\prime})\ldotp\ldotp\ldotp\ldotp(a^{\prime\prime}-a^{(n)})}\\[6pt]
 &{}+\text{etc.}\\[6pt]
-&{}+A^{(n)}\;\frac{(t-a)(t-a')(t-a'')\ldotp\ldotp\ldotp\ldotp(t-a^{(n-1)})}
-{(a^{(n)}-a)(a^{(n)}-a')(a^{(n)}-a'')\ldotp\ldotp\ldotp\ldotp(a^{(n)}-a^{(n-1)})}
+&{}+A^{(n)}\;\frac{(t-a)(t-a^{\prime})(t-a^{\prime\prime})\ldotp\ldotp\ldotp\ldotp(t-a^{(n-1)})}
+{(a^{(n)}-a)(a^{(n)}-a^{\prime})(a^{(n)}-a^{\prime\prime})\ldotp\ldotp\ldotp\ldotp(a^{(n)}-a^{(n-1)})}
 \end{aligned}
 \]
-The values of this function, when $t$ is set equal to one of the quantities $a,\allowbreak \ a',\allowbreak \ a'',\allowbreak \ a'''\ldotp\ldotp\ldotp\ldotp a^{(m)}$, evidently coincide with the corresponding values of the function $y$. Hence,\SourceLeaf{182} just as in Article 2, we conclude that $Y$ is identical with $y$ whenever $y$ is also a polynomial of degree not exceeding $n$, or that it can at least take the place of $y$ if $y$, when expanded in a series in powers of $t$, converges so rapidly that terms of higher orders may be neglected.
+The values of this function, when $t$ is set equal to one of the quantities $a,\allowbreak \ a^{\prime},\allowbreak \ a^{\prime\prime},\allowbreak \ a^{\prime\prime\prime}\ldotp\ldotp\ldotp\ldotp a^{(m)}$, evidently coincide with the corresponding values of the function $y$. Hence,\SourceLeaf{182} just as in Article 2, we conclude that $Y$ is identical with $y$ whenever $y$ is also a polynomial of degree not exceeding $n$, or that it can at least take the place of $y$ if $y$, when expanded in a series in powers of $t$, converges so rapidly that terms of higher orders may be neglected.
 
 

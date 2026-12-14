@@ -6,21 +6,21 @@
 Es kommt nun darauf an, durch Einführung einer anderen Variablen anstelle von $E$ den Wurzelausdruck in eine einfachere Form zu bringen. Zu diesem Zweck werden wir setzen
 \[
 \begin{aligned}
-&\cos E=\frac{\alpha+\alpha'\cos T+\alpha''\sin T}{\gamma+\gamma'\cos T+\gamma''\sin T},\\[6pt]
+&\cos E=\frac{\alpha+\alpha^{\prime}\cos T+\alpha^{\prime\prime}\sin T}{\gamma+\gamma^{\prime}\cos T+\gamma^{\prime\prime}\sin T},\\[6pt]
 &
-\sin E=\frac{\beta+\beta'\cos T+\beta''\sin T}{\gamma+\gamma'\cos T+\gamma''\sin T}
+\sin E=\frac{\beta+\beta^{\prime}\cos T+\beta^{\prime\prime}\sin T}{\gamma+\gamma^{\prime}\cos T+\gamma^{\prime\prime}\sin T}
 \end{aligned}
 \]
-Dabei sind jedoch die neun Koeffizienten $\alpha,\alpha',\alpha''$ usw. offenbar nicht völlig beliebig, sondern müssen gewissen Bedingungen genügen, die vor allem zu untersuchen sind. Zunächst bemerken wir, dass die Einsetzung dieselbe bleibt, wenn alle Koeffizienten mit demselben Faktor multipliziert werden, sodass man ohne Verlust an Allgemeinheit einem von ihnen einen festen Wert zuweisen, z. B. $\gamma=1$ setzen dürfte: Dennoch sollen der Eleganz halber alle neun noch eine Weile unbestimmt bleiben. Ferner weisen wir darauf hin, dass Werte ausge\SourceLeaf{344}%
-schlossen werden müssen, bei denen $\alpha,\alpha',\alpha''$ oder $\beta,\beta',\beta''$ den $\gamma,\gamma'.\gamma''$ jeweils proportional wären: Andernfalls bliebe $E$ nicht mehr unbestimmt. Somit können $\gamma'\alpha''-\gamma''\alpha',\gamma''\alpha-\gamma\alpha'',\gamma\alpha'-\gamma'\alpha$ nicht zugleich verschwinden.
+Dabei sind jedoch die neun Koeffizienten $\alpha,\alpha^{\prime},\alpha^{\prime\prime}$ usw. offenbar nicht völlig beliebig, sondern müssen gewissen Bedingungen genügen, die vor allem zu untersuchen sind. Zunächst bemerken wir, dass die Einsetzung dieselbe bleibt, wenn alle Koeffizienten mit demselben Faktor multipliziert werden, sodass man ohne Verlust an Allgemeinheit einem von ihnen einen festen Wert zuweisen, z. B. $\gamma=1$ setzen dürfte: Dennoch sollen der Eleganz halber alle neun noch eine Weile unbestimmt bleiben. Ferner weisen wir darauf hin, dass Werte ausge\SourceLeaf{344}%
+schlossen werden müssen, bei denen $\alpha,\alpha^{\prime},\alpha^{\prime\prime}$ oder $\beta,\beta^{\prime},\beta^{\prime\prime}$ den $\gamma,\gamma^{\prime}.\gamma^{\prime\prime}$ jeweils proportional wären: Andernfalls bliebe $E$ nicht mehr unbestimmt. Somit können $\gamma^{\prime}\alpha^{\prime\prime}-\gamma^{\prime\prime}\alpha^{\prime},\gamma^{\prime\prime}\alpha-\gamma\alpha^{\prime\prime},\gamma\alpha^{\prime}-\gamma^{\prime}\alpha$ nicht zugleich verschwinden.
 
 \Needspace{20\baselineskip}
-Offenbar müssen die Koeffizienten $\alpha,\alpha',\alpha''$ usw. so beschaffen sein, dass identisch gilt
+Offenbar müssen die Koeffizienten $\alpha,\alpha^{\prime},\alpha^{\prime\prime}$ usw. so beschaffen sein, dass identisch gilt
 \[
 \left.\begin{aligned}
- &(\alpha+\alpha'\cos T+\alpha''\sin T)^2\\[5pt]
-+&(\beta+\beta'\cos T+\beta''\sin T)^2\\[5pt]
--&(\gamma+\gamma'\cos T+\gamma''\sin T)^2
+ &(\alpha+\alpha^{\prime}\cos T+\alpha^{\prime\prime}\sin T)^2\\[5pt]
++&(\beta+\beta^{\prime}\cos T+\beta^{\prime\prime}\sin T)^2\\[5pt]
+-&(\gamma+\gamma^{\prime}\cos T+\gamma^{\prime\prime}\sin T)^2
 \end{aligned}\right\}=0
 \]
 weshalb diese Funktion notwendig die Form
@@ -33,19 +33,19 @@ haben muss. Hieraus erhalten wir sechs Bedingungsgleichungen
 \[
 \left.\begin{aligned}
 -\alpha\alpha-\beta\beta+\gamma\gamma&=k\\[5pt]
--\alpha'\alpha'-\beta'\beta'+\gamma'\gamma'&=-k\\[5pt]
--\alpha''\alpha''-\beta''\beta''+\gamma''\gamma''&=-k\\[5pt]
--\alpha'\alpha''-\beta'\beta''+\gamma'\gamma''&=0\\[5pt]
--\alpha''\alpha-\beta''\beta+\gamma''\gamma&=0\\[5pt]
--\alpha\alpha'-\beta\beta'+\gamma\gamma'&=0
+-\alpha^{\prime}\alpha^{\prime}-\beta^{\prime}\beta^{\prime}+\gamma^{\prime}\gamma^{\prime}&=-k\\[5pt]
+-\alpha^{\prime\prime}\alpha^{\prime\prime}-\beta^{\prime\prime}\beta^{\prime\prime}+\gamma^{\prime\prime}\gamma^{\prime\prime}&=-k\\[5pt]
+-\alpha^{\prime}\alpha^{\prime\prime}-\beta^{\prime}\beta^{\prime\prime}+\gamma^{\prime}\gamma^{\prime\prime}&=0\\[5pt]
+-\alpha^{\prime\prime}\alpha-\beta^{\prime\prime}\beta+\gamma^{\prime\prime}\gamma&=0\\[5pt]
+-\alpha\alpha^{\prime}-\beta\beta^{\prime}+\gamma\gamma^{\prime}&=0
 \end{aligned}\right\}\quad\mathrm{(I)}
 \]
 \Needspace{27\baselineskip}
 Von diesen Gleichungen hängen mehrere andere ab, deren Entwicklung sich lohnen wird. Setzt man der Kürze halber
 \[
 \begin{aligned}
-&\alpha\beta'\gamma''+\alpha'\beta''\gamma+\alpha''\beta\gamma'
--\alpha\beta''\gamma'-\alpha'\beta\gamma''-\alpha''\beta'\gamma
+&\alpha\beta^{\prime}\gamma^{\prime\prime}+\alpha^{\prime}\beta^{\prime\prime}\gamma+\alpha^{\prime\prime}\beta\gamma^{\prime}
+-\alpha\beta^{\prime\prime}\gamma^{\prime}-\alpha^{\prime}\beta\gamma^{\prime\prime}-\alpha^{\prime\prime}\beta^{\prime}\gamma
 \\[6pt]
 &\qquad{}=\varepsilon\quad\mathinner{.\,.\,.\,.\,.\,.\,.\,.}\quad\text{(II)}
 \end{aligned}
@@ -53,15 +53,15 @@ Von diesen Gleichungen hängen mehrere andere ab, deren Entwicklung sich lohnen 
 so werden durch Verbindung der Gleichungen (I) leicht die folgenden neun hergeleitet:
 \[
 \left.\begin{aligned}
-\varepsilon\alpha&=-k(\beta'\gamma''-\gamma'\beta'')\\[5pt]
-\varepsilon\beta&=-k(\gamma'\alpha''-\alpha'\gamma'')\\[5pt]
-\varepsilon\gamma&=+k(\alpha'\beta''-\beta'\alpha'')\\[5pt]
-\varepsilon\alpha'&=+k(\beta''\gamma-\gamma''\beta)\\[5pt]
-\varepsilon\beta'&=+k(\gamma''\alpha-\alpha''\gamma)\\[5pt]
-\varepsilon\gamma'&=-k(\alpha''\beta-\beta''\alpha)\\[5pt]
-\varepsilon\alpha''&=+k(\beta\gamma'-\gamma\beta')\\[5pt]
-\varepsilon\beta''&=+k(\gamma\alpha'-\alpha\gamma')\\[5pt]
-\varepsilon\gamma''&=-k(\alpha\beta'-\beta\alpha')
+\varepsilon\alpha&=-k(\beta^{\prime}\gamma^{\prime\prime}-\gamma^{\prime}\beta^{\prime\prime})\\[5pt]
+\varepsilon\beta&=-k(\gamma^{\prime}\alpha^{\prime\prime}-\alpha^{\prime}\gamma^{\prime\prime})\\[5pt]
+\varepsilon\gamma&=+k(\alpha^{\prime}\beta^{\prime\prime}-\beta^{\prime}\alpha^{\prime\prime})\\[5pt]
+\varepsilon\alpha^{\prime}&=+k(\beta^{\prime\prime}\gamma-\gamma^{\prime\prime}\beta)\\[5pt]
+\varepsilon\beta^{\prime}&=+k(\gamma^{\prime\prime}\alpha-\alpha^{\prime\prime}\gamma)\\[5pt]
+\varepsilon\gamma^{\prime}&=-k(\alpha^{\prime\prime}\beta-\beta^{\prime\prime}\alpha)\\[5pt]
+\varepsilon\alpha^{\prime\prime}&=+k(\beta\gamma^{\prime}-\gamma\beta^{\prime})\\[5pt]
+\varepsilon\beta^{\prime\prime}&=+k(\gamma\alpha^{\prime}-\alpha\gamma^{\prime})\\[5pt]
+\varepsilon\gamma^{\prime\prime}&=-k(\alpha\beta^{\prime}-\beta\alpha^{\prime})
 \end{aligned}\right\}\quad\mathrm{(III)}
 \]
 \Needspace{38\baselineskip}
@@ -69,16 +69,16 @@ so werden durch Verbindung der Gleichungen (I) leicht die folgenden neun hergele
 Aus den ersten drei dieser Gleichungen leiten wir wiederum die folgende her:
 \[
 \begin{aligned}
-&\varepsilon\alpha(\beta'\gamma''-\gamma'\beta'')+\varepsilon\beta(\gamma'\alpha''-\alpha'\gamma'')+\varepsilon\gamma(\alpha'\beta''-\beta'\alpha'')\\[6pt]
-&=-k(\beta'\gamma''-\gamma'\beta'')^2-k(\gamma'\alpha''-\alpha'\gamma'')^2\\[6pt]
-&\qquad{}+k(\alpha'\beta''-\beta'\alpha'')^2
+&\varepsilon\alpha(\beta^{\prime}\gamma^{\prime\prime}-\gamma^{\prime}\beta^{\prime\prime})+\varepsilon\beta(\gamma^{\prime}\alpha^{\prime\prime}-\alpha^{\prime}\gamma^{\prime\prime})+\varepsilon\gamma(\alpha^{\prime}\beta^{\prime\prime}-\beta^{\prime}\alpha^{\prime\prime})\\[6pt]
+&=-k(\beta^{\prime}\gamma^{\prime\prime}-\gamma^{\prime}\beta^{\prime\prime})^2-k(\gamma^{\prime}\alpha^{\prime\prime}-\alpha^{\prime}\gamma^{\prime\prime})^2\\[6pt]
+&\qquad{}+k(\alpha^{\prime}\beta^{\prime\prime}-\beta^{\prime}\alpha^{\prime\prime})^2
 \end{aligned}
 \]
 der die folgende gleichwertig ist:
 \[
 \begin{aligned}
-&\varepsilon\varepsilon=k(-\alpha'\alpha'-\beta'\beta'+\gamma'\gamma')(-\alpha''\alpha''-\beta''\beta''+\gamma''\gamma'')\\[6pt]
-&\qquad{}-k(-\alpha'\alpha''-\beta'\beta''+\gamma'\gamma'')^2
+&\varepsilon\varepsilon=k(-\alpha^{\prime}\alpha^{\prime}-\beta^{\prime}\beta^{\prime}+\gamma^{\prime}\gamma^{\prime})(-\alpha^{\prime\prime}\alpha^{\prime\prime}-\beta^{\prime\prime}\beta^{\prime\prime}+\gamma^{\prime\prime}\gamma^{\prime\prime})\\[6pt]
+&\qquad{}-k(-\alpha^{\prime}\alpha^{\prime\prime}-\beta^{\prime}\beta^{\prime\prime}+\gamma^{\prime}\gamma^{\prime\prime})^2
 \end{aligned}
 \]
 Diese geht mithilfe der Gleichungen 2, 3, 4 in (I) in die folgende über:
@@ -90,15 +90,15 @@ Diese geht mithilfe der Gleichungen 2, 3, 4 in (I) in die folgende über:
 Ebenso leicht werden aus den Gleichungen (I) die folgenden hergeleitet:
 \[
 \left.\begin{aligned}
-(\beta'\gamma''-\gamma'\beta'')^2&=-k(k-\alpha'\alpha'-\alpha''\alpha'')\\[5pt]
-(\gamma'\alpha''-\alpha'\gamma'')^2&=-k(k-\beta'\beta'-\beta''\beta'')\\[5pt]
-(\alpha'\beta''-\beta'\alpha'')^2&=+k(k+\gamma'\gamma'+\gamma''\gamma'')\\[5pt]
-(\beta''\gamma-\gamma''\beta)^2&=+k(k+\alpha\alpha-\alpha''\alpha'')\\[5pt]
-(\gamma''\alpha-\alpha''\gamma)^2&=+k(k+\beta\beta-\beta''\beta'')\\[5pt]
-(\alpha''\beta-\beta''\alpha)^2&=-k(k-\gamma\gamma+\gamma''\gamma'')\\[5pt]
-(\beta\gamma'-\gamma\beta')^2&=+k(k+\alpha\alpha-\alpha'\alpha')\\[5pt]
-(\gamma\alpha'-\alpha\gamma')^2&=+k(k+\beta\beta-\beta'\beta')\\[5pt]
-(\alpha\beta'-\beta\alpha')^2&=-k(k-\gamma\gamma+\gamma'\gamma')
+(\beta^{\prime}\gamma^{\prime\prime}-\gamma^{\prime}\beta^{\prime\prime})^2&=-k(k-\alpha^{\prime}\alpha^{\prime}-\alpha^{\prime\prime}\alpha^{\prime\prime})\\[5pt]
+(\gamma^{\prime}\alpha^{\prime\prime}-\alpha^{\prime}\gamma^{\prime\prime})^2&=-k(k-\beta^{\prime}\beta^{\prime}-\beta^{\prime\prime}\beta^{\prime\prime})\\[5pt]
+(\alpha^{\prime}\beta^{\prime\prime}-\beta^{\prime}\alpha^{\prime\prime})^2&=+k(k+\gamma^{\prime}\gamma^{\prime}+\gamma^{\prime\prime}\gamma^{\prime\prime})\\[5pt]
+(\beta^{\prime\prime}\gamma-\gamma^{\prime\prime}\beta)^2&=+k(k+\alpha\alpha-\alpha^{\prime\prime}\alpha^{\prime\prime})\\[5pt]
+(\gamma^{\prime\prime}\alpha-\alpha^{\prime\prime}\gamma)^2&=+k(k+\beta\beta-\beta^{\prime\prime}\beta^{\prime\prime})\\[5pt]
+(\alpha^{\prime\prime}\beta-\beta^{\prime\prime}\alpha)^2&=-k(k-\gamma\gamma+\gamma^{\prime\prime}\gamma^{\prime\prime})\\[5pt]
+(\beta\gamma^{\prime}-\gamma\beta^{\prime})^2&=+k(k+\alpha\alpha-\alpha^{\prime}\alpha^{\prime})\\[5pt]
+(\gamma\alpha^{\prime}-\alpha\gamma^{\prime})^2&=+k(k+\beta\beta-\beta^{\prime}\beta^{\prime})\\[5pt]
+(\alpha\beta^{\prime}-\beta\alpha^{\prime})^2&=-k(k-\gamma\gamma+\gamma^{\prime}\gamma^{\prime})
 \end{aligned}\right\}\quad\text{(V)}
 \]
 
@@ -106,59 +106,59 @@ Ebenso leicht werden aus den Gleichungen (I) die folgenden hergeleitet:
 Als Beispiel schreiben wir die Entwicklung der ersten hin, nach deren Muster die übrigen leicht zu bilden sein werden. Die Gleichungen 4, 2, 3 in (I) liefern nämlich
 \[
 \begin{aligned}
-&(\gamma'\gamma''-\beta'\beta'')^2-(\gamma'\gamma'-\beta'\beta')(\gamma''\gamma''-\beta''\beta'')\\[6pt]
-&\qquad{}=\alpha'\alpha'\alpha''\alpha''-(\alpha'\alpha'-k)(\alpha''\alpha''-k)
+&(\gamma^{\prime}\gamma^{\prime\prime}-\beta^{\prime}\beta^{\prime\prime})^2-(\gamma^{\prime}\gamma^{\prime}-\beta^{\prime}\beta^{\prime})(\gamma^{\prime\prime}\gamma^{\prime\prime}-\beta^{\prime\prime}\beta^{\prime\prime})\\[6pt]
+&\qquad{}=\alpha^{\prime}\alpha^{\prime}\alpha^{\prime\prime}\alpha^{\prime\prime}-(\alpha^{\prime}\alpha^{\prime}-k)(\alpha^{\prime\prime}\alpha^{\prime\prime}-k)
 \end{aligned}
 \]
 Diese Gleichung ergibt entwickelt unmittelbar die erste in (V) selbst.
 
 \Needspace{26\baselineskip}
-Aus diesen Gleichungen (V) schließen wir, dass der Wert $k=0$ in unserer Untersuchung nicht zulässig ist; denn dann würden alle neun Größen $\beta'\gamma''-\nobreak{}\gamma'\beta''$ usw. notwendig verschwinden, d. h. die Koeffizienten $\alpha$, $\alpha'$, $\alpha''$ würden sowohl den $\beta$, $\beta'$, $\beta''$ als auch den $\gamma$, $\gamma'$, $\gamma''$ proportional werden. Daher kann auch wegen der Gleichung IV die Größe $\varepsilon$ nicht verschwinden; folglich muss $k$ notwendig eine positive Größe sein, sofern alle Koeffizienten $\alpha$, $\alpha'$, $\alpha''$ usw. reell sein sollen. Verbindet man die ersten drei Gleichungen in (III) mit den ersten drei in (V), so ergeben sich die folgenden neuen, die offenbar davon abhängen, dass der Wert von $k$ nicht verschwindet:
+Aus diesen Gleichungen (V) schließen wir, dass der Wert $k=0$ in unserer Untersuchung nicht zulässig ist; denn dann würden alle neun Größen $\beta^{\prime}\gamma^{\prime\prime}-\nobreak{}\gamma^{\prime}\beta^{\prime\prime}$ usw. notwendig verschwinden, d. h. die Koeffizienten $\alpha$, $\alpha^{\prime}$, $\alpha^{\prime\prime}$ würden sowohl den $\beta$, $\beta^{\prime}$, $\beta^{\prime\prime}$ als auch den $\gamma$, $\gamma^{\prime}$, $\gamma^{\prime\prime}$ proportional werden. Daher kann auch wegen der Gleichung IV die Größe $\varepsilon$ nicht verschwinden; folglich muss $k$ notwendig eine positive Größe sein, sofern alle Koeffizienten $\alpha$, $\alpha^{\prime}$, $\alpha^{\prime\prime}$ usw. reell sein sollen. Verbindet man die ersten drei Gleichungen in (III) mit den ersten drei in (V), so ergeben sich die folgenden neuen, die offenbar davon abhängen, dass der Wert von $k$ nicht verschwindet:
 \SourceLeaf{346}
 \[
 \left.\begin{aligned}
-\alpha\alpha-\alpha'\alpha'-\alpha''\alpha''&=-k\\[5pt]
-\beta\beta-\beta'\beta'-\beta''\beta''&=-k\\[5pt]
-\gamma\gamma-\gamma'\gamma'-\gamma''\gamma''&=+k
+\alpha\alpha-\alpha^{\prime}\alpha^{\prime}-\alpha^{\prime\prime}\alpha^{\prime\prime}&=-k\\[5pt]
+\beta\beta-\beta^{\prime}\beta^{\prime}-\beta^{\prime\prime}\beta^{\prime\prime}&=-k\\[5pt]
+\gamma\gamma-\gamma^{\prime}\gamma^{\prime}-\gamma^{\prime\prime}\gamma^{\prime\prime}&=+k
 \end{aligned}\right\}\quad\text{(VI)}
 \]
 \Needspace{20\baselineskip}
 Die Verbindung der übrigen würde dieselben ergeben. Diesen fügen wir schließlich die folgenden drei hinzu:
 \[
 \left.\begin{aligned}
-\beta\gamma-\beta'\gamma'-\beta''\gamma''&=0\\[5pt]
-\gamma\alpha-\gamma'\alpha'-\gamma''\alpha''&=0\\[5pt]
-\alpha\beta-\alpha'\beta'-\alpha''\beta''&=0
+\beta\gamma-\beta^{\prime}\gamma^{\prime}-\beta^{\prime\prime}\gamma^{\prime\prime}&=0\\[5pt]
+\gamma\alpha-\gamma^{\prime}\alpha^{\prime}-\gamma^{\prime\prime}\alpha^{\prime\prime}&=0\\[5pt]
+\alpha\beta-\alpha^{\prime}\beta^{\prime}-\alpha^{\prime\prime}\beta^{\prime\prime}&=0
 \end{aligned}\right\}\quad\text{(VII)}
 \]
 Sie werden leicht aus den Gleichungen III hergeleitet; z. B. liefern die zweite, fünfte und achte:
 \[
 \begin{aligned}
-&\varepsilon\beta\gamma-\varepsilon\beta'\gamma'-\varepsilon\beta''\gamma''=-k\gamma(\gamma'\alpha''-\alpha'\gamma'')\\[6pt]
-&\qquad{}-k\gamma'(\gamma''\alpha-\alpha''\gamma)-k\gamma''(\gamma\alpha'-\alpha\gamma')=0
+&\varepsilon\beta\gamma-\varepsilon\beta^{\prime}\gamma^{\prime}-\varepsilon\beta^{\prime\prime}\gamma^{\prime\prime}=-k\gamma(\gamma^{\prime}\alpha^{\prime\prime}-\alpha^{\prime}\gamma^{\prime\prime})\\[6pt]
+&\qquad{}-k\gamma^{\prime}(\gamma^{\prime\prime}\alpha-\alpha^{\prime\prime}\gamma)-k\gamma^{\prime\prime}(\gamma\alpha^{\prime}-\alpha\gamma^{\prime})=0
 \end{aligned}
 \]
 Offenbar hängen auch diese Gleichungen vom Ausschluss des Wertes $k=0$ ab\HistoricalNote{25}.
 
 \Needspace{36\baselineskip}
-Da, wie wir schon oben bemerkt haben, alle Koeffizienten $\alpha$, $\alpha'$, $\alpha''$ usw. mit demselben Faktor multipliziert werden dürfen, wobei der Wert von $k$ mit dem Quadrat desselben Faktors multipliziert hervorgehen wird, werden wir von nun an stets annehmen
+Da, wie wir schon oben bemerkt haben, alle Koeffizienten $\alpha$, $\alpha^{\prime}$, $\alpha^{\prime\prime}$ usw. mit demselben Faktor multipliziert werden dürfen, wobei der Wert von $k$ mit dem Quadrat desselben Faktors multipliziert hervorgehen wird, werden wir von nun an stets annehmen
 \[
 \begin{aligned}
 &k=1
 \end{aligned}
 \]
-Dabei wird notwendig auch entweder $\varepsilon=+1$ oder $\varepsilon=-1$ sein. Offenbar müssen also die neun Koeffizienten $\alpha$, $\alpha'$, $\alpha''$ usw., zwischen denen sechs Bedingungsgleichungen bestehen, auf drei voneinander unabhängige Größen zurückführbar sein, was sich am bequemsten durch drei Winkel auf folgende Weise ausführen lässt:
+Dabei wird notwendig auch entweder $\varepsilon=+1$ oder $\varepsilon=-1$ sein. Offenbar müssen also die neun Koeffizienten $\alpha$, $\alpha^{\prime}$, $\alpha^{\prime\prime}$ usw., zwischen denen sechs Bedingungsgleichungen bestehen, auf drei voneinander unabhängige Größen zurückführbar sein, was sich am bequemsten durch drei Winkel auf folgende Weise ausführen lässt:
 \[
 \begin{aligned}
 &\alpha=\cos L\operatorname{tang}N\\[6pt]
 &\beta=\sin L\operatorname{tang}N\\[6pt]
 &\gamma=\sec N\\[6pt]
-&\alpha'=\cos L\cos M\sec N\pm\sin L\sin M\\[6pt]
-&\beta'=\sin L\cos M\sec N\mp\cos L\sin M\\[6pt]
-&\gamma'=\cos M\operatorname{tang}N\\[6pt]
-&\alpha''=\cos L\sin M\sec N\mp\sin L\cos M\\[6pt]
-&\beta''=\sin L\sin M\sec N\pm\cos L\cos M\\[6pt]
-&\gamma''=\sin M\operatorname{tang}N
+&\alpha^{\prime}=\cos L\cos M\sec N\pm\sin L\sin M\\[6pt]
+&\beta^{\prime}=\sin L\cos M\sec N\mp\cos L\sin M\\[6pt]
+&\gamma^{\prime}=\cos M\operatorname{tang}N\\[6pt]
+&\alpha^{\prime\prime}=\cos L\sin M\sec N\mp\sin L\cos M\\[6pt]
+&\beta^{\prime\prime}=\sin L\sin M\sec N\pm\cos L\cos M\\[6pt]
+&\gamma^{\prime\prime}=\sin M\operatorname{tang}N
 \end{aligned}
 \]
 

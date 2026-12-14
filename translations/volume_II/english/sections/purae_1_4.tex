@@ -13,9 +13,9 @@ The exponent $n$ is assumed to be a prime number, and the number $n-1$ to be res
 \[
 \cos\frac{kP}{\theta}+i\sin\frac{kP}{\theta}
 \]
-where $k$ ranges over the integers $0,1,2,3\ldots\beta-1$. Further, all powers of any root $R$ are evidently themselves roots, and if $R$ is the root corresponding to a value of $k$ coprime to $\beta$, all the powers $R^0,R,R^2,R^3\ldots R^{\beta-1}$ are distinct from one another and thus exhaust the entire collection of roots. In this case we shall call $R$ a \emph{proper} root of the equation \mbox{$x^\beta-1=0$}; conversely, a root $R$
+where $k$ ranges over the integers $0,1,2,3\ldots\beta-1$. Further, all powers of any root $R$ are evidently themselves roots, and if $R$ is the root corresponding to a value of $k$ coprime to $\beta$, all the powers $R^{0},R,R^2,R^3\ldots R^{\beta-1}$ are distinct from one another and thus exhaust the entire collection of roots. In this case we shall call $R$ a \emph{proper} root of the equation \mbox{$x^\beta-1=0$}; conversely, a root $R$
 \SourceLeaf{254}
-corresponding to a value of $k$ that is not coprime to $\beta$ will be called \emph{improper}. It is readily seen that, if $\delta$ is the greatest common divisor of the numbers $k$ and $\beta$, then $R^{\frac\beta\delta .}=1$, while all the powers $R^0,R,R^2,R^3\ldots R^{\frac\beta\delta-1}$ are distinct from one another, so that $R$ is a proper root of the equation $x^{\frac\beta\delta}-1=0$. The same holds for the equation \mbox{$x^n-1=0$}, but all its roots are necessarily proper except for the root $1$.
+corresponding to a value of $k$ that is not coprime to $\beta$ will be called \emph{improper}. It is readily seen that, if $\delta$ is the greatest common divisor of the numbers $k$ and $\beta$, then $R^{\frac\beta\delta .}=1$, while all the powers $R^{0},R,R^2,R^3\ldots R^{\frac\beta\delta-1}$ are distinct from one another, so that $R$ is a proper root of the equation $x^{\frac\beta\delta}-1=0$. The same holds for the equation \mbox{$x^n-1=0$}, but all its roots are necessarily proper except for the root $1$.
 
 \Needspace{20\baselineskip}\Article{2}
 With these preliminaries, our investigation will chiefly concern functions of the following form, consisting of $\beta\gamma$ terms,
@@ -57,43 +57,43 @@ Note also the following relations, whose reason is evident:
 \[
 [r,R]=R[r^{g^\alpha},R]=R^2[r^{g^{2\alpha}},R]\quad\text{or generally}\quad=R^k[r^{g^{\alpha k}},R]
 \]
-where $k$ denotes any positive integer. It follows that the function $[r^m,R]$ either is $=[1,R]$, namely if $m$ is divisible by $n$, or can be reduced in the remaining cases to the form $R^\mu[r^{g^\nu},R]$, with $\nu<\alpha$. For if $m$ is not divisible by $n$, it will be congruent modulo $n$ to some power of $g$, whose exponent is conveniently expressed by $\mathrm{ind.}\,m$, as in the Disq.\ Ar.; thus, putting $\mathrm{ind.}\,m=\lambda\alpha+\nu$, which can evidently be done with $\nu<\alpha$, we obtain $[r^m,R]=[r^{g^{\lambda\alpha+\nu}},R]=R^{-\lambda}[r^{g^\nu},R]$. We must therefore set $\mu=-\lambda$ or, if you want a positive exponent, $\mu\equiv-\lambda(\mathrm{mod.}\,\beta)$.
+where $k$ denotes any positive integer. It follows that the function $[r^m,R]$ either is $=[1,R]$, namely if $m$ is divisible by $n$, or can be reduced in the remaining cases to the form $R^\mu[r^{g^\nu},R]$, with $\nu<\alpha$. For if $m$ is not divisible by $n$, it will be congruent modulo $n$ to some power of $g$, whose exponent is conveniently expressed by $\mathrm{ind.}\,m$, as in the Disq.\ Ar.; thus, putting $\mathrm{ind.}\,m=\lambda\alpha+\nu$, which can evidently be done with $\nu<\alpha$, we obtain $[r^m,R]=[r^{g^{\lambda\alpha+\nu}},R]=R^{-\lambda}[r^{g^\nu},R]$. We must therefore set $\mu=-\lambda$ or, if you want a positive exponent, $\mu\equiv-\lambda(\mathrm{mod.}\,\varbeta)$.
 
 \Article{4}
-\textsc{Theorem.} \emph{If $r'$, like $r$, denotes an arbitrary root of the equation \mbox{$x^n-1=0$}, and $R'$, like $R$, an arbitrary root of the equation \mbox{$x^\beta-1=0$}, the product will be}
+\textsc{Theorem.} \emph{If $r^{\prime}$, like $r$, denotes an arbitrary root of the equation \mbox{$x^n-1=0$}, and $R^{\prime}$, like $R$, an arbitrary root of the equation \mbox{$x^{\varbeta}-1=0$}, the product will be}
 \[
 \begin{aligned}
-&[r,R]\times[r',R']=\\
-&\quad[rr',RR']+R[r^{g^\alpha}r',RR']+R^2[r^{g^{2\alpha}}r',RR']\\
-&\quad{}+R^3[r^{g^{3\alpha}}r',RR']\ldots+R^{\beta\gamma-1}[r^{g^{\alpha\beta\gamma-\alpha}}r',RR']
+&[r,R]\times[r^{\prime},R^{\prime}]=\\
+&\quad[rr^{\prime},RR^{\prime}]+R[r^{g^\alpha}r^{\prime},RR^{\prime}]+R^2[r^{g^{2\alpha}}r^{\prime},RR^{\prime}]\\
+&\quad{}+R^3[r^{g^{3\alpha}}r^{\prime},RR^{\prime}]\ldots+R^{\varbeta\gamma-1}[r^{g^{\alpha\varbeta\gamma-\alpha}}r^{\prime},RR^{\prime}]
 \end{aligned}
 \]
 
-\emph{Proof.} By multiplying $[r,R]$ by the individual terms of $[r',R']$, the product can be represented in the form
+\emph{Proof.} By multiplying $[r,R]$ by the individual terms of $[r^{\prime},R^{\prime}]$, the product can be represented in the form
 \[
 \begin{aligned}
-&[r,R]r'+RR'[r^{g^\alpha},R]r'^{g^\alpha}+R^2R'^2[r^{g^{2\alpha}},R]r'^{g^{2\alpha}}\\
-&{}+R^3R'^3[r^{g^{3\alpha}},R]r'^{g^{3\alpha}}\ldots\\
-&{}+R^{\beta\gamma-1}R'^{\beta\gamma-1}[r^{g^{\alpha\beta\gamma-\alpha}},R]r'^{g^{\alpha\beta\gamma-\alpha}}
+&[r,R]r^{\prime}+RR^{\prime}[r^{g^\alpha},R]r^{\prime g^\alpha}+R^2R^{\prime2}[r^{g^{2\alpha}},R]r^{\prime g^{2\alpha}}\\
+&{}+R^3R^{\prime3}[r^{g^{3\alpha}},R]r^{\prime g^{3\alpha}}\ldots\\
+&{}+R^{\beta\gamma-1}R^{\prime\beta\gamma-1}[r^{g^{\alpha\beta\gamma-\alpha}},R]r^{\prime g^{\alpha\beta\gamma-\alpha}}
 \end{aligned}
 \]
 
 \SourceLeaf{256}
-\Needspace{7\baselineskip}Then collecting the first terms of the individual parts, after duly expanding them, gives $[rr',RR']$; similarly, collecting the second terms gives $R[r^{g^\alpha}r',RR']$, and so on, finally producing the stated form of the product. Q.\ E.\ D.
+\Needspace{7\baselineskip}Then collecting the first terms of the individual parts, after duly expanding them, gives $[rr^{\prime},RR^{\prime}]$; similarly, collecting the second terms gives $R[r^{g^\alpha}r^{\prime},RR^{\prime}]$, and so on, finally producing the stated form of the product. Q.\ E.\ D.
 
-Moreover, simply interchanging $r,R$ with $r',R'$ shows that the same product can also be put in the form
+Moreover, simply interchanging $r,R$ with $r^{\prime},R^{\prime}$ shows that the same product can also be put in the form
 \[
 \begin{aligned}
-&[rr',RR']+R'[rr'^{g^\alpha},RR']+R'^2[rr'^{g^{2\alpha}},RR']\\
-&{}+R'^3[rr'^{g^{3\alpha}},RR']\dotsfour+R'^{\beta\gamma-1}[rr'^{g^{\alpha\beta\gamma-\alpha}},RR']
+&[rr^{\prime},RR^{\prime}]+R^{\prime}[rr^{\prime g^\alpha},RR^{\prime}]+R^{\prime2}[rr^{\prime g^{2\alpha}},RR^{\prime}]\\
+&{}+R^{\prime3}[rr^{\prime g^{3\alpha}},RR^{\prime}]\dotsfour+R^{\prime\varbeta\gamma-1}[rr^{\prime g^{\alpha\varbeta\gamma-\alpha}},RR^{\prime}]
 \end{aligned}
 \]
 
-\Needspace{16\baselineskip}It follows further that, if $r'',r'''$, etc., also denote arbitrary roots of the equation \mbox{$x^n-1=0$}, and $R'',R'''$, etc., arbitrary roots of the equation \mbox{$x^\beta-1=0$}, the product of the functions $[r,R],[r',R'],[r'',R''],[r''',R''']$, etc., however many there are, will equal the sum
+\Needspace{16\baselineskip}It follows further that, if $r^{\prime\prime},r^{\prime\prime\prime}$, etc., also denote arbitrary roots of the equation \mbox{$x^n-1=0$}, and $R^{\prime\prime},R^{\prime\prime\prime}$, etc., arbitrary roots of the equation \mbox{$x^{\varbeta}-1=0$}, the product of the functions $[r,R],[r^{\prime},R^{\prime}],[r^{\prime\prime},R^{\prime\prime}],[r^{\prime\prime\prime},R^{\prime\prime\prime}]$, etc., however many there are, will equal the sum
 \[
 \begin{gathered}
-\Sigma R'^{k'}R''^{k''}R'''^{k'''}\text{ etc.}\\
-{}[rr'^{g^{\alpha k'}}r''^{g^{\alpha k''}}r'''^{g^{\alpha k'''}}\text{ etc.},\ RR'R''R'''\text{ etc.}]
+\Sigma R^{\prime k^{\prime}}R^{\prime\prime k^{\prime\prime}}R^{\prime\prime\prime k^{\prime\prime\prime}}\text{ etc.}\\
+{}[rr^{\prime g^{\alpha k^{\prime}}}r^{\prime\prime g^{\alpha k^{\prime\prime}}}r^{\prime\prime\prime g^{\alpha k^{\prime\prime\prime}}}\text{ etc.},\ RR^{\prime}R^{\prime\prime}R^{\prime\prime\prime}\text{ etc.}]
 \end{gathered}
 \]
-For $k',k'',k'''$, etc., we substitute all the numbers $0,1,2,3\ldots\beta\gamma-1$, combined with one another in every possible different way. This gives altogether $\beta^{\mu-1}\gamma^{\mu-1}$ terms, if $\mu$ denotes the number of those functions multiplied together.
+For $k^{\prime},k^{\prime\prime},k^{\prime\prime\prime}$, etc., we substitute all the numbers $0,1,2,3\ldots\varbeta\gamma-1$, combined with one another in every possible different way. This gives altogether $\varbeta^{\mu-1}\gamma^{\mu-1}$ terms, if $\mu$ denotes the number of those functions multiplied together.

@@ -1,0 +1,147 @@
+{
+  "place": "A0002",
+  "volume": "II",
+  "source leaf": 327,
+  "worker": "ii_figures",
+  "completed UTC": "2026-12-13T18:04:29+00:00",
+  "scope": "Article 14 count table and literal printed sum only; no whole-page reading credit.",
+  "finding": "The introductory pair is plain \\(F,n\\). The three count-table rows are \\(F^{\\prime},n^{\\prime}\\), \\(F^{\\prime\\prime},n^{\\prime\\prime}\\), and \\(F^{\\prime\\prime\\prime},n^{\\prime\\prime\\prime}\\). The printed sum remains \\(n^{\\prime}+2n^{\\prime\\prime}+3n^{\\prime\\prime}\\): its three term prime counts are exactly one, two and two. The last table row retains three strokes; the last sum term retains two. These actual rendered counts agree with the native Article 14 crops. The retained source slip A0002 and its G022 computation are unchanged.",
+  "class/count prime pairs": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "sum coefficients": [
+    1,
+    2,
+    3
+  ],
+  "sum prime counts": [
+    1,
+    2,
+    2
+  ],
+  "editions": {
+    "original": {
+      "PDF": "builds/II/original/II_original.pdf",
+      "PDF SHA-256": "eebaedb99e38962fe682dbcc8f5fb46dc661ec2048c76e89a24e02e8c8ce56eb",
+      "shared manifest SHA-256": "676fb7d4c2fbde3c7679a814ca8dabd190668139cba06ee8d92f8f9b9ba99a70",
+      "actually viewed band": {
+        "source leaf": 327,
+        "PDF page": 281,
+        "clip points": [
+          43.0,
+          40.0,
+          425.0,
+          316.0
+        ],
+        "image": "reviews/II/original/s0327_pdf0281_band01.png",
+        "SHA-256": "aa6d24bec8cf95556fd3c3bcfb393f5bc7a201078dc962c8f78d423a0d346a09",
+        "width": 1592,
+        "height": 1151
+      },
+      "retained image": "reviews/II/A0002/before_353_beta_rebuild/original_s0327_pdf0281_band01.png",
+      "retained image SHA-256": "aa6d24bec8cf95556fd3c3bcfb393f5bc7a201078dc962c8f78d423a0d346a09",
+      "finding": "The introductory pair is plain \\(F,n\\). The three count-table rows are \\(F^{\\prime},n^{\\prime}\\), \\(F^{\\prime\\prime},n^{\\prime\\prime}\\), and \\(F^{\\prime\\prime\\prime},n^{\\prime\\prime\\prime}\\). The printed sum remains \\(n^{\\prime}+2n^{\\prime\\prime}+3n^{\\prime\\prime}\\): its three term prime counts are exactly one, two and two. The last table row retains three strokes; the last sum term retains two. These actual rendered counts agree with the native Article 14 crops. The retained source slip A0002 and its G022 computation are unchanged.",
+      "outcome": "No discrepancy in the count table or literal sum.",
+      "PDF SHA-256 at actual visual opening": "c7a77d1feb1520bb9ace39c26371b4c85c555e0708c9693b7c54d3210411fffc",
+      "current build binding": "Exact PNG byte equality to the prior actually opened images; no additional visual opening."
+    },
+    "english": {
+      "PDF": "builds/II/english/II_english.pdf",
+      "PDF SHA-256": "14c6e1ad4eee0f021d9b0b6d379effa4acf2ad50c840f2878cafa50e5e847825",
+      "shared manifest SHA-256": "1f2023500f24f511b889d2d03441c1f98b34476d5ff416a5fb94b92ba8d9ae6e",
+      "actually viewed band": {
+        "source leaf": 327,
+        "PDF page": 310,
+        "clip points": [
+          43.0,
+          370.1400146484375,
+          425.0,
+          646.0
+        ],
+        "image": "reviews/II/english/s0327_pdf0310_band01.png",
+        "SHA-256": "a335d9523bfc2f28267b211e3019bbf33589a84da55b8a5a69169d15ce0d0c99",
+        "width": 1592,
+        "height": 1150
+      },
+      "retained image": "reviews/II/A0002/before_353_beta_rebuild/english_s0327_pdf0310_band01.png",
+      "retained image SHA-256": "a335d9523bfc2f28267b211e3019bbf33589a84da55b8a5a69169d15ce0d0c99",
+      "finding": "The introductory pair is plain \\(F,n\\). The three count-table rows are \\(F^{\\prime},n^{\\prime}\\), \\(F^{\\prime\\prime},n^{\\prime\\prime}\\), and \\(F^{\\prime\\prime\\prime},n^{\\prime\\prime\\prime}\\). The printed sum remains \\(n^{\\prime}+2n^{\\prime\\prime}+3n^{\\prime\\prime}\\): its three term prime counts are exactly one, two and two. The last table row retains three strokes; the last sum term retains two. These actual rendered counts agree with the native Article 14 crops. The retained source slip A0002 and its G022 computation are unchanged.",
+      "outcome": "No discrepancy in the count table or literal sum.",
+      "PDF SHA-256 at actual visual opening": "c2fa565fe19d26cd9097be2cee13f654f040ea1a9b0893c693207107a1b3a2cf",
+      "current build binding": "Exact PNG byte equality to the prior actually opened images; no additional visual opening."
+    },
+    "german": {
+      "PDF": "builds/II/german/II_german.pdf",
+      "PDF SHA-256": "c0a9f71e934c4fa3c49949299dccc97e1c30e2c7c46285db02980bb69161e880",
+      "shared manifest SHA-256": "31343a8737f3b079f6c2b82b406e8d6aa590e3ff80fe630f55bb333f393b0960",
+      "actually viewed band": {
+        "source leaf": 327,
+        "PDF page": 318,
+        "clip points": [
+          43.0,
+          40.0,
+          425.0,
+          316.0
+        ],
+        "image": "reviews/II/german/s0327_pdf0318_band01.png",
+        "SHA-256": "47636d4117e8f441f1d19e257cc3c1821f64adf31ccce382265ed7024f16e2ec",
+        "width": 1592,
+        "height": 1151
+      },
+      "retained image": "reviews/II/A0002/before_353_beta_rebuild/german_s0327_pdf0318_band01.png",
+      "retained image SHA-256": "47636d4117e8f441f1d19e257cc3c1821f64adf31ccce382265ed7024f16e2ec",
+      "finding": "The introductory pair is plain \\(F,n\\). The three count-table rows are \\(F^{\\prime},n^{\\prime}\\), \\(F^{\\prime\\prime},n^{\\prime\\prime}\\), and \\(F^{\\prime\\prime\\prime},n^{\\prime\\prime\\prime}\\). The printed sum remains \\(n^{\\prime}+2n^{\\prime\\prime}+3n^{\\prime\\prime}\\): its three term prime counts are exactly one, two and two. The last table row retains three strokes; the last sum term retains two. These actual rendered counts agree with the native Article 14 crops. The retained source slip A0002 and its G022 computation are unchanged.",
+      "outcome": "No discrepancy in the count table or literal sum.",
+      "PDF SHA-256 at actual visual opening": "495128871fa28e6cd347d5752edf94c5034b34eb857b5d26effadb99a7b945e1",
+      "current build binding": "Exact PNG byte equality to the prior actually opened images; no additional visual opening."
+    }
+  },
+  "source images actually reopened": [
+    {
+      "image": "knowledge/CHEATSHEET/cases/G022/II327_article14_1_left.png",
+      "SHA-256": "5784a99794b51d4ef781b935f09283a3100f524694b44c0550f4570f3af0bdb0",
+      "width": 1350,
+      "height": 900,
+      "reading scope": "Article locator and rotation context only; count table absent",
+      "read by": "ii_figures"
+    },
+    {
+      "image": "knowledge/CHEATSHEET/cases/G022/II327_article14_2_left.png",
+      "SHA-256": "40729844d348f9e395df4a3f35bf80636c2db2b1b9e3a8655b0fe1dc93a9f3d6",
+      "width": 1350,
+      "height": 850,
+      "reading scope": "F table labels and the complete printed sum",
+      "read by": "ii_figures"
+    },
+    {
+      "image": "knowledge/CHEATSHEET/cases/G022/II327_article14_2_right.png",
+      "SHA-256": "a8eea5a75f62aa79e9224b9eedf8dc8a23ed966b4ea6644b9e1ed89909fc21c0",
+      "width": 1356,
+      "height": 850,
+      "reading scope": "n count column and overlapping final two-prime term",
+      "read by": "ii_figures"
+    }
+  ],
+  "edition files changed": 0,
+  "status": "Complete for the current PDF hashes by the exact prior visual comparison and the byte-equality certificate.",
+  "hash reconciliation UTC": "2026-12-13T18:08:58+00:00",
+  "prior visual receipt": "reviews/II/before_353_fix/A0002/review.json",
+  "hash reconciliation certificate": "reviews/II/A0002/post_353_hash_certificate.json",
+  "hash reconciliation certificate SHA-256": "bbc4da6f48194b4f9ee9d149d291d6ffbeedb37c7f9c32d474b0ecd47350cf3b",
+  "new visual readings during reconciliation": 0
+}

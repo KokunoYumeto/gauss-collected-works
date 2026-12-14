@@ -1,0 +1,51 @@
+[
+  {
+    "package": "babel-german",
+    "source": "https://ctan.math.illinois.edu/systems/texlive/tlnet/archive/babel-german.tar.xz",
+    "sha256": "e41afb1acd736ed01da5d41e585497e6c4f5cc65c4f8f0920c7699836eefd749",
+    "bytes": 6820,
+    "installed": [
+      "tex/generic/babel-german/austrian.ldf",
+      "tex/generic/babel-german/babel-german.def",
+      "tex/generic/babel-german/german-at-1901.ldf",
+      "tex/generic/babel-german/german-at.ldf",
+      "tex/generic/babel-german/german-austria-1901.ldf",
+      "tex/generic/babel-german/german-austria.ldf",
+      "tex/generic/babel-german/german-ch-1901.ldf",
+      "tex/generic/babel-german/german-ch.ldf",
+      "tex/generic/babel-german/german-de-1901.ldf",
+      "tex/generic/babel-german/german-de.ldf",
+      "tex/generic/babel-german/german-germany-1901.ldf",
+      "tex/generic/babel-german/german-germany.ldf",
+      "tex/generic/babel-german/german-switzerland-1901.ldf",
+      "tex/generic/babel-german/german-switzerland.ldf",
+      "tex/generic/babel-german/german.ldf",
+      "tex/generic/babel-german/germanb.ldf",
+      "tex/generic/babel-german/naustrian.ldf",
+      "tex/generic/babel-german/ngerman.ldf",
+      "tex/generic/babel-german/ngermanb.ldf",
+      "tex/generic/babel-german/nswissgerman.ldf",
+      "tex/generic/babel-german/swissgerman.ldf"
+    ]
+  },
+  {
+    "package": "hyphen-german",
+    "source": "https://ctan.math.illinois.edu/systems/texlive/tlnet/archive/hyphen-german.tar.xz",
+    "sha256": "2bbfc00f6362b8ff525f902c1b5de47bbbb8cba8840a2ccfaf6591daa748ab12",
+    "bytes": 229712,
+    "installed": [
+      "tex/generic/hyph-utf8/loadhyph/loadhyph-de-1901.tex",
+      "tex/generic/hyph-utf8/loadhyph/loadhyph-de-1996.tex",
+      "tex/generic/hyph-utf8/loadhyph/loadhyph-de-ch-1901.tex",
+      "tex/generic/hyph-utf8/patterns/ptex/hyph-de-1901.ec.tex",
+      "tex/generic/hyph-utf8/patterns/ptex/hyph-de-1996.ec.tex",
+      "tex/generic/hyph-utf8/patterns/ptex/hyph-de-ch-1901.ec.tex",
+      "tex/generic/hyph-utf8/patterns/tex/hyph-de-1901.tex",
+      "tex/generic/hyph-utf8/patterns/tex/hyph-de-1996.tex",
+      "tex/generic/hyph-utf8/patterns/tex/hyph-de-ch-1901.tex",
+      "tex/generic/hyph-utf8/patterns/txt/hyph-de-1901.pat.txt",
+      "tex/generic/hyph-utf8/patterns/txt/hyph-de-1996.pat.txt",
+      "tex/generic/hyph-utf8/patterns/txt/hyph-de-ch-1901.pat.txt"
+    ]
+  }
+]

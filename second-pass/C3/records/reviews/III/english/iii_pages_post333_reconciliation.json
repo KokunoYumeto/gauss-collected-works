@@ -1,0 +1,483 @@
+{
+  "worker": "iii_pages",
+  "volume": "III",
+  "edition": "english",
+  "historical receipt": "reviews/III/before_333_fix/reviews/english/iii_pages_review.json",
+  "historical receipt SHA-256": "a3199e5f1a83d7670d6086dba411895d5edda247ffb754e757d1447c805808ad",
+  "old PDF SHA-256": "5d099b3884785d4dab808d76dbd41d154f49529e0c2a5cb8b82333f187496805",
+  "new PDF SHA-256": "4542cddab08318b62678f2ffc786996461f0673a0dfa2feffa4295a583087bcb",
+  "shared comparison": "reviews/III/post_333_render_comparison.json",
+  "shared comparison SHA-256": "0323c1a5bcbe8c2974e699a4f32d789350a82daa9de8456deb26f409466e283d",
+  "prior actual leaf count": 30,
+  "prior actual PDF images carried by exact byte equality": [
+    {
+      "image": "reviews/III/english/s0028_pdf0033_band01.png",
+      "source leaf": 28,
+      "PDF page": 33,
+      "old SHA-256": "cea3f12351cca7307cec6b573aad3d04393ca2512a86d2f408ed67c098ec94d5",
+      "new SHA-256": "cea3f12351cca7307cec6b573aad3d04393ca2512a86d2f408ed67c098ec94d5",
+      "identical": true,
+      "prior actual review leaf": 28
+    },
+    {
+      "image": "reviews/III/english/s0029_pdf0034_band01.png",
+      "source leaf": 29,
+      "PDF page": 34,
+      "old SHA-256": "7cf3bf92f6607008b95981e3b22d699c2631acd0c8ac1b34727bc0863f4d0b5b",
+      "new SHA-256": "7cf3bf92f6607008b95981e3b22d699c2631acd0c8ac1b34727bc0863f4d0b5b",
+      "identical": true,
+      "prior actual review leaf": 29
+    },
+    {
+      "image": "reviews/III/english/s0029_pdf0034_band02.png",
+      "source leaf": 29,
+      "PDF page": 34,
+      "old SHA-256": "0b03709406cfc58a4897d3f573dea5287bf016b8b918535a17e563c37543fb83",
+      "new SHA-256": "0b03709406cfc58a4897d3f573dea5287bf016b8b918535a17e563c37543fb83",
+      "identical": true,
+      "prior actual review leaf": 29
+    },
+    {
+      "image": "reviews/III/english/s0030_pdf0035_band01.png",
+      "source leaf": 30,
+      "PDF page": 35,
+      "old SHA-256": "1532156142a9978e22359e3b7cb5d82648061b7a98cb2d702c98903e1aa5c7e7",
+      "new SHA-256": "1532156142a9978e22359e3b7cb5d82648061b7a98cb2d702c98903e1aa5c7e7",
+      "identical": true,
+      "prior actual review leaf": 30
+    },
+    {
+      "image": "reviews/III/english/s0030_pdf0035_band02.png",
+      "source leaf": 30,
+      "PDF page": 35,
+      "old SHA-256": "ebaef35720e007f4bb3c3a363d4436cfd720a6abfac4cb9977d65c8a4f642718",
+      "new SHA-256": "ebaef35720e007f4bb3c3a363d4436cfd720a6abfac4cb9977d65c8a4f642718",
+      "identical": true,
+      "prior actual review leaf": 30
+    },
+    {
+      "image": "reviews/III/english/s0052_pdf0055_band01.png",
+      "source leaf": 52,
+      "PDF page": 55,
+      "old SHA-256": "e34117ff0bd588c8a146c3d32d76e7915d9c7d74f362f1b2e36b2e1cc70379d0",
+      "new SHA-256": "e34117ff0bd588c8a146c3d32d76e7915d9c7d74f362f1b2e36b2e1cc70379d0",
+      "identical": true,
+      "prior actual review leaf": 52
+    },
+    {
+      "image": "reviews/III/english/s0052_pdf0055_band02.png",
+      "source leaf": 52,
+      "PDF page": 55,
+      "old SHA-256": "76e466b601247bd92291262479a97c53bf392a2e08111375f28d64560342bd65",
+      "new SHA-256": "76e466b601247bd92291262479a97c53bf392a2e08111375f28d64560342bd65",
+      "identical": true,
+      "prior actual review leaf": 52
+    },
+    {
+      "image": "reviews/III/english/s0053_pdf0055_band01.png",
+      "source leaf": 53,
+      "PDF page": 55,
+      "old SHA-256": "da27a4bb89e66b31359baf6dcf643bbea93f24e26ad930b9422ddd0d886c9967",
+      "new SHA-256": "da27a4bb89e66b31359baf6dcf643bbea93f24e26ad930b9422ddd0d886c9967",
+      "identical": true,
+      "prior actual review leaf": 53
+    },
+    {
+      "image": "reviews/III/english/s0053_pdf0056_band01.png",
+      "source leaf": 53,
+      "PDF page": 56,
+      "old SHA-256": "35dbd7018d800ebe201511f75e168becf287175ebaf94ef5c41cd1f6553fd0d4",
+      "new SHA-256": "35dbd7018d800ebe201511f75e168becf287175ebaf94ef5c41cd1f6553fd0d4",
+      "identical": true,
+      "prior actual review leaf": 53
+    },
+    {
+      "image": "reviews/III/english/s0067_pdf0069_band01.png",
+      "source leaf": 67,
+      "PDF page": 69,
+      "old SHA-256": "d335e74e9d4567e65702e41231ac4ea8e42d72740bb712a591d624664778d299",
+      "new SHA-256": "d335e74e9d4567e65702e41231ac4ea8e42d72740bb712a591d624664778d299",
+      "identical": true,
+      "prior actual review leaf": 67
+    },
+    {
+      "image": "reviews/III/english/s0067_pdf0069_band02.png",
+      "source leaf": 67,
+      "PDF page": 69,
+      "old SHA-256": "4814a6179298f5ceb81321d61eaecb839db243ff35a9d7b505641f63ebdfa016",
+      "new SHA-256": "4814a6179298f5ceb81321d61eaecb839db243ff35a9d7b505641f63ebdfa016",
+      "identical": true,
+      "prior actual review leaf": 67
+    },
+    {
+      "image": "reviews/III/english/s0068_pdf0069_band01.png",
+      "source leaf": 68,
+      "PDF page": 69,
+      "old SHA-256": "083a004bf95cd58caa3db6a3b96cfc0c974704071be30d147ccbaac7f1c1b217",
+      "new SHA-256": "083a004bf95cd58caa3db6a3b96cfc0c974704071be30d147ccbaac7f1c1b217",
+      "identical": true,
+      "prior actual review leaf": 68
+    },
+    {
+      "image": "reviews/III/english/s0068_pdf0070_band01.png",
+      "source leaf": 68,
+      "PDF page": 70,
+      "old SHA-256": "d33da25a4358ed32d0ff643c9f76ee489081d7f15c7d09fc89c003628830e167",
+      "new SHA-256": "d33da25a4358ed32d0ff643c9f76ee489081d7f15c7d09fc89c003628830e167",
+      "identical": true,
+      "prior actual review leaf": 68
+    },
+    {
+      "image": "reviews/III/english/s0068_pdf0070_band02.png",
+      "source leaf": 68,
+      "PDF page": 70,
+      "old SHA-256": "d9a3b56f30ae5d9125ce8133b126c7339be2c0ac7f4c5fe90c387d5a4264a30a",
+      "new SHA-256": "d9a3b56f30ae5d9125ce8133b126c7339be2c0ac7f4c5fe90c387d5a4264a30a",
+      "identical": true,
+      "prior actual review leaf": 68
+    },
+    {
+      "image": "reviews/III/english/s0069_pdf0070_band01.png",
+      "source leaf": 69,
+      "PDF page": 70,
+      "old SHA-256": "7044625201688543a44d5184fa5b6bc470894af8605bfaa68cb29d3b12aca827",
+      "new SHA-256": "7044625201688543a44d5184fa5b6bc470894af8605bfaa68cb29d3b12aca827",
+      "identical": true,
+      "prior actual review leaf": 69
+    },
+    {
+      "image": "reviews/III/english/s0069_pdf0071_band01.png",
+      "source leaf": 69,
+      "PDF page": 71,
+      "old SHA-256": "4d8f2717cd4bd84b07aafeea307d3d9bf4e691b172724156f7d4d5f99b3c272c",
+      "new SHA-256": "4d8f2717cd4bd84b07aafeea307d3d9bf4e691b172724156f7d4d5f99b3c272c",
+      "identical": true,
+      "prior actual review leaf": 69
+    },
+    {
+      "image": "reviews/III/english/s0070_pdf0071_band01.png",
+      "source leaf": 70,
+      "PDF page": 71,
+      "old SHA-256": "f178cad7bb1fedbf6a56ef0e295889a04942dd6a19eff6a2e4afb8c3a03d7eec",
+      "new SHA-256": "f178cad7bb1fedbf6a56ef0e295889a04942dd6a19eff6a2e4afb8c3a03d7eec",
+      "identical": true,
+      "prior actual review leaf": 70
+    },
+    {
+      "image": "reviews/III/english/s0070_pdf0071_band02.png",
+      "source leaf": 70,
+      "PDF page": 71,
+      "old SHA-256": "5fc18e87f8074956fd04fa0d976a767c78298405071382d6603269e4ebf392cf",
+      "new SHA-256": "5fc18e87f8074956fd04fa0d976a767c78298405071382d6603269e4ebf392cf",
+      "identical": true,
+      "prior actual review leaf": 70
+    },
+    {
+      "image": "reviews/III/english/s0070_pdf0072_band01.png",
+      "source leaf": 70,
+      "PDF page": 72,
+      "old SHA-256": "cf44a6294b9f170b4bb61161c98c046ef747bdff8fe18c8937c43977991c269f",
+      "new SHA-256": "cf44a6294b9f170b4bb61161c98c046ef747bdff8fe18c8937c43977991c269f",
+      "identical": true,
+      "prior actual review leaf": 70
+    },
+    {
+      "image": "reviews/III/english/s0117_pdf0109_band01.png",
+      "source leaf": 117,
+      "PDF page": 109,
+      "old SHA-256": "499086a77a90580b6a504b0fa6cf620714b80744dbf7320e49a605c503afa1de",
+      "new SHA-256": "499086a77a90580b6a504b0fa6cf620714b80744dbf7320e49a605c503afa1de",
+      "identical": true,
+      "prior actual review leaf": 117
+    },
+    {
+      "image": "reviews/III/english/s0117_pdf0109_band02.png",
+      "source leaf": 117,
+      "PDF page": 109,
+      "old SHA-256": "ee138a90819a5cd7a743d69c9530ac2246ba22f0f083fbfac032b1b9240bc67d",
+      "new SHA-256": "ee138a90819a5cd7a743d69c9530ac2246ba22f0f083fbfac032b1b9240bc67d",
+      "identical": true,
+      "prior actual review leaf": 117
+    },
+    {
+      "image": "reviews/III/english/s0121_pdf0112_band01.png",
+      "source leaf": 121,
+      "PDF page": 112,
+      "old SHA-256": "185823adbc76b461b510ed579ad3895aa0cdfbabff817ce00ca85bd5288719d5",
+      "new SHA-256": "185823adbc76b461b510ed579ad3895aa0cdfbabff817ce00ca85bd5288719d5",
+      "identical": true,
+      "prior actual review leaf": 121
+    },
+    {
+      "image": "reviews/III/english/s0141_pdf0127_band01.png",
+      "source leaf": 141,
+      "PDF page": 127,
+      "old SHA-256": "14cb7e989d7c0929680660876b51a1fc0e42161738af3dde0cd2e6245733dde9",
+      "new SHA-256": "14cb7e989d7c0929680660876b51a1fc0e42161738af3dde0cd2e6245733dde9",
+      "identical": true,
+      "prior actual review leaf": 141
+    },
+    {
+      "image": "reviews/III/english/s0141_pdf0127_band02.png",
+      "source leaf": 141,
+      "PDF page": 127,
+      "old SHA-256": "29dc96dfc016123933ef36d9be4a3f6458c21d0b0f5b5af3e67bd3b874ad072e",
+      "new SHA-256": "29dc96dfc016123933ef36d9be4a3f6458c21d0b0f5b5af3e67bd3b874ad072e",
+      "identical": true,
+      "prior actual review leaf": 141
+    },
+    {
+      "image": "reviews/III/english/s0142_pdf0127_band01.png",
+      "source leaf": 142,
+      "PDF page": 127,
+      "old SHA-256": "fbf24f2abbd9265e79fcdee3c8b3bbaddf8d21390efa47618414cf7bbcce9a36",
+      "new SHA-256": "fbf24f2abbd9265e79fcdee3c8b3bbaddf8d21390efa47618414cf7bbcce9a36",
+      "identical": true,
+      "prior actual review leaf": 142
+    },
+    {
+      "image": "reviews/III/english/s0142_pdf0128_band01.png",
+      "source leaf": 142,
+      "PDF page": 128,
+      "old SHA-256": "ea5e63552c2dd1c7e722bc1ce98aca1e8f3ae3eb6b40374180d2096a0c8a54d7",
+      "new SHA-256": "ea5e63552c2dd1c7e722bc1ce98aca1e8f3ae3eb6b40374180d2096a0c8a54d7",
+      "identical": true,
+      "prior actual review leaf": 142
+    },
+    {
+      "image": "reviews/III/english/s0183_pdf0172_note19.png",
+      "source leaf": 183,
+      "PDF page": 172,
+      "old SHA-256": "b3500e28fd7f3327263ce4b5f914a458819f49ec96160e73939b13235ea5f3f1",
+      "new SHA-256": "b3500e28fd7f3327263ce4b5f914a458819f49ec96160e73939b13235ea5f3f1",
+      "identical": true,
+      "prior actual review leaf": 183
+    },
+    {
+      "image": "reviews/III/english/s0185_pdf0173_band01.png",
+      "source leaf": 185,
+      "PDF page": 173,
+      "old SHA-256": "b266074fb02d3465f4af14de804979644a364fae670035107c5fe7ee87d27569",
+      "new SHA-256": "b266074fb02d3465f4af14de804979644a364fae670035107c5fe7ee87d27569",
+      "identical": true,
+      "prior actual review leaf": 185
+    },
+    {
+      "image": "reviews/III/english/s0185_pdf0173_band02.png",
+      "source leaf": 185,
+      "PDF page": 173,
+      "old SHA-256": "20396b65158e6b2922c37e3a286992f2f8a7c5cd68daf67d9fa1e0b3e79dc6b7",
+      "new SHA-256": "20396b65158e6b2922c37e3a286992f2f8a7c5cd68daf67d9fa1e0b3e79dc6b7",
+      "identical": true,
+      "prior actual review leaf": 185
+    },
+    {
+      "image": "reviews/III/english/s0186_pdf0174_band02.png",
+      "source leaf": 186,
+      "PDF page": 174,
+      "old SHA-256": "72265764895cd4b0a8ce51b2fb7f5f0563ed990b2767a60b213903d702768c78",
+      "new SHA-256": "72265764895cd4b0a8ce51b2fb7f5f0563ed990b2767a60b213903d702768c78",
+      "identical": true,
+      "prior actual review leaf": 186
+    },
+    {
+      "image": "reviews/III/english/s0204_pdf0196_band01.png",
+      "source leaf": 204,
+      "PDF page": 196,
+      "old SHA-256": "771cde392859fd9d7a68f0c82e65f6c1c431ed87457ad7b518b832219d085454",
+      "new SHA-256": "771cde392859fd9d7a68f0c82e65f6c1c431ed87457ad7b518b832219d085454",
+      "identical": true,
+      "prior actual review leaf": 204
+    },
+    {
+      "image": "reviews/III/english/s0204_pdf0196_band02.png",
+      "source leaf": 204,
+      "PDF page": 196,
+      "old SHA-256": "07216378dd87dc67f9f5f65d41e57aa6da41b6ddef2b992b5affafdd4af65c79",
+      "new SHA-256": "07216378dd87dc67f9f5f65d41e57aa6da41b6ddef2b992b5affafdd4af65c79",
+      "identical": true,
+      "prior actual review leaf": 204
+    },
+    {
+      "image": "reviews/III/english/s0208_pdf0200_band02.png",
+      "source leaf": 208,
+      "PDF page": 200,
+      "old SHA-256": "e3ccf0530e8b930800401c6525b3357caeff03e82bcd8802ac1fcdfeabd2351d",
+      "new SHA-256": "e3ccf0530e8b930800401c6525b3357caeff03e82bcd8802ac1fcdfeabd2351d",
+      "identical": true,
+      "prior actual review leaf": 208
+    },
+    {
+      "image": "reviews/III/english/s0208_pdf0201_band01.png",
+      "source leaf": 208,
+      "PDF page": 201,
+      "old SHA-256": "7e8979800075657f309254be0c2cd5da1bdb8061d24a7b408f34268f782adb86",
+      "new SHA-256": "7e8979800075657f309254be0c2cd5da1bdb8061d24a7b408f34268f782adb86",
+      "identical": true,
+      "prior actual review leaf": 208
+    },
+    {
+      "image": "reviews/III/english/s0213_pdf0204_band01.png",
+      "source leaf": 213,
+      "PDF page": 204,
+      "old SHA-256": "8221103965c01c3cba90bcd29dca8a221b5fbbf04f805fa2608d473a081d7b5a",
+      "new SHA-256": "8221103965c01c3cba90bcd29dca8a221b5fbbf04f805fa2608d473a081d7b5a",
+      "identical": true,
+      "prior actual review leaf": 213
+    },
+    {
+      "image": "reviews/III/english/s0213_pdf0205_band01.png",
+      "source leaf": 213,
+      "PDF page": 205,
+      "old SHA-256": "b6a56a7546d83fb6c6ef2cc141ca567a316e1ba96d41266a16cde1f97b29599e",
+      "new SHA-256": "b6a56a7546d83fb6c6ef2cc141ca567a316e1ba96d41266a16cde1f97b29599e",
+      "identical": true,
+      "prior actual review leaf": 213
+    },
+    {
+      "image": "reviews/III/english/s0236_pdf0230_band01.png",
+      "source leaf": 236,
+      "PDF page": 230,
+      "old SHA-256": "95895d4bd9840da1734280b19fdd1804221e34a1512aa459897b036a0d0ff370",
+      "new SHA-256": "95895d4bd9840da1734280b19fdd1804221e34a1512aa459897b036a0d0ff370",
+      "identical": true,
+      "prior actual review leaf": 236
+    },
+    {
+      "image": "reviews/III/english/s0239_pdf0234_band02.png",
+      "source leaf": 239,
+      "PDF page": 234,
+      "old SHA-256": "27513f8df6493f44b5fe1cd5cbbba2e5712aafb597969dcb797d6baca9b80f8d",
+      "new SHA-256": "27513f8df6493f44b5fe1cd5cbbba2e5712aafb597969dcb797d6baca9b80f8d",
+      "identical": true,
+      "prior actual review leaf": 239
+    },
+    {
+      "image": "reviews/III/english/s0246_pdf0240_band01.png",
+      "source leaf": 246,
+      "PDF page": 240,
+      "old SHA-256": "55f1a220c8e7b2243d4c7742de0dbbddf5a9af77435684e68b441b9ae31bc673",
+      "new SHA-256": "55f1a220c8e7b2243d4c7742de0dbbddf5a9af77435684e68b441b9ae31bc673",
+      "identical": true,
+      "prior actual review leaf": 246
+    },
+    {
+      "image": "reviews/III/english/s0268_pdf0260_note21.png",
+      "source leaf": 268,
+      "PDF page": 260,
+      "old SHA-256": "0d02a94c42c470762baf191899f2a196bfc7d4436b798e9066129fe70738147d",
+      "new SHA-256": "0d02a94c42c470762baf191899f2a196bfc7d4436b798e9066129fe70738147d",
+      "identical": true,
+      "prior actual review leaf": 268
+    },
+    {
+      "image": "reviews/III/english/s0306_pdf0305_band02.png",
+      "source leaf": 306,
+      "PDF page": 305,
+      "old SHA-256": "b9ecbf31b25a1ca062ba35f9fa2d97760742ea643691ebdf5930bd83fffe42c5",
+      "new SHA-256": "b9ecbf31b25a1ca062ba35f9fa2d97760742ea643691ebdf5930bd83fffe42c5",
+      "identical": true,
+      "prior actual review leaf": 306
+    },
+    {
+      "image": "reviews/III/english/s0306_pdf0306_band01.png",
+      "source leaf": 306,
+      "PDF page": 306,
+      "old SHA-256": "2fa47f8807e6a29307bbccdcac43949325bdeedd261be6de0ff9882868837048",
+      "new SHA-256": "2fa47f8807e6a29307bbccdcac43949325bdeedd261be6de0ff9882868837048",
+      "identical": true,
+      "prior actual review leaf": 306
+    },
+    {
+      "image": "reviews/III/english/s0308_pdf0309_band01.png",
+      "source leaf": 308,
+      "PDF page": 309,
+      "old SHA-256": "d3a813ad3bf0414e0a8372cdb8a607cbec1a1dcb4f4c79d2b168462b4af8a171",
+      "new SHA-256": "d3a813ad3bf0414e0a8372cdb8a607cbec1a1dcb4f4c79d2b168462b4af8a171",
+      "identical": true,
+      "prior actual review leaf": 308
+    },
+    {
+      "image": "reviews/III/english/s0352_pdf0384_band02.png",
+      "source leaf": 352,
+      "PDF page": 384,
+      "old SHA-256": "8c9dd97433aa969e871cb3b17745b9d5785e5c1d9153e2edd9b42085ca912c37",
+      "new SHA-256": "8c9dd97433aa969e871cb3b17745b9d5785e5c1d9153e2edd9b42085ca912c37",
+      "identical": true,
+      "prior actual review leaf": 352
+    },
+    {
+      "image": "reviews/III/english/s0352_pdf0384_band03.png",
+      "source leaf": 352,
+      "PDF page": 384,
+      "old SHA-256": "f7554ef50da306d39b33d66fd898ad1261ee40db0558075dfd94c801cdb604c1",
+      "new SHA-256": "f7554ef50da306d39b33d66fd898ad1261ee40db0558075dfd94c801cdb604c1",
+      "identical": true,
+      "prior actual review leaf": 352
+    },
+    {
+      "image": "reviews/III/english/s0369_pdf0416_band01.png",
+      "source leaf": 369,
+      "PDF page": 416,
+      "old SHA-256": "e5bc14673fde095a0d3d53809f8c83271c42970218ffe01292ed292f74b58cd7",
+      "new SHA-256": "e5bc14673fde095a0d3d53809f8c83271c42970218ffe01292ed292f74b58cd7",
+      "identical": true,
+      "prior actual review leaf": 369
+    },
+    {
+      "image": "reviews/III/english/s0369_pdf0417_band01.png",
+      "source leaf": 369,
+      "PDF page": 417,
+      "old SHA-256": "869eac019cb5d857ff8798e3f107b89971093e1e404336d75d5b046faef7522a",
+      "new SHA-256": "869eac019cb5d857ff8798e3f107b89971093e1e404336d75d5b046faef7522a",
+      "identical": true,
+      "prior actual review leaf": 369
+    },
+    {
+      "image": "reviews/III/english/s0372_pdf0422_band01.png",
+      "source leaf": 372,
+      "PDF page": 422,
+      "old SHA-256": "4d736f7c34c4472ef3df8baba9f103323ce1c018184a7ed0595c8cb9dc8a9a95",
+      "new SHA-256": "4d736f7c34c4472ef3df8baba9f103323ce1c018184a7ed0595c8cb9dc8a9a95",
+      "identical": true,
+      "prior actual review leaf": 372
+    },
+    {
+      "image": "reviews/III/english/s0372_pdf0422_band02.png",
+      "source leaf": 372,
+      "PDF page": 422,
+      "old SHA-256": "e69f89a6da2fc290cd26e6b139aac06ef60a8a6c46685be0433501cf95b07384",
+      "new SHA-256": "e69f89a6da2fc290cd26e6b139aac06ef60a8a6c46685be0433501cf95b07384",
+      "identical": true,
+      "prior actual review leaf": 372
+    },
+    {
+      "image": "reviews/III/english/s0382_pdf0446_band03.png",
+      "source leaf": 382,
+      "PDF page": 446,
+      "old SHA-256": "870c7c70407b739020ed07d354e77555d7ba5a779999c0ed35f88164a59c45d6",
+      "new SHA-256": "870c7c70407b739020ed07d354e77555d7ba5a779999c0ed35f88164a59c45d6",
+      "identical": true,
+      "prior actual review leaf": 382
+    },
+    {
+      "image": "reviews/III/english/s0424_pdf0531_band01.png",
+      "source leaf": 424,
+      "PDF page": 531,
+      "old SHA-256": "cb3fb3d131f87254c82c356349cf556e967ae8afe791f467afa95c62d5c6a855",
+      "new SHA-256": "cb3fb3d131f87254c82c356349cf556e967ae8afe791f467afa95c62d5c6a855",
+      "identical": true,
+      "prior actual review leaf": 424
+    },
+    {
+      "image": "reviews/III/english/s0424_pdf0532_band01.png",
+      "source leaf": 424,
+      "PDF page": 532,
+      "old SHA-256": "4a8a54888f18e7a4dc1b8c9c0f9f1bb116ed9c8f6fded589d12b175864ecb63b",
+      "new SHA-256": "4a8a54888f18e7a4dc1b8c9c0f9f1bb116ed9c8f6fded589d12b175864ecb63b",
+      "identical": true,
+      "prior actual review leaf": 424
+    }
+  ],
+  "scope": "Every carried entry is an already recorded actual view. All 52 images, including both emitted-note supplements, have identical historical and current PNG bytes and unchanged clip/page coordinates. No new reading is inferred from rendering."
+}

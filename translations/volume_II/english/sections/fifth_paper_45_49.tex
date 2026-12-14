@@ -67,7 +67,7 @@ Finally, if absolutely least residues $x+yi$ are required, these instructions ev
 \]
 }
 
-The second case, where $a,b$ are not relatively prime, can easily be reduced to the preceding one. Let $\lambda$ be the greatest common divisor of $a,b$, and let $a=\lambda a'$, $b=\lambda b'$. Let $F$ denote any least residue modulo $\lambda$, with the modulus regarded as a complex number: that is, let it represent any number $x+yi$ such that $x,y$ lie either between the bounds $0$ and $\lambda$ or between $-\frac12\lambda$ and $+\frac12\lambda$, according as simply least or absolutely least residues are considered. Further, let $F'$ denote any least residue modulo $a'+b'i$. Then $(a'+b'i)F+F'$ will represent any least residue modulo $a+bi$, and a complete system of these residues results when all values of $F$ are combined with all values of $F'$.
+The second case, where $a,b$ are not relatively prime, can easily be reduced to the preceding one. Let $\lambda$ be the greatest common divisor of $a,b$, and let $a=\lambda a^{\prime}$, $b=\lambda b^{\prime}$. Let $F$ denote any least residue modulo $\lambda$, with the modulus regarded as a complex number: that is, let it represent any number $x+yi$ such that $x,y$ lie either between the bounds $0$ and $\lambda$ or between $-\frac12\lambda$ and $+\frac12\lambda$, according as simply least or absolutely least residues are considered. Further, let $F^{\prime}$ denote any least residue modulo $a^{\prime}+b^{\prime}i$. Then $(a^{\prime}+b^{\prime}i)F+F^{\prime}$ will represent any least residue modulo $a+bi$, and a complete system of these residues results when all values of $F$ are combined with all values of $F^{\prime}$.
 
 \Article{46}
 Two complex numbers are called relatively prime if they have no common divisors other than the units. Whenever such common divisors do exist, those whose norm is greatest are called greatest common divisors.
@@ -76,12 +76,12 @@ If the factorization of two given numbers into prime factors is available, the g
 \SourceLeaf{128}%
 more, that are to be called greatest common divisors; their norm will be a multiple of the norm of any other common divisor.
 
-If the factorization of two given numbers into simple factors is not available, the greatest common divisor is found by an algorithm similar to that for real numbers. Let $m,m'$ be the two given numbers, and form by repeated division the sequence $m'',m'''$, etc., so that $m''$ is the absolutely least residue of $m$ modulo $m'$, then $m'''$ the absolutely least residue of $m'$ modulo $m''$, and so on. Denoting the norms of $m,m',m'',m'''$, etc., respectively by $p,p',p'',p'''$, etc., $\frac{p''}{p'}$ will be the norm of the quotient $\frac{m''}{m'}$ and thus, by the definition of an absolutely least residue, certainly no greater than $\frac12$; the same holds for $\frac{p'''}{p''}$, etc. The positive real integers $p',p'',p'''$, etc., will therefore form a steadily decreasing sequence, so that a term $0$ must eventually be reached. Equivalently, in the sequence $m,m',m'',m'''$, etc., we shall eventually reach a term that divides the preceding term without a remainder. Let this be $m^{(n+1)}$, and put
+If the factorization of two given numbers into simple factors is not available, the greatest common divisor is found by an algorithm similar to that for real numbers. Let $m,m^{\prime}$ be the two given numbers, and form by repeated division the sequence $m^{\prime\prime},m^{\prime\prime\prime}$, etc., so that $m^{\prime\prime}$ is the absolutely least residue of $m$ modulo $m^{\prime}$, then $m^{\prime\prime\prime}$ the absolutely least residue of $m^{\prime}$ modulo $m^{\prime\prime}$, and so on. Denoting the norms of $m,m^{\prime},m^{\prime\prime},m^{\prime\prime\prime}$, etc., respectively by $p,p^{\prime},p^{\prime\prime},p^{\prime\prime\prime}$, etc., $\frac{p^{\prime\prime}}{p^{\prime}}$ will be the norm of the quotient $\frac{m^{\prime\prime}}{m^{\prime}}$ and thus, by the definition of an absolutely least residue, certainly no greater than $\frac12$; the same holds for $\frac{p^{\prime\prime\prime}}{p^{\prime\prime}}$, etc. The positive real integers $p^{\prime},p^{\prime\prime},p^{\prime\prime\prime}$, etc., will therefore form a steadily decreasing sequence, so that a term $0$ must eventually be reached. Equivalently, in the sequence $m,m^{\prime},m^{\prime\prime},m^{\prime\prime\prime}$, etc., we shall eventually reach a term that divides the preceding term without a remainder. Let this be $m^{(n+1)}$, and put
 \[
 \begin{aligned}
-m&=km'+m''\\
-m'&=k'm''+m'''\\
-m''&=k''m'''+m''''
+m&=km^{\prime}+m^{\prime\prime}\\
+m^{\prime}&=k^{\prime}m^{\prime\prime}+m^{\prime\prime\prime}\\
+m^{\prime\prime}&=k^{\prime\prime}m^{\prime\prime\prime}+m^{\prime\prime\prime\prime}
 \end{aligned}
 \]
 and so on, as far as
@@ -89,62 +89,62 @@ and so on, as far as
 m^{(n)}=k^{(n)}m^{(n+1)}
 \]
 
-Going through these equations in reverse order shows that $m^{(n+1)}$ divides each preceding term $m^{(n)}\dotsfour m'',m',m$; going through the same equations in forward order makes it clear that every common divisor of $m,m'$ also divides each subsequent term. The first conclusion shows that $m^{(n+1)}$ is a common divisor of $m,m'$; the second, that this divisor is greatest.
+Going through these equations in reverse order shows that $m^{(n+1)}$ divides each preceding term $m^{(n)}\dotsfour m^{\prime\prime},m^{\prime},m$; going through the same equations in forward order makes it clear that every common divisor of $m,m^{\prime}$ also divides each subsequent term. The first conclusion shows that $m^{(n+1)}$ is a common divisor of $m,m^{\prime}$; the second, that this divisor is greatest.
 
-Whenever the last residue $m^{(n+1)}$ equals one of the four units $1,-1,i,-i$, this will show that $m$ and $m'$ are relatively prime.
+Whenever the last residue $m^{(n+1)}$ equals one of the four units $1,-1,i,-i$, this will show that $m$ and $m^{\prime}$ are relatively prime.
 
 \Needspace{22\baselineskip}
 \Article{47}
-If the equations of the preceding article, omitting the last, are combined so as to eliminate $m'',\allowbreak m''',\allowbreak m''''\dotsfour\allowbreak m^{(n)}$, an equation of the following form results:
+If the equations of the preceding article, omitting the last, are combined so as to eliminate $m^{\prime\prime},\allowbreak m^{\prime\prime\prime},\allowbreak m^{\prime\prime\prime\prime}\dotsfour\allowbreak m^{(n)}$, an equation of the following form results:
 \[
-m^{(n+1)}=hm+h'm'
+m^{(n+1)}=hm+h^{\prime}m^{\prime}
 \]
 \SourceLeaf{129}%
-where $h,h'$ are integers; more specifically, if we use the notation introduced in \emph{Disquiss. Ar.} Article 27,
+where $h,h^{\prime}$ are integers; more specifically, if we use the notation introduced in \emph{Disquiss. Ar.} Article 27,
 \[
 \begin{aligned}
-h&=\pm[k',k'',k'''\dotsfour k^{(n-1)}]\\
-&=\pm[k^{(n-1)},k^{(n-2)}\dotsfour k'',k']\\
-h'&=\mp[k,k',k'',k'''\dotsfour k^{(n-1)}]\\
-&=\mp[k^{(n-1)},k^{(n-2)}\dotsfour k'',k',k]
+h&=\pm[k^{\prime},k^{\prime\prime},k^{\prime\prime\prime}\dotsfour k^{(n-1)}]\\
+&=\pm[k^{(n-1)},k^{(n-2)}\dotsfour k^{\prime\prime},k^{\prime}]\\
+h^{\prime}&=\mp[k,k^{\prime},k^{\prime\prime},k^{\prime\prime\prime}\dotsfour k^{(n-1)}]\\
+&=\mp[k^{(n-1)},k^{(n-2)}\dotsfour k^{\prime\prime},k^{\prime},k]
 \end{aligned}
 \]
 the upper or lower signs applying according as $n$ is even or odd. We state this theorem as follows:
 
-\emph{A greatest common divisor of two complex numbers $m,m'$ can be put in the form $hm+h'm'$, with $h,h'$ integers.}
+\emph{A greatest common divisor of two complex numbers $m,m^{\prime}$ can be put in the form $hm+h^{\prime}m^{\prime}$, with $h,h^{\prime}$ integers.}
 
-This evidently holds for the greatest common divisor to which the algorithm of the preceding article led, and also for its three associates. For these, the coefficients $h,h'$ must be replaced either by $hi,h'i$, by $-h,-h'$ or by $-hi,-h'i$.
+This evidently holds for the greatest common divisor to which the algorithm of the preceding article led, and also for its three associates. For these, the coefficients $h,h^{\prime}$ must be replaced either by $hi,h^{\prime}i$, by $-h,-h^{\prime}$ or by $-hi,-h^{\prime}i$.
 
-Thus, whenever the numbers $m,m'$ are relatively prime, the following equation can be satisfied:
+Thus, whenever the numbers $m,m^{\prime}$ are relatively prime, the following equation can be satisfied:
 \[
-1=hm+h'm'
+1=hm+h^{\prime}m^{\prime}
 \]
 
 \Needspace{24\baselineskip}
-For example, let the given numbers be $31+6i=m$, $11-20i=m'$. Here we find
+For example, let the given numbers be $31+6i=m$, $11-20i=m^{\prime}$. Here we find
 \[
 \begin{aligned}
-k&=i,&m''&=+11-5i\\
-k'&=+1-i,&m'''&=+5-4i\\
-k''&=+2,&m''''&=+1+3i\\
-k'''&=-1-2i,&m'''''&=+i\\
-k''''&=+3-i
+k&=i,&m^{\prime\prime}&=+11-5i\\
+k^{\prime}&=+1-i,&m^{\prime\prime\prime}&=+5-4i\\
+k^{\prime\prime}&=+2,&m^{\prime\prime\prime\prime}&=+1+3i\\
+k^{\prime\prime\prime}&=-1-2i,&m^{\prime\prime\prime\prime\prime}&=+i\\
+k^{\prime\prime\prime\prime}&=+3-i
 \end{aligned}
 \]
 and hence
 \[
 \begin{aligned}
-\relax[k',k'',k''']&=-6-5i\\
-[k,k',k'',k''']&=+4-10i
+\relax[k^{\prime},k^{\prime\prime},k^{\prime\prime\prime}]&=-6-5i\\
+[k,k^{\prime},k^{\prime\prime},k^{\prime\prime\prime}]&=+4-10i
 \end{aligned}
 \]
 and therefore
 \[
-m'''''=i=(6+5i)m+(4-10i)m'
+m^{\prime\prime\prime\prime\prime}=i=(6+5i)m+(4-10i)m^{\prime}
 \]
 as well as
 \[
-1=(5-6i)m+(-10-4i)m'
+1=(5-6i)m+(-10-4i)m^{\prime}
 \]
 which is confirmed by carrying out the calculation.
 
@@ -153,7 +153,7 @@ The foregoing has prepared everything required for the theory of congruences of 
 \SourceLeaf{130}%
 does not differ essentially from the one that applies to the arithmetic of real numbers and has been set out at length in the \emph{Disquisitiones Arithmeticae}, it will suffice to set down the main points here.
 
-I. The congruence $mt\equiv1\ (\mathrm{mod.}\ m')$ is equivalent to the indeterminate equation $mt+m'u=1$. If this equation is satisfied by the values $t=h,u=h'$, the general solution of the congruence is expressed by $t\equiv h(\mathrm{mod.}\ m')$. The condition for solvability is that the modulus $m'$ and the coefficient $m$ have no common divisor.
+I. The congruence $mt\equiv1\ (\mathrm{mod.}\ m^{\prime})$ is equivalent to the indeterminate equation $mt+m^{\prime}u=1$. If this equation is satisfied by the values $t=h,u=h^{\prime}$, the general solution of the congruence is expressed by $t\equiv h(\mathrm{mod.}\ m^{\prime})$. The condition for solvability is that the modulus $m^{\prime}$ and the coefficient $m$ have no common divisor.
 
 II. The solution of the congruence $ax+b\equiv c(\mathrm{mod.}\ M)$, in the case where $a,M$ are relatively prime, depends on the solution of
 \[

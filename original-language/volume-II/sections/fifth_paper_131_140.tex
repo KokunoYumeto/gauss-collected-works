@@ -3,13 +3,13 @@
 ubi $n$ est integer realis positivus, $A,B,C$ etc. integri reales vel imaginarii, $m$ autem integer complexus: vocabimus hic quoque \emph{radicem} congruentiae $X\equiv0\pmod m$ quemlibet integrum, qui pro $x$ substitutus ipsi $X$ valorem per modulum $m$ divisibilem conciliat. Solutiones per radices secundum modulum congruas non spectabimus tamquam diversas.
 
 % A544-P0131-D02
-Quoties modulus est numerus primus, talis congruentia ordinis $n$ hic quoque plures quam $n$ solutiones diversas admittere non potest. Denotante $\alpha$ integrum quemvis determinatum (complexum), $X$ adiumento divisionis per $x-\alpha$ indefinite ad formam $X=(x-\alpha)X'+h$ reduci potest, ita ut $h$ fiat integer determinatus atque $X'$ functio ordinis $n-1$ cum coëfficientibus integris. Iam quoties $\alpha$ est radix congruentiae $X\equiv0\pmod m$, manifesto $h$ divisibilis erit per $m$, sive habebitur indefinite $X\equiv(x-\alpha)X'\pmod m$.
+Quoties modulus est numerus primus, talis congruentia ordinis $n$ hic quoque plures quam $n$ solutiones diversas admittere non potest. Denotante $\alpha$ integrum quemvis determinatum (complexum), $X$ adiumento divisionis per $x-\alpha$ indefinite ad formam $X=(x-\alpha)X^{\prime}+h$ reduci potest, ita ut $h$ fiat integer determinatus atque $X^{\prime}$ functio ordinis $n-1$ cum coëfficientibus integris. Iam quoties $\alpha$ est radix congruentiae $X\equiv0\pmod m$, manifesto $h$ divisibilis erit per $m$, sive habebitur indefinite $X\equiv(x-\alpha)X^{\prime}\pmod m$.
 
 % A544-P0131-D03
-Perinde si denotante $\beta$ integrum determinatum, $X'$ ad formam $(x-\beta)X''+h'$ reducitur, $X''$ erit functio ordinis $n-2$ cum coëfficientibus integris. Si vero $\beta$ supponitur esse radix congruentiae $X\equiv0$, etiam satisfacere debet huic $(\beta-\alpha)X'\equiv0$, nec non huic $X'\equiv0$, siquidem radices $\alpha,\beta$ sunt incongruae, unde colligimus, etiam $h'$ per $m$ divisibilem esse debere, sive indefinite $X\equiv(x-\alpha)(x-\beta)X''\pmod m$.
+Perinde si denotante $\beta$ integrum determinatum, $X^{\prime}$ ad formam $(x-\beta)X^{\prime\prime}+h^{\prime}$ reducitur, $X^{\prime\prime}$ erit functio ordinis $n-2$ cum coëfficientibus integris. Si vero $\beta$ supponitur esse radix congruentiae $X\equiv0$, etiam satisfacere debet huic $(\beta-\alpha)X^{\prime}\equiv0$, nec non huic $X^{\prime}\equiv0$, siquidem radices $\alpha,\beta$ sunt incongruae, unde colligimus, etiam $h^{\prime}$ per $m$ divisibilem esse debere, sive indefinite $X\equiv(x-\alpha)(x-\beta)X^{\prime\prime}\pmod m$.
 
 % A544-P0131-D04
-Simili modo accedente radice tertia $\gamma$ prioribus incongrua, habebimus indefinite $X\equiv(x-\alpha)(x-\beta)(x-\gamma)X'''$, ita ut $X'''$ sit functio ordinis $n-3$ cum coëfficientibus integris. Eodem modo ulterius procedere licet, patetque simul, coëfficientem termini altissimi in singulis functionibus esse $=A$, quem per $m$ non divisibilem esse supponere licet, alioquin enim congruentia $X\equiv0$ essentialiter ad ordinem inferiorem referenda esset. Quoties itaque adsunt $n$ radices incongruae, puta $\alpha,\beta,\gamma\dotsfour\nu$, habebimus indefinite
+Simili modo accedente radice tertia $\gamma$ prioribus incongrua, habebimus indefinite $X\equiv(x-\alpha)(x-\beta)(x-\gamma)X^{\prime\prime\prime}$, ita ut $X^{\prime\prime\prime}$ sit functio ordinis $n-3$ cum coëfficientibus integris. Eodem modo ulterius procedere licet, patetque simul, coëfficientem termini altissimi in singulis functionibus esse $=A$, quem per $m$ non divisibilem esse supponere licet, alioquin enim congruentia $X\equiv0$ essentialiter ad ordinem inferiorem referenda esset. Quoties itaque adsunt $n$ radices incongruae, puta $\alpha,\beta,\gamma\dotsfour\nu$, habebimus indefinite
 \[
 X\equiv A(x-\alpha)(x-\beta)(x-\gamma)\dotsfour(x-\nu)\pmod m
 \]
@@ -27,15 +27,15 @@ Quae in Sectione tertia \emph{Disquisitionum Arithmeticarum} circa residua potes
 \textsc{Theorema.} \emph{Denotante $k$ integrum per modulum $m$, cuius norma $=p$, non divisibilem, erit $k^{p-1}\equiv1\pmod m$.}
 
 % A544-P0132-D03
-\emph{Demonstr.} Constituant $a,b,c$ etc. systema completum residuorum incongruorum pro modulo $m$, ita tamen, ut residuum per $m$ divisibile omissum sit, adeoque multitudo illorum numerorum, quorum complexum denotamus per $C$, sit $=p-1$. Sit porro $C'$ complexus productorum $ka,kb,kc$ etc. Ex his productis per hyp. nullum erit divisibile per $m$, quare singula habebunt residua congrua in complexu $C$, puta fieri poterit $ak\equiv a',bk\equiv b',ck\equiv c'$ etc. $(\operatorname{mod.}m)$, ita ut numeri $a',b',c'$ etc. ipsi in complexu $C$ inveniantur: denotemus complexum numerorum $a',b',c'$ etc. per $C''$. Sint $P,P',P''$ producta e singulis numeris complexuum $C,C',C''$ resp., sive
+\emph{Demonstr.} Constituant $a,b,c$ etc. systema completum residuorum incongruorum pro modulo $m$, ita tamen, ut residuum per $m$ divisibile omissum sit, adeoque multitudo illorum numerorum, quorum complexum denotamus per $C$, sit $=p-1$. Sit porro $C^{\prime}$ complexus productorum $ka,kb,kc$ etc. Ex his productis per hyp. nullum erit divisibile per $m$, quare singula habebunt residua congrua in complexu $C$, puta fieri poterit $ak\equiv a^{\prime},bk\equiv b^{\prime},ck\equiv c^{\prime}$ etc. $(\operatorname{mod.}m)$, ita ut numeri $a^{\prime},b^{\prime},c^{\prime}$ etc. ipsi in complexu $C$ inveniantur: denotemus complexum numerorum $a^{\prime},b^{\prime},c^{\prime}$ etc. per $C^{\prime\prime}$. Sint $P,P^{\prime},P^{\prime\prime}$ producta e singulis numeris complexuum $C,C^{\prime},C^{\prime\prime}$ resp., sive
 \[
 \begin{aligned}
 P&=abc\dotsfour\\
-P'&=k^{p-1}abc\dotsfour=k^{p-1}P\\
-P''&=a'b'c'\dotsfour
+P^{\prime}&=k^{p-1}abc\dotsfour=k^{p-1}P\\
+P^{\prime\prime}&=a^{\prime}b^{\prime}c^{\prime}\dotsfour
 \end{aligned}
 \]
-Quum numeri complexus $C''$ deinceps congrui sint numeris complexus $C'$, erit $P''\equiv P'$ sive $P''\equiv k^{p-1}P$. At quum facile perspiciatur, binos quosvis numeros complexus $C''$ inter se incongruos, adeoque omnes inter se diversos esse, necessario numeri complexus $C''$ cum numeris complexus $C$ prorsus conveniunt, ordine tantummodo mutato, unde fit $P''=P$. Erit itaque $(k^{p-1}-1)P$ numerus per $m$ divisibilis, unde, quum $m$ sit numerus primus singulos factores ipsius $P$ non metiens, necessario $k^{p-1}-1$ per $m$ divisibilis esse debebit. Q.~E.~D.
+Quum numeri complexus $C^{\prime\prime}$ deinceps congrui sint numeris complexus $C^{\prime}$, erit $P^{\prime\prime}\equiv P^{\prime}$ sive $P^{\prime\prime}\equiv k^{p-1}P$. At quum facile perspiciatur, binos quosvis numeros complexus $C^{\prime\prime}$ inter se incongruos, adeoque omnes inter se diversos esse, necessario numeri complexus $C^{\prime\prime}$ cum numeris complexus $C$ prorsus conveniunt, ordine tantummodo mutato, unde fit $P^{\prime\prime}=P$. Erit itaque $(k^{p-1}-1)P$ numerus per $m$ divisibilis, unde, quum $m$ sit numerus primus singulos factores ipsius $P$ non metiens, necessario $k^{p-1}-1$ per $m$ divisibilis esse debebit. Q.~E.~D.
 
 % A544-P0132-D04
 \Article{52}
@@ -152,7 +152,7 @@ I. Indices secundum modulum $p-1$ congrui in systemate dato residuis secundum mo
 II. Residua, quae respondent indicibus ad $p-1$ primis, etiam sunt radices primitivae et vice versa.
 
 % A544-P0135-D05
-III. Si accepta radice primitiva $h$ pro basi, radicis alius primitivae $h'$ index est $t$, et vice versa $t'$ index ipsius $h$, dum $h'$ pro basi accipitur, erit $tt'\equiv1\pmod{p-1}$; et si iisdem positis indices cuiusdam alius numeri in his duobus systematibus resp. sunt $u,u'$, erit $tu'\equiv u,t'u\equiv u'\pmod{p-1}$.
+III. Si accepta radice primitiva $h$ pro basi, radicis alius primitivae $h^{\prime}$ index est $t$, et vice versa $t^{\prime}$ index ipsius $h$, dum $h^{\prime}$ pro basi accipitur, erit $tt^{\prime}\equiv1\pmod{p-1}$; et si iisdem positis indices cuiusdam alius numeri in his duobus systematibus resp. sunt $u,u^{\prime}$, erit $tu^{\prime}\equiv u,t^{\prime}u\equiv u^{\prime}\pmod{p-1}$.
 
 % A544-P0135-D06
 IV. Dum numeri $1,1+i$ eorumque terni socii (tamquam nimis ieiuni) a modulis nobis considerandis excluduntur, restant numeri primi ii, quos in art.~34 tertio et quarto loco posuimus. Posteriorum normae erunt numeri primi reales formae $4n+1$; priorum normae autem quadrata numerorum primorum realium imparium: in utroque igitur casu $p-1$ per $4$ divisibilis est.

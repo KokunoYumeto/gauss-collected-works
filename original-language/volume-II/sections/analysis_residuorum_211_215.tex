@@ -34,7 +34,7 @@ Ita in nostro exemplo congruentiae $x^7\equiv1$ resolutio pendet a congruentia s
 \[
 x^m+Ax^{m-1}+Bx^{m-2}+\dotsfour+N\equiv0\;(\mathit{mod.\ primus})
 \]
-\emph{ita sit comparata, ut confecto producto ex $m$ factoribus $x-r$, $x-r'$, $x-r''$, $x-r'''\ldots$ quod sit $x^m+ax^{m-1}+bx^{m-2}\ldots+n$, sit $A\equiv a$, $B\equiv b$, $C\equiv c$ etc. secundum mod.\,$p$, quantitates $r,r',r''\ldots$ erunt radices congruentiae propositae nullasque alias habebit.}
+\emph{ita sit comparata, ut confecto producto ex $m$ factoribus $x-r$, $x-r^{\prime}$, $x-r^{\prime\prime}$, $x-r^{\prime\prime\prime}\ldots$ quod sit $x^m+ax^{m-1}+bx^{m-2}\ldots+n$, sit $A\equiv a$, $B\equiv b$, $C\equiv c$ etc. secundum mod.\,$p$, quantitates $r,r^{\prime},r^{\prime\prime}\ldots$ erunt radices congruentiae propositae nullasque alias habebit.}
 
 % A544-P0212-D02
 \emph{Demonstratio.}\quad I. Erit semper
@@ -44,25 +44,25 @@ x^m+Ax^{m-1}+Bx^{m-2}+\dotsfour+N\equiv0\;(\mathit{mod.\ primus})
 &\qquad\equiv x^m+ax^{m-1}+bx^{m-2}+\ldots\;(\mathrm{mod.}\,p)
 \end{aligned}
 \]
-Sed posterior congruentiae pars fit $=0$ ponendo $x=r$, $x=r'$, $x=r''$ etc., quare pro his ipsius $x$ valoribus prior pars fiet $\equiv0\;(\mathrm{mod.}\,p)$. Q. E. Primum.
+Sed posterior congruentiae pars fit $=0$ ponendo $x=r$, $x=r^{\prime}$, $x=r^{\prime\prime}$ etc., quare pro his ipsius $x$ valoribus prior pars fiet $\equiv0\;(\mathrm{mod.}\,p)$. Q. E. Primum.
 
 % A544-P0212-D03
-II. Si autem alius adhuc valor $\rho$ nulli horum $r,r'$ etc. congruus congruentiae propositae satisfaceret, foret
+II. Si autem alius adhuc valor $\rho$ nulli horum $r,r^{\prime}$ etc. congruus congruentiae propositae satisfaceret, foret
 \[
 \begin{aligned}
 0&\equiv\rho^m+A\rho^{m-1}+B\rho^{m-2}+\ldots\\
 &\equiv\rho^m+a\rho^{m-1}+b\rho^{m-2}+\ldots\\
-&\equiv(\rho-r)(\rho-r')(\rho-r'')(\rho-r''')\ldots
+&\equiv(\rho-r)(\rho-r^{\prime})(\rho-r^{\prime\prime})(\rho-r^{\prime\prime\prime})\ldots
 \end{aligned}
 \]
-sed quoniam nullus factorum $\rho-r$, $\rho-r'$, $\rho-r''$, etc. est $\equiv0$, productum ex omnibus fieri $\equiv0$, ob $p$ primum est absurdum. Quare praeter radices $r,r'$ etc. nullae dantur aliae. Q. E. Secundum.
+sed quoniam nullus factorum $\rho-r$, $\rho-r^{\prime}$, $\rho-r^{\prime\prime}$, etc. est $\equiv0$, productum ex omnibus fieri $\equiv0$, ob $p$ primum est absurdum. Quare praeter radices $r,r^{\prime}$ etc. nullae dantur aliae. Q. E. Secundum.
 
 % A544-P0212-D04
 \Article{244}
-\textsc{Problema.}\quad\emph{Sint $r,r',r''\ldots$ quantitates incognitae, quarum multitudo sit $=m$, quarum summa sit $=\alpha$, summa quadratorum $=\beta$, summa cuborum $=\gamma\ldots$, summa potestatum, quarum exponens est $m$, $=\mu$, danturque non hi numeri (quorum multitudo etiam $=m$) ipsi, sed alii $\alpha',\beta',\gamma'$ etc. singulis congrui secundum modulum $p$, qui sit numerus primus et $>m$, invenire congruentiam $m^{\mathrm{ti}}$ gradus, cuius radices sint $r,r',r''$ etc.}
+\textsc{Problema.}\quad\emph{Sint $r,r^{\prime},r^{\prime\prime}\ldots$ quantitates incognitae, quarum multitudo sit $=m$, quarum summa sit $=\alpha$, summa quadratorum $=\beta$, summa cuborum $=\gamma\ldots$, summa potestatum, quarum exponens est $m$, $=\mu$, danturque non hi numeri (quorum multitudo etiam $=m$) ipsi, sed alii $\alpha^{\prime},\beta^{\prime},\gamma^{\prime}$ etc. singulis congrui secundum modulum $p$, qui sit numerus primus et $>m$, invenire congruentiam $m^{\mathrm{ti}}$ gradus, cuius radices sint $r,r^{\prime},r^{\prime\prime}$ etc.}
 
 % A544-P0212-D05
-\emph{Solutio.}\quad Considerentur $r,r',r''$ etc. quasi radices alicuius aequationis
+\emph{Solutio.}\quad Considerentur $r,r^{\prime},r^{\prime\prime}$ etc. quasi radices alicuius aequationis
 \[
 x^m+Ax^{m-1}+Bx^{m-2}+Cx^{m-3}+\ldots=0
 \]
@@ -71,12 +71,12 @@ determinenturque eius coëfficientes $A,B,C$ etc. (adhibendo tantummodo congruen
 % A544-P0213-D01
 \[
 \begin{aligned}
--A&\equiv\alpha'\\
--2B&\equiv\beta'+A\alpha'\\
--3C&\equiv\gamma'+A\beta'+B\alpha'\\
--4D&\equiv\delta'+A\gamma'+B\beta'+C\alpha'\\
+-A&\equiv\alpha^{\prime}\\
+-2B&\equiv\beta^{\prime}+A\alpha^{\prime}\\
+-3C&\equiv\gamma^{\prime}+A\beta^{\prime}+B\alpha^{\prime}\\
+-4D&\equiv\delta^{\prime}+A\gamma^{\prime}+B\beta^{\prime}+C\alpha^{\prime}\\
 &\text{etc.}\\
--mN&\equiv\mu'+A\lambda'+\text{etc.}
+-mN&\equiv\mu^{\prime}+A\lambda^{\prime}+\text{etc.}
 \end{aligned}
 \]
 Hi vero coëfficientes non possunt esse indeterminati, quia omnes numeri $1,2,3\ldots m<p$. Dico congruentiam
@@ -86,7 +86,7 @@ x^m+Ax^{m-1}+Bx^{m-2}+\ldots+N\equiv0
 esse quaesitam.
 
 % A544-P0213-D02
-\emph{Demonstr.}\quad Ponatur aequationem, cuius radices sunt $r,r',r'',r'''$ etc., esse hanc
+\emph{Demonstr.}\quad Ponatur aequationem, cuius radices sunt $r,r^{\prime},r^{\prime\prime},r^{\prime\prime\prime}$ etc., esse hanc
 \[
 x^m+ax^{m-1}+bx^{m-2}+\ldots=0
 \]
@@ -104,7 +104,7 @@ Cuique autem manifestum hinc erit, fore
 \[
 a\equiv A,\quad b\equiv B,\quad c\equiv C\ \text{etc.}\;(\mathrm{mod.}\,p)
 \]
-quare per \S\ praec. numeri $r,r',r''$ etc., qui sunt radices \emph{aequationis}
+quare per \S\ praec. numeri $r,r^{\prime},r^{\prime\prime}$ etc., qui sunt radices \emph{aequationis}
 \[
 x^m+ax^{m-1}+bx^{m-2}+\ldots=0
 \]
@@ -141,16 +141,16 @@ $efg$ etc., radices congruentiae $x^n\equiv1$ primitivas, quarum multitudo est $
 Antequam vero hanc expositionem ipsam aggrediamur, ostendemus, formationi talis periodi, quamquam a duabus quantitatibus quodammodo arbitrariis $r,\rho$ dependeat, nihil tamen vagi inesse, seu quomodocunque hae quantitates eligantur, semper eosdem terminos in eandem periodum concurrere (siquidem quot terminos periodus continere debeat, fuerit praescriptum).
 
 % A544-P0214-D05
-Criterium, duos terminos $A,B$ in eadem periodo esse, inde petitur, quod uterque in tali forma continetur: $(\rho^{ke+\alpha})$ sive esse $A\equiv r^{\rho^{ke+\alpha}}$, $B\equiv r^{\rho^{k'e+\alpha}}\;(\mathrm{mod.}\,p)$. Hic autem $r$ est radix primitiva congruentiae $x^n\equiv1\;(\mathrm{mod.}\,p)$; $\rho$ vero radix primitiva congruentiae $x^\lambda\equiv1\;(\mathrm{mod.}\,n)$; vide supra.
+Criterium, duos terminos $A,B$ in eadem periodo esse, inde petitur, quod uterque in tali forma continetur: $(\rho^{ke+\alpha})$ sive esse $A\equiv r^{\rho^{ke+\alpha}}$, $B\equiv r^{\rho^{k^{\prime}e+\alpha}}\;(\mathrm{mod.}\,p)$. Hic autem $r$ est radix primitiva congruentiae $x^n\equiv1\;(\mathrm{mod.}\,p)$; $\rho$ vero radix primitiva congruentiae $x^\lambda\equiv1\;(\mathrm{mod.}\,n)$; vide supra.
 
 % A544-P0214-D06
-Demonstrandum est, si loco numerorum $r,\rho$ alii eligantur, puta $s,\sigma$, tunc $A$ et $B$ in similibus formis $s^{\sigma^{le+\beta}}$, $s^{\sigma^{l'e+\beta}}$ comprehendi.
+Demonstrandum est, si loco numerorum $r,\rho$ alii eligantur, puta $s,\sigma$, tunc $A$ et $B$ in similibus formis $s^{\sigma^{le+\beta}}$, $s^{\sigma^{l^{\prime}e+\beta}}$ comprehendi.
 
 \SourceLeaf{215}%
 % A544-P0215-D01
 Sit $s^m\equiv r\;(\mathrm{mod.}\,p)$; $\sigma^\mu\equiv\rho\;(\mathrm{mod.}\,n)$ et $m\equiv\sigma^\zeta\;(\mathrm{mod.}\,n)$, quod fieri potest, quia $r,\rho$ sunt radices primitivae: erit vero $m$ primus ad $n$, $\mu$ ad $\lambda$ (Cap. \textsc{iii}). Per debitas substitutiones obtinebimus
 \[
-A\equiv s^{\sigma^{\mu ke+\mu\alpha+\zeta}},\qquad B=s^{\sigma^{\mu k'e+\mu\alpha+\zeta}}\qquad\text{Q. E. D.}
+A\equiv s^{\sigma^{\mu ke+\mu\alpha+\zeta}},\qquad B=s^{\sigma^{\mu k^{\prime}e+\mu\alpha+\zeta}}\qquad\text{Q. E. D.}
 \]
 
 % A544-P0215-D02

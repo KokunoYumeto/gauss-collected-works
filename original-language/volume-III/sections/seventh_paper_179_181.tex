@@ -1,9 +1,9 @@
 \SourceLeaf{179}
 
 \begin{longtable}{@{}l@{\quad}l@{}}
-$\text{Pro }n=1\ \text{habemus }$ & $k''=-\frac16,\quad k'''=-\frac14,\quad k''''=-\frac3{10}$ \\[16pt]
-$\text{Pro }n=2\ \text{invenimus }$ & $k'''=0,\quad k''''=-\frac1{120},\quad k^{\mathrm{V}}=-\frac1{48}$ \\[16pt]
-$\text{Pro }n=3\ \text{fit }$ & $k''''=-\frac1{270},\quad k^{\mathrm{V}}=-\frac1{108}$ \\[16pt]
+$\text{Pro }n=1\ \text{habemus }$ & $k^{\prime\prime}=-\frac16,\quad k^{\prime\prime\prime}=-\frac14,\quad k^{\prime\prime\prime\prime}=-\frac3{10}$ \\[16pt]
+$\text{Pro }n=2\ \text{invenimus }$ & $k^{\prime\prime\prime}=0,\quad k^{\prime\prime\prime\prime}=-\frac1{120},\quad k^{\mathrm{V}}=-\frac1{48}$ \\[16pt]
+$\text{Pro }n=3\ \text{fit }$ & $k^{\prime\prime\prime\prime}=-\frac1{270},\quad k^{\mathrm{V}}=-\frac1{108}$ \\[16pt]
 $\text{Pro }n=4\ldotp\ldotp\ldotp\ $ & $k^{\mathrm{V}}=0,\quad k^{\mathrm{VI}}=-\frac1{2688},\quad k^{\mathrm{VII}}=-\frac1{768}$ \\[16pt]
 $\text{Pro }n=5\ldotp\ldotp\ldotp\ $ & $k^{\mathrm{VI}}=-\frac{11}{52500},\quad k^{\mathrm{VII}}=-\frac{11}{15000}$ \\[16pt]
 $\text{Pro }n=6\ldotp\ldotp\ldotp\ $ & $k^{\mathrm{VII}}=0,\quad k^{\mathrm{VIII}}=-\frac1{38880},\quad k^{\mathrm{IX}}=-\frac1{8640}$ \\[16pt]
@@ -27,20 +27,20 @@ valorem eum, quem formula approximata profert, ita ut habeatur
 \[
 \begin{aligned}
 l^{(m)}={}&\int(t-\tfrac12)^m\,\mathrm{d}t
--\bigl[(-\tfrac12)^mR+(\tfrac1n-\tfrac12)^mR'
-\\ &\qquad +(\tfrac2n-\tfrac12)^mR''+(\tfrac3n-\tfrac12)^mR'''+\text{etc.}\\
+-\bigl[(-\tfrac12)^mR+(\tfrac1n-\tfrac12)^mR^{\prime}
+\\ &\qquad +(\tfrac2n-\tfrac12)^mR^{\prime\prime}+(\tfrac3n-\tfrac12)^mR^{\prime\prime\prime}+\text{etc.}\\
 &\qquad +(\tfrac12-\tfrac1n)^mR^{(n-1)}+(\tfrac12)^mR^{(n)}\bigr]
 \end{aligned}
 \]
 integrali a $t=0$ usque ad $t=1$ accepto. Manifesto pro valore impari ipsius
 $m$ evanescet tum valor verus integralis tum valor approximatus: erit itaque
-$l'=0$, $l'''=0$, $l^{\mathrm{V}}=0$, $l^{\mathrm{VII}}=0$ etc. sive generaliter
+$l^{\prime}=0$, $l^{\prime\prime\prime}=0$, $l^{\mathrm{V}}=0$, $l^{\mathrm{VII}}=0$ etc. sive generaliter
 $l^{(m)}=0$ pro valore impari ipsius $m$. Pro valore pari autem ipsius $m$,
 formulae tribuimus formam hancce
 \[
 \begin{aligned}
 l^{(m)}={}&\frac1{2^m(m+1)}-\frac2{n^m}\bigl((\tfrac12n)^mR
-+(\tfrac12n-1)^mR'\\ &\qquad +(\tfrac12n-2)^mR''+\text{etc.}\\
++(\tfrac12n-1)^mR^{\prime}\\ &\qquad +(\tfrac12n-2)^mR^{\prime\prime}+\text{etc.}\\
 &\qquad +2^mR^{(\frac12n-2)}+R^{(\frac12n-1)}\bigr)
 \end{aligned}
 \]
@@ -48,7 +48,7 @@ si simul fuerit $n$ par; vel hanc
 \[
 \begin{aligned}
 l^{(m)}={}&\frac1{2^m}\bigl(\frac1{m+1}-\frac2{n^m}\bigl(n^mR
-+(n-2)^mR'\\ &\qquad +(n-4)^mR''+\text{etc.}\\
++(n-2)^mR^{\prime}\\ &\qquad +(n-4)^mR^{\prime\prime}+\text{etc.}\\
 &\qquad +3^mR^{(\frac12n-\frac32)}+R^{(\frac12n-\frac12)}\bigr)\bigr)
 \end{aligned}
 \]
@@ -57,11 +57,11 @@ si simul fuerit $n$ impar.
 Si igitur per evolutionem ipsius $y$ in seriem secundum potestates ipsius
 $t-\frac12$ progredientem prodit
 \[
-y=L+L'(t-\tfrac12)+L''(t-\tfrac12)^2+L'''(t-\tfrac12)^3+\text{etc.}
+y=L+L^{\prime}(t-\tfrac12)+L^{\prime\prime}(t-\tfrac12)^2+L^{\prime\prime\prime}(t-\tfrac12)^3+\text{etc.}
 \]
 correctio valori approximato integralis $\int y\,\mathrm{d}t$ a $t=0$ usque ad $t=1$ applicanda erit
 \[
-Ll+L''l''+L''''l''''+L^{\mathrm{VI}}l^{\mathrm{VI}}+\text{etc.}
+Ll+L^{\prime\prime}l^{\prime\prime}+L^{\prime\prime\prime\prime}l^{\prime\prime\prime\prime}+L^{\mathrm{VI}}l^{\mathrm{VI}}+\text{etc.}
 \]
 aut potius, quum $l^{(m)}$ necessario evanescat pro valore quovis integro ipsius $m$
 haud maiori quam $n$, correctio erit
@@ -133,21 +133,21 @@ $\int y\,\mathrm{d}x$ inter limites datos ex aliquot valoribus datis ipsius $y$,
 quam proxime. Supponamus, integrale sumendum esse ab $x=g$ usque ad
 $x=g+\Delta$, introducamusque loco ipsius $x$ aliam variabilem $t=\frac{x-g}{\Delta}$, ita ut
 integrale $\Delta\int y\,\mathrm{d}t$ a $t=0$ usque ad $t=1$ investigare oporteat. Respondeant
-$n+1$ valores dati ipsius $y$ hi $A,\ A',\ A'',\ A'''\ldotp\ldotp\ldotp\ldotp A^{(n)}$ valoribus ipsius $t$ inaequalibus
-his $a,\ a',\ a'',\ a'''\ldotp\ldotp\ldotp\ldotp a^{(n)}$, designemusque per $Y$ functionem algebraicam integram
+$n+1$ valores dati ipsius $y$ hi $A,\ A^{\prime},\ A^{\prime\prime},\ A^{\prime\prime\prime}\ldotp\ldotp\ldotp\ldotp A^{(n)}$ valoribus ipsius $t$ inaequalibus
+his $a,\ a^{\prime},\ a^{\prime\prime},\ a^{\prime\prime\prime}\ldotp\ldotp\ldotp\ldotp a^{(n)}$, designemusque per $Y$ functionem algebraicam integram
 ordinis $n$ hancce:
 \[
 \begin{aligned}
-& A\;\frac{(t-a')(t-a'')(t-a''')\ldotp\ldotp\ldotp\ldotp(t-a^{(n)})}
-{(a-a')(a-a'')(a-a''')\ldotp\ldotp\ldotp\ldotp(a-a^{(n)})}\\[6pt]
-&{}+A'\;\frac{(t-a)(t-a'')(t-a''')\ldotp\ldotp\ldotp\ldotp(t-a^{(n)})}
-{(a'-a)(a'-a'')(a'-a''')\ldotp\ldotp\ldotp\ldotp(a'-a^{(n)})}\\[6pt]
-&{}+A''\;\frac{(t-a)(t-a')(t-a''')\ldotp\ldotp\ldotp\ldotp(t-a^{(n)})}
-{(a''-a)(a''-a')(a''-a''')\ldotp\ldotp\ldotp\ldotp(a''-a^{(n)})}\\[6pt]
+& A\;\frac{(t-a^{\prime})(t-a^{\prime\prime})(t-a^{\prime\prime\prime})\ldotp\ldotp\ldotp\ldotp(t-a^{(n)})}
+{(a-a^{\prime})(a-a^{\prime\prime})(a-a^{\prime\prime\prime})\ldotp\ldotp\ldotp\ldotp(a-a^{(n)})}\\[6pt]
+&{}+A^{\prime}\;\frac{(t-a)(t-a^{\prime\prime})(t-a^{\prime\prime\prime})\ldotp\ldotp\ldotp\ldotp(t-a^{(n)})}
+{(a^{\prime}-a)(a^{\prime}-a^{\prime\prime})(a^{\prime}-a^{\prime\prime\prime})\ldotp\ldotp\ldotp\ldotp(a^{\prime}-a^{(n)})}\\[6pt]
+&{}+A^{\prime\prime}\;\frac{(t-a)(t-a^{\prime})(t-a^{\prime\prime\prime})\ldotp\ldotp\ldotp\ldotp(t-a^{(n)})}
+{(a^{\prime\prime}-a)(a^{\prime\prime}-a^{\prime})(a^{\prime\prime}-a^{\prime\prime\prime})\ldotp\ldotp\ldotp\ldotp(a^{\prime\prime}-a^{(n)})}\\[6pt]
 &{}+\text{etc.}\\[6pt]
-&{}+A^{(n)}\;\frac{(t-a)(t-a')(t-a'')\ldotp\ldotp\ldotp\ldotp(t-a^{(n-1)})}
-{(a^{(n)}-a)(a^{(n)}-a')(a^{(n)}-a'')\ldotp\ldotp\ldotp\ldotp(a^{(n)}-a^{(n-1)})}
+&{}+A^{(n)}\;\frac{(t-a)(t-a^{\prime})(t-a^{\prime\prime})\ldotp\ldotp\ldotp\ldotp(t-a^{(n-1)})}
+{(a^{(n)}-a)(a^{(n)}-a^{\prime})(a^{(n)}-a^{\prime\prime})\ldotp\ldotp\ldotp\ldotp(a^{(n)}-a^{(n-1)})}
 \end{aligned}
 \]
-Manifesto valores hujus functionis, si $t$ alicui quantitatum $a,\allowbreak \ a',\allowbreak \ a'',\allowbreak \ a'''\ldotp\ldotp\ldotp\ldotp a^{(m)}$
+Manifesto valores hujus functionis, si $t$ alicui quantitatum $a,\allowbreak \ a^{\prime},\allowbreak \ a^{\prime\prime},\allowbreak \ a^{\prime\prime\prime}\ldotp\ldotp\ldotp\ldotp a^{(m)}$
 aequalis ponitur, coincidunt cum valoribus respondentibus functionis $y$, unde per\SourceLeaf{182}\input{sections/seventh_paper_182_185.tex}

@@ -45,15 +45,15 @@ $x,y$ einem Punkt des Systems. Die Zahl $m$ ist daher nichts anderes als die Anz
 \Article{5}
 Um die Auszählung tatsächlich auszuführen, kann man für die einzelnen ganzzahligen Werte von $x$ zwischen den Grenzen $-\surd\frac{cM}D$ und $+\surd\frac{cM}D$ die beiden Werte von $y$ berechnen, die $F=M$ entsprechen; daraus ergibt sich unmittelbar die Anzahl der dazwischenliegenden ganzen Zahlen. Da diese Anzahl für entgegengesetzte Werte von $x$ dieselbe ist, ersparen wir uns nahezu die Hälfte der Arbeit. Man kann auch die Werte von $x$ zählen, die den einzelnen Werten von $y$ zwischen den Grenzen $-\surd\frac{aM}D$ und $+\surd\frac{aM}D$ entsprechen. Durch eine geeignete Verbindung beider Methoden lässt sich die Arbeit weiter verringern; wir führen dies hier jedoch nicht ausführlicher aus. Es möge genügen, einiges zum einfachsten Fall hinzuzufügen.
 
-Die Form sei $F=xx+yy$, also die Kurve ein Kreis; ferner seien $r,r',r'',r'''\ldots r^{(r)}$ die nächstkleineren ganzen Zahlen unterhalb von
+Die Form sei $F=xx+yy$, also die Kurve ein Kreis; ferner seien $r,r^{\prime},r^{\prime\prime},r^{\prime\prime\prime}\ldots r^{(r)}$ die nächstkleineren ganzen Zahlen unterhalb von
 \[
 \surd M,\quad\surd(M-1),\quad\surd(M-4),\quad\surd(M-9)\ldots\surd(M-rr)
 \]
 oder diese Größen selbst, falls sich unter ihnen ganze Zahlen befinden. Dann ist die gesuchte Anzahl
 \[
 \begin{aligned}
-m&=2r+1+2(2r'+1)+2(2r''+1)+2(2r'''+1)+\text{usw.}+2(2r^{(r)}+1)\\
-&=1+4r+4r'+4r''+4r'''+\text{usw.}+4r^{(r)}
+m&=2r+1+2(2r^{\prime}+1)+2(2r^{\prime\prime}+1)+2(2r^{\prime\prime\prime}+1)+\text{usw.}+2(2r^{(r)}+1)\\
+&=1+4r+4r^{\prime}+4r^{\prime\prime}+4r^{\prime\prime\prime}+\text{usw.}+4r^{(r)}
 \end{aligned}
 \]
 
@@ -84,19 +84,19 @@ M&m&M&m&M&m\\\hline
 \Article{6}
 Dem Satz des Artikels 4 geben wir auf folgende Weise größere Allgemeinheit.
 
-\textsc{Satz II.}\quad\emph{Sollen nicht alle Kombinationen ganzzahliger Werte von $x,y$, für die $F$ den Wert $M$ nicht überschreitet, gesammelt werden, sondern nur diejenigen in bestimmten Abständen, nämlich diejenigen, bei denen $x$ einer gegebenen Zahl $G$ zu einem gegebenen Modul $g$ und $y$ einer gegebenen Zahl $H$ zu einem gegebenen Modul $h$ kongruent ist, so wird die Anzahl $m'$ dieser Kombinationen näherungsweise durch $\frac{\pi M}{gh\surd D}$ ausgedrückt, mit unbegrenzt zunehmender Annäherung, während $M$ ins Unendliche wächst.}
+\textsc{Satz II.}\quad\emph{Sollen nicht alle Kombinationen ganzzahliger Werte von $x,y$, für die $F$ den Wert $M$ nicht überschreitet, gesammelt werden, sondern nur diejenigen in bestimmten Abständen, nämlich diejenigen, bei denen $x$ einer gegebenen Zahl $G$ zu einem gegebenen Modul $g$ und $y$ einer gegebenen Zahl $H$ zu einem gegebenen Modul $h$ kongruent ist, so wird die Anzahl $m^{\prime}$ dieser Kombinationen näherungsweise durch $\frac{\pi M}{gh\surd D}$ ausgedrückt, mit unbegrenzt zunehmender Annäherung, während $M$ ins Unendliche wächst.}
 
-Setzen wir nämlich $x=gx'+G,y=hy'+H$, so ist klar, dass $m'$ die Anzahl aller Kombinationen ganzzahliger Werte von $x',y'$ ist, für die
+Setzen wir nämlich $x=gx^{\prime}+G,y=hy^{\prime}+H$, so ist klar, dass $m^{\prime}$ die Anzahl aller Kombinationen ganzzahliger Werte von $x^{\prime},y^{\prime}$ ist, für die
 \[
-agg(x'+\tfrac Gg)^2+2bgh(x'+\tfrac Gg)(y'+\tfrac Hh)+chh(y'+\tfrac Hh)^2
+agg(x^{\prime}+\tfrac Gg)^2+2bgh(x^{\prime}+\tfrac Gg)(y^{\prime}+\tfrac Hh)+chh(y^{\prime}+\tfrac Hh)^2
 \]
-den Wert $M$ nicht überschreitet. Denken wir uns also ein Punktesystem in der Ebene wie in Artikel 4 verteilt, jedoch so, dass nicht der Koordinatenursprung, sondern der Punkt mit den Koordinaten $p=\frac{G\lambda}g,q=\frac{H\lambda}h$ mit einem Punkt des Systems zusammenfällt, so drückt $m'$ die Anzahl der Punkte innerhalb der
+den Wert $M$ nicht überschreitet. Denken wir uns also ein Punktesystem in der Ebene wie in Artikel 4 verteilt, jedoch so, dass nicht der Koordinatenursprung, sondern der Punkt mit den Koordinaten $p=\frac{G\lambda}g,q=\frac{H\lambda}h$ mit einem Punkt des Systems zusammenfällt, so drückt $m^{\prime}$ die Anzahl der Punkte innerhalb der
 \SourceLeaf{291}
 Ellipse aus, deren Gleichung
 \[
 aggpp+2bghpq+chhqq=1
 \]
-ist, wobei etwa auf dem Rand selbst liegende Punkte stets mitgezählt werden. Der Flächeninhalt dieser Ellipse $=\frac\pi{gh\surd(ac-bb)}=\frac\pi{gh\surd D}$ ist der Grenzwert, dem sich das Produkt $m'\lambda\lambda=\frac{m'}M$ unbegrenzt nähert, wenn $\lambda$ unbegrenzt abnimmt oder $M$ ins Unendliche wächst.
+ist, wobei etwa auf dem Rand selbst liegende Punkte stets mitgezählt werden. Der Flächeninhalt dieser Ellipse $=\frac\pi{gh\surd(ac-bb)}=\frac\pi{gh\surd D}$ ist der Grenzwert, dem sich das Produkt $m^{\prime}\lambda\lambda=\frac{m^{\prime}}M$ unbegrenzt nähert, wenn $\lambda$ unbegrenzt abnimmt oder $M$ ins Unendliche wächst.
 
 Offenbar umfasst unser Satz auch den Fall, dass nur eine der Unbestimmten $x,y$ in bestimmten Abständen fortschreiten soll, während der Wert der anderen keiner Bedingung unterliegt. Denn dies ist offenbar dasselbe, als wenn entweder $h$ oder $g$ $=1$ gesetzt wird.
 

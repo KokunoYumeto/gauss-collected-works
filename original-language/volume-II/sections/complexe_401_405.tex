@@ -160,36 +160,36 @@ die nächste ganze Zahl.
 Es sei $\varepsilon^5=1$
 \[
 \begin{aligned}
-a+b\varepsilon+c\varepsilon\varepsilon+d\varepsilon^2+e\varepsilon^4&=q'\\
-a+b\varepsilon^{-1}+c\varepsilon^{-2}+d\varepsilon^{-3}+e\varepsilon^{-4}&=q''''
+a+b\varepsilon+c\varepsilon\varepsilon+d\varepsilon^2+e\varepsilon^4&=q^{\prime}\\
+a+b\varepsilon^{-1}+c\varepsilon^{-2}+d\varepsilon^{-3}+e\varepsilon^{-4}&=q^{\prime\prime\prime\prime}
 \end{aligned}
 \]
 \[
 \begin{aligned}
-(a-b)^2+(b-c)^2+(c-d)^2+(d-e)^2+(e-a)^2&=2p'\\
-(a-c)^2+(b-d)^2+(c-e)^2+(d-a)^2+(e-b)^2&=2p''
+(a-b)^2+(b-c)^2+(c-d)^2+(d-e)^2+(e-a)^2&=2p^{\prime}\\
+(a-c)^2+(b-d)^2+(c-e)^2+(d-a)^2+(e-b)^2&=2p^{\prime\prime}
 \end{aligned}
 \]
 \[
 \begin{aligned}
-q'q''''&=-p'\varepsilon-p''\varepsilon\varepsilon-p''\varepsilon^3-p'\varepsilon^4=P'\\
-q''q'''&=-p'\varepsilon\varepsilon-p''\varepsilon^4-p''\varepsilon-p'\varepsilon^3=P''
+q^{\prime}q^{\prime\prime\prime\prime}&=-p^{\prime}\varepsilon-p^{\prime\prime}\varepsilon\varepsilon-p^{\prime\prime}\varepsilon^3-p^{\prime}\varepsilon^4=P^{\prime}\\
+q^{\prime\prime}q^{\prime\prime\prime}&=-p^{\prime}\varepsilon\varepsilon-p^{\prime\prime}\varepsilon^4-p^{\prime\prime}\varepsilon-p^{\prime}\varepsilon^3=P^{\prime\prime}
 \end{aligned}
 \]
 
 % A544-P0404-D02
 \[
-\text{Determinant}=P'P''=-p'p'+3p'p''-p''p''
+\text{Determinant}=P^{\prime}P^{\prime\prime}=-p^{\prime}p^{\prime}+3p^{\prime}p^{\prime\prime}-p^{\prime\prime}p^{\prime\prime}
 \]
 \[
 \begin{aligned}
-\text{Mensura}&=2p'+2p''=2P'+2P''\\
+\text{Mensura}&=2p^{\prime}+2p^{\prime\prime}=2P^{\prime}+2P^{\prime\prime}\\
 &=5(aa+bb+cc+dd+ee)-(a+b+c+d+e)^2
 \end{aligned}
 \]
-Multiplicando per $1-\varepsilon$ fit mensura nova $=8p'$
+Multiplicando per $1-\varepsilon$ fit mensura nova $=8p^{\prime}$
 \[
-\text{Höchste Mensur}=2\left(\frac{\sin72^\circ}{\sin36^\circ}+\frac{\sin36^\circ}{\sin72^\circ}\right)\surd D=4{,}472\surd D
+\text{Höchste Mensur}=2\left(\frac{\sin72^{0}}{\sin36^{0}}+\frac{\sin36^{0}}{\sin72^{0}}\right)\surd D=4{,}472\surd D
 \]
 
 % A544-P0404-D03
@@ -224,72 +224,72 @@ EINIGES UBER DIE MENSUR DER ZAHLEN.
 Es sei $\varepsilon^n=1$, $n$ Primzahl
 \[
 \begin{aligned}
-m&=a+a'\varepsilon+a''\varepsilon\varepsilon+a'''\varepsilon^3+\ldots+a^{(n-1)}\varepsilon^{n-1}=f\varepsilon\\
+m&=a+a^{\prime}\varepsilon+a^{\prime\prime}\varepsilon\varepsilon+a^{\prime\prime\prime}\varepsilon^3+\ldots+a^{(n-1)}\varepsilon^{n-1}=f\varepsilon\\
 D&=f\varepsilon\pdot f\varepsilon\varepsilon\pdot f\varepsilon^3\ldots f\varepsilon^{n-1}\\
-f\varepsilon\pdot f\varepsilon^{n-1}&=-b'(\varepsilon+\varepsilon^{n-1})-b''(\varepsilon^2+\varepsilon^{-2})\\
-&\qquad-b'''(\varepsilon^3+\varepsilon^{-3})\ldots
+f\varepsilon\pdot f\varepsilon^{n-1}&=-b^{\prime}(\varepsilon+\varepsilon^{n-1})-b^{\prime\prime}(\varepsilon^2+\varepsilon^{-2})\\
+&\qquad-b^{\prime\prime\prime}(\varepsilon^3+\varepsilon^{-3})\ldots
 \end{aligned}
 \]
 so ist
 \[
 \begin{aligned}
-2b'&=(a-a')^2+(a'-a'')^2+(a''-a''')^2+\text{etc.}\\
-2b''&=(a-a'')^2+(a'-a''')^2+(a''-a'''')^2+\text{etc.}\\
+2b^{\prime}&=(a-a^{\prime})^2+(a^{\prime}-a^{\prime\prime})^2+(a^{\prime\prime}-a^{\prime\prime\prime})^2+\text{etc.}\\
+2b^{\prime\prime}&=(a-a^{\prime\prime})^2+(a^{\prime}-a^{\prime\prime\prime})^2+(a^{\prime\prime}-a^{\prime\prime\prime\prime})^2+\text{etc.}\\
 &\text{etc.}
 \end{aligned}
 \]
 
 % A544-P0405-D02
-hier sind also $b',b'',b'''\dotstwo$ lauter positive Grössen; sie heissen \emph{Partialmensuren} von $m$, so wie ihre Summe
+hier sind also $b^{\prime},b^{\prime\prime},b^{\prime\prime\prime}\dotstwo$ lauter positive Grössen; sie heissen \emph{Partialmensuren} von $m$, so wie ihre Summe
 \[
 \begin{aligned}
-b'+b''+b'''+\text{etc.}={}&n(aa+a'a'+a''a''+\dotstwo)\\
-&\qquad-(a+a'+a''+\text{etc.})^2
+b^{\prime}+b^{\prime\prime}+b^{\prime\prime\prime}+\text{etc.}={}&n(aa+a^{\prime}a^{\prime}+a^{\prime\prime}a^{\prime\prime}+\dotstwo)\\
+&\qquad-(a+a^{\prime}+a^{\prime\prime}+\text{etc.})^2
 \end{aligned}
 \]
 die \emph{Generalmensur}. Setzt man
 \[
-f\varepsilon\pdot f\varepsilon^{n-1}=c',\quad f\varepsilon\varepsilon\pdot f\varepsilon^{n-2}=c''\quad\text{etc.}
+f\varepsilon\pdot f\varepsilon^{n-1}=c^{\prime},\quad f\varepsilon\varepsilon\pdot f\varepsilon^{n-2}=c^{\prime\prime}\quad\text{etc.}
 \]
 so ist
 \[
 \begin{aligned}
-&c'+c''+c'''+\text{etc.}+c^{\frac12(n-1)}\\
-&\qquad=b'+b''+b'''+\text{etc.}+b^{\frac12(n-1)}
+&c^{\prime}+c^{\prime\prime}+c^{\prime\prime\prime}+\text{etc.}+c^{\frac12(n-1)}\\
+&\qquad=b^{\prime}+b^{\prime\prime}+b^{\prime\prime\prime}+\text{etc.}+b^{\frac12(n-1)}
 \end{aligned}
 \]
 \[
 \begin{aligned}
-&c'(\varepsilon+\varepsilon^{n-1})+c''(\varepsilon\varepsilon+\varepsilon^{n-2})+c'''(\varepsilon^3+\varepsilon^{n-3})+\text{etc.}\\
-&\qquad=2(b'+b''+b'''+\text{etc.}+b^{\frac12(n-1)})-nb'
+&c^{\prime}(\varepsilon+\varepsilon^{n-1})+c^{\prime\prime}(\varepsilon\varepsilon+\varepsilon^{n-2})+c^{\prime\prime\prime}(\varepsilon^3+\varepsilon^{n-3})+\text{etc.}\\
+&\qquad=2(b^{\prime}+b^{\prime\prime}+b^{\prime\prime\prime}+\text{etc.}+b^{\frac12(n-1)})-nb^{\prime}
 \end{aligned}
 \]
 \[
 \begin{aligned}
-&c'(2-\varepsilon-\varepsilon^{n-1})+c''(2-\varepsilon\varepsilon-\varepsilon^{n-2})\\
-&\qquad+c'''(2-\varepsilon^3-\varepsilon^{n-3})+\text{etc.}=nb'
+&c^{\prime}(2-\varepsilon-\varepsilon^{n-1})+c^{\prime\prime}(2-\varepsilon\varepsilon-\varepsilon^{n-2})\\
+&\qquad+c^{\prime\prime\prime}(2-\varepsilon^3-\varepsilon^{n-3})+\text{etc.}=nb^{\prime}
 \end{aligned}
 \]
 \[
-b'>\frac{n-1}{2n}(nD)^{\frac2{n-1}},\quad b'+b''+b'''+\text{etc.}>\frac{n-1}{2}\pdot D^{\frac2{n-1}}
+b^{\prime}>\frac{n-1}{2n}(nD)^{\frac2{n-1}},\quad b^{\prime}+b^{\prime\prime}+b^{\prime\prime\prime}+\text{etc.}>\frac{n-1}{2}\pdot D^{\frac2{n-1}}
 \]
 
 % A544-P0405-D03
 Ist allgemein
 \[
-f\varepsilon\pdot f\varepsilon^{n-1}=A+A'\varepsilon+A''\varepsilon\varepsilon+A'''\varepsilon^3+\dotstwo
+f\varepsilon\pdot f\varepsilon^{n-1}=A+A^{\prime}\varepsilon+A^{\prime\prime}\varepsilon\varepsilon+A^{\prime\prime\prime}\varepsilon^3+\dotstwo
 \]
-so ist die Generalmensur $\triangle=-A-A'-A''-\text{etc.}+nA$
+so ist die Generalmensur $\triangle=-A-A^{\prime}-A^{\prime\prime}-\text{etc.}+nA$
 
 Mensur von $(1+\varepsilon)f\varepsilon\ldots$
 \[
-\triangle'=4\triangle-2n(A-A')=4\triangle-2nb'
+\triangle^{\prime}=4\triangle-2n(A-A^{\prime})=4\triangle-2nb^{\prime}
 \]
-Ist $a+a'+a''+\dotstwo=0$, so ist $\triangle=n(aa+a'a'+a''a''+\text{etc.})$
+Ist $a+a^{\prime}+a^{\prime\prime}+\dotstwo=0$, so ist $\triangle=n(aa+a^{\prime}a^{\prime}+a^{\prime\prime}a^{\prime\prime}+\text{etc.})$
 
-und ist $A+A'+A''+\ldots=0$, so ist $\triangle=nA$, $\triangle'=n(2A+2A')$
+und ist $A+A^{\prime}+A^{\prime\prime}+\ldots=0$, so ist $\triangle=nA$, $\triangle^{\prime}=n(2A+2A^{\prime})$
 
 % A544-P0405-D04
-Ist also einer der Coëfficienten $A',A''$ etc. negativ und absolut grösser als $\frac12A$, so lässt sich die Mensur salvo determinante herabbringen.
+Ist also einer der Coëfficienten $A^{\prime},A^{\prime\prime}$ etc. negativ und absolut grösser als $\frac12A$, so lässt sich die Mensur salvo determinante herabbringen.
 \BookRule{.3\textwidth}
 

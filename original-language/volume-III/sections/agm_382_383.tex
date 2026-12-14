@@ -2,39 +2,39 @@
 \[
 \begin{array}{lll}
 \dfrac{\mathrm{d}x}{x}+\dfrac{\mathrm{d}y}{y}=f,&
-\dfrac{\mathrm{d}x'}{x'}+\dfrac{\mathrm{d}y'}{y'}=f',&
-\dfrac{\mathrm{d}x''}{x''}+\dfrac{\mathrm{d}y''}{y''}=f''\quad\mathrm{etc.}\\[7pt]
+\dfrac{\mathrm{d}x^{\prime}}{x^{\prime}}+\dfrac{\mathrm{d}y^{\prime}}{y^{\prime}}=f^{\prime},&
+\dfrac{\mathrm{d}x^{\prime\prime}}{x^{\prime\prime}}+\dfrac{\mathrm{d}y^{\prime\prime}}{y^{\prime\prime}}=f^{\prime\prime}\quad\mathrm{etc.}\\[7pt]
 \dfrac{\mathrm{d}x}{x}-\dfrac{\mathrm{d}y}{y}=g,&
-\dfrac{\mathrm{d}x'}{x'}-\dfrac{\mathrm{d}y'}{y'}=g',&
-\dfrac{\mathrm{d}x''}{x''}-\dfrac{\mathrm{d}y''}{y''}=g''\quad\mathrm{etc.}
+\dfrac{\mathrm{d}x^{\prime}}{x^{\prime}}-\dfrac{\mathrm{d}y^{\prime}}{y^{\prime}}=g^{\prime},&
+\dfrac{\mathrm{d}x^{\prime\prime}}{x^{\prime\prime}}-\dfrac{\mathrm{d}y^{\prime\prime}}{y^{\prime\prime}}=g^{\prime\prime}\quad\mathrm{etc.}
 \end{array}
 \]
 unde statim prodit
 \[
 \begin{aligned}
-f'&=\tfrac12\left(\frac{\mathrm{d}x}{x'}+\frac{\mathrm{d}x}{x}+\frac{\mathrm{d}y}{x'}+\frac{\mathrm{d}y}{y}\right)\\&=f+\tfrac12\frac{\mathrm{d}x}{xx'}(x-x')+\tfrac12\frac{\mathrm{d}y}{yx'}(y-x')\\[7pt]
-&=f+\tfrac12\frac{\mathrm{d}x}{xx'}(x-x')-\tfrac12\frac{\mathrm{d}y}{yx'}(x-x')\\&=f+\tfrac12 g\frac{x-x'}{x'}
+f^{\prime}&=\tfrac12\left(\frac{\mathrm{d}x}{x^{\prime}}+\frac{\mathrm{d}x}{x}+\frac{\mathrm{d}y}{x^{\prime}}+\frac{\mathrm{d}y}{y}\right)\\&=f+\tfrac12\frac{\mathrm{d}x}{xx^{\prime}}(x-x^{\prime})+\tfrac12\frac{\mathrm{d}y}{yx^{\prime}}(y-x^{\prime})\\[7pt]
+&=f+\tfrac12\frac{\mathrm{d}x}{xx^{\prime}}(x-x^{\prime})-\tfrac12\frac{\mathrm{d}y}{yx^{\prime}}(x-x^{\prime})\\&=f+\tfrac12 g\frac{x-x^{\prime}}{x^{\prime}}
 \end{aligned}
 \]
 et prorsus simili modo
 \[
-f''=f'+\tfrac12 g'\frac{x'-x''}{x''},\quad
-f'''=f''+\tfrac12 g''\frac{x''-x'''}{x'''}\quad\mathrm{etc.}
+f^{\prime\prime}=f^{\prime}+\tfrac12 g^{\prime}\frac{x^{\prime}-x^{\prime\prime}}{x^{\prime\prime}},\quad
+f^{\prime\prime\prime}=f^{\prime\prime}+\tfrac12 g^{\prime\prime}\frac{x^{\prime\prime}-x^{\prime\prime\prime}}{x^{\prime\prime\prime}}\quad\mathrm{etc.}
 \]
 Perinde fit
 \[
-\begin{aligned}&g'=\tfrac12\left(\frac{\mathrm{d}x}{x'}-\frac{\mathrm{d}x}{x}+\frac{\mathrm{d}y}{x'}-\frac{\mathrm{d}y}{y}\right)\\&=\tfrac12\frac{\mathrm{d}x}{xx'}(x-x')+\tfrac12\frac{\mathrm{d}y}{yx'}(y-x')\\&=\tfrac12 g\left(\frac{x-x'}{x'}\right)\end{aligned}
+\begin{aligned}&g^{\prime}=\tfrac12\left(\frac{\mathrm{d}x}{x^{\prime}}-\frac{\mathrm{d}x}{x}+\frac{\mathrm{d}y}{x^{\prime}}-\frac{\mathrm{d}y}{y}\right)\\&=\tfrac12\frac{\mathrm{d}x}{xx^{\prime}}(x-x^{\prime})+\tfrac12\frac{\mathrm{d}y}{yx^{\prime}}(y-x^{\prime})\\&=\tfrac12 g\left(\frac{x-x^{\prime}}{x^{\prime}}\right)\end{aligned}
 \]
-eodemque modo \(g''=\tfrac12 g'\frac{x'-x''}{x''},\quad
-g'''=\tfrac12 g''\frac{x''-x'''}{x'''}\) etc.
+eodemque modo \(g^{\prime\prime}=\tfrac12 g^{\prime}\frac{x^{\prime}-x^{\prime\prime}}{x^{\prime\prime}},\quad
+g^{\prime\prime\prime}=\tfrac12 g^{\prime\prime}\frac{x^{\prime\prime}-x^{\prime\prime\prime}}{x^{\prime\prime\prime}}\) etc.
 Nec non hinc patet esse
-\(f'=f+g',\ f''=f+g'+g'',\ f'''=f+g'+g''+g'''\) etc.
+\(f^{\prime}=f+g^{\prime},\ f^{\prime\prime}=f+g^{\prime}+g^{\prime\prime},\ f^{\prime\prime\prime}=f+g^{\prime}+g^{\prime\prime}+g^{\prime\prime\prime}\) etc.
 Nullo negotio perspicitur, seriem
-\(\frac{g'}{g},\frac{g''}{g},\frac{g'''}{g}\) etc.
+\(\frac{g^{\prime}}{g},\frac{g^{\prime\prime}}{g},\frac{g^{\prime\prime\prime}}{g}\) etc.
 celerrime infra omnes limites decrescere, quamobrem habebimus per seriem infinitam rapidissime convergentem
 \[
-\begin{aligned}&f^\infty=f+g\Bigl\{\tfrac12\frac{x-x'}{x'}
-+\tfrac14\frac{x-x'}{x'}\cdot\frac{x'-x''}{x''}\\&\qquad+\tfrac18\frac{x-x'}{x'}\cdot\frac{x'-x''}{x''}\cdot\frac{x''-x'''}{x'''}
+\begin{aligned}&f^\infty=f+g\Bigl\{\tfrac12\frac{x-x^{\prime}}{x^{\prime}}
++\tfrac14\frac{x-x^{\prime}}{x^{\prime}}\cdot\frac{x^{\prime}-x^{\prime\prime}}{x^{\prime\prime}}\\&\qquad+\tfrac18\frac{x-x^{\prime}}{x^{\prime}}\cdot\frac{x^{\prime}-x^{\prime\prime}}{x^{\prime\prime}}\cdot\frac{x^{\prime\prime}-x^{\prime\prime\prime}}{x^{\prime\prime\prime}}
 +\mathrm{etc.}\Bigr\},\\&g^\infty=0\end{aligned}
 \]
 hinc
@@ -44,38 +44,38 @@ hinc
 &=\frac{2\mathrm{d}y^\infty}{y^\infty}
 =\frac{2\mathrm{d}\mathrm{M}(x,y)}{\mathrm{M}(x,y)}\\[7pt]
 &=\frac{\mathrm{d}x}{x}+\frac{\mathrm{d}y}{y}\\&\quad+\left\{\frac{\mathrm{d}x}{x}-\frac{\mathrm{d}y}{y}\right\}\times
-\left\{\tfrac12\frac{x-x'}{x}+\tfrac14\frac{x-x'}{x'}\cdot\frac{x'-x''}{x''}+\mathrm{etc.}\right\}
+\left\{\tfrac12\frac{x-x^{\prime}}{x}+\tfrac14\frac{x-x^{\prime}}{x^{\prime}}\cdot\frac{x^{\prime}-x^{\prime\prime}}{x^{\prime\prime}}+\mathrm{etc.}\right\}
 \end{aligned}
 \]
 sive
 \[
 \begin{aligned}
-&\mathrm{d}\mathrm{M}(x,y)=\mathrm{M}(x,y)\times\Bigl\{\\&\quad\frac{\mathrm{d}x}{x}\times\left(\tfrac12+\tfrac14\frac{x-x'}{x'}+\tfrac18\frac{x-x'}{x'}\cdot\frac{x'-x''}{x''}+\mathrm{etc.}\right)\\&\quad+\frac{\mathrm{d}y}{y}\times\left(\tfrac12-\tfrac14\frac{x-x'}{x'}-\tfrac18\frac{x-x'}{x'}\cdot\frac{x'-x''}{x''}-\mathrm{etc.}\right)\Bigr\}
+&\mathrm{d}\mathrm{M}(x,y)=\mathrm{M}(x,y)\times\Bigl\{\\&\quad\frac{\mathrm{d}x}{x}\times\left(\tfrac12+\tfrac14\frac{x-x^{\prime}}{x^{\prime}}+\tfrac18\frac{x-x^{\prime}}{x^{\prime}}\cdot\frac{x^{\prime}-x^{\prime\prime}}{x^{\prime\prime}}+\mathrm{etc.}\right)\\&\quad+\frac{\mathrm{d}y}{y}\times\left(\tfrac12-\tfrac14\frac{x-x^{\prime}}{x^{\prime}}-\tfrac18\frac{x-x^{\prime}}{x^{\prime}}\cdot\frac{x^{\prime}-x^{\prime\prime}}{x^{\prime\prime}}-\mathrm{etc.}\right)\Bigr\}
 \end{aligned}
 \]
 \par Calculum aliquantum commodiorem nanciscimur sequenti modo: Fit
 \[
-\begin{aligned}&\frac{x-x'}{x'}=\frac{x-y}{x+y}=\frac{(x-y)^2}{xx-yy}\\&=\frac{(x+y)^2-4xy}{xx-yy}=4\frac{x'x'-y'y'}{xx-yy}\text{\textsuperscript{*)}}\end{aligned}
+\begin{aligned}&\frac{x-x^{\prime}}{x^{\prime}}=\frac{x-y}{x+y}=\frac{(x-y)^2}{xx-yy}\\&=\frac{(x+y)^2-4xy}{xx-yy}=4\frac{x^{\prime}x^{\prime}-y^{\prime}y^{\prime}}{xx-yy}\text{\textsuperscript{*)}}\end{aligned}
 \]\footnotetext{\csname HistoricalNoteText30\endcsname}
 unde promanat
 \[
 \begin{aligned}
-&\mathrm{d}\mathrm{M}(x,y)=\frac{\mathrm{M}(x,y)}{2(xx-yy)}\times\Bigl\{\\&\quad\frac{\mathrm{d}x}{x}\times\bigl(xx-yy+2(x'x'-y'y')\\&\qquad+4(x''x''-y''y'')+8(x'''x'''-y'''y''').\;.\;.\bigr)\\&\quad+\frac{\mathrm{d}y}{y}\times\bigl(xx-yy-2(x'x'-y'y')\\&\qquad-4(x''x''-y''y'')-8(x'''x'''-y'''y''').\;.\;.\bigr)\Bigr\}
+&\mathrm{d}\mathrm{M}(x,y)=\frac{\mathrm{M}(x,y)}{2(xx-yy)}\times\Bigl\{\\&\quad\frac{\mathrm{d}x}{x}\times\bigl(xx-yy+2(x^{\prime}x^{\prime}-y^{\prime}y^{\prime})\\&\qquad+4(x^{\prime\prime}x^{\prime\prime}-y^{\prime\prime}y^{\prime\prime})+8(x^{\prime\prime\prime}x^{\prime\prime\prime}-y^{\prime\prime\prime}y^{\prime\prime\prime}).\;.\;.\bigr)\\&\quad+\frac{\mathrm{d}y}{y}\times\bigl(xx-yy-2(x^{\prime}x^{\prime}-y^{\prime}y^{\prime})\\&\qquad-4(x^{\prime\prime}x^{\prime\prime}-y^{\prime\prime}y^{\prime\prime})-8(x^{\prime\prime\prime}x^{\prime\prime\prime}-y^{\prime\prime\prime}y^{\prime\prime\prime}).\;.\;.\bigr)\Bigr\}
 \end{aligned}
 \]
 \SourceLeaf{383}
 \par 
 Ut computus maxima facilitate per logarithmos confici possit, sequentes formulas adiicimus, ex algorithmo serierum I. II sponte demanantes:
 \[
-(x'x'-y'y')=\frac{(xx-yy)^2}{16x'x'},\quad
-x''x''-y''y''=\frac{(x'x'-y'y')^2}{16x''x''}\quad\mathrm{etc.}
+(x^{\prime}x^{\prime}-y^{\prime}y^{\prime})=\frac{(xx-yy)^2}{16x^{\prime}x^{\prime}},\quad
+x^{\prime\prime}x^{\prime\prime}-y^{\prime\prime}y^{\prime\prime}=\frac{(x^{\prime}x^{\prime}-y^{\prime}y^{\prime})^2}{16x^{\prime\prime}x^{\prime\prime}}\quad\mathrm{etc.}
 \]
 quae simul protinus ostendunt, quanta velocitate series nostrae convergere debeant.
 
 \par Si magis arridet, etiam sequentes formulae poterunt adhiberi:
 \[
-x'x'-y'y'=\tfrac14(x-y)^2,\quad
-x''x''-y''y''=\tfrac14(x'-y')^2\quad\mathrm{etc.}
+x^{\prime}x^{\prime}-y^{\prime}y^{\prime}=\tfrac14(x-y)^2,\quad
+x^{\prime\prime}x^{\prime\prime}-y^{\prime\prime}y^{\prime\prime}=\tfrac14(x^{\prime}-y^{\prime})^2\quad\mathrm{etc.}
 \]
 
 \AGMArticle{10}
@@ -85,10 +85,10 @@ Rapiditatem convergentiae harum serierum monstrabunt exempla sequentia:
 \begingroup\small\setlength{\arraycolsep}{3pt}
 \[
 \begin{array}{rcll}
-2(x'x'-y'y')&=\tfrac12(x-y)^2=&0{,}0857864376&2690\\[7pt]
-4(x''x''-y''y'')&=(x'-y')^2=&0{,}\mathord{.}\mathord{.}\mathord{.}3203980&4927\\[7pt]
-8(x'''x'''-y'''y''')&=2(x''-y'')^2=&0{,}\mathord{.}\mathord{.}\mathord{.}\mathord{.}\mathord{.}\mathord{.}\mathord{.}\mathord{.}22&3462\\[7pt]
-16(x''''x''''-y''''y'''')&=4(x'''-y''')=&0{,}&\\[7pt]
+2(x^{\prime}x^{\prime}-y^{\prime}y^{\prime})&=\tfrac12(x-y)^2=&0{,}0857864376&2690\\[7pt]
+4(x^{\prime\prime}x^{\prime\prime}-y^{\prime\prime}y^{\prime\prime})&=(x^{\prime}-y^{\prime})^2=&0{,}\mathord{.}\mathord{.}\mathord{.}3203980&4927\\[7pt]
+8(x^{\prime\prime\prime}x^{\prime\prime\prime}-y^{\prime\prime\prime}y^{\prime\prime\prime})&=2(x^{\prime\prime}-y^{\prime\prime})^2=&0{,}\mathord{.}\mathord{.}\mathord{.}\mathord{.}\mathord{.}\mathord{.}\mathord{.}\mathord{.}22&3462\\[7pt]
+16(x^{\prime\prime\prime\prime}x^{\prime\prime\prime\prime}-y^{\prime\prime\prime\prime}y^{\prime\prime\prime\prime})&=4(x^{\prime\prime\prime}-y^{\prime\prime\prime})=&0{,}&\\[7pt]
 \cline{2-4}
 &\mathrm{Summa}\quad=&0{,}0861068379&10
 \end{array}
@@ -113,11 +113,11 @@ ubi \(x,y\) sunt distantiae maximae et minimae Iovis et Cereris (neglecta excent
 \begingroup\small\setlength{\arraycolsep}{3pt}
 \[
 \begin{array}{lll}
-x=7{,}9868500&y=2{,}4187060&xx-y'y'=59{,}\\[7pt]
-x'=5{,}2027780&y'=4{,}395207&2(x'x'-y'y')=1{,}28\\[7pt]
-x''=4{,}7989925&y''=4{,}781975&4(x''x''-y''y'')=\\[7pt]
-x'''=4{,}7904838&y'''=4{,}790476&8(x'''x'''-y'''y''')=\\[7pt]
-x''''=4{,}790480&&
+x=7{,}9868500&y=2{,}4187060&xx-y^{\prime}y^{\prime}=59{,}\\[7pt]
+x^{\prime}=5{,}2027780&y^{\prime}=4{,}395207&2(x^{\prime}x^{\prime}-y^{\prime}y^{\prime})=1{,}28\\[7pt]
+x^{\prime\prime}=4{,}7989925&y^{\prime\prime}=4{,}781975&4(x^{\prime\prime}x^{\prime\prime}-y^{\prime\prime}y^{\prime\prime})=\\[7pt]
+x^{\prime\prime\prime}=4{,}7904838&y^{\prime\prime\prime}=4{,}790476&8(x^{\prime\prime\prime}x^{\prime\prime\prime}-y^{\prime\prime\prime}y^{\prime\prime\prime})=\\[7pt]
+x^{\prime\prime\prime\prime}=4{,}790480&&
 \end{array}
 \]
 \endgroup

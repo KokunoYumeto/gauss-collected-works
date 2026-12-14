@@ -13,66 +13,66 @@ IN ONE VARIABLE\\[12pt]
 \SecondArticle{2} Some preliminary investigations will precede the main discussion, both so that nothing may seem to be lacking and because their treatment may perhaps shed some fresh light even on matters that others have already\SourceLeaf{041}
  touched upon. We shall first consider the greatest common divisor of two polynomials in one indeterminate. It should be stated at the outset that we are always speaking here only of polynomials: if a product is formed from two of them, each is called a \textit{divisor} of that product. The \textit{degree} of a divisor is determined by the exponent of the highest power of the indeterminate it contains, without any regard at all to the numerical coefficients. We can deal with the remaining matters concerning common divisors of polynomials more briefly, since they are entirely analogous to the corresponding properties of common divisors of numbers.
 
-Given two polynomials $Y,Y'$ in the indeterminate $x$, of which the former has a higher degree than the latter, or at least not a lower one, we shall form the following equations:
+Given two polynomials $Y,Y^{\prime}$ in the indeterminate $x$, of which the former has a higher degree than the latter, or at least not a lower one, we shall form the following equations:
 \[
-\begin{gathered} Y=qY'+Y''\\ Y'=q'Y''+Y'''\\ Y''=q''Y'''+Y''''\\ \text{etc., up to}\\ Y^{(\mu-1)}=q^{(\mu-1)}Y^{(\mu)}
+\begin{gathered} Y=qY^{\prime}+Y^{\prime\prime}\\ Y^{\prime}=q^{\prime}Y^{\prime\prime}+Y^{\prime\prime\prime}\\ Y^{\prime\prime}=q^{\prime\prime}Y^{\prime\prime\prime}+Y^{\prime\prime\prime\prime}\\ \text{etc., up to}\\ Y^{(\mu-1)}=q^{(\mu-1)}Y^{(\mu)}
 \end{gathered}
 \]
-The rule is to divide $Y$ first by $Y'$ in the usual way; then $Y'$ by the remainder $Y''$ of the first division, which has lower degree than $Y'$; then again the first remainder by the second, $Y'''$; and so on until a division without remainder is reached. That this must eventually happen follows from the continually decreasing degrees of the polynomials $Y',Y'',Y'''$ etc. There is hardly any need to point out that these functions, as well as the quotients $q,q',q''$ etc., are \textit{polynomials} in $x$. With this established, it is clear that:
+The rule is to divide $Y$ first by $Y^{\prime}$ in the usual way; then $Y^{\prime}$ by the remainder $Y^{\prime\prime}$ of the first division, which has lower degree than $Y^{\prime}$; then again the first remainder by the second, $Y^{\prime\prime\prime}$; and so on until a division without remainder is reached. That this must eventually happen follows from the continually decreasing degrees of the polynomials $Y^{\prime},Y^{\prime\prime},Y^{\prime\prime\prime}$ etc. There is hardly any need to point out that these functions, as well as the quotients $q,q^{\prime},q^{\prime\prime}$ etc., are \textit{polynomials} in $x$. With this established, it is clear that:
 
-I. Going backwards from the last of these equations to the first, the polynomial $Y^{(\mu)}$ is seen to divide each of the preceding ones, and is therefore certainly a common divisor of the given polynomials $Y,Y'$.
+I. Going backwards from the last of these equations to the first, the polynomial $Y^{(\mu)}$ is seen to divide each of the preceding ones, and is therefore certainly a common divisor of the given polynomials $Y,Y^{\prime}$.
 
-II. Going forwards from the first equation to the last, we see that every common divisor of the polynomials $Y,Y'$ also divides each of the following ones, and hence the last, $Y^{(\mu)}$. Thus the polynomials $Y,Y'$ cannot have any common divisor of higher degree than $Y^{(\mu)}$. Every common divisor of the same degree as $Y^{(\mu)}$ will stand to it in the ratio of a number to a number; hence it must itself be taken as the greatest common divisor.
+II. Going forwards from the first equation to the last, we see that every common divisor of the polynomials $Y,Y^{\prime}$ also divides each of the following ones, and hence the last, $Y^{(\mu)}$. Thus the polynomials $Y,Y^{\prime}$ cannot have any common divisor of higher degree than $Y^{(\mu)}$. Every common divisor of the same degree as $Y^{(\mu)}$ will stand to it in the ratio of a number to a number; hence it must itself be taken as the greatest common divisor.
 \par
 \SourceLeaf{042}
-III. If $Y^{(\mu)}$ has degree 0, that is, is a number, no function of the indeterminate $x$ in the proper sense can divide $Y,Y'$. In this case, therefore, these polynomials are said to have no common divisor.
+III. If $Y^{(\mu)}$ has degree 0, that is, is a number, no function of the indeterminate $x$ in the proper sense can divide $Y,Y^{\prime}$. In this case, therefore, these polynomials are said to have no common divisor.
 
 \Needspace{18\baselineskip}IV. Take the equation immediately before the last one; then eliminate $Y^{(\mu-1)}$ from it with the aid of the equation immediately before that; then again eliminate $Y^{(\mu-2)}$ with the aid of the preceding equation, and so on. In this way we obtain
 \[
 \begin{aligned}
-Y^{(\mu)}&=+kY^{(\mu-2)}-k'Y^{(\mu-1)}\\
-&=-k'Y^{(\mu-3)}+k''Y^{(\mu-2)}\\
-&=+k''Y^{(\mu-4)}-k'''Y^{(\mu-3)}\\
-&=-k'''Y^{(\mu-5)}+k''''Y^{(\mu-4)}\\
+Y^{(\mu)}&=+kY^{(\mu-2)}-k^{\prime}Y^{(\mu-1)}\\
+&=-k^{\prime}Y^{(\mu-3)}+k^{\prime\prime}Y^{(\mu-2)}\\
+&=+k^{\prime\prime}Y^{(\mu-4)}-k^{\prime\prime\prime}Y^{(\mu-3)}\\
+&=-k^{\prime\prime\prime}Y^{(\mu-5)}+k^{\prime\prime\prime\prime}Y^{(\mu-4)}\\
 &\quad\text{etc.}
 \end{aligned}
 \]
-if we suppose the polynomials $k,k',k''$ etc. to be formed by the following rule:
+if we suppose the polynomials $k,k^{\prime},k^{\prime\prime}$ etc. to be formed by the following rule:
 \[
 \begin{aligned}
 k&=1\\
-k'&=q^{(\mu-2)}\\
-k''&=q^{(\mu-3)}k'+k\\
-k'''&=q^{(\mu-4)}k''+k'\\
-k''''&=q^{(\mu-5)}k'''+k''\\
+k^{\prime}&=q^{(\mu-2)}\\
+k^{\prime\prime}&=q^{(\mu-3)}k^{\prime}+k\\
+k^{\prime\prime\prime}&=q^{(\mu-4)}k^{\prime\prime}+k^{\prime}\\
+k^{\prime\prime\prime\prime}&=q^{(\mu-5)}k^{\prime\prime\prime}+k^{\prime\prime}\\
 &\quad\text{etc.}
 \end{aligned}
 \]
 We shall therefore have
 \[
-\pm k^{(\mu-2)}Y\mp k^{(\mu-1)}Y'=Y^{(\mu)}
+\pm k^{(\mu-2)}Y\mp k^{(\mu-1)}Y^{\prime}=Y^{(\mu)}
 \]
-with the upper signs applying when $\mu$ is even and the lower when it is odd. Thus, when $Y$ and $Y'$ have no common divisor, we can in this way find two polynomials $Z,Z'$ in the indeterminate $x$ such that
+with the upper signs applying when $\mu$ is even and the lower when it is odd. Thus, when $Y$ and $Y^{\prime}$ have no common divisor, we can in this way find two polynomials $Z,Z^{\prime}$ in the indeterminate $x$ such that
 \[
-ZY+Z'Y'=1
+ZY+Z^{\prime}Y^{\prime}=1
 \]
 V. The converse of this proposition clearly holds as well: if the equation
 \[
-ZY+Z'Y'=1
+ZY+Z^{\prime}Y^{\prime}=1
 \]
-can be satisfied with $Z,Z'$ polynomials in the indeterminate $x$, then $Y$ and $Y'$ certainly cannot have a common divisor.
+can be satisfied with $Z,Z^{\prime}$ polynomials in the indeterminate $x$, then $Y$ and $Y^{\prime}$ certainly cannot have a common divisor.
 
 \SourceLeaf{043}
 \Needspace{16\baselineskip}\SecondArticle{3}
-The second preliminary investigation will concern the transformation of symmetric functions. Let $a,b,c$ etc. be indeterminate quantities, $m$ in number. Denote their sum by $\lambda'$, the sum of their products in pairs by $\lambda''$, the sum of their products in threes by $\lambda'''$, etc., so that expanding the product
+The second preliminary investigation will concern the transformation of symmetric functions. Let $a,b,c$ etc. be indeterminate quantities, $m$ in number. Denote their sum by $\lambda^{\prime}$, the sum of their products in pairs by $\lambda^{\prime\prime}$, the sum of their products in threes by $\lambda^{\prime\prime\prime}$, etc., so that expanding the product
 \[
 (x-a)(x-b)(x-c)\, .\, .\, .\, .
 \]
 gives
 \[
-x^m-\lambda'x^{m-1}+\lambda''x^{m-2}-\lambda'''x^{m-3}+\text{etc.}
+x^m-\lambda^{\prime}x^{m-1}+\lambda^{\prime\prime}x^{m-2}-\lambda^{\prime\prime\prime}x^{m-3}+\text{etc.}
 \]
-Thus $\lambda',\lambda'',\lambda'''$ etc. are symmetric functions of the indeterminates $a,b,c$ etc.: that is, functions in which these indeterminates occur in the same way, or more explicitly, functions unchanged by any permutation of these indeterminates among themselves. More generally, every polynomial in $\lambda',\lambda'',\lambda'''$ etc. (whether it contains only these indeterminates or also others independent of $a,b,c$ etc.) will clearly be a symmetric polynomial in the indeterminates $a,b,c$ etc.
+Thus $\lambda^{\prime},\lambda^{\prime\prime},\lambda^{\prime\prime\prime}$ etc. are symmetric functions of the indeterminates $a,b,c$ etc.: that is, functions in which these indeterminates occur in the same way, or more explicitly, functions unchanged by any permutation of these indeterminates among themselves. More generally, every polynomial in $\lambda^{\prime},\lambda^{\prime\prime},\lambda^{\prime\prime\prime}$ etc. (whether it contains only these indeterminates or also others independent of $a,b,c$ etc.) will clearly be a symmetric polynomial in the indeterminates $a,b,c$ etc.
 
 \SecondArticle{4}
 The converse theorem is somewhat less evident. Let $\rho$ be a symmetric function of the indeterminates $a,b,c$ etc.; it will thus consist of a certain number of terms of the form
@@ -81,30 +81,30 @@ Ma^\alpha b^\beta c^\gamma\, .\, .\, .\, .
 \]
 where $\alpha,\beta,\gamma$ etc. denote nonnegative integers, and $M$ is a coefficient either fixed or at least independent of $a,b,c$ etc. (if the function $\rho$ happens to contain other indeterminates besides $a,b,c$ etc.). First we shall establish a definite ordering of these individual terms. For this purpose, we first arrange the indeterminates $a,b,c$ etc. in a definite order, which is itself entirely arbitrary: for example, with $a$ in the first place, $b$ in the second, $c$ in the third, etc. Then, of the two terms
 \[
-Ma^\alpha b^\beta c^\gamma\, .\, .\, .\, .\quad\text{and}\quad Ma^{\alpha'}b^{\beta'}c^{\gamma'}\, .\, .\, .\, .
+Ma^\alpha b^\beta c^\gamma\, .\, .\, .\, .\quad\text{and}\quad Ma^{\alpha^{\prime}}b^{\beta^{\prime}}c^{\gamma^{\prime}}\, .\, .\, .\, .
 \]
 we shall place the former higher in the ordering than the latter if
 \[
-\begin{gathered}\text{or}\quad\alpha>\alpha',\quad\text{or}\quad\alpha=\alpha'\text{ and }\beta>\beta',\\\text{or}\quad\alpha=\alpha',\ \beta=\beta'\text{ and }\gamma>\gamma',\quad\text{or etc.}\end{gathered}
+\begin{gathered}\text{or}\quad\alpha>\alpha^{\prime},\quad\text{or}\quad\alpha=\alpha^{\prime}\text{ and }\beta>\beta^{\prime},\\\text{or}\quad\alpha=\alpha^{\prime},\ \beta=\beta^{\prime}\text{ and }\gamma>\gamma^{\prime},\quad\text{or etc.}\end{gathered}
 \]
 
 \SourceLeaf{044}
-that is, if the first nonvanishing one among the differences $\alpha-\alpha',\beta-\beta',\gamma-\gamma'$ etc. is positive. Terms in the same place in this ordering therefore differ only in their coefficient $M$, and can be combined into one term. We shall accordingly suppose the individual terms of the function $\rho$ to occupy different places in the ordering.
+that is, if the first nonvanishing one among the differences $\alpha-\alpha^{\prime},\beta-\beta^{\prime},\gamma-\gamma^{\prime}$ etc. is positive. Terms in the same place in this ordering therefore differ only in their coefficient $M$, and can be combined into one term. We shall accordingly suppose the individual terms of the function $\rho$ to occupy different places in the ordering.
 
 Now observe that, if $Ma^\alpha b^\beta c^\gamma\, .\, .\, .\, .\, .$ is the highest of all the terms of the function $\rho$ in this ordering, $\alpha$ must be greater than, or at least not less than, $\beta$. For if $\beta>\alpha$, the term $Ma^\beta b^\alpha c^\gamma\, .\, .\, .\, .\, .$, which the function $\rho$ must also contain since it is symmetric, would stand higher than $Ma^\alpha b^\beta c^\gamma\, .\, .\, .\, .\, .$, contrary to the hypothesis. In the same way, $\beta$ will be greater than, or at least not less than, $\gamma$; further, $\gamma$ will not be less than the next exponent $\delta$, etc. Hence each of the differences $\alpha-\beta$, $\beta-\gamma,\gamma-\delta$ etc. is a nonnegative integer.
 
-\Needspace{15\baselineskip}Secondly, consider a product formed from any number of polynomials in the indeterminates $a,b,c$ etc. Its highest term must be the product of the highest terms of those factors. It is equally clear that the highest terms of the functions $\lambda',\lambda'',\lambda'''$ etc. are respectively $a,ab,abc$ etc. It follows that the highest term arising from the product
+\Needspace{15\baselineskip}Secondly, consider a product formed from any number of polynomials in the indeterminates $a,b,c$ etc. Its highest term must be the product of the highest terms of those factors. It is equally clear that the highest terms of the functions $\lambda^{\prime},\lambda^{\prime\prime},\lambda^{\prime\prime\prime}$ etc. are respectively $a,ab,abc$ etc. It follows that the highest term arising from the product
 \[
-p=M{\lambda'}^{\alpha-\beta}{\lambda''}^{\beta-\gamma}{\lambda'''}^{\gamma-\delta}\, .\, .\, .\, .\, .
+p=M{\lambda^{\prime}}^{\alpha-\beta}{\lambda^{\prime\prime}}^{\beta-\gamma}{\lambda^{\prime\prime\prime}}^{\gamma-\delta}\, .\, .\, .\, .\, .
 \]
-is $Ma^\alpha b^\beta c^\gamma\, .\, .\, .\, .\, .$. Thus, on setting $\rho-p=\rho'$, the highest term of the function $\rho'$ will certainly stand lower in the ordering than the highest term of the function $\rho$. But $p$, and therefore also $\rho'$, are clearly symmetric polynomials in $a,b,c$ etc. Treating $\rho'$ in the same way as $\rho$ before it, we can therefore split it into $p'+\rho''$, where $p'$ is a product of powers of $\lambda',\lambda'',\lambda'''$ etc. multiplied by a coefficient either fixed or at least independent of $a,b,c$ etc., while $\rho''$ is a symmetric polynomial in $a,b,c$ etc. whose highest term stands lower in the ordering than the highest term of $\rho'$. Continuing in the same way, $\rho$ will clearly at last be reduced to the form $p+p'+p''+p'''$ etc., that is, transformed into a polynomial in $\lambda',\lambda'',\lambda'''$ etc.
+is $Ma^\alpha b^\beta c^\gamma\, .\, .\, .\, .\, .$. Thus, on setting $\rho-p=\rho^{\prime}$, the highest term of the function $\rho^{\prime}$ will certainly stand lower in the ordering than the highest term of the function $\rho$. But $p$, and therefore also $\rho^{\prime}$, are clearly symmetric polynomials in $a,b,c$ etc. Treating $\rho^{\prime}$ in the same way as $\rho$ before it, we can therefore split it into $p^{\prime}+\rho^{\prime\prime}$, where $p^{\prime}$ is a product of powers of $\lambda^{\prime},\lambda^{\prime\prime},\lambda^{\prime\prime\prime}$ etc. multiplied by a coefficient either fixed or at least independent of $a,b,c$ etc., while $\rho^{\prime\prime}$ is a symmetric polynomial in $a,b,c$ etc. whose highest term stands lower in the ordering than the highest term of $\rho^{\prime}$. Continuing in the same way, $\rho$ will clearly at last be reduced to the form $p+p^{\prime}+p^{\prime\prime}+p^{\prime\prime\prime}$ etc., that is, transformed into a polynomial in $\lambda^{\prime},\lambda^{\prime\prime},\lambda^{\prime\prime\prime}$ etc.
 
 \SecondArticle{5}
-We can also state the theorem proved in the preceding article as follows. Given any symmetric polynomial $\rho$ in the indeterminates $a,b,c$ etc., we can specify a polynomial in as many other indeterminates $l',l'',l'''$ etc. which becomes
+We can also state the theorem proved in the preceding article as follows. Given any symmetric polynomial $\rho$ in the indeterminates $a,b,c$ etc., we can specify a polynomial in as many other indeterminates $l^{\prime},l^{\prime\prime},l^{\prime\prime\prime}$ etc. which becomes
 \SourceLeaf{045}
-$\rho$ under the substitutions $l'=\lambda',l''=\lambda'',l'''=\lambda'''$ etc. It is also easy to show that \textit{this can be done in only one way.} For suppose that two different functions of the indeterminates $l',l'',l'''$ etc., namely $r$ and $r'$, yield the same function of $a,b,c$ etc. after the substitutions $l'=\lambda',l''=\lambda'',l'''=\lambda'''$ etc. Then $r-r'$ will be a function of $l',l'',l'''$ etc. which does not vanish in itself, but vanishes identically after those substitutions. We shall readily see that this is absurd if we consider that $r-r'$ must consist of a certain number of parts of the form
+$\rho$ under the substitutions $l^{\prime}=\lambda^{\prime},l^{\prime\prime}=\lambda^{\prime\prime},l^{\prime\prime\prime}=\lambda^{\prime\prime\prime}$ etc. It is also easy to show that \textit{this can be done in only one way.} For suppose that two different functions of the indeterminates $l^{\prime},l^{\prime\prime},l^{\prime\prime\prime}$ etc., namely $r$ and $r^{\prime}$, yield the same function of $a,b,c$ etc. after the substitutions $l^{\prime}=\lambda^{\prime},l^{\prime\prime}=\lambda^{\prime\prime},l^{\prime\prime\prime}=\lambda^{\prime\prime\prime}$ etc. Then $r-r^{\prime}$ will be a function of $l^{\prime},l^{\prime\prime},l^{\prime\prime\prime}$ etc. which does not vanish in itself, but vanishes identically after those substitutions. We shall readily see that this is absurd if we consider that $r-r^{\prime}$ must consist of a certain number of parts of the form
 \[
-M{l'}^\alpha{l''}^\beta{l'''}^\gamma\, .\, .\, .\, .\, .
+M{l^{\prime}}^\alpha{l^{\prime\prime}}^\beta{l^{\prime\prime\prime}}^\gamma\, .\, .\, .\, .\, .
 \]
 whose coefficients $M$ do not vanish and which all differ from one another in their exponents. \Needspace{8\baselineskip}The highest terms arising from these individual parts are therefore given by
 \[

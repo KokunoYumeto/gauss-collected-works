@@ -15,13 +15,13 @@ where $A$, $B$, $C$, $D$, $E$, $F$ denote given integers) will be called \textit
 \Article{267}
 It will greatly help clarity to establish a fixed order among the three indeterminates entering a ternary form, just as for binary forms, so that the \textit{first, second} and \textit{third indeterminate} are distinguished from one another. In arranging the individual terms of a form, we will always follow this order: first comes the term involving the square of the first indeterminate, followed in turn by those involving the square of the second, the square of the third, twice the product of the second and third, twice the product of the first and third, and twice the product of the first and second. Finally, the given integers by which these squares and double products are multiplied will be called, in the same order, the \textit{first, second, third, fourth, fifth, sixth coefficient}. Thus
 \[
-axx+a'x'x'+a''x''x''+2bx'x''+2b'xx''+2b''xx'
+axx+a^{\prime}x^{\prime}x^{\prime}+a^{\prime\prime}x^{\prime\prime}x^{\prime\prime}+2bx^{\prime}x^{\prime\prime}+2b^{\prime}xx^{\prime\prime}+2b^{\prime\prime}xx^{\prime}
 \]
-will be a ternary form in the proper order, whose first indeterminate is $x$, second $x'$, third $x''$, first coefficient $a$, etc., fourth $b$, etc.\ But it will greatly shorten our notation if we do not always need to denote the indeterminates of a ternary form by special letters. So, when we disregard the indeterminates, we will also denote the same form by
+will be a ternary form in the proper order, whose first indeterminate is $x$, second $x^{\prime}$, third $x^{\prime\prime}$, first coefficient $a$, etc., fourth $b$, etc.\ But it will greatly shorten our notation if we do not always need to denote the indeterminates of a ternary form by special letters. So, when we disregard the indeterminates, we will also denote the same form by
 \[
 \begin{pmatrix}
-a, & a', & a'' \\
-b, & b', & b''
+a, & a^{\prime}, & a^{\prime\prime} \\
+b, & b^{\prime}, & b^{\prime\prime}
 \end{pmatrix}
 \]
 \SourceLeaf{306}
@@ -29,39 +29,39 @@ b, & b', & b''
 Setting
 \[
 \begin{array}{lll}
-bb-a'a''=A, & b'b'-aa''=A', & b''b''-aa'=A'' \\
-ab-b'b''=B, & a'b'-bb''=B', & a''b''-bb'=B''
+bb-a^{\prime}a^{\prime\prime}=A, & b^{\prime}b^{\prime}-aa^{\prime\prime}=A^{\prime}, & b^{\prime\prime}b^{\prime\prime}-aa^{\prime}=A^{\prime\prime} \\
+ab-b^{\prime}b^{\prime\prime}=B, & a^{\prime}b^{\prime}-bb^{\prime\prime}=B^{\prime}, & a^{\prime\prime}b^{\prime\prime}-bb^{\prime}=B^{\prime\prime}
 \end{array}
 \]
 gives another form
 \[
 \begin{pmatrix}
-A, & A', & A'' \\
-B, & B', & B''
+A, & A^{\prime}, & A^{\prime\prime} \\
+B, & B^{\prime}, & B^{\prime\prime}
 \end{pmatrix}\ldots F
 \]
 which we will call the \textit{adjoint of the form}
 \[
 \begin{pmatrix}
-a, & a', & a'' \\
-b, & b', & b''
+a, & a^{\prime}, & a^{\prime\prime} \\
+b, & b^{\prime}, & b^{\prime\prime}
 \end{pmatrix}\ldots f
 \]
 We then find, denoting for brevity the number
 \[
-abb+a'b'b'+a''b''b''-aa'a''-2bb'b''\quad\text{by}\quad D
+abb+a^{\prime}b^{\prime}b^{\prime}+a^{\prime\prime}b^{\prime\prime}b^{\prime\prime}-aa^{\prime}a^{\prime\prime}-2bb^{\prime}b^{\prime\prime}\quad\text{by}\quad D
 \]
 \[
 \begin{array}{lll}
-BB-A'A''=aD, & B'B'-AA''=a'D, & B''B''-AA'=a''D \\
-AB-B'B''=bD, & A'B'-BB''=b'D, & A''B''-BB'=b''D
+BB-A^{\prime}A^{\prime\prime}=aD, & B^{\prime}B^{\prime}-AA^{\prime\prime}=a^{\prime}D, & B^{\prime\prime}B^{\prime\prime}-AA^{\prime}=a^{\prime\prime}D \\
+AB-B^{\prime}B^{\prime\prime}=bD, & A^{\prime}B^{\prime}-BB^{\prime\prime}=b^{\prime}D, & A^{\prime\prime}B^{\prime\prime}-BB^{\prime}=b^{\prime\prime}D
 \end{array}
 \]
 This shows that the adjoint of the form $F$ is the form
 \[
 \begin{pmatrix}
-aD, & a'D, & a''D \\
-bD, & b'D, & b''D
+aD, & a^{\prime}D, & a^{\prime\prime}D \\
+bD, & b^{\prime}D, & b^{\prime\prime}D
 \end{pmatrix}
 \]
 The number $D$, on whose nature the properties of the ternary form $f$ chiefly depend, will be called the \textit{determinant} of this form. In this way the determinant of the form $F$ becomes $=DD$, or equal to the square of the determinant of the form $f$, of which it is the adjoint.
@@ -72,13 +72,13 @@ Ternary forms of determinant $0$ will be entirely excluded from the following in
 
 \Needspace{8\baselineskip}
 \Article{268}
-If a ternary form $f$ of determinant $D$, whose indeterminates are $x$, $x'$, $x''$ (the first $=x$, etc.), is transformed into a ternary form $g$ of determinant $E$, whose indeterminates are $y$, $y'$, $y''$, by a substitution of the form
+If a ternary form $f$ of determinant $D$, whose indeterminates are $x$, $x^{\prime}$, $x^{\prime\prime}$ (the first $=x$, etc.), is transformed into a ternary form $g$ of determinant $E$, whose indeterminates are $y$, $y^{\prime}$, $y^{\prime\prime}$, by a substitution of the form
 \SourceLeaf{307}
 \[
 \begin{aligned}
-x&=\alpha y+\beta y'+\gamma y'' \\
-x'&=\alpha'y+\beta'y'+\gamma'y'' \\
-x''&=\alpha''y+\beta''y'+\gamma''y''
+x&=\alpha y+\beta y^{\prime}+\gamma y^{\prime\prime} \\
+x^{\prime}&=\alpha^{\prime}y+\beta^{\prime}y^{\prime}+\gamma^{\prime}y^{\prime\prime} \\
+x^{\prime\prime}&=\alpha^{\prime\prime}y+\beta^{\prime\prime}y^{\prime}+\gamma^{\prime\prime}y^{\prime\prime}
 \end{aligned}
 \]
 where all nine coefficients $\alpha$, $\beta$, etc.\ are assumed to be integers, then, for brevity, omitting the indeterminates, we will simply say that $f$ passes into $g$ by the substitution
@@ -86,44 +86,44 @@ $(S)$
 \[
 \begin{array}{ccc}
 \alpha, & \beta, & \gamma \\
-\alpha', & \beta', & \gamma' \\
-\alpha'', & \beta'', & \gamma''
+\alpha^{\prime}, & \beta^{\prime}, & \gamma^{\prime} \\
+\alpha^{\prime\prime}, & \beta^{\prime\prime}, & \gamma^{\prime\prime}
 \end{array}
 \]
 and that $f$ \textit{contains} $g$, or that $g$ \textit{is contained in $f$}. This assumption immediately gives six equations for the six coefficients in $g$, which we need not write down. An easy calculation then gives the following conclusions:
 
 I. Denoting for brevity the number
 \[
-\alpha\beta'\gamma''+\beta\gamma'\alpha''+\gamma\alpha'\beta''
--\gamma\beta'\alpha''-\alpha\gamma'\beta''-\beta\alpha'\gamma''\quad\text{by }k
+\alpha\beta^{\prime}\gamma^{\prime\prime}+\beta\gamma^{\prime}\alpha^{\prime\prime}+\gamma\alpha^{\prime}\beta^{\prime\prime}
+-\gamma\beta^{\prime}\alpha^{\prime\prime}-\alpha\gamma^{\prime}\beta^{\prime\prime}-\beta\alpha^{\prime}\gamma^{\prime\prime}\quad\text{by }k
 \]
 we find, after the necessary reductions, $E=kkD$. Thus $D$ divides $E$, and the quotient is a square. So the number $k$ plays a role in transformations of ternary forms similar to that of the number $\alpha\delta-\beta\gamma$ in Article 157 for transformations of binary forms: it is a square root of the quotient of the determinants. We might therefore conjecture that the difference in the sign of $k$ also establishes here an essential distinction between proper and improper transformations and containments. But on looking more closely, it is clear. $f$ also passes into $g$ by the substitution
 \[
 \begin{array}{ccc}
 -\alpha, & -\beta, & -\gamma \\
--\alpha', & -\beta', & -\gamma' \\
--\alpha'', & -\beta'', & -\gamma''
+-\alpha^{\prime}, & -\beta^{\prime}, & -\gamma^{\prime} \\
+-\alpha^{\prime\prime}, & -\beta^{\prime\prime}, & -\gamma^{\prime\prime}
 \end{array}
 \]
 and in the value of $k$, replacing $\alpha$ by $-\alpha$, $\beta$ by $-\beta$, etc.\ gives $-k$. So this substitution would be dissimilar to the substitution $S$, and every ternary form containing another in one way would also contain it in the other. Such a \SourceLeaf{308}distinction, being of no use for ternary forms, will therefore be entirely ruled out here.
 
 II. Denoting by $F$, $G$ the adjoints of $f$, $g$, respectively, the coefficients in $F$ are determined by the coefficients in $f$, and the coefficients in $G$ by the values of the coefficients of the form $g$, known from the equations supplied by the substitution $S$. Expressing the coefficients of the form $f$ by letters and comparing the values of the coefficients of the forms $F$, $G$, we readily confirm that $F$ contains the form $G$ and is transformed into it by the substitution
-$(S')$
+$(S^{\prime})$
 \[
 \begin{array}{ccc}
-\beta'\gamma''-\beta''\gamma', & \gamma'\alpha''-\gamma''\alpha', & \alpha'\beta''-\alpha''\beta' \\
-\beta''\gamma-\beta\gamma'', & \gamma''\alpha-\gamma\alpha'', & \alpha''\beta-\alpha\beta'' \\
-\beta\gamma'-\beta'\gamma, & \gamma\alpha'-\gamma'\alpha, & \alpha\beta'-\alpha'\beta
+\beta^{\prime}\gamma^{\prime\prime}-\beta^{\prime\prime}\gamma^{\prime}, & \gamma^{\prime}\alpha^{\prime\prime}-\gamma^{\prime\prime}\alpha^{\prime}, & \alpha^{\prime}\beta^{\prime\prime}-\alpha^{\prime\prime}\beta^{\prime} \\
+\beta^{\prime\prime}\gamma-\beta\gamma^{\prime\prime}, & \gamma^{\prime\prime}\alpha-\gamma\alpha^{\prime\prime}, & \alpha^{\prime\prime}\beta-\alpha\beta^{\prime\prime} \\
+\beta\gamma^{\prime}-\beta^{\prime}\gamma, & \gamma\alpha^{\prime}-\gamma^{\prime}\alpha, & \alpha\beta^{\prime}-\alpha^{\prime}\beta
 \end{array}
 \]
 We omit the calculation itself, which presents no difficulties.
 
-III. The form $g$ is, by the substitution $(S'')$
+III. The form $g$ is, by the substitution $(S^{\prime\prime})$
 \[
 \begin{array}{ccc}
-\beta'\gamma''-\beta''\gamma', & \beta''\gamma-\beta\gamma'', & \beta\gamma'-\beta'\gamma \\
-\gamma'\alpha''-\gamma''\alpha', & \gamma''\alpha-\gamma\alpha'', & \gamma\alpha'-\gamma'\alpha \\
-\alpha'\beta''-\alpha''\beta', & \alpha''\beta-\alpha\beta'', & \alpha\beta'-\alpha'\beta
+\beta^{\prime}\gamma^{\prime\prime}-\beta^{\prime\prime}\gamma^{\prime}, & \beta^{\prime\prime}\gamma-\beta\gamma^{\prime\prime}, & \beta\gamma^{\prime}-\beta^{\prime}\gamma \\
+\gamma^{\prime}\alpha^{\prime\prime}-\gamma^{\prime\prime}\alpha^{\prime}, & \gamma^{\prime\prime}\alpha-\gamma\alpha^{\prime\prime}, & \gamma\alpha^{\prime}-\gamma^{\prime}\alpha \\
+\alpha^{\prime}\beta^{\prime\prime}-\alpha^{\prime\prime}\beta^{\prime}, & \alpha^{\prime\prime}\beta-\alpha\beta^{\prime\prime}, & \alpha\beta^{\prime}-\alpha^{\prime}\beta
 \end{array}
 \]
 clearly transformed into the same form into which $f$ passes by
@@ -134,42 +134,42 @@ k, & 0, & 0 \\
 0, & 0, & k
 \end{array}
 \]
-that is, into the form obtained by multiplying each coefficient of the form $f$ by $kk$. We will denote this form by $f'$.
+that is, into the form obtained by multiplying each coefficient of the form $f$ by $kk$. We will denote this form by $f^{\prime}$.
 
 IV. In exactly the same way it is proved that the form $G$, by the substitution
-$(S''')$
+$(S^{\prime\prime\prime})$
 \[
 \begin{array}{ccc}
-\alpha, & \alpha', & \alpha'' \\
-\beta, & \beta', & \beta'' \\
-\gamma, & \gamma', & \gamma''
+\alpha, & \alpha^{\prime}, & \alpha^{\prime\prime} \\
+\beta, & \beta^{\prime}, & \beta^{\prime\prime} \\
+\gamma, & \gamma^{\prime}, & \gamma^{\prime\prime}
 \end{array}
 \]
 \SourceLeaf{309}
-passes into the form obtained from $F$ by multiplying each coefficient by $kk$. We will denote this form by $F'$.
+passes into the form obtained from $F$ by multiplying each coefficient by $kk$. We will denote this form by $F^{\prime}$.
 
-We will say that the substitution $S'''$ arises \textit{by transposing} the substitution $S$. Clearly, $S$ then arises in turn by transposing the substitution $S'''$, and $S'$, $S''$ each by transposing the other. --- The substitution $S'$ can conveniently be called the \textit{adjoint} of the substitution $S$, so the adjoint of the substitution $S'''$ will be $S''$.
+We will say that the substitution $S^{\prime\prime\prime}$ arises \textit{by transposing} the substitution $S$. Clearly, $S$ then arises in turn by transposing the substitution $S^{\prime\prime\prime}$, and $S^{\prime}$, $S^{\prime\prime}$ each by transposing the other. --- The substitution $S^{\prime}$ can conveniently be called the \textit{adjoint} of the substitution $S$, so the adjoint of the substitution $S^{\prime\prime\prime}$ will be $S^{\prime\prime}$.
 
 \Needspace{8\baselineskip}
 \Article{269}
-If not only the form $f$ contains $g$, but also the latter contains the former, the forms $f$, $g$ will be called \textit{equivalent}. In this case not only will $D$ divide $E$, but $E$ will also divide $D$, from which we easily conclude that $D=E$ must hold. Conversely, if a form $f$ contains a form $g$ of the same determinant, these two forms will be equivalent. For (using the same notation as in the preceding article and excluding the case where $D=0$) we will have $k=\pm1$, and so the form $f'$. into which $g$ passes by the substitution $S''$, is identical to $f$, or $f$ is contained in $g$. It is also clear that in this case the forms $F$, $G$, adjoints of $f$, $g$, will be equivalent to each other, and the latter will pass into the former by the substitution $S'''$. Finally, conversely, if the forms $F$, $G$ are \textit{assumed} equivalent, and the former passes into the latter by the substitution $T$, the forms $f$, $g$ will also be equivalent: $f$ will pass into $g$ by the adjoint of the substitution $T$, and $g$ into $f$ by the transpose of the substitution $T$. For by these two substitutions, respectively, the adjoint of $F$ passes into the adjoint of $G$, and the latter into the former. But these two forms are obtained from $f$, $g$ by multiplying each coefficient by $D$, so we readily conclude that, by the same substitutions, $f$ passes into $g$. and $g$ into $f$, respectively.
+If not only the form $f$ contains $g$, but also the latter contains the former, the forms $f$, $g$ will be called \textit{equivalent}. In this case not only will $D$ divide $E$, but $E$ will also divide $D$, from which we easily conclude that $D=E$ must hold. Conversely, if a form $f$ contains a form $g$ of the same determinant, these two forms will be equivalent. For (using the same notation as in the preceding article and excluding the case where $D=0$) we will have $k=\pm1$, and so the form $f^{\prime}$. into which $g$ passes by the substitution $S^{\prime\prime}$, is identical to $f$, or $f$ is contained in $g$. It is also clear that in this case the forms $F$, $G$, adjoints of $f$, $g$, will be equivalent to each other, and the latter will pass into the former by the substitution $S^{\prime\prime\prime}$. Finally, conversely, if the forms $F$, $G$ are \textit{assumed} equivalent, and the former passes into the latter by the substitution $T$, the forms $f$, $g$ will also be equivalent: $f$ will pass into $g$ by the adjoint of the substitution $T$, and $g$ into $f$ by the transpose of the substitution $T$. For by these two substitutions, respectively, the adjoint of $F$ passes into the adjoint of $G$, and the latter into the former. But these two forms are obtained from $f$, $g$ by multiplying each coefficient by $D$, so we readily conclude that, by the same substitutions, $f$ passes into $g$. and $g$ into $f$, respectively.
 
 \Needspace{8\baselineskip}
 \Article{270}
-If a ternary form $f$ contains a ternary form $f'$, and the latter a form $f''$: then $f$ will also contain $f''$. For it is very easy to see that if the following transformations hold:
+If a ternary form $f$ contains a ternary form $f^{\prime}$, and the latter a form $f^{\prime\prime}$: then $f$ will also contain $f^{\prime\prime}$. For it is very easy to see that if the following transformations hold:
 \[
 \begin{array}{c|c}
-f\text{ into }f'\text{ by substitution} & f'\text{ into }f''\text{ by substitution} \\[2pt]
+f\text{ into }f^{\prime}\text{ by substitution} & f^{\prime}\text{ into }f^{\prime\prime}\text{ by substitution} \\[2pt]
 \begin{array}{ccc}
 \alpha, & \beta, & \gamma \\
-\alpha', & \beta', & \gamma' \\
-\alpha'', & \beta'', & \gamma''
+\alpha^{\prime}, & \beta^{\prime}, & \gamma^{\prime} \\
+\alpha^{\prime\prime}, & \beta^{\prime\prime}, & \gamma^{\prime\prime}
 \end{array}
 &
 \begin{array}{ccc}
 \delta, & \varepsilon, & \zeta \\
-\delta', & \varepsilon', & \zeta' \\
-\delta'', & \varepsilon'', & \zeta''
+\delta^{\prime}, & \varepsilon^{\prime}, & \zeta^{\prime} \\
+\delta^{\prime\prime}, & \varepsilon^{\prime\prime}, & \zeta^{\prime\prime}
 \end{array}
 \end{array}
 \]
@@ -177,10 +177,10 @@ f\text{ into }f'\text{ by substitution} & f'\text{ into }f''\text{ by substituti
 $f$ will be transformed by the substitution
 \[
 \begin{array}{ccc}
-\alpha\delta+\beta\delta'+\gamma\delta'', & \alpha\varepsilon+\beta\varepsilon'+\gamma\varepsilon'', & \alpha\zeta+\beta\zeta'+\gamma\zeta'' \\
-\alpha'\delta+\beta'\delta'+\gamma'\delta'', & \alpha'\varepsilon+\beta'\varepsilon'+\gamma'\varepsilon'', & \alpha'\zeta+\beta'\zeta'+\gamma'\zeta'' \\
-\alpha''\delta+\beta''\delta'+\gamma''\delta'', & \alpha''\varepsilon+\beta''\varepsilon'+\gamma''\varepsilon'', & \alpha''\zeta+\beta''\zeta'+\gamma''\zeta''
+\alpha\delta+\beta\delta^{\prime}+\gamma\delta^{\prime\prime}, & \alpha\varepsilon+\beta\varepsilon^{\prime}+\gamma\varepsilon^{\prime\prime}, & \alpha\zeta+\beta\zeta^{\prime}+\gamma\zeta^{\prime\prime} \\
+\alpha^{\prime}\delta+\beta^{\prime}\delta^{\prime}+\gamma^{\prime}\delta^{\prime\prime}, & \alpha^{\prime}\varepsilon+\beta^{\prime}\varepsilon^{\prime}+\gamma^{\prime}\varepsilon^{\prime\prime}, & \alpha^{\prime}\zeta+\beta^{\prime}\zeta^{\prime}+\gamma^{\prime}\zeta^{\prime\prime} \\
+\alpha^{\prime\prime}\delta+\beta^{\prime\prime}\delta^{\prime}+\gamma^{\prime\prime}\delta^{\prime\prime}, & \alpha^{\prime\prime}\varepsilon+\beta^{\prime\prime}\varepsilon^{\prime}+\gamma^{\prime\prime}\varepsilon^{\prime\prime}, & \alpha^{\prime\prime}\zeta+\beta^{\prime\prime}\zeta^{\prime}+\gamma^{\prime\prime}\zeta^{\prime\prime}
 \end{array}
 \]
 
-Thus, in the case where $f$ is equivalent to $f'$, and $f'$ to $f''$, the form $f$ will also be equivalent to the form $f''$. --- It is also immediately clear how these theorems are to be applied to more forms.
+Thus, in the case where $f$ is equivalent to $f^{\prime}$, and $f^{\prime}$ to $f^{\prime\prime}$, the form $f$ will also be equivalent to the form $f^{\prime\prime}$. --- It is also immediately clear how these theorems are to be applied to more forms.

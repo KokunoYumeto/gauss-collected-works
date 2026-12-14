@@ -1,56 +1,56 @@
 \Needspace{8\baselineskip}
 \Article{272}
-Den im vorigen Artikel aufgestellten Satz, dass alle ternären Formen mit gegebener Determinante in eine \emph{endliche} Anzahl von Klassen zerfallen, werden wir mit einer ähnlichen Methode wie bei den binären Formen behandeln. Wir zeigen zunächst, wie jede ternäre Form auf eine einfachere Form reduziert werden kann, und dann, dass die Anzahl der einfachsten Formen (zu denen solche Reduktionen führen) bei jeder gegebenen Determinante endlich ist. Nehmen wir \SourceLeaf{313}allgemein an, es sei eine ternäre Form \(f=\left(\begin{smallmatrix}a,&a',&a''\\b,&b',&b''\end{smallmatrix}\right)\) mit der Determinante \(D\) (verschieden von Null) gegeben, die durch die Substitution \((S)\)
+Den im vorigen Artikel aufgestellten Satz, dass alle ternären Formen mit gegebener Determinante in eine \emph{endliche} Anzahl von Klassen zerfallen, werden wir mit einer ähnlichen Methode wie bei den binären Formen behandeln. Wir zeigen zunächst, wie jede ternäre Form auf eine einfachere Form reduziert werden kann, und dann, dass die Anzahl der einfachsten Formen (zu denen solche Reduktionen führen) bei jeder gegebenen Determinante endlich ist. Nehmen wir \SourceLeaf{313}allgemein an, es sei eine ternäre Form \(f=\left(\begin{smallmatrix}a,&a^{\prime},&a^{\prime\prime}\\b,&b^{\prime},&b^{\prime\prime}\end{smallmatrix}\right)\) mit der Determinante \(D\) (verschieden von Null) gegeben, die durch die Substitution \((S)\)
 \[
 \begin{array}{ccc}
 \alpha,&\beta,&\gamma\\
-\alpha',&\beta',&\gamma'\\
-\alpha'',&\beta'',&\gamma''
+\alpha^{\prime},&\beta^{\prime},&\gamma^{\prime}\\
+\alpha^{\prime\prime},&\beta^{\prime\prime},&\gamma^{\prime\prime}
 \end{array}
 \]
-in eine äquivalente Form \(g=\left(\begin{smallmatrix}m,&m',&m''\\n,&n',&n''\end{smallmatrix}\right)\) übergeht. Unsere Aufgabe besteht darin, \(\alpha\), \(\beta\), \(\gamma\) usw.\ so zu bestimmen, dass die Form \(g\) einfacher als \(f\) wird. Die den Formen \(f\), \(g\) adjungierten Formen seien jeweils \(\left(\begin{smallmatrix}A,&A',&A''\\B,&B',&B''\end{smallmatrix}\right)\), \(\left(\begin{smallmatrix}M,&M',&M''\\N,&N',&N''\end{smallmatrix}\right)\). und werden mit \(F\), \(G\) bezeichnet. Nach Artikel 269 geht dann \(F\) in \(G\) durch die der Substitution \(S\) adjungierte Substitution über, \(G\) dagegen in \(F\) durch die Substitution, die durch Transposition von \(S\) entsteht. Die Zahl
+in eine äquivalente Form \(g=\left(\begin{smallmatrix}m,&m^{\prime},&m^{\prime\prime}\\n,&n^{\prime},&n^{\prime\prime}\end{smallmatrix}\right)\) übergeht. Unsere Aufgabe besteht darin, \(\alpha\), \(\beta\), \(\gamma\) usw.\ so zu bestimmen, dass die Form \(g\) einfacher als \(f\) wird. Die den Formen \(f\), \(g\) adjungierten Formen seien jeweils \(\left(\begin{smallmatrix}A,&A^{\prime},&A^{\prime\prime}\\B,&B^{\prime},&B^{\prime\prime}\end{smallmatrix}\right)\), \(\left(\begin{smallmatrix}M,&M^{\prime},&M^{\prime\prime}\\N,&N^{\prime},&N^{\prime\prime}\end{smallmatrix}\right)\). und werden mit \(F\), \(G\) bezeichnet. Nach Artikel 269 geht dann \(F\) in \(G\) durch die der Substitution \(S\) adjungierte Substitution über, \(G\) dagegen in \(F\) durch die Substitution, die durch Transposition von \(S\) entsteht. Die Zahl
 \[
-\alpha\beta'\gamma''+\alpha'\beta''\gamma+\alpha''\beta\gamma'-\alpha''\beta'\gamma-\alpha\beta''\gamma'-\alpha'\beta\gamma''
+\alpha\beta^{\prime}\gamma^{\prime\prime}+\alpha^{\prime}\beta^{\prime\prime}\gamma+\alpha^{\prime\prime}\beta\gamma^{\prime}-\alpha^{\prime\prime}\beta^{\prime}\gamma-\alpha\beta^{\prime\prime}\gamma^{\prime}-\alpha^{\prime}\beta\gamma^{\prime\prime}
 \]
 die entweder \(=+1\) oder \(=-1\) sein muss, werden wir mit \(k\) bezeichnen. Unter diesen Voraussetzungen bemerken wir:
 
-I. Setzt man \(\gamma=0\), \(\gamma'=0\), \(\alpha''=0\), \(\beta''=0\), \(\gamma''=1\), so gilt
+I. Setzt man \(\gamma=0\), \(\gamma^{\prime}=0\), \(\alpha^{\prime\prime}=0\), \(\beta^{\prime\prime}=0\), \(\gamma^{\prime\prime}=1\), so gilt
 \[
 \begin{aligned}
-m&=a\alpha\alpha+2b''\alpha\alpha'+a'\alpha'\alpha',\\
-m'&=a\beta\beta+2b''\beta\beta'+a'\beta'\beta',\\
-m''&=a''\\
-n&=b\beta'+b'\beta,\\
-n'&=b\alpha'+b'\alpha,\\
-n''&=a\alpha\beta+b''(\alpha\beta'+\beta\alpha')+a'\alpha'\beta'
+m&=a\alpha\alpha+2b^{\prime\prime}\alpha\alpha^{\prime}+a^{\prime}\alpha^{\prime}\alpha^{\prime},\\
+m^{\prime}&=a\beta\beta+2b^{\prime\prime}\beta\beta^{\prime}+a^{\prime}\beta^{\prime}\beta^{\prime},\\
+m^{\prime\prime}&=a^{\prime\prime}\\
+n&=b\beta^{\prime}+b^{\prime}\beta,\\
+n^{\prime}&=b\alpha^{\prime}+b^{\prime}\alpha,\\
+n^{\prime\prime}&=a\alpha\beta+b^{\prime\prime}(\alpha\beta^{\prime}+\beta\alpha^{\prime})+a^{\prime}\alpha^{\prime}\beta^{\prime}
 \end{aligned}
 \]
-Außerdem muss \(\alpha\beta'-\beta\alpha'\) entweder \(=+1\) oder \(=-1\) sein. Daraus ist klar, dass die binäre Form \((a,b'',a')\) mit der Determinante \(A''\) durch die Substitution \(\alpha\), \(\beta\), \(\alpha'\), \(\beta'\) in die binäre Form \((m,n'',m')\) mit der Determinante \(M''\) verwandelt wird und ihr daher wegen \(\alpha\beta'-\beta\alpha'=\pm1\) äquivalent ist. Also gilt \(M''=A''\), was sich auch unmittelbar leicht bestätigen lässt. Wenn also \((a,b'',a')\) nicht schon eine einfachste Form ihrer Klasse ist, dürfen wir \(\alpha\), \(\beta\), \(\alpha'\), \(\beta'\) so bestimmen, dass \((m,n'',m')\) eine einfachere Form ist. Aus der Theorie der Äquivalenz binärer Formen folgt dabei leicht, dass dies so geschehen kann, dass \(m\) nicht größer als \(\sqrt{-\frac{4}{3}A''}\) ist, wenn \(A''\) negativ ist, oder nicht größer als \(\sqrt{A''}\), wenn \(A''\) positiv ist, oder \(m=0\), wenn \(A''=0\). Somit lässt sich in allen Fällen der (absolute) Wert von \(m\) gewiss unter oder wenigstens bis auf \(\sqrt{\pm\frac{4}{3}A''}\) herabsetzen. Auf diese Weise wird also die Form \(f\) auf eine andere reduziert, deren erster Koeffizient, wenn möglich, kleiner ist und deren adjungierte Form denselben dritten Koeffizienten hat wie die Form \(F\), die \(f\) adjungiert ist. Darin besteht die \emph{erste Reduktion}.
+Außerdem muss \(\alpha\beta^{\prime}-\beta\alpha^{\prime}\) entweder \(=+1\) oder \(=-1\) sein. Daraus ist klar, dass die binäre Form \((a,b^{\prime\prime},a^{\prime})\) mit der Determinante \(A^{\prime\prime}\) durch die Substitution \(\alpha\), \(\beta\), \(\alpha^{\prime}\), \(\beta^{\prime}\) in die binäre Form \((m,n^{\prime\prime},m^{\prime})\) mit der Determinante \(M^{\prime\prime}\) verwandelt wird und ihr daher wegen \(\alpha\beta^{\prime}-\beta\alpha^{\prime}=\pm1\) äquivalent ist. Also gilt \(M^{\prime\prime}=A^{\prime\prime}\), was sich auch unmittelbar leicht bestätigen lässt. Wenn also \((a,b^{\prime\prime},a^{\prime})\) nicht schon eine einfachste Form ihrer Klasse ist, dürfen wir \(\alpha\), \(\beta\), \(\alpha^{\prime}\), \(\beta^{\prime}\) so bestimmen, dass \((m,n^{\prime\prime},m^{\prime})\) eine einfachere Form ist. Aus der Theorie der Äquivalenz binärer Formen folgt dabei leicht, dass dies so geschehen kann, dass \(m\) nicht größer als \(\sqrt{-\frac{4}{3}A^{\prime\prime}}\) ist, wenn \(A^{\prime\prime}\) negativ ist, oder nicht größer als \(\sqrt{A^{\prime\prime}}\), wenn \(A^{\prime\prime}\) positiv ist, oder \(m=0\), wenn \(A^{\prime\prime}=0\). Somit lässt sich in allen Fällen der (absolute) Wert von \(m\) gewiss unter oder wenigstens bis auf \(\sqrt{\pm\frac{4}{3}A^{\prime\prime}}\) herabsetzen. Auf diese Weise wird also die Form \(f\) auf eine andere reduziert, deren erster Koeffizient, wenn möglich, kleiner ist und deren adjungierte Form denselben dritten Koeffizienten hat wie die Form \(F\), die \(f\) adjungiert ist. Darin besteht die \emph{erste Reduktion}.
 
 \SourceLeaf{314}
-II. Setzt man dagegen \(\alpha=1\), \(\beta=0\), \(\gamma=0\), \(\alpha'=0\), \(\alpha''=0\), so gilt \(k=\beta'\gamma''-\beta''\gamma'=\pm1\). Die der Substitution \(S\) adjungierte Substitution ist also
+II. Setzt man dagegen \(\alpha=1\), \(\beta=0\), \(\gamma=0\), \(\alpha^{\prime}=0\), \(\alpha^{\prime\prime}=0\), so gilt \(k=\beta^{\prime}\gamma^{\prime\prime}-\beta^{\prime\prime}\gamma^{\prime}=\pm1\). Die der Substitution \(S\) adjungierte Substitution ist also
 \[
 \begin{array}{rrr}
 \pm1,&0,&0\\
-0,&\gamma'',&-\beta''\\
-0,&-\gamma',&\beta'
+0,&\gamma^{\prime\prime},&-\beta^{\prime\prime}\\
+0,&-\gamma^{\prime},&\beta^{\prime}
 \end{array}
 \]
 durch die \(F\) in \(G\) übergeht. Somit gilt
 \[
 \begin{aligned}
-m&=a,\quad n'=b'\gamma''+b''\gamma',\quad n''=b'\beta''+b''\beta'\\
-m'&=a'\beta'\beta'+2b\beta'\beta''+a''\beta''\beta''\\
-m''&=a'\gamma'\gamma'+2b\gamma'\gamma''+a''\gamma''\gamma''\\
-n&=a'\beta'\gamma'+b(\beta'\gamma''+\gamma'\beta'')+a''\beta''\gamma''\\
-M'&=A'\gamma''\gamma''-2B\gamma'\gamma''+A''\gamma'\gamma'\\
-N&=-A'\beta''\gamma''+B(\beta'\gamma''+\gamma'\beta'')-A''\beta'\gamma'\\
-M''&=A'\beta''\beta''-2B\beta'\beta''+A''\beta'\beta'
+m&=a,\quad n^{\prime}=b^{\prime}\gamma^{\prime\prime}+b^{\prime\prime}\gamma^{\prime},\quad n^{\prime\prime}=b^{\prime}\beta^{\prime\prime}+b^{\prime\prime}\beta^{\prime}\\
+m^{\prime}&=a^{\prime}\beta^{\prime}\beta^{\prime}+2b\beta^{\prime}\beta^{\prime\prime}+a^{\prime\prime}\beta^{\prime\prime}\beta^{\prime\prime}\\
+m^{\prime\prime}&=a^{\prime}\gamma^{\prime}\gamma^{\prime}+2b\gamma^{\prime}\gamma^{\prime\prime}+a^{\prime\prime}\gamma^{\prime\prime}\gamma^{\prime\prime}\\
+n&=a^{\prime}\beta^{\prime}\gamma^{\prime}+b(\beta^{\prime}\gamma^{\prime\prime}+\gamma^{\prime}\beta^{\prime\prime})+a^{\prime\prime}\beta^{\prime\prime}\gamma^{\prime\prime}\\
+M^{\prime}&=A^{\prime}\gamma^{\prime\prime}\gamma^{\prime\prime}-2B\gamma^{\prime}\gamma^{\prime\prime}+A^{\prime\prime}\gamma^{\prime}\gamma^{\prime}\\
+N&=-A^{\prime}\beta^{\prime\prime}\gamma^{\prime\prime}+B(\beta^{\prime}\gamma^{\prime\prime}+\gamma^{\prime}\beta^{\prime\prime})-A^{\prime\prime}\beta^{\prime}\gamma^{\prime}\\
+M^{\prime\prime}&=A^{\prime}\beta^{\prime\prime}\beta^{\prime\prime}-2B\beta^{\prime}\beta^{\prime\prime}+A^{\prime\prime}\beta^{\prime}\beta^{\prime}
 \end{aligned}
 \]
-Daraus folgt, dass die binäre Form \((A'',B,A')\) mit der Determinante \(Da\) durch die Substitution \(\beta'\), \(-\gamma'\), \(-\beta''\), \(\gamma''\) in die Form \((M'',N,M')\) mit der Determinante \(Dm\) übergeht und ihr daher (wegen \(\beta'\gamma''-\gamma'\beta''=\pm1\) oder wegen \(Da=Dm\)) äquivalent ist. Wenn also \((A'',B,A')\) nicht schon eine einfachste Form ihrer Klasse ist, lassen sich die Koeffizienten \(\beta'\), \(\gamma'\), \(\beta''\), \(\gamma''\) so bestimmen, dass \((M''.\,N,M')\) einfacher ist. Dies ist stets so möglich, dass \(M''\) ohne Rücksicht auf das Vorzeichen nicht größer als \(\sqrt{\pm\frac{4}{3}Da}\) ist. Auf diese Weise wird die Form \(f\) also auf eine andere mit demselben ersten Koeffizienten reduziert, deren adjungierte Form aber, wenn möglich, einen kleineren dritten Koeffizienten hat als die Form \(F\), die \(f\) adjungiert ist. Darin besteht die \emph{zweite Reduktion}.
+Daraus folgt, dass die binäre Form \((A^{\prime\prime},B,A^{\prime})\) mit der Determinante \(Da\) durch die Substitution \(\beta^{\prime}\), \(-\gamma^{\prime}\), \(-\beta^{\prime\prime}\), \(\gamma^{\prime\prime}\) in die Form \((M^{\prime\prime},N,M^{\prime})\) mit der Determinante \(Dm\) übergeht und ihr daher (wegen \(\beta^{\prime}\gamma^{\prime\prime}-\gamma^{\prime}\beta^{\prime\prime}=\pm1\) oder wegen \(Da=Dm\)) äquivalent ist. Wenn also \((A^{\prime\prime},B,A^{\prime})\) nicht schon eine einfachste Form ihrer Klasse ist, lassen sich die Koeffizienten \(\beta^{\prime}\), \(\gamma^{\prime}\), \(\beta^{\prime\prime}\), \(\gamma^{\prime\prime}\) so bestimmen, dass \((M^{\prime\prime}.\,N,M^{\prime})\) einfacher ist. Dies ist stets so möglich, dass \(M^{\prime\prime}\) ohne Rücksicht auf das Vorzeichen nicht größer als \(\sqrt{\pm\frac{4}{3}Da}\) ist. Auf diese Weise wird die Form \(f\) also auf eine andere mit demselben ersten Koeffizienten reduziert, deren adjungierte Form aber, wenn möglich, einen kleineren dritten Koeffizienten hat als die Form \(F\), die \(f\) adjungiert ist. Darin besteht die \emph{zweite Reduktion}.
 
-III. Ist also \(f\) eine ternäre Form, auf die weder die erste noch die zweite Reduktion anwendbar ist, \emph{das heißt}, die durch keine von beiden in eine einfachere Form verwandelt werden kann: so gilt notwendig sowohl \(aa<\) oder \(=\frac{4}{3}A''\) als auch \(A''A''<\) oder \(=\frac{4}{3}aD\), ohne Rücksicht auf das Vorzeichen. Also ist \(a^4\) \(<\) oder \(=\frac{16}{9}A''A''\), somit \(a^4<\) oder \(=\frac{64}{27}aD\), \(a^3<\) oder \(=\frac{64}{27}D\), und \(a<\) oder \(=\frac{4}{3}\sqrt[3]{D}\); daraus wiederum \(A''A''<\) oder \(=\frac{16}{9}\sqrt[3]{D^4}\) und \(A''<\) oder \(=\frac{4}{3}\sqrt[3]{D^2}\). Solange also \(a\) oder \(A''\) diese Grenzen noch überschreitet, muss die eine oder die andere der vorigen Reduktionen auf die Form \(f\) anwendbar sein. --- Dieser Schluss darf jedoch nicht umgekehrt werden, da es durchaus häufig
+III. Ist also \(f\) eine ternäre Form, auf die weder die erste noch die zweite Reduktion anwendbar ist, \emph{das heißt}, die durch keine von beiden in eine einfachere Form verwandelt werden kann: so gilt notwendig sowohl \(aa<\) oder \(=\frac{4}{3}A^{\prime\prime}\) als auch \(A^{\prime\prime}A^{\prime\prime}<\) oder \(=\frac{4}{3}aD\), ohne Rücksicht auf das Vorzeichen. Also ist \(a^4\) \(<\) oder \(=\frac{16}{9}A^{\prime\prime}A^{\prime\prime}\), somit \(a^4<\) oder \(=\frac{64}{27}aD\), \(a^3<\) oder \(=\frac{64}{27}D\), und \(a<\) oder \(=\frac{4}{3}\sqrt[3]{D}\); daraus wiederum \(A^{\prime\prime}A^{\prime\prime}<\) oder \(=\frac{16}{9}\sqrt[3]{D^4}\) und \(A^{\prime\prime}<\) oder \(=\frac{4}{3}\sqrt[3]{D^2}\). Solange also \(a\) oder \(A^{\prime\prime}\) diese Grenzen noch überschreitet, muss die eine oder die andere der vorigen Reduktionen auf die Form \(f\) anwendbar sein. --- Dieser Schluss darf jedoch nicht umgekehrt werden, da es durchaus häufig
 \SourceLeaf{315}
 vorkommt, dass eine ternäre Form, deren erster Koeffizient sowie der dritte Koeffizient ihrer adjungierten Form schon unter jenen Grenzen liegen, dennoch durch die eine oder die andere Reduktion weiter vereinfacht werden kann.
 

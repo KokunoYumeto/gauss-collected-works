@@ -50,23 +50,23 @@ For brevity, in what follows we shall use the notation introduced in \textit{Com
 
 \Article{3}
 
-\textsc{Problem.}\quad \textit{Let $a,\ b$ be positive integers coprime to one another, and put $[\frac12a]=a'$. Find the sum}
+\textsc{Problem.}\quad \textit{Let $a,\ b$ be positive integers coprime to one another, and put $[\frac12a]=a^{\prime}$. Find the sum}
 
 \[
-\gbr{\frac ba}+\gbr{\frac{2b}a}+\gbr{\frac{3b}a}+\gbr{\frac{4b}a}+\text{etc.}+\gbr{\frac{a'b}a}
+\gbr{\frac ba}+\gbr{\frac{2b}a}+\gbr{\frac{3b}a}+\gbr{\frac{4b}a}+\text{etc.}+\gbr{\frac{a^{\prime}b}a}
 \]
 
 \Needspace{9\baselineskip}
 \textsc{Solution.}\quad For brevity, let us denote such a sum by $\varphi(a,b)$, so that we also have
 
 \[
-\varphi(b,a)=\gbr{\frac ab}+\gbr{\frac{2a}b}+\gbr{\frac{3a}b}+\text{etc.}+\gbr{\frac{b'a}b}
+\varphi(b,a)=\gbr{\frac ab}+\gbr{\frac{2a}b}+\gbr{\frac{3a}b}+\text{etc.}+\gbr{\frac{b^{\prime}a}b}
 \]
 
-if we put $[\frac12b]=b'$. In the third proof of the fundamental theorem it was shown that, when $a$ and $b$ are odd,
+if we put $[\frac12b]=b^{\prime}$. In the third proof of the fundamental theorem it was shown that, when $a$ and $b$ are odd,
 
 \[
-\varphi(a,b)+\varphi(b,a)=a'b'
+\varphi(a,b)+\varphi(b,a)=a^{\prime}b^{\prime}
 \]
 
 By following the same method, the truth of this proposition extends easily to the case in which one of the numbers $a,\ b$ is odd, as we already indicated there. Divide $a$ by $b$, as in the method for finding the greatest common divisor of two integers, and let $\beta$ be the quotient and $c$ the remainder; then divide $b$ by $c$, and so on, obtaining the equations
@@ -91,48 +91,48 @@ Since evidently
 
 \[
 \begin{aligned}
-\gbr{\frac ab}&=\gbr{\beta+\frac cb}=\beta+\gbr{\frac cb}\\
-\gbr{\frac{2a}b}&=\gbr{2\beta+\frac{2c}b}=2\beta+\gbr{\frac{2c}b}\\
-\gbr{\frac{3a}b}&=\gbr{3\beta+\frac{3c}b}=3\beta+\gbr{\frac{3c}b}
+\gbr{\frac ab}&=\gbr{\varbeta+\frac cb}=\varbeta+\gbr{\frac cb}\\
+\gbr{\frac{2a}b}&=\gbr{2\varbeta+\frac{2c}b}=2\varbeta+\gbr{\frac{2c}b}\\
+\gbr{\frac{3a}b}&=\gbr{3\varbeta+\frac{3c}b}=3\varbeta+\gbr{\frac{3c}b}
 \end{aligned}
 \]
 
 etc.. we have
 
 \[
-\varphi(b,a)=\varphi(b,c)+\tfrac12\beta(b'b'+b')
+\varphi(b,a)=\varphi(b,c)+\tfrac12\varbeta(b^{\prime}b^{\prime}+b^{\prime})
 \]
 
 and consequently
 
 \[
-\varphi(a,b)=a'b'-\tfrac12\beta(b'b'+b')-\varphi(b,c)
+\varphi(a,b)=a^{\prime}b^{\prime}-\tfrac12\varbeta(b^{\prime}b^{\prime}+b^{\prime})-\varphi(b,c)
 \]
 
 \Needspace{10\baselineskip}
-By similar reasoning, on putting $[\frac12c]=c',\ [\frac12d]=d'\ [\frac12e]=e'$ etc., we obtain
+By similar reasoning, on putting $[\frac12c]=c^{\prime},\ [\frac12d]=d^{\prime}\ [\frac12e]=e^{\prime}$ etc., we obtain
 
 \[
 \begin{aligned}
-\varphi(b,c)&=b'c'-\tfrac12\gamma(c'c'+c')-\varphi(c,d)\\
-\varphi(c,d)&=c'd'-\tfrac12\delta(d'd'+d')-\varphi(d,e)\mathord{.}\\
-\varphi(d,e)&=d'e'-\tfrac12\varepsilon(e'e'+e')-\varphi(e,f)
+\varphi(b,c)&=b^{\prime}c^{\prime}-\tfrac12\gamma(c^{\prime}c^{\prime}+c^{\prime})-\varphi(c,d)\\
+\varphi(c,d)&=c^{\prime}d^{\prime}-\tfrac12\delta(d^{\prime}d^{\prime}+d^{\prime})-\varphi(d,e)\mathord{.}\\
+\varphi(d,e)&=d^{\prime}e^{\prime}-\tfrac12\varepsilon(e^{\prime}e^{\prime}+e^{\prime})-\varphi(e,f)
 \end{aligned}
 \]
 
 etc., as far as
 
 \[
-\varphi(k,l)=k'l'-\tfrac12\lambda(l'l'+l')-\varphi(l,1)
+\varphi(k,l)=k^{\prime}l^{\prime}-\tfrac12\lambda(l^{\prime}l^{\prime}+l^{\prime})-\varphi(l,1)
 \]
 
 Since evidently $\varphi(l,1)=0$, we obtain from this the formula
 
 \[
 \begin{aligned}
-\varphi(a,b)&=a'b'-b'c'+c'd'-d'e'+\text{etc.}\pm k'l'\\
-&\quad-\tfrac12\beta(b'b'+b')+\tfrac12\gamma(c'c'+c')-\tfrac12\delta(d'd'+d')\\
-&\quad+\tfrac12\varepsilon(e'e'+e')-\text{etc.}\mp\tfrac12\lambda(l'l'+l')
+\varphi(a,b)&=a^{\prime}b^{\prime}-b^{\prime}c^{\prime}+c^{\prime}d^{\prime}-d^{\prime}e^{\prime}+\text{etc.}\pm k^{\prime}l^{\prime}\\
+&\quad-\tfrac12\beta(b^{\prime}b^{\prime}+b^{\prime})+\tfrac12\gamma(c^{\prime}c^{\prime}+c^{\prime})-\tfrac12\delta(d^{\prime}d^{\prime}+d^{\prime})\\
+&\quad+\tfrac12\varepsilon(e^{\prime}e^{\prime}+e^{\prime})-\text{etc.}\mp\tfrac12\lambda(l^{\prime}l^{\prime}+l^{\prime})
 \end{aligned}
 \]
 
@@ -153,11 +153,11 @@ All this follows very easily from Article 4 of the third proof.
 
 \[
 \begin{array}{r|r|l}
-a=379&a'=189&\\
-b=103&b'=51&\beta=3\\
-c=70&c'=35&\gamma=1\\
-d=33&d'=16&\delta=2\\
-e=4&e'=2&\varepsilon=8
+a=379&a^{\prime}=189&\\
+b=103&b^{\prime}=51&\beta=3\\
+c=70&c^{\prime}=35&\gamma=1\\
+d=33&d^{\prime}=16&\delta=2\\
+e=4&e^{\prime}=2&\varepsilon=8
 \end{array}
 \]
 
@@ -199,8 +199,8 @@ Thus $103$ is a quadratic residue of the number $379$.
 
 To determine the relation of the number $b$ to $a$, it is not necessary to calculate the individual terms of the sum $\varphi(a,b)$; it is enough to know how many of them are odd. Our rule can therefore also be stated as follows:
 
-As above, take $a=\beta b+c,\ b=\gamma c+d,\ c=\delta d+e$ etc., until the sequence of numbers $a,\ b,\ c,\ d,\ e$ etc. reaches unity. Put $[\frac12a]=a',\ [\frac12b]=b',\ [\frac12c]=c'$ etc., and let $\mu$ count the odd numbers in the sequence $a',b',c'$ etc. that are immediately followed by an odd number. Further, let $\nu$ count the odd numbers in the sequence $\beta,\gamma,\delta$ etc. whose corresponding numbers in the sequence $b',c',d'$ etc., respectively, have the form $4n+1$ or $4n+2$. Then $b$ is a quadratic residue or a nonresidue of $a$ according as $\mu+\nu$ is even or odd, with the sole exception that, when $b$ is even and $a$ is of the form $8n+3$ or $8n+5$, the opposite rule holds.
+As above, take $a=\beta b+c,\ b=\gamma c+d,\ c=\delta d+e$ etc., until the sequence of numbers $a,\ b,\ c,\ d,\ e$ etc. reaches unity. Put $[\frac12a]=a^{\prime},\ [\frac12b]=b^{\prime},\ [\frac12c]=c^{\prime}$ etc., and let $\mu$ count the odd numbers in the sequence $a^{\prime},b^{\prime},c^{\prime}$ etc. that are immediately followed by an odd number. Further, let $\nu$ count the odd numbers in the sequence $\beta,\gamma,\delta$ etc. whose corresponding numbers in the sequence $b^{\prime},c^{\prime},d^{\prime}$ etc., respectively, have the form $4n+1$ or $4n+2$. Then $b$ is a quadratic residue or a nonresidue of $a$ according as $\mu+\nu$ is even or odd, with the sole exception that, when $b$ is even and $a$ is of the form $8n+3$ or $8n+5$, the opposite rule holds.
 
-In our example the sequence $a',b',c',d',e'$ has two instances in which an odd entry is immediately followed by an odd entry, so $\mu=2$; the sequence $\beta',\gamma',\delta',\varepsilon'$ does contain two odd numbers, but their corresponding numbers in the sequence $b',c',d',e'$ have the form $4n+3$, so $\nu=0$. Thus $\mu+\nu$ is even, and consequently $103$ is a quadratic residue of the number $379$.
+In our example the sequence $a^{\prime},b^{\prime},c^{\prime},d^{\prime},e^{\prime}$ has two instances in which an odd entry is immediately followed by an odd entry, so $\mu=2$; the sequence $\beta^{\prime},\gamma^{\prime},\delta^{\prime},\varepsilon^{\prime}$ does contain two odd numbers, but their corresponding numbers in the sequence $b^{\prime},c^{\prime},d^{\prime},e^{\prime}$ have the form $4n+3$, so $\nu=0$. Thus $\mu+\nu$ is even, and consequently $103$ is a quadratic residue of the number $379$.
 
 \BookRule{42mm}

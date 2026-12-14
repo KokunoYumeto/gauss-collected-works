@@ -117,8 +117,8 @@ Replacing only $\gamma$ by $\gamma+1$ in formula 9, however, gives
 \]
 Subtracting these formulas immediately gives 8, and interchange then gives 13. From 1 and 8 comes 4, and interchange then gives 11. Finally, 8 and 9 give 15.
 \SixthArticle{9}
-If $\alpha'-\alpha$, $\beta'-\beta$, $\gamma'-\gamma$, as well as $\alpha''-\alpha$, $\beta''-\beta$, $\gamma''-\gamma$, are integers (positive or negative), it is possible to pass from the function $F(\alpha,\beta,\gamma)$ to the function $F(\alpha',\beta',\gamma')$, and likewise from this to the function $F(\alpha'',\beta'',\gamma'')$, through a sequence of similar functions, each contiguous to the preceding and following one. Namely, first one element, for example $\alpha$, is repeatedly changed by unity until $F(\alpha,\beta,\gamma)$ becomes $F(\alpha',\beta,\gamma)$; then the second element is changed until\SourceLeaf{141}
-$F(\alpha',\beta',\gamma)$ is reached, and finally the third element is changed until $F(\alpha',\beta',\gamma')$ is reached; and likewise from this to $F(\alpha'',\beta'',\gamma'')$. Since Article 7 gives linear equations between the first, second and third functions, and in general between any three successive functions of this sequence, it is easy to see that elimination can yield a linear equation between the functions $F(\alpha,\beta,\gamma)$, $F(\alpha',\beta',\gamma')$, $F(\alpha'',\beta'',\gamma'')$. Thus, generally speaking, from two functions whose first three elements differ by integers, any other function with the same property can be derived, provided the fourth element remains the same. Here, however, it is enough for us to have established this remarkable truth in general; we do not dwell here on shortcuts by which the operations needed for this purpose can be made as brief as possible.
+If $\alpha^{\prime}-\alpha$, $\beta^{\prime}-\beta$, $\gamma^{\prime}-\gamma$, as well as $\alpha^{\prime\prime}-\alpha$, $\beta^{\prime\prime}-\beta$, $\gamma^{\prime\prime}-\gamma$, are integers (positive or negative), it is possible to pass from the function $F(\alpha,\beta,\gamma)$ to the function $F(\alpha^{\prime},\beta^{\prime},\gamma^{\prime})$, and likewise from this to the function $F(\alpha^{\prime\prime},\beta^{\prime\prime},\gamma^{\prime\prime})$, through a sequence of similar functions, each contiguous to the preceding and following one. Namely, first one element, for example $\alpha$, is repeatedly changed by unity until $F(\alpha,\beta,\gamma)$ becomes $F(\alpha^{\prime},\beta,\gamma)$; then the second element is changed until\SourceLeaf{141}
+$F(\alpha^{\prime},\beta^{\prime},\gamma)$ is reached, and finally the third element is changed until $F(\alpha^{\prime},\beta^{\prime},\gamma^{\prime})$ is reached; and likewise from this to $F(\alpha^{\prime\prime},\beta^{\prime\prime},\gamma^{\prime\prime})$. Since Article 7 gives linear equations between the first, second and third functions, and in general between any three successive functions of this sequence, it is easy to see that elimination can yield a linear equation between the functions $F(\alpha,\beta,\gamma)$, $F(\alpha^{\prime},\beta^{\prime},\gamma^{\prime})$, $F(\alpha^{\prime\prime},\beta^{\prime\prime},\gamma^{\prime\prime})$. Thus, generally speaking, from two functions whose first three elements differ by integers, any other function with the same property can be derived, provided the fourth element remains the same. Here, however, it is enough for us to have established this remarkable truth in general; we do not dwell here on shortcuts by which the operations needed for this purpose can be made as brief as possible.
 \SixthArticle{10}
 Suppose, for example, that the functions
 \[
@@ -127,80 +127,80 @@ F(\alpha,\beta,\gamma),\ F(\alpha+1,\beta+1,\gamma+1),\ F(\alpha+2,\beta+2,\gamm
 are given, and a linear equation between them is required. Let us connect them by contiguous functions as follows:
 \[
 \begin{array}{rl}
-F(\alpha,\beta,\gamma)&=F
+F(\alpha,\varbeta,\gamma)&=F
 \end{array}
 \]
 \[
 \begin{array}{rl}
-F(\alpha+1,\beta,\gamma)&=F'
+F(\alpha+1,\varbeta,\gamma)&=F^{\prime}
 \end{array}
 \]
 \[
 \begin{array}{rl}
-F(\alpha+1,\beta+1,\gamma)&=F''
+F(\alpha+1,\varbeta+1,\gamma)&=F^{\prime\prime}
 \end{array}
 \]
 \[
 \begin{array}{rl}
-F(\alpha+1,\beta+1,\gamma+1)&=F'''
+F(\alpha+1,\varbeta+1,\gamma+1)&=F^{\prime\prime\prime}
 \end{array}
 \]
 \[
 \begin{array}{rl}
-F(\alpha+2,\beta+1,\gamma+1)&=F''''
+F(\alpha+2,\varbeta+1,\gamma+1)&=F^{\prime\prime\prime\prime}
 \end{array}
 \]
 \[
 \begin{array}{rl}
-F(\alpha+2,\beta+2,\gamma+1)&=F'''''
+F(\alpha+2,\varbeta+2,\gamma+1)&=F^{\prime\prime\prime\prime\prime}
 \end{array}
 \]
 \[
 \begin{array}{rl}
-F(\alpha+2,\beta+2,\gamma+2)&=F''''''
+F(\alpha+2,\varbeta+2,\gamma+2)&=F^{\prime\prime\prime\prime\prime\prime}
 \end{array}
 \]
 We thus have five linear equations (from formulas 6, 13, 5 of Article 7):
 \[
 \begin{array}{rcl}
-\mathrm{I.}&0=&(\gamma-\alpha-1)F-(\gamma-\alpha-1-\beta)F'-\beta(1-x)F''
+\mathrm{I.}&0=&(\gamma-\alpha-1)F-(\gamma-\alpha-1-\varbeta)F^{\prime}-\varbeta(1-x)F^{\prime\prime}
 \end{array}
 \]
 \[
 \begin{array}{rcl}
-\mathrm{II.}&0=&\gamma F'-\gamma(1-x)F''-(\gamma-\alpha-1)xF'''
+\mathrm{II.}&0=&\gamma F^{\prime}-\gamma(1-x)F^{\prime\prime}-(\gamma-\alpha-1)xF^{\prime\prime\prime}
 \end{array}
 \]
 \[
 \begin{array}{rcl}
-\mathrm{III.}&0=&\gamma F''-(\gamma-\alpha-1)F'''-(\alpha+1)F''''
+\mathrm{III.}&0=&\gamma F^{\prime\prime}-(\gamma-\alpha-1)F^{\prime\prime\prime}-(\alpha+1)F^{\prime\prime\prime\prime}
 \end{array}
 \]
 \[
 \begin{array}{rcl}
-\mathrm{IV.}&0=&(\gamma-\alpha-1)F'''-(\gamma-\alpha-2-\beta)F''''-(\beta+1)(1-x)F'''''
+\mathrm{IV.}&0=&(\gamma-\alpha-1)F^{\prime\prime\prime}-(\gamma-\alpha-2-\varbeta)F^{\prime\prime\prime\prime}-(\varbeta+1)(1-x)F^{\prime\prime\prime\prime\prime}
 \end{array}
 \]
 \[
 \begin{array}{rcl}
-\mathrm{V.}&0=&(\gamma+1)F''''-(\gamma+1)(1-x)F'''''-(\gamma-\alpha-1)xF''''''
+\mathrm{V.}&0=&(\gamma+1)F^{\prime\prime\prime\prime}-(\gamma+1)(1-x)F^{\prime\prime\prime\prime\prime}-(\gamma-\alpha-1)xF^{\prime\prime\prime\prime\prime\prime}
 \end{array}
 \]
-Eliminating $F'$ from I and II gives
+Eliminating $F^{\prime}$ from I and II gives
 
 \SourceLeaf{142}
 \[
-\mathrm{VI.}\quad 0=\gamma F-\gamma(1-x)F''-(\gamma-\alpha-\beta-1)xF'''
+\mathrm{VI.}\quad 0=\gamma F-\gamma(1-x)F^{\prime\prime}-(\gamma-\alpha-\varbeta-1)xF^{\prime\prime\prime}
 \]
-Eliminating $F''$ from this and III gives
+Eliminating $F^{\prime\prime}$ from this and III gives
 \[
-\mathrm{VII.}\quad 0=\gamma F-(\gamma-\alpha-1-\beta x)F'''-(\alpha+1)(1-x)F''''
+\mathrm{VII.}\quad 0=\gamma F-(\gamma-\alpha-1-\varbeta x)F^{\prime\prime\prime}-(\alpha+1)(1-x)F^{\prime\prime\prime\prime}
 \]
-Further, eliminating $F'''''$ from IV and V gives
+Further, eliminating $F^{\prime\prime\prime\prime\prime}$ from IV and V gives
 \[
-\mathrm{VIII.}\quad 0=(\gamma+1)F'''-(\gamma+1)F''''+(\beta+1)xF''''''
+\mathrm{VIII.}\quad 0=(\gamma+1)F^{\prime\prime\prime}-(\gamma+1)F^{\prime\prime\prime\prime}+(\varbeta+1)xF^{\prime\prime\prime\prime\prime\prime}
 \]
-Eliminating $F''''$ from this and VII gives
+Eliminating $F^{\prime\prime\prime\prime}$ from this and VII gives
 \[
-\begin{aligned}&\mathrm{IX.}\quad 0=\gamma(\gamma+1)F\\&{}-(\gamma+1)(\gamma-(\alpha+\beta+1)x)F'''\\&{}-(\alpha+1)(\beta+1)x(1-x)F''''''\end{aligned}
+\begin{aligned}&\mathrm{IX.}\quad 0=\gamma(\gamma+1)F\\&{}-(\gamma+1)(\gamma-(\alpha+\varbeta+1)x)F^{\prime\prime\prime}\\&{}-(\alpha+1)(\varbeta+1)x(1-x)F^{\prime\prime\prime\prime\prime\prime}\end{aligned}
 \]

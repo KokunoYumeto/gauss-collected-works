@@ -75,7 +75,7 @@ In unserem Beispiel hängt also die Lösung der Kongruenz $x^7\equiv1$ von einer
 \[
 x^m+Ax^{m-1}+Bx^{m-2}+\dotsfour+N\equiv0\;(\text{Primzahlmodul})
 \]
-\emph{sei so beschaffen, dass nach dem Ausmultiplizieren des Produkts aus den $m$ Faktoren $x-r$, $x-r'$, $x-r''$, $x-r'''\ldots$, das $x^m+ax^{m-1}+bx^{m-2}\ldots+n$ ergebe, die Beziehungen $A\equiv a$, $B\equiv b$, $C\equiv c$ usw. modulo $p$ gelten. Dann sind die Größen $r,r',r''\ldots$ Wurzeln der gegebenen Kongruenz, und sie hat keine anderen.}
+\emph{sei so beschaffen, dass nach dem Ausmultiplizieren des Produkts aus den $m$ Faktoren $x-r$, $x-r^{\prime}$, $x-r^{\prime\prime}$, $x-r^{\prime\prime\prime}\ldots$, das $x^m+ax^{m-1}+bx^{m-2}\ldots+n$ ergebe, die Beziehungen $A\equiv a$, $B\equiv b$, $C\equiv c$ usw. modulo $p$ gelten. Dann sind die Größen $r,r^{\prime},r^{\prime\prime}\ldots$ Wurzeln der gegebenen Kongruenz, und sie hat keine anderen.}
 
 \emph{Beweis.}\quad I. Es gilt immer
 \[
@@ -84,22 +84,22 @@ x^m+Ax^{m-1}+Bx^{m-2}+\dotsfour+N\equiv0\;(\text{Primzahlmodul})
 &\qquad\equiv x^m+ax^{m-1}+bx^{m-2}+\ldots\;(\mathrm{mod.}\,p)
 \end{aligned}
 \]
-Die rechte Seite der Kongruenz wird aber $=0$, wenn man $x=r$, $x=r'$, $x=r''$ usw. setzt. Für diese Werte von $x$ wird daher die linke Seite $\equiv0\;(\mathrm{mod.}\,p)$. Damit ist der erste Teil bewiesen.
+Die rechte Seite der Kongruenz wird aber $=0$, wenn man $x=r$, $x=r^{\prime}$, $x=r^{\prime\prime}$ usw. setzt. Für diese Werte von $x$ wird daher die linke Seite $\equiv0\;(\mathrm{mod.}\,p)$. Damit ist der erste Teil bewiesen.
 
-II. Würde noch ein weiterer Wert $\rho$, der keiner der Zahlen $r,r'$ usw. kongruent ist, die gegebene Kongruenz erfüllen, so wäre
+II. Würde noch ein weiterer Wert $\rho$, der keiner der Zahlen $r,r^{\prime}$ usw. kongruent ist, die gegebene Kongruenz erfüllen, so wäre
 \[
 \begin{aligned}
 0&\equiv\rho^m+A\rho^{m-1}+B\rho^{m-2}+\ldots\\
 &\equiv\rho^m+a\rho^{m-1}+b\rho^{m-2}+\ldots\\
-&\equiv(\rho-r)(\rho-r')(\rho-r'')(\rho-r''')\ldots
+&\equiv(\rho-r)(\rho-r^{\prime})(\rho-r^{\prime\prime})(\rho-r^{\prime\prime\prime})\ldots
 \end{aligned}
 \]
-Da aber keiner der Faktoren $\rho-r$, $\rho-r'$, $\rho-r''$ usw. $\equiv0$ ist, ist es unmöglich, dass ihr Produkt $\equiv0$ ist, weil $p$ eine Primzahl ist. Außer den Wurzeln $r,r'$ usw. gibt es also keine anderen. Damit ist der zweite Teil bewiesen.
+Da aber keiner der Faktoren $\rho-r$, $\rho-r^{\prime}$, $\rho-r^{\prime\prime}$ usw. $\equiv0$ ist, ist es unmöglich, dass ihr Produkt $\equiv0$ ist, weil $p$ eine Primzahl ist. Außer den Wurzeln $r,r^{\prime}$ usw. gibt es also keine anderen. Damit ist der zweite Teil bewiesen.
 
 \Article{244}
-\textsc{Aufgabe.}\quad\emph{Es seien $r,r',r''\ldots$ unbekannte Größen, deren Anzahl $=m$, deren Summe $=\alpha$, deren Summe der Quadrate $=\beta$, deren Summe der Kuben $=\gamma\ldots$ und deren Summe der Potenzen mit Exponenten $m$ gleich $=\mu$ sei. Gegeben seien aber nicht diese Zahlen selbst, deren Anzahl ebenfalls $=m$ ist, sondern andere Zahlen $\alpha',\beta',\gamma'$ usw., die ihnen einzeln modulo $p$ kongruent sind, wobei dieser Modul eine Primzahl und $>m$ sei. Gesucht ist eine Kongruenz des Grades $m$, deren Wurzeln $r,r',r''$ usw. sind.}
+\textsc{Aufgabe.}\quad\emph{Es seien $r,r^{\prime},r^{\prime\prime}\ldots$ unbekannte Größen, deren Anzahl $=m$, deren Summe $=\alpha$, deren Summe der Quadrate $=\beta$, deren Summe der Kuben $=\gamma\ldots$ und deren Summe der Potenzen mit Exponenten $m$ gleich $=\mu$ sei. Gegeben seien aber nicht diese Zahlen selbst, deren Anzahl ebenfalls $=m$ ist, sondern andere Zahlen $\alpha^{\prime},\beta^{\prime},\gamma^{\prime}$ usw., die ihnen einzeln modulo $p$ kongruent sind, wobei dieser Modul eine Primzahl und $>m$ sei. Gesucht ist eine Kongruenz des Grades $m$, deren Wurzeln $r,r^{\prime},r^{\prime\prime}$ usw. sind.}
 
-\emph{Lösung.}\quad Man betrachte $r,r',r''$ usw. als Wurzeln einer Gleichung
+\emph{Lösung.}\quad Man betrachte $r,r^{\prime},r^{\prime\prime}$ usw. als Wurzeln einer Gleichung
 \[
 x^m+Ax^{m-1}+Bx^{m-2}+Cx^{m-3}+\ldots=0
 \]
@@ -107,12 +107,12 @@ und bestimme ihre Koeffizienten $A,B,C$ usw. nach der bekannten Methode, wobei n
 \SourceLeaf{213}
 \[
 \begin{aligned}
--A&\equiv\alpha'\\
--2B&\equiv\beta'+A\alpha'\\
--3C&\equiv\gamma'+A\beta'+B\alpha'\\
--4D&\equiv\delta'+A\gamma'+B\beta'+C\alpha'\\
+-A&\equiv\alpha^{\prime}\\
+-2B&\equiv\beta^{\prime}+A\alpha^{\prime}\\
+-3C&\equiv\gamma^{\prime}+A\beta^{\prime}+B\alpha^{\prime}\\
+-4D&\equiv\delta^{\prime}+A\gamma^{\prime}+B\beta^{\prime}+C\alpha^{\prime}\\
 &\text{usw.}\\
--mN&\equiv\mu'+A\lambda'+\text{usw.}
+-mN&\equiv\mu^{\prime}+A\lambda^{\prime}+\text{usw.}
 \end{aligned}
 \]
 \begingroup\rightskip=0pt plus2em\relax Diese Koeffizienten können nicht unbestimmt sein, weil alle Zahlen \mbox{$1,2,3\ldots m<p$}. Ich behaupte, dass die Kongruenz
@@ -121,7 +121,7 @@ x^m+Ax^{m-1}+Bx^{m-2}+\ldots+N\equiv0
 \]
 die gesuchte ist.\par\endgroup
 
-\emph{Beweis.}\quad Die Gleichung, deren Wurzeln $r,r',r'',r'''$ usw. sind, sei
+\emph{Beweis.}\quad Die Gleichung, deren Wurzeln $r,r^{\prime},r^{\prime\prime},r^{\prime\prime\prime}$ usw. sind, sei
 \[
 x^m+ax^{m-1}+bx^{m-2}+\ldots=0
 \]
@@ -139,7 +139,7 @@ Dann gilt
 \[
 a\equiv A,\quad b\equiv B,\quad c\equiv C\ \text{usw.}\;(\mathrm{mod.}\,p)
 \]
-Also sind nach dem vorigen Abschnitt die Zahlen $r,r',r''$ usw., die Wurzeln der \emph{Gleichung}
+Also sind nach dem vorigen Abschnitt die Zahlen $r,r^{\prime},r^{\prime\prime}$ usw., die Wurzeln der \emph{Gleichung}
 \[
 x^m+ax^{m-1}+bx^{m-2}+\ldots=0
 \]
@@ -170,12 +170,12 @@ $efg$ usw., so können die primitiven Wurzeln der Kongruenz $x^n\equiv1$, deren 
 
 Bevor wir diese Darstellung selbst beginnen, zeigen wir jedoch, dass die Bildung einer solchen Periode nichts Unbestimmtes enthält, obwohl sie von den beiden in gewisser Weise willkürlichen Größen $r,\rho$ abhängt. Wie auch immer diese Größen gewählt werden, kommen stets dieselben Terme in dieselbe Periode, sofern vorgeschrieben ist, wie viele Terme die Periode enthalten soll.
 
-Das Kriterium dafür, dass zwei Terme $A,B$ in derselben Periode liegen, ergibt sich daraus, dass beide in einer solchen Form $(\rho^{ke+\alpha})$ enthalten sind, also $A\equiv r^{\rho^{ke+\alpha}}$, $B\equiv r^{\rho^{k'e+\alpha}}\;(\mathrm{mod.}\,p)$. Dabei ist $r$ eine primitive Wurzel der Kongruenz $x^n\equiv1\;(\mathrm{mod.}\,p)$ und $\rho$ eine primitive Wurzel der Kongruenz $x^\lambda\equiv1\;(\mathrm{mod.}\,n)$; siehe oben.
+Das Kriterium dafür, dass zwei Terme $A,B$ in derselben Periode liegen, ergibt sich daraus, dass beide in einer solchen Form $(\rho^{ke+\alpha})$ enthalten sind, also $A\equiv r^{\rho^{ke+\alpha}}$, $B\equiv r^{\rho^{k^{\prime}e+\alpha}}\;(\mathrm{mod.}\,p)$. Dabei ist $r$ eine primitive Wurzel der Kongruenz $x^n\equiv1\;(\mathrm{mod.}\,p)$ und $\rho$ eine primitive Wurzel der Kongruenz $x^\lambda\equiv1\;(\mathrm{mod.}\,n)$; siehe oben.
 
-Zu beweisen ist: Werden anstelle der Zahlen $r,\rho$ andere, etwa $s,\sigma$, gewählt, so sind $A$ und $B$ in ähnlichen Formen $s^{\sigma^{le+\beta}}$, $s^{\sigma^{l'e+\beta}}$ enthalten.
+Zu beweisen ist: Werden anstelle der Zahlen $r,\rho$ andere, etwa $s,\sigma$, gewählt, so sind $A$ und $B$ in ähnlichen Formen $s^{\sigma^{le+\beta}}$, $s^{\sigma^{l^{\prime}e+\beta}}$ enthalten.
 
 \SourceLeaf{215}
 Es sei $s^m\equiv r\;(\mathrm{mod.}\,p)$; $\sigma^\mu\equiv\rho\;(\mathrm{mod.}\,n)$ und $m\equiv\sigma^\zeta\;(\mathrm{mod.}\,n)$, was möglich ist, weil $r,\rho$ primitive Wurzeln sind. Dabei ist $m$ zu $n$ und $\mu$ zu $\lambda$ teilerfremd (Kapitel \textsc{iii}). Durch die entsprechenden Substitutionen erhalten wir
 \[
-A\equiv s^{\sigma^{\mu ke+\mu\alpha+\zeta}},\qquad B=s^{\sigma^{\mu k'e+\mu\alpha+\zeta}}\qquad\text{Q. E. D.}
+A\equiv s^{\sigma^{\mu ke+\mu\alpha+\zeta}},\qquad B=s^{\sigma^{\mu k^{\prime}e+\mu\alpha+\zeta}}\qquad\text{Q. E. D.}
 \]

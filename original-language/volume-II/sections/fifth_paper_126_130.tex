@@ -60,7 +60,7 @@ Denique patet, si residua absolute minima $x+yi$ desiderentur, haec praecepta ea
 }
 
 % A544-P0127-D02
-Casum secundum, ubi $a,b$ non sunt inter se primi, facile ad casum praecedentem reducere licet. Sit $\lambda$ divisor communis maximus numerorum $a,b$, atque $a=\lambda a'$, $b=\lambda b'$. Denotet $F$ indefinite residuum minimum pro modulo $\lambda$, quatenus tamquam numerus complexus consideratur, i. e. exhibeat indefinite numerum talem $x+yi$, ut $x,y$ sint vel inter limites $0$ et $\lambda$, vel inter hos $-\frac12\lambda$ et $+\frac12\lambda$ (prout de residuis vel simpliciter vel absolute minimis agitur): denotet porro $F'$ indefinite residuum minimum pro modulo $a'+b'i$. Tunc erit $(a'+b'i)F+F'$ indefinite residuum minimum pro modulo $a+bi$, prodibitque systema completum horum residuorum, dum omnia $F$ cum omnibus $F'$ combinantur.
+Casum secundum, ubi $a,b$ non sunt inter se primi, facile ad casum praecedentem reducere licet. Sit $\lambda$ divisor communis maximus numerorum $a,b$, atque $a=\lambda a^{\prime}$, $b=\lambda b^{\prime}$. Denotet $F$ indefinite residuum minimum pro modulo $\lambda$, quatenus tamquam numerus complexus consideratur, i. e. exhibeat indefinite numerum talem $x+yi$, ut $x,y$ sint vel inter limites $0$ et $\lambda$, vel inter hos $-\frac12\lambda$ et $+\frac12\lambda$ (prout de residuis vel simpliciter vel absolute minimis agitur): denotet porro $F^{\prime}$ indefinite residuum minimum pro modulo $a^{\prime}+b^{\prime}i$. Tunc erit $(a^{\prime}+b^{\prime}i)F+F^{\prime}$ indefinite residuum minimum pro modulo $a+bi$, prodibitque systema completum horum residuorum, dum omnia $F$ cum omnibus $F^{\prime}$ combinantur.
 
 % A544-P0127-D03
 \Article{46}
@@ -73,12 +73,12 @@ Si duorum numerorum propositorum resolutio in factores primos praesto est, deter
 res, divisores communes maximi appellandi erunt, horumque norma erit multiplum normae cuiusvis alius divisoris communis.
 
 % A544-P0128-D02
-Si resolutio duorum numerorum propositorum in factores simplices non adest, divisor communis maximus adiumento similis algorithmi eruitur, ut pro numeris realibus. Sint $m,m'$ duo numeri propositi, formeturque per divisionem repetitam series $m'',m'''$ etc. ita, ut $m''$ sit residuum absolute minimum ipsius $m$ secundum modulum $m'$, dein $m'''$ residuum absolute minimum ipsius $m'$ secundum modulum $m''$ et sic porro. Denotando normas numerorum $m,m',m'',m'''$ etc. resp. per $p,p',p'',p'''$ etc., erit $\frac{p''}{p'}$ norma quotientis $\frac{m''}{m'}$, adeoque per definitionem residui absolute minimi certo non maior quam $\frac12$; idem valet de $\frac{p'''}{p''}$ etc. Quapropter integri reales positivi $p',p'',p'''$ etc. seriem continuo decrescentem formabunt, unde necessario tandem ad terminum $0$ pervenietur, sive, quod idem est, in serie $m,m',m'',m'''$ etc. tandem ad terminum perveniemus, qui praecedentem absque residuo metitur. Sit hic $m^{(n+1)}$, statuamusque
+Si resolutio duorum numerorum propositorum in factores simplices non adest, divisor communis maximus adiumento similis algorithmi eruitur, ut pro numeris realibus. Sint $m,m^{\prime}$ duo numeri propositi, formeturque per divisionem repetitam series $m^{\prime\prime},m^{\prime\prime\prime}$ etc. ita, ut $m^{\prime\prime}$ sit residuum absolute minimum ipsius $m$ secundum modulum $m^{\prime}$, dein $m^{\prime\prime\prime}$ residuum absolute minimum ipsius $m^{\prime}$ secundum modulum $m^{\prime\prime}$ et sic porro. Denotando normas numerorum $m,m^{\prime},m^{\prime\prime},m^{\prime\prime\prime}$ etc. resp. per $p,p^{\prime},p^{\prime\prime},p^{\prime\prime\prime}$ etc., erit $\frac{p^{\prime\prime}}{p^{\prime}}$ norma quotientis $\frac{m^{\prime\prime}}{m^{\prime}}$, adeoque per definitionem residui absolute minimi certo non maior quam $\frac12$; idem valet de $\frac{p^{\prime\prime\prime}}{p^{\prime\prime}}$ etc. Quapropter integri reales positivi $p^{\prime},p^{\prime\prime},p^{\prime\prime\prime}$ etc. seriem continuo decrescentem formabunt, unde necessario tandem ad terminum $0$ pervenietur, sive, quod idem est, in serie $m,m^{\prime},m^{\prime\prime},m^{\prime\prime\prime}$ etc. tandem ad terminum perveniemus, qui praecedentem absque residuo metitur. Sit hic $m^{(n+1)}$, statuamusque
 \[
 \begin{aligned}
-m&=km'+m''\\
-m'&=k'm''+m'''\\
-m''&=k''m'''+m''''
+m&=km^{\prime}+m^{\prime\prime}\\
+m^{\prime}&=k^{\prime}m^{\prime\prime}+m^{\prime\prime\prime}\\
+m^{\prime\prime}&=k^{\prime\prime}m^{\prime\prime\prime}+m^{\prime\prime\prime\prime}
 \end{aligned}
 \]
 etc. usque ad
@@ -87,67 +87,67 @@ m^{(n)}=k^{(n)}m^{(n+1)}
 \]
 
 % A544-P0128-D03
-Percurrendo has aequationes ordine inverso, elucet, $m^{(n+1)}$ singulos terminos praecedentes $m^{(n)}\dotsfour m'',m',m$ metiri; percurrendo autem easdem aequationes ordine directo, manifestum est, quemvis divisorem communem numerorum $m,m'$ etiam metiri singulos sequentes. Conclusio prior docet, $m^{(n+1)}$ esse divisorem communem numerorum $m,m'$; posterior autem, hunc divisorem esse maximum.
+Percurrendo has aequationes ordine inverso, elucet, $m^{(n+1)}$ singulos terminos praecedentes $m^{(n)}\dotsfour m^{\prime\prime},m^{\prime},m$ metiri; percurrendo autem easdem aequationes ordine directo, manifestum est, quemvis divisorem communem numerorum $m,m^{\prime}$ etiam metiri singulos sequentes. Conclusio prior docet, $m^{(n+1)}$ esse divisorem communem numerorum $m,m^{\prime}$; posterior autem, hunc divisorem esse maximum.
 
 % A544-P0128-D04
-Ceterum quoties residuum ultimum $m^{(n+1)}$ alicui quatuor unitatum $1,-1,i,-i$ aequale evadit, hoc indicium erit, $m$ et $m'$ inter se primos esse.
+Ceterum quoties residuum ultimum $m^{(n+1)}$ alicui quatuor unitatum $1,-1,i,-i$ aequale evadit, hoc indicium erit, $m$ et $m^{\prime}$ inter se primos esse.
 
 % A544-P0128-D05
 \Article{47}
-Si aequationes art. praec., omissa ultima, ita combinantur, ut $m'',\allowbreak m''',\allowbreak m''''\dotsfour\allowbreak m^{(n)}$ eliminentur, orietur aequatio talis
+Si aequationes art. praec., omissa ultima, ita combinantur, ut $m^{\prime\prime},\allowbreak m^{\prime\prime\prime},\allowbreak m^{\prime\prime\prime\prime}\dotsfour\allowbreak m^{(n)}$ eliminentur, orietur aequatio talis
 \[
-m^{(n+1)}=hm+h'm'
+m^{(n+1)}=hm+h^{\prime}m^{\prime}
 \]
 \SourceLeaf{129}%
 % A544-P0129-D01
-ubi $h,h'$ erunt integri, et quidem, si designatione in \emph{Disquiss. Ar.} art. 27 introducta uti placet
+ubi $h,h^{\prime}$ erunt integri, et quidem, si designatione in \emph{Disquiss. Ar.} art. 27 introducta uti placet
 \[
 \begin{aligned}
-h&=\pm[k',k'',k'''\dotsfour k^{(n-1)}]\\
-&=\pm[k^{(n-1)},k^{(n-2)}\dotsfour k'',k']\\
-h'&=\mp[k,k',k'',k'''\dotsfour k^{(n-1)}]\\
-&=\mp[k^{(n-1)},k^{(n-2)}\dotsfour k'',k',k]
+h&=\pm[k^{\prime},k^{\prime\prime},k^{\prime\prime\prime}\dotsfour k^{(n-1)}]\\
+&=\pm[k^{(n-1)},k^{(n-2)}\dotsfour k^{\prime\prime},k^{\prime}]\\
+h^{\prime}&=\mp[k,k^{\prime},k^{\prime\prime},k^{\prime\prime\prime}\dotsfour k^{(n-1)}]\\
+&=\mp[k^{(n-1)},k^{(n-2)}\dotsfour k^{\prime\prime},k^{\prime},k]
 \end{aligned}
 \]
 valentibus signis superioribus vel inferioribus, prout $n$ par est vel impar. Hoc theorema ita enunciamus:
 
 % A544-P0129-D02
-\emph{Divisor communis maximus duorum numerorum complexorum $m,m'$ redigi potest ad formam $hm+h'm'$, ita ut $h,h'$ sint integri.}
+\emph{Divisor communis maximus duorum numerorum complexorum $m,m^{\prime}$ redigi potest ad formam $hm+h^{\prime}m^{\prime}$, ita ut $h,h^{\prime}$ sint integri.}
 
 % A544-P0129-D03
-Manifesto enim hoc non solum de eo divisore communi maximo valet, ad quem algorithmus art. praec. deduxit, sed etiam de tribus illi associatis, pro quibus loco coëfficientium $h,h'$ accipere oportebit vel hos $hi,h'i$ vel $-h,-h'$, vel $-hi,-h'i$.
+Manifesto enim hoc non solum de eo divisore communi maximo valet, ad quem algorithmus art. praec. deduxit, sed etiam de tribus illi associatis, pro quibus loco coëfficientium $h,h^{\prime}$ accipere oportebit vel hos $hi,h^{\prime}i$ vel $-h,-h^{\prime}$, vel $-hi,-h^{\prime}i$.
 
 % A544-P0129-D04
-Quoties itaque numeri $m,m'$ inter se primi sunt, satisfieri poterit aequationi
+Quoties itaque numeri $m,m^{\prime}$ inter se primi sunt, satisfieri poterit aequationi
 \[
-1=hm+h'm'
+1=hm+h^{\prime}m^{\prime}
 \]
 
 % A544-P0129-D05
-Propositi sint e. g. numeri $31+6i=m$, $11-20i=m'$. Hic invenimus
+Propositi sint e. g. numeri $31+6i=m$, $11-20i=m^{\prime}$. Hic invenimus
 \[
 \begin{aligned}
-k&=i,&m''&=+11-5i\\
-k'&=+1-i,&m'''&=+5-4i\\
-k''&=+2,&m''''&=+1+3i\\
-k'''&=-1-2i,&m'''''&=+i\\
-k''''&=+3-i
+k&=i,&m^{\prime\prime}&=+11-5i\\
+k^{\prime}&=+1-i,&m^{\prime\prime\prime}&=+5-4i\\
+k^{\prime\prime}&=+2,&m^{\prime\prime\prime\prime}&=+1+3i\\
+k^{\prime\prime\prime}&=-1-2i,&m^{\prime\prime\prime\prime\prime}&=+i\\
+k^{\prime\prime\prime\prime}&=+3-i
 \end{aligned}
 \]
 atque hinc
 \[
 \begin{aligned}
-[k',k'',k''']&=-6-5i\\
-[k,k',k'',k''']&=+4-10i
+[k^{\prime},k^{\prime\prime},k^{\prime\prime\prime}]&=-6-5i\\
+[k,k^{\prime},k^{\prime\prime},k^{\prime\prime\prime}]&=+4-10i
 \end{aligned}
 \]
 et proin
 \[
-m'''''=i=(6+5i)m+(4-10i)m'
+m^{\prime\prime\prime\prime\prime}=i=(6+5i)m+(4-10i)m^{\prime}
 \]
 nec non
 \[
-1=(5-6i)m+(-10-4i)m'
+1=(5-6i)m+(-10-4i)m^{\prime}
 \]
 quod calculo instituto confirmatur.
 
@@ -159,7 +159,7 @@ Per praecedentia omnia, quae ad theoriam congruentiarum primi gradus in arithmet
 essentialiter non differat ab ea, quae pro arithmetica numerorum realium locum habet, atque in \emph{Disquisitionibus Arithmeticis} copiose exposita est, praecipua momenta hic adscripsisse sufficiet.
 
 % A544-P0130-D02
-I. Congruentia $mt\equiv1\ (\mathrm{mod.}\ m')$ aequivalet aequationi indeterminatae $mt+m'u=1$, et si huic satisfit per valores $t=h,u=h'$, illius solutio generaliter exhibetur per $t\equiv h(\mathrm{mod.}\ m')$: conditio autem solubilitatis est, ut modulus $m'$ cum coëfficiente $m$ divisorem communem non habeat.
+I. Congruentia $mt\equiv1\ (\mathrm{mod.}\ m^{\prime})$ aequivalet aequationi indeterminatae $mt+m^{\prime}u=1$, et si huic satisfit per valores $t=h,u=h^{\prime}$, illius solutio generaliter exhibetur per $t\equiv h(\mathrm{mod.}\ m^{\prime})$: conditio autem solubilitatis est, ut modulus $m^{\prime}$ cum coëfficiente $m$ divisorem communem non habeat.
 
 % A544-P0130-D03
 II. Solutio congruentiae $ax+b\equiv c(\mathrm{mod.}\ M)$ in casu eo, ubi $a,M$ sunt inter se primi, pendet a solutione huius

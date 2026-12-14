@@ -9,44 +9,44 @@ as $m$ grows without bound, that is, the average number of representations of an
 \]
 A second expression for this same limit can be derived in several ways from the nature of the number $(m)=\epsilon f(m)$ of representations of the number $m$, determined above. The surviving fragments (I, arts. 7, 8; III and IV) suggest that the author's first approach was as follows.
 
-Let $\theta(m)$ be any function of the positive integer $m$, and $p$ any prime. From $\theta(m)$ one can always derive a new function $\theta'(m)$ whose value is independent of whether, and how often, $p$ occurs as a factor in $m$, and which, whenever $p$ does not divide $m$, agrees with $\theta(m)$. Such a function is obtained by putting $\theta'(m)=\theta\left(\frac m{p^\pi}\right)$, where $p^\pi$ denotes the highest power dividing $m$ with base $p$; one may say that the function $\theta'(m)$ arises from $\theta(m)$ by elimination of the prime $p$. If in this way from $f(m)$ one forms a new function $f'(m)$ by eliminating the prime $2$, then forms $f''(m)$ from it by eliminating $3$, and so on, each successive function will have a more regular course than its predecessors. If the primes are eliminated one after another in increasing order, such a function
+Let $\theta(m)$ be any function of the positive integer $m$, and $p$ any prime. From $\theta(m)$ one can always derive a new function $\theta^{\prime}(m)$ whose value is independent of whether, and how often, $p$ occurs as a factor in $m$, and which, whenever $p$ does not divide $m$, agrees with $\theta(m)$. Such a function is obtained by putting $\theta^{\prime}(m)=\theta\left(\frac m{p^\pi}\right)$, where $p^\pi$ denotes the highest power dividing $m$ with base $p$; one may say that the function $\theta^{\prime}(m)$ arises from $\theta(m)$ by elimination of the prime $p$. If in this way from $f(m)$ one forms a new function $f^{\prime}(m)$ by eliminating the prime $2$, then forms $f^{\prime\prime}(m)$ from it by eliminating $3$, and so on, each successive function will have a more regular course than its predecessors. If the primes are eliminated one after another in increasing order, such a function
 \SourceLeaf{305}
-$\theta(m)$ will, for infinitely many values of $m$, have the value $f(1)=1$, in particular for all values of $m$ smaller than the last prime eliminated. Continuing this process indefinitely brings one ever closer to the function $f^\infty(m)$, which for all values of $m$ has the value $1$, and whose average value therefore also $=1$. If it is possible to express the average value of any function $\theta(m)$ in terms of that of its successor $\theta'(m)$, it will also be possible to find the average value of $f(m)$ through an infinite chain of operations.
+$\theta(m)$ will, for infinitely many values of $m$, have the value $f(1)=1$, in particular for all values of $m$ smaller than the last prime eliminated. Continuing this process indefinitely brings one ever closer to the function $f^\infty(m)$, which for all values of $m$ has the value $1$, and whose average value therefore also $=1$. If it is possible to express the average value of any function $\theta(m)$ in terms of that of its successor $\theta^{\prime}(m)$, it will also be possible to find the average value of $f(m)$ through an infinite chain of operations.
 
-If $p$ is the prime whose elimination produces $\theta'(m)$ from $\theta(m)$, then $\theta(m)=\theta'(m)f(p^\pi)$, where $p^\pi$ again denotes the highest power dividing $m$ with base $p$. When $p$ does not divide $2D$, this readily gives
+If $p$ is the prime whose elimination produces $\theta^{\prime}(m)$ from $\theta(m)$, then $\theta(m)=\theta^{\prime}(m)f(p^\pi)$, where $p^\pi$ again denotes the highest power dividing $m$ with base $p$. When $p$ does not divide $2D$, this readily gives
 \[
-\theta'(m)=\theta(mp)-\left(\frac{-D}p\right)\theta(m)
+\theta^{\prime}(m)=\theta(mp)-\left(\frac{-D}p\right)\theta(m)
 \]
 Writing for brevity
 \[
 \begin{aligned}
 \Theta(m)&=\theta(1)+\theta(2)+\ldots+\theta(m)\\
-\Theta'(m)&=\theta'(1)+\theta'(2)+\ldots+\theta(m)
+\Theta^{\prime}(m)&=\theta^{\prime}(1)+\theta^{\prime}(2)+\ldots+\theta(m)
 \end{aligned}
 \]
 one obtains
 \[
-\Theta'(mp)=\Theta(mp)-\left(\frac{-D}p\right)\Theta(m)
+\Theta^{\prime}(mp)=\Theta(mp)-\left(\frac{-D}p\right)\Theta(m)
 \]
-and hence, using $\omega,\omega'$ for the respective average values of the functions $\theta(m),\theta'(m)$,
+and hence, using $\omega,\omega^{\prime}$ for the respective average values of the functions $\theta(m),\theta^{\prime}(m)$,
 \[
-\omega=\frac{\omega'}{1-\left(\frac{-D}p\right)\frac1p}
+\omega=\frac{\omega^{\prime}}{1-\left(\frac{-D}p\right)\frac1p}
 \]
 
-If, however, the prime $p$ divides $2D$, the functions $\theta(m)$ and $\theta'(m)$ no longer have so simple a relation in general; nevertheless, a similar argument readily gives $\omega=\omega'$ in this case. The relation between $\omega$ and $\omega'$ can also be derived in both cases as follows. Put
+If, however, the prime $p$ divides $2D$, the functions $\theta(m)$ and $\theta^{\prime}(m)$ no longer have so simple a relation in general; nevertheless, a similar argument readily gives $\omega=\omega^{\prime}$ in this case. The relation between $\omega$ and $\omega^{\prime}$ can also be derived in both cases as follows. Put
 \[
 \vartheta(m)=\Sigma\theta(\mu)
 \]
-where the sum extends over all numbers $\mu$ that are not divisible by $p$ and are no greater than $m$. Denote by $m',m'',m'''\ldots$, respectively, the greatest integers contained in $\frac mp,\frac{m'}p,\frac{m''}p\ldots$. Then
+where the sum extends over all numbers $\mu$ that are not divisible by $p$ and are no greater than $m$. Denote by $m^{\prime},m^{\prime\prime},m^{\prime\prime\prime}\ldots$, respectively, the greatest integers contained in $\frac mp,\frac{m^{\prime}}p,\frac{m^{\prime\prime}}p\ldots$. Then
 \[
 \begin{aligned}
-\Theta(m)&=\vartheta(m)+\vartheta(m')f(p)+\vartheta(m'')f(pp)+\vartheta(m''')f(p^3)+\ldots\\
-\Theta'(m)&=\vartheta(m)+\vartheta(m')+\vartheta(m'')+\vartheta(m''')+\ldots
+\Theta(m)&=\vartheta(m)+\vartheta(m^{\prime})f(p)+\vartheta(m^{\prime\prime})f(pp)+\vartheta(m^{\prime\prime\prime})f(p^3)+\ldots\\
+\Theta^{\prime}(m)&=\vartheta(m)+\vartheta(m^{\prime})+\vartheta(m^{\prime\prime})+\vartheta(m^{\prime\prime\prime})+\ldots
 \end{aligned}
 \]
 and this gives
 \[
-\frac\omega{\omega'}=(1-\tfrac1p)\{1+\frac{f(p)}p+\frac{f(pp)}{pp}+\frac{f(p^3)}{p^8}+\ldots\}
+\frac\omega{\omega^{\prime}}=(1-\tfrac1p)\{1+\frac{f(p)}p+\frac{f(pp)}{pp}+\frac{f(p^3)}{p^8}+\ldots\}
 \]
 in agreement with the result found above (compare the note on III and IV).
 

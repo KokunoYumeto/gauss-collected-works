@@ -2,8 +2,8 @@
 % A544-P0341-D01
 \begin{list}{}{\setlength{\labelwidth}{9em}\setlength{\leftmargin}{9.5em}}
 \item[$\alpha=-(\Upsilon\overline{\overline\lambda}+1)=-\Upsilon l$] für alle auf dieser Grenze, die in entgegengesetztem Sinne laufen
-\item[$\alpha=\Upsilon l$] für alle Grenzligaturen innerhalb $\Omega'$, deren Richtung auf $0$ zugeht
-\item[$\alpha=-\Upsilon l+1$] für alle Grenzligaturen innerhalb $\Omega'$, deren Richtung von $0$ abwärts geht.
+\item[$\alpha=\Upsilon l$] für alle Grenzligaturen innerhalb $\Omega^{\prime}$, deren Richtung auf $0$ zugeht
+\item[$\alpha=-\Upsilon l+1$] für alle Grenzligaturen innerhalb $\Omega^{\prime}$, deren Richtung von $0$ abwärts geht.
 \end{list}
 
 % A544-P0341-D02
@@ -31,17 +31,17 @@ In sofern $aa+bb$ ungerade ist, wird $aa+bb$ von der Form $4n+1$ sein. Den klein
 % A544-P0342-D01
 \[
 \begin{array}{lcll}
-\text{die zweite}&f'&\text{wo }x>\tfrac12,&y<\tfrac12\\
-\text{dritte}&f''&x>\tfrac12,&y>\tfrac12\\
-\text{vierte}&f'''&x<\tfrac12,&y>\tfrac12
+\text{die zweite}&f^{\prime}&\text{wo }x>\tfrac12,&y<\tfrac12\\
+\text{dritte}&f^{\prime\prime}&x>\tfrac12,&y>\tfrac12\\
+\text{vierte}&f^{\prime\prime\prime}&x<\tfrac12,&y>\tfrac12
 \end{array}
 \]
 Man erhält alle Reste
 \[
 \begin{array}{rcl}
-f'&\text{aus}&if+m\\
-f''&\text{aus}&-f+(1+i)m\\
-f'''&\text{aus}&-if+im
+f^{\prime}&\text{aus}&if+m\\
+f^{\prime\prime}&\text{aus}&-f+(1+i)m\\
+f^{\prime\prime\prime}&\text{aus}&-if+im
 \end{array}
 \]
 
@@ -59,24 +59,24 @@ Man multiplicire alle Zahlen $f$ mit $M$, und suche deren kleinste Reste nach de
 \[
 \begin{array}{cll}
 \alpha&\text{zu }f&\text{gehörig}\\
-\beta&f'&\\
-\gamma&f''&\\
-\delta&f'''&
+\beta&f^{\prime}&\\
+\gamma&f^{\prime\prime}&\\
+\delta&f^{\prime\prime\prime}&
 \end{array}
 \]
 so ist $\varepsilon\equiv\beta+2\gamma+3\delta\ (\mathrm{mod.}\ 4)$.
 
 \SourceLeaf{343}%
 % A544-P0343-D01
-Beweis. Der Inbegriff derjenigen Zahlen aus $f$, deren Producte mit $M$ Reste zu $f$ gehörig geben, sei $g$; der Inbegriff derjenigen, deren Producte Reste aus $f'$ geben, sei $g'$, und ebenso $g''\pdot g'''$; so werden die kleinsten Reste von
+Beweis. Der Inbegriff derjenigen Zahlen aus $f$, deren Producte mit $M$ Reste zu $f$ gehörig geben, sei $g$; der Inbegriff derjenigen, deren Producte Reste aus $f^{\prime}$ geben, sei $g^{\prime}$, und ebenso $g^{\prime\prime}\pdot g^{\prime\prime\prime}$; so werden die kleinsten Reste von
 \[
--ig'M,\quad -g''M,\quad ig'''M
+-ig^{\prime}M,\quad -g^{\prime\prime}M,\quad ig^{\prime\prime\prime}M
 \]
 alle in $f$ enthalten, und sowohl unter sich als von den kleinsten Resten der Producte $gM$ verschieden sein, folglich das Product aus allen
 \[
-gM,\quad -ig'M,\quad -g''M,\quad +ig'''M
+gM,\quad -ig^{\prime}M,\quad -g^{\prime\prime}M,\quad +ig^{\prime\prime\prime}M
 \]
-dem Producte aller $f$ congruent sein, mithin auch dem Producte aller $g,g',g'',g'''$. Jenes Product ist aber gleich dem Producte aus allen $g,g',g'',g'''$ in
+dem Producte aller $f$ congruent sein, mithin auch dem Producte aller $g,g^{\prime},g^{\prime\prime},g^{\prime\prime\prime}$. Jenes Product ist aber gleich dem Producte aus allen $g,g^{\prime},g^{\prime\prime},g^{\prime\prime\prime}$ in
 \[
 M^{\alpha}\pdot(-iM)^{\beta}\pdot(-M)^{\gamma}\pdot(iM)^{\delta}
 \]
@@ -91,7 +91,7 @@ woraus der Lehrsatz von selbst folgt.
 
 % A544-P0343-D02
 \Article{5}
-Die Entscheidung, ob der kleinste Rest einer Zahl $N$ nach dem Modulus $m$ zur Classe $f,f',f''$ oder $f'''$ gehöre, ist leicht. Ist nemlich $\omega$ die in $\frac{N}{m}$ enthaltene ganze Zahl, so wird jener Rest $=N-\omega m$ sein, und also zu $f,f',f''$ gehören, jenachdem
+Die Entscheidung, ob der kleinste Rest einer Zahl $N$ nach dem Modulus $m$ zur Classe $f,f^{\prime},f^{\prime\prime}$ oder $f^{\prime\prime\prime}$ gehöre, ist leicht. Ist nemlich $\omega$ die in $\frac{N}{m}$ enthaltene ganze Zahl, so wird jener Rest $=N-\omega m$ sein, und also zu $f,f^{\prime},f^{\prime\prime}$ gehören, jenachdem
 \[
 \frac{N}{m}-\omega=x+iy
 \]
@@ -115,7 +115,7 @@ ist. In diesen $4$ Fällen wird der Reihe nach die in $\frac{2N}{m}$ enthaltene 
 2\omega+i
 \end{array}
 \]
-Hieraus ist klar, dass der kleinste Rest von $N$ nach dem Modulus $m$ zu $f,f',f'',f'''$ gehören werde, je nachdem die in $\frac{2N}{m}$ enthaltene ganze Zahl $=\xi+\eta i$ gesetzt
+Hieraus ist klar, dass der kleinste Rest von $N$ nach dem Modulus $m$ zu $f,f^{\prime},f^{\prime\prime},f^{\prime\prime\prime}$ gehören werde, je nachdem die in $\frac{2N}{m}$ enthaltene ganze Zahl $=\xi+\eta i$ gesetzt
 \[
 \begin{array}{ll}
 \xi\ \text{gerade}&\eta\ \text{gerade}\\
@@ -139,11 +139,11 @@ wo $[\frac{2fM}{m}]=x+yi$, $n=0$ zu setzen ist, wenn $x$ gerade $y$ gerade
 3&x\ \text{gerade}&y\ \text{ungerade}
 \end{array}
 \]
-Kürze halber wollen wir $n$ durch die Characteristik $\Theta$ bezeichnen, $n=\Theta\frac{2fM}{m}$\begingroup\renewcommand{\thefootnote}{*)}\footnote{Um zu entscheiden, in welche Classe $M$ in Beziehung auf $m$ gehört, wählt man diejenigen Werthe von $k$ (unter den Zahlen $1,2,3\ldots p-1$) aus, wodurch $[\frac{2km'M}{p}]$ gerade wird, und addirt $-\Sigma[\frac{2km'}{p}]^2$ Nimmt man $k$ nur bis $\frac12p$, so hat man zu summiren
+Kürze halber wollen wir $n$ durch die Characteristik $\Theta$ bezeichnen, $n=\Theta\frac{2fM}{m}$\begingroup\renewcommand{\thefootnote}{*)}\footnote{Um zu entscheiden, in welche Classe $M$ in Beziehung auf $m$ gehört, wählt man diejenigen Werthe von $k$ (unter den Zahlen $1,2,3\ldots p-1$) aus, wodurch $[\frac{2km^{\prime}M}{p}]$ gerade wird, und addirt $-\Sigma[\frac{2km^{\prime}}{p}]^2$ Nimmt man $k$ nur bis $\frac12p$, so hat man zu summiren
 \[
--\Sigma\{[\frac{2km'M}{p}]^2+[\frac{2km'}{p}]^2\}
+-\Sigma\{[\frac{2km^{\prime}M}{p}]^2+[\frac{2km^{\prime}}{p}]^2\}
 \]
-für diejenigen Werthe von $[\frac{2km'M}{p}]$ die durch $1+i$ theilbar sind.}\endgroup.
+für diejenigen Werthe von $[\frac{2km^{\prime}M}{p}]$ die durch $1+i$ theilbar sind.}\endgroup.
 
 \SourceLeaf{345}%
 % A544-P0345-D01
@@ -151,16 +151,16 @@ für diejenigen Werthe von $[\frac{2km'M}{p}]$ die durch $1+i$ theilbar sind.}\e
 Diese Regel ist allgemein, was für eine Zahl auch $M$ bedeute. Für den Fall, der zunächst den Gegenstand unserer Untersuchung ausmachen soll, wo $M$ ungerade und von der Form $1+(2+2i)N$ vorausgesetzt wird, ist eine etwas abgeänderte Vorschrift zweckmässiger.
 
 % A544-P0345-D02
-Man denke sich die Zahlen $f$ wiederum in $4$ Classen zerlegt; in die erste setzt man die $(h)$, deren Doppeltes sich auch noch in $f$ findet; in die zweite $h'$ zählen wir die, deren Doppelte $2h'$ zu $f'$ gehören, und ebenso $h''$ und $h'''$ bedeuten diejenigen, deren Doppelte zu $f''$ und $f'''$ gehören. Es ist also der Decident $\varepsilon$
+Man denke sich die Zahlen $f$ wiederum in $4$ Classen zerlegt; in die erste setzt man die $(h)$, deren Doppeltes sich auch noch in $f$ findet; in die zweite $h^{\prime}$ zählen wir die, deren Doppelte $2h^{\prime}$ zu $f^{\prime}$ gehören, und ebenso $h^{\prime\prime}$ und $h^{\prime\prime\prime}$ bedeuten diejenigen, deren Doppelte zu $f^{\prime\prime}$ und $f^{\prime\prime\prime}$ gehören. Es ist also der Decident $\varepsilon$
 \[
-\varepsilon=\Sigma\Theta\frac{2hM}{m}+\Sigma\Theta\frac{2h'M}{m}+\Sigma\Theta\frac{2h''M}{m}+\Sigma\Theta\frac{2h'''M}{m}
+\varepsilon=\Sigma\Theta\frac{2hM}{m}+\Sigma\Theta\frac{2h^{\prime}M}{m}+\Sigma\Theta\frac{2h^{\prime\prime}M}{m}+\Sigma\Theta\frac{2h^{\prime\prime\prime}M}{m}
 \]
-Den Complexus aller $2h$ und $-2h''+(1+i)m$ nennen wir $H$
+Den Complexus aller $2h$ und $-2h^{\prime\prime}+(1+i)m$ nennen wir $H$
 
-den von allen $-i(2h'-m)$ und $i(2h'''-im)$ nennen wir $H'$
+den von allen $-i(2h^{\prime}-m)$ und $i(2h^{\prime\prime\prime}-im)$ nennen wir $H^{\prime}$
 
 % A544-P0345-D03
-$H$ und $H'$ umfassen also alle $f$, jene sind die geraden, diese die ungeraden.
+$H$ und $H^{\prime}$ umfassen also alle $f$, jene sind die geraden, diese die ungeraden.
 
 Ferner sind folgende Relationen in Anwendung zu bringen
 \[
@@ -176,17 +176,17 @@ Ferner sind folgende Relationen in Anwendung zu bringen
 folglich
 \[
 \begin{aligned}
-\Theta\frac{(-2h'i+mi)M}{m}&=3-\Theta\frac{-2h'iM}{m}=-\Theta\frac{2h'M}{m}\\
-\Theta\frac{(-2h''+m(1+i))M}{m}&=2+\Theta\frac{-2h''M}{m}=\Theta\frac{2h''M}{m}\\
-\Theta\frac{(2h'''i+m)M}{m}&=1-\Theta\frac{2h'''iM}{m}=-\Theta\frac{2h'''M}{m}
+\Theta\frac{(-2h^{\prime}i+mi)M}{m}&=3-\Theta\frac{-2h^{\prime}iM}{m}=-\Theta\frac{2h^{\prime}M}{m}\\
+\Theta\frac{(-2h^{\prime\prime}+m(1+i))M}{m}&=2+\Theta\frac{-2h^{\prime\prime}M}{m}=\Theta\frac{2h^{\prime\prime}M}{m}\\
+\Theta\frac{(2h^{\prime\prime\prime}i+m)M}{m}&=1-\Theta\frac{2h^{\prime\prime\prime}iM}{m}=-\Theta\frac{2h^{\prime\prime\prime}M}{m}
 \end{aligned}
 \]
 und
 \[
 \begin{aligned}
-\varepsilon={}&\Sigma\Theta\frac{2hM}{m}-\Theta\frac{(-2h'i+mi)M}{m}\\
-&+\Theta\frac{(-2h''+m(1+i))M}{m}-\Theta\frac{(2h'''i+m)M}{m}\\
-={}&\Sigma\Theta\frac{HM}{m}-\Sigma\Theta\frac{H'M}{m}
+\varepsilon={}&\Sigma\Theta\frac{2hM}{m}-\Theta\frac{(-2h^{\prime}i+mi)M}{m}\\
+&+\Theta\frac{(-2h^{\prime\prime}+m(1+i))M}{m}-\Theta\frac{(2h^{\prime\prime\prime}i+m)M}{m}\\
+={}&\Sigma\Theta\frac{HM}{m}-\Sigma\Theta\frac{H^{\prime}M}{m}
 \end{aligned}
 \]
 
