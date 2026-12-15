@@ -4,7 +4,7 @@ Original-language LaTeX editions and modern English and German translations of G
 
 **Read in translation:** [English collection — 4999 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-english-german-2026-11-11g/Gauss_Collected_English.pdf) · [German collection — 5146 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-english-german-2026-11-11g/Gauss_Werke_Deutsch.pdf)
 
-**Second pass (December 2026).** The sources of Volumes I–IV now carry the corrections of the second pass's run C3 (13 December 2026), which checked every place marked for a second look against the scans: see [second-pass/C3](second-pass/C3/README.md). The readers of Volumes I–IV linked below, and both collections, were rebuilt from these sources on 14 December 2026. Volume VI's second pass is on the branch [second-pass-c3](https://github.com/KokunoYumeto/gauss-collected-works/tree/second-pass-c3) until it is finished.
+**Second pass (December 2026).** The sources of Volumes I–IV, VI and VIII now carry the corrections of the second pass (runs C3 and C4, 13–14 December 2026), which checked every place of these volumes marked for a second look against the scans, 653 places in all: see [second-pass/C3](second-pass/C3/README.md) and [second-pass/C4](second-pass/C4/README.md). The readers of Volumes I–IV linked below, and both collections, were rebuilt from the sources of 14 December 2026. The reader of Volume III lacks one correction made after that (the exponent 2/3 on printed page 485), and the readers of Volumes VI and VIII linked below still have the text from before the second pass; rebuilt readers follow.
 
 ## On Hexagon
 

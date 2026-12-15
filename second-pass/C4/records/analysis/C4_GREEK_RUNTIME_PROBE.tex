@@ -1,0 +1,16 @@
+\documentclass{article}
+\usepackage[LGR,T1]{fontenc}
+\usepackage{lmodern,textalpha}
+\usepackage{amsmath,amssymb,graphicx}
+\input{glyphtounicode}\pdfgentounicode=1
+\input{GAUSS_HEXAGON_FORM/pipeline/glyphs/wasy_tounicode.tex}
+\newcommand{\W}[1]{{\usefont{U}{wasy}{m}{n}\char#1\relax}}
+\begin{document}
+Greek text: {\fontencoding{LGR}\selectfont ἄνθρωπος ἥλιος βῆτα αβγδ}.
+
+Approximate latitude text beta: {\fontencoding{LGR}\selectfont β}.
+
+Signs: \W{19} \W{20} \W{87} \W{88} \W{38} \W{39} \W{93} \W{96} \W{101} \W{37}.
+
+Small signs: \( x_{\text{\W{19}\W{20}\W{88}\W{39}}}\quad x^{\text{\W{93}\W{96}\W{101}\W{37}}}\).
+\end{document}

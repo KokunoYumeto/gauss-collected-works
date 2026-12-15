@@ -1,0 +1,85 @@
+{
+  "UTC": "2026-12-14T09:02:26.406837+00:00",
+  "packages": [
+    {
+      "name": "greek-fontenc",
+      "URL": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/greek-fontenc.tar.xz",
+      "bytes": 33388,
+      "sha256": "96d44783eb05cdaff3ed965fcef3106636bf250edb61dea4714f2cbcb1aeac27",
+      "installed_files": 8
+    },
+    {
+      "name": "greek-inputenc",
+      "URL": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/greek-inputenc.tar.xz",
+      "bytes": 6864,
+      "sha256": "ce0405bb0402a07266a0d43b13a313fb897ecf96b355b00c2394c9c31416f513",
+      "installed_files": 3
+    },
+    {
+      "name": "cbfonts-fd",
+      "URL": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/cbfonts-fd.tar.xz",
+      "bytes": 3312,
+      "sha256": "610a9dac3e190bb610ea6c3d7fa7702af14ebe9a30ffce0e3caa192ebb8419af",
+      "installed_files": 10
+    },
+    {
+      "name": "cbfonts",
+      "URL": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/cbfonts.tar.xz",
+      "bytes": 66006520,
+      "sha256": "b4ec36812e215fcc2ba2e7b12df17bf98adf31b77c044f22d4c5568465e8f0ee",
+      "installed_files": 1891
+    }
+  ],
+  "maps": [
+    {
+      "source": "/workspace/scratch/416287173397/work/texmf-c3/fonts/map/dvips/cbfonts/cbgreek-full.map",
+      "source_sha256": "561ce20627404a9c6b94d131e6e850c43bf3c7c14ac68a89a41244a037f91290",
+      "added_entries": 944,
+      "target_sha256": "4c9480af96b993f323e25c60453873f8ab70f47974042da6dad2f41deb0a16c9"
+    },
+    {
+      "source": "/usr/share/texlive/texmf-dist/fonts/map/dvips/wasy-type1/wasy.map",
+      "source_sha256": "370ce80868e3ac713b5a3f588828a6726dcc9beb2322b43819286c3a00389d22",
+      "added_entries": 8,
+      "target_sha256": "895424cd02409e411ca747b7c35d42e6619f7c70074896c08b9fe8b3abdea8c4"
+    }
+  ],
+  "files": [
+    {
+      "name": "textalpha.sty",
+      "path": "/workspace/scratch/416287173397/work/texmf-c3/tex/latex/greek-fontenc/textalpha.sty",
+      "sha256": "f0ed25ec6a687a0e813a301526c95f7b45cce4b84fdd43f95aa21d33f9086016"
+    },
+    {
+      "name": "lgrenc.def",
+      "path": "/workspace/scratch/416287173397/work/texmf-c3/tex/latex/greek-fontenc/lgrenc.def",
+      "sha256": "eea205ea8d432905b35cc80d3f307d61e9d9aeec78adc8bb306c414385675fd1"
+    },
+    {
+      "name": "lgrenc.dfu",
+      "path": "/workspace/scratch/416287173397/work/texmf-c3/tex/latex/greek-inputenc/lgrenc.dfu",
+      "sha256": "2954da2a6904a9db159f840b6cab813052b26614ce72feaefbfee4f8758b20e1"
+    },
+    {
+      "name": "lgrcmr.fd",
+      "path": "/workspace/scratch/416287173397/work/texmf-c3/tex/latex/cbfonts-fd/lgrcmr.fd",
+      "sha256": "094e7956cc787981ba853086870b34b09d4c7affe3e6e5f0a1289ec79ba1e296"
+    },
+    {
+      "name": "lgrlmr.fd",
+      "path": "/workspace/scratch/416287173397/work/texmf-c3/tex/latex/cbfonts-fd/lgrlmr.fd",
+      "sha256": "a374ddd1c2d39eef320d70a5c3083558bbfc889c7b9287c86f7127763174d92f"
+    },
+    {
+      "name": "grmn1000.pfb",
+      "path": "/workspace/scratch/416287173397/work/texmf-c3/fonts/type1/public/cbfonts/grmn1000.pfb",
+      "sha256": "51eab7fc37f25b9c6e4bdda87e912b3d0380051d33569fcbcbf723ced2d64c4b"
+    },
+    {
+      "name": "wasy10.pfb",
+      "path": "/usr/share/texlive/texmf-dist/fonts/type1/public/wasy-type1/wasy10.pfb",
+      "sha256": "d98ca424059e2b422ce5db36f7d83a758d10aaafb05dbe57c9ff16dd78b4ddbf"
+    }
+  ],
+  "status": "Installed; production body views remain separate from this runtime receipt."
+}

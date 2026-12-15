@@ -1,0 +1,402 @@
+{
+  "schema": "C3 preserved counterparts 1",
+  "scope": "Two actual VI contents places; no translation mutation is manufactured.",
+  "places": [
+    {
+      "id": "P0173",
+      "volume": "VI",
+      "scan page": 666,
+      "native reader": "vi_pages",
+      "independent native reader": "root",
+      "counterpart byte verifier": "vi_glyphs",
+      "checker exception reviewed by": "GPT-6 Astra, ChatGPT Pro mode, GAUSS_STANDARD_CHECK_C4, worker restore",
+      "original file": {
+        "file": "original-language/volume-VI/edition-20261114/sections/contents666.tex",
+        "input SHA-256": "8e3e3b9e02f431edc39d544a80889c7cb86c289c6ed9d410341bfaa5c198fb4c",
+        "current SHA-256": "c1d2c76401ff4b51310f8b1a58d7305af8e3c5bc4fa08dfc4216759f8fb98faa"
+      },
+      "mappings": [
+        {
+          "original ledger row": {
+            "volume": "VI",
+            "scan page": "666",
+            "file": "repo/original-language/volume-VI/edition-20261114/sections/contents666.tex",
+            "line": "8",
+            "before": "[\\textsc{Graham}'s Planet beobachtet]",
+            "after": "[\\textsc{Grahm}'s Planet beobachtet]",
+            "kind": "bounded contents reading correction",
+            "what the scan shows": "The first native entry has G R A H M; the following entry separately has G R A H A M. Both targets already distinguish these names. Independently opened by vi_pages and root.",
+            "place": "P0173"
+          },
+          "original input byte start": 244,
+          "original current byte start": 244,
+          "shared selected atom": "Grahm",
+          "mapping explanation": "The exact five-letter personal name is retained inside the translated observation title.",
+          "targets": [
+            {
+              "edition": "english",
+              "file": "translations/volume_VI/english/sections/contents666.tex",
+              "input and current SHA-256": "12aeac109cbbaf3b7b1415d40c7f34c6473c5b53a369febcee86bacb039016eb",
+              "input byte span": [
+                88,
+                122
+              ],
+              "byte span": [
+                88,
+                122
+              ],
+              "fragment": "[\\textsc{Grahm}'s planet observed]",
+              "line": 3,
+              "full entry byte span": [
+                27,
+                267
+              ],
+              "full entry": "\\GaussContentsEntry{\\SourceLeaf{666}\\noindent\\hangindent=1em [\\textsc{Grahm}'s planet observed]\\GaussContentsLeaders{\\mbox{.\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .}}\\GaussContentsReference{\\mbox{1848 June 10}\\quad\\mbox{Page 477}}}\r"
+            },
+            {
+              "edition": "german",
+              "file": "translations/volume_VI/german/sections/contents666.tex",
+              "input and current SHA-256": "c3e0ffe2c6674b11698113321ba3204dde16d50ffbf0a28de5b44849216367ee",
+              "input byte span": [
+                88,
+                123
+              ],
+              "byte span": [
+                88,
+                123
+              ],
+              "fragment": "[\\textsc{Grahm}s Planet beobachtet]",
+              "line": 3,
+              "full entry byte span": [
+                27,
+                269
+              ],
+              "full entry": "\\GaussContentsEntry{\\SourceLeaf{666}\\noindent\\hangindent=1em [\\textsc{Grahm}s Planet beobachtet]\\GaussContentsLeaders{\\mbox{.\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .}}\\GaussContentsReference{\\mbox{1848 Juni 10}\\quad\\mbox{Seite 477}}}\r"
+            }
+          ]
+        },
+        {
+          "original ledger row": {
+            "volume": "VI",
+            "scan page": "666",
+            "file": "repo/original-language/volume-VI/edition-20261114/sections/contents666.tex",
+            "line": "32",
+            "before": "Mag,netisme",
+            "after": "Magnetisme",
+            "kind": "bounded contents reading correction",
+            "what the scan shows": "The principal has a detached low comma-like trace immediately before the line-opening netisme. The matched grey witness has clear unmarked space before n and plain netisme. The unpunctuated grey reading is selected; the visible witness difference is retained in VARIANTS. Independently opened by vi_pages and root.",
+            "place": "P0173"
+          },
+          "original input byte start": 5556,
+          "original current byte start": 5555,
+          "shared selected atom": "Magnetisme",
+          "mapping explanation": "The French title word is retained literally in both targets.",
+          "targets": [
+            {
+              "edition": "english",
+              "file": "translations/volume_VI/english/sections/contents666.tex",
+              "input and current SHA-256": "12aeac109cbbaf3b7b1415d40c7f34c6473c5b53a369febcee86bacb039016eb",
+              "input byte span": [
+                6337,
+                6347
+              ],
+              "byte span": [
+                6337,
+                6347
+              ],
+              "fragment": "Magnetisme",
+              "line": 27,
+              "full entry byte span": [
+                6209,
+                6787
+              ],
+              "full entry": "\\GaussContentsEntry{\\noindent\\hangindent=1em Voyage \\textsc{de Humboldt} et \\textsc{Bonpland}. Quatrième Partie, Astronomie et Magnetisme. Premier volume, contenant un recueil d'observations astronomiques, d'opérations trigonométriques, et de mésures barométriques, faites pendant le cours d'un voyage aux régions équinoxiales du Nouveau-Continent, depuis 1799 jusqu'en 1803. Instalment I, 1808. Instalment II, 1809. Paris and Tübingen\\GaussContentsLeaders{\\mbox{.\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .}}\\GaussContentsReference{\\mbox{1809 June 10}\\quad\\mbox{--- 512}}}\r"
+            },
+            {
+              "edition": "german",
+              "file": "translations/volume_VI/german/sections/contents666.tex",
+              "input and current SHA-256": "c3e0ffe2c6674b11698113321ba3204dde16d50ffbf0a28de5b44849216367ee",
+              "input byte span": [
+                6394,
+                6404
+              ],
+              "byte span": [
+                6394,
+                6404
+              ],
+              "fragment": "Magnetisme",
+              "line": 27,
+              "full entry byte span": [
+                6266,
+                6842
+              ],
+              "full entry": "\\GaussContentsEntry{\\noindent\\hangindent=1em Voyage \\textsc{de Humboldt} et \\textsc{Bonpland}. Quatrième Partie, Astronomie et Magnetisme. Premier volume, contenant un recueil d'observations astronomiques, d'opérations trigonométriques, et de mésures barométriques, faites pendant le cours d'un voyage aux régions équinoxiales du Nouveau-Continent, depuis 1799 jusqu'en 1803. I. Lieferung 1808. II. Lieferung 1809. Paris und Tübingen\\GaussContentsLeaders{\\mbox{.\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .}}\\GaussContentsReference{\\mbox{1809 Juni 10}\\quad\\mbox{--- 512}}}\r"
+            }
+          ]
+        }
+      ],
+      "evidence files": [
+        {
+          "file": "out/knowledge/CHEATSHEET/cases/G032/contents_flag_receipt.json",
+          "SHA-256": "cc952f5fd6aa5fd916ced99cdc7488603d6c5f19d5bf2689051482af61849cf3"
+        },
+        {
+          "file": "out/knowledge/CHEATSHEET/cases/G032/contents_crop_manifest.json",
+          "SHA-256": "95799fbe39a97493ef44f2dc06c3e1b065c4971f3c156ca164178a4f666abdf5"
+        },
+        {
+          "file": "out/knowledge/CHEATSHEET/cases/G032/contents_trace_crop_manifest.json",
+          "SHA-256": "658123c8ddd1f2cb3545bdb37d41f0895f8ce7e0fa3bd48cd35314f6e1023b15"
+        }
+      ],
+      "native crop hashes": [
+        {
+          "image": "out/knowledge/CHEATSHEET/cases/G032/VI666-contents-band1-left.png",
+          "SHA-256": "303dcb803e416e4aaa1630df2bca33e9b20e3d89c8b031915dafb2375ab6ef05",
+          "actual primary reader": "vi_pages",
+          "independent reader": "root (exact selected Grahm/date and four trace crops, as recorded in contents_flag_receipt.json)"
+        },
+        {
+          "image": "out/knowledge/CHEATSHEET/cases/G032/VI666-contents-band1-right.png",
+          "SHA-256": "6db1268f34d09a923681c2313067c6ac1ff9c4d6a50e229c0c09031fc3c847c3",
+          "actual primary reader": "vi_pages",
+          "independent reader": "root (exact selected Grahm/date and four trace crops, as recorded in contents_flag_receipt.json)"
+        },
+        {
+          "image": "out/knowledge/CHEATSHEET/cases/G032/VI666-contents-band2-left.png",
+          "SHA-256": "71bea5554d43beec391a0e6590bc8b1f93c0a50ae28f6d81255d297c9d0c8223",
+          "actual primary reader": "vi_pages",
+          "independent reader": "root (exact selected Grahm/date and four trace crops, as recorded in contents_flag_receipt.json)"
+        },
+        {
+          "image": "out/knowledge/CHEATSHEET/cases/G032/VI666-contents-band2-right.png",
+          "SHA-256": "8c89e45b2d3935a2418752b863c7b57ce4b3edc6eb1277c9af6aecc151abd71a",
+          "actual primary reader": "vi_pages",
+          "independent reader": "root (exact selected Grahm/date and four trace crops, as recorded in contents_flag_receipt.json)"
+        },
+        {
+          "image": "out/knowledge/CHEATSHEET/cases/G032/VI666-contents-band3-left.png",
+          "SHA-256": "02c3854562727a07c3fb5d4d8740b3d57d7ed01c3bad11e3d6af3c33116733c6",
+          "actual primary reader": "vi_pages",
+          "independent reader": "root (exact selected Grahm/date and four trace crops, as recorded in contents_flag_receipt.json)"
+        },
+        {
+          "image": "out/knowledge/CHEATSHEET/cases/G032/VI666-contents-band3-right.png",
+          "SHA-256": "9a51b85ed2d2b5cbbab0a1a141d36d545d1447d249b97950e548110c317379dc",
+          "actual primary reader": "vi_pages",
+          "independent reader": "root (exact selected Grahm/date and four trace crops, as recorded in contents_flag_receipt.json)"
+        },
+        {
+          "image": "out/knowledge/CHEATSHEET/cases/G032/VI666-magnetisme-native.png",
+          "SHA-256": "09c9f3ba73bbcff55da8dd16704cb81202f889a16603744b0b6f9c7db88d575a",
+          "actual primary reader": "vi_pages",
+          "independent reader": "root (exact selected Grahm/date and four trace crops, as recorded in contents_flag_receipt.json)"
+        },
+        {
+          "image": "out/knowledge/CHEATSHEET/cases/G032/VI666-magnetisme-grey.png",
+          "SHA-256": "ab8c805223d21060d3e77fd04db98676239459f2bf44559b04585b067ddc8012",
+          "actual primary reader": "vi_pages",
+          "independent reader": "root (exact selected Grahm/date and four trace crops, as recorded in contents_flag_receipt.json)"
+        }
+      ]
+    },
+    {
+      "id": "P0174",
+      "volume": "VI",
+      "scan page": 667,
+      "native reader": "vi_pages",
+      "independent native reader": "root",
+      "counterpart byte verifier": "vi_glyphs",
+      "checker exception reviewed by": "GPT-6 Astra, ChatGPT Pro mode, GAUSS_STANDARD_CHECK_C4, worker restore",
+      "original file": {
+        "file": "original-language/volume-VI/edition-20261114/sections/contents667_668.tex",
+        "input SHA-256": "109c62487df15f2fb70f7c81a14bb8e60d2167750efe7cb6e310b72194bd7f08",
+        "current SHA-256": "55f646a9a8e11fc2433cb7afc3e33868760776eb06f8c1d9df8de41e4e55017c"
+      },
+      "mappings": [
+        {
+          "original ledger row": {
+            "volume": "VI",
+            "scan page": "667",
+            "file": "repo/original-language/volume-VI/edition-20261114/sections/contents667_668.tex",
+            "line": "19",
+            "before": "theoretića",
+            "after": "theoretica",
+            "kind": "bounded contents reading correction",
+            "what the scan shows": "The principal has a detached rising trace above c. The matched grey witness has plain c and clear space above it. The plain grey reading is selected; the visible witness difference is retained in VARIANTS. Independently opened by vi_pages and root.",
+            "place": "P0174"
+          },
+          "original input byte start": 3377,
+          "original current byte start": 3377,
+          "shared selected atom": "theoretica",
+          "mapping explanation": "The Latin title word is retained literally in both targets.",
+          "targets": [
+            {
+              "edition": "english",
+              "file": "translations/volume_VI/english/sections/contents667_668.tex",
+              "input and current SHA-256": "2d3c02a81b81fd23ca45fe7f3cc6cdbc8eb828fa2536c78e0c7950391acfcad1",
+              "input byte span": [
+                3681,
+                3691
+              ],
+              "byte span": [
+                3681,
+                3691
+              ],
+              "fragment": "theoretica",
+              "line": 14,
+              "full entry byte span": [
+                3500,
+                4010
+              ],
+              "full entry": "\\GaussContentsEntry{\\noindent\\hangindent=1em \\textsc{Pasquich}: Epitome elementorum astronomiae sphaerico-calculatoriae.\\par\\noindent\\hangindent=1em\\hspace{1em}Pars prima: Elementa theoretica astronomiae sphaerico-calculatoriae.\\par\\noindent\\hangindent=1em\\hspace{1em}Pars secunda: Elementa practica astronomiae sphaerico-calculatoriae. Vienna 1811\\GaussContentsLeaders{\\mbox{.\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .}}\\GaussContentsReference{\\mbox{1811 Sept. 9}\\quad\\mbox{--- 535}}}\r"
+            },
+            {
+              "edition": "german",
+              "file": "translations/volume_VI/german/sections/contents667_668.tex",
+              "input and current SHA-256": "60a3bd0d70044d37d9aa8e18932147273385373ed62e7b0d62778707387009d5",
+              "input byte span": [
+                3712,
+                3722
+              ],
+              "byte span": [
+                3712,
+                3722
+              ],
+              "fragment": "theoretica",
+              "line": 14,
+              "full entry byte span": [
+                3531,
+                4039
+              ],
+              "full entry": "\\GaussContentsEntry{\\noindent\\hangindent=1em \\textsc{Pasquich}: Epitome elementorum astronomiae sphaerico-calculatoriae.\\par\\noindent\\hangindent=1em\\hspace{1em}Pars prima: Elementa theoretica astronomiae sphaerico-calculatoriae.\\par\\noindent\\hangindent=1em\\hspace{1em}Pars secunda: Elementa practica astronomiae sphaerico-calculatoriae. Wien 1811\\GaussContentsLeaders{\\mbox{.\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .\\ .}}\\GaussContentsReference{\\mbox{1811 Sept. 9}\\quad\\mbox{--- 535}}}\r"
+            }
+          ]
+        },
+        {
+          "original ledger row": {
+            "volume": "VI",
+            "scan page": "667",
+            "file": "repo/original-language/volume-VI/edition-20261114/sections/contents667_668.tex",
+            "line": "21",
+            "before": "1811 Decbr. r4",
+            "after": "1811 Decbr. 14",
+            "kind": "bounded contents reading correction",
+            "what the scan shows": "Native scan 667 beside Connoissance for 1812 prints a numeral 1 followed by 4, agreeing with the existing date 14 in both targets. Independently opened by vi_pages and root.",
+            "place": "P0174"
+          },
+          "original input byte start": 3977,
+          "original current byte start": 3976,
+          "shared selected atom": "14",
+          "mapping explanation": "The day digits 14 are retained beside year 1811 and the translated December abbreviation.",
+          "targets": [
+            {
+              "edition": "english",
+              "file": "translations/volume_VI/english/sections/contents667_668.tex",
+              "input and current SHA-256": "2d3c02a81b81fd23ca45fe7f3cc6cdbc8eb828fa2536c78e0c7950391acfcad1",
+              "input byte span": [
+                4411,
+                4423
+              ],
+              "byte span": [
+                4411,
+                4423
+              ],
+              "fragment": "1811 Dec. 14",
+              "line": 16,
+              "full entry byte span": [
+                4227,
+                4446
+              ],
+              "full entry": "\\GaussContentsEntry{\\noindent\\hangindent=1em Connoissance des tems, etc.\\ .\\ .\\ . pour l'an 1812. Paris 1810\\GaussContentsLeaders{\\mbox{.\\ .\\ .\\ .\\ .\\ .}}\\GaussContentsReference{\\mbox{1811 Dec. 14}\\quad\\mbox{--- 537}}}\r"
+            },
+            {
+              "edition": "german",
+              "file": "translations/volume_VI/german/sections/contents667_668.tex",
+              "input and current SHA-256": "60a3bd0d70044d37d9aa8e18932147273385373ed62e7b0d62778707387009d5",
+              "input byte span": [
+                4442,
+                4454
+              ],
+              "byte span": [
+                4442,
+                4454
+              ],
+              "fragment": "1811 Dez. 14",
+              "line": 16,
+              "full entry byte span": [
+                4258,
+                4477
+              ],
+              "full entry": "\\GaussContentsEntry{\\noindent\\hangindent=1em Connoissance des tems, etc.\\ .\\ .\\ . pour l'an 1812. Paris 1810\\GaussContentsLeaders{\\mbox{.\\ .\\ .\\ .\\ .\\ .}}\\GaussContentsReference{\\mbox{1811 Dez. 14}\\quad\\mbox{--- 537}}}\r"
+            }
+          ]
+        }
+      ],
+      "evidence files": [
+        {
+          "file": "out/knowledge/CHEATSHEET/cases/G032/contents_flag_receipt.json",
+          "SHA-256": "cc952f5fd6aa5fd916ced99cdc7488603d6c5f19d5bf2689051482af61849cf3"
+        },
+        {
+          "file": "out/knowledge/CHEATSHEET/cases/G032/contents_crop_manifest.json",
+          "SHA-256": "95799fbe39a97493ef44f2dc06c3e1b065c4971f3c156ca164178a4f666abdf5"
+        },
+        {
+          "file": "out/knowledge/CHEATSHEET/cases/G032/contents_trace_crop_manifest.json",
+          "SHA-256": "658123c8ddd1f2cb3545bdb37d41f0895f8ce7e0fa3bd48cd35314f6e1023b15"
+        }
+      ],
+      "native crop hashes": [
+        {
+          "image": "out/knowledge/CHEATSHEET/cases/G032/VI667-contents-band1-left.png",
+          "SHA-256": "8140a3e98944922cb27e0bd7a66c2a29d9ab8f3fb87c2304c58a5096ff297856",
+          "actual primary reader": "vi_pages",
+          "independent reader": "root (exact selected Grahm/date and four trace crops, as recorded in contents_flag_receipt.json)"
+        },
+        {
+          "image": "out/knowledge/CHEATSHEET/cases/G032/VI667-contents-band1-right.png",
+          "SHA-256": "4b3a8fc3621d0421738cb3ee18dd608b61ffb31532ed6fb26a0282a55c273736",
+          "actual primary reader": "vi_pages",
+          "independent reader": "root (exact selected Grahm/date and four trace crops, as recorded in contents_flag_receipt.json)"
+        },
+        {
+          "image": "out/knowledge/CHEATSHEET/cases/G032/VI667-contents-band2-left.png",
+          "SHA-256": "3fdf7f3acf347fe97a2157c7c1d906853d4d53bc06fca9f95e10a5b0eaf9fcf6",
+          "actual primary reader": "vi_pages",
+          "independent reader": "root (exact selected Grahm/date and four trace crops, as recorded in contents_flag_receipt.json)"
+        },
+        {
+          "image": "out/knowledge/CHEATSHEET/cases/G032/VI667-contents-band2-right.png",
+          "SHA-256": "72a619f57c0336dbd42aa2f48bf60a02341b973628767c2b71bcccdc9e926e11",
+          "actual primary reader": "vi_pages",
+          "independent reader": "root (exact selected Grahm/date and four trace crops, as recorded in contents_flag_receipt.json)"
+        },
+        {
+          "image": "out/knowledge/CHEATSHEET/cases/G032/VI667-contents-band3-left.png",
+          "SHA-256": "3304e24147bba905d608eac8e6ece9a3ea3b8309f8bfe74488b81796d2bce025",
+          "actual primary reader": "vi_pages",
+          "independent reader": "root (exact selected Grahm/date and four trace crops, as recorded in contents_flag_receipt.json)"
+        },
+        {
+          "image": "out/knowledge/CHEATSHEET/cases/G032/VI667-contents-band3-right.png",
+          "SHA-256": "8d81ef40e2aeecce2c39ad64142270751c1719fbaba8a9e602fdd48c09887153",
+          "actual primary reader": "vi_pages",
+          "independent reader": "root (exact selected Grahm/date and four trace crops, as recorded in contents_flag_receipt.json)"
+        },
+        {
+          "image": "out/knowledge/CHEATSHEET/cases/G032/VI667-theoretica-native.png",
+          "SHA-256": "507a36c6a090851e2ec8cd3b2336f8eccc1d0eb328bfc5cddaf0adb69dab8b7b",
+          "actual primary reader": "vi_pages",
+          "independent reader": "root (exact selected Grahm/date and four trace crops, as recorded in contents_flag_receipt.json)"
+        },
+        {
+          "image": "out/knowledge/CHEATSHEET/cases/G032/VI667-theoretica-grey.png",
+          "SHA-256": "a0be0f95dcc11973e2e406b15e94b2a84113337074e419496a46b09b38edd8fe",
+          "actual primary reader": "vi_pages",
+          "independent reader": "root (exact selected Grahm/date and four trace crops, as recorded in contents_flag_receipt.json)"
+        }
+      ]
+    }
+  ]
+}

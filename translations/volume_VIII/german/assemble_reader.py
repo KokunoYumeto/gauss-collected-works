@@ -4,11 +4,29 @@ from pathlib import Path
 import argparse,json
 import fitz
 
+def assembly_components(volume):
+    historical=volume['parts']
+    assert len(historical)==11,'Historical Volume VIII components must remain eleven'
+    appendices=volume.get('editorial_appendices',[])
+    components=historical+appendices
+    assert len({p['id'] for p in components})==len(components),'Repeated component id'
+    for p in appendices:
+        directory=Path(p['directory'])
+        assert not directory.is_absolute() and '..' not in directory.parts
+        assert directory.parts and directory.parts[0]=='editorial_references'
+    return components
+
+def default_inputs(root,volume):
+    historical=[str(root/'parts'/p['id']/p['pdf']) for p in volume['parts']]
+    editorial=[str(root/p['directory']/p['pdf']) for p in volume.get('editorial_appendices',[])]
+    return historical+editorial
+
 def assemble(root,inputs,output):
     volume=json.loads((root/'volume.json').read_text(encoding='utf-8'))
-    assert len(inputs)==len(volume['parts'])
+    components=assembly_components(volume)
+    assert len(inputs)==len(components)
     result=fitz.open();destinations={};native={};ranges=[];links=0
-    for part,input_pdf in zip(volume['parts'],inputs):
+    for part,input_pdf in zip(components,inputs):
         source=fitz.open(input_pdf);start=len(result)
         assert len(source)>0 and not source.is_encrypted
         result.insert_pdf(source,links=True,annots=True)
@@ -37,6 +55,9 @@ def assemble(root,inputs,output):
         name=f'native-{leaf}'
         assert name in native, name
         toc.append([level,title,native[name]['page']+1])
+    for part in volume.get('editorial_appendices',[]):
+        start=next(r['start'] for r in ranges if r['id']==part['id'])
+        toc.append([1,part['title'],start])
     result.set_toc(toc,collapse=1)
     result.set_metadata(volume['metadata'])
     if volume.get('continuous_folios'):
@@ -45,11 +66,11 @@ def assemble(root,inputs,output):
     output.parent.mkdir(parents=True,exist_ok=True)
     if output.exists():raise FileExistsError(output)
     result.save(output,garbage=4,deflate=True)
-    report=dict(pages=len(result),parts=ranges,native_anchors=len(native),destinations=len(destinations),bookmarks=len(toc),source_links=links,output=str(output))
+    report=dict(pages=len(result),parts=ranges[:len(volume['parts'])],editorial_appendices=ranges[len(volume['parts']):],historical_pages=ranges[len(volume['parts'])-1]['end'],native_anchors=len(native),destinations=len(destinations),bookmarks=len(toc),source_links=links,output=str(output))
     result.close();return report
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--inputs',type=Path,help='JSON list of typeset component PDF paths');p.add_argument('--output',type=Path,default=Path('Gauss_Werke_VIII.pdf'));args=p.parse_args()
     root=Path(__file__).resolve().parent;volume=json.loads((root/'volume.json').read_text(encoding='utf-8'))
-    inputs=json.loads(args.inputs.read_text(encoding='utf-8')) if args.inputs else [str(root/'parts'/part['id']/part['pdf']) for part in volume['parts']]
+    inputs=json.loads(args.inputs.read_text(encoding='utf-8')) if args.inputs else default_inputs(root,volume)
     print(json.dumps(assemble(root,inputs,args.output.resolve()),ensure_ascii=False))

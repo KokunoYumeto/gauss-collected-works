@@ -1,0 +1,150 @@
+{
+  "UTC": "2026-12-14T08:48:30.586300+00:00",
+  "part_count": 9,
+  "PDF_pages": 1661,
+  "PDF_bytes": 8661645,
+  "coverage_sha256": "8cdca12d67adcfdf25ea21dda7e4b5276ce8d1d55e1607d916e11b88588a6363",
+  "gates": [
+    {
+      "command": [
+        "python",
+        "tools/check_hexagon_parts.py",
+        ".",
+        "out",
+        "--part",
+        "IV.1"
+      ],
+      "returncode": 0,
+      "stdout": "part IV.1 passes\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "tools/check_hexagon_parts.py",
+        ".",
+        "out",
+        "--part",
+        "IV.2"
+      ],
+      "returncode": 0,
+      "stdout": "part IV.2 passes\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "tools/check_hexagon_parts.py",
+        ".",
+        "out",
+        "--part",
+        "IV.3"
+      ],
+      "returncode": 0,
+      "stdout": "part IV.3 passes\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "tools/check_hexagon_parts.py",
+        ".",
+        "out",
+        "--part",
+        "IV.4"
+      ],
+      "returncode": 0,
+      "stdout": "part IV.4 passes\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "tools/check_hexagon_parts.py",
+        ".",
+        "out",
+        "--part",
+        "IV.5"
+      ],
+      "returncode": 0,
+      "stdout": "part IV.5 passes\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "tools/check_hexagon_parts.py",
+        ".",
+        "out",
+        "--part",
+        "IV.6"
+      ],
+      "returncode": 0,
+      "stdout": "part IV.6 passes\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "tools/check_hexagon_parts.py",
+        ".",
+        "out",
+        "--part",
+        "IV.7"
+      ],
+      "returncode": 0,
+      "stdout": "part IV.7 passes\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "tools/check_hexagon_parts.py",
+        ".",
+        "out",
+        "--part",
+        "IV.8"
+      ],
+      "returncode": 0,
+      "stdout": "part IV.8 passes\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "tools/check_hexagon_parts.py",
+        ".",
+        "out",
+        "--part",
+        "IV.9"
+      ],
+      "returncode": 0,
+      "stdout": "part IV.9 passes\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "tools/check_hexagon_parts.py",
+        ".",
+        "out"
+      ],
+      "returncode": 1,
+      "stdout": "VI: no parts\nVII: no parts\nVIII: no parts\nIX: no parts\nnot complete: 4 problems\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "tools/check_places.py",
+        ".",
+        "out",
+        "--volume",
+        "IV"
+      ],
+      "returncode": 0,
+      "stdout": "places settled with their records: 28 of 28 (IV 28/28)\ncomplete (places, volume IV)\n",
+      "stderr": ""
+    }
+  ]
+}

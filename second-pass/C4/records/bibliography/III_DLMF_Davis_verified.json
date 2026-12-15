@@ -1,0 +1,121 @@
+{
+  "entries": [
+    {
+      "key": "NISTDLMF5AskeyRoy2026",
+      "label": "AR2026",
+      "type": "incollection",
+      "fields": {
+        "author": "Askey, R. A. and Roy, R.",
+        "title": "Gamma Function",
+        "booktitle": "NIST Digital Library of Mathematical Functions",
+        "chapter": "5",
+        "editor": "Olver, F. W. J. and Olde Daalhuis, A. B. and Lozier, D. W. and Schneider, B. I. and Boisvert, R. F. and Clark, C. W. and Miller, B. R. and Saunders, B. V. and Cohl, H. S. and McClain, M. A.",
+        "publisher": "National Institute of Standards and Technology",
+        "address": "Gaithersburg, Maryland",
+        "version": "1.2.8",
+        "date": "2026-09-15",
+        "year": "2026",
+        "url": "https://dlmf.nist.gov/5"
+      },
+      "tex": "R. A. Askey and R. Roy. \\emph{Gamma Function}. Chapter 5 in \\emph{NIST Digital Library of Mathematical Functions}, F. W. J. Olver, A. B. Olde Daalhuis, D. W. Lozier, B. I. Schneider, R. F. Boisvert, C. W. Clark, B. R. Miller, B. V. Saunders, H. S. Cohl and M. A. McClain (eds.). National Institute of Standards and Technology, Gaithersburg, Maryland. Release 1.2.8, 15 September 2026. \\nolinkurl{https://dlmf.nist.gov/5}."
+    },
+    {
+      "key": "Davis1964",
+      "label": "D1964",
+      "type": "incollection",
+      "fields": {
+        "author": "Davis, Philip J.",
+        "title": "Gamma Function and Related Functions",
+        "booktitle": "Handbook of Mathematical Functions with Formulas, Graphs, and Mathematical Tables",
+        "editor": "Abramowitz, Milton and Stegun, Irene A.",
+        "chapter": "6",
+        "pages": "253--293",
+        "series": "National Bureau of Standards Applied Mathematics Series",
+        "number": "55",
+        "publisher": "U.S. Government Printing Office",
+        "address": "Washington, D.C.",
+        "year": "1964",
+        "url": "https://www.nist.gov/mathematics-statistics/handbook-mathematical-functions-abramowitz-and-stegun"
+      },
+      "tex": "Philip J. Davis. \\emph{Gamma Function and Related Functions}. In Milton Abramowitz and Irene A. Stegun (eds.), \\emph{Handbook of Mathematical Functions with Formulas, Graphs, and Mathematical Tables}, Chapter 6, pp. 253--293. National Bureau of Standards Applied Mathematics Series 55. U.S. Government Printing Office, Washington, D.C., 1964. \\nolinkurl{https://www.nist.gov/mathematics-statistics/handbook-mathematical-functions-abramowitz-and-stegun}."
+    },
+    {
+      "key": "AbramowitzStegun1964",
+      "label": "AS1964",
+      "type": "book",
+      "fields": {
+        "editor": "Abramowitz, Milton and Stegun, Irene A.",
+        "title": "Handbook of Mathematical Functions with Formulas, Graphs, and Mathematical Tables",
+        "series": "National Bureau of Standards Applied Mathematics Series",
+        "number": "55",
+        "publisher": "U.S. Government Printing Office",
+        "address": "Washington, D.C.",
+        "year": "1964",
+        "url": "https://www.nist.gov/mathematics-statistics/handbook-mathematical-functions-abramowitz-and-stegun"
+      },
+      "tex": "Milton Abramowitz and Irene A. Stegun (eds.). \\emph{Handbook of Mathematical Functions with Formulas, Graphs, and Mathematical Tables}. National Bureau of Standards Applied Mathematics Series 55. U.S. Government Printing Office, Washington, D.C., 1964. \\nolinkurl{https://www.nist.gov/mathematics-statistics/handbook-mathematical-functions-abramowitz-and-stegun}."
+    }
+  ],
+  "verification": {
+    "worker": "root",
+    "checked_at_utc": "2026-12-14T16:07:52.132086+00:00",
+    "sources_of_record": [
+      {
+        "url": "https://dlmf.nist.gov/5",
+        "verified": "Chapter title, authors R. A. Askey and R. Roy, explicit attribution of the Chapter 6 basis to P. J. Davis."
+      },
+      {
+        "url": "https://dlmf.nist.gov/help/cite",
+        "verified": "Release 1.2.8 dated 2026-09-15, complete editor list and official online publication identity."
+      },
+      {
+        "url": "https://dlmf.nist.gov/5.2.iii",
+        "verified": "Section 5.2(iii) is Pochhammer’s Symbol and gives the shifted-factorial terminology used in the stated terminology role. This is not a new verification of any Gauss mathematical assertion."
+      },
+      {
+        "url": "https://www.nist.gov/mathematics-statistics/handbook-mathematical-functions-abramowitz-and-stegun",
+        "verified": "Editor names, full title, NBS AMS 55, initial issue June 1964, U.S. Government Printing Office and Washington, D.C. publication data."
+      },
+      {
+        "url": "https://digital.library.unt.edu/ark:/67531/metadc40301/",
+        "verified": "Official government-document repository copy, expressly the sixth printing of November 1967 with corrections, not represented as the 1964 first printing. Title page confirms initial issue June 1964; chapter opener p.253 identifies Philip J. Davis and full title; p.293 is the final chapter table page; the next numbered page supplied is Chapter 7 on p.295. This establishes the printed chapter extent 253–293 without claiming a figure-by-figure table rereading."
+      }
+    ],
+    "actual_images_read": [
+      {
+        "file": "/workspace/scratch/416287173397/sources/AMS55_bibliography/Title_Page.jpg",
+        "bytes": 148067,
+        "sha256": "98eb810c0995a19acc5156cbc7d85fa623b669f99a430e84646e8365405c41c1",
+        "scope": "bibliographic title, author and chapter-boundary reading only"
+      },
+      {
+        "file": "/workspace/scratch/416287173397/sources/AMS55_bibliography/253.jpg",
+        "bytes": 206346,
+        "sha256": "e165384d53c10ad23dd143ade068dfd76e370efeb869f5d04d53b7e02b634fe8",
+        "scope": "bibliographic title, author and chapter-boundary reading only"
+      },
+      {
+        "file": "/workspace/scratch/416287173397/sources/AMS55_bibliography/293.jpg",
+        "bytes": 496769,
+        "sha256": "cf63216de50bb35a3d2ba8c5dde5901cc01b276a6da001619decf1ed377314a3",
+        "scope": "bibliographic title, author and chapter-boundary reading only"
+      },
+      {
+        "file": "/workspace/scratch/416287173397/sources/AMS55_bibliography/295.jpg",
+        "bytes": 198710,
+        "sha256": "82d16e476890a2214337f7350e0872ab15df609f1e0aec7da4a65780a9270c73",
+        "scope": "bibliographic title, author and chapter-boundary reading only"
+      }
+    ],
+    "citation_scope": {
+      "volume": "III",
+      "files": [
+        "translations/volume_III/english/sections/translation_sources.tex",
+        "translations/volume_III/german/sections/translation_sources.tex"
+      ],
+      "passage": "Askey and Roy paragraph and its explicit Davis/Abramowitz–Stegun acknowledgement",
+      "locator": "DLMF §5.2(iii); Davis Chapter 6"
+    },
+    "status": "bibliographic metadata verified; edition integration pending"
+  }
+}

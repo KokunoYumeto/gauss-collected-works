@@ -1,0 +1,53 @@
+{
+  "UTC": "2026-12-14T15:12:17.024178+00:00",
+  "package": {
+    "URL": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/cyrillic.tar.xz",
+    "bytes": 15772,
+    "sha256": "c41a4015b43948ab104e397c24f55750e5b11619ba249a86b78e3b91d538a2a9",
+    "installed_files": 107
+  },
+  "map": {
+    "source": "/usr/share/texlive/texmf-dist/fonts/map/dvips/amsfonts/cyrillic.map",
+    "source_sha256": "69ef1dad5a61dd2eb6928557997b550cbaadeaa4d19aaca800bf28911b443956",
+    "added_entries": 22,
+    "target_sha256": "8e1c26e3249940849d67f0f667e01d847a1a00a76a6fbdc8070c3726b2c364a4"
+  },
+  "files": [
+    {
+      "name": "ot2enc.def",
+      "path": "/workspace/scratch/416287173397/work/texmf-c3/tex/latex/cyrillic/ot2enc.def",
+      "sha256": "160c8ca6d8e8297baa4efadd88601f8196702515301f774cd7ca8c21e867ceb5"
+    },
+    {
+      "name": "ot2enc.dfu",
+      "path": "/usr/share/texlive/texmf-dist/tex/latex/base/ot2enc.dfu",
+      "sha256": "7722c9a460249349dc5ebf3a341ab254087873d28fc0c03e29fed42153cba42e"
+    },
+    {
+      "name": "ot2wncyr.fd",
+      "path": "/workspace/scratch/416287173397/work/texmf-c3/tex/latex/cyrillic/ot2wncyr.fd",
+      "sha256": "297683f52871620e1ba33bf77f389321c8ef191bcd7f327d3856929b1312058f"
+    },
+    {
+      "name": "x2enc.def",
+      "path": "/workspace/scratch/416287173397/work/texmf-c3/tex/latex/cyrillic/x2enc.def",
+      "sha256": "111d62e229ff2325b16a686b88b1eb263ce936191ff9bc40a7ea9b6f000f29bd"
+    },
+    {
+      "name": "wncyr10.pfb",
+      "path": "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cyrillic/wncyr10.pfb",
+      "sha256": "bd4fcf73c8a1d1abbc10473e0186e2c7e519588dc05dab6998f49f04df1fce0f"
+    },
+    {
+      "name": "wncyi10.pfb",
+      "path": "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cyrillic/wncyi10.pfb",
+      "sha256": "4593709f6165d1987cfa665de5a643d46720f931f8ea4778849eb5bbd5d9863f"
+    },
+    {
+      "name": "wncyb10.pfb",
+      "path": "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cyrillic/wncyb10.pfb",
+      "sha256": "6f3120c7ae6c6477cc3963ccbf0421537faaddf47b3bca57fa8b04e8e6c10cba"
+    }
+  ],
+  "status": "Runtime installed; production character extraction and actual page views remain separate checks."
+}

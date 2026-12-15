@@ -1,0 +1,1153 @@
+{
+  "volume": "VI",
+  "edition": "german",
+  "worker": "GPT-6 Astra, ChatGPT Pro mode, GAUSS_STANDARD_CHECK_C4, worker vi_german",
+  "PDF": "builds/VI/german/VI_german.pdf",
+  "PDF SHA-256": "740ea7d9557c5a44daa9347c85e8d604ba629403d79df75ac994e63dec5bd2b7",
+  "scope": "Final changed or newly selected regions only. Earlier completed readings are retained through the recorded exact image and geometry correspondence. No whole-page reading credit. Temporary image regeneration preserves the recorded PNG hashes; only actual opened images are listed.",
+  "status": "complete for German final rendered-context reconciliation; whole-volume release remains a root decision",
+  "readings": [
+    {
+      "source leaf": 16,
+      "actual PDF images": [
+        {
+          "image": "reviews/VI/german/s0016_pdf0016_band01.png",
+          "temporary viewed image": "vi_german_images/s0016_pdf0016_band01_A0024.png",
+          "SHA-256": "e9400415abe63319aa063304206a6d5821711fbb63e07ea89683702f58ac40ad",
+          "PDF page": 16,
+          "clip points": [
+            43.0,
+            40,
+            425.0,
+            265.5799865722656
+          ],
+          "reviewed PDF SHA-256": "740ea7d9557c5a44daa9347c85e8d604ba629403d79df75ac994e63dec5bd2b7",
+          "width": 1592,
+          "height": 941
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI016-native-locator-3-right.png",
+          "temporary viewed image": "vi_german_images/VI016-native-locator-3-right.png",
+          "SHA-256": "bb1dc5e505bfb0569331407522c469f4fc6f675b3680495c789410f65ebf1f5a",
+          "source": "scans/VI/VI_s0016.png",
+          "source SHA-256": "daf59fffd26db7cd3f5561ea68a667fa4c025ea12b3112aa33b9aa6bda69d38d",
+          "box": [
+            1350,
+            2500,
+            2768,
+            3824
+          ]
+        },
+        {
+          "source leaf": 16,
+          "source": "scans/VI/VI_s0016.png",
+          "source SHA-256": "daf59fffd26db7cd3f5561ea68a667fa4c025ea12b3112aa33b9aa6bda69d38d",
+          "box": [
+            1640,
+            2850,
+            2510,
+            3180
+          ],
+          "image": "_vi_english_renders/native0016_detail1.png",
+          "SHA-256": "399b188c22bc5042ff1bbb03d203da8535c5654aa0c82354772551b9a3112b19",
+          "temporary viewed image": "_vi_english_renders/native0016_detail1.png"
+        },
+        {
+          "image": "vi_german_images/VI016-grey-lower-right.png",
+          "temporary viewed image": "vi_german_images/VI016-grey-lower-right.png",
+          "SHA-256": "77335cd03d1fb7c8461c7e08550360c2427910a2661a7d4977f3c3275d650e21",
+          "source": "scans_second/VI/VI_grey_leaf0021_p11.jpg",
+          "source SHA-256": "8d2779fbae0ceb98d0609f20fa4a99df59d2fc4be7a09c7d02cadb2e46c72965",
+          "box": [
+            1300,
+            2500,
+            2700,
+            3400
+          ],
+          "witness mapping": "scans_second/VI/GREY_MAP.tsv; our scan16, printed11, IA:werkecarlf06gausrich leaf21"
+        }
+      ],
+      "finding": "The actually opened A0024 final German band now reads \\(89^{0}\\,20^{\\prime}\\,34^{\\prime\\prime}49\\), matching the previously opened tight principal and matched grey native views. The final \\(9\\) is distinct, and the preceding row remains \\(328^{0}\\,20^{\\prime}\\,55^{\\prime\\prime}20\\). The raised zero, minute and paired-second strokes, table alignment and surrounding mathematical lines remain legible. This closes the corrected digit; the erroneous initial broad-crop impression and the old PDF48 mismatch are explicitly retained as superseded findings.",
+      "places": [
+        "A0019 (superseded)",
+        "A0024"
+      ],
+      "recorded UTC": "2026-12-14T05:11:05.891170+00:00",
+      "superseded initial finding": {
+        "finding": "The final mean-longitude cell reads \\(89^{0}\\,20^{\\prime}\\,34^{\\prime\\prime}48\\) in the native scan and in the rebuilt German table. The terminal \\(8\\) has two closed lobes in the scan and is a distinct \\(8\\) in the output. The preceding row remains \\(328^{0}\\,20^{\\prime}\\,55^{\\prime\\prime}20\\), and the column retains its raised zero, minute stroke and paired seconds strokes. The selected corrected cell is legible and unclipped.",
+        "reason": "The initial broad-crop impression of terminal48 was erroneous. Actual tighter principal and matched grey views below read49. A0019 must be superseded by A0024.",
+        "superseded UTC": "2026-12-14T05:18:15.592083+00:00"
+      },
+      "status": "complete; A0024 final rendered correction actually viewed",
+      "superseded PDF view": {
+        "PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87",
+        "actual PDF images": [
+          {
+            "image": "reviews/VI/german/s0016_pdf0016_band01.png",
+            "temporary viewed image": "vi_german_images/s0016_pdf0016_band01.png",
+            "SHA-256": "6290c8d4ca3b3ada204fa0407d1c847505655a8cb413fd7bf0440d9f6d711442",
+            "PDF page": 16,
+            "clip points": [
+              43.0,
+              40,
+              425.0,
+              265.5799865722656
+            ],
+            "reviewed PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87"
+          }
+        ],
+        "finding": "The current German PDF has \\(89^{0}\\,20^{\\prime}\\,34^{\\prime\\prime}48\\), but the actually reopened tight principal crop and matched grey leaf 21 / printed page 11 both read \\(89^{0}\\,20^{\\prime}\\,34^{\\prime\\prime}49\\). The native final digit has an upper loop and descending curved stroke, not two closed lobes. This contradicts the initial broad-crop impression and the C3 A0019 correction. The current German digit is a confirmed mismatch; A0024 correction and final rebuilt PDF view are pending. The preceding row remains \\(328^{0}\\,20^{\\prime}\\,55^{\\prime\\prime}20\\).",
+        "status": "actual old-PDF mismatch; superseded by A0024 final view"
+      },
+      "final review UTC": "2026-12-14T05:23:31.016724+00:00"
+    },
+    {
+      "source leaf": 154,
+      "actual PDF images": [
+        {
+          "image": "reviews/VI/german/s0154_pdf0157_band01.png",
+          "temporary viewed image": "vi_german_images/s0154_pdf0157_band01.png",
+          "SHA-256": "f41952b6b8556c6178c775efe5538df0d8b45688a5f2a1de01bfe7ab98709699",
+          "PDF page": 157,
+          "clip points": [
+            43.0,
+            229.45999145507812,
+            425.0,
+            505.4599914550781
+          ],
+          "reviewed PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87"
+        },
+        {
+          "image": "reviews/VI/german/s0154_pdf0157_band02.png",
+          "temporary viewed image": "vi_german_images/s0154_pdf0157_band02.png",
+          "SHA-256": "c1168fb247a08560d74b23c83318d82ed46d1ec7d51f7bc9701d36b32c96126f",
+          "PDF page": 157,
+          "clip points": [
+            43.0,
+            493.4599914550781,
+            425.0,
+            646.0
+          ],
+          "reviewed PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87"
+        },
+        {
+          "image": "reviews/VI/german/s0154_pdf0158_band01.png",
+          "temporary viewed image": "vi_german_images/s0154_pdf0158_band01.png",
+          "SHA-256": "94c108c7c0ec72a4e00ce74dcbcc744cd509a09e4ef385dd6e22b8d9b9399501",
+          "PDF page": 158,
+          "clip points": [
+            43.0,
+            40,
+            425.0,
+            316.0
+          ],
+          "reviewed PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87"
+        },
+        {
+          "image": "reviews/VI/german/s0154_pdf0158_band02.png",
+          "temporary viewed image": "vi_german_images/s0154_pdf0158_band02.png",
+          "SHA-256": "4b7551533b6c92556e794dff1fea1b8b815b355dbc636d269afe01ce012e89c0",
+          "PDF page": 158,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            357.010009765625
+          ],
+          "reviewed PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87"
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI154-native-locator-2-left.png",
+          "temporary viewed image": "vi_german_images/VI154-native-locator-2-left.png",
+          "SHA-256": "5d59b916ae1c8af9048a74f7b2f4a591bd6a5c626c13681309ddfb9d1a89e098",
+          "source": "scans/VI/VI_s0154.png",
+          "source SHA-256": "88ddf9f02e0ea48f571188878f75145b3724e96ab2678eee056be3e5922135eb",
+          "box": [
+            0,
+            1250,
+            1450,
+            2550
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI154-native-locator-2-right.png",
+          "temporary viewed image": "vi_german_images/VI154-native-locator-2-right.png",
+          "SHA-256": "40854219546c821bf53bbeb399925a023de8f70efee78cfd9d142cdb3b880604",
+          "source": "scans/VI/VI_s0154.png",
+          "source SHA-256": "88ddf9f02e0ea48f571188878f75145b3724e96ab2678eee056be3e5922135eb",
+          "box": [
+            1350,
+            1250,
+            2768,
+            2550
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI154-native-locator-3-left.png",
+          "temporary viewed image": "vi_german_images/VI154-native-locator-3-left.png",
+          "SHA-256": "9054f458be980f9eb290c4aca49fad083946a3822a3338264a9b626a5e39d52c",
+          "source": "scans/VI/VI_s0154.png",
+          "source SHA-256": "88ddf9f02e0ea48f571188878f75145b3724e96ab2678eee056be3e5922135eb",
+          "box": [
+            0,
+            2500,
+            1450,
+            3824
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI154-native-locator-3-right.png",
+          "temporary viewed image": "vi_german_images/VI154-native-locator-3-right.png",
+          "SHA-256": "913fabae020250b6852edcd907b70b78ec508cf49cc77828663baf1b743791aa",
+          "source": "scans/VI/VI_s0154.png",
+          "source SHA-256": "88ddf9f02e0ea48f571188878f75145b3724e96ab2678eee056be3e5922135eb",
+          "box": [
+            1350,
+            2500,
+            2768,
+            3824
+          ]
+        }
+      ],
+      "finding": "The inline linear form \\(\\alpha x+\\varbeta y+\\gamma z\\), the coefficient list \\(\\alpha,\\varbeta,\\gamma\\), and the three displayed difference rows each show the scan's curled beta with a closed lower bowl. The PDF has this same contour at all five positions. In the display, the unprimed, once-primed and twice-primed beta forms remain distinct, with the primes separate from the curl. The adjacent \\(y\\), \\(\\gamma z\\), plus signs and difference signs are intact. The four newly selected PDF bands were opened; the long note at the preceding page foot and the continuation on the following page show no collision or clipping.",
+      "places": [
+        "A0020"
+      ],
+      "beta positions read": 5,
+      "recorded UTC": "2026-12-14T05:11:55.412535+00:00",
+      "status": "complete; actual prior-build view retained by exact final-build region bytes and geometry",
+      "beta occurrence mapping": [
+        {
+          "leaf ordinal": 1,
+          "context": "\\(\\alpha x+\\varbeta y+\\gamma z\\), inline linear form",
+          "actual PDF image": "reviews/VI/german/s0154_pdf0158_band01.png"
+        },
+        {
+          "leaf ordinal": 2,
+          "context": "\\(\\alpha,\\varbeta,\\gamma\\), coefficient list",
+          "actual PDF image": "reviews/VI/german/s0154_pdf0158_band01.png"
+        },
+        {
+          "leaf ordinal": 3,
+          "context": "\\(p-m+\\alpha x+\\varbeta y+\\gamma z\\)",
+          "actual PDF image": "reviews/VI/german/s0154_pdf0158_band01.png"
+        },
+        {
+          "leaf ordinal": 4,
+          "context": "\\(p^{\\prime}-m^{\\prime}+\\alpha^{\\prime}x+\\varbeta^{\\prime}y+\\gamma^{\\prime}z\\)",
+          "actual PDF image": "reviews/VI/german/s0154_pdf0158_band01.png"
+        },
+        {
+          "leaf ordinal": 5,
+          "context": "\\(p^{\\prime\\prime}-m^{\\prime\\prime}+\\alpha^{\\prime\\prime}x+\\varbeta^{\\prime\\prime}y+\\gamma^{\\prime\\prime}z\\)",
+          "actual PDF image": "reviews/VI/german/s0154_pdf0158_band01.png"
+        }
+      ]
+    },
+    {
+      "source leaf": 157,
+      "actual PDF images": [
+        {
+          "image": "reviews/VI/german/s0157_pdf0160_band01.png",
+          "temporary viewed image": "vi_german_images/s0157_pdf0160_band01.png",
+          "SHA-256": "d6e19f66266048e01a80b0a6cea5f1d86f0b3a9316286f8097f87e478ecf9170",
+          "PDF page": 160,
+          "clip points": [
+            43.0,
+            172.30999755859375,
+            425.0,
+            448.30999755859375
+          ],
+          "reviewed PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87"
+        },
+        {
+          "image": "reviews/VI/german/s0157_pdf0160_band02.png",
+          "temporary viewed image": "vi_german_images/s0157_pdf0160_band02.png",
+          "SHA-256": "c0021d890314c550f25ce66d87a0f74fddcce3f47797cc2d64aa24f04c14f798",
+          "PDF page": 160,
+          "clip points": [
+            43.0,
+            436.30999755859375,
+            425.0,
+            646.0
+          ],
+          "reviewed PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87"
+        },
+        {
+          "image": "reviews/VI/german/s0157_pdf0161_band01.png",
+          "temporary viewed image": "vi_german_images/s0157_pdf0161_band01.png",
+          "SHA-256": "6a1475613df8fc75c3db67a1d8fa277ffacee287de9ef1a165468a59560ee670",
+          "PDF page": 161,
+          "clip points": [
+            43.0,
+            40,
+            425.0,
+            154.82000732421875
+          ],
+          "reviewed PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87"
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI157-native-locator-1-left.png",
+          "temporary viewed image": "vi_german_images/VI157-native-locator-1-left.png",
+          "SHA-256": "420d158770d5010da461b60dfddf06a1101ba74e105ad752950186b703fa9d41",
+          "source": "scans/VI/VI_s0157.png",
+          "source SHA-256": "113e4c99585465cce2081663de3c13d1ae70055476b0292bd6cf12791bf75298",
+          "box": [
+            0,
+            0,
+            1450,
+            1300
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI157-native-locator-1-right.png",
+          "temporary viewed image": "vi_german_images/VI157-native-locator-1-right.png",
+          "SHA-256": "3002311c5109dbffdb114920a8cc0b0c3e884b03e050b39cc9f7ee53cc659686",
+          "source": "scans/VI/VI_s0157.png",
+          "source SHA-256": "113e4c99585465cce2081663de3c13d1ae70055476b0292bd6cf12791bf75298",
+          "box": [
+            1350,
+            0,
+            2768,
+            1300
+          ]
+        }
+      ],
+      "finding": "The definition-table row for \\(Pp\\) uses the curled beta, and the projected-distance row reads \\(\\delta=\\rho\\cos\\varbeta\\). Both printed lower bowls and upper curls remain recognizable in the German output. The neighboring lower-case \\(b\\) and capital \\(B\\) remain different signs. The table rules, paired definitions and surrounding mathematical lines are legible; all three newly selected PDF bands were opened without finding a missing sign or collision.",
+      "places": [
+        "A0020"
+      ],
+      "beta positions read": 2,
+      "recorded UTC": "2026-12-14T05:11:55.412637+00:00",
+      "status": "complete; actual prior-build view retained by exact final-build region bytes and geometry",
+      "beta occurrence mapping": [
+        {
+          "leaf ordinal": 1,
+          "context": "\\(\\varbeta\\), the angle-definition table row for \\(Pp\\)",
+          "actual PDF image": "reviews/VI/german/s0157_pdf0160_band01.png"
+        },
+        {
+          "leaf ordinal": 2,
+          "context": "\\(\\delta=\\rho\\cos\\varbeta\\)",
+          "actual PDF image": "reviews/VI/german/s0157_pdf0160_band01.png"
+        }
+      ]
+    },
+    {
+      "source leaf": 159,
+      "actual PDF images": [
+        {
+          "image": "reviews/VI/german/s0159_pdf0162_band01.png",
+          "temporary viewed image": "vi_german_images/s0159_pdf0162_band01.png",
+          "SHA-256": "636ec8c8c34c2fe33928a1a7826815ce7b4eeba04ecb4646cf3862a89e18e0e4",
+          "PDF page": 162,
+          "clip points": [
+            43.0,
+            48.96002197265625,
+            425.0,
+            324.96002197265625
+          ],
+          "reviewed PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87"
+        },
+        {
+          "image": "reviews/VI/german/s0159_pdf0162_band02.png",
+          "temporary viewed image": "vi_german_images/s0159_pdf0162_band02.png",
+          "SHA-256": "6ee43dcd954023daa95c0c294c05c0e34eb296d9b3b4cdc670dbe2b0fd2a170e",
+          "PDF page": 162,
+          "clip points": [
+            43.0,
+            312.96002197265625,
+            425.0,
+            547.1099853515625
+          ],
+          "reviewed PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87"
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI159-native-locator-2-left.png",
+          "temporary viewed image": "vi_german_images/VI159-native-locator-2-left.png",
+          "SHA-256": "fe610eeecdfe97f26a632d9a9c71343f28b740f0792ae07cc2c6eaf6a46e276b",
+          "source": "scans/VI/VI_s0159.png",
+          "source SHA-256": "b4f4c7b22ece43c560b0a5fd115133fb42406c372b449abef3229097fe9651c0",
+          "box": [
+            0,
+            1250,
+            1450,
+            2550
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI159-native-locator-2-right.png",
+          "temporary viewed image": "vi_german_images/VI159-native-locator-2-right.png",
+          "SHA-256": "9ef226529cc000835310bf43df8bcaf2a35f44cf5d5adfc8012fcef473e35a50",
+          "source": "scans/VI/VI_s0159.png",
+          "source SHA-256": "b4f4c7b22ece43c560b0a5fd115133fb42406c372b449abef3229097fe9651c0",
+          "box": [
+            1350,
+            1250,
+            2768,
+            2550
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI159-native-locator-3-left.png",
+          "temporary viewed image": "vi_german_images/VI159-native-locator-3-left.png",
+          "SHA-256": "4fb347a6f98087fdb30536db9d4d268849191cac8ee3a5be573981c906739204",
+          "source": "scans/VI/VI_s0159.png",
+          "source SHA-256": "b4f4c7b22ece43c560b0a5fd115133fb42406c372b449abef3229097fe9651c0",
+          "box": [
+            0,
+            2500,
+            1450,
+            3824
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI159-native-locator-3-right.png",
+          "temporary viewed image": "vi_german_images/VI159-native-locator-3-right.png",
+          "SHA-256": "e1b13ea9b73985307a7e72181f6c273bc82d363146c2cc046dba42faf39937ad",
+          "source": "scans/VI/VI_s0159.png",
+          "source SHA-256": "b4f4c7b22ece43c560b0a5fd115133fb42406c372b449abef3229097fe9651c0",
+          "box": [
+            1350,
+            2500,
+            2768,
+            3824
+          ]
+        }
+      ],
+      "finding": "The first bracket expansion contains \\(\\varbeta\\), \\(\\varbeta^{\\prime}\\), and \\(\\varbeta^{\\prime\\prime}\\); the second contains unprimed and twice-primed curled beta with an ordinary capital \\(B\\) between them. The sixth curled beta is the single sign before the substitution list in the following sentence. Each of these six native forms has its upper curl and closed lower bowl in the German PDF. The plus signs, sine arguments and adjacent primes remain separated and legible. Both new bands, including the surrounding product table, were viewed.",
+      "places": [
+        "A0020"
+      ],
+      "beta positions read": 6,
+      "recorded UTC": "2026-12-14T05:12:36.697348+00:00",
+      "status": "complete; actual prior-build view retained by exact final-build region bytes and geometry",
+      "beta occurrence mapping": [
+        {
+          "leaf ordinal": 1,
+          "context": "First displayed bracket expansion, first term \\(\\operatorname{tang}\\varbeta\\)",
+          "actual PDF image": "reviews/VI/german/s0159_pdf0162_band02.png"
+        },
+        {
+          "leaf ordinal": 2,
+          "context": "First expansion, second term \\(\\operatorname{tang}\\varbeta^{\\prime}\\)",
+          "actual PDF image": "reviews/VI/german/s0159_pdf0162_band02.png"
+        },
+        {
+          "leaf ordinal": 3,
+          "context": "First expansion, third term \\(\\operatorname{tang}\\varbeta^{\\prime\\prime}\\)",
+          "actual PDF image": "reviews/VI/german/s0159_pdf0162_band02.png"
+        },
+        {
+          "leaf ordinal": 4,
+          "context": "Second expansion, first term \\(\\operatorname{tang}\\varbeta\\)",
+          "actual PDF image": "reviews/VI/german/s0159_pdf0162_band02.png"
+        },
+        {
+          "leaf ordinal": 5,
+          "context": "Second expansion, third term \\(\\operatorname{tang}\\varbeta^{\\prime\\prime}\\)",
+          "actual PDF image": "reviews/VI/german/s0159_pdf0162_band02.png"
+        },
+        {
+          "leaf ordinal": 6,
+          "context": "Terminal prose, \\(\\varbeta\\) before the continuation on leaf 160",
+          "actual PDF image": "reviews/VI/german/s0159_pdf0162_band02.png"
+        }
+      ]
+    },
+    {
+      "source leaf": 160,
+      "actual PDF images": [
+        {
+          "image": "reviews/VI/german/s0160_pdf0162_band01.png",
+          "temporary viewed image": "vi_german_images/s0160_pdf0162_band01.png",
+          "SHA-256": "1336f7e6811e6ef7cedd6a14085d88b310bc253623af73c7f6320dadb31962c0",
+          "PDF page": 162,
+          "clip points": [
+            43.0,
+            511.1099853515625,
+            425.0,
+            646.0
+          ],
+          "reviewed PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87"
+        },
+        {
+          "image": "reviews/VI/german/s0160_pdf0163_band01.png",
+          "temporary viewed image": "vi_german_images/s0160_pdf0163_band01.png",
+          "SHA-256": "844715652a5c01b635ab799546b1052ce35d95a69858d8fdd9ca8f18f8a4f395",
+          "PDF page": 163,
+          "clip points": [
+            43.0,
+            40,
+            425.0,
+            316.0
+          ],
+          "reviewed PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87"
+        },
+        {
+          "image": "reviews/VI/german/s0160_pdf0163_band02.png",
+          "temporary viewed image": "vi_german_images/s0160_pdf0163_band02.png",
+          "SHA-256": "1915f62b604e2026243dbc22c72fd9ccfe991529082f24ab08ac7e13cfb78e60",
+          "PDF page": 163,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            499.58001708984375
+          ],
+          "reviewed PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87"
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI160-native-locator-1-left.png",
+          "temporary viewed image": "vi_german_images/VI160-native-locator-1-left.png",
+          "SHA-256": "eebe75759f9bbc4b318f701a5c999cef5bddc20ab98d45166b08cba33dbfc8b3",
+          "source": "scans/VI/VI_s0160.png",
+          "source SHA-256": "750cd0c93e8d8c4b0b7a42f2d56f2ec994062751f41f03c0525a0aa229c54d7e",
+          "box": [
+            0,
+            0,
+            1450,
+            1300
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI160-native-locator-1-right.png",
+          "temporary viewed image": "vi_german_images/VI160-native-locator-1-right.png",
+          "SHA-256": "8a1d53d818f32fa02575973a456359a24224443cf2f4406af5fae46f7fd1503a",
+          "source": "scans/VI/VI_s0160.png",
+          "source SHA-256": "750cd0c93e8d8c4b0b7a42f2d56f2ec994062751f41f03c0525a0aa229c54d7e",
+          "box": [
+            1350,
+            0,
+            2768,
+            1300
+          ]
+        }
+      ],
+      "finding": "The continuation begins with \\(\\varbeta^{\\prime},\\varbeta^{\\prime\\prime},B,B^{\\prime},B^{\\prime\\prime}\\). The native once-primed and twice-primed signs each have the curled beta form; the German continuation on PDF page 162 preserves those forms and the distinction from the capital letters. The named source boundary now falls within the running line without obscuring it. All three new bands were viewed; the bracket identities, following four equations and section heading remain separated and unclipped.",
+      "places": [
+        "A0020"
+      ],
+      "beta positions read": 2,
+      "recorded UTC": "2026-12-14T05:12:36.697509+00:00",
+      "status": "complete; actual prior-build view retained by exact final-build region bytes and geometry",
+      "beta occurrence mapping": [
+        {
+          "leaf ordinal": 1,
+          "context": "Opening substitution list, \\(\\varbeta^{\\prime}\\)",
+          "actual PDF image": "reviews/VI/german/s0160_pdf0162_band01.png"
+        },
+        {
+          "leaf ordinal": 2,
+          "context": "Opening substitution list, \\(\\varbeta^{\\prime\\prime}\\)",
+          "actual PDF image": "reviews/VI/german/s0160_pdf0162_band01.png"
+        }
+      ]
+    },
+    {
+      "source leaf": 162,
+      "actual PDF images": [
+        {
+          "image": "reviews/VI/german/s0162_pdf0164_band01.png",
+          "temporary viewed image": "vi_german_images/s0162_pdf0164_band01.png",
+          "SHA-256": "54d31d5e8a348a3a3ea446e080c2d75b8167de5120fea964e706b94d7407fd01",
+          "PDF page": 164,
+          "clip points": [
+            43.0,
+            478.3599853515625,
+            425.0,
+            646.0
+          ],
+          "reviewed PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87"
+        },
+        {
+          "image": "reviews/VI/german/s0162_pdf0165_band01.png",
+          "temporary viewed image": "vi_german_images/s0162_pdf0165_band01.png",
+          "SHA-256": "5edc1b82de7be00458492ece65f891fd78df11e50492ce364739c78a29b13495",
+          "PDF page": 165,
+          "clip points": [
+            43.0,
+            40,
+            425.0,
+            316.0
+          ],
+          "reviewed PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87"
+        },
+        {
+          "image": "reviews/VI/german/s0162_pdf0165_band02.png",
+          "temporary viewed image": "vi_german_images/s0162_pdf0165_band02.png",
+          "SHA-256": "4f9c6041884e195a4f0bd923d1497af1726899fcca916a00444ef054a98fc53c",
+          "PDF page": 165,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            499.52001953125
+          ],
+          "reviewed PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87"
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI162-native-locator-1-left.png",
+          "temporary viewed image": "vi_german_images/VI162-native-locator-1-left.png",
+          "SHA-256": "dd0d3be8aef44401ef23820b4c159d34b7fd25250188c992e74fb7dd601ef0b2",
+          "source": "scans/VI/VI_s0162.png",
+          "source SHA-256": "3c87ca4f8c9c3a05c70412fc4dbaac22daa00b95c6a34d7dfc588af2050d8f42",
+          "box": [
+            0,
+            0,
+            1450,
+            1300
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI162-native-locator-1-right.png",
+          "temporary viewed image": "vi_german_images/VI162-native-locator-1-right.png",
+          "SHA-256": "5edba4d2fcaea3d81c3a283249007b7e64882eb9e2d554c3a67d617433b5c5d1",
+          "source": "scans/VI/VI_s0162.png",
+          "source SHA-256": "3c87ca4f8c9c3a05c70412fc4dbaac22daa00b95c6a34d7dfc588af2050d8f42",
+          "box": [
+            1350,
+            0,
+            2768,
+            1300
+          ]
+        }
+      ],
+      "finding": "The four curled beta positions in the tangent-sine quotient match the native fraction: the numerator has unprimed then once-primed beta, while the denominator has once-primed then twice-primed beta. The two subtraction signs, lambda and capital L arguments, and fraction bar remain distinct. All three new PDF bands were opened. The continuation with the Olbers formula, section 6 and the three reciprocal formulas has no missing glyph or collision in the viewed regions.",
+      "places": [
+        "A0020"
+      ],
+      "recorded UTC": "2026-12-14T05:15:43.112436+00:00",
+      "beta positions read": 4,
+      "status": "complete; actual prior-build view retained by exact final-build region bytes and geometry",
+      "beta occurrence mapping": [
+        {
+          "leaf ordinal": 1,
+          "context": "Numerator first factor \\(\\operatorname{tang}\\varbeta\\)",
+          "actual PDF image": "reviews/VI/german/s0162_pdf0164_band01.png"
+        },
+        {
+          "leaf ordinal": 2,
+          "context": "Numerator second factor \\(\\operatorname{tang}\\varbeta^{\\prime}\\)",
+          "actual PDF image": "reviews/VI/german/s0162_pdf0164_band01.png"
+        },
+        {
+          "leaf ordinal": 3,
+          "context": "Denominator first factor \\(\\operatorname{tang}\\varbeta^{\\prime}\\)",
+          "actual PDF image": "reviews/VI/german/s0162_pdf0164_band01.png"
+        },
+        {
+          "leaf ordinal": 4,
+          "context": "Denominator second factor \\(\\operatorname{tang}\\varbeta^{\\prime\\prime}\\)",
+          "actual PDF image": "reviews/VI/german/s0162_pdf0164_band01.png"
+        }
+      ]
+    },
+    {
+      "source leaf": 163,
+      "actual PDF images": [
+        {
+          "image": "reviews/VI/german/s0163_pdf0166_band01.png",
+          "temporary viewed image": "vi_german_images/s0163_pdf0166_band01.png",
+          "SHA-256": "70b72a89a6f74aae9f83c848d2a3f0ea57f7be6ae8d227fdd2a88dd8770767f7",
+          "PDF page": 166,
+          "clip points": [
+            43.0,
+            40,
+            425.0,
+            316.0
+          ],
+          "reviewed PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87"
+        },
+        {
+          "image": "reviews/VI/german/s0163_pdf0166_band02.png",
+          "temporary viewed image": "vi_german_images/s0163_pdf0166_band02.png",
+          "SHA-256": "73aa3182dd8dc85f6333a6cebb4749996c7d2a2f75bb9d8d0d59363f46bf1943",
+          "PDF page": 166,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            495.0299987792969
+          ],
+          "reviewed PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87"
+        },
+        {
+          "image": "reviews/VI/german/s0164_pdf0166_band01.png",
+          "temporary viewed image": "vi_german_images/s0164_pdf0166_band01.png",
+          "SHA-256": "f2a13e23d56667cffd85dc268f75037a0496927a1bb73257f7dfa0223d0984be",
+          "PDF page": 166,
+          "clip points": [
+            43.0,
+            459.0299987792969,
+            425.0,
+            646.0
+          ],
+          "reviewed PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87"
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI163-native-locator-2-left.png",
+          "temporary viewed image": "vi_german_images/VI163-native-locator-2-left.png",
+          "SHA-256": "d4f7c70c6038c106becc534ab0acd4663e89b9aee6cfe7addb3f61db578e8148",
+          "source": "scans/VI/VI_s0163.png",
+          "source SHA-256": "fe829082c5d901eded6f4b0661b8a0e3fc6c31439a35e69cb2168201f47f70da",
+          "box": [
+            0,
+            1250,
+            1450,
+            2550
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI163-native-locator-2-right.png",
+          "temporary viewed image": "vi_german_images/VI163-native-locator-2-right.png",
+          "SHA-256": "1d84861aa341b2d5ce07f38f1d7ff417b4563ea6f1754b5821b32dad3be282e5",
+          "source": "scans/VI/VI_s0163.png",
+          "source SHA-256": "fe829082c5d901eded6f4b0661b8a0e3fc6c31439a35e69cb2168201f47f70da",
+          "box": [
+            1350,
+            1250,
+            2768,
+            2550
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI163-native-locator-3-left.png",
+          "temporary viewed image": "vi_german_images/VI163-native-locator-3-left.png",
+          "SHA-256": "317c134777cbfead24eb15b7dc6a95505ee0c8425177e12819725e8bc20708c5",
+          "source": "scans/VI/VI_s0163.png",
+          "source SHA-256": "fe829082c5d901eded6f4b0661b8a0e3fc6c31439a35e69cb2168201f47f70da",
+          "box": [
+            0,
+            2500,
+            1450,
+            3824
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI163-native-locator-3-right.png",
+          "temporary viewed image": "vi_german_images/VI163-native-locator-3-right.png",
+          "SHA-256": "2cc51b5317301cbb426eb1cf3b0142a08bb1c6ab93eca44faf21e5d9886a8784",
+          "source": "scans/VI/VI_s0163.png",
+          "source SHA-256": "fe829082c5d901eded6f4b0661b8a0e3fc6c31439a35e69cb2168201f47f70da",
+          "box": [
+            1350,
+            2500,
+            2768,
+            3824
+          ]
+        }
+      ],
+      "finding": "The changed source-163 bands retain the combined superscripts in \\(r^{\\prime3}\\) and \\(R^{\\prime3}\\), the factor \\((1/R^{\\prime3}-1/r^{\\prime3})\\), and the primed bracket quotient in equation 7. The source-163 footnote, visible at the foot of the adjoining source-164 band on PDF page 166, retains the same-sign bracket premise and the subtraction \\(Ff^{\\prime\\prime}-F^{\\prime\\prime}f\\). The footnote rule, text and mathematics are separated cleanly. The viewed changed geometry introduces no clipping or collision.",
+      "places": [],
+      "recorded UTC": "2026-12-14T05:15:43.112837+00:00",
+      "status": "complete; actual prior-build view retained by exact final-build region bytes and geometry"
+    },
+    {
+      "source leaf": 164,
+      "actual PDF images": [
+        {
+          "image": "reviews/VI/german/s0164_pdf0166_band01.png",
+          "temporary viewed image": "vi_german_images/s0164_pdf0166_band01.png",
+          "SHA-256": "f2a13e23d56667cffd85dc268f75037a0496927a1bb73257f7dfa0223d0984be",
+          "PDF page": 166,
+          "clip points": [
+            43.0,
+            459.0299987792969,
+            425.0,
+            646.0
+          ],
+          "reviewed PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87"
+        },
+        {
+          "image": "reviews/VI/german/s0164_pdf0167_band01.png",
+          "temporary viewed image": "vi_german_images/s0164_pdf0167_band01.png",
+          "SHA-256": "e3247337cdca58d9eb8b5503f2f51b910ac68f099a5bff539a715c40886197fb",
+          "PDF page": 167,
+          "clip points": [
+            43.0,
+            40,
+            425.0,
+            316.0
+          ],
+          "reviewed PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87"
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI164-native-locator-1-left.png",
+          "temporary viewed image": "vi_german_images/VI164-native-locator-1-left.png",
+          "SHA-256": "98692d79270c14d8181a70318f115b29752d0c27ccd0d00570a00b849028e9d5",
+          "source": "scans/VI/VI_s0164.png",
+          "source SHA-256": "094ef36c0a0f07b6fb6d4ad1b385fe421b0ea3ec047710cd77fcc6c5637637b1",
+          "box": [
+            0,
+            0,
+            1450,
+            1300
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI164-native-locator-1-right.png",
+          "temporary viewed image": "vi_german_images/VI164-native-locator-1-right.png",
+          "SHA-256": "cd6f467fc2cc14188fada0f6415d4d860e82bbb5e5ff714b3bd676306357dd79",
+          "source": "scans/VI/VI_s0164.png",
+          "source SHA-256": "094ef36c0a0f07b6fb6d4ad1b385fe421b0ea3ec047710cd77fcc6c5637637b1",
+          "box": [
+            1350,
+            0,
+            2768,
+            1300
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI164-native-locator-2-left.png",
+          "temporary viewed image": "vi_german_images/VI164-native-locator-2-left.png",
+          "SHA-256": "5a5f8cbaae1e4967388d745ce51b94d5d79b84130443b1b5917e8ffe107752a1",
+          "source": "scans/VI/VI_s0164.png",
+          "source SHA-256": "094ef36c0a0f07b6fb6d4ad1b385fe421b0ea3ec047710cd77fcc6c5637637b1",
+          "box": [
+            0,
+            1250,
+            1450,
+            2550
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI164-native-locator-2-right.png",
+          "temporary viewed image": "vi_german_images/VI164-native-locator-2-right.png",
+          "SHA-256": "d50c325b06eba170442c4c2b8686429a7fffbb26dfe642e883cd4850a8327d06",
+          "source": "scans/VI/VI_s0164.png",
+          "source SHA-256": "094ef36c0a0f07b6fb6d4ad1b385fe421b0ea3ec047710cd77fcc6c5637637b1",
+          "box": [
+            1350,
+            1250,
+            2768,
+            2550
+          ]
+        }
+      ],
+      "finding": "The large quotient has five curled beta signs: three in the numerator and two in the denominator, with the original prime assignments and minus signs. Its left factor \\(\\{1-(R^{\\prime}/r^{\\prime})^3\\}R^{\\prime}/\\delta^{\\prime}\\) stays intact. The sixth beta occurs under the historical radical expression on the next PDF page; the native upper curl and closed lower bowl match the output, and \\(\\varbeta^{\\prime2}\\) keeps its prime followed by raised two. The original radical-with-parentheses form is retained. Both changed PDF bands were opened; surrounding fractions, parentheses and prose have no collision or clipping.",
+      "places": [
+        "A0020"
+      ],
+      "recorded UTC": "2026-12-14T05:15:43.113713+00:00",
+      "beta positions read": 6,
+      "status": "complete; actual prior-build view retained by exact final-build region bytes and geometry",
+      "beta occurrence mapping": [
+        {
+          "leaf ordinal": 1,
+          "context": "Fraction numerator first factor \\(\\operatorname{tg}\\varbeta^{\\prime}\\)",
+          "actual PDF image": "reviews/VI/german/s0164_pdf0166_band01.png"
+        },
+        {
+          "leaf ordinal": 2,
+          "context": "Fraction numerator second factor \\(\\operatorname{tg}\\varbeta\\)",
+          "actual PDF image": "reviews/VI/german/s0164_pdf0166_band01.png"
+        },
+        {
+          "leaf ordinal": 3,
+          "context": "Fraction numerator third factor \\(\\operatorname{tg}\\varbeta^{\\prime\\prime}\\)",
+          "actual PDF image": "reviews/VI/german/s0164_pdf0166_band01.png"
+        },
+        {
+          "leaf ordinal": 4,
+          "context": "Fraction denominator first factor \\(\\operatorname{tg}\\varbeta\\)",
+          "actual PDF image": "reviews/VI/german/s0164_pdf0166_band01.png"
+        },
+        {
+          "leaf ordinal": 5,
+          "context": "Fraction denominator second factor \\(\\operatorname{tg}\\varbeta^{\\prime\\prime}\\)",
+          "actual PDF image": "reviews/VI/german/s0164_pdf0166_band01.png"
+        },
+        {
+          "leaf ordinal": 6,
+          "context": "Radical term \\(1+\\operatorname{tang}\\varbeta^{\\prime2}+\\cdots\\): one prime followed by raised numeral 2",
+          "actual PDF image": "reviews/VI/german/s0164_pdf0167_band01.png"
+        }
+      ]
+    },
+    {
+      "source leaf": 168,
+      "actual PDF images": [
+        {
+          "image": "reviews/VI/german/s0168_pdf0170_band01.png",
+          "temporary viewed image": "vi_german_images/s0168_pdf0170_band01.png",
+          "SHA-256": "7c125a185ee1198f9e2cb88ac7df3203ee51225fd40ab38055210370b556b2b3",
+          "PDF page": 170,
+          "clip points": [
+            43.0,
+            267.25,
+            425.0,
+            543.25
+          ],
+          "reviewed PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87"
+        },
+        {
+          "image": "reviews/VI/german/s0168_pdf0170_band02.png",
+          "temporary viewed image": "vi_german_images/s0168_pdf0170_band02.png",
+          "SHA-256": "a700fce0f7bd0274afaf7afb24a2312380d45ec83c2589a4984888b194fa0239",
+          "PDF page": 170,
+          "clip points": [
+            43.0,
+            531.25,
+            425.0,
+            646.0
+          ],
+          "reviewed PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87"
+        },
+        {
+          "image": "reviews/VI/german/s0168_pdf0171_band01.png",
+          "temporary viewed image": "vi_german_images/s0168_pdf0171_band01.png",
+          "SHA-256": "7361ef1d890428215b0597c469f95602043ee1354d3b0f69f355f86e3e8d7e1c",
+          "PDF page": 171,
+          "clip points": [
+            43.0,
+            40,
+            425.0,
+            227.82000732421875
+          ],
+          "reviewed PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87"
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI168-native-locator-2-left.png",
+          "temporary viewed image": "vi_german_images/VI168-native-locator-2-left.png",
+          "SHA-256": "9d2a61004d9959f78cf5146976c306aceb897f722e093af6da8cd227d1149dcf",
+          "source": "scans/VI/VI_s0168.png",
+          "source SHA-256": "662ca655112eda96a7db748e4ea2f81b8b49dc3d82a7d58ef868fe43494d38ae",
+          "box": [
+            0,
+            1250,
+            1450,
+            2550
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI168-native-locator-2-right.png",
+          "temporary viewed image": "vi_german_images/VI168-native-locator-2-right.png",
+          "SHA-256": "774006af2b578e34e3fca640b3776a054c14655d4dfe701ce9e6adc52ca5f631",
+          "source": "scans/VI/VI_s0168.png",
+          "source SHA-256": "662ca655112eda96a7db748e4ea2f81b8b49dc3d82a7d58ef868fe43494d38ae",
+          "box": [
+            1350,
+            1250,
+            2768,
+            2550
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI168-native-locator-3-left.png",
+          "temporary viewed image": "vi_german_images/VI168-native-locator-3-left.png",
+          "SHA-256": "393ffa34757f520c97c0c28b3c1ea60636b0a016dd3e0fe76ee02dd3b5ce608a",
+          "source": "scans/VI/VI_s0168.png",
+          "source SHA-256": "662ca655112eda96a7db748e4ea2f81b8b49dc3d82a7d58ef868fe43494d38ae",
+          "box": [
+            0,
+            2500,
+            1450,
+            3824
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI168-native-locator-3-right.png",
+          "temporary viewed image": "vi_german_images/VI168-native-locator-3-right.png",
+          "SHA-256": "bd2146e9728a6e6a549e4de131cb2ed53a71109724fa2e1c70eaf246e19638c8",
+          "source": "scans/VI/VI_s0168.png",
+          "source SHA-256": "662ca655112eda96a7db748e4ea2f81b8b49dc3d82a7d58ef868fe43494d38ae",
+          "box": [
+            1350,
+            2500,
+            2768,
+            3824
+          ]
+        }
+      ],
+      "finding": "All six latitude beta signs have the native upper curl and closed lower bowl. The computed latitude \\(\\varbeta^{\\prime}+\\mathfrak B\\) and observed \\(\\varbeta^{\\prime}\\) retain separate single primes. The displayed latitude row preserves unprimed, once-primed minus Fraktur B, and twice-primed entries; the subsequent prose again has once-primed beta beside once-primed lambda. The capital Fraktur correction letters remain distinct from the curled beta. The two changed PDF bands and their preceding context band were opened; the page-break continuation and display spacing are legible.",
+      "places": [
+        "A0020"
+      ],
+      "recorded UTC": "2026-12-14T05:16:41.070979+00:00",
+      "beta positions read": 6,
+      "status": "complete; actual prior-build view retained by exact final-build region bytes and geometry",
+      "beta occurrence mapping": [
+        {
+          "leaf ordinal": 1,
+          "context": "Calculated latitude \\(\\varbeta^{\\prime}+\\mathfrak{B}\\)",
+          "actual PDF image": "reviews/VI/german/s0168_pdf0170_band02.png"
+        },
+        {
+          "leaf ordinal": 2,
+          "context": "Observed latitude \\(\\varbeta^{\\prime}\\)",
+          "actual PDF image": "reviews/VI/german/s0168_pdf0170_band02.png"
+        },
+        {
+          "leaf ordinal": 3,
+          "context": "First lower display entry \\(\\varbeta\\)",
+          "actual PDF image": "reviews/VI/german/s0168_pdf0171_band01.png"
+        },
+        {
+          "leaf ordinal": 4,
+          "context": "Second lower display entry \\(\\varbeta^{\\prime}-\\mathfrak{B}\\)",
+          "actual PDF image": "reviews/VI/german/s0168_pdf0171_band01.png"
+        },
+        {
+          "leaf ordinal": 5,
+          "context": "Third lower display entry \\(\\varbeta^{\\prime\\prime}\\)",
+          "actual PDF image": "reviews/VI/german/s0168_pdf0171_band01.png"
+        },
+        {
+          "leaf ordinal": 6,
+          "context": "Following prose result \\(\\lambda^{\\prime},\\varbeta^{\\prime}\\)",
+          "actual PDF image": "reviews/VI/german/s0168_pdf0171_band01.png"
+        }
+      ]
+    },
+    {
+      "source leaf": 228,
+      "actual PDF images": [
+        {
+          "image": "reviews/VI/german/s0228_pdf0250_band02.png",
+          "temporary viewed image": "vi_german_images/s0228_pdf0250_band02.png",
+          "SHA-256": "5ffc50f4cc5e7bb18b358f7751e3b607685559ae75113e86535b737eff87a66d",
+          "PDF page": 250,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            580.0
+          ],
+          "reviewed PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87"
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI228-native-locator-3-left.png",
+          "temporary viewed image": "vi_german_images/VI228-native-locator-3-left.png",
+          "SHA-256": "cbea6ef03bb623996449b898b010c3cb87f7246a8ba9f36bca0a296fbf6305b6",
+          "source": "scans/VI/VI_s0228.png",
+          "source SHA-256": "83fb38ecd2b5a35357f1a7148ff3ae2fae56ee8bc7c8c3f7e75f0f119fb12ece",
+          "box": [
+            0,
+            2500,
+            1450,
+            3824
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI228-native-locator-3-right.png",
+          "temporary viewed image": "vi_german_images/VI228-native-locator-3-right.png",
+          "SHA-256": "1089eeaf8dcbcbb4bd7d22d9612083b8e08da63ee2e9f7a56f4da10845c16694",
+          "source": "scans/VI/VI_s0228.png",
+          "source SHA-256": "83fb38ecd2b5a35357f1a7148ff3ae2fae56ee8bc7c8c3f7e75f0f119fb12ece",
+          "box": [
+            1350,
+            2500,
+            2768,
+            3824
+          ]
+        }
+      ],
+      "finding": "The Ceres glyph in the closing ephemeris paragraph has a crescent open toward the right and a crossed stem at the right, matching the native sign. The changed PDF band shows the same orientation, a complete lower crossbar and clear spacing between the surrounding German words. The adjacent note marker and bracketed date-range sentence remain legible. No further source or layout defect was found in the viewed region.",
+      "places": [
+        "A0022"
+      ],
+      "recorded UTC": "2026-12-14T05:16:41.071277+00:00",
+      "status": "complete; actual prior-build view retained by exact final-build region bytes and geometry"
+    }
+  ],
+  "pending German final rendered contexts": [],
+  "source leaves": [
+    16,
+    154,
+    157,
+    159,
+    160,
+    162,
+    163,
+    164,
+    168,
+    228
+  ],
+  "actual PDF image count": 24,
+  "actual native image count": 31,
+  "beta positions read": 31,
+  "C3 final comparison reconciliation": {
+    "comparison": "reviews/VI/final_reconciliation/comparison.json",
+    "comparison SHA-256": "20e3622fa846e0f93c826ea8073ec3a4cadf22e15f99afb7d6cb657c04ffa2a0",
+    "final plan": "analysis/VI_pdf_review_final_plan.json",
+    "final plan SHA-256": "5221c3fd95d627ea1959f6fe3cbab37e8f5f659e7d0dc17a810b887e1147a184",
+    "historical actual review records": [
+      {
+        "file": "reviews/VI/german/vi_glyphs_actual_review.json",
+        "SHA-256": "89dcb01a7b069291fe9244f317e6c840497f6cfda7240cc58272ecaeb1b68fbd"
+      },
+      {
+        "file": "reviews/VI/german/vi_notation_actual_review.json",
+        "SHA-256": "7f26eaf56cd381a8915bee2f74253e9f42c68dccb8b8af54cbf1fd15483c296c"
+      }
+    ],
+    "historical selected source leaves": 175,
+    "historical reviewed image identities": 316,
+    "identical historical reviewed identities carried": 308,
+    "changed historical reviewed identities actually opened": 8,
+    "new source-leaf bands actually opened": 15,
+    "selected source-leaf union with final views": 180,
+    "validation": "Recorded old/new PNG hashes, pixel equality and clip geometry were checked for each carried historical reviewed identity against the original actual-review receipts. All changed and added required image names and final hashes were checked against this record. Every actually viewed temporary image and native source hash was verified. The unchanged historical views are not claimed as new readings.",
+    "A0021 source53": "All four generated source53 regions have equal geometry and PNG bytes. Only s0053_pdf0053_band02.png has an actual historical reading receipt and therefore carries that reading; the other three generated regions receive no reading credit.",
+    "source16 exception": "Closed by the A0024 final view recorded here; the initial erroneous48 impression and the old PDF48 mismatch are preserved as superseded."
+  },
+  "source edits by this worker": 0,
+  "record updated UTC": "2026-12-14T05:23:31.016798+00:00",
+  "prior reviewed PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87",
+  "A0024 final rebuild reconciliation": {
+    "prior PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87",
+    "final PDF SHA-256": "740ea7d9557c5a44daa9347c85e8d604ba629403d79df75ac994e63dec5bd2b7",
+    "PDF pages": 1223,
+    "unchanged actually reviewed unique image identities": 23,
+    "unchanged image names": [
+      "reviews/VI/german/s0154_pdf0157_band01.png",
+      "reviews/VI/german/s0154_pdf0157_band02.png",
+      "reviews/VI/german/s0154_pdf0158_band01.png",
+      "reviews/VI/german/s0154_pdf0158_band02.png",
+      "reviews/VI/german/s0157_pdf0160_band01.png",
+      "reviews/VI/german/s0157_pdf0160_band02.png",
+      "reviews/VI/german/s0157_pdf0161_band01.png",
+      "reviews/VI/german/s0159_pdf0162_band01.png",
+      "reviews/VI/german/s0159_pdf0162_band02.png",
+      "reviews/VI/german/s0160_pdf0162_band01.png",
+      "reviews/VI/german/s0160_pdf0163_band01.png",
+      "reviews/VI/german/s0160_pdf0163_band02.png",
+      "reviews/VI/german/s0162_pdf0164_band01.png",
+      "reviews/VI/german/s0162_pdf0165_band01.png",
+      "reviews/VI/german/s0162_pdf0165_band02.png",
+      "reviews/VI/german/s0163_pdf0166_band01.png",
+      "reviews/VI/german/s0163_pdf0166_band02.png",
+      "reviews/VI/german/s0164_pdf0166_band01.png",
+      "reviews/VI/german/s0164_pdf0167_band01.png",
+      "reviews/VI/german/s0168_pdf0170_band01.png",
+      "reviews/VI/german/s0168_pdf0170_band02.png",
+      "reviews/VI/german/s0168_pdf0171_band01.png",
+      "reviews/VI/german/s0228_pdf0250_band02.png"
+    ],
+    "changed image actually reopened": "reviews/VI/german/s0016_pdf0016_band01.png",
+    "changed image SHA-256": "e9400415abe63319aa063304206a6d5821711fbb63e07ea89683702f58ac40ad",
+    "method": "Re-rendered each of the 24 unique actually reviewed image identities from the final PDF at its recorded page and clip coordinates, grayscale at 300 dpi with PNG resolution 96x96. The 23 unaffected PNG byte hashes exactly match the actual-view records. The remaining source16 band was actually reopened, read as49, and recorded with its new PNG hash. Per-image reviewed PDF identities preserve the build on which each image was actually read.",
+    "recorded UTC": "2026-12-14T05:23:31.016787+00:00"
+  }
+}

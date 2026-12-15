@@ -1,0 +1,5115 @@
+This is XeTeX, Version 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian) (preloaded format=xelatex 2026.12.14)  14 DEC 2026 10:37
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**main.tex
+(./main.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(./common.tex (/usr/share/texlive/texmf-dist/tex/latex/base/book.cls
+Document Class: book 2024/06/29 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/bk11.clo
+File: bk11.clo 2024/06/29 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count192
+\c@chapter=\count193
+\c@section=\count194
+\c@subsection=\count195
+\c@subsubsection=\count196
+\c@paragraph=\count197
+\c@subparagraph=\count198
+\c@figure=\count199
+\c@table=\count266
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen141
+)
+(/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
+)
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+))
+\Gm@cnth=\count267
+\Gm@cntv=\count268
+\c@Gm@tempcnt=\count269
+\Gm@bindingoffset=\dimen142
+\Gm@wd@mp=\dimen143
+\Gm@odd@mp=\dimen144
+\Gm@even@mp=\dimen145
+\Gm@layoutwidth=\dimen146
+\Gm@layoutheight=\dimen147
+\Gm@layouthoffset=\dimen148
+\Gm@layoutvoffset=\dimen149
+\Gm@dimlist=\toks18
+)
+(/usr/share/texlive/texmf-dist/tex/latex/fontspec/fontspec.sty
+(/usr/share/texlive/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
+(/usr/share/texlive/texmf-dist/tex/latex/l3kernel/expl3.sty
+Package: expl3 2025-01-18 L3 programming layer (loader) 
+
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-xetex.def
+File: l3backend-xetex.def 2024-05-08 L3 backend support: XeTeX
+\g__graphics_track_int=\count270
+\l__pdf_internal_box=\box52
+\g__pdf_backend_annotation_int=\count271
+\g__pdf_backend_link_int=\count272
+))
+Package: xparse 2024-08-16 L3 Experimental document command parser
+)
+Package: fontspec 2024/05/11 v2.9e Font selection for XeLaTeX and LuaLaTeX
+
+(/usr/share/texlive/texmf-dist/tex/latex/fontspec/fontspec-xetex.sty
+Package: fontspec-xetex 2024/05/11 v2.9e Font selection for XeLaTeX and LuaLaTe
+X
+\l__fontspec_script_int=\count273
+\l__fontspec_language_int=\count274
+\l__fontspec_strnum_int=\count275
+\l__fontspec_tmp_int=\count276
+\l__fontspec_tmpa_int=\count277
+\l__fontspec_tmpb_int=\count278
+\l__fontspec_tmpc_int=\count279
+\l__fontspec_em_int=\count280
+\l__fontspec_emdef_int=\count281
+\l__fontspec_strong_int=\count282
+\l__fontspec_strongdef_int=\count283
+\l__fontspec_tmpa_dim=\dimen150
+\l__fontspec_tmpb_dim=\dimen151
+\l__fontspec_tmpc_dim=\dimen152
+
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
+)
+(/usr/share/texlive/texmf-dist/tex/latex/fontspec/fontspec.cfg)))
+
+Package fontspec Info: 
+(fontspec)             Font family 'lmroman10-regular.otf(0)' created for font
+(fontspec)             'lmroman10-regular.otf' with options
+(fontspec)             [Ligatures=TeX,BoldFont=lmroman10-bold.otf,ItalicFont=lm
+roman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf,SmallCapsFont=lmroma
+ncaps10-regular.otf].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->"[lmroman10-regular.otf]/OT:script=latn;language=dflt
+;mapping=tex-text;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.:
+(fontspec)             <->"[lmromancaps10-regular.otf]/OT:script=latn;language=
+dflt;mapping=tex-text;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->"[lmroman10-bold.otf]/OT:script=latn;language=dflt;ma
+pping=tex-text;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.:
+(fontspec)             <->"[lmromancaps10-regular.otf]/OT:script=latn;language=
+dflt;mapping=tex-text;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.:
+(fontspec)             <->"[lmroman10-italic.otf]/OT:script=latn;language=dflt;
+mapping=tex-text;"
+(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.:
+(fontspec)             <->"[lmromancaps10-regular.otf]/OT:script=latn;language=
+dflt;mapping=tex-text;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->"[lmroman10-bolditalic.otf]/OT:script=latn;language=d
+flt;mapping=tex-text;"
+(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.:
+(fontspec)             <->"[lmromancaps10-regular.otf]/OT:script=latn;language=
+dflt;mapping=tex-text;"
+
+
+(/usr/share/texlive/texmf-dist/tex/generic/babel/babel.sty
+Package: babel 2025/02/14 v25.4 The multilingual framework for pdfLaTeX, LuaLaT
+eX and XeLaTeX
+\babel@savecnt=\count284
+\U@D=\dimen153
+\l@unhyphenated=\language4
+
+(/usr/share/texlive/texmf-dist/tex/generic/babel/xebabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count285
+Package babel Info: Main language set with 'main='. Except if you have
+(babel)             problems, prefer the default mechanism for setting
+(babel)             the main language, i.e., as the last declared.
+(babel)             Reported on input line 4095.
+
+(/usr/share/texlive/texmf-dist/tex/generic/babel-english/english.ldf
+Language: english 2017/06/06 v3.3r English support from the babel system
+Package babel Info: Hyphen rules for 'british' set to \l@english
+(babel)             (\language0). Reported on input line 82.
+Package babel Info: Hyphen rules for 'UKenglish' set to \l@english
+(babel)             (\language0). Reported on input line 83.
+Package babel Info: Hyphen rules for 'american' set to \l@english
+(babel)             (\language0). Reported on input line 92.
+Package babel Info: Hyphen rules for 'canadian' set to \l@english
+(babel)             (\language0). Reported on input line 102.
+Package babel Info: Hyphen rules for 'australian' set to \l@english
+(babel)             (\language0). Reported on input line 105.
+Package babel Info: Hyphen rules for 'newzealand' set to \l@english
+(babel)             (\language0). Reported on input line 108.
+))
+(/usr/share/texlive/texmf-dist/tex/generic/babel/locale/en/babel-english.tex
+Package babel Info: Importing font and identification data for english
+(babel)             from babel-en.ini. Reported on input line 11.
+)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+Package: amsmath 2024/11/05 v2.17t AMS math features
+\@mathmargin=\skip51
+
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+Package: amstext 2021/08/26 v2.01 AMS text
+
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks19
+\ex@=\dimen154
+))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen155
+)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count286
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count287
+\leftroot@=\count288
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count289
+\DOTSCASE@=\count290
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box53
+\strutbox@=\box54
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen156
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count291
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count292
+\dotsspace@=\muskip17
+\c@parentequation=\count293
+\dspbrk@lvl=\count294
+\tag@help=\toks20
+\row@=\count295
+\column@=\count296
+\maxfields@=\count297
+\andhelp@=\toks21
+\eqnshift@=\dimen157
+\alignsep@=\dimen158
+\tagshift@=\dimen159
+\tagwidth@=\dimen160
+\totwidth@=\dimen161
+\lineht@=\dimen162
+\@envbody=\toks22
+\multlinegap=\skip52
+\multlinetaggap=\skip53
+\mathdisplay@stack=\toks23
+LaTeX Info: Redefining \[ on input line 2953.
+LaTeX Info: Redefining \] on input line 2954.
+)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: xetex.def on input line 106.
+
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/xetex.def
+File: xetex.def 2022/09/22 v5.0n Graphics/color driver for xetex
+))
+\Gin@req@height=\dimen163
+\Gin@req@width=\dimen164
+)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.sty
+Package: microtype 2025/02/11 v3.2a Micro-typographical refinements (RS)
+
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2025/02/11 v2.5l e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count298
+)
+\MT@toks=\toks24
+\MT@tempbox=\box55
+\MT@count=\count299
+LaTeX Info: Redefining \noprotrusionifhmode on input line 1087.
+LaTeX Info: Redefining \leftprotrusion on input line 1088.
+\MT@prot@toks=\toks25
+LaTeX Info: Redefining \rightprotrusion on input line 1107.
+LaTeX Info: Redefining \textls on input line 1449.
+\MT@outer@kern=\dimen165
+LaTeX Info: Redefining \microtypecontext on input line 2053.
+LaTeX Info: Redefining \textmicrotypecontext on input line 2070.
+\MT@listname@count=\count300
+
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype-xetex.def
+File: microtype-xetex.def 2025/02/11 v3.2a Definitions specific to xetex (RS)
+LaTeX Info: Redefining \lsstyle on input line 443.
+LaTeX Info: Redefining \lslig on input line 451.
+\MT@outer@space=\skip54
+)
+Package microtype Info: Loading configuration file microtype.cfg.
+
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.cfg
+File: microtype.cfg 2025/02/11 v3.2a microtype main configuration file (RS)
+)
+LaTeX Info: Redefining \microtypesetup on input line 3065.
+)
+(/usr/share/texlive/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty
+Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
+
+\f@nch@headwidth=\skip55
+\f@nch@offset@elh=\skip56
+\f@nch@offset@erh=\skip57
+\f@nch@offset@olh=\skip58
+\f@nch@offset@orh=\skip59
+\f@nch@offset@elf=\skip60
+\f@nch@offset@erf=\skip61
+\f@nch@offset@olf=\skip62
+\f@nch@offset@orf=\skip63
+\f@nch@height=\skip64
+\f@nch@footalignment=\skip65
+\f@nch@widthL=\skip66
+\f@nch@widthC=\skip67
+\f@nch@widthR=\skip68
+\@temptokenb=\toks26
+)
+(/usr/share/texlive/texmf-dist/tex/latex/needspace/needspace.sty
+Package: needspace 2010/09/12 v1.3d reserve vertical space
+)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+Package: hyperref 2024-11-05 v7.01l Hypertext links for LaTeX
+
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode not found.
+))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+Package: nameref 2023-11-26 v2.56 Cross-referencing by name of section
+
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+))
+\c@section@level=\count301
+)
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
+)
+\@linkdim=\dimen166
+\Hy@linkcounter=\count302
+\Hy@pagecounter=\count303
+
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def
+File: pd1enc.def 2024-11-05 v7.01l Hyperref: PDFDocEncoding definition (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count304
+
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def
+File: puenc.def 2024-11-05 v7.01l Hyperref: PDF Unicode definition (HO)
+)
+Package hyperref Info: Option `unicode' set `true' on input line 4040.
+Package hyperref Info: Hyper figures OFF on input line 4157.
+Package hyperref Info: Link nesting OFF on input line 4162.
+Package hyperref Info: Hyper index ON on input line 4165.
+Package hyperref Info: Plain pages OFF on input line 4172.
+Package hyperref Info: Backreferencing OFF on input line 4177.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4424.
+\c@Hy@tempcnt=\count305
+
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4763.
+\XeTeXLinkMargin=\dimen167
+
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count306
+\Field@Width=\dimen168
+\Fld@charsize=\dimen169
+Package hyperref Info: Hyper figures OFF on input line 6042.
+Package hyperref Info: Link nesting OFF on input line 6047.
+Package hyperref Info: Hyper index ON on input line 6050.
+Package hyperref Info: backreferencing OFF on input line 6057.
+Package hyperref Info: Link coloring OFF on input line 6062.
+Package hyperref Info: Link coloring with OCG OFF on input line 6067.
+Package hyperref Info: PDF/A mode OFF on input line 6072.
+
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty
+Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
+package with kernel methods
+)
+\Hy@abspage=\count307
+\c@Item=\count308
+\c@Hfootnote=\count309
+)
+Package hyperref Info: Driver (autodetected): hxetex.
+
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hxetex.def
+File: hxetex.def 2024-11-05 v7.01l Hyperref driver for XeTeX
+\pdfm@box=\box56
+\c@Hy@AnnotLevel=\count310
+\HyField@AnnotCount=\count311
+\Fld@listcount=\count312
+\c@bookmark@seq@number=\count313
+
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+Package: rerunfilecheck 2022-07-10 v1.10 Rerun checks for auxiliary files (HO)
+
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty
+Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atveryend pac
+kage
+with kernel methods
+)
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+85.
+)
+\Hy@SectionHShift=\skip69
+)
+
+Package fontspec Info: 
+(fontspec)             Font family 'DejaVuSans.ttf(0)' created for font
+(fontspec)             'DejaVuSans.ttf' with options [].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->"[DejaVuSans.ttf]/OT:script=latn;language=dflt;"
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'FreeSerif(0)' created for font 'FreeSerif'
+(fontspec)             with options [].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->"FreeSerif/OT:script=latn;language=dflt;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.:
+(fontspec)             <->"FreeSerif/OT:script=latn;language=dflt;+smcp;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->"FreeSerif/B/OT:script=latn;language=dflt;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.:
+(fontspec)             <->"FreeSerif/B/OT:script=latn;language=dflt;+smcp;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.:
+(fontspec)             <->"FreeSerif/I/OT:script=latn;language=dflt;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->"FreeSerif/BI/OT:script=latn;language=dflt;"
+
+)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/longtable.sty
+Package: longtable 2024-10-27 v4.22 Multi-page Table package (DPC)
+\LTleft=\skip70
+\LTright=\skip71
+\LTpre=\skip72
+\LTpost=\skip73
+\LTchunksize=\count314
+\LTcapwidth=\dimen170
+\LT@head=\box57
+\LT@firsthead=\box58
+\LT@foot=\box59
+\LT@lastfoot=\box60
+\LT@gbox=\box61
+\LT@cols=\count315
+\LT@rows=\count316
+\c@LT@tables=\count317
+\c@LT@chunks=\count318
+\LT@p@ftn=\toks27
+) (./main.aux)
+\openout1 = `main.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 4.
+LaTeX Font Info:    ... okay on input line 4.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 4.
+LaTeX Font Info:    ... okay on input line 4.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 4.
+LaTeX Font Info:    ... okay on input line 4.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 4.
+LaTeX Font Info:    ... okay on input line 4.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 4.
+LaTeX Font Info:    ... okay on input line 4.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 4.
+LaTeX Font Info:    ... okay on input line 4.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 4.
+LaTeX Font Info:    ... okay on input line 4.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 4.
+LaTeX Font Info:    ... okay on input line 4.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 4.
+LaTeX Font Info:    ... okay on input line 4.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 4.
+LaTeX Font Info:    ... okay on input line 4.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+*geometry* verbose mode - [ preamble ] result:
+* driver: xetex
+* paper: custom
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(52.03448pt, 365.68602pt, 52.03448pt)
+* v-part:(T,H,B)=(54.2025pt, 575.99199pt, 56.3705pt)
+* \paperwidth=469.75499pt
+* \paperheight=686.56499pt
+* \textwidth=365.68602pt
+* \textheight=575.99199pt
+* \oddsidemargin=-20.2355pt
+* \evensidemargin=-20.2355pt
+* \topmargin=-51.94128pt
+* \headheight=14.0pt
+* \headsep=19.8738pt
+* \topskip=11.0pt
+* \footskip=27.46295pt
+* \marginparwidth=62.0pt
+* \marginparsep=7.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+
+Package fontspec Info: 
+(fontspec)             Adjusting the maths setup (use [no-math] to avoid
+(fontspec)             this).
+
+\symlegacymaths=\mathgroup6
+LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 4.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 4.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 4.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 4.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 4.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 4.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 4.
+LaTeX Font Info:    Redeclaring math accent \check on input line 4.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 4.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 4.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 4.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 4.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 4.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 4.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 4.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 4.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 4.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 4.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 4.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 4.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 4.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 4.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 4.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 4.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `normal' on input line 4.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> TU/lmroman10-regular.otf(0)/m/n on inpu
+t line 4.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `bold' on input line 4.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> TU/lmroman10-regular.otf(0)/m/n on inp
+ut line 4.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  TU/lmroman10-regular.otf(0)/m/n --> TU/lmroman10-regula
+r.otf(0)/m/n on input line 4.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> TU/lmroman10-regular.otf(0)/m/it on in
+put line 4.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> TU/lmroman10-regular.otf(0)/b/n on inp
+ut line 4.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 4.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 4.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  TU/lmroman10-regular.otf(0)/m/n --> TU/lmroman10-regula
+r.otf(0)/b/n on input line 4.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> TU/lmroman10-regular.otf(0)/b/it on i
+nput line 4.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 4.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 4.
+LaTeX Info: Redefining \microtypecontext on input line 4.
+Package microtype Info: Applying patch `item' on input line 4.
+Package microtype Info: Applying patch `toc' on input line 4.
+Package microtype Info: Applying patch `eqnum' on input line 4.
+Package microtype Info: Applying patch `footnote' on input line 4.
+Package microtype Info: Applying patch `verbatim' on input line 4.
+LaTeX Info: Redefining \microtypesetup on input line 4.
+Package microtype Info: Character protrusion enabled (level 2).
+Package microtype Info: Using default protrusion set `alltext'.
+Package microtype Info: No adjustment of tracking.
+Package microtype Info: No adjustment of spacing.
+Package microtype Info: No adjustment of kerning.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `lmroman10-regular.otf' (encoding: TU).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+Package hyperref Info: Link coloring OFF on input line 4.
+(./main.out) (./main.out)
+\@outlinefile=\write3
+\openout3 = `main.out'.
+
+ (./sections/title_002.tex
+
+[1
+
+
+]
+
+[2
+
+]) (./sections/title_004.tex
+LaTeX Font Info:    Trying to load font information for U+msa on input line 12.
+
+
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msa.cfg
+File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 12.
+
+
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msb.cfg
+File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-cmr.cfg
+File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
+(RS)
+)
+File: illustrations/native004_portrait.png Graphic file (type bmp)
+<illustrations/native004_portrait.png>
+LaTeX Font Info:    Calculating math sizes for size <8.4> on input line 19.
+
+
+LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <4.2> not available
+(Font)              size <5> substituted on input line 19.
+
+
+LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <4.2> not available
+(Font)              size <5> substituted on input line 19.
+
+
+LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <4.2> not available
+(Font)              size <5> substituted on input line 19.
+
+LaTeX Font Info:    Calculating math sizes for size <10.4> on input line 28.
+
+
+[3
+
+]
+
+[4
+
+]) (./edition_note.tex
+
+[5
+
+]) (./sections/title_006.tex
+LaTeX Font Info:    Calculating math sizes for size <13.4> on input line 8.
+
+
+LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <13.4> not available
+(Font)              size <14.4> substituted on input line 8.
+
+
+LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <13.4> not available
+(Font)              size <14.4> substituted on input line 8.
+
+
+LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <13.4> not available
+(Font)              size <14.4> substituted on input line 8.
+
+LaTeX Font Info:    Calculating math sizes for size <6.7> on input line 22.
+
+LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <3.34999> not available
+(Font)              size <5> substituted on input line 22.
+
+
+LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <3.34999> not available
+(Font)              size <5> substituted on input line 22.
+
+
+LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <3.34999> not available
+(Font)              size <5> substituted on input line 22.
+
+LaTeX Font Info:    Calculating math sizes for size <9.55> on input line 25.
+
+LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <9.55> not available
+(Font)              size <10> substituted on input line 25.
+
+
+LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <9.55> not available
+(Font)              size <10> substituted on input line 25.
+
+
+LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <9.55> not available
+(Font)              size <10> substituted on input line 25.
+
+
+
+[6
+
+]
+
+[7
+
+]) (./sections/palladis.tex
+
+[8
+
+]
+
+[9]
+
+[10]
+
+[11]
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `FreeSerif' (encoding: TU).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `DejaVuSans.ttf' (encoding: TU).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+
+
+[12]
+
+[13]
+
+[14]
+
+[15]
+
+[16]
+Underfull \hbox (badness 8000) in paragraph at lines 307--308
+[]\TU/lmroman10-regular.otf(0)/m/n/9 longitude of the perihelion at the beginni
+ng of 1803,
+ []
+
+
+
+[17]
+
+[18]
+
+[19]
+
+[20]
+
+[21]
+
+[22]
+
+[23]
+
+[24]
+
+[25]
+
+[26]
+
+[27]) (./sections/cometa1813_note.tex
+
+[28]
+
+[29
+
+]) (./sections/title_030.tex
+
+[30
+
+]
+
+[31
+
+]) (./sections/cometae_032_041.tex
+
+[32
+
+]
+
+[33]
+
+[34]
+
+[35]
+
+[36]
+
+[37]
+
+[38]) (./sections/poli1808_note.tex
+
+[39]
+
+[40]
+
+[41
+
+]) (./sections/title_042.tex
+
+[42
+
+
+]
+
+[43
+
+]) (./sections/poli_044_051.tex
+
+[44
+
+]
+
+[45]
+
+[46]
+
+[47]
+
+[48]
+
+[49]) (./sections/poli_052_054.tex
+
+[50]
+
+[51]) (./sections/anzeige1809_note.tex
+
+[52]
+
+[53
+
+]) (./sections/title_056.tex
+
+[54
+
+
+]
+
+[55
+
+]
+
+[56
+
+]) (./sections/anzeigen_058_061.tex
+
+[57
+
+]
+
+[58]) (./sections/anzeigen_062_065.tex
+
+[59]
+
+[60]) (./sections/anzeige1810_note.tex
+
+[61]
+
+[62
+
+]) (./sections/anzeigen_066_069.tex
+
+[63
+
+
+]
+
+[64]) (./sections/anzeige1814_note.tex
+
+[65]
+
+[66
+
+]) (./sections/anzeigen_070_071.tex
+
+[67
+
+
+]) (./sections/anzeigen_072.tex) (./sections/anzeige1808_note.tex
+
+[68]
+
+[69
+
+]) (./sections/anzeigen_073_074.tex
+
+[70
+
+
+]) (./sections/osterfest1800_note.tex
+
+[71]
+
+[72
+
+]) (./sections/title_076.tex
+
+[73
+
+
+]
+
+[74
+
+]
+
+[75
+
+]) (./sections/osterfest_078_081.tex
+
+[76
+
+
+]
+
+[77]) (./sections/osterfest_082_084.tex
+
+[78]
+
+[79]
+
+[80]) (./sections/osterfest1802_note.tex
+
+[81]
+
+[82
+
+]) (./sections/osterfest_085_086.tex
+
+[83
+
+
+]) (./sections/osterfest1807_note.tex
+
+[84]
+
+[85
+
+]) (./sections/osterfest_087_091.tex
+
+[86
+
+
+]
+
+[87]
+
+[88]) (./sections/vorschriften1802_note.tex
+
+[89]
+
+[90
+
+]) (./sections/vorschriften_092_098.tex
+
+[91
+
+
+]
+
+[92]
+LaTeX Font Info:    Calculating math sizes for size <8.7> on input line 176.
+
+
+LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <4.34999> not available
+(Font)              size <5> substituted on input line 176.
+
+
+LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <4.34999> not available
+(Font)              size <5> substituted on input line 176.
+
+
+LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <4.34999> not available
+(Font)              size <5> substituted on input line 176.
+
+
+
+[93]
+
+[94]
+
+[95]) (./sections/bemerkungen1804_note.tex
+
+[96]
+
+[97]
+
+[98
+
+]) (./sections/bemerkungen_099_110.tex
+
+[99
+
+
+]
+LaTeX Font Info:    Trying to load font information for U+euf on input line 104
+.
+ (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/ueuf.fd
+File: ueuf.fd 2013/01/14 v3.01 Euler Fraktur
+)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-euf.cfg
+File: mt-euf.cfg 2006/07/03 v1.1 microtype config. file: AMS Euler Fraktur (RS)
+
+)
+
+[100]
+
+[101]
+
+[102]
+
+[103]
+LaTeX Font Info:    Calculating math sizes for size <9.2> on input line 322.
+
+
+LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <6.43996> not available
+(Font)              size <6> substituted on input line 322.
+
+
+LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <4.59999> not available
+(Font)              size <5> substituted on input line 322.
+
+
+LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <6.43996> not available
+(Font)              size <6> substituted on input line 322.
+
+
+LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <4.59999> not available
+(Font)              size <5> substituted on input line 322.
+
+
+LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <6.43996> not available
+(Font)              size <6> substituted on input line 322.
+
+
+LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <4.59999> not available
+(Font)              size <5> substituted on input line 322.
+
+
+
+[104]
+
+[105]
+
+[106]
+
+[107]) (./sections/grenzen1804_note.tex
+
+[108]
+
+[109
+
+]) (./sections/grenzen_111_123.tex
+
+[110
+
+
+]
+
+[111]
+
+[112]
+
+[113]
+
+[114]
+
+[115]
+
+[116]
+
+[117]
+
+[118]
+
+[119]) (./sections/zodiacus1805_note.tex
+
+[120]
+
+[121
+
+]) (./sections/zodiacus_124_126.tex
+
+[122
+
+
+]
+
+[123]
+
+[124]
+
+[125
+
+]) (./sections/aberration1808_note.tex
+
+[126
+
+
+]) (./sections/aberration_128_133.tex
+
+[127
+
+
+]
+
+[128
+
+]
+
+[129
+
+]
+
+[130
+
+]
+
+[131
+
+])
+
+[132
+
+] (./sections/sphaerisch1808_note.tex
+
+[133
+
+
+]) (./sections/sphaerisch_134_145.tex
+
+[134
+
+
+]
+
+[135]
+
+[136]
+
+[137]
+
+[138]
+
+[139]
+
+[140]
+
+[141])
+
+[142] (./sections/lindenau1808nov_note.tex
+
+[143
+
+
+]) (./sections/lindenau_nov_146_150.tex
+
+[144
+
+
+]
+
+[145]
+
+[146])
+
+[147
+
+] (./sections/lindenau1808aug_note.tex
+
+[148
+
+
+]) (./sections/lindenau_aug_151_152.tex
+
+[149
+
+
+])
+
+[150] (./sections/summarische1809_note.tex
+
+[151
+
+
+]) (./sections/summarische_153_170.tex
+
+[152
+
+
+]
+
+[153]
+
+[154]
+
+[155]
+
+[156]
+
+[157]
+
+[158]
+
+[159]
+
+[160]
+
+[161]
+
+[162]
+
+[163]
+
+[164]
+
+[165])
+
+[166] (./sections/mittags1811_note.tex
+
+[167
+
+
+]) (./sections/mittags_171_176.tex
+
+[168
+
+
+]
+
+[169]
+
+[170
+
+]
+
+[171
+
+])
+
+[172
+
+] (./sections/sonnen1812_note.tex
+
+[173
+
+
+]) (./sections/sonnen_177_185.tex
+
+[174
+
+
+]
+
+[175]
+
+[176]
+
+[177
+
+]
+
+[178
+
+]
+
+[179
+
+]
+
+[180
+
+])
+
+[181
+
+] (./sections/aussicht1813_note.tex
+
+[182
+
+
+]) (./sections/aussicht_186_189.tex
+
+[183
+
+
+]
+
+[184])
+
+[185] (./sections/refraction1822_note.tex
+
+[186
+
+
+]) (./sections/refraction_190_195.tex
+
+[187
+
+
+]
+
+[188
+
+]
+
+[189
+
+]
+
+[190
+
+]
+
+[191
+
+])
+
+[192
+
+] (./sections/schumacher18430401_note.tex
+Underfull \hbox (badness 1466) in paragraph at lines 5--6
+\TU/lmroman10-regular.otf(0)/m/n/10.95 The []first printing[] appeared in \TU/l
+mroman10-regular.otf(0)/m/it/10.95 Astronomische Nachrichten\TU/lmroman10-regul
+ar.otf(0)/m/n/10.95 , edited by
+ []
+
+
+
+[193
+
+
+]) (./sections/schumacher_196_198.tex
+
+[194
+
+
+])
+
+[195] (./sections/schumacher18471123_note.tex
+Underfull \hbox (badness 1466) in paragraph at lines 5--6
+\TU/lmroman10-regular.otf(0)/m/n/10.95 The []first printing[] appeared in \TU/l
+mroman10-regular.otf(0)/m/it/10.95 Astronomische Nachrichten\TU/lmroman10-regul
+ar.otf(0)/m/n/10.95 , edited by
+ []
+
+
+
+[196
+
+
+]) (./sections/schumacher_199_201.tex
+
+[197
+
+
+])
+
+[198] (./sections/title_202.tex
+
+[199
+
+
+]
+
+[200
+
+]) (./sections/ceres180112_note.tex
+
+[201
+
+
+]) (./sections/ceres_204_209.tex
+
+[202
+
+
+]
+
+[203]
+
+[204]
+
+[205]
+
+[206]
+
+[207]
+
+[208])
+
+[209] (./sections/ceres180202_note.tex
+
+[210
+
+
+]) (./sections/ceres_feb_209_210.tex)
+
+[211
+
+] (./sections/ceres180203_note.tex
+
+[212
+
+
+]) (./sections/ceres_mar_210_214a.tex
+
+[213
+
+]
+
+[214]
+
+[215]
+
+[216])
+
+[217] (./sections/ceres180204_note.tex
+
+[218
+
+
+]) (./sections/ceres_apr_214_215.tex
+
+[219
+
+])
+
+[220] (./sections/ceres180205_note.tex
+
+[221
+
+
+]) (./sections/ceres_may_216.tex)
+
+[222
+
+] (./sections/pallas180206_note.tex
+
+[223
+
+
+]) (./sections/pallas_jun_217_221.tex
+
+[224
+
+]
+
+[225]
+
+[226]
+
+[227]
+
+[228])
+
+[229] (./sections/pallas180207_note.tex
+
+[230
+
+
+]) (./sections/pallas_jul_222_225.tex
+
+[231
+
+]
+
+[232]
+
+[233]
+
+[234]
+
+[235])
+
+[236] (./sections/pallas180208_note.tex
+
+[237
+
+
+]) (./sections/pallas_aug_226_227.tex
+Underfull \hbox (badness 2173) in paragraph at lines 11--11
+\TU/lmroman10-regular.otf(0)/m/n/10.95 — — — We have also received confirmation
+ from \TU/lmroman10-regular.otf(0)/m/it/10.95 Vilna\TU/lmroman10-regular.otf(0)
+/m/n/10.95 , \TU/lmroman10-regular.otf(0)/m/it/10.95 Prague\TU/lmroman10-regula
+r.otf(0)/m/n/10.95 ,
+ []
+
+
+
+[238
+
+]
+
+[239])
+
+[240] (./sections/bode18020910_note.tex
+
+[241
+
+
+]) (./sections/bode_sep_228.tex)
+
+[242
+
+] (./sections/ceres180206_note.tex
+
+[243
+
+
+]) (./sections/ceres_jun_229.tex)
+
+[244
+
+] (./sections/ceres180210_note.tex
+
+[245
+
+
+]) (./sections/ceres_oct_229_230.tex
+
+[246
+
+])
+
+[247] (./sections/pallas180210_note.tex
+
+[248
+
+
+]) (./sections/pallas_oct_231_232.tex
+
+[249
+
+])
+
+[250] (./sections/ceres180211_note.tex
+
+[251
+
+
+]) (./sections/ceres_nov_232_235.tex
+
+[252
+
+]
+
+[253]
+
+[254])
+
+[255] (./sections/pallas180211_note.tex
+
+[256
+
+
+]) (./sections/pallas180211_historical_notes.tex)
+(./sections/pallas_nov_235_236.tex
+
+[257
+
+])
+
+[258] (./sections/mercur18021103_note.tex
+
+[259
+
+
+]) (./sections/mercury_236_237.tex)
+
+[260
+
+] (./sections/pallas180212_note.tex
+
+[261
+
+
+]) (./sections/pallas_dec_237_239.tex
+
+[262
+
+]
+
+[263])
+
+[264] (./sections/bode18030303_note.tex
+
+[265
+
+
+]) (./sections/bode_mar_239_240.tex)
+
+[266
+
+] (./sections/ceres180303_note.tex
+
+[267
+
+
+]) (./sections/ceres_perturbations_letter_240_241.tex
+
+[268
+
+]) (./sections/ceres_perturbations_tables_242_248.tex
+
+[269]
+
+[270
+
+]
+
+[271
+
+]
+
+[272
+
+]
+
+[273
+
+]
+
+[274
+
+]
+
+[275
+
+]
+
+[276
+
+])
+
+[277
+
+] (./sections/pallas18030406_note.tex
+
+[278
+
+
+]) (./sections/pallas_apr_may_249.tex)
+
+[279
+
+] (./sections/pallas_june_249.tex)
+
+[280
+
+] (./sections/pallas180307_note.tex
+
+[281
+
+
+]) (./sections/pallas_july_250.tex)
+
+[282
+
+] (./sections/ceres18030910_note.tex
+
+[283
+
+
+]) (./sections/ceres_sep_oct_250_251.tex)
+
+[284
+
+] (./sections/cerespallas180403_note.tex
+
+[285
+
+
+]) (./sections/ceres_pallas_march_251_252.tex)
+
+[286
+
+] (./sections/comet180405_note.tex
+
+[287
+
+
+]) (./sections/new_comet_may_252_253.tex
+
+[288
+
+])
+
+[289] (./sections/bodejuno1804_note.tex
+
+[290
+
+
+]) (./sections/gauss_bode_juno_253_255a.tex
+
+[291
+
+])
+
+[292] (./sections/harding1804_note.tex
+
+[293
+
+
+]) (./sections/juno_wandelstern_255b_258a.tex
+
+[294
+
+
+]
+
+[295]
+
+[296]
+
+[297])
+
+[298] (./sections/nachrichten1804_note.tex
+
+[299
+
+
+]) (./sections/juno_nachrichten_258b_261a.tex
+
+[300
+
+
+]
+
+[301])
+
+[302] (./sections/juno180411_note.tex
+
+[303
+
+
+]) (./sections/juno_ii_261b_263a.tex
+
+[304
+
+
+]
+
+[305])
+
+[306] (./sections/occultation1804_note.tex
+
+[307
+
+
+]) (./sections/occultation_263b.tex)
+
+[308
+
+] (./sections/juno180412_note.tex
+
+[309
+
+
+]) (./sections/juno_iii_263c_265a.tex
+
+[310
+
+
+]
+
+[311])
+
+[312] (./sections/juno180502_note.tex
+
+[313
+
+
+]) (./sections/juno_iv_265b_266a.tex
+
+[314
+
+
+])
+
+[315] (./sections/ceres180503_note.tex
+
+[316
+
+
+]) (./sections/ceres_x_266b_267a.tex)
+
+[317
+
+
+] (./sections/pallas180504_note.tex
+
+[318
+
+
+]) (./sections/pallas_viii_267b_268a.tex
+
+[319
+
+
+])
+
+[320] (./sections/juno180505_note.tex
+
+[321
+
+
+]) (./sections/juno_v_268b_270a.tex
+
+[322
+
+
+])
+
+[323] (./sections/comet180501_note.tex
+
+[324
+
+
+]) (./sections/comet_first_270b_271a.tex)
+
+[325
+
+] (./sections/comet180502_note.tex
+
+[326
+
+
+]) (./sections/comet_second_271b.tex
+
+[327
+
+])
+
+[328] (./sections/bode18060314_note.tex
+
+[329
+
+
+]) (./sections/gauss_bode_272_274a.tex
+
+[330
+
+
+]
+
+[331])
+
+[332] (./sections/pallas_juno180603_note.tex
+
+[333
+
+
+]) (./sections/pallas_juno_274b_275a.tex
+
+[334
+
+
+])
+
+[335] (./sections/comet_letter18060520_note.tex
+
+[336
+
+
+]) (./sections/comet_letter_275b_280a.tex
+
+[337
+
+
+]
+
+[338]
+
+[339]
+
+[340]
+
+[341])
+
+[342] (./sections/comet_letter18060708_note.tex
+
+[343
+
+
+]) (./sections/comet_letter_280b_282a.tex
+
+[344
+
+
+]
+
+[345])
+
+[346] (./sections/pallas_juno18060708_note.tex
+
+[347
+
+
+]) (./sections/pallas_juno_282b_283a.tex
+
+[348
+
+])
+
+[349] (./sections/bode18060730_note.tex
+
+[350
+
+
+]) (./sections/bode18060730_historical_notes.tex)
+(./sections/gauss_bode_283b_284a.tex
+
+[351
+
+
+])
+
+[352] (./sections/zach18060825_note.tex
+
+[353
+
+
+]) (./sections/gauss_zach_284b_285a.tex
+
+[354
+
+])
+
+[355] (./sections/zach18070103_note.tex
+
+[356
+
+
+]) (./sections/zach18070103_historical_note.tex)
+(./sections/gauss_zach_285b_286a.tex)
+
+[357
+
+] (./sections/zach18070310_note.tex
+
+[358
+
+
+]) (./sections/gauss_zach_286b_287a.tex)
+
+[359
+
+
+] (./sections/vesta1807_note.tex
+
+[360
+
+
+]) (./sections/vesta1807_altar.tex) (./sections/vesta_naming_287b.tex)
+
+[361
+
+
+] (./sections/bode18070508_note.tex
+
+[362
+
+
+]) (./sections/bode18070508_altars.tex) (./sections/gauss_bode_288_289a.tex
+
+[363
+
+
+] [364])
+
+[365] (./sections/bode18070823_note.tex
+
+[366
+
+
+]) (./sections/bode18070823_altar.tex) (./sections/gauss_bode_289b_290a.tex)
+
+[367
+
+
+] (./sections/vesta1807june_sources.tex
+
+[368
+
+
+]) (./sections/vesta1807june_note27.tex)
+(./sections/vesta1807june_altars.tex) (./sections/vesta_289b_293a_june.tex
+
+[369
+
+
+]
+
+[370]
+
+[371])
+
+[372] (./sections/vesta1807july_sources.tex
+
+[373
+
+
+]) (./sections/vesta_293b_295a_july.tex
+
+[374
+
+
+] [375
+
+]
+
+[376])
+
+[377
+
+] (./sections/vesta1807september_sources.tex
+
+[378
+
+
+]) (./sections/vesta1807september_symbols.tex)
+(./sections/vesta_295b_297a_september.tex
+
+[379
+
+
+])
+
+[380
+
+] (./sections/comet1807december_sources.tex
+
+[381
+
+
+]) (./sections/comet_297middle_december.tex)
+
+[382
+
+] (./sections/juno1808elementsvii_sources.tex
+
+[383
+
+
+]) (./sections/juno_297b_298a_elements_vii.tex)
+
+[384
+
+] (./sections/bode1808letters_sources.tex
+
+[385
+
+
+]) (./sections/bode_jan_298b_299.tex
+
+[386
+
+
+])
+
+[387] (./sections/bode_jul_300_301a.tex
+
+[388
+
+])
+
+[389] (./sections/lindenau1808_sources.tex
+
+[390
+
+
+]) (./sections/lindenau1808_vesta_altar.tex)
+(./sections/lindenau_301b_303a.tex
+
+[391
+
+
+]
+
+[392])
+
+[393] (./sections/comet1807feb1808_sources.tex
+
+[394
+
+
+]) (./sections/comet_303b_304a.tex)
+
+[395
+
+] (./sections/ceres1808xii_sources.tex
+
+[396
+
+
+]) (./sections/ceres_xii_304b_305a.tex
+
+[397
+
+
+])
+
+[398] (./sections/comet1807apr1808_sources.tex
+
+[399
+
+
+]) (./sections/comet_april_305b_306a.tex
+
+[400
+
+])
+
+[401] (./sections/lindenau1808june_sources.tex
+
+[402
+
+
+]) (./sections/lindenau1808june_vesta_altar.tex)
+(./sections/lindenau_june_306b_308a.tex
+
+[403
+
+
+])
+
+[404] (./sections/planets1808july_sources.tex
+
+[405
+
+
+]) (./sections/planets_july_308b_309.tex
+
+[406
+
+])
+
+[407] (./sections/lindenau1808aug06_sources.tex
+
+[408
+
+
+]) (./sections/lindenau_aug06_310_311a.tex
+
+[409
+
+
+])
+
+[410] (./sections/juno1808viii_sources.tex
+
+[411
+
+
+]) (./sections/juno_aug25_311b_312a.tex
+
+[412
+
+])
+
+[413] (./sections/lindenau1808aug30_sources.tex
+
+[414
+
+
+]) (./sections/lindenau_aug30_312b.tex)
+
+[415
+
+] (./sections/vestacerescomet1808nov_sources.tex
+
+[416
+
+
+]) (./sections/vesta_ceres_comet_313_314a.tex
+
+[417
+
+
+]
+
+[418])
+
+[419] (./sections/vesta1809apr_sources.tex
+
+[420
+
+
+]) (./sections/vesta_april_314b_316a.tex
+
+[421
+
+]
+
+[422])
+
+[423] (./sections/lindenau1809may_sources.tex
+
+[424
+
+
+]) (./sections/lindenau_316b_317a.tex
+
+[425
+
+
+])
+
+[426] (./sections/ceres1809xiii_sources.tex
+
+[427
+
+
+]) (./sections/ceres_317b_319a.tex
+
+[428
+
+
+]
+
+[429])
+
+[430] (./sections/lindenau1809aug14_sources.tex
+
+[431
+
+
+]) (./sections/lindenau_319b_320a.tex)
+
+[432
+
+
+] (./sections/planets1809aug_sources.tex
+
+[433
+
+
+]) (./sections/planets_320b.tex)
+
+[434
+
+
+] (./sections/lindenau1810feb23_sources.tex
+
+[435
+
+
+]) (./sections/lindenau_321_322a.tex
+
+[436
+
+
+])
+
+[437] (./sections/pallas1810feb24_sources.tex
+
+[438
+
+
+]) (./sections/pallas_322b_323a.tex
+
+[439
+
+
+])
+
+[440] (./sections/gaussexcerpt1810aug_sources.tex
+
+[441
+
+
+]) (./sections/excerpt_323b_324a.tex)
+
+[442
+
+
+] (./sections/bode1810sep_sources.tex
+
+[443
+
+
+]) (./sections/bode_324b.tex)
+
+[444
+
+
+] (./sections/pallaselements1810oct_sources.tex
+
+[445
+
+
+]) (./sections/pallas_elements_325a.tex)
+
+[446
+
+
+] (./sections/pallas1810dec_sources.tex
+
+[447
+
+
+]) (./sections/pallas_dec1810_325b_327a.tex
+
+[448
+
+
+]
+
+[449])
+
+[450] (./sections/pallas1811jan_sources.tex
+
+[451
+
+
+]) (./sections/pallas_jan1811_327b_329.tex
+(./symbols/declination_mark_328.tex)
+
+[452
+
+
+]
+
+[453])
+
+[454] (./sections/lindenau1811jan_sources.tex
+
+[455
+
+
+]) (./sections/lindenau_jan1811_330a.tex)
+
+[456
+
+
+] (./sections/juno1811jun_sources.tex
+
+[457
+
+
+]) (./sections/juno_jun1811_330b_331a.tex
+
+[458
+
+
+])
+
+[459] (./sections/lindenau1811aug_sources.tex
+
+[460
+
+
+]) (./sections/lindenau_aug1811_331b_332a.tex
+
+[461
+
+
+])
+
+[462] (./sections/pallascomet1811aug_sources.tex
+
+[463
+
+
+]) (./sections/pallas_comet1811_332b_335a.tex
+
+[464
+
+
+]
+
+[465]
+
+[466])
+
+[467] (./sections/juno1811aug_sources.tex
+
+[468
+
+
+]) (./sections/juno_aug1811_335b_336a.tex
+
+[469
+
+
+])
+
+[470] (./sections/pallas1811letters_sources.tex
+
+[471
+
+
+]) (./sections/pallas_letters1811_336b_338a.tex
+
+[472
+
+
+]
+
+[473])
+
+[474] (./sections/comet1811sep10_sources.tex
+
+[475
+
+
+]) (./sections/comet_theoria1811_338b_340a.tex
+(./symbols/numerator_mark_340_final.tex)
+
+[476
+
+
+]
+
+[477]
+
+[478])
+
+[479] (./sections/comet1811septletters_sources.tex
+
+[480
+
+
+]) (./sections/comet_september1811_340b_342a.tex
+
+[481
+
+
+]
+
+[482])
+
+[483] (./sections/comet1811sept21_sources.tex
+
+[484
+
+
+]) (./sections/comet_sept21_1811_342b_343a.tex
+
+[485
+
+
+])
+
+[486] (./sections/comet1811oct_sources.tex
+
+[487
+
+
+]) (./sections/comet_oct1811_343b_345.tex
+
+[488
+
+
+]
+
+[489]
+
+[490]
+
+[491])
+
+[492] (./sections/comet1811nov_sources.tex
+
+[493
+
+
+]) (./sections/comet_nov1811_346_347a.tex
+
+[494
+
+
+])
+
+[495] (./sections/comet1811dec19_sources.tex
+
+[496
+
+
+]) (./sections/comet_dec19_1811_347b_348a.tex
+
+[497
+
+
+]
+
+[498])
+
+[499] (./sections/comet1811decmc_sources.tex
+
+[500
+
+
+]) (./sections/comet_dec1811_348b_349.tex
+
+[501
+
+
+])
+
+[502] (./sections/comet1812janmc_sources.tex
+
+[503
+
+
+]) (./sections/comet_jan1812_350a.tex)
+
+[504
+
+
+] (./sections/comet1812jan25_sources.tex
+
+[505
+
+
+]) (./sections/comet_jan25_1812_350b_352a.tex
+
+[506
+
+
+]
+
+[507])
+
+[508] (./sections/comet1812march1_sources.tex
+
+[509
+
+
+]) (./sections/comet_mar1_1812_352b_353a.tex
+
+[510
+
+
+])
+
+[511] (./sections/observation1812march7_sources.tex
+
+[512
+
+
+]) (./sections/beobachtung_mar7_1812_353b.tex)
+
+[513
+
+
+] (./sections/pallas1812apr15_sources.tex
+
+[514
+
+
+]) (./sections/pallas_apr15_1812_354a.tex)
+
+[515
+
+
+] (./sections/pallas1812apr25_sources.tex
+
+[516
+
+
+]) (./sections/pallas_apr25_1812_354b_356a.tex
+
+[517
+
+
+]
+
+[518])
+
+[519] (./sections/bode1812may5_sources.tex
+
+[520
+
+
+]) (./sections/bode_may5_1812_356b_359a.tex
+
+[521
+
+
+]
+
+[522])
+
+[523]
+
+[524] (./sections/pallas1812aug4_sources.tex
+
+[525
+
+
+]) (./sections/pallas_aug4_1812_359b_361a.tex
+
+[526
+
+
+]
+
+[527])
+
+[528] (./sections/pallas1812aug8_sources.tex
+
+[529
+
+
+]) (./sections/pallas_aug8_1812_361b_362a.tex
+
+[530
+
+
+])
+
+[531] (./sections/bode1812aug22_sources.tex
+
+[532
+
+
+]) (./sections/gauss_bode_aug22_1812_362b_365a.tex
+
+[533
+
+
+]
+
+[534])
+
+[535] (./sections/juno1812sept9_sources.tex
+
+[536
+
+
+]) (./sections/juno_sept9_1812_365b_366a.tex
+
+[537
+
+
+])
+
+[538] (./sections/vesta1812dec24_sources.tex
+
+[539
+
+
+]) (./sections/vesta_dec24_1812_366b_369a.tex
+
+[540
+
+
+]
+
+[541]
+
+[542]
+
+[543])
+
+[544] (./sections/comet1813apr_sources.tex
+
+[545
+
+
+]) (./sections/comet_april1813_369b_370a.tex (./symbols/comet_369.tex)
+
+[546
+
+
+])
+
+[547] (./sections/instruments1813may_sources.tex
+
+[548
+
+
+]) (./sections/instrumente_may10_1813_370b_372.tex
+
+[549
+
+
+]
+
+[550])
+
+[551] (./sections/comet1813jul_sources.tex
+
+[552
+
+
+]) (./sections/comet_july1813_373a.tex (./symbols/comet_373.tex))
+
+[553
+
+
+] (./sections/pallas1813aug_sources.tex
+
+[554
+
+
+]) (./sections/pallas_august1813_373b_374a.tex)
+
+[555
+
+
+] (./sections/pallas1813nov_sources.tex
+
+[556
+
+
+]) (./sections/pallas_november1813_374b_375a.tex
+
+[557
+
+
+]
+
+[558])
+
+[559] (./sections/juno1813dec_sources.tex
+
+[560
+
+
+]) (./sections/juno_december1813_375b_377a.tex
+
+[561
+
+
+]
+
+[562])
+
+[563] (./sections/juno1813dec23_sources.tex
+
+[564
+
+
+]) (./sections/juno_december23_1813_377b_378a.tex
+
+[565
+
+
+])
+
+[566] (./sections/comet1814jan_sources.tex
+
+[567
+
+
+]) (./sections/comet_january1814_378b_380a.tex
+
+[568
+
+
+]
+
+[569])
+
+[570] (./sections/juno1814jan_sources.tex
+
+[571
+
+
+]) (./sections/juno_january1814_380b.tex)
+
+[572
+
+
+] (./sections/pallas1814may_sources.tex
+
+[573
+
+
+]) (./sections/pallas_may1814_381_382a.tex
+
+[574
+
+
+]
+
+[575])
+
+[576] (./sections/vesta1814aug_sources.tex
+
+[577
+
+
+]) (./sections/vesta_august1814_382b_384a.tex
+
+[578
+
+
+]
+
+[579]
+
+[580])
+
+[581] (./sections/pallas1814dec_sources.tex
+
+[582
+
+
+]) (./sections/pallas_december1814_384b_386.tex
+
+[583
+
+
+]
+
+[584]
+
+[585]
+
+[586])
+
+[587] (./sections/comet1815mar_sources.tex
+
+[588
+
+
+]) (./sections/comet_march1815_387a.tex)
+
+[589
+
+
+] (./sections/comet1815apr_sources.tex
+
+[590
+
+
+]) (./sections/comet_april1815_387b_388a.tex)
+
+[591
+
+
+] (./sections/pallascorr1815_sources.tex
+
+[592
+
+
+]) (./sections/pallas_correspondence1815_388b_390a.tex
+
+[593
+
+
+]
+
+[594])
+
+[595] (./sections/comet1815jul_sources.tex
+
+[596
+
+
+]) (./sections/comet_july1815_390b_392a.tex
+
+[597
+
+
+]
+
+[598])
+
+[599] (./sections/bode1815aug_sources.tex
+
+[600
+
+
+]) (./sections/gauss_bode_august1815_392b_394a.tex
+
+[601
+
+
+]
+
+[602])
+
+[603] (./sections/comet1815sep_sources.tex
+
+[604
+
+
+]) (./sections/comet_september1815_394b_396.tex
+
+[605
+
+
+]
+
+[606]
+
+[607])
+
+[608] (./sections/bode1816aug_sources.tex
+
+[609
+
+
+]) (./sections/gauss_bode_august1816_397_398a.tex
+
+[610
+
+
+])
+
+[611] (./sections/polaris1817jul_sources.tex
+
+[612
+
+
+]) (./sections/polarstern_sonne_juli1817_398b_404a.tex
+
+[613
+
+
+]
+
+[614]
+
+[615]
+
+[616]
+
+[617]
+
+[618])
+
+[619]
+
+[620] (./sections/bodemaraug1817_sources.tex
+
+[621
+
+
+]) (./sections/gauss_bode_maerz_august1817_404b_407a.tex
+
+[622
+
+
+]
+
+[623])
+
+[624] (./sections/occult1818mar_sources.tex
+
+[625
+
+
+]) (./sections/sternbedeckungen_1818_407middle.tex)
+
+[626
+
+
+] (./sections/comet1818zaa_sources.tex
+
+[627
+
+
+]) (./sections/comet_zaa_1818_407b_408a.tex
+
+[628
+
+
+])
+
+[629] (./sections/comet1818gga_sources.tex
+
+[630
+
+
+]) (./sections/comet_gga_1818_408b_409a.tex)
+
+[631
+
+
+] (./sections/bordacircle1818_sources.tex
+
+[632
+
+
+]) (./sections/borda_kreis1818_409b_414.tex
+
+[633
+
+
+]
+
+[634]
+
+[635]
+
+[636]
+
+[637]
+
+[638])
+
+[639] (./sections/instruments1818aug_sources.tex
+
+[640
+
+
+]) (./sections/instrumente1818_415_419a.tex
+
+[641
+
+
+]
+
+[642]
+
+[643]
+
+[644]
+
+[645]
+
+[646])
+
+[647] (./sections/bodesep1818_sources.tex
+
+[648
+
+
+]) (./sections/bode1818_419b_421.tex
+
+[649
+
+
+]
+
+[650]
+
+[651])
+
+[652] (./sections/cometfeb1819_sources.tex
+
+[653
+
+
+]) (./sections/comet1819_422_424.tex
+
+[654
+
+
+]
+
+[655]
+
+[656]
+
+[657])
+
+[658] (./sections/cometmay1819_sources.tex
+
+[659
+
+
+]) (./sections/comet1819_425_427a.tex
+
+[660
+
+
+]
+
+[661])
+
+[662] (./sections/instrumentsoct1819_sources.tex
+
+[663
+
+
+]) (./sections/instrumente1819_427b_429a.tex
+
+[664
+
+
+]
+
+[665]
+
+[666])
+
+[667] (./sections/instruments1822_sources.tex
+
+[668
+
+
+]) (./sections/instrumente1819_429b_433a.tex
+
+[669
+
+
+]
+
+[670]
+
+[671]
+
+[672]
+
+[673])
+
+[674] (./sections/bodemarch1820_sources.tex
+
+[675
+
+
+]) (./sections/gauss_bode_maerz1820_433b_434a.tex
+
+[676
+
+
+])
+
+[677] (./sections/meridianjune1820_sources.tex
+
+[678
+
+
+]) (./sections/meridiankreis1820_434b_438a.tex
+
+[679
+
+
+]
+
+[680]
+
+[681]
+
+[682]
+
+[683])
+
+[684] (./sections/bodeseptember1820_sources.tex
+
+[685
+
+
+]) (./sections/gauss_bode18200903_438b_439.tex
+
+[686
+
+
+]
+
+[687])
+
+[688] (./sections/instrumentsnov1820_sources.tex
+
+[689
+
+
+]) (./sections/gauss_instrumente_440a.tex)
+
+[690
+
+
+] (./sections/cometfeb1821_sources.tex
+
+[691
+
+
+]) (./sections/gauss_comet_440b.tex)
+
+[692
+
+
+] (./sections/moonmarch1821_sources.tex
+
+[693
+
+
+]) (./sections/gauss_mond18210322_441_442a.tex
+
+[694
+
+
+])
+
+[695] (./sections/cometmay1821_sources.tex
+
+[696
+
+
+]) (./sections/gauss_comet18210517_442b_444a.tex
+
+[697
+
+
+])
+
+[698]
+
+[699] (./sections/bodedecember1821_sources.tex
+
+[700
+
+
+]) (./sections/gauss_bode18211226_444b_445.tex
+
+[701
+
+
+]
+
+[702]
+
+[703]
+
+[704])
+
+[705] (./sections/moonfebruary1822_sources.tex
+
+[706
+
+
+]) (./sections/schumacher_mond1822_feb_446a.tex)
+
+[707
+
+
+] (./sections/moonapril1822_sources.tex
+
+[708
+
+
+]) (./sections/schumacher_mond1822_apr_446b.tex)
+
+[709
+
+
+] (./sections/cometfeb1823_sources.tex
+
+[710
+
+
+]) (./sections/gauss_comet18230215_447_448a.tex
+
+[711
+
+
+]
+
+[712])
+
+[713] (./sections/nicolai1823_sources.tex
+
+[714
+
+
+]) (./sections/nicolai_mondsterne1823_448b_450a.tex
+
+[715
+
+
+]
+
+[716]
+
+[717])
+
+[718] (./sections/wire1823_sources.tex
+
+[719
+
+
+]) (./sections/fadenintervalle1823_450b_453a.tex
+
+[720
+
+
+]
+
+[721])
+
+[722]
+
+[723] (./sections/pleiades1824_sources.tex
+
+[724
+
+
+]) (./sections/sternbedeckung1824_453b.tex)
+
+[725
+
+
+] (./sections/bode1824april_sources.tex
+
+[726
+
+
+]) (./sections/gauss_bode1824_454_455a.tex
+
+[727
+
+
+])
+
+[728] (./sections/cometjun1824_sources.tex
+
+[729
+
+
+]) (./sections/cometjun1824_455b.tex)
+
+[730
+
+
+] (./sections/bodeaug1825_sources.tex
+
+[731
+
+
+]) (./sections/gauss_bode1825_456a.tex)
+
+[732
+
+
+] (./sections/biela1826_sources.tex
+
+[733
+
+
+]) (./sections/comet1826_456b_458a.tex
+
+[734
+
+
+]
+
+[735])
+
+[736] (./sections/hardy1826_sources.tex
+
+[737
+
+
+]) (./sections/hardy1826_458b_459a.tex
+
+[738
+
+
+])
+
+[739] (./sections/bodejul1826_sources.tex
+
+[740
+
+
+]) (./sections/gauss_bode1826_459b_460a.tex
+
+[741
+
+
+])
+
+[742] (./sections/chronometric1826_sources.tex
+
+[743
+
+
+]) (./sections/chronometric1826_460b_464a.tex
+
+[744
+
+
+]
+Underfull \hbox (badness 1199) in paragraph at lines 55--57
+\TU/lmroman10-regular.otf(0)/m/n/10.95 after substituting the most plausible va
+lues found for $\OML/cmm/m/it/10.95 u; x; x[]; x[]$ \TU/lmroman10-regular.otf(0
+)/m/n/10.95 etc.,
+ []
+
+
+
+[745]
+
+[746]
+
+[747]
+
+[748])
+
+[749] (./sections/comet1827_sources.tex
+
+[750
+
+
+]) (./sections/comet1827_464b_465a.tex)
+
+[751
+
+
+] (./sections/pallas1827_sources.tex
+
+[752
+
+
+]) (./sections/pallas1827_465middle.tex)
+
+[753
+
+
+] (./sections/sunheight1827_sources.tex
+
+[754
+
+
+]) (./sections/sunheight1827_465b_466a.tex)
+(./sections/solar_ceres1827_466b.tex
+
+[755
+
+
+])
+
+[756] (./sections/ceres1829_sources.tex
+
+[757
+
+
+]) (./sections/ceres1829_467a.tex)
+
+[758
+
+
+] (./sections/cerespallas1830_sources.tex
+
+[759
+
+
+]) (./sections/ceres_pallas1830_467b.tex)
+
+[760
+
+
+] (./sections/mercury1832_sources.tex
+
+[761
+
+
+]) (./sections/mercury1832_468a.tex)
+
+[762
+
+
+] (./sections/pallas1834_sources.tex
+
+[763
+
+
+]) (./sections/pallas1834_468b.tex)
+
+[764
+
+
+] (./sections/occultation1838_sources.tex
+
+[765
+
+
+]) (./sections/occultation1838_468c.tex)
+
+[766
+
+
+] (./sections/eclipse1838_sources.tex
+
+[767
+
+
+]) (./sections/eclipse1838_469a.tex)
+
+[768
+
+
+] (./sections/occultation1841_sources.tex
+
+[769
+
+
+]) (./sections/occultation1841_469b.tex)
+
+[770
+
+
+] (./sections/goldschmidtobs1842_sources.tex
+
+[771
+
+
+]) (./sections/goldschmidtobs1842_469c.tex)
+
+[772
+
+
+] (./sections/goldschmidtelements1844_sources.tex
+
+[773
+
+
+]) (./sections/goldschmidtelements1844_469d.tex)
+
+[774
+
+] (./sections/cometletterjan1844_sources.tex
+
+[775
+
+
+]) (./sections/cometletterjan1844_469e_470a.tex)
+
+[776
+
+
+] (./sections/cometreportfeb1844_sources.tex
+
+[777
+
+
+]) (./sections/cometreportfeb1844_470b.tex)
+
+[778
+
+
+] (./sections/lunareclipse1844_sources.tex
+
+[779
+
+
+]) (./sections/lunar_eclipse1844_471a.tex
+
+[780
+
+
+])
+
+[781
+
+] (./sections/cometaug1844observations_sources.tex
+
+[782
+
+
+]) (./sections/comet1844_471b_472a_observations.tex
+(./symbols/comet_472.tex))
+
+[783
+
+
+] (./sections/cometaug1844notice_sources.tex
+
+[784
+
+
+]) (./sections/comet1844_472_notice.tex)
+
+[785
+
+] (./sections/cometaug1844gauss_sources.tex
+
+[786
+
+
+]) (./sections/comet1844_472_august.tex)
+
+[787
+
+
+] (./sections/cometaug18_sources.tex
+
+[788
+
+
+]) (./sections/comet1844_472b_473a.tex)
+
+[789
+
+
+] (./sections/cometsep1844_sources.tex
+
+[790
+
+
+]) (./sections/comet1844_473b_474a.tex
+
+[791
+
+
+])
+
+[792] (./sections/cometdevico_sources.tex
+
+[793
+
+
+]) (./sections/comet1844_474b_475a.tex)
+
+[794
+
+
+] (./sections/cometdarrest_sources.tex
+
+[795
+
+
+]) (./sections/comet1845_475b_476a.tex)
+
+[796
+
+
+] (./sections/cometcolla_sources.tex
+
+[797
+
+
+]) (./sections/cometcolla_476b.tex)
+
+[798
+
+
+] (./sections/leverrierfirst_sources.tex
+
+[799
+
+
+]) (./sections/leverrierfirst_476c.tex)
+
+[800
+
+
+] (./sections/leverrierletter_sources.tex
+
+[801
+
+
+]) (./sections/leverrierletter_476d.tex)
+
+[802
+
+
+] (./sections/nadir_sources.tex
+
+[803
+
+
+]) (./sections/nadir_477a.tex (./figures/optical_diagram_477.tex))
+
+[804
+
+
+]
+
+[805] (./sections/neptune1847_sources.tex
+
+[806
+
+
+]) (./sections/neptune_477b.tex)
+
+[807
+
+
+] (./sections/iris1847_sources.tex
+
+[808
+
+
+]) (./sections/iris_478.tex
+
+[809
+
+
+])
+
+[810] (./sections/irisneptune611_sources.tex
+
+[811
+
+
+]) (./sections/iris_neptune_479a.tex)
+
+[812
+
+
+] (./sections/iris613_sources.tex
+
+[813
+
+
+]) (./sections/iris_479b.tex)
+
+[814
+
+
+] (./sections/irisoctober_sources.tex
+
+[815
+
+
+]) (./sections/iris_letters_480.tex
+
+[816
+
+
+])
+
+[817
+
+] (./sections/flora622_sources.tex
+
+[818
+
+
+]) (./sections/flora_481a.tex)
+
+[819
+
+
+] (./sections/flora623_sources.tex
+
+[820
+
+
+]) (./sections/flora_481b.tex)
+
+[821
+
+
+] (./sections/flora625_sources.tex
+
+[822
+
+
+]) (./sections/flora_481c.tex)
+
+[823
+
+
+] (./sections/graham639_sources.tex
+
+[824
+
+
+]) (./sections/graham_482a.tex)
+
+[825
+
+
+] (./sections/graham641_sources.tex
+
+[826
+
+
+]) (./sections/graham_482b.tex)
+
+[827
+
+
+] (./sections/hind650_sources.tex
+
+[828
+
+
+]) (./sections/hind_483a.tex)
+
+[829
+
+
+] (./sections/parthenope719_sources.tex
+
+[830
+
+
+]) (./sections/parthenope_483b.tex)
+
+[831
+
+
+] (./sections/victoria740_sources.tex
+
+[832
+
+
+]) (./sections/victoria_483c.tex)
+
+[833
+
+
+] (./sections/eclipse771_sources.tex
+
+[834
+
+
+]) (./sections/eclipse_484a.tex)
+
+[835
+
+
+] (./sections/psyche818_sources.tex
+
+[836
+
+
+]) (./sections/psyche_484b.tex)
+
+[837
+
+
+] (./sections/schering485_sources.tex
+
+[838
+
+
+]) (./sections/schering_notice_485.tex)
+
+[839
+
+
+] (./sections/reviews_title_486.tex
+
+[840
+
+
+]
+
+[841
+
+]) (./sections/rohde1805_sources.tex
+
+[842
+
+
+
+]) (./sections/rohde_review_488_490a.tex
+
+[843
+
+
+]
+
+[844])
+
+[845] (./sections/lindenau1806laplace_sources.tex
+
+[846
+
+
+]) (./sections/lindenau_490b_491a.tex)
+
+[847
+
+
+] (./sections/lindenau1806letter_sources.tex
+
+[848
+
+
+]) (./sections/lindenau_letter_491a.tex)
+
+[849
+
+
+] (./sections/zach1807letter_sources.tex
+
+[850
+
+
+]) (./sections/zach_letter_491a.tex)
+
+[851
+
+
+] (./sections/guessmann1807_sources.tex
+
+[852
+
+
+]) (./sections/review_guessmann_491b_494a.tex
+
+[853
+
+
+]
+
+[854]
+
+[855])
+
+[856] (./sections/zach1808tables_sources.tex
+
+[857
+
+
+]) (./sections/review_zach_494b_497a.tex
+
+[858
+
+
+]
+
+[859]
+
+[860])
+
+[861] (./sections/connoissance1808_sources.tex
+
+[862
+
+
+]) (./sections/review_connoissance_497b_501a.tex
+
+[863
+
+
+]
+
+[864]
+
+[865])
+
+[866]
+
+[867] (./sections/cagnoli1808_sources.tex
+
+[868
+
+
+]) (./sections/review_cagnoli_501b_502a.tex)
+
+[869
+
+
+]
+
+[870] (./sections/pasquich1808_sources.tex
+
+[871
+
+
+]) (./sections/review_pasquich_502b_503a.tex)
+
+[872
+
+
+]
+
+[873] (./sections/seeberg1808_sources.tex
+
+[874
+
+
+]) (./sections/review_seeberg_503b_504.tex
+(./symbols/seeberg_residual_503.tex)
+
+[875
+
+
+]
+
+[876
+
+])
+
+[877] (./sections/laplace1808_sources.tex
+
+[878
+
+
+]) (./sections/review_laplace_505_508.tex
+
+[879
+
+
+]
+
+[880]
+
+[881]
+
+[882])
+
+[883] (./sections/bode1810review_sources.tex
+
+[884
+
+
+]) (./sections/review_bode_509_512a.tex
+
+[885
+
+
+])
+
+[886]
+
+[887]
+
+[888]
+
+[889] (./sections/picot1808_sources.tex
+
+[890
+
+
+]) (./sections/review_picot_sigorgne_512b.tex)
+
+[891
+
+
+] (./sections/bouvard1808_sources.tex
+
+[892
+
+
+]) (./sections/review_bouvard_513_514a.tex
+
+[893
+
+
+])
+
+[894] (./sections/humboldt1808_sources.tex
+
+[895
+
+
+]) (./sections/review_humboldt_514b.tex)
+
+[896
+
+
+] (./sections/harding1809_sources.tex
+
+[897
+
+
+]) (./sections/review_harding_515_517a.tex
+
+[898
+
+
+]
+
+[899])
+
+[900] (./sections/voyage1809_sources.tex
+
+[901
+
+
+]) (./sections/review_humboldt_517b_522a.tex
+
+[902
+
+
+]
+
+[903]
+
+[904])
+
+[905] (./sections/connoissance1810_sources.tex
+
+[906
+
+
+]) (./sections/review_connoissance_522b_524a.tex
+
+[907
+
+
+])
+
+[908]
+
+[909] (./sections/lindenausolar1809_sources.tex
+
+[910
+
+
+]) (./sections/lindenau_524b_519a.tex
+
+[911
+
+
+]
+
+[912]
+
+[913])
+
+[914] (./sections/rossel1809_sources.tex
+
+[915
+
+
+]) (./sections/review_rossel_519b_527.tex
+
+[916
+
+
+]
+
+[917])
+
+[918]
+
+[919] (./sections/regner1810_sources.tex
+
+[920
+
+
+]) (./sections/review_regner_528_530a.tex
+
+[921
+
+
+]
+
+[922])
+
+[923] (./sections/lindenausolar1810_sources.tex
+
+[924
+
+
+]) (./sections/report_lindenau_530b_531.tex
+
+[925
+
+
+])
+
+[926]
+
+[927] (./sections/connaissance1811_sources.tex
+
+[928
+
+
+]) (./sections/review_connaissance_532_533a.tex)
+
+[929
+
+]
+
+[930] (./sections/knitlmayer1810_sources.tex
+
+[931
+
+
+]) (./sections/review_knitlmayer_533b_535a.tex
+
+[932
+
+]
+
+[933])
+
+[934] (./sections/bessel1811_sources.tex
+
+[935
+
+
+]) (./sections/review_bessel_535b_537.tex
+
+[936
+
+]
+
+[937]
+
+[938])
+
+[939] (./sections/schulze1811_sources.tex
+
+[940
+
+
+]) (./sections/review_schulze_538a.tex)
+
+[941
+
+] (./sections/seyffer1811_sources.tex
+
+[942
+
+
+]) (./sections/review_seyffer_538b_539a.tex)
+
+[943
+
+] (./sections/nouet1811_sources.tex
+
+[944
+
+
+]) (./sections/review_nouet_539b.tex)
+
+[945
+
+] (./sections/pasquich1811_sources.tex
+
+[946
+
+
+]) (./sections/review_pasquich_540_541a.tex
+
+Package fontspec Info: 
+(fontspec)             Font family 'lmroman10-regular.otf(1)' created for font
+(fontspec)             'lmroman10-regular.otf' with options
+(fontspec)             [Ligatures=TeX,BoldFont=lmroman10-bold.otf,ItalicFont=lm
+roman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf,SmallCapsFont=lmroma
+ncaps10-regular.otf,LetterSpace=10].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->"[lmroman10-regular.otf]/OT:script=latn;language=dflt
+;letterspace=10;mapping=tex-text;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.:
+(fontspec)             <->"[lmromancaps10-regular.otf]/OT:script=latn;language=
+dflt;letterspace=10;mapping=tex-text;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->"[lmroman10-bold.otf]/OT:script=latn;language=dflt;le
+tterspace=10;mapping=tex-text;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.:
+(fontspec)             <->"[lmromancaps10-regular.otf]/OT:script=latn;language=
+dflt;letterspace=10;mapping=tex-text;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.:
+(fontspec)             <->"[lmroman10-italic.otf]/OT:script=latn;language=dflt;
+letterspace=10;mapping=tex-text;"
+(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.:
+(fontspec)             <->"[lmromancaps10-regular.otf]/OT:script=latn;language=
+dflt;letterspace=10;mapping=tex-text;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->"[lmroman10-bolditalic.otf]/OT:script=latn;language=d
+flt;letterspace=10;mapping=tex-text;"
+(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.:
+(fontspec)             <->"[lmromancaps10-regular.otf]/OT:script=latn;language=
+dflt;letterspace=10;mapping=tex-text;"
+
+
+
+[947
+
+])
+
+[948] (./sections/klueber1811_sources.tex
+
+[949
+
+
+]) (./sections/review_klueber_541b_542a.tex
+
+[950
+
+])
+
+[951] (./sections/connoissance1812_sources.tex
+
+[952
+
+
+]) (./sections/review_connoissance_542b_546a.tex
+
+[953
+
+
+])
+
+[954]
+
+[955]
+
+[956]
+
+[957] (./sections/aguila1812_sources.tex
+
+[958
+
+
+]) (./sections/review_aguila_546b.tex)
+
+[959
+
+
+] (./sections/harding1812_sources.tex
+
+[960
+
+
+]) (./sections/review_harding_546c_547a.tex)
+
+[961
+
+
+] (./sections/gerling1812_sources.tex
+
+[962
+
+
+]) (./sections/review_gerling_547b_548a.tex)
+
+[963
+
+
+] (./sections/carlini1812_sources.tex
+
+[964
+
+
+]) (./sections/review_carlini_548b_551a.tex
+
+[965
+
+
+]
+
+[966]
+
+[967])
+
+[968] (./sections/zach1812_sources.tex
+
+[969
+
+
+]) (./sections/review_zach_551b_553a.tex
+
+[970
+
+
+]
+
+[971])
+
+[972] (./sections/bode1813_sources.tex
+
+[973
+
+
+]) (./sections/review_bode_553b_557.tex
+
+[974
+
+
+]
+
+[975])
+
+[976]
+
+[977]
+
+[978]
+
+[979] (./sections/burckhardt1813_sources.tex
+
+[980
+
+
+]) (./sections/review_burckhardt_558_559a.tex)
+
+[981
+
+
+]
+
+[982] (./sections/connaissance1813_sources.tex
+
+[983
+
+
+]) (./sections/review_connaissance_559b_560.tex)
+
+[984
+
+
+]
+
+[985] (./sections/effemeridi1813_sources.tex
+
+[986
+
+
+]) (./sections/review_effemeridi_561_563.tex
+
+[987
+
+
+]
+
+[988]
+
+[989])
+
+[990] (./sections/lindenaumercury1813_sources.tex
+
+[991
+
+
+]) (./sections/review_mercur_564_565.tex
+
+[992
+
+
+]
+
+[993])
+
+[994] (./sections/besselprecession1814_sources.tex
+
+[995
+
+
+]) (./sections/report_precession_566a.tex)
+
+[996
+
+
+] (./sections/philosophical1813_sources.tex
+
+[997
+
+
+]) (./sections/review_philosophical_566b_568a.tex
+(./symbols/wollaston_denominator_567.tex)
+
+[998
+
+
+]
+
+[999])
+
+[1000] (./sections/bode1816_sources.tex
+
+[1001
+
+
+]) (./sections/review_bode1816_568b_571a.tex)
+
+[1002
+
+
+]
+
+[1003]
+
+[1004]
+
+[1005] (./sections/carlini1814_sources.tex
+
+[1006
+
+
+]) (./sections/review_carlini1814_571b_572a.tex)
+
+[1007
+
+
+]
+
+[1008] (./sections/mollweide1814_vi_sources.tex
+
+[1009
+
+
+]) (./sections/review_mollweide_572b_574a.tex
+
+[1010
+
+
+])
+
+[1011] (./sections/zachmontagnes_sources.tex
+
+[1012
+
+
+]) (./sections/review_zach_montagnes_574b_579a.tex
+
+[1013
+
+
+]
+
+[1014]
+
+[1015]
+
+[1016]
+
+[1017])
+
+[1018] (./sections/carlini1815_sources.tex
+
+[1019
+
+
+]) (./sections/review_carlini1815_579b_581a.tex
+
+[1020
+
+
+])
+
+[1021]
+
+[1022] (./sections/bode1817_sources.tex
+
+[1023
+
+
+]) (./sections/review_bode1817_581b_586a.tex
+
+[1024
+
+
+]
+
+[1025]
+
+[1026]
+
+[1027]
+
+[1028]
+
+[1029])
+
+[1030] (./sections/connaissance1816_sources.tex
+
+[1031
+
+
+]) (./sections/review_connaissance1816_586b_591.tex
+(./symbols/venus_fraction_590.tex)
+
+[1032
+
+
+]
+
+[1033]
+
+[1034]
+
+[1035]
+
+[1036])
+
+[1037] (./sections/soldner1815_sources.tex
+
+[1038
+
+
+]) (./sections/review_soldner_stefenelli_592_595a.tex
+
+[1039
+
+
+]
+
+[1040]
+
+[1041]
+
+[1042])
+
+[1043] (./sections/piazzi1815_sources.tex
+
+[1044
+
+
+]) (./sections/review_piazzi1815_595b_596a.tex
+
+[1045
+
+
+]) (./sections/mueller1816_sources.tex
+
+[1046]
+
+[1047
+
+]) (./sections/review_mueller1816_596b.tex)
+(./sections/carlini1816_sources.tex
+
+[1048
+
+
+]
+
+[1049
+
+]) (./sections/review_carlini1816_597_598a.tex
+(./symbols/libelle_denominator_597.tex))
+
+[1050
+
+
+] (./sections/harding1817_sources.tex
+
+[1051]
+
+[1052
+
+]) (./sections/review_harding_598b_600a.tex
+
+[1053
+
+
+])
+
+[1054] (./sections/connaissance1818_sources.tex
+
+[1055]
+
+[1056
+
+]) (./sections/review_connaissance1818_600b_602a.tex
+(./symbols/jupiter_error_mark_602.tex))
+
+[1057
+
+
+]
+
+[1058] (./sections/schumacher1817_sources.tex
+
+[1059]
+
+[1060
+
+]) (./sections/review_schumacher_602b_604a.tex
+
+[1061
+
+
+]
+
+[1062]) (./sections/tavole1817_sources.tex
+
+[1063
+
+
+]) (./sections/review_tavole_604b_606a.tex
+
+[1064
+
+
+]
+
+[1065]
+
+[1066]) (./sections/carlini1817_sources.tex
+
+[1067
+
+
+]) (./sections/review_carlini1817_606b_608a.tex
+
+[1068
+
+
+]
+
+[1069]
+
+[1070]) (./sections/delambre1818_sources.tex
+
+[1071
+
+
+]) (./sections/review_delambre_608b_609a.tex
+
+[1072
+
+
+]
+
+[1073]) (./sections/upsala1818_sources.tex
+
+[1074
+
+
+]) (./sections/review_upsala_609b_610a.tex
+
+[1075
+
+
+]
+
+[1076]) (./sections/bode1820_sources.tex
+
+[1077
+
+
+]) (./sections/review_bode1820_610b_613.tex
+
+[1078
+
+
+]
+
+[1079]
+
+[1080]
+
+[1081]
+
+[1082]) (./sections/connaissance1820_sources.tex
+
+[1083
+
+
+]) (./sections/review_connaissance1820_614_616a.tex
+
+[1084
+
+
+]
+
+[1085]
+
+[1086]) (./sections/bode1821_sources.tex
+
+[1087
+
+
+]) (./sections/review_bode1821_616b_619.tex
+
+[1088
+
+
+]
+
+[1089]
+
+[1090]
+
+[1091]
+
+[1092]) (./sections/connaissance1821_sources.tex
+
+[1093
+
+
+]) (./sections/review_connaissance1821_620_622a.tex
+
+[1094
+
+
+]
+
+[1095]
+
+[1096]) (./sections/piazzi1820_sources.tex
+
+[1097
+
+
+]) (./sections/review_piazzi1820_622b_623.tex
+
+[1098
+
+
+]
+
+[1099]
+
+[1100]) (./sections/hallaschka1820_sources.tex
+
+[1101
+
+
+]) (./sections/review_hallaschka1820_624a.tex
+
+[1102
+
+
+]) (./sections/bode1822_sources.tex
+
+[1103
+
+
+]) (./sections/review_bode1822_624b_627a.tex
+
+[1104
+
+
+]
+
+[1105]
+
+[1106]
+
+[1107]) (./sections/gerling1820_sources.tex
+
+[1108
+
+
+]) (./sections/review_gerling1820_627b_630a.tex
+
+[1109
+
+
+]
+
+[1110]
+
+[1111]
+
+[1112]) (./sections/bode1823_sources.tex
+
+[1113
+
+
+]) (./sections/review_bode1823_630b_633.tex
+
+[1114
+
+
+]
+
+[1115]
+
+[1116]
+
+[1117]) (./sections/brambilla1823_sources.tex
+
+[1118
+
+
+]) (./sections/review_brambilla1823_634_635a.tex
+
+[1119
+
+
+]
+
+[1120]) (./sections/bode1826_sources.tex
+
+[1121
+
+
+]) (./sections/review_bode1826_635b_639a.tex)
+
+[1122
+
+
+]
+
+[1123]
+
+[1124]
+
+[1125] (./sections/ehrenrettung_sources.tex
+
+[1126]
+
+[1127
+
+]) (./sections/ehrenrettung_639b_643a.tex
+
+[1128
+
+
+]
+
+[1129]
+
+[1130]
+
+[1131]) (./sections/connaissance1826_sources.tex
+
+[1132]
+
+[1133
+
+]) (./sections/review_connaissance1826_643b_644.tex)
+
+[1134
+
+
+] (./sections/damoiseau1824_sources.tex
+
+[1135]
+
+[1136
+
+]) (./sections/review_damoiseau1824_645_646a.tex
+
+[1137
+
+
+]) (./sections/parisobservations1825_sources.tex
+
+[1138]
+
+[1139
+
+]) (./sections/review_observations_paris1825_646b_647a.tex
+
+[1140
+
+
+]) (./sections/herschelsouth1826_sources.tex
+
+[1141]
+
+[1142
+
+]) (./sections/review_herschel_south1826_647b_649a.tex
+
+[1143
+
+
+]) (./sections/mayer1826_sources.tex
+
+[1144]
+
+[1145
+
+]) (./sections/review_mayer1826_649b_650a.tex
+
+[1146
+
+
+]) (./sections/connaissance1829_sources.tex
+
+[1147]
+
+[1148
+
+]) (./sections/review_connaissance1829_650b_653a.tex
+
+[1149
+
+
+]
+
+[1150])
+
+[1151] (./sections/moll1833_sources.tex
+
+[1152]
+
+[1153
+
+]) (./sections/review_moll1833_653b.tex)
+(./sections/steinheil1835_sources.tex
+
+[1154
+
+
+]
+
+[1155
+
+]) (./sections/report_steinheil1835_654_657a.tex
+
+[1156
+
+
+]
+
+[1157]
+
+[1158])
+
+[1159] (./sections/beermaedler1841_sources.tex
+
+[1160
+
+
+]) (./sections/review_beer_maedler1841_657b_659a.tex)
+
+[1161
+
+
+]
+
+[1162] (./sections/beima1842_sources.tex
+
+[1163
+
+
+]) (./sections/review_beima1842_659b.tex)
+(./sections/schering1874_sources.tex
+
+[1164
+
+
+]
+
+[1165
+
+]) (./sections/schering_bemerkungen659c.tex) (./sections/contents660.tex
+
+[1166
+
+
+]) (./sections/contents661.tex
+
+[1167
+
+]
+
+[1168]) (./sections/contents662.tex
+
+[1169]
+
+[1170]) (./sections/contents663.tex
+
+[1171]) (./sections/contents664.tex
+
+[1172]
+
+[1173]) (./sections/contents665.tex
+
+[1174]
+
+[1175]) (./sections/contents666.tex
+
+[1176]) (./sections/contents667_668.tex
+
+[1177]
+
+[1178]
+
+[1179]) (./sections/contents669.tex
+
+[1180]
+
+[1181])
+
+[1182] (./main.aux)
+ ***********
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+ ***********
+
+
+LaTeX Font Warning: Size substitutions with differences
+(Font)              up to 1.65001pt have occurred.
+
+Package rerunfilecheck Info: File `main.out' has not changed.
+(rerunfilecheck)             Checksum: 6AB0E6CA28A442492D0DFDE317EDB857;183670.
+
+ ) 
+Here is how much of TeX's memory you used:
+ 21400 strings out of 475847
+ 484605 string characters out of 5774723
+ 1082300 words of memory out of 5000000
+ 42030 multiletter control sequences out of 15000+600000
+ 585146 words of font info for 274 fonts, out of 8000000 for 9000
+ 14 hyphenation exceptions out of 8191
+ 84i,21n,96p,69971b,606s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+Output written on main.pdf (1182 pages).

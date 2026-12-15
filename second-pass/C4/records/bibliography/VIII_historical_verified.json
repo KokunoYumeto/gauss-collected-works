@@ -1,0 +1,185 @@
+{
+  "entries": [
+    {
+      "key": "gauss-werke-VIII-1900",
+      "label": "W8",
+      "type": "book",
+      "fields": {
+        "author": "Gauss, Carl Friedrich",
+        "title": "Werke. Achter Band",
+        "editor": "Königliche Gesellschaft der Wissenschaften zu Göttingen",
+        "publisher": "Königliche Gesellschaft der Wissenschaften zu Göttingen; in Commission bei B. G. Teubner in Leipzig",
+        "address": "Göttingen",
+        "year": "1900",
+        "url": "https://gdz.sub.uni-goettingen.de/id/PPN236010751",
+        "additional_url": "https://hdl.handle.net/2324/410995"
+      },
+      "tex": "Carl Friedrich Gauss. \\emph{Werke. Achter Band}. Herausgegeben von der K\\\"oniglichen Gesellschaft der Wissenschaften zu G\\\"ottingen. G\\\"ottingen, 1900; in Commission bei B.~G. Teubner in Leipzig. GDZ PPN236010751; Kyushu University Library, handle~2324/410995. \\nolinkurl{https://gdz.sub.uni-goettingen.de/id/PPN236010751}; \\nolinkurl{https://hdl.handle.net/2324/410995}."
+    },
+    {
+      "key": "gauss-werke-I-1870",
+      "label": "W1",
+      "type": "book",
+      "fields": {
+        "author": "Gauss, Carl Friedrich",
+        "title": "Werke. Erster Band",
+        "edition": "Zweiter Abdruck",
+        "editor": "Königliche Gesellschaft der Wissenschaften zu Göttingen",
+        "publisher": "Königliche Gesellschaft der Wissenschaften zu Göttingen",
+        "address": "Göttingen",
+        "year": "1870",
+        "url": "https://archive.org/details/werkecarlf01gausrich"
+      },
+      "tex": "Carl Friedrich Gauss. \\emph{Werke. Erster Band}. Zweiter Abdruck. Herausgegeben von der K\\\"oniglichen Gesellschaft der Wissenschaften zu G\\\"ottingen. K\\\"onigliche Gesellschaft der Wissenschaften zu G\\\"ottingen, G\\\"ottingen, 1870. \\nolinkurl{https://archive.org/details/werkecarlf01gausrich}."
+    }
+  ],
+  "verification": {
+    "worker": "vi_english",
+    "checked_at_utc": "2026-12-14T16:14:20.708303+00:00",
+    "sources_of_record": [
+      {
+        "key": "gauss-werke-VIII-1900",
+        "source": "Current original native006.tex and actual title/imprint reading G046/native_reading.json; closing editorial attribution native460/printed453",
+        "verified": "Author, volume, issuing Society, Göttingen1900 and Commission bei B.G.Teubner in Leipzig. Matched digital witnesses identify the same historical edition; no physical-copy independence is inferred."
+      },
+      {
+        "key": "gauss-werke-I-1870",
+        "url": "https://archive.org/details/werkecarlf01gausrich",
+        "web_ref": "turn756314630view0",
+        "verified": "University of California Libraries contributed volume1; catalog identifies Gauss, Göttingen and Königliche Gesellschaft as publisher, with1870 date and source-edition identifier. The credited portrait source in current English/German edition_note.tex matches this library digitization."
+      },
+      {
+        "key": "gauss-werke-I-1870",
+        "url": "https://la.wikisource.org/wiki/Pagina:Gauss,_Carl_Friedrich_-_Werke_(1870).djvu/9",
+        "web_ref": "turn779964171view0",
+        "verified": "Transcribed title-page text specifies Erster Band, Zweiter Abdruck, Society, Göttingen1870. The file description links that title page to the University of California library digitization. This is bibliographic text retrieval, not a new actual native image reading."
+      }
+    ],
+    "citation_scope": {
+      "W8": "Every added About/References and whole editorial appendix; exact selected printed-page locators supplied in About",
+      "W1": "Inherited English/German edition note in original component01, therefore whole editions and HexagonVIII.1 only"
+    },
+    "status": "Verified bibliography and generated inputs compiled into all nine parts and all three whole editions. This worker actually reviewed final whole-English citation/References pages and final VIII.1/.2/.6 bibliography contexts; other assigned final review records remain with their actual workers.",
+    "added_tex_audit": {
+      "scope": "All active VIII original and translation TeX files, with out/repo overlay precedence, and generated About/References in all9parts. No historical body reference was altered.",
+      "findings": [
+        "No added modern-human bibliography names or cite commands occur in the active historical VIII inputs except the named editions/tools in EN/DE component01 edition_note. Historical Taylor/theorem and other source citations remain exempt.",
+        "Shared six-human-work credits are present in translations/translation_references.tex and all9 Abouts. Each credited work now has a full pure-data entry and an explicit static label.",
+        "The two inherited EN/DE edition notes name WerkeVIII1900, WerkeI1870 second printing and Public Domain Mark1.0; their complete entries now travel in the whole appendix and VIII.1.",
+        "The former AI-project-repository entry is now represented only by the existing About availability paragraph, since it is project delivery/provenance, not a cited human work. All named human credits remain."
+      ],
+      "source_labels_applied": [
+        {
+          "file": "out/repo/translations/volume_VIII/english/parts/01_eroeffnung_analysis/edition_note.tex",
+          "SHA256": "4b240e2803b3fec9ceecfd9a504f57b51726a0633e2bdd030fdb08fb7d4e524b",
+          "labels": [
+            "W8",
+            "W1",
+            "W8",
+            "PDM"
+          ],
+          "owner": "restore",
+          "actual_final_notice_views": "VIII.1 page 70; additionally whole English page4"
+        },
+        {
+          "file": "out/repo/translations/volume_VIII/german/parts/01_eroeffnung_analysis/edition_note.tex",
+          "SHA256": "1b172d8360777aa9939908f072f79b448f0e8c69f367cf7eb747c7eb35c8bef8",
+          "labels": [
+            "W8",
+            "W1",
+            "W8",
+            "PDM"
+          ],
+          "owner": "restore",
+          "actual_final_notice_views": "VIII.1 page131"
+        }
+      ]
+    },
+    "generated_outputs": [
+      {
+        "file": "hexagon/VIII.1/upload/gauss_werke_08_about.tex",
+        "sha256": "a932193e65715808e049b3d83739537f59d3c0de72c2c2e1679a2c679843b3a1"
+      },
+      {
+        "file": "hexagon/VIII.1/upload/gauss_werke_08_references.tex",
+        "sha256": "35b41eabaf86db608ad12887f9fcccc2ed1056cf27f33320093c3d694ff58c5d"
+      },
+      {
+        "file": "hexagon/VIII.2/upload/gauss_werke_08_about.tex",
+        "sha256": "c558b5ab923a9d28e587c2df7d172b94c536c918b6bd8c9935de2ebd492d19af"
+      },
+      {
+        "file": "hexagon/VIII.2/upload/gauss_werke_08_references.tex",
+        "sha256": "14267cf2a75d7e8e62bee159a70f0c86c34eda40a782582a55be785297b9b082"
+      },
+      {
+        "file": "hexagon/VIII.3/upload/gauss_werke_08_about.tex",
+        "sha256": "1053c3f3f2836de8c5130b07f4413831ffa95b7c79aa2408c0a9b67a4a6dac2c"
+      },
+      {
+        "file": "hexagon/VIII.3/upload/gauss_werke_08_references.tex",
+        "sha256": "e2e996256434ae24563d35f496916bec0a4c1ba1e48bbca1f1bf8c8641e03606"
+      },
+      {
+        "file": "hexagon/VIII.4/upload/gauss_werke_08_about.tex",
+        "sha256": "9cc49829de4dfb1976ba4a5f431b2faf406726e7fe9b9605b4e4e63b61374c8f"
+      },
+      {
+        "file": "hexagon/VIII.4/upload/gauss_werke_08_references.tex",
+        "sha256": "71bba4dbc06c6a4af15ed7f03383dbf1cf820c699a93d449831dd9613db735d0"
+      },
+      {
+        "file": "hexagon/VIII.5/upload/gauss_werke_08_about.tex",
+        "sha256": "efb56defb445a29300a0f6105252ceb8b8512abec22977743fdc5b12a6d2aac4"
+      },
+      {
+        "file": "hexagon/VIII.5/upload/gauss_werke_08_references.tex",
+        "sha256": "eb2fa3ba8a1125c2b7f2c12efe6a4cdf90f34b9632ab2bb8b0aea27e68188e69"
+      },
+      {
+        "file": "hexagon/VIII.6/upload/gauss_werke_08_about.tex",
+        "sha256": "f4e4d977624cff51d5904828542cc6f8f21e929e0d9db754121536d7002c6d7e"
+      },
+      {
+        "file": "hexagon/VIII.6/upload/gauss_werke_08_references.tex",
+        "sha256": "928e9df37c93393beddd43d1f7cff5e7a7c4e68d867ebeccc67c247e99cd725f"
+      },
+      {
+        "file": "hexagon/VIII.7/upload/gauss_werke_08_about.tex",
+        "sha256": "f8700b9d61d37c3553dc4699e4445b419de9974c0d9a1ab8626b60142f8a0ac6"
+      },
+      {
+        "file": "hexagon/VIII.7/upload/gauss_werke_08_references.tex",
+        "sha256": "a44dccce71e89649d96bfbf8849f8b85aec89f2d2d894bb762210b7fbfbd8e3e"
+      },
+      {
+        "file": "hexagon/VIII.8/upload/gauss_werke_08_about.tex",
+        "sha256": "3eb0cdc11c05b77d3b73ec8a8192e61a6a8d6b34bd64dd4934c907467e5828bc"
+      },
+      {
+        "file": "hexagon/VIII.8/upload/gauss_werke_08_references.tex",
+        "sha256": "5267c50a0588ee3b6348597ec595ec7cd95cb9a4e4fd4610bf6c8518dc9876e1"
+      },
+      {
+        "file": "hexagon/VIII.9/upload/gauss_werke_08_about.tex",
+        "sha256": "9a422e060f894e695e29b5370d67f633afe72193c1aad455f1bea9d41171bb16"
+      },
+      {
+        "file": "hexagon/VIII.9/upload/gauss_werke_08_references.tex",
+        "sha256": "7ae66f57dfcb4d207790b8545a365a6dbab04142a0160d585ba91990fd47480a"
+      },
+      {
+        "file": "repo/original-language/volume-VIII/editorial_references/references.tex",
+        "sha256": "cd9a2c6ff113c099e1f21b37a61a425ee0c9b4c0ca33571bc10402070f38283b"
+      },
+      {
+        "file": "repo/translations/volume_VIII/english/editorial_references/references.tex",
+        "sha256": "87fde3bb53b20c3c9544b6b3f5ac7e959c04bd0bf37bec6876157bc6aacdbfe3"
+      },
+      {
+        "file": "repo/translations/volume_VIII/german/editorial_references/references.tex",
+        "sha256": "cd9a2c6ff113c099e1f21b37a61a425ee0c9b4c0ca33571bc10402070f38283b"
+      }
+    ]
+  }
+}

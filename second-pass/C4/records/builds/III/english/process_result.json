@@ -1,0 +1,16 @@
+{
+  "volume": "III",
+  "edition": "english",
+  "command": [
+    "xelatex",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "main.tex"
+  ],
+  "completed passes": 2,
+  "return code": 0,
+  "process transcript SHA-256": "7c08088e929c8a06a3950ab924373083154eebacd1e778f6ebe8ec4234115766",
+  "complete retained log SHA-256": "946fc984940cae18961a4c11087572a01597df8cf5f008df0031acd44a743f02",
+  "TeX errors": 0,
+  "missing characters": 0
+}

@@ -1,0 +1,971 @@
+{
+  "volume": "VI",
+  "edition": "english",
+  "worker": "GPT-6 Astra, ChatGPT Pro mode, GAUSS_STANDARD_CHECK_C4, worker vi_english",
+  "review date UTC": "2026-12-14 05:23:14 UTC",
+  "status": "complete: English final reconciliation of 180 selected contexts; A0024 final rendered check complete; no pending English review obligation",
+  "scope": "Final rendered-region reconciliation only. Existing 175-context review is retained, not repeated. Every newly credited image below was actually opened with view_image. Crops preserve native resolution or the recorded PDF rendering geometry. No whole-page reading credit. No source edit by this worker.",
+  "PDF": "builds/VI/english/VI_english.pdf",
+  "PDF SHA-256": "5bb123af6d7a18fa463619a48b943be0e71f72c75c3db7e17c73e05ba331a591",
+  "PDF pages": 1182,
+  "inherited review": {
+    "historical contexts": 175,
+    "historical actual images carried": 409,
+    "criterion": "Only comparison.json English rows whose historical reading carries by exact identity is true: same image bytes, pixel bytes, clip geometry and dimensions. No newly viewed credit is inferred from generated-only images. These 409 rows were also regenerated from the A0024 rebuilt PDF at each row's own scale, PNG resolution and clip; all PNG hashes and dimensions still match.",
+    "references": [
+      {
+        "file": "reviews/VI/english/vi_pages_actual_review.json",
+        "SHA-256": "87587d6710b4f561277fa70b362f7250d7baca1ef69db68dd6f9d9ec16cc2b6d"
+      },
+      {
+        "file": "reviews/VI/english/root_actual_review.json",
+        "SHA-256": "60384bbcb249c3071159cf74d892b03f9fe2bbc0bd7d16d6a1726b46e8b2cff4"
+      },
+      {
+        "file": "reviews/VI/final_reconciliation/comparison.json",
+        "SHA-256": "20e3622fa846e0f93c826ea8073ec3a4cadf22e15f99afb7d6cb657c04ffa2a0"
+      },
+      {
+        "file": "analysis/VI_pdf_review_final_plan.json",
+        "SHA-256": "5221c3fd95d627ea1959f6fe3cbab37e8f5f659e7d0dc17a810b887e1147a184"
+      }
+    ]
+  },
+  "new actual review": {
+    "PDF bands": 27,
+    "native crops": 16,
+    "beta positions": 31,
+    "beta leaf counts": {
+      "154": 5,
+      "157": 2,
+      "159": 6,
+      "160": 2,
+      "162": 4,
+      "164": 6,
+      "168": 6
+    },
+    "added contexts": [
+      154,
+      157,
+      159,
+      160,
+      162
+    ],
+    "added-context bands": 16,
+    "changed historically read bands": 4,
+    "additional targeted contexts": [
+      16,
+      163,
+      164,
+      168,
+      228
+    ],
+    "actual PDF image versions": 28,
+    "final context count": 180
+  },
+  "rendering": {
+    "PDF scale": 4.166666666666667,
+    "colorspace": "gray",
+    "PNG resolution": [
+      96,
+      96
+    ],
+    "native crop convention": "Pillow crop [left,top,right,bottom] in original pixels; no downsampling.",
+    "image storage": "Review images are reproducible scratch crops; native scans and bulk review images are not deliverables. c4_render_review.py reconstructs the recorded images."
+  },
+  "readings": [
+    {
+      "source leaf": 16,
+      "status": "complete",
+      "beta positions read": 0,
+      "finding": "The principal and matched grey crops both read \\(89^{0}\\,20^{\\prime}\\,34^{\\prime\\prime}49\\). The final digit has an upper bowl and descending lower hook, distinct from the neighbouring two-bowl \\(8\\). The rebuilt English PDF on page 15 now prints the same terminal \\(49\\). This band was actually reopened and read, including the adjoining rows: the raised zero, minute and second marks, spacing and row alignment are clear. A0024 final rendered obligation is complete.",
+      "actual PDF images": [
+        "reviews/VI/english/s0016_pdf0015_band01.png",
+        "reviews/VI/english/s0016_pdf0015_band02.png"
+      ],
+      "actual native images": [
+        "_vi_english_renders/native0016_detail1.png",
+        "_vi_english_renders/grey0016_root.png"
+      ],
+      "prior finding": "The final mean-longitude cell on the native scan reads \\(89^{0}\\,20^{\\prime}\\,34^{\\prime\\prime}49\\): the terminal digit has one upper bowl and a lower hook, like the neighbouring \\(9\\). The current English PDF prints terminal \\(48\\), with two lobes in the last digit. This conflicts with the earlier A0019 reading. Reported to root; source16 remains pending second-witness resolution and a subsequent final rendered check. No source was changed by this worker.",
+      "place": "A0024"
+    },
+    {
+      "source leaf": 154,
+      "status": "complete",
+      "beta positions read": 5,
+      "finding": "All five \\(\\varbeta\\) positions have the native upper curl and closed lower bowl: the linear form \\(\\alpha x+\\varbeta y+\\gamma z\\), the coefficient list, and the unprimed, single-primed and double-primed display rows. The final English shapes, neighbouring plus signs and primes are clear. Four added-context bands were opened, including the adjoining prose and footnote.",
+      "actual PDF images": [
+        "reviews/VI/english/s0154_pdf0152_band01.png",
+        "reviews/VI/english/s0154_pdf0152_band02.png",
+        "reviews/VI/english/s0154_pdf0153_band01.png",
+        "reviews/VI/english/s0154_pdf0153_band02.png"
+      ],
+      "actual native images": [
+        "_vi_english_renders/native0154_detail1.png",
+        "_vi_english_renders/native0154_detail2.png"
+      ]
+    },
+    {
+      "source leaf": 157,
+      "status": "complete",
+      "beta positions read": 2,
+      "finding": "The native angle-table entry for \\(Pp\\) and \\(\\delta=\\rho\\cos\\varbeta\\) both use curled \\(\\varbeta\\). The two final English bands preserve those shapes and their neighbouring entries; no glyph collision or clipping occurs at either beta position.",
+      "actual PDF images": [
+        "reviews/VI/english/s0157_pdf0155_band01.png",
+        "reviews/VI/english/s0157_pdf0155_band02.png"
+      ],
+      "actual native images": [
+        "_vi_english_renders/native0157_detail1.png"
+      ]
+    },
+    {
+      "source leaf": 159,
+      "status": "complete",
+      "beta positions read": 6,
+      "finding": "The three \\(\\operatorname{tang}\\varbeta\\), \\(\\operatorname{tang}\\varbeta^{\\prime}\\), \\(\\operatorname{tang}\\varbeta^{\\prime\\prime}\\) terms in the first bracket expansion, the unprimed and double-primed beta terms in the next expansion, and the terminal prose beta agree with the native crop. The intervening capital \\(B\\) remains distinct. Both added-context English bands were opened; all six corrected glyphs, their primes and adjacent signs are legible.",
+      "actual PDF images": [
+        "reviews/VI/english/s0159_pdf0156_band01.png",
+        "reviews/VI/english/s0159_pdf0157_band01.png"
+      ],
+      "actual native images": [
+        "_vi_english_renders/native0159_detail1.png",
+        "_vi_english_renders/native0159_detail2.png"
+      ]
+    },
+    {
+      "source leaf": 160,
+      "status": "complete",
+      "beta positions read": 2,
+      "finding": "The opening substitution list shows \\(\\varbeta^{\\prime}\\) and \\(\\varbeta^{\\prime\\prime}\\), each with the native curled top and closed lower bowl. The final PDF preserves the distinction from capital \\(B\\), and the list continues without loss into the bracket identities. All four added-context English bands were opened; the displayed equations and the footnote remain legible.",
+      "actual PDF images": [
+        "reviews/VI/english/s0160_pdf0157_band01.png",
+        "reviews/VI/english/s0160_pdf0157_band02.png",
+        "reviews/VI/english/s0160_pdf0158_band01.png",
+        "reviews/VI/english/s0160_pdf0158_band02.png"
+      ],
+      "actual native images": [
+        "_vi_english_renders/native0160_detail1.png"
+      ]
+    },
+    {
+      "source leaf": 162,
+      "status": "complete",
+      "beta positions read": 4,
+      "finding": "The Olbers fraction has unprimed and single-primed beta in the numerator, single-primed and double-primed beta in the denominator. All four final English glyphs match the native curl-and-bowl shape; the numerator and denominator signs, primes and fraction bar are clear. All four added-context bands were opened.",
+      "actual PDF images": [
+        "reviews/VI/english/s0162_pdf0159_band01.png",
+        "reviews/VI/english/s0162_pdf0159_band02.png",
+        "reviews/VI/english/s0162_pdf0160_band01.png",
+        "reviews/VI/english/s0162_pdf0160_band02.png"
+      ],
+      "actual native images": [
+        "_vi_english_renders/native0162_detail1.png"
+      ]
+    },
+    {
+      "source leaf": 163,
+      "status": "complete",
+      "beta positions read": 0,
+      "finding": "Note11 was read against both native footnote halves. Both bracket groups end with double-primed \\(\\pi\\): \\([\\pi P\\pi^{\\prime\\prime}]\\) and \\([\\pi P^{\\prime\\prime}\\pi^{\\prime\\prime}]\\). The final English footnote preserves them, \\(Ff^{\\prime\\prime}-F^{\\prime\\prime}f\\), the references to equations \\(2,3,4\\), and the distinction between actual subtraction and terms in effect added. Its rule and all three lines are clear, without collision or lost text.",
+      "actual PDF images": [
+        "reviews/VI/english/s0163_pdf0161_note11_vi_pages.png"
+      ],
+      "actual native images": [
+        "_vi_english_renders/native0163_detail1.png",
+        "_vi_english_renders/native0163_detail2.png"
+      ]
+    },
+    {
+      "source leaf": 164,
+      "status": "complete",
+      "beta positions read": 6,
+      "finding": "The native main fraction has three beta terms above the rule and two below it, all reproduced as curled \\(\\varbeta\\) in the final English PDF. The sixth occurs in \\(\\operatorname{tang}\\varbeta^{\\prime 2}\\) under the radical: the prime and raised \\(2\\) remain distinct and match the native sequence. Both changed historical bands and the two continuation bands were opened. No new layout defect was found.",
+      "actual PDF images": [
+        "reviews/VI/english/s0164_pdf0161_band01.png",
+        "reviews/VI/english/s0164_pdf0161_band02.png",
+        "reviews/VI/english/s0164_pdf0162_band01.png",
+        "reviews/VI/english/s0164_pdf0162_band02.png"
+      ],
+      "actual native images": [
+        "_vi_english_renders/native0164_detail1.png",
+        "_vi_english_renders/native0164_detail2.png"
+      ]
+    },
+    {
+      "source leaf": 168,
+      "status": "complete",
+      "beta positions read": 6,
+      "finding": "The native calculated latitude \\(\\varbeta^{\\prime}+\\mathfrak B\\), observed \\(\\varbeta^{\\prime}\\), three display entries \\(\\varbeta,\\varbeta^{\\prime}-\\mathfrak B,\\varbeta^{\\prime\\prime}\\), and following prose \\(\\lambda^{\\prime},\\varbeta^{\\prime}\\) give six beta sites. All six final English glyphs have the curl and bowl and retain their primes. The Fraktur correction remains distinct; the display and prose are clear across the three opened bands.",
+      "actual PDF images": [
+        "reviews/VI/english/s0168_pdf0164_band01.png",
+        "reviews/VI/english/s0168_pdf0165_band01.png",
+        "reviews/VI/english/s0168_pdf0165_band02.png"
+      ],
+      "actual native images": [
+        "_vi_english_renders/native0168_detail1.png",
+        "_vi_english_renders/native0168_detail2.png"
+      ]
+    },
+    {
+      "source leaf": 228,
+      "status": "complete",
+      "beta positions read": 0,
+      "finding": "The native Ceres sign in the closing ephemeris paragraph opens to the right, with its vertical stem and cross at the right side. The final English sign has the same orientation. The changed paragraph, adjacent line breaks and superscript note marker remain clear. Only the changed English band is newly credited here.",
+      "actual PDF images": [
+        "reviews/VI/english/s0228_pdf0242_band02.png"
+      ],
+      "actual native images": [
+        "_vi_english_renders/native0228_detail1.png"
+      ]
+    }
+  ],
+  "actual PDF images": [
+    {
+      "image": "reviews/VI/english/s0016_pdf0015_band01.png",
+      "source leaf": 16,
+      "PDF page": 15,
+      "clip points": [
+        43.0,
+        40,
+        425.0,
+        316.0
+      ],
+      "dimensions": [
+        1592,
+        1151
+      ],
+      "SHA-256": "6d791785e5001330894f779b069b6fa4dd1e88654c55aebacd6c57c1f38a614a",
+      "opened image": "_vi_english_renders/s0016_pdf0015_band01.png",
+      "actual view PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "final PDF provenance": "Earlier actual view carries by identical PNG bytes and dimensions at the same recorded clip geometry on the rebuilt PDF."
+    },
+    {
+      "image": "reviews/VI/english/s0016_pdf0015_band02.png",
+      "source leaf": 16,
+      "PDF page": 15,
+      "clip points": [
+        43.0,
+        304.0,
+        425.0,
+        479.54998779296875
+      ],
+      "dimensions": [
+        1592,
+        733
+      ],
+      "SHA-256": "80f32365e50f50ff506a1a0a50433507df97307c9a3d04da6952781a335b2556",
+      "opened image": "_vi_english_renders/final_A0024/s0016_pdf0015_band02.png",
+      "actual view PDF SHA-256": "5bb123af6d7a18fa463619a48b943be0e71f72c75c3db7e17c73e05ba331a591",
+      "prior viewed versions": [
+        {
+          "PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+          "SHA-256": "5bc9a2262a8a2bd3f44556c477f0f9b0881aff6c0646ad16095225c83251b3c4",
+          "opened image": "_vi_english_renders/s0016_pdf0015_band02.png",
+          "finding": "Terminal \\(48\\) disagreed with the principal scan; this actual view exposed A0024."
+        }
+      ],
+      "final PDF provenance": "Actually opened after the A0024 rebuild; terminal \\(49\\) verified against principal and matched grey crops."
+    },
+    {
+      "image": "reviews/VI/english/s0154_pdf0152_band01.png",
+      "source leaf": 154,
+      "PDF page": 152,
+      "clip points": [
+        43.0,
+        226.73001098632812,
+        425.0,
+        502.7300109863281
+      ],
+      "dimensions": [
+        1592,
+        1151
+      ],
+      "SHA-256": "49d104f390bddf92911dbe47883ffc33584579d92d8342b7851b416a1cafddd0",
+      "opened image": "_vi_english_renders/s0154_pdf0152_band01.png",
+      "actual view PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "final PDF provenance": "Earlier actual view carries by identical PNG bytes and dimensions at the same recorded clip geometry on the rebuilt PDF."
+    },
+    {
+      "image": "reviews/VI/english/s0154_pdf0152_band02.png",
+      "source leaf": 154,
+      "PDF page": 152,
+      "clip points": [
+        43.0,
+        490.7300109863281,
+        425.0,
+        646.0
+      ],
+      "dimensions": [
+        1592,
+        648
+      ],
+      "SHA-256": "5576f29ea168be340551a4ba7afc41524e174e69eb4610bb5a18d617bb352863",
+      "opened image": "_vi_english_renders/s0154_pdf0152_band02.png",
+      "actual view PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "final PDF provenance": "Earlier actual view carries by identical PNG bytes and dimensions at the same recorded clip geometry on the rebuilt PDF."
+    },
+    {
+      "image": "reviews/VI/english/s0154_pdf0153_band01.png",
+      "source leaf": 154,
+      "PDF page": 153,
+      "clip points": [
+        43.0,
+        40,
+        425.0,
+        316.0
+      ],
+      "dimensions": [
+        1592,
+        1151
+      ],
+      "SHA-256": "2a403849868dc608e9c336dc65c95e6bc50205ce6ae1f19dc48209dc79fe0e1f",
+      "opened image": "_vi_english_renders/s0154_pdf0153_band01.png",
+      "actual view PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "final PDF provenance": "Earlier actual view carries by identical PNG bytes and dimensions at the same recorded clip geometry on the rebuilt PDF."
+    },
+    {
+      "image": "reviews/VI/english/s0154_pdf0153_band02.png",
+      "source leaf": 154,
+      "PDF page": 153,
+      "clip points": [
+        43.0,
+        304.0,
+        425.0,
+        329.739990234375
+      ],
+      "dimensions": [
+        1592,
+        108
+      ],
+      "SHA-256": "3daa460272e15236a3235e95fd84677b0fdbe7e4ca5afa7b374aba45de8c6c55",
+      "opened image": "_vi_english_renders/s0154_pdf0153_band02.png",
+      "actual view PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "final PDF provenance": "Earlier actual view carries by identical PNG bytes and dimensions at the same recorded clip geometry on the rebuilt PDF."
+    },
+    {
+      "image": "reviews/VI/english/s0157_pdf0155_band01.png",
+      "source leaf": 157,
+      "PDF page": 155,
+      "clip points": [
+        43.0,
+        64.760009765625,
+        425.0,
+        340.760009765625
+      ],
+      "dimensions": [
+        1592,
+        1151
+      ],
+      "SHA-256": "55b8c98288ffaa43f5f8dca9b11bfbdfccde0789bc9f06008b2edc8b396e6b2e",
+      "opened image": "_vi_english_renders/s0157_pdf0155_band01.png",
+      "actual view PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "final PDF provenance": "Earlier actual view carries by identical PNG bytes and dimensions at the same recorded clip geometry on the rebuilt PDF."
+    },
+    {
+      "image": "reviews/VI/english/s0157_pdf0155_band02.png",
+      "source leaf": 157,
+      "PDF page": 155,
+      "clip points": [
+        43.0,
+        328.760009765625,
+        425.0,
+        582.2100219726562
+      ],
+      "dimensions": [
+        1592,
+        1057
+      ],
+      "SHA-256": "9153d1fc3b2b29a8403f73b52dbc08f880d7a2fdc33679b57f89c3748647e64a",
+      "opened image": "_vi_english_renders/s0157_pdf0155_band02.png",
+      "actual view PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "final PDF provenance": "Earlier actual view carries by identical PNG bytes and dimensions at the same recorded clip geometry on the rebuilt PDF."
+    },
+    {
+      "image": "reviews/VI/english/s0159_pdf0156_band01.png",
+      "source leaf": 159,
+      "PDF page": 156,
+      "clip points": [
+        43.0,
+        408.7799987792969,
+        425.0,
+        646.0
+      ],
+      "dimensions": [
+        1592,
+        989
+      ],
+      "SHA-256": "1baed497845a4d0f30d835b1872eafb04c4721d7b06c867bd89c3267e44384dc",
+      "opened image": "_vi_english_renders/s0159_pdf0156_band01.png",
+      "actual view PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "final PDF provenance": "Earlier actual view carries by identical PNG bytes and dimensions at the same recorded clip geometry on the rebuilt PDF."
+    },
+    {
+      "image": "reviews/VI/english/s0159_pdf0157_band01.png",
+      "source leaf": 159,
+      "PDF page": 157,
+      "clip points": [
+        43.0,
+        40,
+        425.0,
+        286.010009765625
+      ],
+      "dimensions": [
+        1592,
+        1026
+      ],
+      "SHA-256": "da42d13bd2a11703cc01bc8ae4261b2724de8e2d7bdd50bd31ff60b59733bc01",
+      "opened image": "_vi_english_renders/s0159_pdf0157_band01.png",
+      "actual view PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "final PDF provenance": "Earlier actual view carries by identical PNG bytes and dimensions at the same recorded clip geometry on the rebuilt PDF."
+    },
+    {
+      "image": "reviews/VI/english/s0160_pdf0157_band01.png",
+      "source leaf": 160,
+      "PDF page": 157,
+      "clip points": [
+        43.0,
+        250.010009765625,
+        425.0,
+        526.010009765625
+      ],
+      "dimensions": [
+        1592,
+        1151
+      ],
+      "SHA-256": "867357a7a178c96cf693baf5015722b629b76cb7b7c3691b73cdff628de30f3f",
+      "opened image": "_vi_english_renders/s0160_pdf0157_band01.png",
+      "actual view PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "final PDF provenance": "Earlier actual view carries by identical PNG bytes and dimensions at the same recorded clip geometry on the rebuilt PDF."
+    },
+    {
+      "image": "reviews/VI/english/s0160_pdf0157_band02.png",
+      "source leaf": 160,
+      "PDF page": 157,
+      "clip points": [
+        43.0,
+        514.010009765625,
+        425.0,
+        646.0
+      ],
+      "dimensions": [
+        1592,
+        551
+      ],
+      "SHA-256": "2900857764a78242cc5a00010f7c9a1fdde6cf1994d09baa3a0888355c5bea94",
+      "opened image": "_vi_english_renders/s0160_pdf0157_band02.png",
+      "actual view PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "final PDF provenance": "Earlier actual view carries by identical PNG bytes and dimensions at the same recorded clip geometry on the rebuilt PDF."
+    },
+    {
+      "image": "reviews/VI/english/s0160_pdf0158_band01.png",
+      "source leaf": 160,
+      "PDF page": 158,
+      "clip points": [
+        43.0,
+        40,
+        425.0,
+        316.0
+      ],
+      "dimensions": [
+        1592,
+        1151
+      ],
+      "SHA-256": "0c71f345d03d21b9906f6cf32080c1d07d47f602095f111983e167d819272939",
+      "opened image": "_vi_english_renders/s0160_pdf0158_band01.png",
+      "actual view PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "final PDF provenance": "Earlier actual view carries by identical PNG bytes and dimensions at the same recorded clip geometry on the rebuilt PDF."
+    },
+    {
+      "image": "reviews/VI/english/s0160_pdf0158_band02.png",
+      "source leaf": 160,
+      "PDF page": 158,
+      "clip points": [
+        43.0,
+        304.0,
+        425.0,
+        352.1400146484375
+      ],
+      "dimensions": [
+        1592,
+        202
+      ],
+      "SHA-256": "34d25d5ec0ef60b24d2c61478e4baf387f7bddcc5ac22e47ea8a79ef34dc5248",
+      "opened image": "_vi_english_renders/s0160_pdf0158_band02.png",
+      "actual view PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "final PDF provenance": "Earlier actual view carries by identical PNG bytes and dimensions at the same recorded clip geometry on the rebuilt PDF."
+    },
+    {
+      "image": "reviews/VI/english/s0162_pdf0159_band01.png",
+      "source leaf": 162,
+      "PDF page": 159,
+      "clip points": [
+        43.0,
+        292.0899963378906,
+        425.0,
+        568.0899963378906
+      ],
+      "dimensions": [
+        1592,
+        1151
+      ],
+      "SHA-256": "200ee621f79d31bda37243b75e74b878c3f633ebe60a8c1eb5d24f8bae515877",
+      "opened image": "_vi_english_renders/s0162_pdf0159_band01.png",
+      "actual view PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "final PDF provenance": "Earlier actual view carries by identical PNG bytes and dimensions at the same recorded clip geometry on the rebuilt PDF."
+    },
+    {
+      "image": "reviews/VI/english/s0162_pdf0159_band02.png",
+      "source leaf": 162,
+      "PDF page": 159,
+      "clip points": [
+        43.0,
+        556.0899963378906,
+        425.0,
+        646.0
+      ],
+      "dimensions": [
+        1592,
+        375
+      ],
+      "SHA-256": "d7ec303006592bfe9531e2776ff0491396b2f7c8c96f00ce308b6f7cffd85186",
+      "opened image": "_vi_english_renders/s0162_pdf0159_band02.png",
+      "actual view PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "final PDF provenance": "Earlier actual view carries by identical PNG bytes and dimensions at the same recorded clip geometry on the rebuilt PDF."
+    },
+    {
+      "image": "reviews/VI/english/s0162_pdf0160_band01.png",
+      "source leaf": 162,
+      "PDF page": 160,
+      "clip points": [
+        43.0,
+        40,
+        425.0,
+        316.0
+      ],
+      "dimensions": [
+        1592,
+        1151
+      ],
+      "SHA-256": "dddac2eacc4aa25f8102574bf6596033e26160a6c51751761d779ce3cbd59379",
+      "opened image": "_vi_english_renders/s0162_pdf0160_band01.png",
+      "actual view PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "final PDF provenance": "Earlier actual view carries by identical PNG bytes and dimensions at the same recorded clip geometry on the rebuilt PDF."
+    },
+    {
+      "image": "reviews/VI/english/s0162_pdf0160_band02.png",
+      "source leaf": 162,
+      "PDF page": 160,
+      "clip points": [
+        43.0,
+        304.0,
+        425.0,
+        316.20001220703125
+      ],
+      "dimensions": [
+        1592,
+        52
+      ],
+      "SHA-256": "35e92ae46be85f007441e5103f4869bafb4ecc922cd598122526a99d007b4d95",
+      "opened image": "_vi_english_renders/s0162_pdf0160_band02.png",
+      "actual view PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "final PDF provenance": "Earlier actual view carries by identical PNG bytes and dimensions at the same recorded clip geometry on the rebuilt PDF."
+    },
+    {
+      "image": "reviews/VI/english/s0163_pdf0161_note11_vi_pages.png",
+      "source leaf": 163,
+      "PDF page": 161,
+      "clip points": [
+        43.0,
+        586.0,
+        425.0,
+        632.0
+      ],
+      "dimensions": [
+        1592,
+        193
+      ],
+      "SHA-256": "de985418a5e35a55576f9bb64bd8ff46abb5126bd7020a27863f12e090552f85",
+      "opened image": "_vi_english_renders/s0163_pdf0161_note11_vi_pages.png",
+      "actual view PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "final PDF provenance": "Earlier actual view carries by identical PNG bytes and dimensions at the same recorded clip geometry on the rebuilt PDF."
+    },
+    {
+      "image": "reviews/VI/english/s0164_pdf0161_band01.png",
+      "source leaf": 164,
+      "PDF page": 161,
+      "clip points": [
+        43.0,
+        279.9700012207031,
+        425.0,
+        555.9700012207031
+      ],
+      "dimensions": [
+        1592,
+        1151
+      ],
+      "SHA-256": "79efac424a0f4333d898f659c0b232d0f6c1ce54e0c04b855c5941648505f84c",
+      "opened image": "_vi_english_renders/s0164_pdf0161_band01.png",
+      "actual view PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "final PDF provenance": "Earlier actual view carries by identical PNG bytes and dimensions at the same recorded clip geometry on the rebuilt PDF."
+    },
+    {
+      "image": "reviews/VI/english/s0164_pdf0161_band02.png",
+      "source leaf": 164,
+      "PDF page": 161,
+      "clip points": [
+        43.0,
+        543.9700012207031,
+        425.0,
+        646.0
+      ],
+      "dimensions": [
+        1592,
+        426
+      ],
+      "SHA-256": "9a65ff0b13f515fb602bd3cc2c8f1717f40f0c7523d3dfbe0bb064a7944f5cc2",
+      "opened image": "_vi_english_renders/s0164_pdf0161_band02.png",
+      "actual view PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "final PDF provenance": "Earlier actual view carries by identical PNG bytes and dimensions at the same recorded clip geometry on the rebuilt PDF."
+    },
+    {
+      "image": "reviews/VI/english/s0164_pdf0162_band01.png",
+      "source leaf": 164,
+      "PDF page": 162,
+      "clip points": [
+        43.0,
+        40,
+        425.0,
+        316.0
+      ],
+      "dimensions": [
+        1592,
+        1151
+      ],
+      "SHA-256": "8855ae408eee9b49b10b617f2480afbd07dc859e779794115f041666e22b22c7",
+      "opened image": "_vi_english_renders/s0164_pdf0162_band01.png",
+      "actual view PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "final PDF provenance": "Earlier actual view carries by identical PNG bytes and dimensions at the same recorded clip geometry on the rebuilt PDF."
+    },
+    {
+      "image": "reviews/VI/english/s0164_pdf0162_band02.png",
+      "source leaf": 164,
+      "PDF page": 162,
+      "clip points": [
+        43.0,
+        304.0,
+        425.0,
+        319.04998779296875
+      ],
+      "dimensions": [
+        1592,
+        64
+      ],
+      "SHA-256": "9f02b5db9e74ac697212d7f4dfe788dc8d724ff9b44284cdaba66da44be800fc",
+      "opened image": "_vi_english_renders/s0164_pdf0162_band02.png",
+      "actual view PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "final PDF provenance": "Earlier actual view carries by identical PNG bytes and dimensions at the same recorded clip geometry on the rebuilt PDF."
+    },
+    {
+      "image": "reviews/VI/english/s0168_pdf0164_band01.png",
+      "source leaf": 168,
+      "PDF page": 164,
+      "clip points": [
+        43.0,
+        558.2899780273438,
+        425.0,
+        646.0
+      ],
+      "dimensions": [
+        1592,
+        366
+      ],
+      "SHA-256": "831df8625892d1deb31895070a494192ae4025bd4d806387df156127e020a0a9",
+      "opened image": "_vi_english_renders/s0168_pdf0164_band01.png",
+      "actual view PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "final PDF provenance": "Earlier actual view carries by identical PNG bytes and dimensions at the same recorded clip geometry on the rebuilt PDF."
+    },
+    {
+      "image": "reviews/VI/english/s0168_pdf0165_band01.png",
+      "source leaf": 168,
+      "PDF page": 165,
+      "clip points": [
+        43.0,
+        40,
+        425.0,
+        316.0
+      ],
+      "dimensions": [
+        1592,
+        1151
+      ],
+      "SHA-256": "e88ada67b36feec5d0aa532928cdf2a6f8e1850a633264188e02651c23742eb9",
+      "opened image": "_vi_english_renders/s0168_pdf0165_band01.png",
+      "actual view PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "final PDF provenance": "Earlier actual view carries by identical PNG bytes and dimensions at the same recorded clip geometry on the rebuilt PDF."
+    },
+    {
+      "image": "reviews/VI/english/s0168_pdf0165_band02.png",
+      "source leaf": 168,
+      "PDF page": 165,
+      "clip points": [
+        43.0,
+        304.0,
+        425.0,
+        539.4500122070312
+      ],
+      "dimensions": [
+        1592,
+        982
+      ],
+      "SHA-256": "beaffa06ca0e3e79d1c688fbde7324e9a9ea210c99dd4c9071888f96050bbda3",
+      "opened image": "_vi_english_renders/s0168_pdf0165_band02.png",
+      "actual view PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "final PDF provenance": "Earlier actual view carries by identical PNG bytes and dimensions at the same recorded clip geometry on the rebuilt PDF."
+    },
+    {
+      "image": "reviews/VI/english/s0228_pdf0242_band02.png",
+      "source leaf": 228,
+      "PDF page": 242,
+      "clip points": [
+        43.0,
+        304.0,
+        425.0,
+        580.0
+      ],
+      "dimensions": [
+        1592,
+        1151
+      ],
+      "SHA-256": "946afc8c181ba131978a9131ef8219482e00f008b5d9ac2680698cfbd3ed3813",
+      "opened image": "_vi_english_renders/s0228_pdf0242_band02.png",
+      "actual view PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "final PDF provenance": "Earlier actual view carries by identical PNG bytes and dimensions at the same recorded clip geometry on the rebuilt PDF."
+    }
+  ],
+  "actual native images": [
+    {
+      "source leaf": 154,
+      "source": "scans/VI/VI_s0154.png",
+      "source SHA-256": "88ddf9f02e0ea48f571188878f75145b3724e96ab2678eee056be3e5922135eb",
+      "box": [
+        250,
+        2200,
+        1450,
+        2900
+      ],
+      "image": "_vi_english_renders/native0154_detail1.png",
+      "SHA-256": "9e40f225a686a9ac09cc21d08c2acabb7f4783388decabd0d37604e2339c7415"
+    },
+    {
+      "source leaf": 154,
+      "source": "scans/VI/VI_s0154.png",
+      "source SHA-256": "88ddf9f02e0ea48f571188878f75145b3724e96ab2678eee056be3e5922135eb",
+      "box": [
+        1350,
+        2200,
+        2550,
+        2900
+      ],
+      "image": "_vi_english_renders/native0154_detail2.png",
+      "SHA-256": "7be6bce7a7c92c4fed25f949ab299614f1069549b6d6bc32529db98de6a474b9"
+    },
+    {
+      "source leaf": 157,
+      "source": "scans/VI/VI_s0157.png",
+      "source SHA-256": "113e4c99585465cce2081663de3c13d1ae70055476b0292bd6cf12791bf75298",
+      "box": [
+        400,
+        680,
+        1300,
+        1260
+      ],
+      "image": "_vi_english_renders/native0157_detail1.png",
+      "SHA-256": "114aed8bbdd4cde3b82537fd1d85a29a6f5e720ebaa775ea6ef5616a0750f2d1"
+    },
+    {
+      "source leaf": 159,
+      "source": "scans/VI/VI_s0159.png",
+      "source SHA-256": "b4f4c7b22ece43c560b0a5fd115133fb42406c372b449abef3229097fe9651c0",
+      "box": [
+        250,
+        2890,
+        1450,
+        3480
+      ],
+      "image": "_vi_english_renders/native0159_detail1.png",
+      "SHA-256": "2959254b53e10c3cb31e79e204278ec96a608eaf4210f0dcd6b6e40c9fdc1925"
+    },
+    {
+      "source leaf": 159,
+      "source": "scans/VI/VI_s0159.png",
+      "source SHA-256": "b4f4c7b22ece43c560b0a5fd115133fb42406c372b449abef3229097fe9651c0",
+      "box": [
+        1350,
+        2890,
+        2550,
+        3480
+      ],
+      "image": "_vi_english_renders/native0159_detail2.png",
+      "SHA-256": "963b3ebe17cebb90ace01d9f2f66aceaa517980f679c04e3e7e120fa891743ef"
+    },
+    {
+      "source leaf": 160,
+      "source": "scans/VI/VI_s0160.png",
+      "source SHA-256": "750cd0c93e8d8c4b0b7a42f2d56f2ec994062751f41f03c0525a0aa229c54d7e",
+      "box": [
+        240,
+        470,
+        1400,
+        740
+      ],
+      "image": "_vi_english_renders/native0160_detail1.png",
+      "SHA-256": "f657ee2186d662e45d63420c14e6e6f79f0bd9dbbd55aa3e4d2b18809008d97c"
+    },
+    {
+      "source leaf": 162,
+      "source": "scans/VI/VI_s0162.png",
+      "source SHA-256": "3c87ca4f8c9c3a05c70412fc4dbaac22daa00b95c6a34d7dfc588af2050d8f42",
+      "box": [
+        700,
+        1070,
+        2200,
+        1310
+      ],
+      "image": "_vi_english_renders/native0162_detail1.png",
+      "SHA-256": "5a698b6db03e5d3925cee4d8d94e6108e46b61bed565f3cc11ccc596fefff39f"
+    },
+    {
+      "source leaf": 164,
+      "source": "scans/VI/VI_s0164.png",
+      "source SHA-256": "094ef36c0a0f07b6fb6d4ad1b385fe421b0ea3ec047710cd77fcc6c5637637b1",
+      "box": [
+        250,
+        800,
+        1450,
+        1540
+      ],
+      "image": "_vi_english_renders/native0164_detail1.png",
+      "SHA-256": "cc5211618ad00b49f7e3613272ee513d25baa7f272e304bc2399e850fc86c067"
+    },
+    {
+      "source leaf": 164,
+      "source": "scans/VI/VI_s0164.png",
+      "source SHA-256": "094ef36c0a0f07b6fb6d4ad1b385fe421b0ea3ec047710cd77fcc6c5637637b1",
+      "box": [
+        1350,
+        800,
+        2550,
+        1540
+      ],
+      "image": "_vi_english_renders/native0164_detail2.png",
+      "SHA-256": "3a695ffe8f227cf023ba830f65321f83f993039c61094d54bbbb25a2be889fd9"
+    },
+    {
+      "source leaf": 168,
+      "source": "scans/VI/VI_s0168.png",
+      "source SHA-256": "662ca655112eda96a7db748e4ea2f81b8b49dc3d82a7d58ef868fe43494d38ae",
+      "box": [
+        250,
+        1930,
+        1450,
+        2970
+      ],
+      "image": "_vi_english_renders/native0168_detail1.png",
+      "SHA-256": "914ef8d628b750b47054f78798038599af761bb99ba0bbce4f6b3fd1329430b6"
+    },
+    {
+      "source leaf": 168,
+      "source": "scans/VI/VI_s0168.png",
+      "source SHA-256": "662ca655112eda96a7db748e4ea2f81b8b49dc3d82a7d58ef868fe43494d38ae",
+      "box": [
+        1350,
+        1930,
+        2550,
+        2970
+      ],
+      "image": "_vi_english_renders/native0168_detail2.png",
+      "SHA-256": "53637e9bc363ba53691f2980bd6a290cf81f82bc8b7100f24613f169fa7c074c"
+    },
+    {
+      "source leaf": 16,
+      "source": "scans/VI/VI_s0016.png",
+      "source SHA-256": "daf59fffd26db7cd3f5561ea68a667fa4c025ea12b3112aa33b9aa6bda69d38d",
+      "box": [
+        1640,
+        2850,
+        2510,
+        3180
+      ],
+      "image": "_vi_english_renders/native0016_detail1.png",
+      "SHA-256": "399b188c22bc5042ff1bbb03d203da8535c5654aa0c82354772551b9a3112b19"
+    },
+    {
+      "source leaf": 228,
+      "source": "scans/VI/VI_s0228.png",
+      "source SHA-256": "83fb38ecd2b5a35357f1a7148ff3ae2fae56ee8bc7c8c3f7e75f0f119fb12ece",
+      "box": [
+        960,
+        2500,
+        2180,
+        2860
+      ],
+      "image": "_vi_english_renders/native0228_detail1.png",
+      "SHA-256": "708464f1ce497dc221e4fd9d3bd6ce1e4e2647a2b93a9dd1454c7d5fa0ac0481"
+    },
+    {
+      "source leaf": 163,
+      "source": "scans/VI/VI_s0163.png",
+      "source SHA-256": "fe829082c5d901eded6f4b0661b8a0e3fc6c31439a35e69cb2168201f47f70da",
+      "box": [
+        240,
+        3150,
+        1450,
+        3520
+      ],
+      "image": "_vi_english_renders/native0163_detail1.png",
+      "SHA-256": "d7cd1d83cdfec5defc348f6e746d33dc0d7e81fb6c23bef3929cfa4095fe2884"
+    },
+    {
+      "source leaf": 163,
+      "source": "scans/VI/VI_s0163.png",
+      "source SHA-256": "fe829082c5d901eded6f4b0661b8a0e3fc6c31439a35e69cb2168201f47f70da",
+      "box": [
+        1350,
+        3150,
+        2550,
+        3520
+      ],
+      "image": "_vi_english_renders/native0163_detail2.png",
+      "SHA-256": "2e088327353dba1af9e2b893afb5b27fda1127863c29c8c9682216c71c3e2688"
+    },
+    {
+      "source leaf": 16,
+      "source": "scans_second/VI/VI_grey_leaf0021_p11.jpg",
+      "source SHA-256": "8d2779fbae0ceb98d0609f20fa4a99df59d2fc4be7a09c7d02cadb2e46c72965",
+      "box": [
+        1450,
+        2700,
+        2700,
+        3300
+      ],
+      "image": "_vi_english_renders/grey0016_root.png",
+      "SHA-256": "b4004b8d0e76d08b598a8c2a7ed3175a8d5f264a4f8d5759ac85cbcd04b91dd9",
+      "witness": "Internet Archive werkecarlf06gausrich, leaf 21, printed page 11; actually opened at native resolution."
+    }
+  ],
+  "pending": [],
+  "source changes by this worker": 0,
+  "A0024 rebuild reconciliation": {
+    "prior PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+    "final PDF SHA-256": "5bb123af6d7a18fa463619a48b943be0e71f72c75c3db7e17c73e05ba331a591",
+    "historical C3 actual image identities verified unchanged": 409,
+    "prior C4 actual image identities verified unchanged": 26,
+    "changed actual image identities": [
+      "reviews/VI/english/s0016_pdf0015_band02.png"
+    ],
+    "changed identity actually viewed": true,
+    "image geometry": "Source 16 remains PDF page 15, clip [43.0,304.0,425.0,479.54998779296875], 1592 x 733 grayscale pixels at scale 300/72 and PNG resolution 96 x 96.",
+    "finding": "The changed band now has terminal \\(49\\) in place of \\(48\\); the native and matched grey readings agree. All other credited actual image identities carry without additional viewing credit."
+  }
+}

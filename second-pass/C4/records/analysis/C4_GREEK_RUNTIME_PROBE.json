@@ -1,0 +1,30 @@
+{
+  "status": "Final compile, exact Unicode extraction and actual full-page render review pass",
+  "command": [
+    "pdflatex",
+    "-no-shell-escape",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "probe.tex"
+  ],
+  "PDF_sha256": "b61b025844b8f188fe2b64bf6c0a9f54f8b4d1ccabc29b91a9d0e374c9a4ce37",
+  "pdffonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nXNLNVH+LMRoman10-Regular             Type 1            Custom           yes yes yes      4  0\nVNBEHM+grmn1000                      Type 1            Builtin          yes yes yes      5  0\nNSOUFO+wasy10                        Type 1            Builtin          yes yes yes      6  0\nJWSQRN+LMMathItalic10-Regular        Type 1            Custom           yes yes yes      7  0\nGCGRVF+wasy7                         Type 1            Builtin          yes yes yes      8  0\n",
+  "extracted_text": "Greek text: ἄνθρωπος ἥλιος βῆτα αβγδ.\nApproximate latitude text beta: β.\nSigns: ☊ ☋ ☍ ♃ ♁ ☿ ♉ ♍ ♒ ☽.\nSmall signs: x☊☋♃☿ x♉♍♒☽ .\n\n1\n\n\f",
+  "problems": [],
+  "expected_signs": "☊☋☍♃♁☿♉♍♒☽",
+  "receipt_limits": "This scratch runtime probe does not credit any production body page or source scan.",
+  "development_note": "Initial scratch probe misused textalpha as a wrapper and added an alpha. Corrected to explicit LGR selection; the final extracted text matches the intended text exactly.",
+  "actual_review": {
+    "who": "GPT-6 Astra, ChatGPT Pro mode, GAUSS_STANDARD_CHECK_C4, worker root",
+    "UTC": "2026-12-14T09:03:35.967722+00:00",
+    "page": 1,
+    "render": "_c4_greek_runtime/probe/probe.png",
+    "render_scale": 1.7,
+    "observed": "Polytonic Greek letters and accents, ordinary text beta, all ten astronomical signs, and reduced subscript/superscript signs are present and identifiable. No missing boxes, overlap, clipping or font fallback is visible. This is runtime readiness only, not a production or source-page review."
+  },
+  "probe_source": {
+    "path": "out/analysis/C4_GREEK_RUNTIME_PROBE.tex",
+    "sha256": "98d9340cedeaf63bc59e2507cca9866ebb834cb8cdf6960ad2edf5f86855959b",
+    "execution_note": "Execute from work root with output-directory in scratch and c3_tex_env.environment()."
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "entries": [
+    {
+      "key": "gauss-werke-III-1866",
+      "label": "WIII",
+      "type": "book",
+      "fields": {
+        "author": "Gauss, Carl Friedrich",
+        "title": "Werke. Dritter Band",
+        "editor": "Königliche Gesellschaft der Wissenschaften zu Göttingen",
+        "publisher": "Dieterichsche Universitäts-Druckerei, W. Fr. Kaestner",
+        "address": "Göttingen",
+        "year": "1866",
+        "url": "https://gdz.sub.uni-goettingen.de/id/PPN235999628"
+      },
+      "tex": "Carl Friedrich Gauss. \\emph{Werke. Dritter Band}. Issued by the K\\\"onigliche Gesellschaft der Wissenschaften zu G\\\"ottingen. Dieterichsche Universit\\\"ats-Druckerei, W.~Fr.~Kaestner, G\\\"ottingen, 1866. \\nolinkurl{https://gdz.sub.uni-goettingen.de/id/PPN235999628}."
+    },
+    {
+      "key": "gauss-hypergeometric-first-part-1813",
+      "label": "DG1866",
+      "type": "incollection",
+      "fields": {
+        "author": "Gauss, Carl Friedrich",
+        "booktitle": "Werke. Dritter Band",
+        "publisher": "Königliche Gesellschaft der Wissenschaften zu Göttingen",
+        "address": "Göttingen",
+        "year": "1866",
+        "url": "https://gdz.sub.uni-goettingen.de/id/PPN235999628",
+        "title": "Disquisitiones generales circa seriem infinitam ... Pars prior",
+        "pages": "123--162"
+      },
+      "tex": "Carl Friedrich Gauss. \\emph{Disquisitiones generales circa seriem infinitam \\ldots\\ Pars prior}. In \\emph{Werke. Dritter Band}, pp.~123--162. K\\\"onigliche Gesellschaft der Wissenschaften zu G\\\"ottingen, G\\\"ottingen, 1866. \\nolinkurl{https://gdz.sub.uni-goettingen.de/id/PPN235999628}."
+    },
+    {
+      "key": "gauss-methodus-nova-1816",
+      "label": "MN1866",
+      "type": "incollection",
+      "fields": {
+        "author": "Gauss, Carl Friedrich",
+        "booktitle": "Werke. Dritter Band",
+        "publisher": "Königliche Gesellschaft der Wissenschaften zu Göttingen",
+        "address": "Göttingen",
+        "year": "1866",
+        "url": "https://gdz.sub.uni-goettingen.de/id/PPN235999628",
+        "title": "Methodus nova integralium valores per approximationem inveniendi",
+        "pages": "163--196"
+      },
+      "tex": "Carl Friedrich Gauss. \\emph{Methodus nova integralium valores per approximationem inveniendi}. In \\emph{Werke. Dritter Band}, pp.~163--196. K\\\"onigliche Gesellschaft der Wissenschaften zu G\\\"ottingen, G\\\"ottingen, 1866. \\nolinkurl{https://gdz.sub.uni-goettingen.de/id/PPN235999628}."
+    }
+  ],
+  "verification": {
+    "worker": "root",
+    "checked_at_utc": "2026-12-14T16:18:30.797792+00:00",
+    "source_of_record": "https://gdz.sub.uni-goettingen.de/id/PPN235999628",
+    "manifest": {
+      "url": "https://manifests.sub.uni-goettingen.de/iiif/presentation/PPN235999628/manifest",
+      "sha256": "80f33424dadc1a3ca5ae0bab36ae859d535f63970b1140d62e863d29809526d1"
+    },
+    "mets_sha256": "4b6bd4bee681ad55af53878694dde9e9619f78848d3b2904f591eef47717c70a",
+    "retrievals": [
+      {
+        "file": "/workspace/scratch/416287173397/sources/C4_001/III_bibliography/native004.jpg",
+        "url": "https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN235999628:00000004/full/max/0/default.jpg",
+        "bytes": 121091,
+        "sha256": "2e724186dc081139da3d81f9919d6756d4e968621130a7b1c54aff4d5bfe762b"
+      },
+      {
+        "file": "/workspace/scratch/416287173397/sources/C4_001/III_bibliography/native163.jpg",
+        "url": "https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN235999628:00000163/full/max/0/default.jpg",
+        "bytes": 915237,
+        "sha256": "b6649549e0124553f4d8ca9b7c5ac45f7669b51c38fe858565eff51cbbf35f57"
+      },
+      {
+        "file": "/workspace/scratch/416287173397/sources/C4_001/III_bibliography/native204.jpg",
+        "url": "https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN235999628:00000204/full/max/0/default.jpg",
+        "bytes": 662764,
+        "sha256": "016905aa4c625c52876344d7d25f7aa82de52730c8977e7303f6f7df391759c0"
+      },
+      {
+        "file": "/workspace/scratch/416287173397/sources/C4_001/III_bibliography/native205.jpg",
+        "url": "https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN235999628:00000205/full/max/0/default.jpg",
+        "bytes": 1200055,
+        "sha256": "a91ef6acb30ebb4b72570b7ff9a60da4b67d273e0e0d1d8fd3bd138903d97a67"
+      },
+      {
+        "file": "/workspace/scratch/416287173397/sources/C4_001/III_bibliography/native508.jpg",
+        "url": "https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN235999628:00000508/full/max/0/default.jpg",
+        "bytes": 96154,
+        "sha256": "3d6a2ad951bdc6038e49a7563e7d81b225b3f7b4246ce2a983729dc4578c83e1"
+      },
+      {
+        "file": "/workspace/scratch/416287173397/sources/C4_001/III_bibliography/catalog.bib",
+        "url": "https://gdz.p.sub.uni-goettingen.de/download/PPN235999628.bib",
+        "bytes": 102,
+        "sha256": "01bc5ffb2fbcae564cdb855876d7e86b17a99022686175dca0b6e1a28f4cfbd8"
+      },
+      {
+        "file": "/workspace/scratch/416287173397/sources/C4_001/III_bibliography/catalog.mets.xml",
+        "url": "https://gdz.p.sub.uni-goettingen.de/mets/PPN235999628.mets.xml",
+        "bytes": 826020,
+        "sha256": "4b6bd4bee681ad55af53878694dde9e9619f78848d3b2904f591eef47717c70a"
+      },
+      {
+        "file": "/workspace/scratch/416287173397/sources/C4_001/III_bibliography/native003.jpg",
+        "url": "https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN235999628:00000003/full/max/0/default.jpg",
+        "bytes": 580996,
+        "sha256": "5e558aad81bc183460598468c0085459db8713deb302190e654aabfe1fe1b662"
+      },
+      {
+        "file": "/workspace/scratch/416287173397/sources/C4_001/III_bibliography/native162.jpg",
+        "url": "https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN235999628:00000162/full/max/0/default.jpg",
+        "bytes": 1147063,
+        "sha256": "b6a86f88abf091d16791fb1c7e40d5afb53afb47b6170d827a24208fb8659a54"
+      },
+      {
+        "file": "/workspace/scratch/416287173397/sources/C4_001/III_bibliography/native507.jpg",
+        "url": "https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN235999628:00000507/full/max/0/default.jpg",
+        "bytes": 580653,
+        "sha256": "8db1981051bef953ca222ff8b870541782fa948d0a966c32326c5881fde9c83d"
+      },
+      {
+        "file": "/workspace/scratch/416287173397/sources/C4_001/III_bibliography/native131.jpg",
+        "url": "https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN235999628:00000131/full/max/0/default.jpg",
+        "bytes": 394575,
+        "sha256": "b4b3dc7b4925271559df672d83ec5dea389e15afa643e8fd5d0c834002497d37"
+      },
+      {
+        "file": "/workspace/scratch/416287173397/sources/C4_001/III_bibliography/native171.jpg",
+        "url": "https://gdz.p.sub.uni-goettingen.de/iiif/image/gdz:PPN235999628:00000171/full/max/0/default.jpg",
+        "bytes": 320637,
+        "sha256": "37cfdfcd085329abe0c63da99077deadf26715cdcb86875e1297d951a40be380"
+      }
+    ],
+    "actual_views": [
+      {
+        "file": "/workspace/scratch/416287173397/sources/C4_001/III_bibliography/native003_author.png",
+        "sha256": "4f648cf21cec096e6338847d4cbf8fa6c5a170ab805c9de861a8d3e3a59b3288"
+      },
+      {
+        "file": "/workspace/scratch/416287173397/sources/C4_001/III_bibliography/native003_bib.png",
+        "sha256": "6a01ee2df1e0f1e58d47a3a57c2c7e77dd37dd8097344f39af2cc4c68e39367d"
+      },
+      {
+        "file": "/workspace/scratch/416287173397/sources/C4_001/III_bibliography/native003_date.png",
+        "sha256": "60ff439882ec79662f3c019b0b16f95043fa37574e034c3de615e9647e1d5185"
+      },
+      {
+        "file": "/workspace/scratch/416287173397/sources/C4_001/III_bibliography/native508_bib.png",
+        "sha256": "748c8ce41ca75f48738a9a73c94657c44c1f13a5f1f87bcff6860796acd03482"
+      },
+      {
+        "file": "/workspace/scratch/416287173397/sources/C4_001/III_bibliography/native131_opening.png",
+        "sha256": "fb65f58205ec7f53516910fbba2212e21fd94a0039bbf35932caa8f072746dab"
+      },
+      {
+        "file": "/workspace/scratch/416287173397/sources/C4_001/III_bibliography/native171_opening.png",
+        "sha256": "2e859b14e1deec8557fc25e28e3bd7994ca65e32aa6966bd2e9f3c2dc063b9e6"
+      },
+      {
+        "file": "/workspace/scratch/416287173397/sources/C4_001/III_bibliography/native162_head.png",
+        "sha256": "0dabc6d2fb5885f7f1d4493753ac8bc58c530b26946157ad66e46922f4e12dc6"
+      },
+      {
+        "file": "/workspace/scratch/416287173397/sources/C4_001/III_bibliography/native162_foot_l.png",
+        "sha256": "685c1011d1dc413dcef1349afea532d6023ec7e366fe8d4a2213a997a28fa982"
+      },
+      {
+        "file": "/workspace/scratch/416287173397/sources/C4_001/III_bibliography/native162_foot_r.png",
+        "sha256": "a40459e15ddb10c427f3a3b174b401077ad9376d1c1a99afd18fb2ce57e540a4"
+      },
+      {
+        "file": "/workspace/scratch/416287173397/sources/C4_001/III_bibliography/native204_head.png",
+        "sha256": "8c0d8bf3f4f00499f731f5b4dabb039d2811a84f6e0fb287ad395dac340ef48e"
+      },
+      {
+        "file": "/workspace/scratch/416287173397/sources/C4_001/III_bibliography/native204_foot.png",
+        "sha256": "dffadbaf8583369ef73c0d3f6f455229687d45a206e4f883c0bb7754ecf66aec"
+      }
+    ],
+    "findings": [
+      "Title leaf actually read: Carl Friedrich Gauss, Werke, Dritter Band; issued by the Königliche Gesellschaft der Wissenschaften zu Göttingen,1866. The separately opened colophon gives Göttingen, Dieterichsche Universitäts-Druckerei, W. Fr. Kaestner. The entry retains this exact imprint, without substituting a later reprint publisher.",
+      "Institutional structured contents gives Disquisitiones generales at printed123–162 and Methodus nova at printed163–196. Both title openings were actually read. The partial hypergeometric title is explicitly marked by an ellipsis where its long displayed series is omitted.",
+      "Actual printed154 lower note credits Nicolai with the repeated and extended calculation and the second table, while explicitly mentioning the earlier Mascheroni calculation. Added apparatus cites this Gauss report at Article31, printed154. No independently consulted Nicolai or Mascheroni publication is claimed.",
+      "Actual printed196 concluding sentence of Article23 attributes the value of the integral to Bessel. Added apparatus cites this Gauss report at Article23, printed196. No separate Bessel publication is invented.",
+      "GDZ canvas numbering is one less than the source-native markers in the restored edition at these checked locations: GDZ162 is source-native163, GDZ204 is source-native205. The bibliographic locators use the actually printed154 and196, not either digital numbering.",
+      "These are limited bibliographic title/colophon/attribution checks; there is no whole-page or table rereading credit."
+    ],
+    "citation_scope": "III added translation_sources.tex and part About/References; historical text and historical citations unchanged",
+    "status": "verified; integration pending"
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "UTC": "2026-12-14T08:07:20.071651+00:00",
+  "part_count": 11,
+  "PDF_pages": 1939,
+  "PDF_bytes": 9792065,
+  "coverage_sha256": "67ad4aba65b65404540a4d65be1ca37c4b71cabda0d8469eeb5ef8ac1f38e730",
+  "gates": [
+    {
+      "command": [
+        "python",
+        "tools/check_hexagon_parts.py",
+        ".",
+        "out",
+        "--part",
+        "III.1"
+      ],
+      "returncode": 0,
+      "stdout": "part III.1 passes\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "tools/check_hexagon_parts.py",
+        ".",
+        "out",
+        "--part",
+        "III.2"
+      ],
+      "returncode": 0,
+      "stdout": "part III.2 passes\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "tools/check_hexagon_parts.py",
+        ".",
+        "out",
+        "--part",
+        "III.3"
+      ],
+      "returncode": 0,
+      "stdout": "part III.3 passes\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "tools/check_hexagon_parts.py",
+        ".",
+        "out",
+        "--part",
+        "III.4"
+      ],
+      "returncode": 0,
+      "stdout": "part III.4 passes\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "tools/check_hexagon_parts.py",
+        ".",
+        "out",
+        "--part",
+        "III.5"
+      ],
+      "returncode": 0,
+      "stdout": "part III.5 passes\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "tools/check_hexagon_parts.py",
+        ".",
+        "out",
+        "--part",
+        "III.6"
+      ],
+      "returncode": 0,
+      "stdout": "part III.6 passes\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "tools/check_hexagon_parts.py",
+        ".",
+        "out",
+        "--part",
+        "III.7"
+      ],
+      "returncode": 0,
+      "stdout": "part III.7 passes\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "tools/check_hexagon_parts.py",
+        ".",
+        "out",
+        "--part",
+        "III.8"
+      ],
+      "returncode": 0,
+      "stdout": "part III.8 passes\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "tools/check_hexagon_parts.py",
+        ".",
+        "out",
+        "--part",
+        "III.9"
+      ],
+      "returncode": 0,
+      "stdout": "part III.9 passes\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "tools/check_hexagon_parts.py",
+        ".",
+        "out",
+        "--part",
+        "III.10"
+      ],
+      "returncode": 0,
+      "stdout": "part III.10 passes\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "tools/check_hexagon_parts.py",
+        ".",
+        "out",
+        "--part",
+        "III.11"
+      ],
+      "returncode": 0,
+      "stdout": "part III.11 passes\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "tools/check_hexagon_parts.py",
+        ".",
+        "out"
+      ],
+      "returncode": 1,
+      "stdout": "IV: no parts\nVI: no parts\nVII: no parts\nVIII: no parts\nIX: no parts\nnot complete: 5 problems\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "tools/check_places.py",
+        ".",
+        "out",
+        "--volume",
+        "III"
+      ],
+      "returncode": 0,
+      "stdout": "places settled with their records: 63 of 63 (III 63/63)\ncomplete (places, volume III)\n",
+      "stderr": ""
+    }
+  ],
+  "A0141_amendment": {
+    "UTC": "2026-12-14T10:55:15.932472+00:00",
+    "historical_base_record_preserved": true,
+    "current_part": "III.10",
+    "current_PDF_SHA256": "9c8ae3670e413ae77362a448a01999503e719e6f9e7c83a7902ccf978283308e",
+    "current_PDF_bytes": 759117,
+    "current_WORDS_SHA256": "a73acb4d9dc0ddc1fe4b90156630d9bd506681ebe7294afd7633323a6bd08fd2",
+    "current_COVERAGE_SHA256": "625aa4fb69fa4d86a5bd72d2038bb8f4e70b5844b588c0e528e83ca166979bb9",
+    "current_RENDERED_SHA256": "e009392add4d71355b0fe96ad33d147533a59082c023399d3d180970bcef07a9",
+    "proof": "out/knowledge/CHEATSHEET/cases/G042/A0141_amendment.json",
+    "proof_SHA256": "ae099ae895da19cc949d857b55189897b9468c406fb08227385d286e32785ff7",
+    "part_gate": "part III.10 passes",
+    "places_gate": "places settled with their records:64 of64; complete (places, volume III)",
+    "other_ten_part_PDFs_unchanged": true,
+    "fresh_actual_view_event": "C4-A0141-FINAL-RENDER-root",
+    "all_current_part_gates": {
+      "UTC": "2026-12-14T10:57:24.940255+00:00",
+      "scope": "All eleven current part records after A0141 source-selection and word rebinding; no rebuild or repeated visual review",
+      "all_pass": true,
+      "parts": [
+        {
+          "part": "III.1",
+          "returncode": 0,
+          "stdout": "part III.1 passes",
+          "stderr": "",
+          "current_WORDS_SHA256": "2ad44ec30f95fff6772fc1f6d06c03ee71bd562e2f82823751ac780f8157acd5"
+        },
+        {
+          "part": "III.2",
+          "returncode": 0,
+          "stdout": "part III.2 passes",
+          "stderr": "",
+          "current_WORDS_SHA256": "ffca8f62003d8cb1c3fda60b834f61a59d8f46f090e5165666b9aa93d305396a"
+        },
+        {
+          "part": "III.3",
+          "returncode": 0,
+          "stdout": "part III.3 passes",
+          "stderr": "",
+          "current_WORDS_SHA256": "ecd7486f420d2e0c929b9693be4c7e7b3de7e91579b14a440f2c31a601b2e3b8"
+        },
+        {
+          "part": "III.4",
+          "returncode": 0,
+          "stdout": "part III.4 passes",
+          "stderr": "",
+          "current_WORDS_SHA256": "4f80e4f9c0f32eb04bee69430b3ce02d80b0b5975e2a1cb937cbda6b583a144a"
+        },
+        {
+          "part": "III.5",
+          "returncode": 0,
+          "stdout": "part III.5 passes",
+          "stderr": "",
+          "current_WORDS_SHA256": "d19f0cc9525ade635e83363a79ea5e3550c9b472ed30d104d8ee906ba596d5a1"
+        },
+        {
+          "part": "III.6",
+          "returncode": 0,
+          "stdout": "part III.6 passes",
+          "stderr": "",
+          "current_WORDS_SHA256": "62753fde58769fbfea10dee77aae6778fbd231f470e52b899f0b917d7c1b9619"
+        },
+        {
+          "part": "III.7",
+          "returncode": 0,
+          "stdout": "part III.7 passes",
+          "stderr": "",
+          "current_WORDS_SHA256": "8bab16c274fa55c89670dc5fb6dd3a02cc273981c84b63a39c2b5a0974f06dae"
+        },
+        {
+          "part": "III.8",
+          "returncode": 0,
+          "stdout": "part III.8 passes",
+          "stderr": "",
+          "current_WORDS_SHA256": "1890ee8995bfc5cc2d53d3138c70b242e6a74b679e1e5903a71bc37c508720eb"
+        },
+        {
+          "part": "III.9",
+          "returncode": 0,
+          "stdout": "part III.9 passes",
+          "stderr": "",
+          "current_WORDS_SHA256": "ef3cf766ec699c5d2276e2b1fabfaf5be961da47c1f850b6de6677c13d747791"
+        },
+        {
+          "part": "III.10",
+          "returncode": 0,
+          "stdout": "part III.10 passes",
+          "stderr": "",
+          "current_WORDS_SHA256": "a73acb4d9dc0ddc1fe4b90156630d9bd506681ebe7294afd7633323a6bd08fd2"
+        },
+        {
+          "part": "III.11",
+          "returncode": 0,
+          "stdout": "part III.11 passes",
+          "stderr": "",
+          "current_WORDS_SHA256": "8b44f597c7859870ec4daba49d83440f3af0b1f2330e3eb0aa6035bdd65b3425"
+        }
+      ]
+    }
+  }
+}

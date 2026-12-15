@@ -1,0 +1,1524 @@
+{
+  "worker": "GPT-6 Astra, ChatGPT Pro mode, GAUSS_STANDARD_CHECK_C4, worker vi_english",
+  "recorded UTC": "2026-12-14T14:55:34.811425+00:00",
+  "scope": "VIII final rendered comparison of the previously unread native leaves 436–438 in original, English and German; changed contexts only.",
+  "worklist": "out/reviews/VIII/notation_review_worklist.json",
+  "worklist SHA-256": "c5ba9e80b4cbc6cc9778b2ba5fb2a539b86c51f5d94216a48bc05c819e9b0ee8",
+  "editions": {
+    "original": {
+      "PDF": "out/builds/VIII/original/VIII_original.pdf",
+      "PDF SHA-256": "70faeeb3d27b81e78aafd45a12b76f8c4869bdbc5a7fbb61b5812df3a399bd95",
+      "render manifest": "out/reviews/VIII/root_original_render_manifest.json",
+      "render manifest SHA-256": "f21f7c1950d9a4be13630e8b1455f5ce438be50fbe9d612452afb3b15794a032",
+      "pair map": "out/reviews/VIII/root_original_view_pairs.json",
+      "pair map SHA-256": "0dfa76be54c9621c1cc4e712dfb6278673d8ad4e97453b96d068badacb9fc88a"
+    },
+    "english": {
+      "PDF": "out/builds/VIII/english/VIII_english.pdf",
+      "PDF SHA-256": "9f958db61d69fea85465c5ddf04694511d53f0d6c2b6971424e1b9dcebf07fdb",
+      "render manifest": "out/reviews/VIII/root_english_render_manifest.json",
+      "render manifest SHA-256": "e9a162f79bce5da038b8290dfd670a607ff8767b6591ed5481e6dbb36561383e",
+      "pair map": "out/reviews/VIII/root_english_view_pairs.json",
+      "pair map SHA-256": "7ba6e77cf530ae4e9f8343a947d80a613bd0343ba97c92d1c301894f5e8a9c53"
+    },
+    "german": {
+      "PDF": "out/builds/VIII/german/VIII_german.pdf",
+      "PDF SHA-256": "6ae8a6c44c181b3ecab9601c42b9107a275136b97b8cd02acca07949e71c37b7",
+      "render manifest": "out/reviews/VIII/root_german_render_manifest.json",
+      "render manifest SHA-256": "412e813023d94a5a7496f838fdbc6084ca4a0a73cebc2f5ee7308cffc94c8a82",
+      "pair map": "out/reviews/VIII/root_german_view_pairs.json",
+      "pair map SHA-256": "5913c947e5c7f6e47410670b6a17f9d16052372b18735925d17c9635c05d2e3a"
+    }
+  },
+  "native actual views": [
+    {
+      "id": "436_zero_upper",
+      "native leaf": 436,
+      "source": "scans/VIII/VIII_s0436.png",
+      "source SHA-256": "d0f7f8a7d2c2e5ccfbd8963a4ba3a1dc27a21d49f6fabb293d8f83876045ada0",
+      "source dimensions": [
+        2968,
+        4024
+      ],
+      "box": [
+        1800,
+        1070,
+        2780,
+        1195
+      ],
+      "scale": 1,
+      "resampling": "none",
+      "image": "out/knowledge/CHEATSHEET/cases/G081/group_D/436_zero_upper.png",
+      "SHA-256": "29f65499af9bcb748ed194bd3cb366e358914a6d5d36dcb7daba13869999ede9",
+      "actually opened in this final comparison": true,
+      "finding": "The first distance \\(90^{0}\\) on this page has narrow upright oval sides and an enclosed small counter."
+    },
+    {
+      "id": "436_zero_middle",
+      "native leaf": 436,
+      "source": "scans/VIII/VIII_s0436.png",
+      "source SHA-256": "d0f7f8a7d2c2e5ccfbd8963a4ba3a1dc27a21d49f6fabb293d8f83876045ada0",
+      "source dimensions": [
+        2968,
+        4024
+      ],
+      "box": [
+        1750,
+        2200,
+        2660,
+        2330
+      ],
+      "scale": 1,
+      "resampling": "none",
+      "image": "out/knowledge/CHEATSHEET/cases/G081/group_D/436_zero_middle.png",
+      "SHA-256": "08fa1162657ec992c49c7856932af12f301403c45c1e5273f0106b8480a51f61",
+      "actually opened in this final comparison": true,
+      "finding": "The middle comparison with \\(90^{0}\\), before the point \\(L\\), has a narrow upright raised zero."
+    },
+    {
+      "id": "436_zero_lower",
+      "native leaf": 436,
+      "source": "scans/VIII/VIII_s0436.png",
+      "source SHA-256": "d0f7f8a7d2c2e5ccfbd8963a4ba3a1dc27a21d49f6fabb293d8f83876045ada0",
+      "source dimensions": [
+        2968,
+        4024
+      ],
+      "box": [
+        330,
+        2460,
+        1780,
+        2580
+      ],
+      "scale": 1,
+      "resampling": "none",
+      "image": "out/knowledge/CHEATSHEET/cases/G081/group_D/436_zero_lower.png",
+      "SHA-256": "a8563a1b916db90a51cfd69913a577372eef5fa869f2c13055f2a74a3c71f91f",
+      "actually opened in this final comparison": true,
+      "finding": "The third \\(90^{0}\\) has the same narrow upright raised zero. The nearby ordered labels visibly distinguish unprimed \\(\\lambda\\) from \\(\\lambda^{\\prime}\\) with one detached right raised stroke."
+    },
+    {
+      "id": "437_zero",
+      "native leaf": 437,
+      "source": "scans/VIII/VIII_s0437.png",
+      "source SHA-256": "39f302fd2251208edfcb87c6d39350a0288afb39540666cfb5cb6dd02f6a8cc3",
+      "source dimensions": [
+        2968,
+        4024
+      ],
+      "box": [
+        1260,
+        3040,
+        1800,
+        3200
+      ],
+      "scale": 1,
+      "resampling": "none",
+      "image": "out/knowledge/CHEATSHEET/cases/G081/group_D/437_zero.png",
+      "SHA-256": "4668e640463b6075213c762b73f63d9298807f3e6584dd3352a34d5f0449cbb5",
+      "actually opened in this final comparison": true,
+      "finding": "The inequality \\(\\lambda^{\\prime}L<90^{0}\\) uses a narrow oval raised zero; its single prime and less-than sign are separately visible."
+    },
+    {
+      "id": "438_prime",
+      "native leaf": 438,
+      "source": "scans/VIII/VIII_s0438.png",
+      "source SHA-256": "c53fe00c4eeb4c62d666ef4b53a36d67ee41f95ac8befdd80aac86b26511135b",
+      "source dimensions": [
+        2968,
+        4024
+      ],
+      "box": [
+        1090,
+        3220,
+        1900,
+        3390
+      ],
+      "scale": 1,
+      "resampling": "none",
+      "image": "out/knowledge/CHEATSHEET/cases/G081/group_D/438_prime.png",
+      "SHA-256": "3c2e34c8d5715f48ca46e3df253c0b8b7f2ee7937688fef097bcc4047eb0ca4d",
+      "actually opened in this final comparison": true,
+      "finding": "The quotient \\(\\zeta^{\\prime}/\\zeta\\) visibly has one oblique right raised prime in its numerator only."
+    },
+    {
+      "id": "436_upper_context",
+      "native leaf": 436,
+      "source": "scans/VIII/VIII_s0436.png",
+      "source SHA-256": "d0f7f8a7d2c2e5ccfbd8963a4ba3a1dc27a21d49f6fabb293d8f83876045ada0",
+      "source dimensions": [
+        2968,
+        4024
+      ],
+      "box": [
+        600,
+        650,
+        2300,
+        1600
+      ],
+      "scale": 1,
+      "resampling": "none",
+      "image": "out/knowledge/CHEATSHEET/cases/G081/group_D/final_render_native/436_upper_context.png",
+      "SHA-256": "733147235d7475d4e6ba2a44b2a1a03f161d95d12487470edb9d9e8b22af3984",
+      "actually opened in this final comparison": true,
+      "finding": "The opening native prose distinguishes unprimed \\(\\lambda\\) from \\(\\lambda^{\\prime}\\), with one detached right raised stroke. This partial upper band supplies a local glyph/context witness; the full changed paragraph is covered by the additional left/right native bands."
+    },
+    {
+      "id": "437_upper_context",
+      "native leaf": 437,
+      "source": "scans/VIII/VIII_s0437.png",
+      "source SHA-256": "39f302fd2251208edfcb87c6d39350a0288afb39540666cfb5cb6dd02f6a8cc3",
+      "source dimensions": [
+        2968,
+        4024
+      ],
+      "box": [
+        600,
+        650,
+        2300,
+        1600
+      ],
+      "scale": 1,
+      "resampling": "none",
+      "image": "out/knowledge/CHEATSHEET/cases/G081/group_D/final_render_native/437_upper_context.png",
+      "SHA-256": "6e39734fc2f3fbeb4ebb9bf231eba7ad82966e929999403d04b144a47d44c3dc",
+      "actually opened in this final comparison": true,
+      "finding": "The native upper differential lines visibly carry one prime on \\(\\eta^{\\prime}\\) and \\(\\zeta^{\\prime}\\). The partially clipped first line is completed in the additional upper-formula band; no credit is taken for its clipped portion."
+    },
+    {
+      "id": "438_upper_context",
+      "native leaf": 438,
+      "source": "scans/VIII/VIII_s0438.png",
+      "source SHA-256": "c53fe00c4eeb4c62d666ef4b53a36d67ee41f95ac8befdd80aac86b26511135b",
+      "source dimensions": [
+        2968,
+        4024
+      ],
+      "box": [
+        600,
+        650,
+        2300,
+        1600
+      ],
+      "scale": 1,
+      "resampling": "none",
+      "image": "out/knowledge/CHEATSHEET/cases/G081/group_D/final_render_native/438_upper_context.png",
+      "SHA-256": "06c9813af2b168eed3b965ee9e9870cc5854efd9d930d4a16bbf5bb6b95bfaf1",
+      "actually opened in this final comparison": true,
+      "finding": "The upper native context shows the unprimed differential system and surrounding prose. It is a locator/context view only; the changed quotient is read in the separate native quotient band."
+    },
+    {
+      "id": "436_table",
+      "native leaf": 436,
+      "source": "scans/VIII/VIII_s0436.png",
+      "source SHA-256": "d0f7f8a7d2c2e5ccfbd8963a4ba3a1dc27a21d49f6fabb293d8f83876045ada0",
+      "source dimensions": [
+        2968,
+        4024
+      ],
+      "box": [
+        700,
+        2720,
+        2300,
+        3730
+      ],
+      "scale": 1,
+      "resampling": "none",
+      "image": "_VIII_late_436_438/436_table.png",
+      "SHA-256": "42550062a4910cae70b293e05a8e079b32831b1f919652e9dec07150cc2dfda7",
+      "actually opened in this final comparison": true,
+      "finding": "The four-row native coordinate table distinguishes \\(\\lambda,\\xi,\\eta,\\zeta\\) from \\(\\lambda^{\\prime},\\xi^{\\prime},\\eta^{\\prime},\\zeta^{\\prime}\\). Each marked entry has exactly one detached right raised prime. The following differential list includes \\(d\\lambda^{\\prime}\\) in the same position."
+    },
+    {
+      "id": "437_formulas_upper",
+      "native leaf": 437,
+      "source": "scans/VIII/VIII_s0437.png",
+      "source SHA-256": "39f302fd2251208edfcb87c6d39350a0288afb39540666cfb5cb6dd02f6a8cc3",
+      "source dimensions": [
+        2968,
+        4024
+      ],
+      "box": [
+        750,
+        480,
+        2250,
+        1980
+      ],
+      "scale": 1,
+      "resampling": "none",
+      "image": "_VIII_late_436_438/437_formulas_upper.png",
+      "SHA-256": "b3f7a4fab627438118dec508bb15cd011dea154d0ff011d15399f051c1de6f1a",
+      "actually opened in this final comparison": true,
+      "finding": "Both three-line native systems are fully visible: the first has \\(d\\xi=\\xi^{\\prime}d\\lambda\\), \\(d\\eta=\\eta^{\\prime}d\\lambda\\), \\(d\\zeta=\\zeta^{\\prime}d\\lambda\\); the second has the same primed right factors followed by \\(ds\\), with \\(\\varrho\\) on the left. Every target has one right raised stroke."
+    },
+    {
+      "id": "437_formulas_lower",
+      "native leaf": 437,
+      "source": "scans/VIII/VIII_s0437.png",
+      "source SHA-256": "39f302fd2251208edfcb87c6d39350a0288afb39540666cfb5cb6dd02f6a8cc3",
+      "source dimensions": [
+        2968,
+        4024
+      ],
+      "box": [
+        650,
+        1900,
+        2350,
+        3570
+      ],
+      "scale": 1,
+      "resampling": "none",
+      "image": "_VIII_late_436_438/437_formulas_lower.png",
+      "SHA-256": "46fae316c16babaa30c50cb424f708f22cc8b7a8b880a1cef3867244a1023769",
+      "actually opened in this final comparison": true,
+      "finding": "The native proportionality paragraph, repeated-product identity, three signed equalities and cosine chain all have the stated single primes. In particular both factors of each of \\(\\xi^{\\prime}\\xi^{\\prime}\\), \\(\\eta^{\\prime}\\eta^{\\prime}\\), \\(\\zeta^{\\prime}\\zeta^{\\prime}\\) are marked. The following \\(\\lambda^{\\prime}L<90^{0}\\), \\(\\lambda^{\\prime}L=0\\) and concluding inline \\(\\lambda^{\\prime}\\) are visible and distinct."
+    },
+    {
+      "id": "436_prose_left",
+      "native leaf": 436,
+      "source": "scans/VIII/VIII_s0436.png",
+      "source SHA-256": "d0f7f8a7d2c2e5ccfbd8963a4ba3a1dc27a21d49f6fabb293d8f83876045ada0",
+      "source dimensions": [
+        2968,
+        4024
+      ],
+      "box": [
+        300,
+        1060,
+        1900,
+        2650
+      ],
+      "scale": 1,
+      "resampling": "none",
+      "image": "_VIII_late_436_438/436_prose_left.png",
+      "SHA-256": "b61b55d4ab1f9fb6294dd236103ae054a9435c9e1a9b23a0539a75b6edbde1f5",
+      "actually opened in this final comparison": true,
+      "finding": "The left native paragraph band shows the earlier plane-normal label \\(\\lambda^{\\prime}\\), its pairing with \\(\\lambda\\), the final ordered labels and the third \\(90^{0}\\). The raised prime strokes and elongated hollow zero are clear; the right native band supplies the clipped right ends."
+    },
+    {
+      "id": "436_prose_right",
+      "native leaf": 436,
+      "source": "scans/VIII/VIII_s0436.png",
+      "source SHA-256": "d0f7f8a7d2c2e5ccfbd8963a4ba3a1dc27a21d49f6fabb293d8f83876045ada0",
+      "source dimensions": [
+        2968,
+        4024
+      ],
+      "box": [
+        1700,
+        1060,
+        2810,
+        2650
+      ],
+      "scale": 1,
+      "resampling": "none",
+      "image": "_VIII_late_436_438/436_prose_right.png",
+      "SHA-256": "ee5120414cd65c2a3e07778ab19e8494324eb3f43c99dfb5f2e2a5c356eb5808",
+      "actually opened in this final comparison": true,
+      "finding": "The overlapping right native paragraph band shows the first and second \\(90^{0}\\), the retained notation \\(\\lambda^{\\prime}\\), the radius endpoint \\(\\lambda^{\\prime}\\), and the final distance from \\(\\lambda\\) and \\(\\lambda^{\\prime}\\). All target strokes are visible, with no confusion between a prime and the raised digit zero."
+    }
+  ],
+  "rendered actual views": [
+    {
+      "id": "original_s0436_pair01",
+      "edition": "original",
+      "native leaf": 436,
+      "image": "/workspace/scratch/416287173397/_VIII_final_root/original/s0436_pair01.png",
+      "image SHA-256": "8ad7df3cd9732117dbb29ef535751e2cb5f51a66cd897c0a82cf2107bdbc0c60",
+      "actually opened": true,
+      "view method": "The named composite was actually opened. Its member PNGs occur unscaled after 32-pixel labels, verified byte-for-byte; no separate opening of those member files is claimed.",
+      "PDF": "out/builds/VIII/original/VIII_original.pdf",
+      "PDF SHA-256": "70faeeb3d27b81e78aafd45a12b76f8c4869bdbc5a7fbb61b5812df3a399bd95",
+      "dpi": 300,
+      "members": [
+        {
+          "source leaf": 436,
+          "PDF page": 412,
+          "clip points": [
+            43.0,
+            577.6699829101562,
+            425.0,
+            646.0
+          ],
+          "image": "/workspace/scratch/416287173397/_VIII_final_root/original/s0436_pdf0412_band01.png",
+          "SHA-256": "b9d4c5dfbf273a165df1db0e0e270f2ee982ae8ecb2be0d3f739650b057e0321",
+          "width": 1592,
+          "height": 286
+        },
+        {
+          "source leaf": 436,
+          "PDF page": 413,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "/workspace/scratch/416287173397/_VIII_final_root/original/s0436_pdf0413_band01.png",
+          "SHA-256": "15d59abc5d053b4642971314d70476586ca5fed16be3024cffeed6f01f8f0eb6",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "finding": "The first member is only a page-transition tail. In the second member the changed opening prose has the first two \\(90^{0}\\) instances and its visible \\(\\lambda^{\\prime}\\) labels; the raised zeros and single prime strokes are clear. The continuation is read in pair02.",
+      "whole-page credit": false
+    },
+    {
+      "id": "original_s0436_pair02",
+      "edition": "original",
+      "native leaf": 436,
+      "image": "/workspace/scratch/416287173397/_VIII_final_root/original/s0436_pair02.png",
+      "image SHA-256": "640064840db321edac8af758a50cb8b4e37379203bba566d725a96ec09421a6c",
+      "actually opened": true,
+      "view method": "The named composite was actually opened. Its member PNGs occur unscaled after 32-pixel labels, verified byte-for-byte; no separate opening of those member files is claimed.",
+      "PDF": "out/builds/VIII/original/VIII_original.pdf",
+      "PDF SHA-256": "70faeeb3d27b81e78aafd45a12b76f8c4869bdbc5a7fbb61b5812df3a399bd95",
+      "dpi": 300,
+      "members": [
+        {
+          "source leaf": 436,
+          "PDF page": 413,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            489.510009765625
+          ],
+          "image": "/workspace/scratch/416287173397/_VIII_final_root/original/s0436_pdf0413_band02.png",
+          "SHA-256": "9f8192596f8de3c4eb4d47c08fa6e81fe0718f923917f1ccc7121a35fed38e26",
+          "width": 1592,
+          "height": 774
+        }
+      ],
+      "finding": "The paragraph continuation contains the third \\(90^{0}\\), the ordered \\(\\lambda,\\lambda^{\\prime},\\mathfrak L\\), the complete primed coordinate row and the following \\(d\\lambda^{\\prime}\\). All marked letters have one separate right raised prime, matching the native table and paragraph bands.",
+      "whole-page credit": false
+    },
+    {
+      "id": "original_s0437_pair01",
+      "edition": "original",
+      "native leaf": 437,
+      "image": "/workspace/scratch/416287173397/_VIII_final_root/original/s0437_pair01.png",
+      "image SHA-256": "1e394f3749405b06db58879ecd9220d818d9ff95fe5b193762a58faa82b085ec",
+      "actually opened": true,
+      "view method": "The named composite was actually opened. Its member PNGs occur unscaled after 32-pixel labels, verified byte-for-byte; no separate opening of those member files is claimed.",
+      "PDF": "out/builds/VIII/original/VIII_original.pdf",
+      "PDF SHA-256": "70faeeb3d27b81e78aafd45a12b76f8c4869bdbc5a7fbb61b5812df3a399bd95",
+      "dpi": 300,
+      "members": [
+        {
+          "source leaf": 437,
+          "PDF page": 413,
+          "clip points": [
+            43.0,
+            453.510009765625,
+            425.0,
+            646.0
+          ],
+          "image": "/workspace/scratch/416287173397/_VIII_final_root/original/s0437_pdf0413_band01.png",
+          "SHA-256": "6ed1e960563f569ebd7d9fe5f17d1c003c74399fff8f21644521e9acfa3ed897",
+          "width": 1592,
+          "height": 803
+        },
+        {
+          "source leaf": 437,
+          "PDF page": 414,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "/workspace/scratch/416287173397/_VIII_final_root/original/s0437_pdf0414_band01.png",
+          "SHA-256": "c7a18b2153740ab0a8abe8ebe1c45144ea57d8c88177a4e1a46ffb9d551e7a1b",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "finding": "Both three-line differential systems are fully visible across the two members. The primed proportionality variables, both marked factors in each repeated product, the signed equalities and the cosine chain match the native formulas. Each prime is clear and separated from the following factor; the concluding inline \\(\\lambda^{\\prime}\\) is visible.",
+      "whole-page credit": false
+    },
+    {
+      "id": "original_s0437_pair02",
+      "edition": "original",
+      "native leaf": 437,
+      "image": "/workspace/scratch/416287173397/_VIII_final_root/original/s0437_pair02.png",
+      "image SHA-256": "ada1e4cd2e144528f1d2557e71f79594399b361e4864f26bea4843632c002558",
+      "actually opened": true,
+      "view method": "The named composite was actually opened. Its member PNGs occur unscaled after 32-pixel labels, verified byte-for-byte; no separate opening of those member files is claimed.",
+      "PDF": "out/builds/VIII/original/VIII_original.pdf",
+      "PDF SHA-256": "70faeeb3d27b81e78aafd45a12b76f8c4869bdbc5a7fbb61b5812df3a399bd95",
+      "dpi": 300,
+      "members": [
+        {
+          "source leaf": 437,
+          "PDF page": 414,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            421.739990234375
+          ],
+          "image": "/workspace/scratch/416287173397/_VIII_final_root/original/s0437_pdf0414_band02.png",
+          "SHA-256": "31b6b2146a27cf9d6e878d8504ed81b6d577c6e865bc7edd3aef5adf50f26a49",
+          "width": 1592,
+          "height": 492
+        }
+      ],
+      "finding": "The displays \\(\\lambda^{\\prime}L<90^{0}\\) and \\(\\lambda^{\\prime}L=0\\), and the concluding inline \\(\\lambda^{\\prime}\\), retain the single prime and raised digit zero distinctly. No target is clipped or crowded.",
+      "whole-page credit": false
+    },
+    {
+      "id": "original_s0438_pdf0415_band01",
+      "edition": "original",
+      "native leaf": 438,
+      "image": "/workspace/scratch/416287173397/_VIII_final_root/original/s0438_pdf0415_band01.png",
+      "image SHA-256": "27d72ccdc985473ce1827c5b43e51f836885a3ef9964460f873ef7d798cc82f2",
+      "actually opened": true,
+      "view method": "The individual prepared member PNG was actually opened.",
+      "PDF": "out/builds/VIII/original/VIII_original.pdf",
+      "PDF SHA-256": "70faeeb3d27b81e78aafd45a12b76f8c4869bdbc5a7fbb61b5812df3a399bd95",
+      "dpi": 300,
+      "members": [
+        {
+          "source leaf": 438,
+          "PDF page": 415,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "/workspace/scratch/416287173397/_VIII_final_root/original/s0438_pdf0415_band01.png",
+          "SHA-256": "27d72ccdc985473ce1827c5b43e51f836885a3ef9964460f873ef7d798cc82f2",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "finding": "The entire changed equality \\(\\operatorname{tang}\\varphi=(Y\\xi-X\\eta)/\\zeta=\\zeta^{\\prime}/\\zeta\\) is visible. The final numerator has one clear prime and the denominator is unprimed, matching the native quotient band; both fraction bars and denominators are complete.",
+      "whole-page credit": false
+    },
+    {
+      "id": "english_s0436_pair01",
+      "edition": "english",
+      "native leaf": 436,
+      "image": "/workspace/scratch/416287173397/_VIII_final_root/english/s0436_pair01.png",
+      "image SHA-256": "eb3f7e7cd6a2a422566139456e3c8945cd40a26cdcf29645c977b1ff02315f49",
+      "actually opened": true,
+      "view method": "The named composite was actually opened. Its member PNGs occur unscaled after 32-pixel labels, verified byte-for-byte; no separate opening of those member files is claimed.",
+      "PDF": "out/builds/VIII/english/VIII_english.pdf",
+      "PDF SHA-256": "9f958db61d69fea85465c5ddf04694511d53f0d6c2b6971424e1b9dcebf07fdb",
+      "dpi": 300,
+      "members": [
+        {
+          "source leaf": 436,
+          "PDF page": 405,
+          "clip points": [
+            43.0,
+            470.0,
+            425.0,
+            646.0
+          ],
+          "image": "/workspace/scratch/416287173397/_VIII_final_root/english/s0436_pdf0405_band01.png",
+          "SHA-256": "995772b85b6d2cf83bc5f96c7684c5be65d9b6d93ecd82a228b87602b2d5bb3c",
+          "width": 1592,
+          "height": 734
+        },
+        {
+          "source leaf": 436,
+          "PDF page": 406,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            315.8699951171875
+          ],
+          "image": "/workspace/scratch/416287173397/_VIII_final_root/english/s0436_pdf0406_band01.png",
+          "SHA-256": "e233a93c5264eaefc468ece8c075d8c5e26cef0b9b95a5204657a91240ea056e",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "finding": "Both paragraph members together show all three \\(90^{0}\\) instances and every changed \\(\\lambda^{\\prime}\\) label. The complete coordinate row has one prime on each of \\(\\lambda,\\xi,\\eta,\\zeta\\), and the differential list includes \\(d\\lambda^{\\prime}\\). All are readable and agree with the native paragraph/table bands.",
+      "whole-page credit": false
+    },
+    {
+      "id": "english_s0437_pair01",
+      "edition": "english",
+      "native leaf": 437,
+      "image": "/workspace/scratch/416287173397/_VIII_final_root/english/s0437_pair01.png",
+      "image SHA-256": "7b31d6c1b1cf6b54d4f154fd64727c666648b2f12d979bbb4bc2d6f4e0945f4c",
+      "actually opened": true,
+      "view method": "The named composite was actually opened. Its member PNGs occur unscaled after 32-pixel labels, verified byte-for-byte; no separate opening of those member files is claimed.",
+      "PDF": "out/builds/VIII/english/VIII_english.pdf",
+      "PDF SHA-256": "9f958db61d69fea85465c5ddf04694511d53f0d6c2b6971424e1b9dcebf07fdb",
+      "dpi": 300,
+      "members": [
+        {
+          "source leaf": 437,
+          "PDF page": 406,
+          "clip points": [
+            43.0,
+            279.8699951171875,
+            425.0,
+            555.8699951171875
+          ],
+          "image": "/workspace/scratch/416287173397/_VIII_final_root/english/s0437_pdf0406_band01.png",
+          "SHA-256": "3c9564ed78a0ba9950607ab84bbfb4d0993ba0dcc1cc3e4683ecfbedcbd97d74",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 437,
+          "PDF page": 406,
+          "clip points": [
+            43.0,
+            543.8699951171875,
+            425.0,
+            646.0
+          ],
+          "image": "/workspace/scratch/416287173397/_VIII_final_root/english/s0437_pdf0406_band02.png",
+          "SHA-256": "5bda555f4e0669327d034e6b630dab26870bbbcb8a2563dacdb4a9574f174bd5",
+          "width": 1592,
+          "height": 426
+        }
+      ],
+      "finding": "The two three-line differential systems, the proportionality variables, the repeated-product identity and the three signed equalities are complete. Single primes remain attached to their own coordinate letters and separate from the following \\(ds\\), \\(d\\lambda\\), or coordinate factor. Native formula bands agree.",
+      "whole-page credit": false
+    },
+    {
+      "id": "english_s0437_pair02",
+      "edition": "english",
+      "native leaf": 437,
+      "image": "/workspace/scratch/416287173397/_VIII_final_root/english/s0437_pair02.png",
+      "image SHA-256": "502711878d24f229c383abf6289d69a3b2f9080640d32edaca5c6c80a7ffffe7",
+      "actually opened": true,
+      "view method": "The named composite was actually opened. Its member PNGs occur unscaled after 32-pixel labels, verified byte-for-byte; no separate opening of those member files is claimed.",
+      "PDF": "out/builds/VIII/english/VIII_english.pdf",
+      "PDF SHA-256": "9f958db61d69fea85465c5ddf04694511d53f0d6c2b6971424e1b9dcebf07fdb",
+      "dpi": 300,
+      "members": [
+        {
+          "source leaf": 437,
+          "PDF page": 407,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            253.20001220703125
+          ],
+          "image": "/workspace/scratch/416287173397/_VIII_final_root/english/s0437_pdf0407_band01.png",
+          "SHA-256": "ddbdc2c9ab82e72a01cf656f47e6a470f4a4cd6c06a13e551b6519dc00afc75b",
+          "width": 1592,
+          "height": 889
+        }
+      ],
+      "finding": "The cosine chain has one prime on each indicated coordinate and on \\(\\lambda^{\\prime}\\). The following prose, \\(\\lambda^{\\prime}L<90^{0}\\), \\(\\lambda^{\\prime}L=0\\), and concluding inline label are fully visible and agree with the native lower band.",
+      "whole-page credit": false
+    },
+    {
+      "id": "english_s0438_pair02",
+      "edition": "english",
+      "native leaf": 438,
+      "image": "/workspace/scratch/416287173397/_VIII_final_root/english/s0438_pair02.png",
+      "image SHA-256": "27df9040d375810f92e73e5a4a6c2a2c93646e2252dcdfe4735c30e5239447a4",
+      "actually opened": true,
+      "view method": "The named composite was actually opened. Its member PNGs occur unscaled after 32-pixel labels, verified byte-for-byte; no separate opening of those member files is claimed.",
+      "PDF": "out/builds/VIII/english/VIII_english.pdf",
+      "PDF SHA-256": "9f958db61d69fea85465c5ddf04694511d53f0d6c2b6971424e1b9dcebf07fdb",
+      "dpi": 300,
+      "members": [
+        {
+          "source leaf": 438,
+          "PDF page": 408,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            180.469970703125
+          ],
+          "image": "/workspace/scratch/416287173397/_VIII_final_root/english/s0438_pdf0408_band01.png",
+          "SHA-256": "2d034af461722297db18db7a7ee65f17c9b7dbea318931c1dd06729b88af89ad",
+          "width": 1592,
+          "height": 586
+        }
+      ],
+      "finding": "The complete changed tangent equality shows \\(\\zeta^{\\prime}\\) only in the final numerator, with the denominator \\(\\zeta\\) unprimed. The raised stroke, fraction bar and surrounding equality signs are distinct and match the native quotient.",
+      "whole-page credit": false
+    },
+    {
+      "id": "german_s0436_pair01",
+      "edition": "german",
+      "native leaf": 436,
+      "image": "/workspace/scratch/416287173397/_VIII_final_root/german/s0436_pair01.png",
+      "image SHA-256": "7ded10d893235a89a8210bf2c3e00622ca4709c35f85eed4629bc213d5236d8f",
+      "actually opened": true,
+      "view method": "The named composite was actually opened. Its member PNGs occur unscaled after 32-pixel labels, verified byte-for-byte; no separate opening of those member files is claimed.",
+      "PDF": "out/builds/VIII/german/VIII_german.pdf",
+      "PDF SHA-256": "6ae8a6c44c181b3ecab9601c42b9107a275136b97b8cd02acca07949e71c37b7",
+      "dpi": 300,
+      "members": [
+        {
+          "source leaf": 436,
+          "PDF page": 413,
+          "clip points": [
+            43.0,
+            498.5899658203125,
+            425.0,
+            646.0
+          ],
+          "image": "/workspace/scratch/416287173397/_VIII_final_root/german/s0436_pdf0413_band01.png",
+          "SHA-256": "864aad89723c601ceaf01f6ce9b28e6d0984cbf68ee1037b4c2aa9db8695fbbb",
+          "width": 1592,
+          "height": 615
+        },
+        {
+          "source leaf": 436,
+          "PDF page": 414,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "/workspace/scratch/416287173397/_VIII_final_root/german/s0436_pdf0414_band01.png",
+          "SHA-256": "6c4c755039c6c4498b26bc310521f8d9eb44fc454a8b5ef76f240d1642e3bbd6",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "finding": "The two paragraph members show all three raised digit zeros in \\(90^{0}\\), and each changed \\(\\lambda^{\\prime}\\) label has a clear single right prime. The lower coordinate row is intentionally completed by pair02; no credit is taken for its clipped portion here.",
+      "whole-page credit": false
+    },
+    {
+      "id": "german_s0436_pair02",
+      "edition": "german",
+      "native leaf": 436,
+      "image": "/workspace/scratch/416287173397/_VIII_final_root/german/s0436_pair02.png",
+      "image SHA-256": "7eec2d89661f0e6f6938932987c4869f5cececef5aa999f580a8c36c6f5dd8fc",
+      "actually opened": true,
+      "view method": "The named composite was actually opened. Its member PNGs occur unscaled after 32-pixel labels, verified byte-for-byte; no separate opening of those member files is claimed.",
+      "PDF": "out/builds/VIII/german/VIII_german.pdf",
+      "PDF SHA-256": "6ae8a6c44c181b3ecab9601c42b9107a275136b97b8cd02acca07949e71c37b7",
+      "dpi": 300,
+      "members": [
+        {
+          "source leaf": 436,
+          "PDF page": 414,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            385.6099853515625
+          ],
+          "image": "/workspace/scratch/416287173397/_VIII_final_root/german/s0436_pdf0414_band02.png",
+          "SHA-256": "c7df6099d6688cfdef0a3da2c9365bc24537c6e5c1b2a4c13845fbf5117612cb",
+          "width": 1592,
+          "height": 341
+        }
+      ],
+      "finding": "The complete changed primed coordinate row \\(\\lambda^{\\prime},\\xi^{\\prime},\\eta^{\\prime},\\zeta^{\\prime}\\) and following \\(d\\lambda^{\\prime}\\) are visible with one stroke per target, matching the native table/differential list.",
+      "whole-page credit": false
+    },
+    {
+      "id": "german_s0437_pair01",
+      "edition": "german",
+      "native leaf": 437,
+      "image": "/workspace/scratch/416287173397/_VIII_final_root/german/s0437_pair01.png",
+      "image SHA-256": "da5246b8f77a4b111d7cfa9092fbb48f8cf8d49b631baf6a7e808cc32112c31e",
+      "actually opened": true,
+      "view method": "The named composite was actually opened. Its member PNGs occur unscaled after 32-pixel labels, verified byte-for-byte; no separate opening of those member files is claimed.",
+      "PDF": "out/builds/VIII/german/VIII_german.pdf",
+      "PDF SHA-256": "6ae8a6c44c181b3ecab9601c42b9107a275136b97b8cd02acca07949e71c37b7",
+      "dpi": 300,
+      "members": [
+        {
+          "source leaf": 437,
+          "PDF page": 414,
+          "clip points": [
+            43.0,
+            349.6099853515625,
+            425.0,
+            625.6099853515625
+          ],
+          "image": "/workspace/scratch/416287173397/_VIII_final_root/german/s0437_pdf0414_band01.png",
+          "SHA-256": "d5ab271c11f0b45eab987ed2c1c10c0fd9b9dc8b078b70386af190c0fbda6c73",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 437,
+          "PDF page": 414,
+          "clip points": [
+            43.0,
+            613.6099853515625,
+            425.0,
+            646.0
+          ],
+          "image": "/workspace/scratch/416287173397/_VIII_final_root/german/s0437_pdf0414_band02.png",
+          "SHA-256": "7c747024ae55acaa656f608e32f2b2149eb9951be9fec11730070ab545e49a6a",
+          "width": 1592,
+          "height": 136
+        }
+      ],
+      "finding": "The first member shows both three-line differential systems completely, with one prime on each right-hand coordinate and clear separation from the following differentials. The second member is blank lower-margin continuation and earns no additional target credit.",
+      "whole-page credit": false
+    },
+    {
+      "id": "german_s0437_pair02",
+      "edition": "german",
+      "native leaf": 437,
+      "image": "/workspace/scratch/416287173397/_VIII_final_root/german/s0437_pair02.png",
+      "image SHA-256": "d38facb81b55c97c8084e4d41364be60c3571a52b21ae97f591eaf16f18fefe0",
+      "actually opened": true,
+      "view method": "The named composite was actually opened. Its member PNGs occur unscaled after 32-pixel labels, verified byte-for-byte; no separate opening of those member files is claimed.",
+      "PDF": "out/builds/VIII/german/VIII_german.pdf",
+      "PDF SHA-256": "6ae8a6c44c181b3ecab9601c42b9107a275136b97b8cd02acca07949e71c37b7",
+      "dpi": 300,
+      "members": [
+        {
+          "source leaf": 437,
+          "PDF page": 415,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            316.0
+          ],
+          "image": "/workspace/scratch/416287173397/_VIII_final_root/german/s0437_pdf0415_band01.png",
+          "SHA-256": "ab63a70c33e616fb5ccffa0f842e00dd9abab1d7ebd99c6d649ca17bb095f906",
+          "width": 1592,
+          "height": 1151
+        },
+        {
+          "source leaf": 437,
+          "PDF page": 415,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            339.6700134277344
+          ],
+          "image": "/workspace/scratch/416287173397/_VIII_final_root/german/s0437_pdf0415_band02.png",
+          "SHA-256": "a42616319e22b6eaf2f8b1338a21a50f3a483c1f379eaeaf3c2bb174476b7d93",
+          "width": 1592,
+          "height": 150
+        }
+      ],
+      "finding": "The proportionality paragraph, repeated-product identity, three signed equalities and cosine chain preserve all single primes. The inequality \\(\\lambda^{\\prime}L<90^{0}\\), equality \\(\\lambda^{\\prime}L=0\\) and concluding inline label are complete across the two members, agreeing with the native lower band.",
+      "whole-page credit": false
+    },
+    {
+      "id": "german_s0438_pair02",
+      "edition": "german",
+      "native leaf": 438,
+      "image": "/workspace/scratch/416287173397/_VIII_final_root/german/s0438_pair02.png",
+      "image SHA-256": "ff0ceb35d2d6c263d04b984d75f8bb9b43edee74c2ca4baa3314492c7be88be4",
+      "actually opened": true,
+      "view method": "The named composite was actually opened. Its member PNGs occur unscaled after 32-pixel labels, verified byte-for-byte; no separate opening of those member files is claimed.",
+      "PDF": "out/builds/VIII/german/VIII_german.pdf",
+      "PDF SHA-256": "6ae8a6c44c181b3ecab9601c42b9107a275136b97b8cd02acca07949e71c37b7",
+      "dpi": 300,
+      "members": [
+        {
+          "source leaf": 438,
+          "PDF page": 416,
+          "clip points": [
+            43.0,
+            40.0,
+            425.0,
+            281.1199951171875
+          ],
+          "image": "/workspace/scratch/416287173397/_VIII_final_root/german/s0438_pdf0416_band01.png",
+          "SHA-256": "5bf339f5213095414144002e05aa5cf316c92fe0795d8d7eba87c98e840efd89",
+          "width": 1592,
+          "height": 1006
+        }
+      ],
+      "finding": "The complete tangent equality retains the one prime in the numerator \\(\\zeta^{\\prime}\\), with an unprimed denominator \\(\\zeta\\). The fraction remains clear and agrees with the native quotient band.",
+      "whole-page credit": false
+    }
+  ],
+  "coverage": [
+    {
+      "edition": "original",
+      "native leaf": 436,
+      "changed contexts": [
+        {
+          "worklist context index": 0,
+          "file": "original-language/volume-VIII/parts/10_krumme_flaechen/native436.tex",
+          "current source SHA-256": "dc6eca1bcaf7b7856875a851bb1c8531ba141287b4d8839ec7f1224379b72f05",
+          "line range": [
+            3,
+            3
+          ],
+          "full current context SHA-256": "65c1ace8ff2c43a494ed0d9e9651ff4129e7c71b2fc3fbda81bee1af026806b3",
+          "finding": "All three raised digit zeros and the changed inline \\(\\lambda^{\\prime}\\) labels agree with the actual native paragraph bands.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 1,
+          "file": "original-language/volume-VIII/parts/10_krumme_flaechen/native436.tex",
+          "current source SHA-256": "dc6eca1bcaf7b7856875a851bb1c8531ba141287b4d8839ec7f1224379b72f05",
+          "line range": [
+            6,
+            13
+          ],
+          "full current context SHA-256": "c24336d983b597c87463f2e5c5d5f7deb806ae0cefcacc52c4eaad5261648e01",
+          "finding": "The complete four-row table retains one prime on each member of its primed coordinate row.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 2,
+          "file": "original-language/volume-VIII/parts/10_krumme_flaechen/native436.tex",
+          "current source SHA-256": "dc6eca1bcaf7b7856875a851bb1c8531ba141287b4d8839ec7f1224379b72f05",
+          "line range": [
+            14,
+            14
+          ],
+          "full current context SHA-256": "f7eeba886cd3dfc8b5501fcfb167a11eee6d65e07b53894e11338fbb2d94ae18",
+          "finding": "The differential list retains the single prime of \\(d\\lambda^{\\prime}\\).",
+          "status": "actually compared and clear"
+        }
+      ],
+      "rendered view ids": [
+        "original_s0436_pair01",
+        "original_s0436_pair02"
+      ],
+      "native view ids": [
+        "436_zero_upper",
+        "436_zero_middle",
+        "436_zero_lower",
+        "436_upper_context",
+        "436_table",
+        "436_prose_left",
+        "436_prose_right"
+      ],
+      "HistoricalNote check": "No HistoricalNote command is present in this current source file; no separate footnote band is required.",
+      "pending": []
+    },
+    {
+      "edition": "original",
+      "native leaf": 437,
+      "changed contexts": [
+        {
+          "worklist context index": 0,
+          "file": "original-language/volume-VIII/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "73f882fd03a71df0620f4702b6e30970a2651031b12888eace101ef70a4a9403",
+          "line range": [
+            2,
+            8
+          ],
+          "full current context SHA-256": "e242907014decc15a9f9c697c6a7cd6f77fddda3ff49f4bf2487a1f55eb71d06",
+          "finding": "All three \\(d\\lambda\\) equations retain the one prime on their right-hand coordinate.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 1,
+          "file": "original-language/volume-VIII/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "73f882fd03a71df0620f4702b6e30970a2651031b12888eace101ef70a4a9403",
+          "line range": [
+            18,
+            24
+          ],
+          "full current context SHA-256": "32c6e03fe636abbcac2d0c04c52e124334766cb18d6f2e16df69d5c7e67ddc0d",
+          "finding": "All three \\(ds\\) equations retain the one prime on their right-hand coordinate.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 2,
+          "file": "original-language/volume-VIII/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "73f882fd03a71df0620f4702b6e30970a2651031b12888eace101ef70a4a9403",
+          "line range": [
+            26,
+            26
+          ],
+          "full current context SHA-256": "0fffb18866f3e2877b0de372117e76503b8fe980a38f245e119fb7dc93bf4350",
+          "finding": "The three primed proportionality variables are complete.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 3,
+          "file": "original-language/volume-VIII/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "73f882fd03a71df0620f4702b6e30970a2651031b12888eace101ef70a4a9403",
+          "line range": [
+            27,
+            29
+          ],
+          "full current context SHA-256": "9a356cc5db841e9509a837c8cab42fcd3273b951504a6ae9b60d7a75581ec984",
+          "finding": "Each of the six coordinate factors in the repeated-product sum retains its own prime.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 4,
+          "file": "original-language/volume-VIII/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "73f882fd03a71df0620f4702b6e30970a2651031b12888eace101ef70a4a9403",
+          "line range": [
+            31,
+            33
+          ],
+          "full current context SHA-256": "d328c69b55b574881de7c7b713ba4cf28caad9bc36fd53fc6c152e8a947cec0b",
+          "finding": "The three signed equalities retain the single prime on each left-hand coordinate.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 5,
+          "file": "original-language/volume-VIII/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "73f882fd03a71df0620f4702b6e30970a2651031b12888eace101ef70a4a9403",
+          "line range": [
+            35,
+            41
+          ],
+          "full current context SHA-256": "ad7f68aa113d889ca2ec8ff907e8abcc986ade7441bd5bb6f844d950a8e4175f",
+          "finding": "The cosine chain retains all coordinate primes and the single prime in \\(\\cos\\lambda^{\\prime}L\\).",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 6,
+          "file": "original-language/volume-VIII/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "73f882fd03a71df0620f4702b6e30970a2651031b12888eace101ef70a4a9403",
+          "line range": [
+            42,
+            42
+          ],
+          "full current context SHA-256": "40ef537360d5281613602dc1110f18352de76a2e5ff4737a1f1a724c040b5e7e",
+          "finding": "The preceding inline \\(\\lambda^{\\prime}\\) is visible.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 7,
+          "file": "original-language/volume-VIII/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "73f882fd03a71df0620f4702b6e30970a2651031b12888eace101ef70a4a9403",
+          "line range": [
+            43,
+            45
+          ],
+          "full current context SHA-256": "cbaf2cc4a6db92eb1b19edbbd9c862a81da8749705ea7fd626c71b5c416acf49",
+          "finding": "The inequality retains the single prime and the raised digit zero in \\(90^{0}\\).",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 8,
+          "file": "original-language/volume-VIII/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "73f882fd03a71df0620f4702b6e30970a2651031b12888eace101ef70a4a9403",
+          "line range": [
+            47,
+            49
+          ],
+          "full current context SHA-256": "6cd3fb584d9e6f9c8c14cb8c2ed23b16f7023e3cece907e99bd2bbbaa668915c",
+          "finding": "The zero-distance equality retains the single prime.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 9,
+          "file": "original-language/volume-VIII/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "73f882fd03a71df0620f4702b6e30970a2651031b12888eace101ef70a4a9403",
+          "line range": [
+            50,
+            50
+          ],
+          "full current context SHA-256": "5450405432f21e99f155502e77c63cdc54ea2cb298daa84f3a78fbf8b2a73d02",
+          "finding": "The concluding inline \\(\\lambda^{\\prime}\\) is visible.",
+          "status": "actually compared and clear"
+        }
+      ],
+      "rendered view ids": [
+        "original_s0437_pair01",
+        "original_s0437_pair02"
+      ],
+      "native view ids": [
+        "437_zero",
+        "437_upper_context",
+        "437_formulas_upper",
+        "437_formulas_lower"
+      ],
+      "HistoricalNote check": "No HistoricalNote command is present in this current source file; no separate footnote band is required.",
+      "pending": []
+    },
+    {
+      "edition": "original",
+      "native leaf": 438,
+      "changed contexts": [
+        {
+          "worklist context index": 0,
+          "file": "original-language/volume-VIII/parts/10_krumme_flaechen/native438.tex",
+          "current source SHA-256": "6264063241904b11222ee7a2bfd807835a68e23c0082d09afa1e051b7ce66084",
+          "line range": [
+            32,
+            34
+          ],
+          "full current context SHA-256": "a0da8bd227f8eb6a18ccdfe74feaf39855674c9af5d28377d916d66c8b6c3ada",
+          "finding": "The changed tangent equality retains one prime only in the final numerator \\(\\zeta^{\\prime}\\); its denominator is unprimed.",
+          "status": "actually compared and clear"
+        }
+      ],
+      "rendered view ids": [
+        "original_s0438_pdf0415_band01"
+      ],
+      "native view ids": [
+        "438_prime",
+        "438_upper_context"
+      ],
+      "HistoricalNote check": "No HistoricalNote command is present in this current source file; no separate footnote band is required.",
+      "pending": []
+    },
+    {
+      "edition": "english",
+      "native leaf": 436,
+      "changed contexts": [
+        {
+          "worklist context index": 0,
+          "file": "translations/volume_VIII/english/parts/10_krumme_flaechen/native436.tex",
+          "current source SHA-256": "ca166703c7b8ea616f0652400d343c08b39f08fb6a7aa1fea70e06437c21f488",
+          "line range": [
+            3,
+            3
+          ],
+          "full current context SHA-256": "c4e2fe4cb015049804be542db44e5727ab175d6f22cf7b1d6f555ea51eb646aa",
+          "finding": "All three raised digit zeros and the changed inline \\(\\lambda^{\\prime}\\) labels agree with the actual native paragraph bands.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 1,
+          "file": "translations/volume_VIII/english/parts/10_krumme_flaechen/native436.tex",
+          "current source SHA-256": "ca166703c7b8ea616f0652400d343c08b39f08fb6a7aa1fea70e06437c21f488",
+          "line range": [
+            6,
+            13
+          ],
+          "full current context SHA-256": "c24336d983b597c87463f2e5c5d5f7deb806ae0cefcacc52c4eaad5261648e01",
+          "finding": "The complete four-row table retains one prime on each member of its primed coordinate row.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 2,
+          "file": "translations/volume_VIII/english/parts/10_krumme_flaechen/native436.tex",
+          "current source SHA-256": "ca166703c7b8ea616f0652400d343c08b39f08fb6a7aa1fea70e06437c21f488",
+          "line range": [
+            14,
+            14
+          ],
+          "full current context SHA-256": "00f9fe1add73b29840383d15986b05bebcae933d2d0542dc1b15044d4fe1782a",
+          "finding": "The differential list retains the single prime of \\(d\\lambda^{\\prime}\\).",
+          "status": "actually compared and clear"
+        }
+      ],
+      "rendered view ids": [
+        "english_s0436_pair01"
+      ],
+      "native view ids": [
+        "436_zero_upper",
+        "436_zero_middle",
+        "436_zero_lower",
+        "436_upper_context",
+        "436_table",
+        "436_prose_left",
+        "436_prose_right"
+      ],
+      "HistoricalNote check": "No HistoricalNote command is present in this current source file; no separate footnote band is required.",
+      "pending": []
+    },
+    {
+      "edition": "english",
+      "native leaf": 437,
+      "changed contexts": [
+        {
+          "worklist context index": 0,
+          "file": "translations/volume_VIII/english/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "9b76789d7c18c4e37c98408c11f3d1b87da5c8b5850444d4a0167a61ec5a893b",
+          "line range": [
+            2,
+            8
+          ],
+          "full current context SHA-256": "e242907014decc15a9f9c697c6a7cd6f77fddda3ff49f4bf2487a1f55eb71d06",
+          "finding": "All three \\(d\\lambda\\) equations retain the one prime on their right-hand coordinate.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 1,
+          "file": "translations/volume_VIII/english/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "9b76789d7c18c4e37c98408c11f3d1b87da5c8b5850444d4a0167a61ec5a893b",
+          "line range": [
+            18,
+            24
+          ],
+          "full current context SHA-256": "32c6e03fe636abbcac2d0c04c52e124334766cb18d6f2e16df69d5c7e67ddc0d",
+          "finding": "All three \\(ds\\) equations retain the one prime on their right-hand coordinate.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 2,
+          "file": "translations/volume_VIII/english/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "9b76789d7c18c4e37c98408c11f3d1b87da5c8b5850444d4a0167a61ec5a893b",
+          "line range": [
+            26,
+            26
+          ],
+          "full current context SHA-256": "3598b436094d1b2666ab1b41ba40fafb98d799fda01a7cf1f89c0621b1eec9ea",
+          "finding": "The three primed proportionality variables are complete.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 3,
+          "file": "translations/volume_VIII/english/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "9b76789d7c18c4e37c98408c11f3d1b87da5c8b5850444d4a0167a61ec5a893b",
+          "line range": [
+            27,
+            29
+          ],
+          "full current context SHA-256": "9a356cc5db841e9509a837c8cab42fcd3273b951504a6ae9b60d7a75581ec984",
+          "finding": "Each of the six coordinate factors in the repeated-product sum retains its own prime.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 4,
+          "file": "translations/volume_VIII/english/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "9b76789d7c18c4e37c98408c11f3d1b87da5c8b5850444d4a0167a61ec5a893b",
+          "line range": [
+            31,
+            33
+          ],
+          "full current context SHA-256": "d328c69b55b574881de7c7b713ba4cf28caad9bc36fd53fc6c152e8a947cec0b",
+          "finding": "The three signed equalities retain the single prime on each left-hand coordinate.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 5,
+          "file": "translations/volume_VIII/english/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "9b76789d7c18c4e37c98408c11f3d1b87da5c8b5850444d4a0167a61ec5a893b",
+          "line range": [
+            35,
+            41
+          ],
+          "full current context SHA-256": "ad7f68aa113d889ca2ec8ff907e8abcc986ade7441bd5bb6f844d950a8e4175f",
+          "finding": "The cosine chain retains all coordinate primes and the single prime in \\(\\cos\\lambda^{\\prime}L\\).",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 6,
+          "file": "translations/volume_VIII/english/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "9b76789d7c18c4e37c98408c11f3d1b87da5c8b5850444d4a0167a61ec5a893b",
+          "line range": [
+            42,
+            42
+          ],
+          "full current context SHA-256": "66da341beac5a8eae1236ab797c521c0c467180c84d5b351c2729495096ce654",
+          "finding": "The preceding inline \\(\\lambda^{\\prime}\\) is visible.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 7,
+          "file": "translations/volume_VIII/english/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "9b76789d7c18c4e37c98408c11f3d1b87da5c8b5850444d4a0167a61ec5a893b",
+          "line range": [
+            43,
+            45
+          ],
+          "full current context SHA-256": "cbaf2cc4a6db92eb1b19edbbd9c862a81da8749705ea7fd626c71b5c416acf49",
+          "finding": "The inequality retains the single prime and the raised digit zero in \\(90^{0}\\).",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 8,
+          "file": "translations/volume_VIII/english/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "9b76789d7c18c4e37c98408c11f3d1b87da5c8b5850444d4a0167a61ec5a893b",
+          "line range": [
+            47,
+            49
+          ],
+          "full current context SHA-256": "6cd3fb584d9e6f9c8c14cb8c2ed23b16f7023e3cece907e99bd2bbbaa668915c",
+          "finding": "The zero-distance equality retains the single prime.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 9,
+          "file": "translations/volume_VIII/english/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "9b76789d7c18c4e37c98408c11f3d1b87da5c8b5850444d4a0167a61ec5a893b",
+          "line range": [
+            50,
+            50
+          ],
+          "full current context SHA-256": "98b065cec7554c810016454a53407e7e8f13df7328d7584bc244a1922b5e2a21",
+          "finding": "The concluding inline \\(\\lambda^{\\prime}\\) is visible.",
+          "status": "actually compared and clear"
+        }
+      ],
+      "rendered view ids": [
+        "english_s0437_pair01",
+        "english_s0437_pair02"
+      ],
+      "native view ids": [
+        "437_zero",
+        "437_upper_context",
+        "437_formulas_upper",
+        "437_formulas_lower"
+      ],
+      "HistoricalNote check": "No HistoricalNote command is present in this current source file; no separate footnote band is required.",
+      "pending": []
+    },
+    {
+      "edition": "english",
+      "native leaf": 438,
+      "changed contexts": [
+        {
+          "worklist context index": 0,
+          "file": "translations/volume_VIII/english/parts/10_krumme_flaechen/native438.tex",
+          "current source SHA-256": "dca19b3790d24cb05becfa067844b60e5c98803275e984a92e9168494f640b10",
+          "line range": [
+            33,
+            35
+          ],
+          "full current context SHA-256": "a0da8bd227f8eb6a18ccdfe74feaf39855674c9af5d28377d916d66c8b6c3ada",
+          "finding": "The changed tangent equality retains one prime only in the final numerator \\(\\zeta^{\\prime}\\); its denominator is unprimed.",
+          "status": "actually compared and clear"
+        }
+      ],
+      "rendered view ids": [
+        "english_s0438_pair02"
+      ],
+      "native view ids": [
+        "438_prime",
+        "438_upper_context"
+      ],
+      "HistoricalNote check": "No HistoricalNote command is present in this current source file; no separate footnote band is required.",
+      "pending": []
+    },
+    {
+      "edition": "german",
+      "native leaf": 436,
+      "changed contexts": [
+        {
+          "worklist context index": 0,
+          "file": "translations/volume_VIII/german/parts/10_krumme_flaechen/native436.tex",
+          "current source SHA-256": "502700226a46782969e95f5a34a76348519d3adcba0a454c88ab0e876adcbaa2",
+          "line range": [
+            3,
+            3
+          ],
+          "full current context SHA-256": "e67c79ece6d75e0141d690bfe1aa24349131eab5de54edd9dd451a493cc10d10",
+          "finding": "All three raised digit zeros and the changed inline \\(\\lambda^{\\prime}\\) labels agree with the actual native paragraph bands.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 1,
+          "file": "translations/volume_VIII/german/parts/10_krumme_flaechen/native436.tex",
+          "current source SHA-256": "502700226a46782969e95f5a34a76348519d3adcba0a454c88ab0e876adcbaa2",
+          "line range": [
+            6,
+            13
+          ],
+          "full current context SHA-256": "c24336d983b597c87463f2e5c5d5f7deb806ae0cefcacc52c4eaad5261648e01",
+          "finding": "The complete four-row table retains one prime on each member of its primed coordinate row.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 2,
+          "file": "translations/volume_VIII/german/parts/10_krumme_flaechen/native436.tex",
+          "current source SHA-256": "502700226a46782969e95f5a34a76348519d3adcba0a454c88ab0e876adcbaa2",
+          "line range": [
+            14,
+            14
+          ],
+          "full current context SHA-256": "c604f4c4813eb0819a02c5fe6cece266cafacb11ef1c32f34d46640bb2770c84",
+          "finding": "The differential list retains the single prime of \\(d\\lambda^{\\prime}\\).",
+          "status": "actually compared and clear"
+        }
+      ],
+      "rendered view ids": [
+        "german_s0436_pair01",
+        "german_s0436_pair02"
+      ],
+      "native view ids": [
+        "436_zero_upper",
+        "436_zero_middle",
+        "436_zero_lower",
+        "436_upper_context",
+        "436_table",
+        "436_prose_left",
+        "436_prose_right"
+      ],
+      "HistoricalNote check": "No HistoricalNote command is present in this current source file; no separate footnote band is required.",
+      "pending": []
+    },
+    {
+      "edition": "german",
+      "native leaf": 437,
+      "changed contexts": [
+        {
+          "worklist context index": 0,
+          "file": "translations/volume_VIII/german/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "dcea38cdb01766b7c9436850e1daab74cb00511c9cf79e3e0556483046963ea1",
+          "line range": [
+            2,
+            8
+          ],
+          "full current context SHA-256": "e242907014decc15a9f9c697c6a7cd6f77fddda3ff49f4bf2487a1f55eb71d06",
+          "finding": "All three \\(d\\lambda\\) equations retain the one prime on their right-hand coordinate.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 1,
+          "file": "translations/volume_VIII/german/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "dcea38cdb01766b7c9436850e1daab74cb00511c9cf79e3e0556483046963ea1",
+          "line range": [
+            18,
+            24
+          ],
+          "full current context SHA-256": "32c6e03fe636abbcac2d0c04c52e124334766cb18d6f2e16df69d5c7e67ddc0d",
+          "finding": "All three \\(ds\\) equations retain the one prime on their right-hand coordinate.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 2,
+          "file": "translations/volume_VIII/german/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "dcea38cdb01766b7c9436850e1daab74cb00511c9cf79e3e0556483046963ea1",
+          "line range": [
+            26,
+            26
+          ],
+          "full current context SHA-256": "a86cc9a4846c46826db43f68e10730cb1d7adf4bfb3b8a62b5a2251bf5a2d1e4",
+          "finding": "The three primed proportionality variables are complete.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 3,
+          "file": "translations/volume_VIII/german/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "dcea38cdb01766b7c9436850e1daab74cb00511c9cf79e3e0556483046963ea1",
+          "line range": [
+            27,
+            29
+          ],
+          "full current context SHA-256": "9a356cc5db841e9509a837c8cab42fcd3273b951504a6ae9b60d7a75581ec984",
+          "finding": "Each of the six coordinate factors in the repeated-product sum retains its own prime.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 4,
+          "file": "translations/volume_VIII/german/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "dcea38cdb01766b7c9436850e1daab74cb00511c9cf79e3e0556483046963ea1",
+          "line range": [
+            31,
+            33
+          ],
+          "full current context SHA-256": "d328c69b55b574881de7c7b713ba4cf28caad9bc36fd53fc6c152e8a947cec0b",
+          "finding": "The three signed equalities retain the single prime on each left-hand coordinate.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 5,
+          "file": "translations/volume_VIII/german/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "dcea38cdb01766b7c9436850e1daab74cb00511c9cf79e3e0556483046963ea1",
+          "line range": [
+            35,
+            41
+          ],
+          "full current context SHA-256": "ad7f68aa113d889ca2ec8ff907e8abcc986ade7441bd5bb6f844d950a8e4175f",
+          "finding": "The cosine chain retains all coordinate primes and the single prime in \\(\\cos\\lambda^{\\prime}L\\).",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 6,
+          "file": "translations/volume_VIII/german/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "dcea38cdb01766b7c9436850e1daab74cb00511c9cf79e3e0556483046963ea1",
+          "line range": [
+            42,
+            42
+          ],
+          "full current context SHA-256": "4bfbf8701d60b872de64e601e637ac98d47f882a84d081f6ca3f67e406865960",
+          "finding": "The preceding inline \\(\\lambda^{\\prime}\\) is visible.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 7,
+          "file": "translations/volume_VIII/german/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "dcea38cdb01766b7c9436850e1daab74cb00511c9cf79e3e0556483046963ea1",
+          "line range": [
+            43,
+            45
+          ],
+          "full current context SHA-256": "cbaf2cc4a6db92eb1b19edbbd9c862a81da8749705ea7fd626c71b5c416acf49",
+          "finding": "The inequality retains the single prime and the raised digit zero in \\(90^{0}\\).",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 8,
+          "file": "translations/volume_VIII/german/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "dcea38cdb01766b7c9436850e1daab74cb00511c9cf79e3e0556483046963ea1",
+          "line range": [
+            47,
+            49
+          ],
+          "full current context SHA-256": "6cd3fb584d9e6f9c8c14cb8c2ed23b16f7023e3cece907e99bd2bbbaa668915c",
+          "finding": "The zero-distance equality retains the single prime.",
+          "status": "actually compared and clear"
+        },
+        {
+          "worklist context index": 9,
+          "file": "translations/volume_VIII/german/parts/10_krumme_flaechen/native437.tex",
+          "current source SHA-256": "dcea38cdb01766b7c9436850e1daab74cb00511c9cf79e3e0556483046963ea1",
+          "line range": [
+            50,
+            50
+          ],
+          "full current context SHA-256": "2c1993de3e90ddaecb68bad9df1c238730c14835f0f581d36543d9a32159f1c0",
+          "finding": "The concluding inline \\(\\lambda^{\\prime}\\) is visible.",
+          "status": "actually compared and clear"
+        }
+      ],
+      "rendered view ids": [
+        "german_s0437_pair01",
+        "german_s0437_pair02"
+      ],
+      "native view ids": [
+        "437_zero",
+        "437_upper_context",
+        "437_formulas_upper",
+        "437_formulas_lower"
+      ],
+      "HistoricalNote check": "No HistoricalNote command is present in this current source file; no separate footnote band is required.",
+      "pending": []
+    },
+    {
+      "edition": "german",
+      "native leaf": 438,
+      "changed contexts": [
+        {
+          "worklist context index": 0,
+          "file": "translations/volume_VIII/german/parts/10_krumme_flaechen/native438.tex",
+          "current source SHA-256": "940ae14274366ee54bd063827f3cae561c5299a6e258f0cf44008c0621ae681f",
+          "line range": [
+            33,
+            35
+          ],
+          "full current context SHA-256": "a0da8bd227f8eb6a18ccdfe74feaf39855674c9af5d28377d916d66c8b6c3ada",
+          "finding": "The changed tangent equality retains one prime only in the final numerator \\(\\zeta^{\\prime}\\); its denominator is unprimed.",
+          "status": "actually compared and clear"
+        }
+      ],
+      "rendered view ids": [
+        "german_s0438_pair02"
+      ],
+      "native view ids": [
+        "438_prime",
+        "438_upper_context"
+      ],
+      "HistoricalNote check": "No HistoricalNote command is present in this current source file; no separate footnote band is required.",
+      "pending": []
+    }
+  ],
+  "summary": {
+    "native leaves": 3,
+    "edition/leaf combinations": 9,
+    "changed source contexts": 42,
+    "changed source contexts per edition": 14,
+    "actual rendered image openings": 14,
+    "rendered member bands included in those openings": 21,
+    "actual native images opened": 13,
+    "verified current source files": 9,
+    "whole-page credit": 0,
+    "unopened image credit": 0,
+    "defects found": 0
+  },
+  "limits": "Only the explicitly listed opened images receive reading credit. One earlier attempt at original s0436_pair02 was truncated and earns no credit; the successful later opening is the sole credited view. Unchanged continuation bands that were not needed for a changed target were not opened. Prepared metadata is not reading evidence.",
+  "status": "complete",
+  "pending": []
+}

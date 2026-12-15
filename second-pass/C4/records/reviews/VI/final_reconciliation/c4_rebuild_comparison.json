@@ -1,0 +1,314 @@
+{
+  "volume": "VI",
+  "created UTC": "2026-12-14T05:23:08+00:00",
+  "worker": "GPT-6 Astra, ChatGPT Pro mode, GAUSS_STANDARD_CHECK_C4, worker restore",
+  "purpose": "Historical A0024 exact carry plus the current final reconciliation after the authorized A0011–A0015 translation-note synchronization. Computational comparison confers no new reading credit; fresh actual views are cited separately.",
+  "C3 comparison": "reviews/VI/final_reconciliation/comparison.json",
+  "C3 comparison SHA-256": "20e3622fa846e0f93c826ea8073ec3a4cadf22e15f99afb7d6cb657c04ffa2a0",
+  "C3 baseline": "reviews/VI/final_reconciliation/baseline.json",
+  "C3 baseline SHA-256": "c2f907676e4e0534ce8e32720333b01624d21a554eb6a5f7697dfdf7083cef01",
+  "final plan": "analysis/VI_pdf_review_final_plan.json",
+  "final plan SHA-256": "5221c3fd95d627ea1959f6fe3cbab37e8f5f659e7d0dc17a810b887e1147a184",
+  "renderer": {
+    "PyMuPDF": "1.26.6",
+    "PNG settings": "Each region's recorded scale, clip, mode, alpha and PNG resolution; bytes rendered and hashed in memory."
+  },
+  "regions compared": 2970,
+  "exact PNG and region geometry matches": 2967,
+  "changed region count": 3,
+  "editions": {
+    "original": {
+      "PDF": "builds/VI/original/VI_original.pdf",
+      "old PDF SHA-256": "883171e250d76d48f44bb98d9c8e29a6a5353a133c7735f79f2779ec791803c0",
+      "new PDF SHA-256": "65ad84475bf4e093892d97e9689b44f715da53661109f097bb4f8dbd5cb9ac63",
+      "old pages": 1114,
+      "new pages": 1114,
+      "page geometry equal": true,
+      "old page geometry SHA-256": "7c8ef62bf4eebf79432c8bc96fc912fb56b6bb7bec8b71da8174557037460b42",
+      "new page geometry SHA-256": "7c8ef62bf4eebf79432c8bc96fc912fb56b6bb7bec8b71da8174557037460b42",
+      "changed page geometry": [],
+      "old native destinations SHA-256": "77c6d12d10e0adf36091416f485004300e4f280e3746c7099859aef081f98037",
+      "new native destinations SHA-256": "77c6d12d10e0adf36091416f485004300e4f280e3746c7099859aef081f98037",
+      "removed native destinations": [],
+      "added native destinations": [],
+      "moved native destinations": [],
+      "document geometry and anchors equal": true,
+      "generated regions compared": 1009,
+      "exact PNG and region geometry matches": 1008,
+      "changed regions": [
+        {
+          "image": "reviews/VI/original/s0016_pdf0015_band02.png",
+          "source leaf": 16,
+          "PDF page": 15,
+          "clip points": [
+            43.0,
+            312.96002197265625,
+            425.0,
+            588.9600219726562
+          ],
+          "scale": 4.166666666666667,
+          "old mode": "L",
+          "new mode": "L",
+          "PNG resolution": [
+            96,
+            96
+          ],
+          "old dimensions": [
+            1592,
+            1150
+          ],
+          "new dimensions": [
+            1592,
+            1150
+          ],
+          "old PNG SHA-256": "823ace7fe51ef344b33094f37ce67b43a21ce5405033a284a1b152cf17ec12a9",
+          "new PNG SHA-256": "7c2cde857c7743eac8f1aa7a0a8f63e9a2ae097f7fdf89feb5c10051f11c8e52"
+        }
+      ],
+      "actual reading carry": {
+        "actual review record": "reviews/VI/original/root_final_actual_review.json",
+        "actual review record SHA-256": "5c6dc8ea0f3249c49b7243c8c09fcadada39eeabf2c43fffb5d2c4610b4fbece",
+        "historical C3 actual identities reaching its final build": 315,
+        "prior actual identities including final C3/C4 views": 342,
+        "prior actual identities carried by exact rebuilt PNG and document geometry": 341,
+        "required final actual identities": 342,
+        "required identities accounted for": 342,
+        "identities directly matching current actual review record": 27,
+        "planned source contexts": 180,
+        "source contexts fully accounted for": 180,
+        "pending contexts": [],
+        "unbound actual image records": [],
+        "scope": "Only recorded actual views and their exact carries count. Generated-only regions add no reading or whole-page credit."
+      }
+    },
+    "english": {
+      "PDF": "builds/VI/english/VI_english.pdf",
+      "old PDF SHA-256": "ce984545c32aea32ae81320411d07f34601a8b4946658409a9b9f19085f8004c",
+      "new PDF SHA-256": "5bb123af6d7a18fa463619a48b943be0e71f72c75c3db7e17c73e05ba331a591",
+      "old pages": 1182,
+      "new pages": 1182,
+      "page geometry equal": true,
+      "old page geometry SHA-256": "bd8da85926407dca4d73425bb303974587566b3211ef58e9211504dc6923fe0f",
+      "new page geometry SHA-256": "bd8da85926407dca4d73425bb303974587566b3211ef58e9211504dc6923fe0f",
+      "changed page geometry": [],
+      "old native destinations SHA-256": "b51c7936c8e9ccc7cceedb29b75b57af6e154f9cc92593767e1b64ac616e78c5",
+      "new native destinations SHA-256": "b51c7936c8e9ccc7cceedb29b75b57af6e154f9cc92593767e1b64ac616e78c5",
+      "removed native destinations": [],
+      "added native destinations": [],
+      "moved native destinations": [],
+      "document geometry and anchors equal": true,
+      "generated regions compared": 975,
+      "exact PNG and region geometry matches": 974,
+      "changed regions": [
+        {
+          "image": "reviews/VI/english/s0016_pdf0015_band02.png",
+          "source leaf": 16,
+          "PDF page": 15,
+          "clip points": [
+            43.0,
+            304.0,
+            425.0,
+            479.54998779296875
+          ],
+          "scale": 4.166666666666667,
+          "old mode": "L",
+          "new mode": "L",
+          "PNG resolution": [
+            96,
+            96
+          ],
+          "old dimensions": [
+            1592,
+            733
+          ],
+          "new dimensions": [
+            1592,
+            733
+          ],
+          "old PNG SHA-256": "5bc9a2262a8a2bd3f44556c477f0f9b0881aff6c0646ad16095225c83251b3c4",
+          "new PNG SHA-256": "80f32365e50f50ff506a1a0a50433507df97307c9a3d04da6952781a335b2556"
+        }
+      ],
+      "actual reading carry": {
+        "actual review record": "reviews/VI/english/c4_final_review.json",
+        "actual review record SHA-256": "672a4371724b34d39e7f8e3250cd9334bd25d28dab2837fa19e104d0451ffd48",
+        "historical C3 actual identities reaching its final build": 409,
+        "prior actual identities including final C3/C4 views": 433,
+        "prior actual identities carried by exact rebuilt PNG and document geometry": 433,
+        "required final actual identities": 434,
+        "required identities accounted for": 434,
+        "identities directly matching current actual review record": 27,
+        "planned source contexts": 180,
+        "source contexts fully accounted for": 180,
+        "pending contexts": [],
+        "unbound actual image records": [],
+        "scope": "Only recorded actual views and their exact carries count. Generated-only regions add no reading or whole-page credit."
+      }
+    },
+    "german": {
+      "PDF": "builds/VI/german/VI_german.pdf",
+      "old PDF SHA-256": "ac6cfc8bceb8fd6352245588c774e677b946e852e8827f84bcaf844ac4736c87",
+      "new PDF SHA-256": "740ea7d9557c5a44daa9347c85e8d604ba629403d79df75ac994e63dec5bd2b7",
+      "old pages": 1223,
+      "new pages": 1223,
+      "page geometry equal": true,
+      "old page geometry SHA-256": "9c6e5b367fd77aeec539d04081106599ab5c14d5e12997b0f4318b8e91d5463b",
+      "new page geometry SHA-256": "9c6e5b367fd77aeec539d04081106599ab5c14d5e12997b0f4318b8e91d5463b",
+      "changed page geometry": [],
+      "old native destinations SHA-256": "2c7ffb9abdfaf4d3a2eaf09d684d31c62be40b0cd7c9ae88e81588c8c6b286b0",
+      "new native destinations SHA-256": "2c7ffb9abdfaf4d3a2eaf09d684d31c62be40b0cd7c9ae88e81588c8c6b286b0",
+      "removed native destinations": [],
+      "added native destinations": [],
+      "moved native destinations": [],
+      "document geometry and anchors equal": true,
+      "generated regions compared": 986,
+      "exact PNG and region geometry matches": 985,
+      "changed regions": [
+        {
+          "image": "reviews/VI/german/s0016_pdf0016_band01.png",
+          "source leaf": 16,
+          "PDF page": 16,
+          "clip points": [
+            43.0,
+            40,
+            425.0,
+            265.5799865722656
+          ],
+          "scale": 4.166666666666667,
+          "old mode": "L",
+          "new mode": "L",
+          "PNG resolution": [
+            96,
+            96
+          ],
+          "old dimensions": [
+            1592,
+            941
+          ],
+          "new dimensions": [
+            1592,
+            941
+          ],
+          "old PNG SHA-256": "6290c8d4ca3b3ada204fa0407d1c847505655a8cb413fd7bf0440d9f6d711442",
+          "new PNG SHA-256": "e9400415abe63319aa063304206a6d5821711fbb63e07ea89683702f58ac40ad"
+        }
+      ],
+      "actual reading carry": {
+        "actual review record": "reviews/VI/german/vi_german_final_actual_review.json",
+        "actual review record SHA-256": "e70abcd9b7f5ad154d9119369f4db57bcb0ba4f5a4113af62b486eeb7db198c4",
+        "historical C3 actual identities reaching its final build": 308,
+        "prior actual identities including final C3/C4 views": 331,
+        "prior actual identities carried by exact rebuilt PNG and document geometry": 330,
+        "required final actual identities": 331,
+        "required identities accounted for": 331,
+        "identities directly matching current actual review record": 24,
+        "planned source contexts": 180,
+        "source contexts fully accounted for": 180,
+        "pending contexts": [],
+        "unbound actual image records": [],
+        "scope": "Only recorded actual views and their exact carries count. Generated-only regions add no reading or whole-page credit."
+      }
+    }
+  },
+  "unexpected changed regions outside source16": [],
+  "pending contexts outside source16": [],
+  "status": "Complete on the final C4 note-batch PDFs: 180/180 selected source contexts in each edition; 2968/2970 regions carry exactly since A0024 and the two changed source503 note bands have fresh actual full-page evidence. All ten changed whole-translation note pages were actually opened; no unresolved rendered defect.",
+  "reading record reconciliation UTC": "2026-12-14T09:51:14+00:00",
+  "A0024 stage status": "All 180 source contexts in each edition are accounted for by exact carry and recorded current views; only the three source16 PNGs changed.",
+  "historical edition comparison scope": "The existing editions block preserves the A0024 comparison and its then-current PDF hashes. Current final PDFs and note-batch completion are explicitly recorded in current final reconciliation below.",
+  "current final reconciliation": {
+    "UTC": "2026-12-14T09:51:14+00:00",
+    "exact carry": "hexagon/VI_evidence/NOTE_BATCH_RENDER_CARRY.json",
+    "exact carry SHA-256": "63e66f374d641ebe2d9895383a2662b96262316a3746810f4f77343a50320f8b",
+    "fresh actual receipt": "reviews/VI/final_reconciliation/C4_note_sync_root_actual.json",
+    "fresh actual receipt SHA-256": "79a90b9993754ce579808bad3386517f7f34309413063b8113427d5d7692ead5",
+    "final plan SHA-256": "69c715e4996abac5a15ff0e647de71c90c28ee7f9cb72129da53dc70877aee72",
+    "editions": {
+      "original": {
+        "PDF": "builds/VI/original/VI_original.pdf",
+        "PDF SHA-256": "65ad84475bf4e093892d97e9689b44f715da53661109f097bb4f8dbd5cb9ac63",
+        "pages": 1114,
+        "prior A0024 PDF SHA-256": "65ad84475bf4e093892d97e9689b44f715da53661109f097bb4f8dbd5cb9ac63",
+        "regions compared": 1009,
+        "exact unchanged regions": 1009,
+        "fully carried source contexts": 180,
+        "changed regions covered by fresh actual full-page views": [],
+        "freshly opened changed full pages": [],
+        "source contexts fully accounted for": 180,
+        "pending contexts": [],
+        "page geometry unchanged": true,
+        "native destinations unchanged": true
+      },
+      "english": {
+        "PDF": "builds/VI/english/VI_english.pdf",
+        "PDF SHA-256": "54854a5dbfb3c0a2138297567b4629e142cea0195b17d8b07ce47ed0fd2e90c2",
+        "pages": 1182,
+        "prior A0024 PDF SHA-256": "5bb123af6d7a18fa463619a48b943be0e71f72c75c3db7e17c73e05ba331a591",
+        "regions compared": 975,
+        "exact unchanged regions": 974,
+        "fully carried source contexts": 179,
+        "changed regions covered by fresh actual full-page views": [
+          {
+            "image": "reviews/VI/english/s0503_pdf0874_band01.png",
+            "source leaf": 503,
+            "PDF page": 874,
+            "computed current region PNG SHA-256": "e1efa569ca4c3fa79cd90d1390bd326c3ff4726c4457df8a0f5d1589cc38af3f",
+            "actually opened final full-page PNG SHA-256": "dbab998bb88446e2b39c3eb361cb373b66ee0aad9571ca24d723f36d81147516",
+            "actual full-page dpi": 130,
+            "actual receipt": "reviews/VI/final_reconciliation/C4_note_sync_root_actual.json",
+            "scope": "The changed region lies within this actually opened complete final page. The 300 dpi region hash is computational; the fresh actual view was the separately identified 130 dpi full page."
+          }
+        ],
+        "freshly opened changed full pages": [
+          874,
+          997,
+          1031,
+          1049,
+          1056
+        ],
+        "source contexts fully accounted for": 180,
+        "pending contexts": [],
+        "page geometry unchanged": true,
+        "native destinations unchanged": true
+      },
+      "german": {
+        "PDF": "builds/VI/german/VI_german.pdf",
+        "PDF SHA-256": "f12442ce1f1a61251e57ce3150d6e018f115176ab457f0829b18dab6dd90b720",
+        "pages": 1223,
+        "prior A0024 PDF SHA-256": "740ea7d9557c5a44daa9347c85e8d604ba629403d79df75ac994e63dec5bd2b7",
+        "regions compared": 986,
+        "exact unchanged regions": 985,
+        "fully carried source contexts": 179,
+        "changed regions covered by fresh actual full-page views": [
+          {
+            "image": "reviews/VI/german/s0503_pdf0896_band01.png",
+            "source leaf": 503,
+            "PDF page": 896,
+            "computed current region PNG SHA-256": "7d796b1cf5b972450eee148775fe854cc181d7d2d9b36c26ad8c05d77e9d8755",
+            "actually opened final full-page PNG SHA-256": "5aa22c1947c286006e34083f33e560bb7135db68612fd4aaea358eb8d3318eb9",
+            "actual full-page dpi": 130,
+            "actual receipt": "reviews/VI/final_reconciliation/C4_note_sync_root_actual.json",
+            "scope": "The changed region lies within this actually opened complete final page. The 300 dpi region hash is computational; the fresh actual view was the separately identified 130 dpi full page."
+          }
+        ],
+        "freshly opened changed full pages": [
+          896,
+          1025,
+          1062,
+          1081,
+          1089
+        ],
+        "source contexts fully accounted for": 180,
+        "pending contexts": [],
+        "page geometry unchanged": true,
+        "native destinations unchanged": true
+      }
+    },
+    "regions compared": 2970,
+    "exact unchanged regions since A0024": 2968,
+    "changed regions covered by fresh actual full-page views": 2,
+    "new actual full-page views": 10,
+    "unresolved render defects": [],
+    "scope": "Historical actual receipts remain immutable. Only exact matching prior regions carry; both changed source503 note bands are covered by root’s freshly opened final pages. The eight other changed note pages were also actually opened. All 180 planned source contexts per edition are complete; no native-source rereading credit."
+  }
+}

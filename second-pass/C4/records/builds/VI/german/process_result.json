@@ -1,0 +1,16 @@
+{
+  "volume": "VI",
+  "edition": "german",
+  "command": [
+    "xelatex",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "main.tex"
+  ],
+  "completed passes": 2,
+  "return code": 0,
+  "process transcript SHA-256": "28fadde9c4b0b81bc0515f56891e3b533fdfa2eb37c8842583b3df1e5f40d2fc",
+  "complete retained log SHA-256": "23cae4c78fbb6eda1aa93f16de0e663cc591f57c9105e1466748d062aa6ed91b",
+  "TeX errors": 0,
+  "missing characters": 0
+}

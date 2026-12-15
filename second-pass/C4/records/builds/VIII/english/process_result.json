@@ -1,0 +1,679 @@
+{
+  "volume": "VIII",
+  "edition": "english",
+  "source precedence": "out/repo over repo",
+  "started UTC": "2026-12-14T16:21:41.503138+00:00",
+  "continuous_folios": true,
+  "catalog": {
+    "path": "out/repo/translations/volume_VIII/english/volume.json",
+    "sha256": "ab34d4b62fac7e2d9fc3a162eb418417e0182a5f355debefbcb2044ee6e3a334"
+  },
+  "assembler": {
+    "path": "out/repo/translations/volume_VIII/english/assemble_reader.py",
+    "sha256": "57a0cb08990ea272c2c9dcf30baadd629ffac9b59fd37ba5ace1f36eb05e0b30"
+  },
+  "mapper": {
+    "path": "out/repo/translations/volume_VIII/english/pdf_text_mapping.py",
+    "sha256": "c0ce4ef3442438b6bc766dc8aa7e179c1a730dd04cb8d19bafa8cdb9e17504d0"
+  },
+  "components": [
+    {
+      "id": "01_eroeffnung_analysis",
+      "entry": "parts/01_eroeffnung_analysis/source.tex",
+      "editorial": false,
+      "command": [
+        "/usr/bin/xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-no-shell-escape",
+        "-output-directory=/workspace/scratch/416287173397/work/build/VIII_c4/english/components/01_eroeffnung_analysis",
+        "-jobname=source",
+        "/workspace/scratch/416287173397/work/build/VIII_c4/english/components/01_eroeffnung_analysis/reader_entry.tex"
+      ],
+      "continuous first folio": 1,
+      "passes": [
+        {
+          "pass": 1,
+          "return code": 0,
+          "transcript sha256": "069f805d32c3c2c43d9f38ac12c3a765b5c226f685971f57fbce4733fc0b43aa"
+        },
+        {
+          "pass": 2,
+          "return code": 0,
+          "transcript sha256": "7f3f8625481231072f772ad06452b3df3d5d3498ce646342592313c709e6aa92"
+        }
+      ],
+      "pages": 94,
+      "return code": 0,
+      "errors": 0,
+      "missing characters": 0,
+      "overfull over 2pt": 0,
+      "largest overfull pt": 0,
+      "undefined references": 0,
+      "font warnings": 0,
+      "log": "builds/VIII/english/parts/01_eroeffnung_analysis.log",
+      "log sha256": "c28eb85cf1e847d1659258ff01bce1217d52882f76906ac5fba7c67a04114069",
+      "scratch pdf": "build/VIII_c4/english/components/01_eroeffnung_analysis/source.pdf",
+      "pdf sha256": "d01bc28b2597e558a1207084cb31c7c2f1e1a4afad63298c6747e1e1fce3ef87",
+      "input tree sha256": "69d4bf08e482b951781866d791bc984ef6a4605e1d2285d0db8900a8e6bdef87",
+      "input files": 117,
+      "driver": {
+        "path": "out/repo/translations/volume_VIII/english/parts/01_eroeffnung_analysis/source.tex",
+        "sha256": "f54261a3764233657d857ccb45e2a7f2d72501e1ffd5435b1be1558e697a1c49"
+      }
+    },
+    {
+      "id": "02_modulfunctionen",
+      "entry": "parts/02_modulfunctionen/source.tex",
+      "editorial": false,
+      "command": [
+        "/usr/bin/xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-no-shell-escape",
+        "-output-directory=/workspace/scratch/416287173397/work/build/VIII_c4/english/components/02_modulfunctionen",
+        "-jobname=source",
+        "/workspace/scratch/416287173397/work/build/VIII_c4/english/components/02_modulfunctionen/reader_entry.tex"
+      ],
+      "continuous first folio": 95,
+      "passes": [
+        {
+          "pass": 1,
+          "return code": 0,
+          "transcript sha256": "b45316bf4a95c76a027151a96d53b45b035b1af377e279e2df32be0eb0b802ff"
+        },
+        {
+          "pass": 2,
+          "return code": 0,
+          "transcript sha256": "8d7afe98214c71a8854520f3bbe7616c60bd0e0eb3a1a669d3b71f7c3aa2116e"
+        }
+      ],
+      "pages": 8,
+      "return code": 0,
+      "errors": 0,
+      "missing characters": 0,
+      "overfull over 2pt": 0,
+      "largest overfull pt": 0,
+      "undefined references": 0,
+      "font warnings": 0,
+      "log": "builds/VIII/english/parts/02_modulfunctionen.log",
+      "log sha256": "3a2854d70b103dffbe8e7d3304ee95797a9b884fcd43767856415747f258d0c8",
+      "scratch pdf": "build/VIII_c4/english/components/02_modulfunctionen/source.pdf",
+      "pdf sha256": "ad49e0d5fcd5cb7ec6c2d5c8667c41dc907cab299668aeafc636d0bba2d2ce5b",
+      "input tree sha256": "90cf3e7d3ca3bdee6bcac63a941501798b458568c18b76c165e161a5d201e601",
+      "input files": 13,
+      "driver": {
+        "path": "out/repo/translations/volume_VIII/english/parts/02_modulfunctionen/source.tex",
+        "sha256": "c8f51cc39efe3c251dd225764d7af1faa8be81156f8c36542a2489ee328be06b"
+      }
+    },
+    {
+      "id": "03_pentagramma",
+      "entry": "parts/03_pentagramma/source.tex",
+      "editorial": false,
+      "command": [
+        "/usr/bin/xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-no-shell-escape",
+        "-output-directory=/workspace/scratch/416287173397/work/build/VIII_c4/english/components/03_pentagramma",
+        "-jobname=source",
+        "/workspace/scratch/416287173397/work/build/VIII_c4/english/components/03_pentagramma/reader_entry.tex"
+      ],
+      "continuous first folio": 103,
+      "passes": [
+        {
+          "pass": 1,
+          "return code": 0,
+          "transcript sha256": "ec01607588e5a306eb098ddc244afc83f7ae5ec8bbaedca8ae73c6dfedf971f1"
+        },
+        {
+          "pass": 2,
+          "return code": 0,
+          "transcript sha256": "42b429b29b117986cabdd694956c4a77ad5cbe1947b772671d382ffbb7ed4eef"
+        }
+      ],
+      "pages": 13,
+      "return code": 0,
+      "errors": 0,
+      "missing characters": 0,
+      "overfull over 2pt": 0,
+      "largest overfull pt": 0,
+      "undefined references": 0,
+      "font warnings": 0,
+      "log": "builds/VIII/english/parts/03_pentagramma.log",
+      "log sha256": "8e6685f33198efbd1b58263aad362971edf12fae09d1ce68ce14cf35f07a79a0",
+      "scratch pdf": "build/VIII_c4/english/components/03_pentagramma/source.pdf",
+      "pdf sha256": "bdb22128359cb316c261a960b3c954d159f0c04a131cb0c8315a96e0447feb4a",
+      "input tree sha256": "faf0c54b0b2fd1c2b8886b15466201ca4850068a696892206c329d689f38914b",
+      "input files": 20,
+      "driver": {
+        "path": "out/repo/translations/volume_VIII/english/parts/03_pentagramma/source.tex",
+        "sha256": "15b3d2d569b4798f87abb2e0070dbc145d70120182b62f68ab06c9f095510009"
+      }
+    },
+    {
+      "id": "04_numerisches_rechnen",
+      "entry": "parts/04_numerisches_rechnen/source.tex",
+      "editorial": false,
+      "command": [
+        "/usr/bin/xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-no-shell-escape",
+        "-output-directory=/workspace/scratch/416287173397/work/build/VIII_c4/english/components/04_numerisches_rechnen",
+        "-jobname=source",
+        "/workspace/scratch/416287173397/work/build/VIII_c4/english/components/04_numerisches_rechnen/reader_entry.tex"
+      ],
+      "continuous first folio": 116,
+      "passes": [
+        {
+          "pass": 1,
+          "return code": 0,
+          "transcript sha256": "26b26a6be5a6b9ad5c11345d5dd9ea7d70e4ccbd0bace633c79d3f0783439b6a"
+        },
+        {
+          "pass": 2,
+          "return code": 0,
+          "transcript sha256": "1b6de7523159c2e966272d48981e4653f1fe3912a7ea9f90e5ef807d1f9cd800"
+        }
+      ],
+      "pages": 9,
+      "return code": 0,
+      "errors": 0,
+      "missing characters": 0,
+      "overfull over 2pt": 0,
+      "largest overfull pt": 0,
+      "undefined references": 0,
+      "font warnings": 0,
+      "log": "builds/VIII/english/parts/04_numerisches_rechnen.log",
+      "log sha256": "0d8448648df988451249911702abf07ab4e70f6fbb63b3f64161e8a87cf01f20",
+      "scratch pdf": "build/VIII_c4/english/components/04_numerisches_rechnen/source.pdf",
+      "pdf sha256": "fd0f8aff2383b9c4a126fad2077767a033d12f26ea42f7c6c8fd92e0b35dc5d1",
+      "input tree sha256": "e528ddd7ee2956d5f27d13f9c9e482b85c4c37f8d6290b2cbc806449bc3eaa61",
+      "input files": 19,
+      "driver": {
+        "path": "out/repo/translations/volume_VIII/english/parts/04_numerisches_rechnen/source.tex",
+        "sha256": "8049bf2e1e8d5802a070f8aeb6bc2870beba20743d203655a018e7fb79502245"
+      }
+    },
+    {
+      "id": "05_wahrscheinlichkeit",
+      "entry": "parts/05_wahrscheinlichkeit/source.tex",
+      "editorial": false,
+      "command": [
+        "/usr/bin/xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-no-shell-escape",
+        "-output-directory=/workspace/scratch/416287173397/work/build/VIII_c4/english/components/05_wahrscheinlichkeit",
+        "-jobname=source",
+        "/workspace/scratch/416287173397/work/build/VIII_c4/english/components/05_wahrscheinlichkeit/reader_entry.tex"
+      ],
+      "continuous first folio": 125,
+      "passes": [
+        {
+          "pass": 1,
+          "return code": 0,
+          "transcript sha256": "d4e6bd109b4fcb731bc250e9f76011f064cf5d84c971c58e746295519763af89"
+        },
+        {
+          "pass": 2,
+          "return code": 0,
+          "transcript sha256": "7b96b2465f0ffb39590945b0ce2ba74ca906de0c0306dc686d07220d28f00bd0"
+        }
+      ],
+      "pages": 21,
+      "return code": 0,
+      "errors": 0,
+      "missing characters": 0,
+      "overfull over 2pt": 0,
+      "largest overfull pt": 0,
+      "undefined references": 0,
+      "font warnings": 0,
+      "log": "builds/VIII/english/parts/05_wahrscheinlichkeit.log",
+      "log sha256": "0f4800c264fcb3bebcdea711b222b494946abac9ee0fef14a926dba89c2433d2",
+      "scratch pdf": "build/VIII_c4/english/components/05_wahrscheinlichkeit/source.pdf",
+      "pdf sha256": "9e3a3122c01146d2367739eaf16cc45befa761b5abbfc1a6057e253b68bbf8e0",
+      "input tree sha256": "97896556d5c168fefb2aed8759429cdf807ae0d10f487f5f90a07c7dd925de2d",
+      "input files": 33,
+      "driver": {
+        "path": "out/repo/translations/volume_VIII/english/parts/05_wahrscheinlichkeit/source.tex",
+        "sha256": "cded29ca6fe22256b1888c954c717c412faaade7b0714946f6f44f262c977f97"
+      }
+    },
+    {
+      "id": "06_grundlagen",
+      "entry": "parts/06_grundlagen/source.tex",
+      "editorial": false,
+      "command": [
+        "/usr/bin/xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-no-shell-escape",
+        "-output-directory=/workspace/scratch/416287173397/work/build/VIII_c4/english/components/06_grundlagen",
+        "-jobname=source",
+        "/workspace/scratch/416287173397/work/build/VIII_c4/english/components/06_grundlagen/reader_entry.tex"
+      ],
+      "continuous first folio": 146,
+      "passes": [
+        {
+          "pass": 1,
+          "return code": 0,
+          "transcript sha256": "269af9321601491549e9bd26de47779f24ab7ac6bbb88e9461f8804ecf869044"
+        },
+        {
+          "pass": 2,
+          "return code": 0,
+          "transcript sha256": "961372f5e80a92afe7548fd60a6ec369ca82492fc6dbf770353c8cb6df416af1"
+        }
+      ],
+      "pages": 113,
+      "return code": 0,
+      "errors": 0,
+      "missing characters": 0,
+      "overfull over 2pt": 0,
+      "largest overfull pt": 0,
+      "undefined references": 0,
+      "font warnings": 0,
+      "log": "builds/VIII/english/parts/06_grundlagen.log",
+      "log sha256": "0fe9c3c75963c233ccb2c12ced7c2f5251c9641e5862cc3e7e0e77400bdd7c84",
+      "scratch pdf": "build/VIII_c4/english/components/06_grundlagen/source.pdf",
+      "pdf sha256": "145c83d464f7f9b6443560c97198bfceb8885357919e514f4622424189812ef7",
+      "input tree sha256": "6806da5ccb13cd511375e07adba8d8e46931b153fee6a2227611f3cb597f0733",
+      "input files": 207,
+      "driver": {
+        "path": "out/repo/translations/volume_VIII/english/parts/06_grundlagen/source.tex",
+        "sha256": "1c4b1e3314a3fcb06d056d8d458fa17ff5a8152ce4dfeb4545424b0c8da54ab3"
+      }
+    },
+    {
+      "id": "07_situs",
+      "entry": "parts/07_situs/source.tex",
+      "editorial": false,
+      "command": [
+        "/usr/bin/xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-no-shell-escape",
+        "-output-directory=/workspace/scratch/416287173397/work/build/VIII_c4/english/components/07_situs",
+        "-jobname=source",
+        "/workspace/scratch/416287173397/work/build/VIII_c4/english/components/07_situs/reader_entry.tex"
+      ],
+      "continuous first folio": 259,
+      "passes": [
+        {
+          "pass": 1,
+          "return code": 0,
+          "transcript sha256": "187d974186322f845209438f72eb4b20cc469de288ced52c283db15a8039b1a3"
+        },
+        {
+          "pass": 2,
+          "return code": 0,
+          "transcript sha256": "38fc9fd28842d5e7b2c196cc5b751f79c756fb2d76682ab1ea5ff2456ef704da"
+        }
+      ],
+      "pages": 17,
+      "return code": 0,
+      "errors": 0,
+      "missing characters": 0,
+      "overfull over 2pt": 0,
+      "largest overfull pt": 0,
+      "undefined references": 0,
+      "font warnings": 0,
+      "log": "builds/VIII/english/parts/07_situs.log",
+      "log sha256": "29eaf16b44d9af24be99d2ad372f5028a76d210e607db884cb9fa9606e2c403b",
+      "scratch pdf": "build/VIII_c4/english/components/07_situs/source.pdf",
+      "pdf sha256": "e18f61661a0b871201e602a2861c452d65161fa2a29198651dbe6d33cf930df8",
+      "input tree sha256": "4d4868e4c27bde81b8bfcd9f946609cae45acae30d8a9770efa20bd406c963fc",
+      "input files": 40,
+      "driver": {
+        "path": "out/repo/translations/volume_VIII/english/parts/07_situs/source.tex",
+        "sha256": "1649ec1139ae344401e050437cc76eab182606c6bdc202eb384b3e027bec0a74"
+      }
+    },
+    {
+      "id": "08_elementare_geometrie",
+      "entry": "parts/08_elementare_geometrie/source.tex",
+      "editorial": false,
+      "command": [
+        "/usr/bin/xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-no-shell-escape",
+        "-output-directory=/workspace/scratch/416287173397/work/build/VIII_c4/english/components/08_elementare_geometrie",
+        "-jobname=source",
+        "/workspace/scratch/416287173397/work/build/VIII_c4/english/components/08_elementare_geometrie/reader_entry.tex"
+      ],
+      "continuous first folio": 276,
+      "passes": [
+        {
+          "pass": 1,
+          "return code": 0,
+          "transcript sha256": "9ed2ebcb0099edc2410ae3004fd182a374f87f60950de6239081b484e0841fc7"
+        },
+        {
+          "pass": 2,
+          "return code": 0,
+          "transcript sha256": "a12e03a5549f407080bf1c1b0187bbcf001da904685e6485728cad3ee3ab645b"
+        }
+      ],
+      "pages": 10,
+      "return code": 0,
+      "errors": 0,
+      "missing characters": 0,
+      "overfull over 2pt": 0,
+      "largest overfull pt": 0,
+      "undefined references": 0,
+      "font warnings": 0,
+      "log": "builds/VIII/english/parts/08_elementare_geometrie.log",
+      "log sha256": "e38a096cc98754ddefbf415e009bebe90676b67554860ee36af3bdb81fc5e34a",
+      "scratch pdf": "build/VIII_c4/english/components/08_elementare_geometrie/source.pdf",
+      "pdf sha256": "7f3af5c1f78555a96193886ea051e67c941ea2c78ae08eaf1ecb3cab84f2f1e0",
+      "input tree sha256": "1fca06eac996ea71e9c4a0b0d4a1f3dfd3cfbca8922d65bfd22fc49cd58c5885",
+      "input files": 23,
+      "driver": {
+        "path": "out/repo/translations/volume_VIII/english/parts/08_elementare_geometrie/source.tex",
+        "sha256": "51471d2c8074a8f4dca8506150b365d8e8b3acb15adcb55dce5f6f86befe2cf5"
+      }
+    },
+    {
+      "id": "09_complexe_geometrie",
+      "entry": "parts/09_complexe_geometrie/source.tex",
+      "editorial": false,
+      "command": [
+        "/usr/bin/xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-no-shell-escape",
+        "-output-directory=/workspace/scratch/416287173397/work/build/VIII_c4/english/components/09_complexe_geometrie",
+        "-jobname=source",
+        "/workspace/scratch/416287173397/work/build/VIII_c4/english/components/09_complexe_geometrie/reader_entry.tex"
+      ],
+      "continuous first folio": 286,
+      "passes": [
+        {
+          "pass": 1,
+          "return code": 0,
+          "transcript sha256": "10b70853b31c527325f4c4fe2d07592e6dc7310ee5d950adf2a81a459ab50461"
+        },
+        {
+          "pass": 2,
+          "return code": 0,
+          "transcript sha256": "91c7375455efc8e2a165ec470c6f3724cfd6488b0035859d0ac6a486948bb268"
+        }
+      ],
+      "pages": 61,
+      "return code": 0,
+      "errors": 0,
+      "missing characters": 0,
+      "overfull over 2pt": 0,
+      "largest overfull pt": 0,
+      "undefined references": 0,
+      "font warnings": 0,
+      "log": "builds/VIII/english/parts/09_complexe_geometrie.log",
+      "log sha256": "79b8084eae0a0b50ab4d92f30e464e7a3279b997e2365dd3dbe0473824d00775",
+      "scratch pdf": "build/VIII_c4/english/components/09_complexe_geometrie/source.pdf",
+      "pdf sha256": "92b9e0ad8fb9a486d6511111809f5727489ca67f8d1a958ebe16edf435734abf",
+      "input tree sha256": "ba40e003d078f4544b2a24e891061a680d039c500bdd26eaaaa9317caf7078b3",
+      "input files": 94,
+      "driver": {
+        "path": "out/repo/translations/volume_VIII/english/parts/09_complexe_geometrie/source.tex",
+        "sha256": "d796a07d80be591608bd12c0f2e0a6a82c5b825999934cc5d819a273e25c9cdb"
+      }
+    },
+    {
+      "id": "10_krumme_flaechen",
+      "entry": "parts/10_krumme_flaechen/source.tex",
+      "editorial": false,
+      "command": [
+        "/usr/bin/xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-no-shell-escape",
+        "-output-directory=/workspace/scratch/416287173397/work/build/VIII_c4/english/components/10_krumme_flaechen",
+        "-jobname=source",
+        "/workspace/scratch/416287173397/work/build/VIII_c4/english/components/10_krumme_flaechen/reader_entry.tex"
+      ],
+      "continuous first folio": 347,
+      "passes": [
+        {
+          "pass": 1,
+          "return code": 0,
+          "transcript sha256": "7db5a2c7952447f85dc773a9d645e04642cb5058a8a4909d1a48dab2a70195ee"
+        },
+        {
+          "pass": 2,
+          "return code": 0,
+          "transcript sha256": "36564f79e1b28282566bd5d9622aaa6139fcc46de158140d3cf9bb4eb0a418c7"
+        }
+      ],
+      "pages": 80,
+      "return code": 0,
+      "errors": 0,
+      "missing characters": 0,
+      "overfull over 2pt": 0,
+      "largest overfull pt": 0,
+      "undefined references": 0,
+      "font warnings": 0,
+      "log": "builds/VIII/english/parts/10_krumme_flaechen.log",
+      "log sha256": "933ec93c3bf2afbb28f7c44615ac6ca676827977d936aa475a2692aaea5f5e0c",
+      "scratch pdf": "build/VIII_c4/english/components/10_krumme_flaechen/source.pdf",
+      "pdf sha256": "29e938cd2dd3ed4dc8591170e0e6b2f486077e9110db9e51e2976a57a275fed8",
+      "input tree sha256": "34169dedc646288a020cf8b1c0bfa6aa4a5730a2ec0c0d1047f3300b02ead4f2",
+      "input files": 110,
+      "driver": {
+        "path": "out/repo/translations/volume_VIII/english/parts/10_krumme_flaechen/source.tex",
+        "sha256": "f4c277b67ae2c732595871a4a454b055d402d03bcf8df2364047731bc973dd2d"
+      }
+    },
+    {
+      "id": "11_endmatter",
+      "entry": "parts/11_endmatter/source.tex",
+      "editorial": false,
+      "command": [
+        "/usr/bin/xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-no-shell-escape",
+        "-output-directory=/workspace/scratch/416287173397/work/build/VIII_c4/english/components/11_endmatter",
+        "-jobname=source",
+        "/workspace/scratch/416287173397/work/build/VIII_c4/english/components/11_endmatter/reader_entry.tex"
+      ],
+      "continuous first folio": 427,
+      "passes": [
+        {
+          "pass": 1,
+          "return code": 0,
+          "transcript sha256": "d6b5c44e720e92191b12476b4f5b1339e64260f4b8ed4e1dec89771cbb784afa"
+        },
+        {
+          "pass": 2,
+          "return code": 0,
+          "transcript sha256": "d26406b59ffaf210666d18fb83aa778e196f32d50310db292dc9ccd4f6cd4720"
+        }
+      ],
+      "pages": 7,
+      "return code": 0,
+      "errors": 0,
+      "missing characters": 0,
+      "overfull over 2pt": 0,
+      "largest overfull pt": 0,
+      "undefined references": 0,
+      "font warnings": 0,
+      "log": "builds/VIII/english/parts/11_endmatter.log",
+      "log sha256": "878d8bc561234317213b560879631fbe8da750453977d18fecb1c072f348a217",
+      "scratch pdf": "build/VIII_c4/english/components/11_endmatter/source.pdf",
+      "pdf sha256": "ad3773b8197581ade574f8fcad66a9945748bcc1a8d46a6f737c0532e49fb874",
+      "input tree sha256": "6e5f00b22fe4f0c8f61eff269465d4b5d2551cf9cc97eca8ff29c99abf206ae3",
+      "input files": 16,
+      "driver": {
+        "path": "out/repo/translations/volume_VIII/english/parts/11_endmatter/source.tex",
+        "sha256": "1f27d2f5a611df3a10c0dd405e0c37885e104e71adac668bc5f62aed6741cbc0"
+      }
+    }
+  ],
+  "editorial_appendices": [
+    {
+      "id": "c4_editorial_references",
+      "entry": "editorial_references/source.tex",
+      "editorial": true,
+      "command": [
+        "/usr/bin/xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-no-shell-escape",
+        "-output-directory=/workspace/scratch/416287173397/work/build/VIII_c4/english/components/c4_editorial_references",
+        "-jobname=source",
+        "/workspace/scratch/416287173397/work/build/VIII_c4/english/components/c4_editorial_references/reader_entry.tex"
+      ],
+      "continuous first folio": 434,
+      "passes": [
+        {
+          "pass": 1,
+          "return code": 0,
+          "transcript sha256": "740c031b9ce60db348f5c2304c61fb17a7aa2ef46128234cfb470127e03963f5"
+        },
+        {
+          "pass": 2,
+          "return code": 0,
+          "transcript sha256": "fce5ae070694d4ee1ff76d67321d9775dcd719036ddffe24e5ef34e6d9825be4"
+        }
+      ],
+      "pages": 2,
+      "return code": 0,
+      "errors": 0,
+      "missing characters": 0,
+      "overfull over 2pt": 0,
+      "largest overfull pt": 0,
+      "undefined references": 0,
+      "font warnings": 0,
+      "log": "builds/VIII/english/editorial_appendices/c4_editorial_references.log",
+      "log sha256": "5817e90dc6a41fc9b583fb3c98573fdfab895d9c4c59b4ba0fac8c3d4c1419ad",
+      "scratch pdf": "build/VIII_c4/english/components/c4_editorial_references/source.pdf",
+      "pdf sha256": "3d8ec534247a7d069131a81dbc30350f89a0544acc2935464e7c7a3e95149ead",
+      "input tree sha256": "0fe061f47d70c5ec61b5bacd1f834134beb2f2fe15179840ef17984c63cea0ac",
+      "input files": 7,
+      "driver": {
+        "path": "out/repo/translations/volume_VIII/english/editorial_references/source.tex",
+        "sha256": "40995e8c4578b74eef0c745e63a2f94c0894dcf8ae68064538886bf5fb658750"
+      }
+    }
+  ],
+  "status": "clean",
+  "assembly": {
+    "pages": 435,
+    "parts": [
+      {
+        "id": "01_eroeffnung_analysis",
+        "start": 1,
+        "end": 94
+      },
+      {
+        "id": "02_modulfunctionen",
+        "start": 95,
+        "end": 102
+      },
+      {
+        "id": "03_pentagramma",
+        "start": 103,
+        "end": 115
+      },
+      {
+        "id": "04_numerisches_rechnen",
+        "start": 116,
+        "end": 124
+      },
+      {
+        "id": "05_wahrscheinlichkeit",
+        "start": 125,
+        "end": 145
+      },
+      {
+        "id": "06_grundlagen",
+        "start": 146,
+        "end": 258
+      },
+      {
+        "id": "07_situs",
+        "start": 259,
+        "end": 275
+      },
+      {
+        "id": "08_elementare_geometrie",
+        "start": 276,
+        "end": 285
+      },
+      {
+        "id": "09_complexe_geometrie",
+        "start": 286,
+        "end": 346
+      },
+      {
+        "id": "10_krumme_flaechen",
+        "start": 347,
+        "end": 426
+      },
+      {
+        "id": "11_endmatter",
+        "start": 427,
+        "end": 433
+      }
+    ],
+    "editorial_appendices": [
+      {
+        "id": "c4_editorial_references",
+        "start": 434,
+        "end": 435
+      }
+    ],
+    "historical_pages": 433,
+    "native_anchors": 458,
+    "destinations": 1580,
+    "bookmarks": 98,
+    "source_links": 28,
+    "output": "/workspace/scratch/416287173397/work/build/VIII_c4/english/reader-unmapped.pdf"
+  },
+  "historical pages": 433,
+  "editorial appendix pages": 2,
+  "editorial appendix ranges": [
+    {
+      "id": "c4_editorial_references",
+      "start": 434,
+      "end": 435
+    }
+  ],
+  "text mapping log sha256": "dc67af2ea3b044fb70a4ba4e432c5928c5dbc80807646087743c0da2092c9d3d",
+  "pages": 435,
+  "native anchors": 458,
+  "destinations": 1580,
+  "bookmarks": 98,
+  "page labels": [
+    {
+      "startpage": 0,
+      "prefix": "",
+      "firstpagenum": 1,
+      "style": "D"
+    }
+  ],
+  "errors": 0,
+  "missing characters": 0,
+  "overfull over 2pt": 0,
+  "undefined references": 0,
+  "font warnings": 0,
+  "output": "builds/VIII/english/VIII_english.pdf",
+  "pdf sha256": "0bf5b8cd510d6062d145ae2405e328b8969deebbd8ed9a0f048a43d79dd1cb58",
+  "finished UTC": "2026-12-14T16:24:01.582019+00:00"
+}

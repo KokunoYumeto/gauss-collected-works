@@ -1,0 +1,484 @@
+{
+  "status": "Five original driver switches applied after all171 VIII places were recorded; rendered/build verification follows.",
+  "worker": "GPT-6 Astra, ChatGPT Pro mode, GAUSS_STANDARD_CHECK_C4, worker root",
+  "purpose": "Prompt requires a free font with the actual historical Russian glyphs where the original Times New Roman switch is unavailable. The two translations already use Liberation Serif.",
+  "required_characters": "ВЗКНОПСУабвгежзийклмнопрстхчъыяіѣ",
+  "required_character_count": 33,
+  "source_loci": [
+    {
+      "file": "original-language/volume-VIII/parts/06_grundlagen/native199.tex",
+      "line": 35,
+      "characters": "Навгеилмнортчыяі",
+      "raw_source_sha256": "0efcf0ef593603b41028ec7efdb44c23a77d946d40ae115e799364a590426768"
+    },
+    {
+      "file": "original-language/volume-VIII/parts/06_grundlagen/native240.tex",
+      "line": 35,
+      "characters": "Пабвгежийкмнортъыіѣ",
+      "raw_source_sha256": "a7d3057c9a5ea567c7d983469b8ad77a2e35c5e069bc3ed5898b109fbbac994e"
+    },
+    {
+      "file": "original-language/volume-VIII/parts/06_grundlagen/native240.tex",
+      "line": 36,
+      "characters": "агеилмнртъ",
+      "raw_source_sha256": "a7d3057c9a5ea567c7d983469b8ad77a2e35c5e069bc3ed5898b109fbbac994e"
+    },
+    {
+      "file": "original-language/volume-VIII/parts/06_grundlagen/native240.tex",
+      "line": 57,
+      "characters": "Оагеилмнортхчъі",
+      "raw_source_sha256": "a7d3057c9a5ea567c7d983469b8ad77a2e35c5e069bc3ed5898b109fbbac994e"
+    },
+    {
+      "file": "original-language/volume-VIII/parts/06_grundlagen/native242.tex",
+      "line": 16,
+      "characters": "ЗКУавгезикнопрст",
+      "raw_source_sha256": "a66642be9debf1468f197ba4e9109de2f06bbd4166c4c7e93e64cd60f81e64f9"
+    },
+    {
+      "file": "original-language/volume-VIII/parts/06_grundlagen/native243.tex",
+      "line": 2,
+      "characters": "Заикпс",
+      "raw_source_sha256": "b2bc764b09d1e233810e084949575b48b48b8d666ca4bf01ab9e2899ec5e6ae1"
+    },
+    {
+      "file": "original-language/volume-VIII/parts/06_grundlagen/native243.tex",
+      "line": 10,
+      "characters": "ВКОСабвгежзикмнорстчъыяіѣ",
+      "raw_source_sha256": "b2bc764b09d1e233810e084949575b48b48b8d666ca4bf01ab9e2899ec5e6ae1"
+    },
+    {
+      "file": "original-language/volume-VIII/parts/08_elementare_geometrie/native301.tex",
+      "line": 14,
+      "characters": "Навгеилмнортчыяі",
+      "raw_source_sha256": "6b955756f57376d5ca8ee8a6302e00a9c0140487464da554dc3f34447012c014"
+    },
+    {
+      "file": "translations/volume_VIII/english/parts/06_grundlagen/native199.tex",
+      "line": 35,
+      "characters": "Навгеилмнортчыяі",
+      "raw_source_sha256": "27aa16593dcbddf67fea1b1cc2ce2cd405a092d87d99128048fbad6c0e47bae1"
+    },
+    {
+      "file": "translations/volume_VIII/english/parts/06_grundlagen/native240.tex",
+      "line": 35,
+      "characters": "Пабвгежийкмнортъыіѣ",
+      "raw_source_sha256": "d4e710df04b2f38f08ce37364394286fb231c280d3a3052926cad8ece0837ca4"
+    },
+    {
+      "file": "translations/volume_VIII/english/parts/06_grundlagen/native240.tex",
+      "line": 36,
+      "characters": "агеилмнртъ",
+      "raw_source_sha256": "d4e710df04b2f38f08ce37364394286fb231c280d3a3052926cad8ece0837ca4"
+    },
+    {
+      "file": "translations/volume_VIII/english/parts/06_grundlagen/native240.tex",
+      "line": 57,
+      "characters": "Оагеилмнортхчъі",
+      "raw_source_sha256": "d4e710df04b2f38f08ce37364394286fb231c280d3a3052926cad8ece0837ca4"
+    },
+    {
+      "file": "translations/volume_VIII/english/parts/06_grundlagen/native242.tex",
+      "line": 16,
+      "characters": "ЗКУавгезикнопрст",
+      "raw_source_sha256": "eefc7122faf3e611a869d15c27b8dd89bb34785f04907e70b2002384d4ff5952"
+    },
+    {
+      "file": "translations/volume_VIII/english/parts/06_grundlagen/native243.tex",
+      "line": 2,
+      "characters": "Заикпс",
+      "raw_source_sha256": "b55d10b04baa66a175557bf0cc3e1cb552d86fdaf5e2233e57aa85cd82411c46"
+    },
+    {
+      "file": "translations/volume_VIII/english/parts/06_grundlagen/native243.tex",
+      "line": 10,
+      "characters": "ВКОСабвгежзикмнорстчъыяіѣ",
+      "raw_source_sha256": "b55d10b04baa66a175557bf0cc3e1cb552d86fdaf5e2233e57aa85cd82411c46"
+    },
+    {
+      "file": "translations/volume_VIII/english/parts/08_elementare_geometrie/native301.tex",
+      "line": 14,
+      "characters": "Навгеилмнортчыяі",
+      "raw_source_sha256": "4028fb2373641abc5da9a2d36ae32c20a50cc5c54dec0cb497ce2b7b1c88ba10"
+    },
+    {
+      "file": "translations/volume_VIII/german/parts/06_grundlagen/native199.tex",
+      "line": 35,
+      "characters": "Навгеилмнортчыяі",
+      "raw_source_sha256": "283a44c6f1031c1b2d9b4903876bddc9bb4aa02c55d0823f37328e66362e7b33"
+    },
+    {
+      "file": "translations/volume_VIII/german/parts/06_grundlagen/native240.tex",
+      "line": 35,
+      "characters": "Пабвгежийкмнортъыіѣ",
+      "raw_source_sha256": "364c75e6662ab80c8bc483164672e42087c738fd18e0098c480a30f854594025"
+    },
+    {
+      "file": "translations/volume_VIII/german/parts/06_grundlagen/native240.tex",
+      "line": 36,
+      "characters": "агеилмнртъ",
+      "raw_source_sha256": "364c75e6662ab80c8bc483164672e42087c738fd18e0098c480a30f854594025"
+    },
+    {
+      "file": "translations/volume_VIII/german/parts/06_grundlagen/native240.tex",
+      "line": 57,
+      "characters": "Оагеилмнортхчъі",
+      "raw_source_sha256": "364c75e6662ab80c8bc483164672e42087c738fd18e0098c480a30f854594025"
+    },
+    {
+      "file": "translations/volume_VIII/german/parts/06_grundlagen/native242.tex",
+      "line": 16,
+      "characters": "ЗКУавгезикнопрст",
+      "raw_source_sha256": "775e9dc250afce9663a092160822b2dedc0c944258981d10c833c0efd98c57d5"
+    },
+    {
+      "file": "translations/volume_VIII/german/parts/06_grundlagen/native243.tex",
+      "line": 2,
+      "characters": "Заикпс",
+      "raw_source_sha256": "decabb2e57d42f2bd260507d4b2a457152e749496d125a3a4cc1cd8cec414006"
+    },
+    {
+      "file": "translations/volume_VIII/german/parts/06_grundlagen/native243.tex",
+      "line": 10,
+      "characters": "ВКОСабвгежзикмнорстчъыяіѣ",
+      "raw_source_sha256": "decabb2e57d42f2bd260507d4b2a457152e749496d125a3a4cc1cd8cec414006"
+    },
+    {
+      "file": "translations/volume_VIII/german/parts/08_elementare_geometrie/native301.tex",
+      "line": 14,
+      "characters": "Навгеилмнортчыяі",
+      "raw_source_sha256": "80019948c1220c6413cafa14630bfbec9b4830f43b0699c4a920bdc7ef819c7c"
+    }
+  ],
+  "proposed_switches": [
+    {
+      "file": "original-language/volume-VIII/parts/06_grundlagen/source.tex",
+      "line": 21,
+      "before": "\\newfontfamily\\CyrillicFont{Times New Roman}",
+      "proposed_after": "\\newfontfamily\\CyrillicFont{Liberation Serif}",
+      "raw_source_sha256": "4fe4a8cd438b7edc081d651717ce37224421027681a9aff9aa766cb3571b586c"
+    },
+    {
+      "file": "original-language/volume-VIII/parts/07_situs/source.tex",
+      "line": 21,
+      "before": "\\newfontfamily\\CyrillicFont{Times New Roman}",
+      "proposed_after": "\\newfontfamily\\CyrillicFont{Liberation Serif}",
+      "raw_source_sha256": "675150f1c94cb74c6077dbfdc2356cfaffd6af9b13b7425b23f86b091d38532c"
+    },
+    {
+      "file": "original-language/volume-VIII/parts/08_elementare_geometrie/source.tex",
+      "line": 20,
+      "before": "\\newfontfamily\\CyrillicFont{Times New Roman}",
+      "proposed_after": "\\newfontfamily\\CyrillicFont{Liberation Serif}",
+      "raw_source_sha256": "b58af919b073f62a00c617026162167338e8d6c74e75fdb2e6157dd97440f712"
+    },
+    {
+      "file": "original-language/volume-VIII/parts/09_complexe_geometrie/source.tex",
+      "line": 20,
+      "before": "\\newfontfamily\\CyrillicFont{Times New Roman}",
+      "proposed_after": "\\newfontfamily\\CyrillicFont{Liberation Serif}",
+      "raw_source_sha256": "b69fc82816bc6133ee83404cd893b1eb6b7f50316172f727900c2ffee91b98e8"
+    },
+    {
+      "file": "original-language/volume-VIII/parts/10_krumme_flaechen/source.tex",
+      "line": 20,
+      "before": "\\newfontfamily\\CyrillicFont{Times New Roman}",
+      "proposed_after": "\\newfontfamily\\CyrillicFont{Liberation Serif}",
+      "raw_source_sha256": "1a5d0dd943ee0438df47e27a1206846d22f8dbbfba857b87f77a5ce4636c4556"
+    }
+  ],
+  "selected_family": "Liberation Serif",
+  "fonts": [
+    {
+      "style": "Regular",
+      "font_file": "/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf",
+      "font_sha256": "9caef765d2e891c10dd73658894f01e660fe0c1c83e0bda7d6edf561d8f623d4",
+      "name_records": {
+        "1": [
+          "Liberation Serif"
+        ],
+        "2": [
+          "Regular"
+        ],
+        "5": [
+          "Version 2.1.5"
+        ],
+        "13": [
+          "Licensed under the SIL Open Font License, Version 1.1"
+        ],
+        "14": [
+          "http://scripts.sil.org/OFL"
+        ]
+      },
+      "missing_required_characters": [],
+      "glyph_mapping": {
+        "U+0412": "uni0412",
+        "U+0417": "uni0417",
+        "U+041A": "uni041A",
+        "U+041D": "uni041D",
+        "U+041E": "uni041E",
+        "U+041F": "uni041F",
+        "U+0421": "uni0421",
+        "U+0423": "uni0423",
+        "U+0430": "uni0430",
+        "U+0431": "uni0431",
+        "U+0432": "uni0432",
+        "U+0433": "uni0433",
+        "U+0435": "uni0435",
+        "U+0436": "uni0436",
+        "U+0437": "uni0437",
+        "U+0438": "uni0438",
+        "U+0439": "uni0439",
+        "U+043A": "uni043A",
+        "U+043B": "uni043B",
+        "U+043C": "uni043C",
+        "U+043D": "uni043D",
+        "U+043E": "uni043E",
+        "U+043F": "uni043F",
+        "U+0440": "uni0440",
+        "U+0441": "uni0441",
+        "U+0442": "uni0442",
+        "U+0445": "uni0445",
+        "U+0447": "uni0447",
+        "U+044A": "uni044A",
+        "U+044B": "uni044B",
+        "U+044F": "uni044F",
+        "U+0456": "uni0456",
+        "U+0463": "uni0463"
+      }
+    },
+    {
+      "style": "Italic",
+      "font_file": "/usr/share/fonts/truetype/liberation/LiberationSerif-Italic.ttf",
+      "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+      "name_records": {
+        "1": [
+          "Liberation Serif"
+        ],
+        "2": [
+          "Italic"
+        ],
+        "5": [
+          "Version 2.1.5"
+        ],
+        "13": [
+          "Licensed under the SIL Open Font License, Version 1.1"
+        ],
+        "14": [
+          "http://scripts.sil.org/OFL"
+        ]
+      },
+      "missing_required_characters": [],
+      "glyph_mapping": {
+        "U+0412": "uni0412",
+        "U+0417": "uni0417",
+        "U+041A": "uni041A",
+        "U+041D": "uni041D",
+        "U+041E": "uni041E",
+        "U+041F": "uni041F",
+        "U+0421": "uni0421",
+        "U+0423": "uni0423",
+        "U+0430": "uni0430",
+        "U+0431": "uni0431",
+        "U+0432": "uni0432",
+        "U+0433": "uni0433",
+        "U+0435": "uni0435",
+        "U+0436": "uni0436",
+        "U+0437": "uni0437",
+        "U+0438": "uni0438",
+        "U+0439": "uni0439",
+        "U+043A": "uni043A",
+        "U+043B": "uni043B",
+        "U+043C": "uni043C",
+        "U+043D": "uni043D",
+        "U+043E": "uni043E",
+        "U+043F": "uni043F",
+        "U+0440": "uni0440",
+        "U+0441": "uni0441",
+        "U+0442": "uni0442",
+        "U+0445": "uni0445",
+        "U+0447": "uni0447",
+        "U+044A": "uni044A",
+        "U+044B": "uni044B",
+        "U+044F": "uni044F",
+        "U+0456": "uni0456",
+        "U+0463": "uni0463"
+      }
+    },
+    {
+      "style": "Bold",
+      "font_file": "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf",
+      "font_sha256": "443a4dbd694b6e4689925947b456e0532e10b19c90fa32eb39ea6c2cd9db9ebd",
+      "name_records": {
+        "1": [
+          "Liberation Serif"
+        ],
+        "2": [
+          "Bold"
+        ],
+        "5": [
+          "Version 2.1.5"
+        ],
+        "13": [
+          "Licensed under the SIL Open Font License, Version 1.1"
+        ],
+        "14": [
+          "http://scripts.sil.org/OFL"
+        ]
+      },
+      "missing_required_characters": [],
+      "glyph_mapping": {
+        "U+0412": "uni0412",
+        "U+0417": "uni0417",
+        "U+041A": "uni041A",
+        "U+041D": "uni041D",
+        "U+041E": "uni041E",
+        "U+041F": "uni041F",
+        "U+0421": "uni0421",
+        "U+0423": "uni0423",
+        "U+0430": "uni0430",
+        "U+0431": "uni0431",
+        "U+0432": "uni0432",
+        "U+0433": "uni0433",
+        "U+0435": "uni0435",
+        "U+0436": "uni0436",
+        "U+0437": "uni0437",
+        "U+0438": "uni0438",
+        "U+0439": "uni0439",
+        "U+043A": "uni043A",
+        "U+043B": "uni043B",
+        "U+043C": "uni043C",
+        "U+043D": "uni043D",
+        "U+043E": "uni043E",
+        "U+043F": "uni043F",
+        "U+0440": "uni0440",
+        "U+0441": "uni0441",
+        "U+0442": "uni0442",
+        "U+0445": "uni0445",
+        "U+0447": "uni0447",
+        "U+044A": "uni044A",
+        "U+044B": "uni044B",
+        "U+044F": "uni044F",
+        "U+0456": "uni0456",
+        "U+0463": "uni0463"
+      }
+    },
+    {
+      "style": "Bold Italic",
+      "font_file": "/usr/share/fonts/truetype/liberation/LiberationSerif-BoldItalic.ttf",
+      "font_sha256": "4b2635d2ec4d992373dcae577c742a98ecfd841ffc1b8a103b5f10db163dbc7a",
+      "name_records": {
+        "1": [
+          "Liberation Serif"
+        ],
+        "2": [
+          "Bold Italic"
+        ],
+        "5": [
+          "Version 2.1.5"
+        ],
+        "13": [
+          "Licensed under the SIL Open Font License, Version 1.1"
+        ],
+        "14": [
+          "http://scripts.sil.org/OFL"
+        ]
+      },
+      "missing_required_characters": [],
+      "glyph_mapping": {
+        "U+0412": "uni0412",
+        "U+0417": "uni0417",
+        "U+041A": "uni041A",
+        "U+041D": "uni041D",
+        "U+041E": "uni041E",
+        "U+041F": "uni041F",
+        "U+0421": "uni0421",
+        "U+0423": "uni0423",
+        "U+0430": "uni0430",
+        "U+0431": "uni0431",
+        "U+0432": "uni0432",
+        "U+0433": "uni0433",
+        "U+0435": "uni0435",
+        "U+0436": "uni0436",
+        "U+0437": "uni0437",
+        "U+0438": "uni0438",
+        "U+0439": "uni0439",
+        "U+043A": "uni043A",
+        "U+043B": "uni043B",
+        "U+043C": "uni043C",
+        "U+043D": "uni043D",
+        "U+043E": "uni043E",
+        "U+043F": "uni043F",
+        "U+0440": "uni0440",
+        "U+0441": "uni0441",
+        "U+0442": "uni0442",
+        "U+0445": "uni0445",
+        "U+0447": "uni0447",
+        "U+044A": "uni044A",
+        "U+044B": "uni044B",
+        "U+044F": "uni044F",
+        "U+0456": "uni0456",
+        "U+0463": "uni0463"
+      }
+    }
+  ],
+  "scope_limit": "Cmap coverage establishes that actual vector glyphs are available. It is not a rendered-page review; final source and rendered checks follow the notation stage. Font files are installed runtime dependencies and will not be included in any deliverable ZIP.",
+  "applied_UTC": "2026-12-14T13:45:39.946835+00:00",
+  "applied_switches": [
+    {
+      "file": "original-language/volume-VIII/parts/06_grundlagen/source.tex",
+      "line": 21,
+      "before": "\\newfontfamily\\CyrillicFont{Times New Roman}",
+      "proposed_after": "\\newfontfamily\\CyrillicFont{Liberation Serif}",
+      "raw_source_sha256": "4fe4a8cd438b7edc081d651717ce37224421027681a9aff9aa766cb3571b586c",
+      "after_sha256": "affbfbdf6c42a768f235f44ca8ef9c734c7034cc0f693f2fbfacb469df20e7f7",
+      "bytes_before": 4180,
+      "bytes_after": 4181,
+      "all_other_bytes_preserved": true
+    },
+    {
+      "file": "original-language/volume-VIII/parts/07_situs/source.tex",
+      "line": 21,
+      "before": "\\newfontfamily\\CyrillicFont{Times New Roman}",
+      "proposed_after": "\\newfontfamily\\CyrillicFont{Liberation Serif}",
+      "raw_source_sha256": "675150f1c94cb74c6077dbfdc2356cfaffd6af9b13b7425b23f86b091d38532c",
+      "after_sha256": "ddf94c625062557917d15d28bad8fe4532f4ec7bea8c5257b64f8e6a0bbcc917",
+      "bytes_before": 1837,
+      "bytes_after": 1838,
+      "all_other_bytes_preserved": true
+    },
+    {
+      "file": "original-language/volume-VIII/parts/08_elementare_geometrie/source.tex",
+      "line": 20,
+      "before": "\\newfontfamily\\CyrillicFont{Times New Roman}",
+      "proposed_after": "\\newfontfamily\\CyrillicFont{Liberation Serif}",
+      "raw_source_sha256": "b58af919b073f62a00c617026162167338e8d6c74e75fdb2e6157dd97440f712",
+      "after_sha256": "6383bdd91e9ee3230703315fd80e4a9e0e5d64f57f80757b5223ac4ec90275fb",
+      "bytes_before": 1786,
+      "bytes_after": 1787,
+      "all_other_bytes_preserved": true
+    },
+    {
+      "file": "original-language/volume-VIII/parts/09_complexe_geometrie/source.tex",
+      "line": 20,
+      "before": "\\newfontfamily\\CyrillicFont{Times New Roman}",
+      "proposed_after": "\\newfontfamily\\CyrillicFont{Liberation Serif}",
+      "raw_source_sha256": "b69fc82816bc6133ee83404cd893b1eb6b7f50316172f727900c2ffee91b98e8",
+      "after_sha256": "70dbf4128ea5fe441c801cdda72b1e7580f1c1de3dcaa2a5b4acdf48614d997c",
+      "bytes_before": 3179,
+      "bytes_after": 3180,
+      "all_other_bytes_preserved": true
+    },
+    {
+      "file": "original-language/volume-VIII/parts/10_krumme_flaechen/source.tex",
+      "line": 20,
+      "before": "\\newfontfamily\\CyrillicFont{Times New Roman}",
+      "proposed_after": "\\newfontfamily\\CyrillicFont{Liberation Serif}",
+      "raw_source_sha256": "1a5d0dd943ee0438df47e27a1206846d22f8dbbfba857b87f77a5ce4636c4556",
+      "after_sha256": "8db16f0fb0c31c88f105f480f717441df6ef5d4a6062c9abbee5e2e9b2024262",
+      "bytes_before": 4347,
+      "bytes_after": 4348,
+      "all_other_bytes_preserved": true
+    }
+  ]
+}

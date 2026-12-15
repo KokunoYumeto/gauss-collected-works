@@ -1022,5 +1022,14 @@
     "subject": "Arithmetik und Algebra, Analysis und Numerisches Rechnen, Wahrscheinlichkeitsrechnung, Grundlagen der Geometrie, Geometria Situs, Elementare Geometrie, Komplexe Größen in der Geometrie, Theorie der krummen Flächen",
     "keywords": "Gauss, collected works, Volume VIII, LaTeX",
     "creator": "LaTeX; PyMuPDF"
-  }
+  },
+  "editorial_appendices": [
+    {
+      "id": "c4_editorial_references",
+      "directory": "editorial_references",
+      "title": "Literaturverzeichnis",
+      "main": "source.tex",
+      "pdf": "build/source.pdf"
+    }
+  ]
 }

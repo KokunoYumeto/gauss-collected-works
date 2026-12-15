@@ -125,7 +125,7 @@ GAUSS_STANDARD_CHECK_C2 — restored GAUSS_STANDARD_CHECK_checkpoint_09.zip, 60,
 
 # Gauss · Werke · Edition files, 13 December 2026
 
-**Phase 1 is open in Volume I. No volume is released.** The newest Drive package was [checkpoint 09](https://drive.google.com/file/d/1MshE7c4PqqNQqo3GgFiEdXoN89yQ6XSO/view). The attached copy was identical. The 1,910 member hashes and the 13,541 entries of the supplied input manifest verified. The original message 001 and its three supporting files had already been applied. Their glossary method remains in force. No later unincorporated message was located. See TELEGRAM_INTAKE.tsv and analysis/c2_root/verification.log.
+**Phase 1 is open in Volume I. No volume is released.** The newest Drive package was [checkpoint 09]([private Drive location]). The attached copy was identical. The 1,910 member hashes and the 13,541 entries of the supplied input manifest verified. The original message 001 and its three supporting files had already been applied. Their glossary method remains in force. No later unincorporated message was located. See TELEGRAM_INTAKE.tsv and analysis/c2_root/verification.log.
 
 ## Scope of the evidence
 

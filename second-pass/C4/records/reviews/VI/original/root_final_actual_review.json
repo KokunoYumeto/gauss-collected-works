@@ -1,0 +1,804 @@
+{
+  "volume": "VI",
+  "edition": "original",
+  "worker": "root_final",
+  "PDF": "builds/VI/original/VI_original.pdf",
+  "PDF SHA-256": "883171e250d76d48f44bb98d9c8e29a6a5353a133c7735f79f2779ec791803c0",
+  "scope": "Only the listed actually opened PDF and native images are credited. Findings concern the selected marked regions and confer no whole-page reading credit.",
+  "readings": [
+    {
+      "source leaf": 16,
+      "actual PDF images": [
+        {
+          "source leaf": 16,
+          "PDF page": 15,
+          "clip points": [
+            43.0,
+            312.96002197265625,
+            425.0,
+            588.9600219726562
+          ],
+          "image": "reviews/VI/original/s0016_pdf0015_band02.png",
+          "SHA-256": "823ace7fe51ef344b33094f37ce67b43a21ce5405033a284a1b152cf17ec12a9",
+          "width": 1592,
+          "height": 1150
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI016-native-locator-3-right.png",
+          "SHA-256": "bb1dc5e505bfb0569331407522c469f4fc6f675b3680495c789410f65ebf1f5a"
+        }
+      ],
+      "prior actual native receipts": [],
+      "finding": "Final rebuilt mean longitude is \\(89^{0}\\,20^{\\prime}\\,34^{\\prime\\prime}48\\), with the last digit showing two closed lobes. This agrees with the reopened principal line. The adjacent anomaly \\(328^{0}\\,20^{\\prime}\\,55^{\\prime\\prime}20\\) and the displayed double-prime groups remain legible. A0019 rendered correction confirmed.",
+      "recorded UTC": "2026-12-13T23:35:28+00:00"
+    },
+    {
+      "source leaf": 228,
+      "actual PDF images": [
+        {
+          "source leaf": 228,
+          "PDF page": 250,
+          "clip points": [
+            43.0,
+            40,
+            425.0,
+            316.0
+          ],
+          "image": "reviews/VI/original/s0228_pdf0250_band01.png",
+          "SHA-256": "91519fd09080f93c6d9065097d5071e3a2fd19ed96f2b89cf6d460d1e61ed695",
+          "width": 1592,
+          "height": 1151
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G031/VI228-ceres-contour-detail.png",
+          "SHA-256": "52fef753947ef89b98113297481f0edde9d36ab5a5c602d1918dd446542d7f5d"
+        }
+      ],
+      "prior actual native receipts": [],
+      "finding": "Final rebuilt Ceres contour has its upper C opening to the right and its crossed vertical stem at the right side, agreeing with the reopened principal detail. The reflected token sits on the original text baseline, followed by the complete ephemeris sentence. A0022 rendered reflection confirmed.",
+      "recorded UTC": "2026-12-13T23:35:28+00:00"
+    },
+    {
+      "source leaf": 157,
+      "actual PDF images": [
+        {
+          "source leaf": 157,
+          "PDF page": 156,
+          "clip points": [
+            43.0,
+            48.96002197265625,
+            425.0,
+            324.96002197265625
+          ],
+          "image": "reviews/VI/original/s0157_pdf0156_band01.png",
+          "SHA-256": "5a93479544e41c1dcd59913f8782c4f03594fe7447deb1dd9eb6baa841438ea7",
+          "width": 1592,
+          "height": 1150
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI157-native-locator-1-left.png",
+          "SHA-256": "420d158770d5010da461b60dfddf06a1101ba74e105ad752950186b703fa9d41"
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI157-native-locator-1-right.png",
+          "SHA-256": "3002311c5109dbffdb114920a8cc0b0c3e884b03e050b39cc9f7ee53cc659686"
+        }
+      ],
+      "prior actual native receipts": [],
+      "finding": "Both final A0020 forms have the upper curl and closed lower bowl seen in the reopened principal scan: the third angle-definition row \\(\\varbeta\\), and the displayed \\(\\delta=\\rho\\cos\\varbeta\\). The table rules, adjacent Latin letters, and single prime following \\(r\\) remain separate and legible. Two of the article’s31 corrected beta positions checked here.",
+      "recorded UTC": "2026-12-13T23:35:49+00:00"
+    },
+    {
+      "source leaf": 154,
+      "actual PDF images": [
+        {
+          "source leaf": 154,
+          "PDF page": 153,
+          "clip points": [
+            43.0,
+            48.96002197265625,
+            425.0,
+            324.96002197265625
+          ],
+          "image": "reviews/VI/original/s0154_pdf0153_band01.png",
+          "SHA-256": "019c65109a04fe088fde752228c924e7c1e1306e8c48902c119fbb8d1ebfdec0",
+          "width": 1592,
+          "height": 1150
+        },
+        {
+          "source leaf": 154,
+          "PDF page": 153,
+          "clip points": [
+            43.0,
+            312.96002197265625,
+            425.0,
+            588.9600219726562
+          ],
+          "image": "reviews/VI/original/s0154_pdf0153_band02.png",
+          "SHA-256": "d174e224cf99c8cfb5b6f7ebf9d47558da29e90e1bfe8dde8f4581f25b2d68e2",
+          "width": 1592,
+          "height": 1150
+        },
+        {
+          "source leaf": 154,
+          "PDF page": 153,
+          "clip points": [
+            43.0,
+            576.9600219726562,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/original/s0154_pdf0153_band03.png",
+          "SHA-256": "72345d032d4b480f764cfb0311d965541b4a09c55440dd7147c8b2c4bbc49454",
+          "width": 1592,
+          "height": 288
+        },
+        {
+          "source leaf": 154,
+          "PDF page": 154,
+          "clip points": [
+            43.0,
+            40,
+            425.0,
+            84.96002197265625
+          ],
+          "image": "reviews/VI/original/s0154_pdf0154_band01.png",
+          "SHA-256": "c19937a676aec8b8169a91881df816f737eec3d24a3350857332fd9cadf5099f",
+          "width": 1592,
+          "height": 188
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI154-native-locator-2-left.png",
+          "SHA-256": "5d59b916ae1c8af9048a74f7b2f4a591bd6a5c626c13681309ddfb9d1a89e098",
+          "box": [
+            0,
+            1250,
+            1450,
+            2550
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI154-native-locator-2-right.png",
+          "SHA-256": "40854219546c821bf53bbeb399925a023de8f70efee78cfd9d142cdb3b880604",
+          "box": [
+            1350,
+            1250,
+            2768,
+            2550
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI154-native-locator-3-left.png",
+          "SHA-256": "9054f458be980f9eb290c4aca49fad083946a3822a3338264a9b626a5e39d52c",
+          "box": [
+            0,
+            2500,
+            1450,
+            3824
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI154-native-locator-3-right.png",
+          "SHA-256": "913fabae020250b6852edcd907b70b78ec508cf49cc77828663baf1b743791aa",
+          "box": [
+            1350,
+            2500,
+            2768,
+            3824
+          ]
+        }
+      ],
+      "prior actual native receipts": [],
+      "finding": "All five changed positions have the curled upper stroke and closed lower bowl in the native print and final PDF: two in the linear-form prose and three in the displayed differences. The forms \\(\\varbeta\\), \\(\\varbeta^{\\prime}\\), and \\(\\varbeta^{\\prime\\prime}\\) retain separate prime strokes. The four final bands include the complete formula context, a blank lower strip and the following running head; no collision or clipping of the changed forms is visible.",
+      "recorded UTC": "2026-12-14T05:12:38.591300+00:00",
+      "read by": "GPT-6 Astra, ChatGPT Pro mode, GAUSS_STANDARD_CHECK_C4, worker root",
+      "run": "GAUSS_STANDARD_CHECK_C4",
+      "new A0020 positions compared": 5
+    },
+    {
+      "source leaf": 157,
+      "actual PDF images": [
+        {
+          "source leaf": 157,
+          "PDF page": 156,
+          "clip points": [
+            43.0,
+            312.96002197265625,
+            425.0,
+            588.9600219726562
+          ],
+          "image": "reviews/VI/original/s0157_pdf0156_band02.png",
+          "SHA-256": "f7ebbb258eac5ef3e36639b856d2b01c4c11b55ca3e851920faf25ad5ae37202",
+          "width": 1592,
+          "height": 1150
+        },
+        {
+          "source leaf": 157,
+          "PDF page": 156,
+          "clip points": [
+            43.0,
+            576.9600219726562,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/original/s0157_pdf0156_band03.png",
+          "SHA-256": "bb2d208e971ce45fa7ce9a01e05b0fc1c125ee240d8096f31dbdd2429fdcaac5",
+          "width": 1592,
+          "height": 288
+        },
+        {
+          "source leaf": 157,
+          "PDF page": 157,
+          "clip points": [
+            43.0,
+            40,
+            425.0,
+            84.96002197265625
+          ],
+          "image": "reviews/VI/original/s0157_pdf0157_band01.png",
+          "SHA-256": "1e26c0f8fe282e583f17ffdfdcc51063cdcad74150352e9fbe8b494a20ccc95d",
+          "width": 1592,
+          "height": 188
+        }
+      ],
+      "actual native images": [],
+      "prior actual native receipts": [
+        "reviews/VI/original/root_final_actual_review.json: C3 source157 row"
+      ],
+      "finding": "The two changed \\(\\varbeta\\) positions remain covered by C3 root_final’s recorded final native/PDF comparison of band 01. C4 additionally opened the remaining three new bands: the coordinate equations, the triangle-area paragraph, the blank lower strip and the following running head. Their notation is legible with separate primes; this supplementary layout view does not add another native reading or duplicate the two beta checks.",
+      "recorded UTC": "2026-12-14T05:12:38.591300+00:00",
+      "read by": "GPT-6 Astra, ChatGPT Pro mode, GAUSS_STANDARD_CHECK_C4, worker root",
+      "run": "GAUSS_STANDARD_CHECK_C4",
+      "new A0020 positions compared": 0
+    },
+    {
+      "source leaf": 159,
+      "actual PDF images": [
+        {
+          "source leaf": 159,
+          "PDF page": 158,
+          "clip points": [
+            43.0,
+            48.96002197265625,
+            425.0,
+            324.96002197265625
+          ],
+          "image": "reviews/VI/original/s0159_pdf0158_band01.png",
+          "SHA-256": "00cdaa235964da8c100626242ae9364ab4cb0f8be3147d50cf64a5e9c19d4aa8",
+          "width": 1592,
+          "height": 1150
+        },
+        {
+          "source leaf": 159,
+          "PDF page": 158,
+          "clip points": [
+            43.0,
+            312.96002197265625,
+            425.0,
+            588.9600219726562
+          ],
+          "image": "reviews/VI/original/s0159_pdf0158_band02.png",
+          "SHA-256": "0361ef5f4aa0d40dd04df07bb72af05967c31ad5e2641679bc5ce9ac018e304e",
+          "width": 1592,
+          "height": 1150
+        },
+        {
+          "source leaf": 159,
+          "PDF page": 158,
+          "clip points": [
+            43.0,
+            576.9600219726562,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/original/s0159_pdf0158_band03.png",
+          "SHA-256": "72345d032d4b480f764cfb0311d965541b4a09c55440dd7147c8b2c4bbc49454",
+          "width": 1592,
+          "height": 288
+        },
+        {
+          "source leaf": 159,
+          "PDF page": 159,
+          "clip points": [
+            43.0,
+            40,
+            425.0,
+            84.96002197265625
+          ],
+          "image": "reviews/VI/original/s0159_pdf0159_band01.png",
+          "SHA-256": "133f9edb803899d15f75336e2cf6f872a4719528a9c3c46bb6beca21dd9310fb",
+          "width": 1592,
+          "height": 188
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI159-native-locator-2-left.png",
+          "SHA-256": "fe610eeecdfe97f26a632d9a9c71343f28b740f0792ae07cc2c6eaf6a46e276b",
+          "box": [
+            0,
+            1250,
+            1450,
+            2550
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI159-native-locator-2-right.png",
+          "SHA-256": "9ef226529cc000835310bf43df8bcaf2a35f44cf5d5adfc8012fcef473e35a50",
+          "box": [
+            1350,
+            1250,
+            2768,
+            2550
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI159-native-locator-3-left.png",
+          "SHA-256": "4fb347a6f98087fdb30536db9d4d268849191cac8ee3a5be573981c906739204",
+          "box": [
+            0,
+            2500,
+            1450,
+            3824
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI159-native-locator-3-right.png",
+          "SHA-256": "e1b13ea9b73985307a7e72181f6c273bc82d363146c2cc046dba42faf39937ad",
+          "box": [
+            1350,
+            2500,
+            2768,
+            3824
+          ]
+        }
+      ],
+      "prior actual native receipts": [],
+      "finding": "The final two bracket expansions show five curled beta forms, with the sixth in the following prose. In the first expansion the sequence is \\(\\varbeta,\\varbeta^{\\prime},\\varbeta^{\\prime\\prime}\\); in the second it is \\(\\varbeta,B,\\varbeta^{\\prime\\prime}\\). The native bands preserve that same distinction between lowercase curled beta and uppercase \\(B\\). The sixth prose \\(\\varbeta\\) is complete before the continuation. Table rules and adjacent brackets remain separate in the rendered context.",
+      "recorded UTC": "2026-12-14T05:12:38.591300+00:00",
+      "read by": "GPT-6 Astra, ChatGPT Pro mode, GAUSS_STANDARD_CHECK_C4, worker root",
+      "run": "GAUSS_STANDARD_CHECK_C4",
+      "new A0020 positions compared": 6
+    },
+    {
+      "source leaf": 160,
+      "actual PDF images": [
+        {
+          "source leaf": 160,
+          "PDF page": 159,
+          "clip points": [
+            43.0,
+            48.96002197265625,
+            425.0,
+            324.96002197265625
+          ],
+          "image": "reviews/VI/original/s0160_pdf0159_band01.png",
+          "SHA-256": "666854c7977672cf1eba14437a82e1d5a9559efd644a76cc55df862fa574b2d0",
+          "width": 1592,
+          "height": 1150
+        },
+        {
+          "source leaf": 160,
+          "PDF page": 159,
+          "clip points": [
+            43.0,
+            312.96002197265625,
+            425.0,
+            588.9600219726562
+          ],
+          "image": "reviews/VI/original/s0160_pdf0159_band02.png",
+          "SHA-256": "3b1da554dc9e63177b4a442cc26cd3daf101fd3f510d9be63442924048213323",
+          "width": 1592,
+          "height": 1150
+        },
+        {
+          "source leaf": 160,
+          "PDF page": 159,
+          "clip points": [
+            43.0,
+            576.9600219726562,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/original/s0160_pdf0159_band03.png",
+          "SHA-256": "7200fc41ffa572884070ac44d702716e46cfd28bbcd54b12e3fc08a4c968848a",
+          "width": 1592,
+          "height": 288
+        },
+        {
+          "source leaf": 160,
+          "PDF page": 160,
+          "clip points": [
+            43.0,
+            40,
+            425.0,
+            84.96002197265625
+          ],
+          "image": "reviews/VI/original/s0160_pdf0160_band01.png",
+          "SHA-256": "f418bd3debd9e989914e51a7a876d2661284fbbb17dc86944dcc69152873efe1",
+          "width": 1592,
+          "height": 188
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI160-native-locator-1-left.png",
+          "SHA-256": "eebe75759f9bbc4b318f701a5c999cef5bddc20ab98d45166b08cba33dbfc8b3",
+          "box": [
+            0,
+            0,
+            1450,
+            1300
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI160-native-locator-1-right.png",
+          "SHA-256": "8a1d53d818f32fa02575973a456359a24224443cf2f4406af5fae46f7fd1503a",
+          "box": [
+            1350,
+            0,
+            2768,
+            1300
+          ]
+        }
+      ],
+      "prior actual native receipts": [],
+      "finding": "The opening native line and final PDF both show \\(\\varbeta^{\\prime},\\varbeta^{\\prime\\prime}\\), each with an upper curl, a closed bowl and separate raised prime strokes. The following uppercase \\(B,B^{\\prime},B^{\\prime\\prime}\\) remains distinct. The other new bands show legible four-equation layout, the historical footnote and the continuation heading; no layout fault at the changed line is visible.",
+      "recorded UTC": "2026-12-14T05:12:38.591300+00:00",
+      "read by": "GPT-6 Astra, ChatGPT Pro mode, GAUSS_STANDARD_CHECK_C4, worker root",
+      "run": "GAUSS_STANDARD_CHECK_C4",
+      "new A0020 positions compared": 2
+    },
+    {
+      "source leaf": 162,
+      "actual PDF images": [
+        {
+          "source leaf": 162,
+          "PDF page": 161,
+          "clip points": [
+            43.0,
+            48.96002197265625,
+            425.0,
+            324.96002197265625
+          ],
+          "image": "reviews/VI/original/s0162_pdf0161_band01.png",
+          "SHA-256": "e8d934f3de9fa65b0b6341ff7d8619572ee52e794fd3f7cc94534c5581678a43",
+          "width": 1592,
+          "height": 1150
+        },
+        {
+          "source leaf": 162,
+          "PDF page": 161,
+          "clip points": [
+            43.0,
+            312.96002197265625,
+            425.0,
+            588.9600219726562
+          ],
+          "image": "reviews/VI/original/s0162_pdf0161_band02.png",
+          "SHA-256": "ebac540a0e0cbe668450a638280c31b616742069b3f8706abd6f2bf8a9105612",
+          "width": 1592,
+          "height": 1150
+        },
+        {
+          "source leaf": 162,
+          "PDF page": 161,
+          "clip points": [
+            43.0,
+            576.9600219726562,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/original/s0162_pdf0161_band03.png",
+          "SHA-256": "a1150a330b8ceeeb887d9e53775fea1be8fd7cd7e3a51c7ae1b0d81d6e6cbbb3",
+          "width": 1592,
+          "height": 288
+        },
+        {
+          "source leaf": 162,
+          "PDF page": 162,
+          "clip points": [
+            43.0,
+            40,
+            425.0,
+            84.96002197265625
+          ],
+          "image": "reviews/VI/original/s0162_pdf0162_band01.png",
+          "SHA-256": "25d64f0086cde6ef86aa5a94dc397b1870a223e118a28553db08c80990d39307",
+          "width": 1592,
+          "height": 188
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI162-native-locator-1-left.png",
+          "SHA-256": "dd0d3be8aef44401ef23820b4c159d34b7fd25250188c992e74fb7dd601ef0b2",
+          "box": [
+            0,
+            0,
+            1450,
+            1300
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI162-native-locator-1-right.png",
+          "SHA-256": "5edba4d2fcaea3d81c3a283249007b7e64882eb9e2d554c3a67d617433b5c5d1",
+          "box": [
+            1350,
+            0,
+            2768,
+            1300
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI162-native-locator-2-left.png",
+          "SHA-256": "6ab851b03cd06a8a8e2eb5345fb2f768ff1d94c5bcbb4f284bd9b1eb9fd41b4d",
+          "box": [
+            0,
+            1250,
+            1450,
+            2550
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI162-native-locator-2-right.png",
+          "SHA-256": "c858e2422d5828b88766111fabcfa4d84f4fb3d997c0cdc860fb166c786ddd11",
+          "box": [
+            1350,
+            1250,
+            2768,
+            2550
+          ]
+        }
+      ],
+      "prior actual native receipts": [],
+      "finding": "The native and final quotient both show four curled beta forms: \\(\\varbeta\\) and \\(\\varbeta^{\\prime}\\) in the numerator, \\(\\varbeta^{\\prime}\\) and \\(\\varbeta^{\\prime\\prime}\\) in the denominator. The minus strokes, fraction bar and following ratio of time differences remain separate. The remaining new bands contain the continuation equations and historical note with no clipping of their displayed mathematics.",
+      "recorded UTC": "2026-12-14T05:12:38.591300+00:00",
+      "read by": "GPT-6 Astra, ChatGPT Pro mode, GAUSS_STANDARD_CHECK_C4, worker root",
+      "run": "GAUSS_STANDARD_CHECK_C4",
+      "new A0020 positions compared": 4
+    },
+    {
+      "source leaf": 164,
+      "actual PDF images": [
+        {
+          "source leaf": 164,
+          "PDF page": 163,
+          "clip points": [
+            43.0,
+            48.96002197265625,
+            425.0,
+            324.96002197265625
+          ],
+          "image": "reviews/VI/original/s0164_pdf0163_band01.png",
+          "SHA-256": "0784e4541e4fb4f01037c31c6bc321b02c0d6bf8ad45cc84a19597d06d567772",
+          "width": 1592,
+          "height": 1150
+        },
+        {
+          "source leaf": 164,
+          "PDF page": 163,
+          "clip points": [
+            43.0,
+            312.96002197265625,
+            425.0,
+            588.9600219726562
+          ],
+          "image": "reviews/VI/original/s0164_pdf0163_band02.png",
+          "SHA-256": "81a2d53c2661aa338b34ec6f395aaaffa98940dcf0db0039b08fcd14ae20bdab",
+          "width": 1592,
+          "height": 1150
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI164-native-locator-1-left.png",
+          "SHA-256": "98692d79270c14d8181a70318f115b29752d0c27ccd0d00570a00b849028e9d5",
+          "box": [
+            0,
+            0,
+            1450,
+            1300
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI164-native-locator-1-right.png",
+          "SHA-256": "cd6f467fc2cc14188fada0f6415d4d860e82bbb5e5ff714b3bd676306357dd79",
+          "box": [
+            1350,
+            0,
+            2768,
+            1300
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI164-native-locator-2-left.png",
+          "SHA-256": "5a5f8cbaae1e4967388d745ce51b94d5d79b84130443b1b5917e8ffe107752a1",
+          "box": [
+            0,
+            1250,
+            1450,
+            2550
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI164-native-locator-2-right.png",
+          "SHA-256": "d50c325b06eba170442c4c2b8686429a7fffbb26dfe642e883cd4850a8327d06",
+          "box": [
+            1350,
+            1250,
+            2768,
+            2550
+          ]
+        }
+      ],
+      "prior actual native receipts": [],
+      "finding": "The five curled beta forms in the upper quotient agree with the native print: numerator \\(\\varbeta^{\\prime},\\varbeta,\\varbeta^{\\prime\\prime}\\), denominator \\(\\varbeta,\\varbeta^{\\prime\\prime}\\). The sixth under the barless radical is \\(\\varbeta^{\\prime2}\\), with the prime and raised \\(2\\) both visible and distinct. The other changed generated band contains continuation prose and the logarithmic relation; its lines remain legible and do not collide.",
+      "recorded UTC": "2026-12-14T05:12:38.591300+00:00",
+      "read by": "GPT-6 Astra, ChatGPT Pro mode, GAUSS_STANDARD_CHECK_C4, worker root",
+      "run": "GAUSS_STANDARD_CHECK_C4",
+      "new A0020 positions compared": 6
+    },
+    {
+      "source leaf": 168,
+      "actual PDF images": [
+        {
+          "source leaf": 168,
+          "PDF page": 167,
+          "clip points": [
+            43.0,
+            48.96002197265625,
+            425.0,
+            324.96002197265625
+          ],
+          "image": "reviews/VI/original/s0168_pdf0167_band01.png",
+          "SHA-256": "5f28ea39232069309f3d212502d17587f1ea0f55a340fdfa4c866ea969eee730",
+          "width": 1592,
+          "height": 1150
+        },
+        {
+          "source leaf": 168,
+          "PDF page": 167,
+          "clip points": [
+            43.0,
+            312.96002197265625,
+            425.0,
+            588.9600219726562
+          ],
+          "image": "reviews/VI/original/s0168_pdf0167_band02.png",
+          "SHA-256": "a077a7cb8940635d0fa9a12882e5a4dbd5e09dd6bc4684aefb9200ee82f9b57e",
+          "width": 1592,
+          "height": 1150
+        },
+        {
+          "source leaf": 168,
+          "PDF page": 167,
+          "clip points": [
+            43.0,
+            576.9600219726562,
+            425.0,
+            646.0
+          ],
+          "image": "reviews/VI/original/s0168_pdf0167_band03.png",
+          "SHA-256": "c1ca5b910cd3e3b2afe109b6dcb1184285b8dbfb88ae12394d1c799b2f9d7a29",
+          "width": 1592,
+          "height": 288
+        }
+      ],
+      "actual native images": [
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI168-native-locator-2-left.png",
+          "SHA-256": "9d2a61004d9959f78cf5146976c306aceb897f722e093af6da8cd227d1149dcf",
+          "box": [
+            0,
+            1250,
+            1450,
+            2550
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI168-native-locator-2-right.png",
+          "SHA-256": "774006af2b578e34e3fca640b3776a054c14655d4dfe701ce9e6adc52ca5f631",
+          "box": [
+            1350,
+            1250,
+            2768,
+            2550
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI168-native-locator-3-left.png",
+          "SHA-256": "393ffa34757f520c97c0c28b3c1ea60636b0a016dd3e0fe76ee02dd3b5ce608a",
+          "box": [
+            0,
+            2500,
+            1450,
+            3824
+          ]
+        },
+        {
+          "image": "knowledge/CHEATSHEET/cases/G030/VI168-native-locator-3-right.png",
+          "SHA-256": "bd2146e9728a6e6a549e4de131cb2ed53a71109724fa2e1c70eaf246e19638c8",
+          "box": [
+            1350,
+            2500,
+            2768,
+            3824
+          ]
+        }
+      ],
+      "prior actual native receipts": [],
+      "finding": "All six native curled beta forms agree with the final PDF: two \\(\\varbeta^{\\prime}\\) forms in the latitude prose, \\(\\varbeta,\\varbeta^{\\prime},\\varbeta^{\\prime\\prime}\\) in the observation array, and one \\(\\varbeta^{\\prime}\\) in the following sentence. The array’s second correction retains its separate Fraktur \\(\\mathfrak B\\), minus sign and prime. The surrounding article heading, Pallas sign and paragraph transitions remain legible.",
+      "recorded UTC": "2026-12-14T05:12:38.591300+00:00",
+      "read by": "GPT-6 Astra, ChatGPT Pro mode, GAUSS_STANDARD_CHECK_C4, worker root",
+      "run": "GAUSS_STANDARD_CHECK_C4",
+      "new A0020 positions compared": 6
+    }
+  ],
+  "source leaves": [
+    16,
+    154,
+    157,
+    159,
+    160,
+    162,
+    164,
+    168,
+    228
+  ],
+  "actual PDF image count": 27,
+  "actual native image count": 26,
+  "C4 completion": {
+    "recorded UTC": "2026-12-14T05:12:38.591300+00:00",
+    "worker": "GPT-6 Astra, ChatGPT Pro mode, GAUSS_STANDARD_CHECK_C4, worker root",
+    "A0020 positions carried from final C3 review": 2,
+    "A0020 positions actually compared in C4": 29,
+    "all final original changed/new regions covered": true,
+    "new source-leaf bands": 20,
+    "C3 final new source-leaf bands": 1,
+    "C4 actual new source-leaf bands": 19,
+    "historical unchanged identities carried": 315,
+    "source edits in C4 review": 0,
+    "whole-page reading credit": false,
+    "final corrected PDF SHA-256": "65ad84475bf4e093892d97e9689b44f715da53661109f097bb4f8dbd5cb9ac63"
+  },
+  "C4 source16 conflict": {
+    "place": "A0024",
+    "status": "A0024 settled from principal and grey as terminal \\(9\\); corrected in all three source files; rebuilt original PDF region actually viewed and matches.",
+    "native crop": "_vi_english_renders/native0016_detail1.png",
+    "inherited C3 source16 finding": "superseded by A0024; retained historically",
+    "blocks release": false
+  },
+  "C4 A0024 final actual review": {
+    "recorded UTC": "2026-12-14T05:22:58.124041+00:00",
+    "worker": "GPT-6 Astra, ChatGPT Pro mode, GAUSS_STANDARD_CHECK_C4, worker root",
+    "actual PDF images": [
+      {
+        "source leaf": 16,
+        "PDF page": 15,
+        "clip points": [
+          43.0,
+          312.96002197265625,
+          425.0,
+          588.9600219726562
+        ],
+        "image": "reviews/VI/original/s0016_pdf0015_band02.png",
+        "SHA-256": "7c2cde857c7743eac8f1aa7a0a8f63e9a2ae097f7fdf89feb5c10051f11c8e52",
+        "width": 1592,
+        "height": 1150,
+        "PDF SHA-256": "65ad84475bf4e093892d97e9689b44f715da53661109f097bb4f8dbd5cb9ac63"
+      }
+    ],
+    "finding": "Actually opened the rebuilt original band: the mean-longitude cell reads \\(89^{0}\\,20^{\\prime}\\,34^{\\prime\\prime}49\\), matching the principal and grey scan regions previously opened in this run. The terminal \\(9\\) is distinct, and the same row, its preceding anomaly row and the following logarithmic paragraph remain legible.",
+    "status": "complete",
+    "whole-page reading credit": false
+  }
+}

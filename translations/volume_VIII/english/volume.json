@@ -1022,5 +1022,14 @@
     "subject": "Arithmetic and Algebra, Analysis and Numerical Calculation, Probability Theory, Foundations of Geometry, Geometria Situs, Elementary Geometry, Complex Quantities in Geometry, Theory of Curved Surfaces",
     "keywords": "Gauss, collected works, Volume VIII, LaTeX",
     "creator": "LaTeX; PyMuPDF"
-  }
+  },
+  "editorial_appendices": [
+    {
+      "id": "c4_editorial_references",
+      "directory": "editorial_references",
+      "title": "References",
+      "main": "source.tex",
+      "pdf": "build/source.pdf"
+    }
+  ]
 }

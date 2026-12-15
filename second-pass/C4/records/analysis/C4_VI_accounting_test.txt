@@ -1,0 +1,20 @@
+PASS P0173 exact inherited/current records: Both originals' corrections match the independently read, byte-identical input/current English and German counterparts.
+PASS P0173 changed exact english target byte: target differs from supplied input
+PASS P0173 changed exact german target byte: target differs from supplied input
+PASS P0173 missing original correction row: record must cover both original ledger changes exactly
+PASS P0173 conflicting target change row: target edits conflict with preservation
+PASS P0173 missing contents_flag_receipt.json: test: required inherited reading evidence is absent
+PASS P0173 missing contents_crop_manifest.json: test: required inherited reading evidence is absent
+PASS P0173 missing contents_trace_crop_manifest.json: test: required inherited reading evidence is absent
+PASS P0173 duplicate native reader: distinct inherited native readers are required
+PASS P0174 exact inherited/current records: Both originals' corrections match the independently read, byte-identical input/current English and German counterparts.
+PASS P0174 changed exact english target byte: target differs from supplied input
+PASS P0174 changed exact german target byte: target differs from supplied input
+PASS P0174 missing original correction row: record must cover both original ledger changes exactly
+PASS P0174 conflicting target change row: target edits conflict with preservation
+PASS P0174 missing contents_flag_receipt.json: test: required inherited reading evidence is absent
+PASS P0174 missing contents_crop_manifest.json: test: required inherited reading evidence is absent
+PASS P0174 missing contents_trace_crop_manifest.json: test: required inherited reading evidence is absent
+PASS P0174 duplicate native reader: distinct inherited native readers are required
+PASS unlisted place remains rejected: no checked preservation record for this place
+19 focused checks passed; no source file or ledger was mutated by this test.

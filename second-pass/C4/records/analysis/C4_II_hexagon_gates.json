@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-14T07:18:43.304117+00:00",
+  "prior_registry_preparation_attempt": {
+    "date": "2026-12-14T07:17:30.885670+00:00",
+    "checks": [
+      {
+        "part": "II.1",
+        "exit": 1,
+        "stdout": "PARTS.tsv has no row for II.1\n",
+        "stderr": ""
+      }
+    ]
+  },
+  "preparation_resolution": "PDF CreationDate has an explicit UTC+01 offset; converted to UTC rather than requiring already-UTC metadata. No PDF changed.",
+  "checks": [
+    {
+      "part": "II.1",
+      "exit": 0,
+      "stdout": "part II.1 passes\n",
+      "stderr": ""
+    },
+    {
+      "part": "II.2",
+      "exit": 0,
+      "stdout": "part II.2 passes\n",
+      "stderr": ""
+    },
+    {
+      "part": "II.3",
+      "exit": 0,
+      "stdout": "part II.3 passes\n",
+      "stderr": ""
+    },
+    {
+      "part": "II.4",
+      "exit": 0,
+      "stdout": "part II.4 passes\n",
+      "stderr": ""
+    },
+    {
+      "part": "II.5",
+      "exit": 0,
+      "stdout": "part II.5 passes\n",
+      "stderr": ""
+    },
+    {
+      "part": "II.6",
+      "exit": 0,
+      "stdout": "part II.6 passes\n",
+      "stderr": ""
+    },
+    {
+      "part": "II.7",
+      "exit": 0,
+      "stdout": "part II.7 passes\n",
+      "stderr": ""
+    },
+    {
+      "part": "II.8",
+      "exit": 0,
+      "stdout": "part II.8 passes\n",
+      "stderr": ""
+    },
+    {
+      "part": "II.9",
+      "exit": 0,
+      "stdout": "part II.9 passes\n",
+      "stderr": ""
+    },
+    {
+      "part": "global-after-II",
+      "exit": 1,
+      "stdout": "III: no parts\nIV: no parts\nVI: no parts\nVII: no parts\nVIII: no parts\nIX: no parts\nnot complete: 6 problems\n",
+      "stderr": ""
+    }
+  ]
+}

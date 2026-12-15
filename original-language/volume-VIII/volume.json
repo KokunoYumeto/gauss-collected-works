@@ -67,5 +67,14 @@
       "main": "source.tex",
       "pdf": "build/source.pdf"
     }
+  ],
+  "editorial_appendices": [
+    {
+      "id": "c4_editorial_references",
+      "directory": "editorial_references",
+      "title": "Literaturverzeichnis",
+      "main": "source.tex",
+      "pdf": "build/source.pdf"
+    }
   ]
 }

@@ -43,21 +43,21 @@ throughout on firsthand observation.
 Through the centre of the Sun we pass three mutually perpendicular
 planes, otherwise chosen arbitrarily. We call the perpendicular
 distances of the planet under observation from them $x$, $y$, $z$, and
-the distances of the Earth $x'$, $y'$, $z'$. We then put
+the distances of the Earth $x^{\prime}$, $y^{\prime}$, $z^{\prime}$. We then put
 \[
 \begin{aligned}
-x'-x&=\Delta\cos\alpha\cos\ObservedBeta\\
-y'-y&=\Delta\sin\alpha\cos\ObservedBeta\\
-z'-z&=\Delta\sin\ObservedBeta
+x^{\prime}-x&=\Delta\cos\alpha\cos\varbeta\\
+y^{\prime}-y&=\Delta\sin\alpha\cos\varbeta\\
+z^{\prime}-z&=\Delta\sin\varbeta
 \end{aligned}
 \]
 so that $\Delta$ is the distance of the planet from the Earth,
-$\ObservedBeta$ the inclination of the straight line drawn from the
+$\varbeta$ the inclination of the straight line drawn from the
 planet to the Earth to a plane through the Earth parallel to the plane
 of the $z$ coordinates, and $\alpha$ the angle between the projection
 of that line onto this plane and a plane through the Earth parallel to
 the plane of the $y$ coordinates. On the celestial sphere, then, $\alpha$
-and $\ObservedBeta$ determine the geocentric position of the planet
+and $\varbeta$ determine the geocentric position of the planet
 relative to the great circles formed by the planes of the $z$, $y$, $x$
 coordinates (or, more precisely, by planes drawn through the Earth
 parallel to them), just as longitude and latitude determine position
@@ -66,41 +66,41 @@ relative to the ecliptic and the equinoctial and solstitial colures.
 The nature of the planet’s orbit gives two equations between $x$, $y$,
 $z$. We can therefore regard these three variables as functions of
 \textit{one} variable, which we denote by $t$ and otherwise leave
-unspecified. Likewise let $x'$, $y'$, $z'$ be functions of the variable
+unspecified. Likewise let $x^{\prime}$, $y^{\prime}$, $z^{\prime}$ be functions of the variable
 \SourceLeaf{113}%
-$t'$. Thus $\alpha$ and $\ObservedBeta$ are functions of both $t$, $t'$.
+$t^{\prime}$. Thus $\alpha$ and $\varbeta$ are functions of both $t$, $t^{\prime}$.
 We may specify them by the differential equations
 \[
-\mathrm{d}\alpha=p\mathrm{d}t+p'\mathrm{d}t',\qquad \mathrm{d}\ObservedBeta=q\mathrm{d}t+q'\mathrm{d}t'
+\mathrm{d}\alpha=p\mathrm{d}t+p^{\prime}\mathrm{d}t^{\prime},\qquad \mathrm{d}\varbeta=q\mathrm{d}t+q^{\prime}\mathrm{d}t^{\prime}
 \]
 
-On this assumption, it is clear that if we let $t$, $t'$ vary together
-in such a way that $\mathrm{d}t:\mathrm{d}t'=-p':p$, then $\alpha$ stays
-unchanged while $\ObservedBeta$ increases or decreases until it has
+On this assumption, it is clear that if we let $t$, $t^{\prime}$ vary together
+in such a way that $\mathrm{d}t:\mathrm{d}t^{\prime}=-p^{\prime}:p$, then $\alpha$ stays
+unchanged while $\varbeta$ increases or decreases until it has
 reached a greatest or least value. This clearly happens when
-$pq'-qp'=0$. Now the combination of \textit{all} values of $t$ and $t'$
+$pq^{\prime}-qp^{\prime}=0$. Now the combination of \textit{all} values of $t$ and $t^{\prime}$
 gives all possible geocentric positions of the planet. Of all the
-combinations giving the same $\alpha$, the one for which $\ObservedBeta$
+combinations giving the same $\alpha$, the one for which $\varbeta$
 is greatest or least must occur if the geocentric position is to fall
 on the limits of the planet’s zodiac. It follows that these limits are
-determined by the condition $pq'-qp'=0$.
+determined by the condition $pq^{\prime}-qp^{\prime}=0$.
 
 Differentiating the equations above gives
 \[
 \begin{aligned}
-\mathrm{d}x'-\mathrm{d}x&=\cos\alpha\cos\ObservedBeta\,\mathrm{d}\Delta-\Delta\sin\alpha\cos\ObservedBeta\,\mathrm{d}\alpha-\Delta\cos\alpha\sin\ObservedBeta\,\mathrm{d}\ObservedBeta\\
-\mathrm{d}y'-\mathrm{d}y&=\sin\alpha\cos\ObservedBeta\,\mathrm{d}\Delta+\Delta\cos\alpha\cos\ObservedBeta\,\mathrm{d}\alpha-\Delta\sin\alpha\sin\ObservedBeta\,\mathrm{d}\ObservedBeta\\
-\mathrm{d}z'-\mathrm{d}z&=\sin\ObservedBeta\,\mathrm{d}\Delta+\Delta\cos\ObservedBeta\,\mathrm{d}\ObservedBeta
+\mathrm{d}x^{\prime}-\mathrm{d}x&=\cos\alpha\cos\varbeta\,\mathrm{d}\Delta-\Delta\sin\alpha\cos\varbeta\,\mathrm{d}\alpha-\Delta\cos\alpha\sin\varbeta\,\mathrm{d}\varbeta\\
+\mathrm{d}y^{\prime}-\mathrm{d}y&=\sin\alpha\cos\varbeta\,\mathrm{d}\Delta+\Delta\cos\alpha\cos\varbeta\,\mathrm{d}\alpha-\Delta\sin\alpha\sin\varbeta\,\mathrm{d}\varbeta\\
+\mathrm{d}z^{\prime}-\mathrm{d}z&=\sin\varbeta\,\mathrm{d}\Delta+\Delta\cos\varbeta\,\mathrm{d}\varbeta
 \end{aligned}
 \]
 
 Combining this with those equations, we readily obtain
 \[
 \begin{gathered}
--\sin\alpha(\mathrm{d}x'-\mathrm{d}x)+\cos\alpha(\mathrm{d}y'-\mathrm{d}y)=\Delta\cos\ObservedBeta\,\mathrm{d}\alpha\\
+-\sin\alpha(\mathrm{d}x^{\prime}-\mathrm{d}x)+\cos\alpha(\mathrm{d}y^{\prime}-\mathrm{d}y)=\Delta\cos\varbeta\,\mathrm{d}\alpha\\
 \begin{aligned}
--\cos\alpha\sin\ObservedBeta(\mathrm{d}x'-\mathrm{d}x)-\sin\alpha\sin\ObservedBeta(\mathrm{d}y'-\mathrm{d}y)&\\
-{}+\cos\ObservedBeta(\mathrm{d}z'-\mathrm{d}z)&=\Delta\mathrm{d}\ObservedBeta
+-\cos\alpha\sin\varbeta(\mathrm{d}x^{\prime}-\mathrm{d}x)-\sin\alpha\sin\varbeta(\mathrm{d}y^{\prime}-\mathrm{d}y)&\\
+{}+\cos\varbeta(\mathrm{d}z^{\prime}-\mathrm{d}z)&=\Delta\mathrm{d}\varbeta
 \end{aligned}
 \end{gathered}
 \]
@@ -108,76 +108,76 @@ Combining this with those equations, we readily obtain
 The partial differentials thus give
 \[
 \begin{aligned}
-\Delta\cos\ObservedBeta\,p\mathrm{d}t&=\sin\alpha\,\mathrm{d}x-\cos\alpha\,\mathrm{d}y\\
-\Delta\cos\ObservedBeta\,p'\mathrm{d}t'&=-\sin\alpha\,\mathrm{d}x'+\cos\alpha\,\mathrm{d}y'\\
-\Delta q\mathrm{d}t&=\cos\alpha\sin\ObservedBeta\,\mathrm{d}x+\sin\alpha\sin\ObservedBeta\,\mathrm{d}y-\cos\ObservedBeta\,\mathrm{d}z\\
-\Delta q'\mathrm{d}t'&=-\cos\alpha\sin\ObservedBeta\,\mathrm{d}x'-\sin\alpha\sin\ObservedBeta\,\mathrm{d}y'+\cos\ObservedBeta\,\mathrm{d}z'
+\Delta\cos\varbeta\,p\mathrm{d}t&=\sin\alpha\,\mathrm{d}x-\cos\alpha\,\mathrm{d}y\\
+\Delta\cos\varbeta\,p^{\prime}\mathrm{d}t^{\prime}&=-\sin\alpha\,\mathrm{d}x^{\prime}+\cos\alpha\,\mathrm{d}y^{\prime}\\
+\Delta q\mathrm{d}t&=\cos\alpha\sin\varbeta\,\mathrm{d}x+\sin\alpha\sin\varbeta\,\mathrm{d}y-\cos\varbeta\,\mathrm{d}z\\
+\Delta q^{\prime}\mathrm{d}t^{\prime}&=-\cos\alpha\sin\varbeta\,\mathrm{d}x^{\prime}-\sin\alpha\sin\varbeta\,\mathrm{d}y^{\prime}+\cos\varbeta\,\mathrm{d}z^{\prime}
 \end{aligned}
 \]
 
-Substituting these values of $p$, $p'$, $q$, $q'$ into the condition
-$pq'=p'q$ and carrying out the requisite reductions gives
+Substituting these values of $p$, $p^{\prime}$, $q$, $q^{\prime}$ into the condition
+$pq^{\prime}=p^{\prime}q$ and carrying out the requisite reductions gives
 \[
 \begin{aligned}
-\cos\alpha\cos\ObservedBeta(\mathrm{d}y'\mathrm{d}z-\mathrm{d}y\,\mathrm{d}z')&+\sin\alpha\cos\ObservedBeta(\mathrm{d}z'\mathrm{d}x-\mathrm{d}z\,\mathrm{d}x')\\
-&+\sin\ObservedBeta(\mathrm{d}x'\mathrm{d}y-\mathrm{d}x\,\mathrm{d}y')=0
+\cos\alpha\cos\varbeta(\mathrm{d}y^{\prime}\mathrm{d}z-\mathrm{d}y\,\mathrm{d}z^{\prime})&+\sin\alpha\cos\varbeta(\mathrm{d}z^{\prime}\mathrm{d}x-\mathrm{d}z\,\mathrm{d}x^{\prime})\\
+&+\sin\varbeta(\mathrm{d}x^{\prime}\mathrm{d}y-\mathrm{d}x\,\mathrm{d}y^{\prime})=0
 \end{aligned}
 \]
 \SourceLeaf{114}%
 or, on multiplying by $\Delta$,
 \[
 \begin{aligned}
-(x'-x)(\mathrm{d}y'\mathrm{d}z-\mathrm{d}y\,\mathrm{d}z')&+(y'-y)(\mathrm{d}z'\mathrm{d}x-\mathrm{d}z\,\mathrm{d}x')\\
-&+(z'-z)(\mathrm{d}x'\mathrm{d}y-\mathrm{d}x\,\mathrm{d}y')=0
+(x^{\prime}-x)(\mathrm{d}y^{\prime}\mathrm{d}z-\mathrm{d}y\,\mathrm{d}z^{\prime})&+(y^{\prime}-y)(\mathrm{d}z^{\prime}\mathrm{d}x-\mathrm{d}z\,\mathrm{d}x^{\prime})\\
+&+(z^{\prime}-z)(\mathrm{d}x^{\prime}\mathrm{d}y-\mathrm{d}x\,\mathrm{d}y^{\prime})=0
 \end{aligned}
 \]
 This equation is better expressed in the following form.
 \[
 \left.\begin{aligned}
-\mathrm{d}x(y'\mathrm{d}z'-z'\mathrm{d}y')&+\mathrm{d}x'(y\,\mathrm{d}z-z\,\mathrm{d}y)\\
-{}+\mathrm{d}y(z'\mathrm{d}x'-x'\mathrm{d}z')&+\mathrm{d}y'(z\,\mathrm{d}x-x\,\mathrm{d}z)\\
-{}+\mathrm{d}z(x'\mathrm{d}y'-y'\mathrm{d}x')&+\mathrm{d}z'(x\,\mathrm{d}y-y\,\mathrm{d}x)
+\mathrm{d}x(y^{\prime}\mathrm{d}z^{\prime}-z^{\prime}\mathrm{d}y^{\prime})&+\mathrm{d}x^{\prime}(y\,\mathrm{d}z-z\,\mathrm{d}y)\\
+{}+\mathrm{d}y(z^{\prime}\mathrm{d}x^{\prime}-x^{\prime}\mathrm{d}z^{\prime})&+\mathrm{d}y^{\prime}(z\,\mathrm{d}x-x\,\mathrm{d}z)\\
+{}+\mathrm{d}z(x^{\prime}\mathrm{d}y^{\prime}-y^{\prime}\mathrm{d}x^{\prime})&+\mathrm{d}z^{\prime}(x\,\mathrm{d}y-y\,\mathrm{d}x)
 \end{aligned}\right\}=0
 \]
 
 This equation gives in general the relation between the positions of the
 Earth and the planet for which the planet’s geocentric position falls on
 the limits. One need only substitute for $x$, $y$, $z$ their values in
-terms of $t$, and for $x'$, $y'$, $z'$ their values in terms of $t'$, as
-determined by the orbits, to obtain a finite equation between $t$ and $t'$.
+terms of $t$, and for $x^{\prime}$, $y^{\prime}$, $z^{\prime}$ their values in terms of $t^{\prime}$, as
+determined by the orbits, to obtain a finite equation between $t$ and $t^{\prime}$.
 It seemed worth deriving this equation by a general analysis. It is, however,
 easy to show that it is also the condition \textit{that the tangents at the
 positions of the Earth and the planet lie in one plane}, and to derive
 this very condition from the requirements of our problem. For brevity’s
 sake, however, we shall dwell on this no longer here.
 
-For the quantities $t$, $t'$ that we have so far left unspecified, it
+For the quantities $t$, $t^{\prime}$ that we have so far left unspecified, it
 is most convenient to take the heliocentric angular distances of the
 planet and the Earth in their orbits from the common line of nodes
 (specifically, from the ascending node of the planet’s orbit on the
 Earth’s orbit). If we now denote the distances of the planet and the
-Earth from the Sun by $r$, $r'$, their coordinates can be expressed
+Earth from the Sun by $r$, $r^{\prime}$, their coordinates can be expressed
 as follows:
 \[
 \begin{aligned}
 x&=r\sin a\sin(t+A)\\
 y&=r\sin b\sin(t+B)\\
 z&=r\sin c\sin(t+C)\\
-x'&=r'\sin a'\sin(t'+A')\\
-y'&=r'\sin b'\sin(t'+B')\\
-z'&=r'\sin c'\sin(t'+C')
+x^{\prime}&=r^{\prime}\sin a^{\prime}\sin(t^{\prime}+A^{\prime})\\
+y^{\prime}&=r^{\prime}\sin b^{\prime}\sin(t^{\prime}+B^{\prime})\\
+z^{\prime}&=r^{\prime}\sin c^{\prime}\sin(t^{\prime}+C^{\prime})
 \end{aligned}
 \]
 
 This, and the meaning of the constants $a$, $A$, and so on, are
 readily understood by generalizing the investigation presented in the
-May 1804 \textit{Mon. Corr.} [p.\,98 of this volume]. Now let $k$, $k'$
+May 1804 \textit{Mon. Corr.} [p.\,98 of this volume]. Now let $k$, $k^{\prime}$
 \SourceLeaf{115}%
 be the semi-parameters of the conic sections described by the planet
-and the Earth, $e$, $e'$ their eccentricities, and $g$, $g'$ the angular
+and the Earth, $e$, $e^{\prime}$ their eccentricities, and $g$, $g^{\prime}$ the angular
 distances of their aphelia from the line of nodes. Then
 \[
-r=\frac{k}{1-e\cos(t-g)},\qquad r'=\frac{k'}{1-e'\cos(t'-g')}
+r=\frac{k}{1-e\cos(t-g)},\qquad r^{\prime}=\frac{k^{\prime}}{1-e^{\prime}\cos(t^{\prime}-g^{\prime})}
 \]
 
 Carrying out the calculation then gives
@@ -187,7 +187,7 @@ Carrying out the calculation then gives
 
 The values of $\mathrm{d}y$, $\mathrm{d}z$ have a similar form. To
 obtain them one need only replace $a$, $A$ by $b$, $B$ or by $c$, $C$.
-The values of $\mathrm{d}x'$, $\mathrm{d}y'$, $\mathrm{d}z'$ are obtained
+The values of $\mathrm{d}x^{\prime}$, $\mathrm{d}y^{\prime}$, $\mathrm{d}z^{\prime}$ are obtained
 from those of $\mathrm{d}x$, $\mathrm{d}y$, $\mathrm{d}z$ by replacing the
 quantities referring to the planet with their counterparts for the Earth.
 
@@ -212,19 +212,19 @@ Substituting all these values and carrying out the requisite
 reductions gives the following form of the condition above:
 \[
 \begin{aligned}
-&k'\cos a'\sin a\,(\cos(t+A)-e\cos(g+A))\\
-&{}+k'\cos b'\sin b\,(\cos(t+B)-e\cos(g+B))\\
-&{}+k'\cos c'\sin c\,(\cos(t+C)-e\cos(g+C))\\
-&{}+k\cos a\sin a'\,(\cos(t'+A')-e'\cos(g'+A'))\\
-&{}+k\cos b\sin b'\,(\cos(t'+B')-e'\cos(g'+B'))\\
-&{}+k\cos c\sin c'\,(\cos(t'+C')-e'\cos(g'+C'))=0
+&k^{\prime}\cos a^{\prime}\sin a\,(\cos(t+A)-e\cos(g+A))\\
+&{}+k^{\prime}\cos b^{\prime}\sin b\,(\cos(t+B)-e\cos(g+B))\\
+&{}+k^{\prime}\cos c^{\prime}\sin c\,(\cos(t+C)-e\cos(g+C))\\
+&{}+k\cos a\sin a^{\prime}\,(\cos(t^{\prime}+A^{\prime})-e^{\prime}\cos(g^{\prime}+A^{\prime}))\\
+&{}+k\cos b\sin b^{\prime}\,(\cos(t^{\prime}+B^{\prime})-e^{\prime}\cos(g^{\prime}+B^{\prime}))\\
+&{}+k\cos c\sin c^{\prime}\,(\cos(t^{\prime}+C^{\prime})-e^{\prime}\cos(g^{\prime}+C^{\prime}))=0
 \end{aligned}
 \]
 
 By suitable reductions, if we denote the inclination of the planet’s
 orbit to the Earth’s by $i$, the first three terms of this equation
-can be reduced to $k'\sin i\,(\cos t-e\cos g)$ and the last three to
-$-k\sin i\,(\cos t'-e'\cos g')$.
+can be reduced to $k^{\prime}\sin i\,(\cos t-e\cos g)$ and the last three to
+$-k\sin i\,(\cos t^{\prime}-e^{\prime}\cos g^{\prime})$.
 \SourceLeaf{116}%
 These reductions are in themselves easy, though somewhat lengthy. We
 can all the more readily spare ourselves the trouble of developing
@@ -234,27 +234,27 @@ coordinates refer, which we have so far left unspecified. We take
 the ecliptic for the plane of the $z$ coordinates and choose the
 planes of the $x$, $y$ coordinates so that the pole of the first
 lies at the ascending node of the planet’s orbit, and that of the
-second lies $90^0$ farther forward in the ecliptic. We take the
+second lies $90^{0}$ farther forward in the ecliptic. We take the
 coordinates $x$, $y$, $z$ as positive on the side of \textit{these}
 poles and on the north side of the ecliptic. It is easy to see that
 the following relations hold under these assumptions:
 \[
 \begin{array}{llll}
-a=90^0,&b=90^0+i,&c=i,&C=0\\
-a'=90^0,&b'=90^0.&c'=0,&B'=0
+a=90^{0},&b=90^{0}+i,&c=i,&C=0\\
+a^{\prime}=90^{0},&b^{\prime}=90^{0}.&c^{\prime}=0,&B^{\prime}=0
 \end{array}
 \]
 The equation above therefore becomes
 \[
-k'\sin i\,(\cos t-e\cos g)-k\sin i\,(\cos t'-e'\cos g')=0
+k^{\prime}\sin i\,(\cos t-e\cos g)-k\sin i\,(\cos t^{\prime}-e^{\prime}\cos g^{\prime})=0
 \]
 or
 \[
-k'(\cos t-e\cos g)=k(\cos t'-e'\cos g')
+k^{\prime}(\cos t-e\cos g)=k(\cos t^{\prime}-e^{\prime}\cos g^{\prime})
 \]
 
 It is easy to show from the theory of conic sections that
-$\frac{k}{\cos t-e\cos g}$ and $\frac{k'}{\cos t'-e'\cos g'}$ express the
+$\frac{k}{\cos t-e\cos g}$ and $\frac{k^{\prime}}{\cos t^{\prime}-e^{\prime}\cos g^{\prime}}$ express the
 distances from the Sun to the points where the tangents at the
 positions of the planet and the Earth meet the line of nodes of
 the two orbits. The equation just obtained thus says that the two
@@ -274,33 +274,33 @@ the planets known so far is situated relative to the Earth or to
 another planet in the way the third case requires.
 \SourceLeaf{117}%
 Comets of this kind, however, are plentiful. The analytical condition
-for the first case is that $k-k'$ be positive and, irrespective of
-sign, greater than $k'e\cos g-ke'\cos g'$. In the second case $k'-k$
-must have these properties. In the third case $k-k'$ or $k'-k$ must,
-irrespective of sign, be less than $k'e\cos g-ke'\cos g'$.
+for the first case is that $k-k^{\prime}$ be positive and, irrespective of
+sign, greater than $k^{\prime}e\cos g-ke^{\prime}\cos g^{\prime}$. In the second case $k^{\prime}-k$
+must have these properties. In the third case $k-k^{\prime}$ or $k^{\prime}-k$ must,
+irrespective of sign, be less than $k^{\prime}e\cos g-ke^{\prime}\cos g^{\prime}$.
 
 In the first of these three cases, the equation above gives, for any
-value of $t$ from $0^0$ to $360^0$, two values of $t'$. In the
-second case each value of $t'$ gives two of $t$. One value of $t'$
+value of $t$ from $0^{0}$ to $360^{0}$, two values of $t^{\prime}$. In the
+second case each value of $t^{\prime}$ gives two of $t$. One value of $t^{\prime}$
 (in the first case, or of $t$ in the second) will always lie between
-$0$ and $180$, the other between $180$ and $360^0$, or rather within
+$0$ and $180$, the other between $180$ and $360^{0}$, or rather within
 still narrower limits that are easy to determine more precisely.
 In the first case, then, two heliocentric positions of the Earth
 correspond to every heliocentric position of the planet. The converse
 fails, since the Earth can see the planet at its limits only in two
 separate parts of the Earth’s orbit, one below or south of the plane
 of the planet’s orbit, the other above or north of it. The planet
-appears at its northern limit only when $t'$ takes one of its possible
+appears at its northern limit only when $t^{\prime}$ takes one of its possible
 values between $0$ and $180$, and at its southern limit when it takes
-one between $180$ and $360^0$. Likewise, in the second case, two
+one between $180$ and $360^{0}$. Likewise, in the second case, two
 heliocentric positions of the planet correspond to every heliocentric
 position of the Earth. The converse fails here too, since the planet
 can appear to the Earth at its limits only in two separate parts of
 its orbit, one north of the ecliptic and the other south of it. It
 appears at the northern limit for values between $0$ and $180$, and
-at the southern limit for values between $180$ and $360^0$.
+at the southern limit for values between $180$ and $360^{0}$.
 
-In the third case, however, both $t$ and $t'$ can take values only
+In the third case, however, both $t$ and $t^{\prime}$ can take values only
 within certain limits. In other words, the Earth and the planet
 must each be in a particular part of its orbit if the condition
 above is to hold.
@@ -365,9 +365,9 @@ For \textit{Pallas} we take the following values from the latest
 elements for the beginning of 1803 (\textit{Mon. Corr.}, March 1804).
 \[
 \begin{array}{rl@{\qquad}rl}
-e&=0.2457396&\varphi&=14^0\;13'\;31''966\\
+e&=0.2457396&\varphi&=14^{0}\;13^{\prime}\;31^{\prime\prime}966\\
 k&=2.602122&&\\
-g&=128^0\;49'\;20''7&&\\
+g&=128^{0}\;49^{\prime}\;20^{\prime\prime}7&&\\
 \AscendingNode&=172\;28\;13.7&i&=34\;38\;1.1
 \end{array}
 \]
@@ -375,25 +375,25 @@ g&=128^0\;49'\;20''7&&\\
 For the Earth, on the other hand,
 \[
 \begin{array}{rl@{\qquad}rl}
-e'&=0.016792&\varphi&=0^0\;57'\;43''802\\
-k'&=0.999718&&\\
-g'&=107^0\;5'\;39''&&\\
+e^{\prime}&=0.016792&\varphi&=0^{0}\;57^{\prime}\;43^{\prime\prime}802\\
+k^{\prime}&=0.999718&&\\
+g^{\prime}&=107^{0}\;5^{\prime}\;39^{\prime\prime}&&\\
 \mathrm{Aph.}&=279\;33\;52.7&&
 \end{array}
 \]
 
 Substituting these values gives the following form of our equation above.
 \[
-\cos t'=0.384193\cos t+0.0542514
+\cos t^{\prime}=0.384193\cos t+0.0542514
 \]
 
-It follows that the two extreme values of $\cos t'$ are $+0.438444$
-and $-0.329942$. Thus all possible values of $t'$ lie either between
-$63^0\;59'\;43''$ and $109^0\;15'\;55''$ or between $250^0\;44'\;5''$
-and $296^0\;0'\;17''$. Hence \textit{Pallas} can appear to the Earth
+It follows that the two extreme values of $\cos t^{\prime}$ are $+0.438444$
+and $-0.329942$. Thus all possible values of $t^{\prime}$ lie either between
+$63^{0}\;59^{\prime}\;43^{\prime\prime}$ and $109^{0}\;15^{\prime}\;55^{\prime\prime}$ or between $250^{0}\;44^{\prime}\;5^{\prime\prime}$
+and $296^{0}\;0^{\prime}\;17^{\prime\prime}$. Hence \textit{Pallas} can appear to the Earth
 at its limits only when the Earth’s heliocentric longitude is
-between $236^0\;28'$ and $281^0\;44'$ or between $63^0\;12'$ and
-$180^0\;29'$, that is, roughly from 18\,May to 4\,July and from
+between $236^{0}\;28^{\prime}$ and $281^{0}\;44^{\prime}$ or between $63^{0}\;12^{\prime}$ and
+$180^{0}\;29^{\prime}$, that is, roughly from 18\,May to 4\,July and from
 26\,November to 9\,January. In the first part of its orbit the Earth
 is south of the plane of Pallas’s orbit, and in the other it is
 north of it. Thus \textit{Pallas} will appear to the Earth at the
@@ -403,8 +403,8 @@ limit in the other. It is also easy to show that \textit{Pallas}
 must touch the northern limit once and the southern limit once each
 year at the specified times. --- To obtain enough points from both
 limits, we shall take for $t$ in succession all values from $0$ to
-$360^0$, from one multiple of $10$ degrees to the next in steps of
-$10$ degrees. By combining each with the two corresponding values of $t'$ determined from the formula above, we shall obtain
+$360^{0}$, from one multiple of $10$ degrees to the next in steps of
+$10$ degrees. By combining each with the two corresponding values of $t^{\prime}$ determined from the formula above, we shall obtain
 the corresponding geocentric positions directly in right ascension
 and declination. For this purpose we can use the method explained
 in the paper mentioned above and the constants already calculated
@@ -415,7 +415,7 @@ there. The following table gives the results of these calculations.
 \begin{tabular}{r||rr|rrl||rr|rrl}
 &\multicolumn{5}{c||}{Northern limit}&\multicolumn{5}{c}{Southern limit}\\
 $t$&\multicolumn{2}{c|}{Right asc.}&\multicolumn{3}{c||}{Declination}&\multicolumn{2}{c|}{Right asc.}&\multicolumn{3}{c}{Declination.}\\\hline
-$0^0$&$148^0$&$4'$&$12^0$&$56'$&N.&$196^0$&$54'$&$7^0$&$12'$&S.\\
+$0^{\circ}$&$148^{\circ}$&$4^{\prime}$&$12^{\circ}$&$56^{\prime}$&N.&$196^{\circ}$&$54^{\prime}$&$7^{\circ}$&$12^{\prime}$&S.\\
 $10$&$159$&$30$&$15$&$56$&&$205$&$54$&$4$&$26$&\\
 $20$&$171$&$54$&$18$&$55$&&$214$&$15$&$2$&$11$&\\
 $30$&$185$&$6$&$21$&$38$&&$222$&$3$&$0$&$23$&\\
@@ -467,7 +467,7 @@ of $5$ degrees to the next.
 \multicolumn{14}{c}{\textit{Zodiac of Pallas}}\\[4pt]
 &\multicolumn{6}{c||}{Declination}&&\multicolumn{6}{c}{Declination}\\
 \shortstack{Right\\asc.}&\multicolumn{3}{c|}{\shortstack{at northern\\limit}}&\multicolumn{3}{c||}{\shortstack{at southern\\limit}}&\shortstack{Right\\asc.}&\multicolumn{3}{c|}{\shortstack{at northern\\limit}}&\multicolumn{3}{c}{\shortstack{at southern\\limit}}\\\hline
-$0^0$&$6^0$&$48'$&N.&$17^0$&$56'$&S.&$180^0$&$20^0$&$38'$&N.&$12^0$&$58'$&S.\\
+$0^{\circ}$&$6^{\circ}$&$48^{\prime}$&N.&$17^{\circ}$&$56^{\prime}$&S.&$180^{\circ}$&$20^{\circ}$&$38^{\prime}$&N.&$12^{\circ}$&$58^{\prime}$&S.\\
 $5$&$5$&$47$&&$19$&$32$&&$185$&$21$&$37$&&$11$&$12$&\\
 $10$&$4$&$49$&&$21$&$4$&&$190$&$22$&$31$&&$9$&$29$&\\
 $15$&$3$&$54$&&$22$&$33$&&$195$&$23$&$19$&&$7$&$49$&\\
@@ -513,20 +513,20 @@ For \textit{Ceres}, according to the latest elements for 1803, we have
 \begin{aligned}
 e&=0.0788941.\\
 k&=2.750681\\
-g&=245^0\;34'\;56''
+g&=245^{0}\;34^{\prime}\;56^{\prime\prime}
 \end{aligned}
 \]
 \SourceLeaf{122}
-For the Earth, $e'$ and $k'$ are as above, and $g'=198^0\;35'\;31''$.
+For the Earth, $e^{\prime}$ and $k^{\prime}$ are as above, and $g^{\prime}=198^{0}\;35^{\prime}\;31^{\prime\prime}$.
 This gives the following condition.
 \[
-\cos t'=.\,0.363444\cos t-0.004063
+\cos t^{\prime}=.\,0.363444\cos t-0.004063
 \]
 
-The values of $t'$ therefore range from $68^0\;56'\;16''$ to
-$111^0\;33'\;43''$ and from $248^0\;26'\;17''$ to $291^0\;3'\;44''$.
-The Earth’s heliocentric longitude thus ranges from $149^0\;55'$
-to $192^0\;32'$ and from $329^0\;25'$ to $12^0\;2'$. The Earth can
+The values of $t^{\prime}$ therefore range from $68^{0}\;56^{\prime}\;16^{\prime\prime}$ to
+$111^{0}\;33^{\prime}\;43^{\prime\prime}$ and from $248^{0}\;26^{\prime}\;17^{\prime\prime}$ to $291^{0}\;3^{\prime}\;44^{\prime\prime}$.
+The Earth’s heliocentric longitude thus ranges from $149^{0}\;55^{\prime}$
+to $192^{0}\;32^{\prime}$ and from $329^{0}\;25^{\prime}$ to $12^{0}\;2^{\prime}$. The Earth can
 therefore see \textit{Ceres} at its northern limits only roughly
 from 19\,February to 3\,April, and at its southern limits from
 23\,August to 6\,October. This formula was used, just as before
@@ -536,7 +536,7 @@ connection with the paper already mentioned several times, the
 following values were used for the constants $a$, $A$, and so on.
 \[
 \begin{array}{rcrrr}
-a&=&79^0&30'&5''\\
+a&=&79^{0}&30^{\prime}&5^{\prime\prime}\\
 b&=&114&42&11\\
 c&=&27&7&24\\
 A&=&170&49&4\\
@@ -548,16 +548,16 @@ Thus, if $v$ denotes the true anomaly of \textit{Ceres}, the three
 coordinates are given by the following formulas.
 \[
 \begin{aligned}
-x&=\frac{\alpha\sin(v+56^0\;24'\;0'')}{1-e\cos v}\\[8pt]
-y&=\frac{\ObservedBeta\sin(v+331^0\;17'\;25'')}{1-e\cos v}\\[8pt]
-z&=\frac{\gamma\sin(v+305^0\;11'\;29'')}{1-e\cos v}
+x&=\frac{\alpha\sin(v+56^{0}\;24^{\prime}\;0^{\prime\prime})}{1-e\cos v}\\[8pt]
+y&=\frac{\varbeta\sin(v+331^{0}\;17^{\prime}\;25^{\prime\prime})}{1-e\cos v}\\[8pt]
+z&=\frac{\gamma\sin(v+305^{0}\;11^{\prime}\;29^{\prime\prime})}{1-e\cos v}
 \end{aligned}
 \]
 where
 \[
 \begin{aligned}
 \log\alpha&=\log k\sin a=0.432108\\
-\log\ObservedBeta&=\log k\sin b=0.397758\\
+\log\varbeta&=\log k\sin b=0.397758\\
 \log\gamma&=\log k\sin c=0.098319
 \end{aligned}
 \]
@@ -573,7 +573,7 @@ in much the same way as for \textit{Pallas}.
 \multicolumn{14}{c}{\textit{Zodiac of Ceres}}\\[4pt]
 &\multicolumn{6}{c||}{Declination}&&\multicolumn{6}{c}{Declination}\\
 \shortstack{Right\\asc.}&\multicolumn{3}{c|}{\shortstack{at northern\\limit}}&\multicolumn{3}{c||}{\shortstack{at southern\\limit}}&\shortstack{Right\\asc.}&\multicolumn{3}{c|}{\shortstack{at northern\\limit}}&\multicolumn{3}{c}{\shortstack{at southern\\limit}}\\\hline
-$0^0$&$8^0$&$37'$&S.&$17^0$&$29'$&S.&$180^0$&$18^0$&$49'$&N.&$8^0$&$17'$&N.\\
+$0^{\circ}$&$8^{\circ}$&$37^{\prime}$&S.&$17^{\circ}$&$29^{\prime}$&S.&$180^{\circ}$&$18^{\circ}$&$49^{\prime}$&N.&$8^{\circ}$&$17^{\prime}$&N.\\
 $5$&$6$&$15$&&$15$&$13$&&$185$&$16$&$31$&&$5$&$56$&\\
 $10$&$3$&$45$&&$12$&$51$&&$190$&$14$&$5$&&$3$&$28$&\\
 $15$&$1$&$11$&&$10$&$26$&&$195$&$11$&$33$&&$0$&$55$&\\

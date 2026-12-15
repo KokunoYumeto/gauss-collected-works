@@ -1,0 +1,34 @@
+{
+  "attempts": [
+    {
+      "UTC": "2026-12-14T07:44:07.166574+00:00",
+      "command": [
+        "python",
+        "tools/hexagon_part_check.py",
+        "out/hexagon/III.3/III.3.pdf",
+        "out/hexagon/III.3/HEXAGON_METADATA.json"
+      ],
+      "returncode": 1,
+      "stdout": "PASS own table of contents present\nPASS contents list only this paper's chapters: contents pages 2-2 list 5 numbers; 0 are not chapters of this paper: []\nPASS own references at the end\nPASS no unresolved references: 0 \"??\"\nPASS text at most 950,000 bytes: 400,563 bytes\nPASS PDF at most 2,100,000 bytes: 1,199,967 bytes, 230 pages\nFAIL first page: AI-created, no human review\nPASS first page: models named with their effort settings\nPASS title states the result: Carl Friedrich Gauss, Collected Works (Werke), Volume III (1866), Part 3 of 11: Hypergeometric series (1812) and approxi\nPASS abstract present\nPASS comments name the series\nPASS licence CC0: CC0 1.0\nFAIL authorship mode no-human-author-claimed: mixed\nNOT READY\n",
+      "stderr": ""
+    },
+    {
+      "UTC": "2026-12-14T07:44:27.705211+00:00",
+      "command": [
+        "python",
+        "tools/hexagon_part_check.py",
+        "out/hexagon/III.3/III.3.pdf",
+        "out/hexagon/III.3/HEXAGON_METADATA.json",
+        "--edition",
+        "--max-text",
+        "780000",
+        "--max-pdf",
+        "2100000"
+      ],
+      "returncode": 0,
+      "stdout": "PASS own table of contents present\nPASS contents list only this paper's chapters: contents pages 2-2 list 5 numbers; 0 are not chapters of this paper: []\nPASS own references at the end\nPASS no unresolved references: 0 \"??\"\nPASS text at most 780,000 bytes: 400,563 bytes\nPASS PDF at most 2,100,000 bytes: 1,199,967 bytes, 230 pages\nPASS first page: AI-transcribed/translated, no human review\nPASS first page: models named with their effort settings\nPASS title states the result: Carl Friedrich Gauss, Collected Works (Werke), Volume III (1866), Part 3 of 11: Hypergeometric series (1812) and approxi\nPASS abstract present\nPASS comments name the series\nPASS licence CC0: CC0 1.0\nPASS authorship mode no-human-author-claimed/mixed: mixed\nALL CHECKS PASS\n",
+      "stderr": ""
+    }
+  ],
+  "note": "Initial direct invocation omitted the supplied edition switch; the required edition invocation is retained second."
+}

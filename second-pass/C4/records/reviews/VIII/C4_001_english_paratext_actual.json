@@ -1,0 +1,73 @@
+{
+  "status": "complete",
+  "worker": "GPT-6 Astra, ChatGPT Pro mode, GAUSS_STANDARD_CHECK_C4, worker vi_english",
+  "completed_at_utc": "2026-12-14T16:31:38+00:00",
+  "PDF": "out/builds/VIII/english/VIII_english.pdf",
+  "PDF_sha256": "0bf5b8cd510d6062d145ae2405e328b8969deebbd8ed9a0f048a43d79dd1cb58",
+  "pages": 435,
+  "scope": "Only the changed added edition notice and the two newly appended References pages; no new historical native-source reading or unseen full-page credit.",
+  "actual_views": [
+    {
+      "PDF_page": 4,
+      "image": "_bibliography_001/whole_english/p0004_130dpi.png",
+      "PNG_SHA256": "3b99c07ef6643a96e577e557f746c39cc66971719c300762f0734d33f48e3a38",
+      "clip": [
+        0.0,
+        0.0,
+        468.0,
+        684.0
+      ],
+      "dpi": 130,
+      "colorspace": "RGB",
+      "alpha": false,
+      "actual_finding": "All four static labels are visible in their exact edition-notice passages: [W8] for the 1900 volume, [W1] for the 1870 second-printing vignette source, [W8] for the matching 1900 title leaf, and [PDM] for the mark. The complete notice fits clearly.",
+      "actually_viewed_PDF_sha256": "0bf5b8cd510d6062d145ae2405e328b8969deebbd8ed9a0f048a43d79dd1cb58",
+      "actual_reading": "Fresh actual opening of the exact final full-page image."
+    },
+    {
+      "PDF_page": 434,
+      "image": "_bibliography_001/whole_english/p0434_130dpi.png",
+      "PNG_SHA256": "c5b79c387657a318b7a4a16d0c30c8ecfa383eb116d1c1176ad51f1060d1930b",
+      "clip": [
+        0.0,
+        0.0,
+        468.0,
+        684.0
+      ],
+      "dpi": 130,
+      "colorspace": "RGB",
+      "alpha": false,
+      "actual_finding": "The References heading and introductory credit/use qualification are complete. The pure bibliographic entries [W8], [M1889], [MH1902], [TL1983] and [GA2025] fit without clipping; translator/corrector roles, exact dates and literal addresses are readable.",
+      "actually_viewed_PDF_sha256": "0bf5b8cd510d6062d145ae2405e328b8969deebbd8ed9a0f048a43d79dd1cb58",
+      "actual_reading": "Fresh actual opening of the exact final full-page image."
+    },
+    {
+      "PDF_page": 435,
+      "image": "_bibliography_001/whole_english/p0435_130dpi.png",
+      "PNG_SHA256": "6879b8da1b9dc67343715149b004bb2765e5c69dffb863b00d2fc8de00a92571",
+      "clip": [
+        0.0,
+        0.0,
+        468.0,
+        684.0
+      ],
+      "dpi": 130,
+      "colorspace": "RGB",
+      "alpha": false,
+      "actual_finding": "The remaining pure bibliography entries [GL2025], [M2016], [CC0], [W1] and [PDM] are complete. Version, DOI, second-printing and rights-tool information are legible, with no margin or footer collision.",
+      "actually_viewed_PDF_sha256": "0bf5b8cd510d6062d145ae2405e328b8969deebbd8ed9a0f048a43d79dd1cb58",
+      "actual_reading": "Fresh actual opening of the exact final full-page image."
+    }
+  ],
+  "historical_region_carry": {
+    "file": "out/reviews/VIII/C4_001_RENDER_CARRY.json",
+    "SHA256": "f262aeede02b2ce40aa9f262f52165aea3a4302c37429459ad08fb40edc30366",
+    "recorded_regions": 628,
+    "identical_regions": 628,
+    "prior_destinations_preserved": 1574,
+    "prior_bookmarks_preserved": 97,
+    "A0153_final_source280_PNG_sha256": "60794156398b282dff7f0f5d24cce588c1971eb81d53bd9d5671f791b7b5e9d3"
+  },
+  "pending": [],
+  "defects": []
+}

@@ -1,0 +1,786 @@
+This is XeTeX, Version 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian) (preloaded format=xelatex)
+ restricted \write18 enabled.
+entering extended mode
+(./source.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(./common.tex (/usr/share/texlive/texmf-dist/tex/latex/base/book.cls
+Document Class: book 2024/06/29 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/bk11.clo))
+(/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/fontspec/fontspec.sty
+(/usr/share/texlive/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
+(/usr/share/texlive/texmf-dist/tex/latex/l3kernel/expl3.sty
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-xetex.def)))
+(/usr/share/texlive/texmf-dist/tex/latex/fontspec/fontspec-xetex.sty
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/fontspec/fontspec.cfg)))
+(/usr/share/texlive/texmf-dist/tex/generic/babel/babel.sty
+(/usr/share/texlive/texmf-dist/tex/generic/babel/xebabel.def)
+(/workspace/scratch/416287173397/work/texmf-c3/tex/generic/babel-german/german.
+ldf
+(/workspace/scratch/416287173397/work/texmf-c3/tex/generic/babel-german/babel-g
+erman.def))
+(/usr/share/texlive/texmf-dist/tex/generic/babel-english/english.ldf))
+(/usr/share/texlive/texmf-dist/tex/generic/babel/locale/en/babel-english.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/babel/locale/de/babel-german.tex)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/xetex.def)))
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.sty
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype-xetex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/needspace/needspace.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hxetex.def
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/tools/longtable.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/pdflscape/pdflscape.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pdflscape/pdflscape-nometadata.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/lscape.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/pict2e/pict2e.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pict2e/pict2e.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/pict2e/p2e-xetex.def))
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/pgf.revision.tex)))
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfiltered
+.code.tex)) (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-xetex.def
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-dvipdfmx.def
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.de
+f))))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.
+tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.
+tex)) (/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic.code
+.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trigonomet
+ric.code.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.random.cod
+e.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.comparison
+.code.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.code.
+tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.round.code
+.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc.code.
+tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.integerari
+thmetics.code.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfint.code.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.code.te
+x)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconstruct.
+code.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage.code
+.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.code.te
+x)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicstate.c
+ode.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransformation
+s.code.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.code.tex
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.code.t
+ex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathprocessing
+.code.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.code.te
+x)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.code.tex
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.code.tex
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.code.
+tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.code.te
+x)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransparency.c
+ode.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns.code.
+tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code.tex))
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.code.tex
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.tex
+)
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-0-65
+.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-1-18
+.sty)) (/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgffor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex))
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/math/pgfmath.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex
+
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothandlers
+.code.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.code.tex
+)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
+zlibrarytopaths.code.tex)))) (./sections/notes.tex)
+(./sections/note_native023.tex) (./sections/note_native029.tex)
+(./sections/note_native030.tex) (./sections/note_native032_033.tex)
+(./sections/note_native051.tex) (./sections/note_native058.tex)
+(./sections/note_native069.tex) (./sections/note_native086.tex)
+(./sections/note_native089.tex) (./sections/note_native160.tex)
+(./sections/note_native163.tex) (./sections/note_native183.tex)
+(./sections/note_native201.tex) (./sections/note_native268.tex)
+(./sections/note_native275.tex) (./sections/note_native288.tex)
+(./sections/note_native297.tex) (./sections/note_native346.tex)
+(./sections/note_native352.tex) (./sections/note_native505.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/babel/locale/de/babel-german.tex)
+
+Package babel-german Warning: Hyphenation patterns `ngerman-x-latest', requeste
+d by german, not available. Falling back to legacy! on input line 23.
+
+(./source.aux)
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+(./source.out) (./source.out) (./sections/front_titles.tex
+[1]
+[2]
+[3]) (./sections/first_paper_008_021.tex
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-cmr.cfg)
+[1]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
+[9]
+[10]
+[11]) (./sections/first_paper_022_023.tex
+[12]) (./sections/first_paper_024_025.tex
+[13]
+[14]
+[15]) (./sections/first_paper_026_027.tex
+[16]) (./sections/first_paper_028_029.tex
+[17]
+[18]) (./sections/first_paper_030_031.tex
+[19]
+[20]) (./sections/first_paper_032_035.tex
+[21]
+[22]
+[23]) (./sections/plate_native036.tex
+[24] (./diagrams/native036_figures.tex)
+[25]) (./sections/second_paper_title038.tex
+[26]) (./sections/second_paper_040_041.tex
+[27]) (./sections/second_paper_042_045.tex
+[28]
+[29]
+[30]
+[31]) (./sections/second_paper_046_049.tex
+[32]
+[33]
+[34]) (./sections/second_paper_050_051.tex
+[35]
+[36]) (./sections/second_paper_052_055.tex
+[37]
+[38]
+[39]
+[40]) (./sections/second_paper_056_059.tex
+[41]
+[42]
+[43]) (./sections/second_paper_060_061.tex
+[44]
+[45]) (./sections/second_paper_062_063.tex
+[46] (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/ueuf.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-euf.cfg)
+[47]) (./sections/third_paper_title064.tex
+[48]
+[49]) (./sections/third_paper_066_069.tex
+[50]
+[51]
+[52]
+[53]) (./sections/third_paper_070_071.tex
+[54]
+[55]) (./sections/fourth_paper_title072.tex
+[56]
+[57]) (./sections/fourth_paper_074_077.tex
+[58]
+[59]) (./sections/fifth_paper_title078.tex
+[60]
+[61]) (./sections/fifth_paper_080_081.tex
+[62]) (./sections/fifth_paper_082_091.tex
+[63]
+[64]
+[65]
+[66]
+[67]
+[68]
+[69]
+[70]) (./sections/fifth_paper_092_101.tex
+[71]
+[72]
+[73]
+[74]
+[75]
+[76]
+[77]
+[78]
+[79]) (./sections/fifth_paper_102_109.tex
+[80]
+[81]
+[82]
+[83]
+[84]
+[85]
+[86]) (./sections/plate_native110.tex
+[87] (./diagrams/native110_figure.tex)
+[88]) (./sections/anzeigen_title112.tex
+[89]) (./sections/anzeige_1815_114_115.tex
+[90]) (./sections/anzeige_1816_116_121.tex
+[91]
+[92]
+[93]
+[94]
+[95]
+[96]) (./sections/anzeige_1849_122_124.tex
+[97]
+[98]
+[99]) (./sections/anzeige_coytier_125_127.tex
+[100]
+[101]) (./sections/anzeige_fourier_128_130.tex
+[102]
+[103]
+[104]) (./sections/sixth_paper_title132.tex
+[105]) (./sections/sixth_paper_134_141.tex
+[106]
+[107]
+[108]
+[109]
+[110]
+[111]
+[112]
+[113]) (./sections/sixth_paper_142_151.tex
+[114]
+[115]
+[116]
+[117]
+[118]
+[119]
+Underfull \hbox (badness 1248) in paragraph at lines 217--218
+[]\TU/lmroman10-regular.otf(0)/m/it/10.95 primo\TU/lmroman10-regular.otf(0)/m/n
+/10.95 , coëfficientes (siquidem series non abrumpatur), in infinitum
+
+[120]
+[121]
+[122]
+[123]) (./sections/sixth_paper_152_161.tex
+[124]
+[125]
+[126]
+[127]
+[128]
+[129]
+[130]
+[131]
+[132]
+[133]) (./sections/sixth_paper_162.tex
+[134]) (./sections/sixth_paper_163_169.tex
+Underfull \hbox (badness 1728) in paragraph at lines 24--24
+[][][]\TU/lmroman10-regular.otf(0)/m/n/9 Quum hic valor inde a figura vigesima 
+discrepet ab eo quem computavit clar.
+
+[135]
+[136]
+[137]
+[138]
+[139]
+[140]
+[141]
+[142]) (./sections/sixth_paper_tables_170_171.tex
+[143]
+[144]) (./sections/seventh_paper_172_178.tex
+[145]
+[146]
+[147]
+[148]
+[149]
+[150]) (./sections/seventh_paper_179_181.tex
+[151]
+[152]
+[153]
+[154] (./sections/seventh_paper_182_185.tex
+[155]
+[156]
+[157]
+[158])) (./sections/seventh_paper_186_191.tex
+[159]
+[160]
+[161]
+[162]
+[163]
+[164]
+[165]) (./sections/seventh_paper_192_201.tex
+[166]
+[167]
+[168]
+[169]
+[170]
+[171]
+[172]
+[173]
+[174]
+[175]
+[176]) (./sections/seventh_paper_202_205.tex
+[177]
+[178]
+[179]
+[180]
+[181]
+[182]) (./sections/anzeigen_206_211.tex
+[183]
+[184]
+[185]
+[186]
+[187]) (./sections/anzeigen_212_215.tex
+[188]
+[189]
+[190]
+[191]) (./sections/nachlass_216_221.tex
+[192]
+[193]
+[194]
+[195]
+[196]
+[197]
+[198]) (./sections/nachlass_222_231.tex
+[199]
+[200]
+[201]
+[202]
+[203]
+[204]
+[205]
+[206]
+[207]
+[208]) (./sections/nachlass_232_241.tex
+[209]
+[210]
+[211]
+[212]
+[213]
+[214]
+[215]
+[216]
+[217]
+[218]
+[219]
+[220]) (./sections/anzeigen_242_251.tex
+[221]
+[222]
+[223]
+[224]
+[225]
+[226]
+[227]
+[228]
+[229]
+[230]) (./sections/anzeigen_252_261.tex
+[231]
+[232]
+[233]
+[234]
+[235]
+[236]
+[237]
+[238]) (./sections/anzeigen_262_271.tex
+[239]
+[240]
+[241]
+[242]
+[243]
+[244]
+[245]
+[246]
+[247]) (./sections/anzeigen_272_273.tex
+[248]) (./sections/nachlass_interpolation_274_281.tex
+[249]
+[250]
+[251]
+[252]
+[253]
+[254]
+[255]
+[256]
+[257]) (./sections/nachlass_interpolation_282_291.tex
+[258]
+[259]
+[260]
+[261]
+[262]
+[263]
+[264]
+[265]
+[266]
+[267]
+[268]) (./sections/nachlass_interpolation_292_301.tex
+[269]
+[270]
+[271]
+[272]
+[273]
+[274]
+[275]
+[276]
+[277]
+[278]
+[279]) (./sections/nachlass_interpolation_302_311.tex
+[280]
+[281]
+[282]
+[283]
+[284]
+[285]
+[286]
+[287]
+[288]
+[289]
+[290]
+[291]) (./sections/nachlass_interpolation_312_321.tex
+[292]
+[293]
+[294]
+[295]
+[296]
+[297]
+[298]
+[299]
+[300]
+[301]
+[302]) (./sections/nachlass_interpolation_322_331.tex
+[303]
+[304]
+[305]
+[306]
+[307]
+[308]
+[309]
+[310]
+[311]
+[312]
+[313]) (./sections/nachlass_interpolation_332_341.tex
+[314]
+[315]
+[316]
+[317]
+[318]
+[319]
+[320]
+Underfull \hbox (badness 1117) in paragraph at lines 239--243
+\TU/lmroman10-regular.otf(0)/m/n/10.95 ferner deren mit beliebigen Anfangsglied
+ern beginnende Summenreihen
+
+[321]
+[322]
+[323]
+[324]
+[325]) (./sections/attraction_342_351.tex
+[326]
+[327]
+[328]
+[329]
+[330]
+[331]
+[332]
+[333]
+[334]
+[335]
+[336]) (./sections/attraction_352_361.tex
+[337]
+[338]
+[339]
+[340]
+[341]
+[342]
+[343]
+[344]
+[345]
+[346]) (./sections/attraction_agm_362_371.tex
+[347]
+[348]
+[349]
+[350]
+[351]
+[352]
+[353]
+[354]
+[355]) (./sections/agm_372_381.tex
+[356]
+[357]
+[358]
+[359]
+[360]
+[361]
+[362]
+[363]
+[364]
+[365]
+Underfull \hbox (badness 1043) in paragraph at lines 374--377
+\TU/lmroman10-regular.otf(0)/m/n/10.95 tegrales revocata sunt, solutionemque pa
+rticularem huiusce aequationis
+
+[366]
+[367]) (./sections/agm_382_383.tex
+[368]
+[369]
+[370]) (./sections/agm_384_391.tex
+[371]
+[372]
+[373]
+[374]
+[375]
+[376]
+[377]
+[378]
+[379]
+[380]) (./sections/agm_392_394.tex
+[381]
+[382]
+[383]) (./sections/agm_395_398.tex
+[384]
+[385]
+[386]
+[387]
+[388]
+[389]) (./sections/agm_399_401.tex
+[390]
+[391]
+[392]
+[393]) (./sections/agm_402_404.tex
+[394]
+[395]
+[396]
+[397]) (./sections/agm_405_408.tex
+[398]
+[399]
+[400]
+[401]
+[402]
+[403]
+[404]
+[405]
+[406]) (./sections/agm_409_411.tex
+[407]
+[408]
+[409]
+[410]
+[411]) (./sections/lemn_412_414.tex
+[412]
+[413]
+[414]
+[415]
+[416]) (./sections/lemn_415_418.tex
+[417]
+[418]
+[419]
+[420]
+[421]
+[422]
+[423]) (./sections/lemn_419_421.tex
+[424]
+[425]
+[426]
+[427]
+[428]) (./sections/lemn_422_431.tex
+[429]
+[430]
+[431]
+[432]
+[433]
+[434]
+[435]
+[436]
+[437]
+[438]
+[439]
+[440]) (./sections/lemn_432_441.tex
+[441]
+[442]
+[443]
+[444]
+[445]
+[446]
+[447]
+[448]
+[449]
+[450]) (./sections/transscendentes_442_451.tex
+[451]
+[452]
+[453]
+[454]
+[455]
+[456]
+[457]
+[458]
+[459]
+[460]
+[461]
+[462]
+[463]
+[464]) (./sections/transscendentes_452_454.tex
+[465]
+[466]
+[467]
+[468]) (./sections/transscendentes_455_461.tex
+[469]
+[470]
+[471]
+[472]
+[473]
+[474]
+[475]
+[476]
+[477]
+[478]
+[479]
+[480]) (./sections/transscendentes_462_471.tex
+[481]
+[482]
+[483]
+[484]
+[485]
+[486]
+[487]
+
+Package amsmath Warning: Bracket group [69] at formula start!
+(amsmath)                It could be a misspelled positional argument.
+(amsmath)                If it belongs to the formula add a \relax in
+(amsmath)                front to hide it on input line 279.
+
+
+[488]
+[489]
+[490]
+[491]
+[492]
+[493]
+[494]
+[495]) (./sections/transscendentes_472_481.tex
+[496]
+[497]
+[498]
+[499]
+[500]
+[501]
+[502]
+[503]
+[504]
+[505]
+[506]
+[507]) (./sections/transscendentes_pentagramma_482_491.tex
+[508]
+[509]
+[510]
+[511]
+[512]
+[513] (./diagrams/native486_strip.tex)
+[514] (./diagrams/native487_strip.tex)
+[515]
+[516]
+[517] (./diagrams/native490_pentagramma.tex)
+[518]) (./sections/pentagramma_bemerkungen_492_501.tex
+(./diagrams/native492_pentagon.tex)
+[519]
+[520]
+[521]
+[522]
+Overfull \hbox (0.40544pt too wide) in paragraph at lines 128--132
+[]\TU/lmroman10-regular.otf(0)/m/n/10.95 Gleichung der Punkte der Kegelfläche, 
+in welcher die Punkte $\OT1/cmr/m/n/10.95 (1)(2)(3)(4)(5)$
+
+[523]
+[524]
+[525]
+[526]
+[527]
+[528]
+[529]) (./sections/bemerkungen_inhalt_502_509.tex
+[530]
+[531]
+[532]
+[533]
+[534]
+[535]
+Underfull \hbox (badness 10000) in alignment at lines 80--104
+[] [] [] []
+
+Underfull \hbox (badness 10000) in alignment at lines 114--146
+[] [] [] []
+
+[536] [537]
+Underfull \hbox (badness 10000) in alignment at lines 155--170
+[] [] []
+
+[538])
+[539] (./source.aux) )
+(see the transcript file for additional information)
+Output written on source.pdf (542 pages).
+Transcript written on source.log.

@@ -1,0 +1,30 @@
+{
+  "UTC": "2026-12-14T08:55:11.740045+00:00",
+  "packages": [
+    {
+      "name": "greek-fontenc",
+      "URL": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/greek-fontenc.tar.xz",
+      "bytes": 33388,
+      "sha256": "96d44783eb05cdaff3ed965fcef3106636bf250edb61dea4714f2cbcb1aeac27"
+    },
+    {
+      "name": "greek-inputenc",
+      "URL": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/greek-inputenc.tar.xz",
+      "bytes": 6864,
+      "sha256": "ce0405bb0402a07266a0d43b13a313fb897ecf96b355b00c2394c9c31416f513"
+    },
+    {
+      "name": "cbfonts-fd",
+      "URL": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/cbfonts-fd.tar.xz",
+      "bytes": 3312,
+      "sha256": "610a9dac3e190bb610ea6c3d7fa7702af14ebe9a30ffce0e3caa192ebb8419af"
+    },
+    {
+      "name": "cbfonts",
+      "URL": "https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2025/tlnet-final/archive/cbfonts.tar.xz",
+      "bytes": 66006520,
+      "sha256": "b4ec36812e215fcc2ba2e7b12df17bf98adf31b77c044f22d4c5568465e8f0ee"
+    }
+  ],
+  "status": "Downloaded and hashed only at checkpoint05; installation and glyph probe remain pending."
+}
