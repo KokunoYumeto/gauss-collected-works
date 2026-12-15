@@ -49,8 +49,11 @@ def build_reader(root, output, xelatex):
     for companion in (assembler, mapper):
         if not companion.is_file():
             raise FileNotFoundError(companion)
-    for part in volume["parts"]:
-        entry = root / "parts" / part["id"] / part["main"]
+    components = [(part, root / "parts" / part["id"]) for part in volume["parts"]]
+    # the editorial appendices of volume.json (the reference list) are components like the eleven historical parts
+    components += [(part, root / part["directory"]) for part in volume.get("editorial_appendices", [])]
+    for part, directory in components:
+        entry = directory / part["main"]
         if not entry.is_file():
             raise FileNotFoundError(entry)
 
@@ -59,11 +62,11 @@ def build_reader(root, output, xelatex):
     continuous = volume.get("continuous_folios", False)
     next_page = 1
     component_pdfs = []
-    for part in volume["parts"]:
+    for part, directory in components:
         identifier = part["id"]
         print(f"XeLaTeX: {identifier}", flush=True)
         component_pdf = compile_component(
-            xelatex, root / "parts" / identifier, work / identifier,
+            xelatex, directory, work / identifier,
             part["main"], next_page if continuous else None,
         )
         component_pdfs.append(str(component_pdf))
