@@ -1,0 +1,142 @@
+\clearpage\begingroup\setlength{\emergencystretch}{3em}\tolerance=1000
+\SourceLeaf{20}\NoSourceHead
+\begin{center}{\large\textbf{4.\ \ Eulerian (Magic) Squares.}}\end{center}
+
+\begin{center}{\footnotesize [Briefwechsel zwischen \textsc{Gauss} und \textsc{Schumacher} IV, Altona 1862, S\SourceUncertain{.}{no point} 61--65, 80\SourceUncertain{--}{no dash} 81.]}\end{center}
+
+\begin{center}[1.]\end{center}
+\begin{center}\textsc{Schumacher} to \textsc{Gauss}.\quad 12 March 1842\end{center}
+
+\{I am sending you, my dearest friend, a couple of trifles by \textsc{Clausen}.
+
+1\ \ .\ \ .\ \ .\ \ .
+
+2\ \ .\ \ .\ \ .\ \ .
+
+3\ \ Is a kind of magic square.\ \ One writes on \(n\) slips \(A\) and next to \(A\) the natural numbers from 1 to \(n\), likewise on \(n\) slips \(B\) and the natural numbers from 1 to \(n\), and so on until one has \(n\) letters.\ \ From these \(nn\) slips a square is to be laid out, with the condition that in each horizontal as well as each vertical row \textls[120]{all} letters and all numbers occur.\ \ For \(n=2\) this is impossible\SourceUncertain{.}{,} for \(n=3\) easy, and I believed I had formerly understood from you that it was also impossible for \(n=4\), but I must have been mistaken, since \textsc{Clausen} brought me the enclosed so-
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw[line width=1.6pt] (-0.6,-0.6) rectangle (4.6,4.6);
+\draw[line width=0.8pt] (0,0) rectangle (4,4);
+\foreach \i in {1,2,3}{\draw[line width=0.8pt] (\i,0) -- (\i,4); \draw[line width=0.8pt] (0,\i) -- (4,\i);}
+\node at (0.5,3.5) {\sffamily A{\small 4}};
+\node at (1.5,3.5) {\sffamily B{\small 1}};
+\node at (2.5,3.5) {\sffamily C{\small 2}};
+\node at (3.5,3.5) {\sffamily D{\small 3}};
+\node at (0.5,2.5) {\sffamily C{\small 1}};
+\node at (1.5,2.5) {\sffamily D{\small 4}};
+\node at (2.5,2.5) {\sffamily A{\small 3}};
+\node at (3.5,2.5) {\sffamily B{\small 2}};
+\node at (0.5,1.5) {\sffamily D{\small 2}};
+\node at (1.5,1.5) {\sffamily C{\small 3}};
+\node at (2.5,1.5) {\sffamily B{\small 4}};
+\node at (3.5,1.5) {\sffamily A{\small 1}};
+\node at (0.5,0.5) {\sffamily B{\small 3}};
+\node at (1.5,0.5) {\sffamily A{\small 2}};
+\node at (2.5,0.5) {\sffamily D{\small 1}};
+\node at (3.5,0.5) {\sffamily C{\small 4}};
+\end{tikzpicture}
+
+{\small\textbf{Figure 1.}}
+\end{center}
+\clearpage\SourceLeaf{21}\HistoricalHead{14}{L}{MISCELLANEOUS.}
+\noindent lution. May I ask, if the investigation otherwise causes you no trouble, for which values of \(n\) (which can only be an integer) it is impossible?
+
+\bigskip\Needspace{13\baselineskip}
+\begin{center}[2.]\end{center}
+\begin{center}\textsc{Gauss} to \textsc{Schumacher}.\quad Göttingen, 2 April 1842.\end{center}
+Of the various \textsc{Clausen} items that you, my dearest friend, communicated in one of your last letters, I have been able to devote a few minutes only to the third. That I should ever have asserted that the problem in question becomes impossible for \(n=4\), I simply cannot believe, since one recognizes even at first glance that Mr. \textsc{Clausen} has even set the conditions still too narrowly. One must namely add also the condition that in both diagonals as well all \(ABCD\) and all 1234 are to occur, which is not the case in the diagram you communicated, but is very easy to achieve. E.g. (keeping the first row as in \textsc{Clausen})
+
+\begin{center}
+\begin{tikzpicture}[x=1.1cm,y=1.1cm]
+\draw[line width=1.6pt] (-0.42,-0.43) rectangle (4.42,4.40);
+\draw[line width=0.7pt] (0,0) grid[step=1] (4,4);
+\node at (0.5,3.5) {\textsf{A4}};
+\node at (1.5,3.5) {\textsf{B1}};
+\node at (2.5,3.5) {\textsf{C2}};
+\node at (3.5,3.5) {\textsf{D3}};
+\node at (0.5,2.5) {\textsf{C3}};
+\node at (1.5,2.5) {\textsf{D2}};
+\node at (2.5,2.5) {\textsf{A1}};
+\node at (3.5,2.5) {\textsf{B4}};
+\node at (0.5,1.5) {\textsf{D1}};
+\node at (1.5,1.5) {\textsf{C4}};
+\node at (2.5,1.5) {\textsf{B3}};
+\node at (3.5,1.5) {\textsf{A2}};
+\node at (0.5,0.5) {\textsf{B2}};
+\node at (1.5,0.5) {\textsf{A3}};
+\node at (2.5,0.5) {\textsf{D4}};
+\node at (3.5,0.5) {\textsf{C1}};
+\end{tikzpicture}
+
+\smallskip{\small\textbf{Figure} 2.}
+\end{center}
+
+From each given solution one can immediately obtain 575 others, since one can permute the elements \(ABCD\) in any manner, a[nd] besides that again in any manner the elements 1, 2, 3, 4. Then you can also make each side the upper one, and also let each solution give another one in the mirror. The really interesting part of the problem consists in this, that each solution gives a genuine magic square, in that you set
+\clearpage\SourceLeaf{22}\HistoricalHead{15}{R}{EULERIAN (MAGIC) SQUARES.}
+\noindent \(A=0\), \(B=4\), \(C=8\), \(D=12\)[\begingroup\renewcommand{\thefootnote}{*)}\footnotemark\renewcommand{\thefootnote}{[*)}\footnotetext{\textsc{Gauss} first wrote »\(D=4\)« and then corrected the 4 to 16; in the manuscript there stands next to this number, probably in \textsc{Schumacher}'s hand, »(12?)«, which indeed corresponds to the following scheme.]}\endgroup] (for \(n=4\)) and add the two elements standing together, whereby the above diagr[am] thus gives
+\begin{center}
+\begin{tabular}{@{}r@{\quad}r@{\quad}r@{\quad}r@{}}
+4. & 5. & 10. & 15\\
+11. & 14. & 1. & 8\\
+13. & 12. & 7. & 2\\
+6. & 3. & 16. & 9.
+\end{tabular}
+\end{center}
+But whether the converse also holds in general, namely that there are no other magic squares than those which can be derived from this source, will probably be somewhat harder to decide. If I am not mistaken, there is in the volume of \textsc{Klügel}'s mathem. dictionary edited by \textsc{Mollweide}\begingroup\renewcommand{\thefootnote}{**)}\footnotemark\renewcommand{\thefootnote}{[**)}\footnotetext{G. S. \textsc{Klügel}, \textit{Mathematisches Worterbuch,} 1st section, 4th part, 1823, S. 13--46, article »Quadrat, magisches«.]}\endgroup{} a long article on magic squares a[nd] also a special dissertation by \textsc{Mollweide}\begingroup\renewcommand{\thefootnote}{***)}\footnotemark\renewcommand{\thefootnote}{[***)}\footnotetext{C. B. \textsc{Mollweide}, \textit{De quadratis magicis commentatio,} Lipsiae 1816.]}\endgroup{} on this subject. I lack the time to make inquiries about it now.
+
+\noindent .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .
+
+\bigskip\Needspace{13\baselineskip}
+\begin{center}[3.]\end{center}
+\begin{center}\textsc{Schumacher} to \textsc{Gauss}.\quad Altona, 5 April 1842.\end{center}
+\noindent (.\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\par
+\indent Many thanks for your instruction on the squares with double elements. A Mrs. v. \textsc{Rosenkranz} in Kopenhagen was occupied with them, and I thought that in 1826, when I passed through Göttingen, you had named to me cases in which the problem was impossible; in particular I thought this for \(n=4\), \textls[120]{but I may very well be mistaken}. Is \(n=2\) then the only impossible case?
+
+\noindent .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .)
+\clearpage\SourceLeaf{23}\HistoricalHead{16}{L}{MISCELLANEOUS.}
+\bigskip\Needspace{13\baselineskip}
+\begin{center}[4.]\end{center}
+\begin{center}\textsc{Schumacher} to \textsc{Gauss}.\quad Altona, 10 August 1842.\end{center}
+\indent\{.\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\par
+\textsc{Clausen} is still here and will not leave for another 14 days. He has meanwhile worked on the magic squares with double characters, which you probably remember from our correspondence of about half a year ago (e.g. to compose, from 9 small squares labeled \(a\)\,1, \(a\)\,2, \(a\)\,3, \(b\)\,1, \(b\)\,2, \(b\)\,3, \(c\)\,1\SourceUncertain{,}{.} \(c\)\,2, \(c\)\,3, a square in which each horizontal and vertical row contains all letters and all numbers, but no character more than once), and he can prove that for 6 (6 letters and 6 numbers) this is \textls[120]{impossible}, just as for 2. For 6 he reduces all possible cases to 17 fundamental forms, the discussion of which yields the impossibility. You formerly also named to me a number for which it was not possible, (although you no longer remember the matter\SourceUncertain{)}{}, this too will have been 6, and not 4, as I mistakenly believed. I think it was in 1817 when I passed through on my way to München. \textsc{Clausen} \textls[120]{conjectures} that it is impossible for every number of the form \(4\,n+2\), but cannot yet prove it, and does not believe either that he will succeed in the proof at all, since in his opinion the solution of this problem is very closely connected with the theory of combinations and its application to the analytic \textls[120]{solution of algebraic equations}. The proof of the conjectured impossibility for 10, carried out as he has carried it out for 6, would, as he says, perhaps be beyond human powers.
+\par\noindent.\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\}
+
+\bigskip\bigskip
+\begin{center}REMARKS.\end{center}
+{\small The problem under discussion here had already been examined more closely and treated in detail by \textsc{Leonhard Euler} (»\textit{Recherches sur une nouvelle espèce de quarrés magiques}« [1779]. Verhandelingen uitgegeven door het Genootschap der Wetenschappen te Vlissingen IX, 1782, p. 85--239 \(=\) \textsc{Leonh. Euleri} \textit{Comment. arithm. coll.} Bd. II, 1849, p. 302--361 \(=\) \textsc{Leonhardi Euleri} \textit{Opera omnia}, Series I, Vol. VII, 1923, p. 291--392). It appears there in a formulation according to which it is today mostly called the »problem of the \(n^2\) officers«. In this formulation, and restricted to the case \(n=4\) considered here in particular by \textsc{Gauss}, it would read: »16 officers belong to 4 different regiments and 4 different ranks, and indeed in such a way that each regiment is represented by each of the 4 ranks\par}
+\clearpage\SourceLeaf{24}\HistoricalHead{17}{R}{REMARKS.}\HistoricalFoot{XII.}{3}
+\noindent once. The 16 officers are now to be arranged in the 4\(\cdot\)4 cells of a square in such a way that each »row« (horizontal row) and likewise each »column« (vertical row) of the square exhibits every regiment and likewise every rank.«
+
+The special case \(n=4\) in particular suggests giving the problem also the following guise: »The aces, kings, queens and jacks of a deck of cards are to be arranged in the 4\(\cdot\)4 cells of a square in such a way that each of the 4 rows and likewise each of the 4 columns of the square exhibits an ace, a king, a queen, a jack and moreover also each of the four »suits« of the deck.«
+
+Now, \textsc{Th. Clausen} studied the problem in the same formulation as \textsc{Euler}, without, however, anything further about his results having become known beyond what \textsc{Schumacher} communicated in these letters to \textsc{Gauss}.
+
+The requirement of the problem, which with \textsc{Euler} and \textsc{Clausen}, as said, is imposed on all »\textls[120]{rows}« and »\textls[120]{columns}« of the square, \textsc{Gauss} here now extends also, in particular for his case \(n=4\), to the \textls[120]{two diagonals}. There was all the less occasion for \textsc{Euler} to impose this further complication, since the case \(n=6\), from which he started, proves \textls[120]{already} under the \textls[120]{easier} conditions of the problem, that is, without the diagonal postulate, to be \textls[120]{unsolvable}. On the other hand, it certainly did not escape \textsc{Euler} that in particular cases solutions are possible in which the diagonals too possess the properties otherwise required only of the rows and columns; for \(n=4\) \textsc{Euler} himself gives the only two essentially different arrangements that exist for this case under \textsc{Gauss}'s conditions, among them therefore also the solution given here by \textsc{Gauss}.
+
+In order to have a simple expression, the squares under discussion here (composed of letters and numbers) -- regardless of whether they satisfy only \textsc{Euler}'s conditions or the further-reaching conditions of \textsc{Gauss} -- may be called »\textsc{Euler} squares«, as they are for the most part also called in the literature.
+
+According to \textsc{Schumacher}'s remarks in the letters reproduced here, it is to be assumed that the impossibility of »\textsc{Euler} squares« in the case \(n=6\) had formerly also been noticed by \textsc{Gauss} and mentioned in conversation. \textsc{Schumacher} believes he heard such a remark from \textsc{Gauss} while passing through Göttingen, namely either in the year 1817 (on \textsc{Schumacher}'s passage through Göttingen at that time see the Briefw., Bd. I, S. \SourceUncertain{131}{13}) or in the year 1826 (cf. Briefw., Bd. II, S. 77--79).
+
+The first who, for this unsolvability of the case \(n=6\), found a \textls[120]{proof} may well have been \textsc{Clausen}. The first who \textls[120]{published} such a proof was \textsc{G. Tarry} (»\textit{Les permutations carrées de base 6}«, Mém. de la Soc. Roy. des Sc. de Liège (3), II, 1900 \SourceUncertain{=}{--} Mathesis (2) X, Juillet 1900, Suppl. p. 23--30, and »\textit{Le problème des 36 officiers}«, Assoc. franç. pour l'avanc. des sc., XXIX, Congrès de Paris 1900, 1\textsuperscript{re} partie, p. 122--123; 2\textsuperscript{e} partie, 1901, p. 170--\SourceUncertain{263}{203}). From \textsc{Schumacher}'s statements one must, incidentally, believe that \textsc{Clausen}'s proof essentially followed the same procedure as \textsc{Tarry}'s, (cf. \textsc{W. Ahrens}, »\textit{Mathematische Unterhaltungen und Spiele}«, 2. Aufl., Bd. II, 1918, S. 62). On further relevant publications by \textsc{J. Petersen} and \textsc{Ed. Barbette} see \textsc{Ahrens}, loc. cit.
+
+If \textsc{Clausen} expected the proof of the unsolvability of the problem that he conjectured in the case of \textls[120]{every oddly even} \(n\) to come from the side of the theory of substitutions and of algebra, this expectation had presumably been aroused in him by his occupation at that time with algebraic investigations (see the Briefw. \textsc{Gauss-Schumacher}, Bd. IV, S. 65). An attempted proof of the unsolvability of the problem for every oddly even \(n\) was published by \textsc{P. Wernicke} (»\textit{Das Problem der 36 Offiziere}«, Jahresbericht d. Deutsch. Mathem.-Vereinig., XIX, 1910, S. 264--266), but it has not been able to withstand the criticism (\textsc{H. F. Mac Neish}, ibid., XXX, 1921, S. 151--153).
+
+It may also be mentioned that the account which \textsc{S. Günther} gives in the paper »\textit{Die magischen Quadrate bei \textsc{Gauss}}« (Zeitschr. f. Math. u. Phys., XXI, 1876, Hist.-litt. Abt., S. 61--64) of the formulation of the problem
+\clearpage\SourceLeaf{25}\HistoricalHead{18}{L}{MISCELLANEOUS.}
+\noindent in \textsc{Euler} and in \textsc{Gauss} is erroneous (see on this \textsc{Ahrens}, »\textit{Mathematische Unterhaltungen und Spiele}«, \textls[120]{first} Aufl., 1901, S. 401/402).
+
+When, finally, \textsc{Gauss} in the last part of the section of the letter discusses the relation in which the squares he considers here, that is, our »\textsc{Euler} squares«, stand to the actual »magic« number squares, the following is to be remarked on this\SourceUncertain{:}{.} Evidently \textsc{Gauss}, as the closing words \SourceUncertain{(}{}»I lack the time« .\ .\ .) also seem to confirm, did not pay any considerable attention to this whole question of »\textsc{Euler} squares«, which is after all discussed only cursorily in the letter; on closer examination he would very easily have found such »magic« squares as are \textls[120]{not} derivable from that »source« of the »\textsc{Euler} squares«. For \textsc{Gauss}'s special case \(n = 4\) in particular, the numerical relation between the squares of the two categories is the following\SourceUncertain{:}{.} Properly »magic« squares, i.e. squares of the numbers 1 to 16, exist in 880 essentially different forms; of these \SourceUncertain{304}{301} can be derived from that »source« of the »\textsc{Euler} squares«, while this is not possible for all the remaining 576 \SourceUncertain{(}{}see W. \textsc{Ahrens} in the journal »Der Islam«, Bd. \SourceUncertain{14}{11}, 1924, S. 105\,f). If \textsc{Gauss}, as indeed seems to be the case according to \textsc{Schumacher}'s testimony, had already years before expressed himself on the case \(n \SourceUncertain{=}{} 6\) in the stated sense, then it was thereby already implicitly stated that by no means all »magic« squares are derivable from »\textsc{Euler}« ones; for in this case, as \textsc{Gauss} had already noticed at that time, there are no »\textsc{Euler} squares« at all, whereas »magic« ones for \(n = 6\) do exist in great number.
+
+If, incidentally, \textsc{Moritz Cantor}, in a paper presented at the Paris \textit{Congrès d'histoire des Sciences} \SourceUncertain{(}{}1900), »\textit{Beiträge zur Lebensgeschichte von \textsc{Carl Friedrich Gauss}}« (S. 18/19), says with reference to the article, mentioned by \textsc{Gauss} (S. 15), of \textsc{Klügel}'s \textit{Wörterbuch} on magic squares, that \textsc{Gauss} had been envisaged by \textsc{Klügel} for writing this as well as other articles of the \textit{Wörterbuch}, then \textsc{Cantor} relies only on the following sentence, mentioned by him, from \textsc{Gauss}'s letter to \textsc{Olbers} of 24 October 1810:
+
+\begin{quote}\large\noindent »\textsc{Klügel} recently asked me to work out for his \textit{Wörterbuch} what belongs to higher arithmetic. But I shall agree to it only on condition that I am not pressed.«\end{quote}
+
+\noindent In truth \textsc{Gauss} supplied no contributions to \textsc{Klügel}'s \textit{Wörterbuch}, and \textsc{Klügel}, in his request addressed to \textsc{Gauss}, can hardly have thought of an article on magic squares. This article was in fact first inserted by \textsc{Klügel}'s successor, \textsc{Mollweide}, who was particularly interested in this subject, into the program of the \textit{Wörterbuch}, and he also wrote it himself.
+
+\begin{flushright}\textsc{Ahrens}.\end{flushright}
+
+\vspace{6\baselineskip}
+\begin{center}\rule[.5ex]{1.5em}{.4pt}\ \rule[.5ex]{10em}{.4pt}\ \rule[.5ex]{1em}{.4pt}\end{center}
+\clearpage\endgroup

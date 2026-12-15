@@ -1,0 +1,139 @@
+% Gauss, Werke X/1 (1917), native69–71, printed62–64.
+\newcommand{\GaussCrossFour}{\tikz[baseline=-.5ex,x=1em,y=1em,line width=.4pt]{\draw(.10,.10)--(.90,.60) (.10,.60)--(.90,.10);\draw(.05,.07)circle(.065) (.95,.63)circle(.065) (.05,.63)circle(.065) (.95,.07)circle(.065);}}
+\SourceLeaf{069}\ArithmeticHead{62}{L}{ARITHMETIC.\quad POSTHUMOUS PAPERS.}
+\noindent Thus
+\[
+M=\tfrac14bb-\tfrac14(a-1)b+\varphi(2b,a)-\varphi(b-a,b+a).
+\]
+\noindent Now one has
+\[
+\begin{aligned}
+\varphi(b-a,b+a)&=\varphi(b-a,2b)-\tfrac18(b-a)^2+\tfrac18\\
+&=\tfrac12(b-a-1)b-\tfrac18(b-a)^2+\tfrac18-\varphi(2b,b-a)\\
+&=\tfrac38bb-\tfrac14ab-\tfrac18aa-\tfrac12b+\tfrac18-\varphi(2b,b-a).
+\end{aligned}
+\]
+\noindent Thus
+\[
+M=\tfrac18aa-\tfrac18bb+\tfrac34b-\tfrac18+\varphi(2b,a)+\varphi(2b,b-a).
+\]
+\par\noindent\hspace*{\parindent}\GaussCrossFour\ Now, since $a$ is odd and $b$ is even, one obtains
+\[
+\begin{aligned}
+\varphi(2b,b-a)={}&\left[\frac{b-a}{2b}\right]+\left[\frac{3(b-a)}{2b}\right]+\left[\frac{5(b-a)}{2b}\right]+\left[\frac{7(b-a)}{2b}\right]\\
+&+\ldots+\left[\frac{(b-1)(b-a)}{2b}\right]\\
+&+\left[\frac{b-a}b\right]+\left[\frac{2(b-a)}b\right]+\left[\frac{3(b-a)}b\right]+\ldots+\left[\frac{\tfrac12b(b-a)}b\right],
+\end{aligned}
+\]
+\noindent or, if the first terms are taken in reverse order,
+\[
+\begin{aligned}
+{}={}&\left[\frac a{2b}\right]+\left[\frac{3a}{2b}\right]+\left[\frac{5a}{2b}\right]+\ldots+\left[\frac{(b-1)a}{2b}\right]\\
+&+\frac{b-a-1}2+\frac{b-a-3}2+\frac{b-a-5}2+\ldots-\frac{a-1}2\\
+&-\left[\frac ab\right]-\left[\frac{2a}b\right]-\left[\frac{3a}b\right]-\ldots-\left[\frac{\tfrac12ba}b\right]+1+2+3+\ldots+\tfrac12b-1.
+\end{aligned}
+\]
+\noindent Thus
+\[
+\begin{aligned}
+\varphi(2b,a)+\varphi(2b,b-a)={}&2\left\{\left[\frac a{2b}\right]+\left[\frac{3a}{2b}\right]+\left[\frac{5a}{2b}\right]+\ldots+\left[\frac{(b-1)a}{2b}\right]\right\}\\
+&+\frac{b(b-a-1)}4
+\end{aligned}
+\]
+\noindent and
+\[
+\begin{aligned}
+M={}&2\left\{\left[\frac a{2b}\right]+\left[\frac{3a}{2b}\right]+\left[\frac{5a}{2b}\right]+\ldots+\left[\frac{(b-1)a}{2b}\right]\right\}\\
+&+\tfrac18(D-1)+\tfrac12b-\tfrac14ab,
+\end{aligned}
+\]
+\[
+\begin{array}{cl}
+(\#)&\begin{aligned}
+M&=2\varphi(2b,a)-2\varphi(b,a)+\tfrac18(D-1)+\tfrac12b-\tfrac14ab\\
+&=-2\varphi(a,2b)+2\varphi(a,b)+\tfrac18(D-1)+\tfrac14ab
+\end{aligned}
+\end{array}
+\]
+\begingroup\footnotesize
+\[
+\begin{array}{cll}
+&&\text{according as}\\
+(\ast)&\left\{\begin{aligned}
+M&=-\tfrac12(a-1)(b-1)+4\left\{\left[\frac ba\right]+\left[\frac{3b}a\right]+\left[\frac{5b}a\right]+\ldots+\left[\frac{\tfrac12(a-3)b}a\right]\right\}\quad a\equiv1\\[1.5ex]
+M&=-\tfrac12(a+1)\underbrace{(b-1)+4\Bigl\{\left[\frac ba\right]}_{\displaystyle+\tfrac18(D-1)+\tfrac14ab}+\left[\frac{3b}a\right]+\left[\frac{5b}a\right]+\ldots+\left[\frac{\tfrac12(a-1)b}a\right]\Bigr\}\quad a\equiv3
+\end{aligned}\right.&\begin{array}{l}\vphantom{\dfrac11}\\[-1ex](\mathrm{mod.}\ 4)\end{array}
+\end{array}
+\]
+\endgroup
+\clearpage
+
+\SourceLeaf{070}\ArithmeticHead{63}{R}{ON THE THEORY OF THE BIQUADRATIC RESIDUE $1+i$.}
+\par\indent One also has
+\[
+\begin{aligned}
+\varphi(a,b)+\varphi(a,2b)={}&\tfrac14(a+1)(b-1)\\
+&+2\left\{\left[\frac{2b}a\right]+\left[\frac{4b}a\right]+\left[\frac{6b}a\right]+\ldots+\left[\frac{[\tfrac14a]\mathpunct{.}2b}a\right]\right\}.
+\end{aligned}
+\]
+\par\noindent\hspace*{\parindent}Let
+\[
+\varepsilon=\pm1\quad\text{for}\quad a\equiv\pm1\ (\mathrm{mod.}\ 4),
+\]
+\noindent then is
+\[
+\begin{array}{rlr}
+(a-\varepsilon)b&\text{by}&8\\
+(a-\varepsilon)(a+2+\varepsilon)&\text{by}&16\\
+(a-\varepsilon)(a+3\varepsilon)[b]&\text{by}&32
+\end{array}
+\]
+\noindent divisible.
+\[
+\begin{aligned}
+M&\equiv\tfrac12(a-\varepsilon)+\tfrac18(D-1)+\tfrac14ab\\
+&\equiv\tfrac12(a-\varepsilon)+\tfrac18((a+b)^2-1).
+\end{aligned}
+\]
+\NumberedItem{3}
+\par\indent The above formula $(\ast)$ can also be written as follows:
+\[
+\begin{aligned}
+M={}&\tfrac18(D-1)+\tfrac14ab+\tfrac12(a\mp1)\\
+&-4\left\{\left[\frac{b+a}{2b}\right]+\left[\frac{b+2a}{2b}\right]+\left[\frac{b+3a}{2b}\right]+\ldots+\left[\frac{b+\tfrac12ba}{2b}\right]\right\}.
+\end{aligned}
+\]
+\noindent Namely, directly from $(\#)$
+\[
+\begin{aligned}
+M={}&\tfrac18(D-1)-\tfrac14ab+\tfrac12b\\
+&+2\left[\frac a{2b}\right]+2\left[\frac{2a}{2b}\right]+2\left[\frac{3a}{2b}\right]+\ldots+2\left[\frac{\tfrac12ba}{2b}\right]\\
+&+2\left[\frac{(\tfrac12b+1)a}{2b}\right]+\ldots+2\left[\frac{ba}{2b}\right]\\
+&-2\left[\frac ab\right]-2\left[\frac{2a}b\right]-2\left[\frac{3a}b\right]-\ldots-2\left[\frac{\tfrac12ba}b\right]
+\end{aligned}
+\]
+\[
+\begin{aligned}
+{}={}&\tfrac18(D-1)-\tfrac14ab+\tfrac12b\\
+&-2\left[\frac{a+b}{2b}\right]-2\left[\frac{2a+b}{2b}\right]-2\left[\frac{3a+b}{2b}\right]-\ldots-2\left[\frac{\tfrac12(b-1)a+b}{2b}\right]\\
+&-2\left[\frac{\tfrac12ba+b}{2b}\right]+2\left[\frac{(b-1)a}{2b}\right]+2\left[\frac{(b-2)a}{2b}\right]\\
+&+\ldots+2\left[\frac{(\tfrac12b+1)a}{2b}\right]+2\left[\frac{ba}{2b}\right]
+\end{aligned}
+\]
+\[
+\begin{aligned}
+{}={}&\tfrac18(D-1)+\tfrac14ab+2\left[\frac{a+2}4\right]\\
+&-4\left\{\left[\frac{b+a}{2b}\right]+\ldots+\left[\frac{b+\tfrac12ba}{2b}\right]\right\}.
+\end{aligned}
+\]
+\par\noindent\hspace*{\parindent}The form of the transformation can probably be shortened to advantage already from the symbol \GaussCrossFour\ onward. Perhaps even earlier.
+\clearpage
+
+\SourceLeaf{071}\ArithmeticHead{64}{L}{ARITHMETIC.\quad POSTHUMOUS PAPERS.}
+\begin{center}\textbf{REMARK.}\end{center}
+\begingroup\small
+\par\indent For [1.] art. 1, 2, 3 cf. \textit{Commentatio secunda} art. 72 (Werke II, S. 143), where the symbols $m,n$ are replaced by $g,g'$ and $D=a^2+b^2$ by $p$. The theorem to be proved stands at the end of art. 76.
+
+In [2.] $M$ means the same as $m$ in [1.]. The initial formula $M=-P+Q-R$ is nothing other than the expression for $g$ as a sum of greatest integers, which is taken as the starting point in art. 74 and from which the formula for $M$ before the symbol \GaussCrossFour\ is derived in exactly the same way. The formula for $M$ at the symbol $\#$ is the final formula for the $g$ of art. 74. The further transformations, which yield for $M$ the same expression that is given for $g$ in art. 75 (S. 148, Z. 2), differ from those of the \textit{Commentatio secunda}, where »the form of the transformation is shortened to advantage already from the symbol \GaussCrossFour\ onward«. Since the theorem in [1.] is obtained from a lemma founded on induction and this is »replaced« in [2.] by another, one may suppose that the expression which \textsc{Gauss}, for $g$ in art. 74 of the \textit{Commentatio secunda}, \textls[120]{derived} was likewise certain to him only on inductive grounds at the time these considerations were written down; the agreement of the further developments with those of the \textit{Commentatio secunda}, however, gives reason to suppose that they are not of much earlier date than the \textls[120]{proof} of the supplementary theorem for $1+i$ given in the latter.
+\begin{flushright}\textsc{Bachmann.}\end{flushright}
+\ClosingRule\clearpage\endgroup

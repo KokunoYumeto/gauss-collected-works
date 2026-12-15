@@ -1,0 +1,196 @@
+% Principal GDZ PPN236018647, native460–463; HKUST461–464.
+\clearpage\SourceLeaf{460}\ArithmeticHead{453}{R}{REMARKS ON TRANSCENDENTAL TRIGONOMETRY.}
+\begingroup\small
+\newcommand{\GeomAngle}{\mathord{\vcenter{\hbox{\begin{tikzpicture}[x=.75em,y=.75em,line width=.35pt]\draw (0,.35)--(.9,.65);\draw (0,.35)--(.9,.05);\draw (.15,.8)..controls (.6,.65) and (.6,.05)..(.15,-.1);\end{tikzpicture}}}}}
+\HistoricTitle{REMARKS.}
+\indent The notebook designated Scheda Af contains entries of the most varied kinds, which, as the dates recorded at several points show, come from the years 1801 to 1803. Since the notes printed here stand almost at the end of the notebook, it may be assumed that they were written in 1803. Together with entry No. 99 in the \textit{diary}: \textls[120]{We have made excellent progress in the principles of geometry}, Br[unovici 1799] Sept., and the remarks in the letter to \textsc{Wolfgang Bolyai} of 16. Dez. 1799 (Werke VIII, S. 159), the foregoing notes constitute the earliest evidence of \textsc{Gauss}'s work on the foundations of geometry; they are all the more valuable in that they record attempts to gain access to the \textls[120]{transcendental trigonometry} of which \textsc{Gauss} told his pupil \textsc{Wachter} during the latter's visit in April 1816 (Werke VIII, S. 176).
+
+\indent Note [I.] gives an approach to finding relations between the sides and angles of a right triangle in which one acute angle \(\omega\) is so small that in the series expansions in powers of \(\omega\) one may neglect terms of third and higher order. Thus, in the triangle \(ABC\), let the angle at \(C\) be a right angle and the angle \(\omega\) at \(A\) be very small: let the leg \(AC\) be denoted by \(\Delta\). Then, to a first approximation, one has:
+\begin{center}
+\begin{tikzpicture}[x=.011cm,y=-.011cm,line width=.45pt]
+\draw (278,0)--(65,292)--(0,385)--(278,385)--cycle;
+\draw (65,292)--(278,292);
+\draw (65,292)--(278,385);
+\node[above] at (278,0) {$A$};
+\node[left] at (65,292) {$B$};
+\node[right] at (278,292) {$C$};
+\node[left] at (0,385) {$B'$};
+\node[right] at (278,385) {$C'$};
+\node at (259,55) {$\omega$};
+\node[right] at (283,150) {$\Delta$};
+\node at (132,309) {$i$};
+\node[right] at (283,338) {$\partial\Delta$};
+\end{tikzpicture}
+\end{center}
+\begin{equation}BC=\omega\varphi(\Delta),\tag{1}\end{equation}
+\begin{equation}\GeomAngle ABC=90^{0}-\omega-\omega\psi(\Delta),\tag{2}\end{equation}
+\noindent where \(\varphi(\Delta),\ \psi(\Delta)\) denote functions yet to be determined. The sum of the angles in the triangle \(ABC\) is \(180^{0}-\omega\psi(\Delta)\), and hence, if the function \(\psi(\Delta)\) is positive, it is less than \(180^{0}\). To determine the unknown functions \(\varphi(\Delta)\) and \(\psi(\Delta)\), one extends \(AC\) by \(CC'=\partial\Delta\), erects at \(C'\) on \(AC'\) the perpendicular \(C'B'\), which is to meet the extension of \(AB\) at \(B'\), and draws \(BC'\); let the angle \(CBC'\) be denoted by \(i\). Applying formula (1) to the triangle \(BCC'\) then gives:
+\begin{equation}\partial\Delta=i\varphi(\omega\varphi(\Delta)).\tag{3}\end{equation}
+\noindent The triangle with transverse hatching in note [I.], S. 451, is meant to indicate the \textls[120]{area} of the triangle. In anti-Euclidean geometry this is proportional to the deviation of the sum of the angles from \(180^{0}\). Thus the area of the triangle \(ABC\) is proportional to \(\omega\psi(\Delta)\), and therefore the area of the quadrilateral \(BCC'B'\) is proportional to \(\omega\partial\psi(\Delta)\). Now, apart from quantities of higher order, the quadrilateral \(BCC'B'\) is twice as large as the triangle \(BCC'\), whose area is proportional to \(i\psi(\omega\varphi(\Delta))\); consequently the following equation holds
+\begin{equation}\omega\partial\psi(\Delta)=2i\psi(\omega\varphi(\Delta)).\tag{4}\end{equation}
+\noindent By combining (3) and (4), one arrives at the functional equation
+\begin{equation}\psi'(\Delta)=\frac{2\psi(\omega\varphi(\Delta))}{\omega\varphi(\omega\varphi(\Delta))}\mathpunct{\raisebox{.45ex}{.}}\tag{5}\end{equation}
+\noindent To solve it, \textsc{Gauss} sets
+\begin{equation}\varphi(\Delta)=\chi'(\Delta)\tag{6}\end{equation}
+\noindent and supposes \(\chi'(\Delta)\) expanded in powers of \(\Delta\):
+\begin{equation}\chi'(\Delta)=\alpha\Delta+\mathinner{\cdotp\cdotp\cdotp},\tag{7}\end{equation}
+\clearpage\SourceLeaf{461}\ArithmeticHead{454}{L}{GEOMETRY. POSTHUMOUS PAPERS.}
+\noindent the constant term is absent because \(\varphi(0)=0\). One now obtains from (5):
+\begin{equation}\psi'(\Delta)\{\alpha\omega^2\chi'(\Delta)+\mathinner{\cdotp\cdotp\cdotp}\}=2\psi(\omega\chi'(\Delta)),\tag{8}\end{equation}
+\noindent hence the expansion of \(\psi(\Delta)\) in powers of \(\Delta\) must begin with a term \(\beta\Delta^2\), and on expanding in powers of \(\omega\) one has:
+\begin{equation}\psi'(\Delta)\mathbin{.}\alpha\omega^2\chi'(\Delta)+\mathinner{\cdotp\cdotp\cdotp}=2\beta\omega^2(\chi'(\Delta))^2+\mathinner{\cdotp\cdotp\cdotp},\tag{9}\end{equation}
+\noindent from which, by comparing the coefficients of \(\omega^2\), one obtains \textsc{Gauss}'s final formula:
+\begin{equation}\alpha\psi'(\Delta)=2\beta\chi'(\Delta).\tag{10}\end{equation}
+
+\indent To complete the calculation, one integrates equation (10) and substitutes
+\begin{equation}\psi(\Delta)=\frac{2\beta}{\alpha}\chi(\Delta)\tag{11}\end{equation}
+\noindent into the functional equation (5). If one further sets \(\omega\chi'(\Delta)=\xi\), this becomes the differential equation
+\begin{equation}\xi\chi'(\xi)=2\chi(\xi),\tag{12}\end{equation}
+\noindent hence one has \(\chi(\xi)=\tfrac12\alpha\xi^2\) and
+\begin{equation}\varphi(\xi)=\alpha\xi,\quad\psi(\xi)=\beta\xi^2.\tag{13}\end{equation}
+\noindent Here \(\xi=\omega\chi'(\Delta)\). Bearing in mind that from the outset the terms of third and higher order were neglected in the expansions in powers of \(\omega\), one finally finds that the approach, under the assumptions made, leads to the equations:
+\begin{equation}
+\left\{\begin{aligned}
+\varphi(\Delta)&=\alpha\Delta+\ast+\alpha_3\Delta^3+\mathinner{\cdotp\cdotp\cdotp},\\
+\psi(\Delta)&=\ast+\beta\Delta^2+\beta_3\Delta^3+\mathinner{\cdotp\cdotp\cdotp},
+\end{aligned}\right.\tag{14}
+\end{equation}
+\noindent where the coefficients \(\alpha,\ \alpha_3,\mathinner{\ldotp\ldotp\ldotp};\ \beta,\ \beta_3,\mathinner{\ldotp\ldotp\ldotp}\) remain \textls[120]{undetermined}.
+
+\indent Beside the last formulas of note [I.], \textsc{Gauss} wrote:
+\[\varphi(\Delta)=\sin\Delta.\]
+\noindent In fact, the functional equation (5) is satisfied by this assumption for \(\varphi(\Delta)\) in conjunction with
+\[\psi(\Delta)=-(1-\cos\Delta)\]
+\noindent if, in accordance with the assumptions, \(\sin(\omega\sin\Delta)\) may be replaced by \(\omega\sin\Delta\) and \(\cos(\omega\sin\Delta)\) by \(1-\tfrac12\omega^2\sin^2\Delta\), and one is thus led to the equations that hold in \textls[120]{spherical trigonometry}.
+
+\indent In contrast to note [I.], in note [III.] an approach is attempted in which \(\omega\) denotes an arbitrary acute angle. A transition to this is provided by the short note [II.], in which \(\omega\varphi(\Delta)\) and \(\omega\psi(\Delta)\) are already replaced by \(\varphi(\omega,\Delta)\) and \(\psi(\omega,\Delta)\). However, the equation
+\[\frac{\partial\varphi(\omega,\Delta)}{\partial\Delta}=\psi(\omega,\Delta),\]
+\noindent as one readily sees, holds only for small angles \(\omega\) in the sense of note [I.].
+
+\indent Entry [III.] concerns a right triangle with the acute angle \(\omega\), in which the hypotenuse is denoted by \(\Delta\); the legs are called \(\varphi(\omega,\Delta)\) and \(\chi(\omega,\Delta)\), and the other acute
+\clearpage\SourceLeaf{462}\ArithmeticHead{455}{R}{REMARKS ON TRANSCENDENTAL TRIGONOMETRY.}
+\noindent angle is set equal to \(90^{0}-\psi(\omega,\Delta)\). Thus in the figure one has:
+\begin{center}
+\begin{tikzpicture}[x=.013cm,y=-.013cm,line width=.45pt]
+\draw (0,217)--(280,54)--(377,0)--(375,221)--cycle;
+\draw (280,54)--(375,221);
+\draw (225,41)--(250,26)..controls (254,29) and (259,27)..(258,22)--(287,5);
+\node[left] at (0,217) {$A$};
+\node[above] at (377,0) {$B$};
+\node[right] at (375,221) {$C$};
+\node[above left] at (280,54) {$D$};
+\node[above] at (239,10) {$\Delta$};
+\node[right] at (377,108) {$\varphi(\omega,\Delta)$};
+\node[below] at (190,219) {$\chi(\omega,\Delta)$};
+\end{tikzpicture}
+\end{center}
+\begin{equation}
+\left\{\begin{aligned}BC&=\varphi(\omega,\Delta),\\AC&=\chi(\omega,\Delta),\\\GeomAngle ABC&=90^{0}-\psi(\omega,\Delta).\end{aligned}\right.\tag{I}
+\end{equation}
+
+\indent To obtain relations between the functions \(\varphi(\omega,\Delta),\ \chi(\omega,\Delta)\) and \(\psi(\omega,\Delta)\), one drops from \(C\) the perpendicular \(CD\) to the hypotenuse \(AB\) and considers the right subtriangles \(ACD\) and \(BCD\). First, in the triangle \(ACD\) one has:
+\begin{equation}
+\left\{\begin{aligned}CD&=\varphi(\omega,\chi(\omega,\Delta)),\\AD&=\chi(\omega,\chi(\omega,\Delta)),\\\GeomAngle ACD&=90^{0}-\psi(\omega,\chi(\omega,\Delta)).\end{aligned}\right.\tag{II}
+\end{equation}
+\noindent Thus in the triangle \(BCD\) the angle \(BCD\) is equal to \(\psi(\omega,\chi(\omega,\Delta))\), and therefore:
+\begin{equation}
+\left\{\begin{aligned}
+DB&=\varphi\{\psi(\omega,\chi(\omega,\Delta)),\varphi(\omega,\Delta)\},\\
+CD&=\chi\{\psi(\omega,\chi(\omega,\Delta)),\varphi(\omega,\Delta)\},\\
+\GeomAngle CBD&=90^{0}-\psi\{\psi(\omega,\chi(\omega,\Delta)),\varphi(\omega,\Delta)\}.
+\end{aligned}\right.\tag{III}
+\end{equation}
+\noindent Now \(AD+DB=AB,\ \GeomAngle CBD=\GeomAngle ABC\), and the two values found for \(CD\) must agree. From this follow the functional equations:
+\begin{equation}
+\left\{\begin{aligned}
+\Delta&=\chi(\omega,\chi(\omega,\Delta))+\varphi\{\psi(\omega,\chi(\omega,\Delta)),\varphi(\omega,\Delta)\},\\
+\psi(\omega,\Delta)&=\psi\{\psi(\omega,\chi(\omega,\Delta)),\varphi(\omega,\Delta)\},\\
+\varphi(\omega,\chi(\omega,\Delta))&=\chi\{\psi(\omega,\chi(\omega,\Delta)),\varphi(\omega,\Delta)\}.
+\end{aligned}\right.\tag{IV}
+\end{equation}
+
+\indent To determine the functions \(\varphi,\chi,\psi\) from them, \textsc{Gauss} expands in powers of \(\omega\) and sets:
+\begin{equation}
+\left\{\begin{aligned}
+\varphi(\omega,\Delta)&=\omega f(\Delta)+\omega^2 f'(\Delta)+\omega^3 f''(\Delta)+\mathinner{\cdotp\cdotp\cdotp},\\
+\chi(\omega,\Delta)&=\Delta+\omega g(\Delta)+\omega^2 g'(\Delta)+\omega^3 g''(\Delta)+\mathinner{\cdotp\cdotp\cdotp},\\
+\psi(\omega,\Delta)&=\omega+\omega^2 h'(\Delta)+\omega^3 h''(\Delta)+\mathinner{\cdotp\cdotp\cdotp};
+\end{aligned}\right.\tag{V}
+\end{equation}
+\noindent the primes here, unlike those in Note [I.], do not denote derivatives with respect to \(\Delta\) but are to be understood as indices. Why \(\omega f(\Delta),\ \Delta\) and \(\omega\) are taken as the initial terms of the expansions can be seen from the figure by passing to the limit at \(\omega=0\); cf. also equation (2) accompanying Note [I.].
+
+\indent In Scheda Af there follow a few further lines, hastily jotted down, which show that \textsc{Gauss} substituted the expansions (V) into the equations (IV) but did not get as far as determining the coefficients; it did not seem necessary to print them. It is worth mentioning, however, that among \textsc{Gauss}'s lines the formula
+\[
+\operatorname{Arctang}(\cos\omega\mathbin{.}\operatorname{tang}\Delta)=\cos\omega\mathbin{.}\operatorname{t}[\operatorname{ang}\Delta]-\tfrac13\cos\omega^3\mathbin{.}\operatorname{t}[\operatorname{ang}\Delta^3+\mathinner{\cdotp\cdotp\cdotp}]
+\]
+\noindent was noted down, its left-hand side being the expression in spherical trigonometry for the function \(\chi(\omega,\Delta)\).
+
+\indent Note [IV.] contains another approach involving only two functions to be determined. About the point \(O\) let the circle of radius \(\Delta\) be drawn. Let \(AB\) and \(BC\)
+\clearpage\SourceLeaf{463}\ArithmeticHead{456}{L}{GEOMETRY. POSTHUMOUS PAPERS.}
+\noindent be two chords with central angles \(a\) and \(b\). Let there be dropped from \(O\) to \(AB\) the perpendicular \(OD\), and to \(AC\) the perpendicular \(BF\). If now the functions \(\varphi(\omega,\Delta)\) and \(\psi(\omega,\Delta)\) have the same meaning as in Note [III.], then
+\begin{center}
+\begin{tikzpicture}[x=.013cm,y=-.013cm,line width=.45pt]
+\draw (0,0)--(0,464)--(467,464);
+\draw (0,0)--(209,133)--(422,268)--(445,366)--(467,464);
+\draw (0,0)..controls (190,0) and (342,95)..(422,268)..controls (455,342) and (467,418)..(467,464);
+\draw (0,0)--(346,345)--(467,464);
+\draw (0,464)--(209,133);
+\draw (0,464)--(422,268);
+\draw (0,464)--(445,366);
+\draw (422,268)--(346,345);
+\node[above] at (0,0) {$A$};
+\node[above right] at (422,268) {$B$};
+\node[below] at (467,464) {$C$};
+\node[above right] at (209,133) {$D$};
+\node[right] at (460,366) {$E$};
+\node[below left] at (346,345) {$F$};
+\node[below] at (0,464) {$O$};
+\node[below] at (210,467) {$\Delta$};
+\node[inner sep=0pt] at (25,397) {$\tfrac12 a$};
+\node[inner sep=0pt] at (58,418) {$\tfrac12 a$};
+\node[inner sep=0pt] at (117,434) {$\tfrac12 b$};
+\node[inner sep=0pt] at (125,453) {$\tfrac12 b$};
+\end{tikzpicture}
+\end{center}
+\[
+\begin{gathered}
+AB=2\varphi(\Delta,\tfrac12 a),\quad BC=2\varphi(\Delta,\tfrac12 b),\\
+\GeomAngle OAD=\GeomAngle OBD=90^{0}-\psi(\Delta,\tfrac12 a),\\
+\GeomAngle OBE=\GeomAngle OCE=90^{0}-\psi(\Delta,\tfrac12 b),\\
+\GeomAngle OAF=\GeomAngle OCF=90^{0}-\psi(\Delta,\tfrac12(a+b))
+\end{gathered}
+\]
+\noindent and hence
+\[
+\begin{aligned}
+\GeomAngle BAF&=\psi(\Delta,\tfrac12(a+b))-\psi(\Delta,\tfrac12 a),\\
+\GeomAngle BCF&=\psi(\Delta,\tfrac12(a+b))-\psi(\Delta,\tfrac12 b).
+\end{aligned}
+\]
+\noindent Consequently, in the triangle \(BAF\) one obtains:
+\[BF=\varphi\{2\varphi(\Delta,\tfrac12 a),\ \psi(\Delta,\tfrac12(a+b))-\psi(\Delta,\tfrac12 a)\}\]
+\noindent and in the triangle \(BCF\):
+\[BF=\varphi\{2\varphi(\Delta,\tfrac12 b),\ \psi(\Delta,\tfrac12))-\psi(\Delta,\tfrac12 b)\}.\]
+\noindent This is the first functional equation in the text. The second is obtained by decomposing the angle \(ABC\) in two ways:
+\[\GeomAngle ABC=\GeomAngle ABF+\GeomAngle CBF=\GeomAngle OBD+\GeomAngle OBE.\]
+
+\indent The further calculations break off again at once. \textsc{Gauss} also wrote down for \(\varphi(\Delta,a)\) and \(\psi(\Delta,a)\) the expressions that hold in spherical trigonometry, namely
+\[
+\begin{aligned}
+\varphi(\Delta,a)&=\Delta\sin a-\tfrac16\Delta^3\sin a\mathbin{.}\cos a^2+\mathinner{\cdotp\cdotp\cdotp},\\
+\psi(\Delta,a)&=a-\tfrac12\Delta\Delta\sin a\mathbin{.}\cos a+\mathinner{\cdotp\cdotp\cdotp}.
+\end{aligned}
+\]
+
+\indent Some figures on S. 71 of the Scheda point to further investigations into transcendental trigonometry; one of them may be reproduced here. It has not been possible to ascertain what was intended by this. It is noteworthy that the note printed in Werke VIII, S. 255—257, in which \textsc{Gauss} gives a derivation of transcendental trigonometry, likewise rests on geometric constructions and the resulting relations for two unknown functions. One should also compare the essay »\textsc{Gauss} als Geometer« printed in the second part of this volume.
+\begin{center}
+\begin{tikzpicture}[x=.012cm,y=-.012cm,line width=.45pt]
+\draw (0,0)--(63,13)--(296,56)--(64,100)--(-1,112)--cycle;
+\draw (63,13)--(64,100);
+\draw (0,0)--(64,100);
+\draw (-1,112)--(63,13);
+\end{tikzpicture}
+\end{center}
+\par\noindent\hfill\textsc{Stäckel}.
+\ClosingRule
+\par\endgroup\ArithmeticHead{456}{L}{GEOMETRY. POSTHUMOUS PAPERS.}

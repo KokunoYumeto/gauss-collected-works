@@ -1,0 +1,89 @@
+\par\medskip
+\textls[100]{3. Roots of \(U=0\) for fixed \(x\).} In order to study the course of \(U=0\)
+\textls[100]{inside} the circle \((R)\), we use Cartesian coordinates
+\(x,y\), but retain the functional notation \(U\). If \(U\) contains multiple
+factors, one divides them successively out of \(U\) until one arrives at
+a polynomial \(U^{(1)}\) without multiple factors, for which the curve
+\(U^{(1)}=0\) consists of the same points as \(U=0\). Otherwise let \(U^{(1)}=U\).
+If \(U^{(1)}\) then contains factors of the form \(x-x'\), we divide them out of
+\(U^{(1)}\) and thereby obtain \(U^{(0)}\). Otherwise let \(U^{(0)}=U^{(1)}\). The
+equation \(U^{(0)}=0\) has, for no \(x\), more than \(n\) roots in \(y\). We now note
+all values of \(x\), if there are any, for which simultaneously \(U^{(0)}\) and\par
+\clearpage\SourceLeaf{321}\ArithmeticHead{12}{L}{A. OSTROWSKI, ON GAUSS'S FIRST AND FOURTH PROOF ETC.}
+\noindent \(\frac{\partial U^{(0)}}{\partial y}\), or \(U^{(0)}\) and \(\frac{\partial U^{(0)}}{\partial x}\) can vanish. If there were infinitely many of them,
+then \(U^{(0)}\) would have to possess multiple factors\footnote[2]{It is, incidentally, easy to show that \(U\) cannot have multiple factors. For if one removes such a factor, the degree of \(U\) is decreased, and \(U\) then cannot have \(2n\) distinct zeros on every circle of sufficiently large radius.}. Further we note the values
+of \(x\) for which \(U^{(0)}=0\) intersects the circle \((R)\), as well as the values \(x'\) for which
+\(U^{(1)}\) is divisible by \(x-x'\).
+\par
+If the values thus noted are \(x_1<x_2<\cdots<x_k\), we draw the family
+of parallels \(x=x_1,\ x=x_2,\ldots\), by which the interior of the circle is divided into finitely
+many strips. We consider the interior of such a
+strip, say between \(x=x_1\) and \(x=x_2\). Now let \(U^{(0)}(x,y)\) have, for some
+\(\overline x\) with \(x_1<\overline x<x_2\), exactly \(m\) zeros \(\eta_1<\eta_2<\cdots<\eta_m\). \textls[100]{Then \(U\),
+we assert, has for \textit{every} such \(x\) with \(x_1<x<x_2\) exactly \(m\) zeros.}
+For the proof we remark first of all that \(U^{(0)}\) on the line
+\(x=\overline x\) changes its sign on passing through a zero \(\eta\), since
+on this line \(\frac{\partial U^{(0)}}{\partial y}\ne0\).
+\par
+First we now show that to every sufficiently small \(\varepsilon>0\) there corresponds a
+\(\delta\) such that for every \(x\) between \(\overline x-\delta\) and \(\overline x+\delta\) there are \(m\) zeros of
+\(U\) which lie respectively inside the circles described with the radius \(2\varepsilon\) about \(\eta_1,\eta_2,\ldots\eta_m\).
+For a sufficiently small \(\overline\delta<\varepsilon\) let, say,
+\[
+\begin{aligned}
+U^{(0)}(\overline x,\eta_1-\overline\delta)&<0,\quad U^{(0)}(\overline x,\eta_1+\overline\delta)>0,\\
+U^{(0)}(\overline x,\eta_2-\overline\delta)&>0,\quad U^{(0)}(\overline x,\eta_2+\overline\delta)<0
+\end{aligned}
+\]
+etc. Since \(U^{(0}{}_{)}\) is continuous in \(x\), there exists a \(\delta<\varepsilon\) (for which moreover
+\(x_1<\overline x-\delta<\overline x+\delta<x_2\) still holds) such that
+\[
+\begin{aligned}
+U^{(0)}(x,\eta_1-\overline\delta)&<0,\quad U^{(0)}(x,\eta_1+\overline\delta)>0,\\
+U^{(0)}(x,\eta_2-\overline\delta)&>0,\quad U^{(0)}(x,\eta_2+\overline\delta)<0
+\end{aligned}
+\]
+etc. for \(\overline x-\delta<x<\overline x+\delta\). Then for every such \(x\) at least
+one zero of \(U^{(0)}\) lies between \(\eta_1-\overline\delta\) and \(\eta_1+\overline\delta\); its distance from \((\overline x,\eta_1)\)
+is therefore \(<\delta+\overline\delta<2\varepsilon\), and the analogous statement holds also for \(\eta_2,\eta_3,\ldots\eta_m\).
+\par
+Let \(t'\) and \(t''\) \((t'<t'')\) be the ordinates of the points in which the line
+\(x=\overline x\) intersects the circle \((R)\). Since \(\frac{\partial U^{(0)}}{\partial y}\) at \(\eta_1,\ldots,\eta_m\) is different from 0,
+one can, owing to the continuity of \(\frac{\partial U^{(0)}}{\partial y}\), imagine \(\varepsilon\) chosen so small\par
+\clearpage\SourceLeaf{322}\ArithmeticHead{13}{R}{A. OSTROWSKI, ON GAUSS'S FIRST AND FOURTH PROOF ETC.}
+\noindent that \(\frac{\partial U^{(0)}}{\partial y}\) in each of the above circles described about \(\eta_1,\eta_2,\ldots,\eta_m\) remains \(\ne0\).
+Then, by \textsc{Rolle}'s theorem, in each of these circles, for
+every \(x\) between \(\overline x-\delta\) and \(\overline x+\delta\), only one zero of \(U^{(0)}\) can lie. Let
+\(2M\) be the lower bound of \(U^{(0)}\) in the intervals lying on the line \(x=\overline x\)
+\[
+t'\leqq y\leqq\eta_1-\varepsilon,\ \eta_1+\varepsilon\leqq y\leqq\eta_2-\varepsilon,\ \ldots,\ \eta_m+\varepsilon\leqq y\leqq t''.
+\]
+Owing to the uniform continuity of \(U^{(0)}\) as a function of the variable \(x\)
+and of the parameter \(y\), one can choose \(\delta\) so small that the change of
+\(U^{(0)}\), when \(x\) moves between \(\overline x-\delta\) and \(\overline x+\delta\) but \(y\) stays in the above intervals,
+is not greater than \(M\), and that therefore \(U^{(0)}\) itself, being different from 0,
+remains so.
+\par
+Further let \(\varepsilon\) be so small that in the circles about \((\overline x,t'),\ (\overline x,t'')\) with the
+radius \(\varepsilon\) no zeros of \(U^{(0)}\) lie. If we then choose \(\delta\) so small
+that the points of intersection of the lines \(x=\overline x+\delta\) and \(x=\overline x-\delta\) with the circle
+\((R)\) are removed from the corresponding points \((\overline x,t'),\ (\overline x,t'')\) by less than \(\varepsilon\),
+then we are certain that for no \(x\) between \(\overline x-\delta\) and \(\overline x+\delta\) does the function
+\(U^{(0)}\) possess zeros outside the circles described about \(\eta_1,\eta_2,\ldots\eta_m\) with the radius \(\varepsilon\),
+i.e., that \(U^{(0)}\) for these \(x\) has exactly \(m\) roots,
+which can be brought arbitrarily close respectively to \(\eta_1,\eta_2,\ldots\eta_m\) if
+one chooses \(\delta\) sufficiently small. Now if there are between \(x_1\) and \(x_2\) such \(x\)
+for which the number of roots of the function \(U^{(0)}\) is different from \(m\), and
+if there are such \(x\) in particular also between \(x_1\) and \(\overline x\), let \(\overline{\overline x}\) be the upper
+bound of all the \(x\) satisfying the last condition. If the number of roots
+of \(U^{(0)}\) for \(\overline{\overline x}\) is equal to \(m_1\), then by what was proved above the same holds also in
+a certain neighborhood of \(\overline{\overline x}\) to the right. But since \(\overline{\overline x}\) is the upper bound
+of all \(x\) between \(x_1\) and \(\overline x\) for which the number of roots is different from \(m\),
+we must have \(m_1=m\). But then, by what was proved above,
+also in a certain neighborhood of \(\overline{\overline x}\) to the left the number of roots
+of \(U^{(0)}\) is equal to \(m\), and this contradicts the assumption that \(\overline{\overline x}\) is the upper bound
+of the \(x\) to which there corresponds a number, different from \(m\), of roots of \(U^{(0)}\).
+Consequently there are no such \(x\) between \(x_1\) and \(\overline x\). And in the same way
+one proves that there are no such \(x\) between \(\overline x\) and \(x_2\). With this
+our assertion is completely proved.
+\par

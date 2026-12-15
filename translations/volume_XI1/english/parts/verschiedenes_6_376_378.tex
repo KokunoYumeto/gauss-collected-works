@@ -1,0 +1,63 @@
+\clearpage\begingroup\setlength{\emergencystretch}{3em}\tolerance=1000
+\SourceLeaf{376}\HistoricalHead{371}{R}{LUNAR ECLIPSES.}\HistoricalFoot{}{47*}
+\vspace*{8\baselineskip}
+\begin{center}[6.]\\[2pt]{\large [ON THE COMPUTATION OF LUNAR ECLIPSES.]}\\[6pt]\textsc{Gauss} to \textsc{Gerling} [undated.]\end{center}
+
+The solution of the problem of determining the beginning and the end of the [lunar] eclipse on the earth with regard to the spheroidal shape of the latter is not quite correct[\begingroup\renewcommand{\thefootnote}{*)}\footnotemark\renewcommand{\thefootnote}{[*)}\footnotetext{The purpose of the letter is evident from its closing words, which read:] »Otherwise I have found nothing of importance to remark on in your exposition. I shall give your m[anuscri]pt to Mr. \textsc{Enke} tomorrow.«}\endgroup]. Clearly, at the very beginning of the eclipse, the circle that is the projection of the moon and the ellipse that is the projection of the earth must touch each other; but this point of contact and the centers of the circle and of the ellipse now no longer lie in one straight line, as you have nevertheless assumed also for the spheroidal earth. The simplest perfectly rigorous solution for this case must, it seems to me, be carried out roughly in the following way:
+
+Let
+
+\noindent\hangindent=4.5em\hangafter=1\makebox[4.5em][r]{\(\delta\) \dots\ }radius of the moon,
+
+\noindent\hangindent=4.5em\hangafter=1\makebox[4.5em][r]{\(\xi\), \(\eta\) \dots\ }coordinates of the center of the moon at the beginning or end of the eclipse,
+
+\noindent\hangindent=4.5em\hangafter=1\makebox[4.5em][r]{\(x, y\) \dots\ }the coordinates of that point of the projection of the earth's circumference where the contact takes place,
+
+\noindent\hangindent=4.5em\hangafter=1\makebox[4.5em][r]{\(a\), \(b\) \dots\ }the semi-axes of the projection of the earth spheroid,
+
+\noindent then one has
+
+\noindent\hspace*{2em}1)\hfill\(\frac{xx}{aa}+\frac{yy}{bb}=1\)\hfill\hbox{}
+
+\noindent\hspace*{2em}2)\hfill\((\xi-x)^2+(\eta-y)^2=\delta\delta\)\hfill\hbox{}
+
+\noindent\hspace*{2em}3)\hfill\((\xi-x)\,dx+(\eta-y)\,dy=0.\)\hfill\hbox{}
+\clearpage\SourceLeaf{377}\HistoricalHead{372}{L}{SPHERICAL AND PRACTICAL ASTRONOMY. CORRESPONDENCE.}
+\noindent This third equation follows from the condition of contact, by virtue of which, among all points of the circumference of the earth ellipse, the one whose coordinates are \(x, y\) must give the smallest \(\delta\) with respect to the point to be regarded as determined whose coordinates are \(\xi, \eta\); 3) is therefore found from the differentiation of 2), only \(x\) a[nd] \(y\) being regarded as variable. --- The differentiation of 1) gives
+\begin{flalign*}
+&\text{4)} && \frac{x\,dx}{aa}+\frac{y\,dy}{bb}=0, &&
+\end{flalign*}
+\noindent and from the combination of 3) a[nd] 4)
+\begin{flalign*}
+&\text{5)} && aay\,(\xi-x)=bbx(\eta-y). &&
+\end{flalign*}
+\noindent In order to satisfy 2), put
+\begin{flalign*}
+&\text{6)} && \xi-x=\delta\cos\psi &&\\
+&\text{7)} && \eta-y=\delta\sin\psi, &&
+\end{flalign*}
+\noindent then 5) becomes:
+\begin{flalign*}
+&\text{8)} && \frac{aay}{bbx}=\mathrm{tg}\,\psi &&
+\end{flalign*}
+\noindent and consequently, if one determines \(x\) a[nd] \(y\) from 1) a[nd] 8), from 6) a[nd] 7):
+\begin{flalign*}
+&\text{9)} && \xi=\left\{\frac{aa}{\sqrt{(aa\cos\psi^2+bb\sin\psi^2)}}+\delta\right\}\cos\psi &&\\
+&\text{10)} && \eta=\left\{\frac{bb}{\sqrt{(aa\cos\psi^2+bb\sin\psi^2)}}+\delta\right\}\sin\psi. &&
+\end{flalign*}
+Now since \(\xi\) a[nd] \(\eta\) are functions of the time \(t\), one has two equations between \(t\) and \(\psi\), from which both quantities must be determined. The indirect method will be the most convenient for this. In order first to obtain approximate values, one may therefore take \(b=a\) and regard the path of the moon as described rectilinearly and proportionally to the time. \(\xi\) a[nd] \(\eta\) therefore have the form
+
+\noindent\(\left.\begin{array}{@{}l@{}}\xi\;=A+Bt\\ \eta=C+Dt\end{array}\right\}\)\ \parbox[c]{0.76\linewidth}{where for convenience one may also put \(A=0\),\\ if one counts the time from the moment of \Conjunction{} in AR,}
+
+\noindent hence \(D\xi-B\eta=DA-BC\) or
+\[
+D(a+\delta)\cos\psi-B(a+\delta)\sin\psi=DA-BC,
+\]
+\noindent from which \(\psi\) follows easily, and with it also \(t\). After the approximate values have been found, one may, at least within the small interval between
+\clearpage\SourceLeaf{378}\HistoricalHead{373}{R}{LUNAR ECLIPSES.}
+\noindent these approximate instants a[nd] the true ones, regard \(\xi\) a[nd] \(\eta\) as determined linearly by \(t\), or as contained in the form \(\xi=A'+B't\), \(\eta=C'+D't\). Here one now does better to count \(t\) from the time of the approximate instants of the beginning a[nd] end (it being understood that \textls[120]{for each} a separate computation must be carried out), so that \(A'\) a[nd] \(C'\) are equal to the first approximate values of \(\xi\) a[nd] \(\eta\), and \(B'\), \(D'\) are easily found with the utmost precision by interpolation or in some other way.
+
+If one then substitutes for \(\xi\) a[nd] \(\eta\) their values from 9) a[nd] 10) in the equation \(D'\xi-B'\eta=D'A'-B'C'\), one obtains an equation in which only \(\psi\) is unknown, and which therefore can be found from it by easy computation. From \(\psi\) there then follow easily polar altitude, hour angle, \(\xi\) and \(t\), and from \(t\) a[nd] hour angle the longitude of the place\begingroup\renewcommand{\thefootnote}{*)}\footnote{Clearly \(\psi\) denotes the direction of the straight line from the p[oi]nt of contact to the c[ente]r of the \MoonSign; and the direction of the straight line from the c[ente]r of the earth to the point of contact has \(\frac{y}{x}\) for its tangent, but that angle \(\frac{aay}{bbx}\).}\endgroup. . . .
+
+\begin{center}\rule{1.6in}{0.4pt}\end{center}
+\clearpage\endgroup

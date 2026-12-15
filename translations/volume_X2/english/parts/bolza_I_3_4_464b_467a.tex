@@ -1,0 +1,134 @@
+\clearpage\begingroup\NoSourceHead
+\makeatletter\tagsleft@true\let\veqno\@@leqno\makeatother
+\renewcommand{\thefootnote}{\arabic{footnote})}\setcounter{footnote}{5}
+\ArithmeticHead{7}{R}{HISTORY OF THE EXTREMA OF DOUBLE INTEGRALS BEFORE GAUSS.}
+\noindent\hspace*{\parindent}3. Although \textsc{Gauss} makes use of the method of variation of the independent
+variables, it is nevertheless necessary, for the sake of completeness,
+to say something in advance about the method of variation of the limits.
+
+The basic idea of the method already occurs in \textsc{Lagrange}\footnote{Oeuvres de \textsc{Lagrange}, Bd. XIV, S. 147—149.}, in
+a letter to \textsc{Euler} of 20 November 1755, namely in the solution of the
+problem of the brachistochrone from a given point to a given
+curve.
+
+But only seventy years later (1825) was the method carried out by \textsc{Ohm}\footnote{\textsc{Martin Ohm}, \textit{Die Lehre vom Grössten und Kleinsten}, Berlin 1825.} systematically
+and also applied to double integrals. In this connection
+one must first emphasize the care which \textsc{Ohm}, in contrast to his predecessors,
+devotes to the notation. Thus he already has — seventeen years
+before \textsc{Sarrus} — a single and a double \textls[100]{substitution sign}, and
+the limits of the definite integrals are always given, as is the
+\par\clearpage\SourceLeaf{465}
+\ArithmeticHead{8}{L}{BOLZA, GAUSS AND THE CALCULUS OF VARIATIONS.}
+\noindent order of integration in double integrals. To this careful notation
+it is also in large part to be attributed that \textsc{Ohm}, in the variation
+of double integrals, left his predecessors \textsc{Euler} and \textsc{Lagrange}
+quite substantially behind.
+
+\textsc{Ohm} bases his investigations on \textsc{Euler}'s conception of the variation
+as differentiation with respect to a parameter. Accordingly,
+in the double integral to be varied
+\begin{equation*}
+J=\int_{x_0}^{x_1}\left(\int_{y_0(x)}^{y_1(x)}V\left(x,y,z,\frac{\partial z}{\partial x},\frac{\partial z}{\partial y},\ldots\right)dy\right)dx\tag{8}
+\end{equation*}
+the quantities:
+\[
+z(x,y),\quad y_0(x),\quad y_1(x),\quad x_0,\quad x_1
+\]
+are replaced by functions of a parameter $\varkappa$:
+\[
+\bar z(x,y,\varkappa),\quad\bar y_0(x,\varkappa),\quad\bar y_1(x,\varkappa),\quad\bar x_0(\varkappa),\quad\bar x_1(\varkappa)
+\]
+which for $\varkappa=0$ reduce to the previous ones. The resulting
+integral $\bar J$ is then differentiated with respect to $\varkappa$, and then $\varkappa=0$ is set. By
+twofold application of the rule for the differentiation of a definite
+integral with respect to a parameter one obtains the following \textls[100]{first fundamental formula
+of \textsc{Ohm}}\footnote{\textsc{Ohm}, loc. cit. 7), S. 121, 122. \textsc{Ohm} himself derives formula (9) by twofold application of the corresponding formula for single integrals previously proved by him.}:
+\begin{equation*}
+\begin{aligned}
+\delta J={}&\int_{x_0}^{x_1}\int_{y_0}^{y_1}\delta V\,dy\,dx
++\int_{x_0}^{x_1}\delta y_1\Big|^{y_1}V\,dx-\int_{x_0}^{x_1}\delta y_0\Big|^{y_0}V\,dx\\
+&+\delta x_1\Big|^{x_1}\int_{y_0}^{y_1}V\,dy-\delta x_0\Big|^{x_0}\int_{y_0}^{y_1}V\,dy.
+\end{aligned}\tag{9}
+\end{equation*}
+
+Here we have made use of the single substitution symbol in the form which the
+\textsc{Lindelöf-Moigno} textbook\begingroup\renewcommand{\thefootnote}{8a)}\footnote{\textsc{F. Moigno, L. Lindelöf}, \textit{Leçons sur le calcul différentiel et intégral}, IV, Calcul des Variations, Paris 1861.}\endgroup\setcounter{footnote}{8}\ 
+has made familiar, and
+the symbol $\delta$ denotes in general the operation
+\[
+\delta\varphi=\left(\frac{\partial\bar\varphi}{\partial\varkappa}\right)_{\varkappa=0}.
+\]
+\par\clearpage\SourceLeaf{466}
+\ArithmeticHead{9}{R}{HISTORY OF THE EXTREMA OF DOUBLE INTEGRALS BEFORE GAUSS.}
+\noindent With formula (9) the problem of \textls[100]{establishing} the first variation
+for double integrals with variable limits was solved.
+
+4. Of almost even greater importance is the \textls[100]{transformation} which
+\textsc{Ohm} now carries out on the double integral occurring in formula (9),
+after having first brought it into the form (3). — The difficulty
+of drawing further consequences from equation (7) had essentially
+consisted in the fact that in the two single integrals on the left-hand
+side the integration is with respect to different variables and between different limits.
+To remedy this drawback, \textsc{Ohm} makes use of the following
+formula, which follows immediately from the rule for the differentiation
+of a definite integral with respect to a parameter,
+\begin{equation*}
+\int_{y_0}^{y_1}\frac{\partial A(x,y)}{\partial x}\,dy
+=\frac{d}{dx}\int_{y_0}^{y_1}A(x,y)\,dy-A(x,y_1)\frac{dy_1}{dx}+A(x,y_0)\frac{dy_0}{dx}.\tag{10}
+\end{equation*}
+Accordingly, in place of \textsc{Euler}'s formula (5), one obtains the following
+\begin{equation*}
+\int_{x_0}^{x_1}\int_{y_0}^{y_1}\left(\frac{\partial A}{\partial x}+\frac{\partial B}{\partial y}\right)dy\,dx
+=\Big|_{x_0}^{x_1}\int_{y_0}^{y_1}A\,dy+\int_{x_0}^{x_1}\Big|_{y_0}^{y_1}\left(B-A\frac{dy}{dx}\right)dx,\tag{11}
+\end{equation*}
+where for brevity we have, besides \textsc{Cauchy}'s double substitution sign,
+made use of \textsc{Lindelöf}'s notation
+\begin{equation*}
+\Big|_{y_0}^{y_1}A\frac{dy}{dx}=\frac{dy_1}{dx}\Big|^{y_1}A-\frac{dy_0}{dx}\Big|^{y_0}A\tag{12}
+\end{equation*}
+as well.
+
+The application of formula (11) to the double integral occurring in (9)
+yields, for the simplest case, where in the integral $J$ no higher
+than the first derivatives of the function $z$ occur, the following \textls[100]{second
+fundamental formula of \textsc{Ohm}}\footnote{\textsc{Ohm}, loc. cit. 7), S. 306; \textsc{Todhunter} already drew attention to formula (13) of \textsc{Ohm}, loc. cit. 5), S. 32.}:
+\begin{equation*}
+\begin{aligned}
+\int_{x_0}^{x_1}\int_{y_0}^{y_1}\delta V\,dy\,dx
+={}&\int_{x_0}^{x_1}\int_{y_0}^{y_1}\left(N-\frac{\partial P}{\partial x}-\frac{\partial Q}{\partial y}\right)\omega\,dy\,dx\\
+&+\Big|_{x_0}^{x_1}\int_{y_0}^{y_1}P\omega\,dy+\int_{x_0}^{x_1}\Big|_{y_0}^{y_1}\left(Q-P\frac{dy}{dx}\right)\omega\,dx.
+\end{aligned}\tag{13}
+\end{equation*}
+\par\smallskip\noindent{\small X 2 Abh. 5.}\hfill{\small 2}\par
+\clearpage\SourceLeaf{467}
+\ArithmeticHead{10}{L}{BOLZA, GAUSS AND THE CALCULUS OF VARIATIONS.}
+\noindent\hspace*{\parindent}The expression which now results from the combination of (9) and (13)
+for $\delta J$ has the following two properties:
+
+1) The integrations and substitutions are carried out in all terms of $\delta J$
+in the same fixed order.
+
+2) In no term does there occur under an integral sign a partial derivative, taken with respect to the
+variable of integration, of $\omega$.
+
+These, however, are precisely the two characteristic properties of the
+normal form into which \textsc{Sarrus}, in his prize essay\footnote{\textit{Recherches sur le calcul des variations}, submitted 1842, but published only in 1848 in the Mémoires présentés par divers savants à l’Académie des Sciences (Paris), Bd. X, S. 1—128.}, brought the first variation of an
+arbitrary $n$-fold integral. \textsc{Ohm} has thus, with the two
+formulas (9) and (13), already anticipated, for the simplest type of double integrals, the
+\textsc{Sarrus}'s results.
+
+With this, \textsc{Ohm} had come very close to the derivation of the “boundary conditions”;
+the last step, however, the setting up of a “fundamental lemma”,
+which would have allowed him to draw all consequences from the vanishing
+of the first variation, he did not take. He did, it is true, also carry out investigations in
+this direction; these, however, did not lead to any
+satisfactory result\footnote{\textsc{Ohm}, loc. cit. 7), S. 75—80; the general theorem on S. 79 is incorrect.}. — In his great prize essay (1842)
+\textsc{Sarrus} then extended the same method of variation of the limits systematically and
+with the greatest consistency to arbitrary multiple integrals and, through his
+“general fundamental lemma”\footnote{\textsc{Sarrus}, loc. cit. 10), S. 55—84.}, was the first to bring the whole theory to full
+completion. The contemporaneous prize essay of \textsc{Delaunay}\footnote{\textit{Mémoire sur le calcul des variations}, submitted 1842, published 1843 in the Journal de l’École Polytechnique, Cahier 29, S. 37—120.} likewise makes use
+of the method of variation of the limits, and so do the two
+most important textbooks of the calculus of variations of the nineteenth century,
+\textsc{Jellett}\begingroup\renewcommand{\thefootnote}{13a)}\footnote{\textsc{J. H. Jellett}, \textit{An elementary treatise on the calculus of variations}, Dublin 1850; German translation by \textsc{C. H. Schnuse}, Braunschweig 1860.}\endgroup\setcounter{footnote}{13}\ and \textsc{Lindelöf-Moigno}\textsuperscript{8a)}, which take \textsc{Delaunay} and \textsc{Sarrus} respectively
+as their models.
+\par\clearpage\endgroup

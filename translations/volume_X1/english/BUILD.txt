@@ -1,0 +1,2 @@
+Build with XeLaTeX from this directory: xelatex main.tex, repeated until the cross-references settle (three or four passes). The fonts are those named in common.tex (Latin Modern, DejaVu Sans, FreeSerif).
+To leave out the texts whose rights are not ours (OTHER_RIGHTS.tsv), put \OmitOtherRightstrue before \begin{document} in main.tex.

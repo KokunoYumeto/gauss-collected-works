@@ -1,0 +1,200 @@
+\clearpage\begingroup\SourceLeaf{611}
+\ArithmeticHead{56}{L}{PHILIPP MAENNCHEN, GAUSS AS A NUMERICAL CALCULATOR.}
+\renewcommand{\thefootnote}{\arabic{footnote})}\setcounter{footnote}{0}
+\noindent\hspace*{\parindent}Thus if $c$ decreases by 1, then $e$ decreases by 4. The same appears
+in the further treatment of the group:
+\[
+\begin{gathered}
+n_{J+152}\equiv n_{J+40}\equiv n_{J+12}\equiv n_J+12+3\equiv n_J+1\; (\mathrm{mod}\ 7)\\
+e_{J+152}\equiv e_J-1\equiv e_J-8\; (\mathrm{mod}\ 7)\quad\text{etc.}
+\end{gathered}
+\]
+\noindent Result: $e$ is a linear function of $c$, namely
+\[
+e\equiv4c+\sigma\; (\mathrm{mod}\ 7),
+\]
+\noindent where $\sigma$ is independent of $c$.
+
+If we combine the three results, it follows:
+\par\noindent $e$ is a linear function of $b$, $c$, $d$, namely
+\[
+e\equiv2b+4c+6d+\tau\; (\mathrm{mod}\ 7),
+\]
+\noindent where $\tau$ is a constant. This constant can now easily be determined,
+either by computing for some year the weekday of the vernal full moon, or by reading off in an Easter table for some year
+the Easter date and substituting it into the above formulas. For the year
+980, e.g., one has $b=0$, $c=0$, $d=14$, $O=42$, hence $e=6$, therefore
+\[
+6\equiv0+0+84+\tau\; (\mathrm{mod}\ 7).
+\]
+\noindent Thus $\tau\equiv6$, and the formula finally reads:
+\[
+e\equiv2b+4c+6d+6\; (\mathrm{mod}\ 7),
+\]
+
+With this a method of computation for the Julian Easter has been obtained, exactly in the form in which \textsc{Gauss} coined it. Compared with \textsc{Lambert}'s formula it has the significant advantage that it is suited
+to be adapted both to the altered conditions of the Gregorian calendar and
+even to the peculiar exceptional rules for the Gregorian
+Easter festival.
+
+In this adaptation only the formulas for $d$ and $e$ are somewhat modified; everything else remains. Following \textsc{Gauss} we obtain:
+\[
+d\equiv19a+M\; (\mathrm{mod}\ 30)
+\]
+\noindent and
+\[
+e\equiv2b+4c+6d+N\; (\mathrm{mod}\ 7).
+\]
+\noindent The values $M$ and $N$ are constant in the course of a century; they are
+subject to certain changes only at the transition from one century to the next. The change of $N$ is caused by the
+\clearpage\SourceLeaf{612}\ArithmeticHead{57}{R}{X. CHRONOLOGICAL WORKS.}
+\noindent so-called \textls[120]{solar equation of the
+epact} newly introduced in the Gregorian reform. This has the effect that, owing to the omission of the leap day in the years
+1700, 1800, 1900, 2100, .\ .\ .\ ., the epact becomes smaller by 1 (jump of the epact),
+and thus the date of the vernal full moon advances by one day. The
+change of $M$ is likewise influenced by this solar equation, but
+in addition also by the \textls[120]{lunar equation}. This quantity arises from the fact
+that the 19-year Metonic cycle does not amount to exactly an integral multiple
+of the synodic month, but that after the lapse of such a
+cycle the epact has become too small by $0{,}0609$ days, i.e. that the actual new moon now occurs $0{,}0609$ days earlier than the computed \textls[120]{ecclesiastical} new moon. After the lapse of $16{,}42$ such cycles
+this error would have grown to a full day, and one would therefore have had
+to increase the epact by 1 after $16{,}42\mathord{.}19=312$ years, in order to
+regain agreement. This has been done only since the Gregorian
+reform, and indeed in such a way that the epact is increased by 1 every 300 years.
+One chooses those beginnings of centuries whose number of hundreds is divisible by 3,
+thus 1800, 2100, etc. This increase of the epact due to the lunar equation causes a retreat of the paschal limit by one day, whereas
+the decrease of the epact due to the solar equation has as its consequence an increase of the
+paschal limit by one day. These are the chronological
+data on which the determination of $M$ and $N$ is based.
+
+Following \textsc{Gauss}, we shall denote the number of hundreds of a given century by $k$ and compose the number $M$ occurring in the Easter formula of the summands $k$ and $\nu$. Further we shall
+write the values of $k$ from 15 to 24 one below the other and place beside each $k$ the corresponding value of $M$, taking into account the solar and lunar equations. In the
+following column we write the corresponding
+values of $\nu$, and beside these also the values
+$p$ and $q$, which represent the integral parts
+of $\frac{k}{4}$ and $\frac{k}{3}$. For these integral parts undergo a change every 4 or 3 years respectively; the
+\begin{center}\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{c|l|c|c|c}\hline\hline
+$k$&\multicolumn{1}{c|}{$M$}&$\nu$&$p$&$q$\\\hline\hline
+15&$22\hphantom{{}+0-0}=22$&7&3&5\\
+16&$22+0-0=22$&6&4&5\\
+17&$22+1-0=23$&6&4&5\\
+18&$23+1-1=23$&5&4&6\\
+19&$23+1-0=24$&5&4&6\\
+20&$24+0-0=24$&4&5&6\\
+21&$24+1-1=24$&3&5&7\\
+22&$24+1-0=25$&3&5&7\\
+23&$25+1-0=26$&3&5&7\\
+24&$26+0-1=25$&1&6&8
+\end{tabular}\end{center}
+\par\noindent X 2 Abh. 6.\hfill 8
+\clearpage\SourceLeaf{613}\ArithmeticHead{58}{L}{PHILIPP MAENNCHEN, GAUSS AS A NUMERICAL CALCULATOR.}
+\setcounter{footnote}{0}
+\noindent influence of the solar equation entails \textls[120]{no} change every 4 years, that
+of the lunar equation a change every 3 years. One recognizes at
+first glance that $\nu+p+q=15$, and thus the correctness of \textsc{Gauss}'s formula
+\[
+M=k+15-p-q.
+\]
+\noindent The value $M=22$ for $k=15$ is easily obtained if for $k=15$ one looks for a
+year in which the earliest Easter date (22 March) occurred. That
+was 1598. In this case one had to have $d=e=0$, and so one easily obtains
+$M=22$ and $N=2$.
+
+For $N$ we obtain the following table
+\begin{center}\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{c|l|c}\hline\hline
+$k$&\multicolumn{1}{c|}{$N$}&$p$\\\hline\hline
+15&2&3\\
+16&$2+0=2$&4\\
+17&$2+1=3$&4\\
+18&$3+1=4$&4\\
+19&$4+1=5$&4\\
+20&$5+0=5$&5\\
+21&$5+1=6$&5\\
+22&$6+1=7$&5\\
+23&$7+1=8$&5\\
+24&$8+0=8$&6
+\end{tabular}\end{center}
+\noindent Here one sees at once:
+\[
+\begin{gathered}
+k-N-p=10\\
+N=k-p-10,
+\end{gathered}
+\]
+\noindent or, since we need only the residue of $N$ $(\mathrm{mod}\ 7)$:
+\[
+N\equiv k-p+4\; (\mathrm{mod}\ 7).
+\]
+
+With this the general rule has now been developed, and
+at most it might still be remarked that \textsc{Gauss}
+at first did not concern himself with a more precise
+stipulation. For since the lunar equation is taken into account every 300
+years instead of every 312 years,
+the correction would already have been applied 8 times after 2400 years, whereas this
+correction suffices for nearly 2500 years. Made aware of this by \textsc{Français} (1813) and by
+\textsc{Tittel} (1816), he corrected the original
+version in the following way:
+
+»$p$ is determined as the quotient in the division of $8k+13$ by 25«\footnote{Werke VI, S. 73, at the end.}.
+\par\noindent Why did \textsc{Gauss} not choose the more precise determination of
+$p$ from the outset? There are two possible ways of explaining this. The one
+possibility is that in setting up his formula he did not concern himself at all,
+or as little as possible, with the rules of the computation of epacts, but that here too he read the formula off from the tables. The other,
+more probable one, is presumably that the distant centuries were a matter of
+\clearpage\SourceLeaf{614}\ArithmeticHead{59}{R}{X. CHRONOLOGICAL WORKS.}
+\setcounter{footnote}{0}
+\noindent indifference to him, since he was convinced that the Gregorian reform too would not
+remain for all time. He also gives expression to this thought at the
+end of the essay: \textit{Noch etwas über die Bestimmung des Osterfestes} (Werke
+VI, S. 82 ff., Braunschw. Magazin 1807, Sept. 12).
+
+Now the two peculiar exceptional rules must still be taken into account, and it may have been particularly attractive for \textsc{Gauss}
+to capture the two arbitrary stipulations about the position of the Easter festival number-theoretically.
+
+The one rule can be stated briefly thus: 25 April
+is the latest Easter date. This rule is automatically satisfied for the Julian Easter, since 49 March is the latest paschal limit. In
+the formula for the Gregorian calendar, on the other hand, it is not automatically
+satisfied, since $M$ is no longer constant. But one need only choose the following
+formulation, which \textsc{Gauss}\footnote{Werke VI, S. 79.} proposed: »If
+the computation yields 26 April as the Easter date, Easter
+actually falls on 19 April«, a case that occurred in the year 1609 and in 1981\footnote{Werke VI, S. 79, line 11 has erroneously 1989 instead of 1981; the correct number is found, e.g.,
+ibid. S. 85, line 15 from below.} will occur again.
+
+More complicated is the second arbitrary rule: The
+vernal full moon must not fall twice on the same day
+in a Metonic cycle. Perhaps this rule was
+also made in reliance on the fact that in the
+Julian calendar this property was automatically satisfied,
+whereas in most cycles doublets of Easter dates are to be found. By Metonic cycles in the Gregorian calendar one must of course understand only those that
+contain no transition into a new century at which $\nu$
+is different from zero; otherwise doublets would
+not be avoidable. We shall write down such a cycle in general form. To each $a$ we set the corresponding value of $d$, and since $d+21$ represents the paschal limit, a doublet for the paschal limit also corresponds to
+one for $d$.
+\begin{center}\setlength{\tabcolsep}{7pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{c|l}\hline\hline
+$a$&\multicolumn{1}{c}{$d$}\\\hline\hline
+0&$d_0$\\
+1&$d_0+19$\\
+2&$d_0+8$\\
+3&$d_0+27$\\
+4&$d_0+16$\\
+5&$d_0+5$\\
+6&$d_0+24$\\
+7&$d_0+13$\\
+8&$d_0+2$\\
+9&$d_0+21$\\
+10&$d_0+10$\\
+11&$d_0+29$\\
+12&$d_0+18$\\
+13&$d_0+7$\\
+14&$d_0+26$\\
+15&$d_0+15$\\
+16&$d_0+4$\\
+17&$d_0+23$\\
+18&$d_0+12$
+\end{tabular}\end{center}
+\par\hfill $8^{\ast}$
+\clearpage\endgroup

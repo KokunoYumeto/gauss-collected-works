@@ -1,0 +1,167 @@
+\clearpage\begingroup\NoSourceHead\SourceLeaf{495b}
+\makeatletter\tagsleft@true\let\veqno\@@leqno\makeatother
+\renewcommand{\thefootnote}{\arabic{footnote})}\setcounter{footnote}{53}
+\newcommand{\BolzaEqualAboveGreater}{\mathrel{\vcenter{\hbox{\begin{tikzpicture}[x=1em,y=1ex,line width=.04em]
+\draw(0,.95)--(.65,.95);\draw(0,.70)--(.65,.70);\draw(0,.40)--(.65,.04)--(0,-.32);
+\end{tikzpicture}}}}}
+\ArithmeticHead{38}{L}{BOLZA, GAUSS AND THE CALCULUS OF VARIATIONS.}
+\noindent\hspace*{\parindent}20. With the derivation of the boundary condition for \textsc{Gauss}'s special
+variational problem, the general problem was in essence also solved at the same time,
+namely, for the extremum of a double integral of the form
+\begin{equation*}
+J=\iint V(x,y,z,p,q)\,dx\,dy\tag{53}
+\end{equation*}
+to set up the boundary condition when the bounding curves of the admissible
+surfaces are to lie on a given surface
+\begin{equation*}
+z=g(x,y)\tag{54}
+\end{equation*}
+For the combination of \textsc{Lagrange}'s formula (22) with the
+fundamental theorem (41) of \textsc{Gauss} yields, when \textsc{Lagrange}'s partial
+differential equation is satisfied, the “boundary equation”
+\begin{equation*}
+\int[(Py'-Qx')(\delta z-p\delta x-q\delta y)+V(y'\delta x-x'\delta y)]\,dt=0,\tag{55}
+\end{equation*}
+\clearpage\SourceLeaf{496}
+\ArithmeticHead{39}{R}{GAUSS’S PRINCIPIA GENERALIA THEORIAE FIGURAE FLUIDORUM.}
+\noindent where the line integral is to be extended over the boundary curve $P$ of the sought piece of surface,
+and the variable $t$ and the derivatives $x',y'$ have the same
+meaning as in No. 16. Thus it only remained to draw from
+equation (55) the final consequences. On this a brief
+report shall still be given.
+
+Equation (55) first appears (1831) in \textsc{Bordoni}\footnote{\textsc{Bordoni}, loc. cit. 37), Art. 424.}, though, in
+consequence of the sign error mentioned in No. 16, with the wrong sign
+before the terms multiplied by $x'$. To arrive from here at the boundary condition,
+\textsc{Bordoni} expresses, by means of the
+equation following from (54) by variation
+\begin{equation*}
+\delta z=g_x\delta x+g_y\delta y\tag{56}
+\end{equation*}
+$\delta z$ in terms of $\delta x$ and $\delta y$ and then concludes that the coefficients of the variations
+$\delta x$ and $\delta y$, which remain arbitrary, must vanish. This yields
+the two equations
+\begin{equation*}
+\left\{\begin{aligned}
+\mp(g_x-p)Qx'+((g_x-p)P+V)y'&=0,\\
+\mp((g_y-q)Q+V)x'+(g_y-q)Py'&=0.
+\end{aligned}\right.\tag{57}
+\end{equation*}
+Here the upper sign is the correct one, the lower one is \textsc{Bordoni}'s. From this
+\textsc{Bordoni} infers, by elimination of $x',y'$, the equation
+\begin{equation*}
+(g_x-p)P+(g_y-q)Q+V=0.\tag{58}
+\end{equation*}
+
+This is indeed the correct boundary condition, and to \textsc{Bordoni} is due
+the credit of having set it up for the first time; he was also the first
+to apply it to the special case of minimal surfaces. But he
+reached this result only by adding to the first error a
+second one: the eliminant of the two equations (57) reads,
+namely, with the correct as well as with the wrong signs,
+\[
+V[(g_x-p)P+(g_y-q)Q+V]=0,
+\]
+and \textsc{Bordoni} quite arbitrarily sets the second factor equal to zero, whereas
+he, as we shall see, ought to have set the first equal to zero.
+
+For a third equation is added to the two equations (57).
+\clearpage\SourceLeaf{497}
+\ArithmeticHead{40}{L}{BOLZA, GAUSS AND THE CALCULUS OF VARIATIONS.}
+\noindent For from the equation $z(x,y)=g(x,y)$, valid along the boundary $P$,
+there follows by differentiation with respect to $t$ the following equation, which \textsc{Poisson}\footnote{\textsc{Poisson}, loc. cit. 30), S. 314.} was the first
+to bring in:
+\begin{equation*}
+(g_x-p)x'+(g_y-q)y'=0.\tag{59}
+\end{equation*}
+By elimination of $x',y'$ from the three equations (57) and (59), however,
+with \textsc{Bordoni}'s signs there follow in general two mutually
+independent boundary conditions, namely
+\[
+V=0,\quad(g_x-p)P-(g_y-q)Q=0,
+\]
+thus a false result, as was to be expected given the false starting
+point. By contrast, the same elimination with the correct signs yields only
+the \textls[100]{one} condition (58). It is simpler, however, as \textsc{Poisson} in fact
+does, to use equation (59) directly for the transformation of the line integral (55),
+after one has expressed $\delta z$ in it in terms of $\delta x$ and $\delta y$. One
+thus obtains
+\[
+\int[P(g_x-p)+Q(g_y-q)+V](y'\delta x-x'\delta y)\,dt=0,
+\]
+from which equation (58) follows immediately. Indeed, \textsc{Poisson} was the first to have correctly
+\textls[100]{proved} the general boundary condition (58)\footnote{To be sure, the boundary condition (58) does not appear in this form in \textsc{Poisson}; rather, it is contained as a
+special case in the corresponding result for the more general case treated by \textsc{Poisson},
+where the second derivatives $r,s,t$ of $z$ also occur under the double integral, and the
+formulas of \textsc{Poisson} relating to this general case contain a computational error already noticed by E. G. \textsc{Björling}
+and corrected (\textit{Calculi variationum integralium duplicium exercitationes}, Upsala 1842); the
+correct formulas are also given by \textsc{Todhunter}, loc. cit. 5), S. 85, 86.}.
+
+21. If we finally ask what \textls[100]{objections} might be raised from the
+standpoint of the modern critical calculus of variations against \textsc{Gauss}'s
+line of reasoning, it must first be emphasized that \textsc{Gauss}
+makes no use of \textsc{Euler}'s conception of the process of variation as differentiation with respect to
+a parameter; and yet it was only this conception that placed
+the calculus of variations on a firm foundation. For only the consideration
+of one- (or many-) parameter families of admissible variations
+makes it possible to draw from the sign of the first variation a rigorous
+conclusion about the sign of the total variation and thus to prove the
+\clearpage\SourceLeaf{498}
+\ArithmeticHead{41}{R}{GAUSS’S PRINCIPIA GENERALIA THEORIAE FIGURAE FLUIDORUM.}
+\noindent necessity of the vanishing of the first variation. Indeed,
+\textsc{Lagrange} too, in his later didactic writings on the
+calculus of variations\footnote{\textsc{Lagrange}, \textit{Théorie des fonctions analytiques}, Oeuvres, Bd. IX, S. 298; \textit{Leçons sur le calcul des
+fonctions}, Oeuvres, Bd. X, S. 400.} made this method of \textsc{Euler} the basis of his
+developments. Instead, \textsc{Gauss} goes back to the standpoint of \textsc{Lagrange} and \textsc{Euler}
+before the fundamental paper of \textsc{Euler}\footnote{\textsc{Euler}, loc. cit. 3).} of the year 1771.
+
+Connected with this is also the fact that \textsc{Gauss} does not explicitly
+distinguish between \textls[100]{total} variation and \textls[100]{first} variation. The
+variations $\delta x$, $\delta y$, $\delta z$ are for him arbitrary “infinitely small” functions
+of $x$, $y$, and the quantities $\delta W$, $\delta s$, which are in fact first variations,
+are treated as if they were total variations. Thus he
+concludes: for a minimum one must have $\delta W\BolzaEqualAboveGreater0$ for all infinitely small changes of form of the
+fluid compatible with the shape of the vessel, for
+which $\delta s=0$. This is clear without further ado for the \textls[100]{total} variations,
+but not for the \textls[100]{first} variations. Here there is indeed a fundamental
+gap that runs through the entire pre-\textsc{weierstrass}ian calculus of
+variations. For if one starts from the consideration of a family
+of admissible surfaces
+\begin{equation*}
+\bar x=X(x,y,\varepsilon),\quad\bar y=Y(x,y,\varepsilon),\quad\bar z=Z(x,y,\varepsilon)\tag{60}
+\end{equation*}
+and defines
+\begin{equation*}
+\delta x=\varepsilon X_{\varepsilon}(x,y,0),\quad
+\delta y=\varepsilon Y_{\varepsilon}(x,y,0),\quad
+\delta z=\varepsilon Z_{\varepsilon}(x,y,0),\tag{61}
+\end{equation*}
+then the functions $\delta x,\delta y,\delta z$ satisfy the equation
+\begin{equation*}
+\left\{\begin{gathered}
+\delta s=0\\
+\text{and moreover, along the boundary, the equation}\\
+\delta z=g_x\delta x+g_y\delta y.
+\end{gathered}\right.\tag{62}
+\end{equation*}
+
+The conclusion that
+\[
+\delta W\BolzaEqualAboveGreater0
+\]
+must hold for all functions $\delta x,\delta y,\delta z$ that satisfy equations (62),
+\par\smallskip\noindent{\small X$_2$ Abh. 5.}\hfill{\small 6}\par
+\clearpage\SourceLeaf{499}
+\ArithmeticHead{42}{L}{BOLZA, GAUSS AND THE CALCULUS OF VARIATIONS.}
+\noindent is, however, justified only after it has been shown that for every system of functions
+$\delta x,\delta y,\delta z$ satisfying equations (62) one can construct a family of admissible
+surfaces (60) for which equations (61) hold.
+
+The insight that the consideration of the first variations does not suffice,
+but that it is rather necessary to ascend from the first variations to the total
+variations, is owed to \textsc{Weierstrass}, and since then
+the construction of families of admissible variations has formed, in all rigorous
+proofs relating to variational problems with side conditions (boundary conditions
+included), an essential part of the investigation.
+Of all this nothing is yet to be found in \textsc{Gauss}.
+\par\clearpage\endgroup

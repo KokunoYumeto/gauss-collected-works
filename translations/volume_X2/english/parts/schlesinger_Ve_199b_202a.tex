@@ -1,0 +1,111 @@
+\par\medskip
+\begin{center}\textls[100]{e) The last diary entries of 1800. Asymptotics.}\\
+\textls[100]{Equation of the center. Class number.}\end{center}
+\noindent\hspace*{\parindent}The year 1800 also includes a few diary entries relating to analytic
+subjects, with whose discussion we conclude this section.
+Entry 112. of 12 June reports the »invention of an entirely
+new numerical-exponential calculus«, by which are meant the methods
+that, in the collection printed in Werke III, S. 426—431\footnote{The piece beginning Werke III, S. 431 with the words »here now is the computation for \(e^{\frac12\pi}\)«, up to S. 432, comes from the Scheda Aa, is therefore considerably older and follows much more primitive methods; cf. above S. 38 footnote \textsuperscript{54)}.}, \textit{Sammlung von Rechnungen,
+vornehmlich solchen, bei denen von meinen Methoden, die Faktoren grosser Zahlen
+zu finden, und von den Wolframschen Logarithmentafeln Gebrauch gemacht ist},
+are applied\footnote{This collection is recorded on loose sheets (Fh, 2).}. \textsc{Wolfram}'s logarithm tables give the natural
+logarithms of integers to 48 decimal places and are contained in
+\textsc{Schulze}'s collection of tables (cf. above S. 11, \textsuperscript{14)}). The new
+calculus now consists in this: a multiple of the exponential quantity to be computed,
+such as, e.g., those occurring in the lemniscatic functions, \(e^{-\pi}\),
+\(e^{-\frac14\pi}\), is approximated by an integer, and this is then decomposed by the methods
+of the \textit{Disqu. arithm.}\footnote{These are cited in the manuscript still without article number; it is a matter of Art. 329, Werke I, S. 401; cf. on this \textsc{Maennchen}, Abh. 6 of this volume, Section VI, S. 27.} into prime factors; now since \textsc{Wolfram}'s
+tables give the logarithms very precisely, it is then only a matter of
+determining \(e^\delta\), where \(\delta\) is a very small, very precisely known
+number.
+
+Diary entry 113. of 25 October 1800 reports on the »solution, sought in vain
+earlier, of a problem of the calculus of probabilities
+concerning continued fractions«. \textsc{Gauss}, in a letter of 30 January 1812 (Werke
+X, 1, S. 371, 372), informed \textsc{Laplace} of this problem, which he
+had »treated twelve years ago, but not solved in a satisfactory manner«.
+What is involved is the determination of a function \(P(n,x)\) that satisfies the\par
+\clearpage\SourceLeaf{200}\ArithmeticHead{115}{R}{Ve. ASYMPTOTICS. EQUATION OF THE CENTER.}
+\noindent functional equation\footnote{Cf. the remarks on diary entry 113. Werke X, 1, S. 552—556.}
+\[
+P(n+1,x)=\sum_{\nu=1}^{\infty}\left\{P\left(n,\frac1\nu\right)-P\left(n,\frac1{\nu+x}\right)\right\}
+\]
+while \(P(0,x)=x\), and \(P(1,x)\) is connected with the inexplicable function
+\(1+\frac12+\cdot\cdot\cdot+\frac1x\); in \textsc{Gauss}'s later notation (1812, \textit{Disqu.
+circa seriem}, Werke III, S. 154) one has
+\[
+P(1,x)=\Psi(x)-\Psi(0).
+\]
+\textsc{Gauss} says that »for larger values of \(n\) the function does not seem to admit
+of treatment, but on the other hand he had found by very simple considerations
+that for \(n\) equal to infinity
+\[
+P(n,x)=\frac{\log(1+x)}{\log2}
+\]
+holds«. Unfortunately no clue has turned up as to how \textsc{Gauss} may have determined this asymptotic
+value. In this respect we are more fortunate
+with regard to another problem of asymptotic character, whose treatment
+probably also falls in the year 1800. For \textsc{Gauss} writes on
+5 February 1850 to \textsc{Schumacher} (Werke X, 1, S. 433): »Of my method
+of determining the degree of convergence of the series that proceeds by cosines and sines of the multiples of an
+angle and that expresses an arbitrary periodic function,
+I have also found a numerical computation, which
+relates to an example of the equation of the center; this sheet
+may well be \(50\pm\) years old. The method, however, achieves much more than merely
+finding an approximate expression for a term very far removed from the beginning;
+it is also suited to computing all terms right up to the beginning itself
+numerically, and indeed with all the precision one could wish.« This
+sheet, together with some others which certainly date from a later time (about 1805, cf.
+the historical findings Werke X, 1, S. 443), has been found in the
+posthumous papers, is printed Werke X, 1, S. 420—428 and explained in the same place,
+S. 438—442. There \textsc{Gauss} gives, for the coefficients of the expansion
+of the equation of the center \(v-M\) (where \(v\) denotes the true and \(M\) the mean
+anomaly) in the sines of the multiples of \(M\),\par
+\HistoricalFoot{}{15\textsuperscript{*}}
+\clearpage\SourceLeaf{201}\ArithmeticHead{116}{L}{L. SCHLESINGER, ON GAUSS’S FUNCTION-THEORETIC WORKS.}
+\[
+v-M=\sum_{n=1}^{\infty}\frac1n C_n\sin nM,
+\]
+\noindent the asymptotic expression valid for large values of \(n\)
+\[
+C_n=\bigl(\operatorname{tg}\tfrac12\varphi\,e^{\cos\varphi}\bigr)^n
+\left(1+\frac43\frac{1.}{\sqrt{2n\pi\cos^3\varphi}}\right),
+\]
+where \(\sin\varphi\) is the eccentricity. This expression agrees completely with the one
+that \textsc{Jacobi} in 1849\footnote{\textsc{Jacobi}'s Werke VII, S. 188, 237.}, improving one given earlier by \textsc{Carlini},
+established, but \textsc{Gauss}'s derivation is incomparably shorter than
+that of \textsc{Jacobi}, and makes use of entirely elementary methods. \textsc{Gauss} reaches
+his goal essentially by applying the imaginary transformation
+\[
+E=i\log\operatorname{cotg}\tfrac12\varphi+\varepsilon
+\]
+to the eccentric anomaly \(E\); in this connection it is interesting to note that
+this transformation, when one applies it to the integral expression
+\[
+C_n=\frac1\pi\int_{-\pi}^{+\pi}\frac{dv}{dM}\cdot e^{inM}dM
+\]
+of those coefficients, at once leads to integration in the complex
+domain\footnote{See Werke X, 1, S. 446.}, but that \textsc{Gauss} did not take this path, although he
+certainly knew the method that \textsc{Laplace} (1781—1786) gave for determining
+such integrals for large values of the integer \(n\). He
+rather operated with a series representation of the \(C_n\).
+
+In a certain sense there also belong to this circle of ideas the diary entries
+114., 115. of 30 November and 3 December 1800, which announce the discovery
+of four different methods for determining the class number
+of binary quadratic forms. — In 1834 \textsc{Gauss} wanted to submit a first part
+of his investigations \textit{Über den Zusammenhang der Klassenanzahl binärer quadratischer
+Formen mit dem Wert ihres Determinanten} to the Society of Sciences;
+the manuscript has been printed from the posthumous papers, Werke II,
+S. 268 ff., and explained in detail by \textsc{Dedekind}\footnote{Cf. also \textsc{Bachmann}, Essay 1 of this volume, Article 27, S. 67.}. \textsc{Gauss}
+begins Art. 1 with the words: »Already 33 years have passed since\par
+\clearpage\SourceLeaf{202}\ArithmeticHead{117}{R}{VIa. FROM 1801 TO THE APPOINTMENT AT GÖTTINGEN.}
+\noindent we discovered the principles of the wondrous connection to which this
+treatise is devoted«, whereby the relation to our diary entries
+appears to be established\footnote{Cf. also the passage relating to the class number in the letter to \textsc{Dirichlet} of 2 November 1838, Werke XII, S. 310.}. These principles, however, rest, as \textsc{Gauss} emphasizes in Art. 2,
+essentially on the geometric theorem that the ratio of the
+number of lattice points lying in the interior of a closed curve in the complex number plane
+with integral coordinates to the enclosed
+area approaches the value 1 asymptotically when the curve
+is enlarged uniformly to infinity, and thus on an asymptotic
+law.

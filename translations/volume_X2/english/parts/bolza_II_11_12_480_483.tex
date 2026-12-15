@@ -1,0 +1,162 @@
+\clearpage\begingroup
+\emergencystretch=4em\relax\NoSourceHead\SourceLeaf{480}
+\makeatletter\tagsleft@true\let\veqno\@@leqno\makeatother
+\renewcommand{\thefootnote}{\arabic{footnote})}\setcounter{footnote}{34}
+\ArithmeticHead{23}{R}{GAUSS’ PRINCIPIA GENERALIA THEORIAE FIGURAE FLUIDORUM.}
+\begin{center}\textls[100]{A) Setting up the first variation.}\end{center}
+\noindent\hspace*{\parindent}11. For the calculus of variations, by far the most important part
+of \textsc{Gauss}'s investigation is the one that is concerned with the calculation of the variation of the
+area $U$.
+
+Assumed in the form
+\begin{equation*}
+z=z(x,y)\tag{28}
+\end{equation*}
+the free surface $U$ is varied in such a way that every point
+$x,y,z$ of the surface has a neighboring point\footnote{The notations $\bar x$, $\bar y$, $\bar z$, $\bar U$, $\mathfrak{A}$ do not occur in \textsc{Gauss}; nor, further below, do the notations $M$, $M_1$, $M_2$, etc.}
+\begin{equation*}
+\bar x=x+\delta x,\quad\bar y=y+\delta y,\quad\bar z=z+\delta z\tag{29}
+\end{equation*}
+substituted for it, where $\delta x$, $\delta y$, $\delta z$ are “indeterminate but infinitely small functions
+of $x$ and $y$”, whose first partial derivatives are tacitly likewise
+assumed to be infinitely small.
+
+Let the varied surface thus arising, as well as its area, be denoted by
+$\bar U$. Both pieces of surface $U$ and $\bar U$ are obtained when
+the independent variables $x,y$ range over one and the same region of the $x,y$-plane,
+namely the projection $\mathfrak{A}$ of the piece of surface $U$ onto the $x,y$-plane.
+
+The variation, — by which the first variation is always meant —,
+$\delta U$ is then the increment $\bar U-U$ when infinitely small quantities of higher
+order are neglected. In the calculation of $\delta U$, \textsc{Gauss}, in his endeavor
+to presuppose as little as possible in his derivation and to build up the proof
+from the very simplest elements, now goes so far that he does not
+even presuppose the general expression for the area of a piece of surface as known.
+Rather, he directly calculates the area of an element
+of the original surface $U$ and that of the corresponding element of the
+varied surface $\bar U$. From this he obtains first the variation of the surface element
+and only thereafter, by integration, the variation of the total area
+$U$. In detail \textsc{Gauss} proceeds as follows (Art. 21):
+\par\clearpage\SourceLeaf{481}
+\ArithmeticHead{24}{L}{BOLZA, GAUSS AND THE CALCULUS OF VARIATIONS.}
+\noindent\hspace*{\parindent}If $M$, $M_1$, $M_2$ are the points of the surface $U$ with the respective abscissas
+\[
+(x,y),\quad (x+dx,\ y+dy),\quad (x+d'x,\ y+d'y)
+\]
+and $N_1$, $N_2$ those points of space which arise from $M_1$, $M_2$ when
+one replaces, in their $z$-coordinates, the complete increments of $z$ by the
+corresponding differentials, that is
+\[
+z(x+dx,\ y+dy)\quad\text{by}\quad z(x,y)+p\,dx+q\,dy,
+\]
+respectively
+\[
+z(x+d'x,\ y+d'y)\quad\text{by}\quad z(x,y)+p\,d'x+q\,d'y,
+\]
+then \textsc{Gauss} takes the triangle $MN_1N_2$ as element of the original surface
+and calculates its area $dU$ by the well-known formula for the area
+of a triangle. To the three points $M$, $M_1$, $M_2$ of the surface $U$ there now correspond,
+by means of the correspondence (29), on the varied surface $\bar U$ three points
+$\bar M$, $\bar M_1$, $\bar M_2$; let $\bar N_1$, $\bar N_2$ denote those points which
+arise from $\bar M_1$, $\bar M_2$ when, in the expressions of the coordinates, one
+again replaces the complete increments of $z$, $\delta x$, $\delta y$, $\delta z$ by the differentials.
+Then \textsc{Gauss} regards as element of the varied surface the triangle
+$\bar M\bar N_1\bar N_2$ and again calculates its area by the general formula
+for the area of a triangle. Now the higher powers of
+$\delta x$, $\delta y$, $\delta z$ and of their partial derivatives are neglected; let the result thus obtained
+be denoted by $d\bar U$. Then
+\[
+d\bar U-dU=\delta dU.
+\]
+From this, finally, $\delta U$ results by integration over the surface $U$.
+
+In doing so, \textsc{Gauss} introduces, in place of the partial derivatives $p,q$, the direction cosines
+$\xi$, $\eta$, $\zeta$ of the normal, exterior with respect to the fluid, of the
+surface $U$ at the point $x,y,z$, and thus finally obtains the result in the
+form
+\begin{equation*}
+\begin{aligned}
+\delta U={}&\int dU\left((\eta^2+\zeta^2)\frac{\partial\delta x}{\partial x}-\xi\eta\frac{\partial\delta y}{\partial x}-\xi\zeta\frac{\partial\delta z}{\partial x}\right)\\
+&+\int dU\left(-\xi\eta\frac{\partial\delta x}{\partial y}+(\xi^2+\zeta^2)\frac{\partial\delta y}{\partial y}-\eta\zeta\frac{\partial\delta z}{\partial y}\right).
+\end{aligned}\tag{30}
+\end{equation*}
+
+We remark that the same result is obtained if in \textsc{Lagrange}'s
+fundamental formula (21) one puts $V=\sqrt{1+p^2+q^2}$.
+\par\clearpage\SourceLeaf{482}
+\ArithmeticHead{25}{R}{GAUSS’ PRINCIPIA GENERALIA THEORIAE FIGURAE FLUIDORUM.}
+\noindent\hspace*{\parindent}12. In order to recognize what \textsc{Gauss}'s procedure just described,
+in which the difficulties of calculating the area of a curved surface
+are interwoven in a peculiar manner with those of the variation of double integrals,
+means for the \textls[100]{general} calculus of variations, one must
+first separate the two kinds of difficulties from each other, by
+presupposing the general formula for the area of a surface given in parametric representation,
+which \textsc{Gauss}\footnote{\textit{Theoria attractionis corporum sphaeroidicorum etc.}, Comm. Soc. Reg. sc. Gotting. rec. vol. II, 1813, Art. 10; Werke, Bd. V, S. 15.} had already stated in the year 1813, as known
+and as valid for both pieces of surface $U$ and $\bar U$. If one calculates
+by this formula the area, on the one hand, of the surface represented by the equation
+(28), $U$, and on the other hand of the surface represented by the equations (29) in
+parametric representation with $x,y$ as parameters, $\bar U$, where
+in both integrals the independent variables are to be restricted to the same region $\mathfrak{A}$,
+and forms the difference $\bar U-U$, one obtains, after neglecting
+the terms of higher order in $\delta x$, $\delta y$, $\delta z$ and their partial
+derivatives, \textsc{Gauss}'s expression (30) for $\delta U$. This is, so to speak, the
+component of \textsc{Gauss}'s line of thought that belongs to the calculus of variations.
+
+We now attempt to transfer the same line of thought to the general integral
+\[
+J=\iint\limits_{\mathfrak{A}}V(x,y,z,p,q)\,dx\,dy
+\]
+with variable region of integration. We then have first
+to form the same integral $J$ for the surface $\bar U$, i.e., if we distinguish all quantities referring to the
+surface $\bar U$ by overlining,
+\[
+\bar J=\iint\limits_{\bar{\mathfrak{A}}}V(\bar x,\bar y,\bar z,\bar p,\bar q)\,d\bar x\,d\bar y.
+\]
+Here the surface $\bar U$ is conceived in the form resulting from the equations (29) by elimination
+of $x,y$
+\begin{equation*}
+\bar z=\bar z(\bar x,\bar y)\tag{31}
+\end{equation*}
+$\bar p$, $\bar q$ are the derivatives of $\bar z$ with respect to $\bar x$ and $\bar y$, and $\bar{\mathfrak{A}}$ is the projection
+of $\bar U$ onto the $x,y$-plane.
+
+If one now returns from the representation (31) of the surface $\bar U$ to the parametric representation
+\par\smallskip\noindent{\small X 2 Abh. 5.}\hfill{\small 4}\par
+\clearpage\SourceLeaf{483}
+\ArithmeticHead{26}{L}{BOLZA, GAUSS AND THE CALCULUS OF VARIATIONS.}
+\noindent (29), this means that in the double integral $\bar J$ one introduces,
+by the substitution
+\[
+\bar x=x+\delta x,\quad\bar y=y+\delta y
+\]
+$x,y$ as independent variables. But this gives
+\[
+\bar J=\iint\limits_{\mathfrak{A}}V(\bar x,\bar y,\bar z,\bar p,\bar q)
+\left(\frac{\partial\bar x}{\partial x}\frac{\partial\bar y}{\partial y}-\frac{\partial\bar x}{\partial y}\frac{\partial\bar y}{\partial x}\right)dx\,dy,
+\]
+where now the region of integration for $\bar J$ is the same as for $J$.
+
+By the reduction of the region of integration of the integral $\bar J$ to
+the region of integration of $J$, however, the fundamental difficulties connected with the variation
+of the region of integration have now been overcome, and
+the calculation of $\delta J$ no longer presents any difficulties. The result is
+\textsc{Lagrange}'s formula (21) with the values (18), (16) given earlier
+for $\delta V$, $\delta p$, $\delta q$. This generalization of \textsc{Gauss}'s procedure is, it is true,
+at bottom most closely related to \textsc{Poisson}'s method of parametric representation,
+but nevertheless deserves to be listed as a special method of treating
+double integrals; we shall call it the \textls[100]{substitution method}.
+It is first found clearly stated and carried out
+in the (despite some errors) excellent presentation of the calculus of variations
+which \textsc{Bordoni}\footnote{\textsc{A. M. Bordoni}, \textit{Lezioni di calcolo sublime}, Mailand 1831, Bd. II, Art. 398.} gave in connection with the presentation of \textsc{Lagrange}\begingroup\renewcommand{\thefootnote}{37a)}\footnote{\textsc{J. L. Lagrange}, \textit{Leçons sur le calcul des fonctions}, Journal de l'École Polyt., cah. 12, 1804, new edition 1806, Oeuvres t. X.}\endgroup\setcounter{footnote}{37}\ and, carrying
+it further in the various directions, and which in
+the literature of the calculus of variations has received far too little attention.
+
+The developments of \textsc{Bordoni} are, to all appearances, uninfluenced
+by \textsc{Gauss} and presumably written without knowledge of \textsc{Gauss}'s paper.
+
+Later the same method, generalized, was used by \textsc{Sabinine}\footnote{\textit{Démonstration d'une formule de M. Ostrogradsky relative au calcul des variations des intégrales multiples}, Journal für r. u. a. Mathematik, Bd. 59 (1861), S. 185—189.} for the proof
+of the formula, corresponding for the $n$-fold integral to \textsc{Lagrange}'s fundamental formula,
+of \textsc{Ostrogradsky} and \textsc{Pagani}. Likewise,
+\textsc{C. Jordan} bases his presentation of the variation of multiple
+integrals\footnote{\textsc{C. Jordan}, \textit{Cours d'Analyse de l'École Polyt.}, Bd. III (1896), Nr. 396.} on this method.
+\par\clearpage\endgroup

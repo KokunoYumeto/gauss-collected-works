@@ -1,0 +1,165 @@
+\clearpage\begingroup
+\ArithmeticHead{9}{R}{II. GAUSS'S METHOD OF DIVISION.}
+\renewcommand{\thefootnote}{\arabic{footnote})}\setcounter{footnote}{0}
+\newcommand{\MLowComma}{\mathord{\raisebox{-.45ex}{,}}}
+\begin{center}II.\\[3pt]{\large\textls[100]{\textsc{Gauss}'s Method of Division.}}\end{center}
+\noindent\hspace*{\parindent}Why did \textsc{Gauss} break off here? The division by 12983008
+presumably held little attraction for him. This brings us to a further peculiarity of \textsc{Gauss}'s numerical calculation. Calculating with shortcuts can
+be defined as the art of avoiding, as far as possible,
+unpleasant calculations. Among these unpleasant calculations belongs first and foremost
+division by large numbers. \textsc{Gauss} evaded this unpleasantness in
+an ingenious way.
+
+If \textsc{Gauss} has a fraction $\frac{a}{p_1p_2}$, where $p_1$ and $p_2$ denote distinct prime numbers, he knows how to decompose this fraction easily into two partial fractions $\frac{u_1}{p_1}+\frac{u_2}{p_2}$. This in itself is nothing unusual, for the problem belongs
+to the \textsc{Diophant}ine problems and its solution is already very old\footnote{Cf. \textsc{G. Loria}, \textit{Studî intorno alla logistica greco-egiziana.} Giornale di matematiche, \textbf{32} (1894), S. 28.}. \textsc{Gauss}
+however knows methods that lead to the goal extremely quickly, so that the
+calculations for one- and two-digit values can be carried out at once in the head.
+He does give general instructions for this in his \textit{Disquisitiones}, Sectio Sexta\footnote{Werke I, S. 381.}, but in practice he applied devices that are not recorded in
+his work. In the \textsc{Leiste} already mentioned above
+the following note is found at S. 79:
+\[
+\begin{array}{c@{\quad}c}
+\frac{2}{31831}=\frac{a}{139}+\frac{b}{229}&\frac{2}{90}=\frac{28}{9}=\frac{34}{1}\\[5pt]
+&\frac{2}{-90}=\frac{46}{-9}=\frac{-56}{1}.
+\end{array}
+\]
+\par\noindent\hspace*{\parindent}The interpretation is as follows:
+\par\noindent\hspace*{\parindent}From the equation
+\[
+229a+139b=2
+\]
+\par\smallskip\noindent{\small X\textsubscript{2} Abh. 6.}\hfill{\small 2}\par
+\clearpage\SourceLeaf{565}\ArithmeticHead{10}{L}{PHILIPP MAENNCHEN, GAUSS AS A NUMERICAL CALCULATOR.}
+\setcounter{footnote}{0}
+\noindent there follows
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+a\equiv\frac{2}{229}\equiv\frac{2}{229-139}\; (\mathrm{mod}\;139)\text{\textsuperscript{1)}}.\tag*{(1)}
+\end{equation*}
+\setcounter{footnote}{1}\footnotetext{Here $\frac{a}{b}\equiv\frac{c}{d}$ shall mean $a\equiv\lambda c\;(\mathrm{mod}\,n)$ and $b\equiv\lambda d\;(\mathrm{mod}\,n)$.}
+\par\noindent\hspace*{\parindent}From the same equation there follows likewise
+\begin{equation*}
+b\equiv\frac{2}{139}\equiv\frac{2}{139-229}\; (\mathrm{mod}\;229).\tag*{(2)}
+\end{equation*}
+\endgroup
+\par\noindent\hspace*{\parindent}From (1) one obtains
+\[
+\frac{2}{90}\equiv\frac{280}{90}\equiv\frac{28}{9}\;(\mathrm{mod}\;139),
+\]
+\noindent and further
+\[
+\frac{28}{9}\equiv\frac{306}{9}\equiv\frac{34}{1}\;(\mathrm{mod}\;139).
+\]
+\par\noindent\hspace*{\parindent}In the same way one obtains from (2)
+\[
+\frac{2}{-90}\equiv\frac{460}{-90}\equiv\frac{46}{-9}\;(\mathrm{mod}\;229),
+\]
+\noindent and further
+\[
+\frac{46}{-9}\equiv\frac{1557}{9}\equiv\frac{173}{1}\equiv\frac{-56}{1}\;(\mathrm{mod}\;229).
+\]
+\par\noindent\hspace*{\parindent}In this example comparatively large denominators already occur; and
+yet it seems as though \textsc{Gauss} had also mastered examples with
+still larger numbers with ease by this algorithm.
+
+Now comes the further calculation for $\frac{u_1}{p_1}+\frac{u_2}{p_2}$. In order to carry it out,
+\textsc{Gauss} first drew up the \textit{Tafel zur Verwandlung gemeiner Brüche mit Nennern aus
+dem ersten Tausend in Dezimalbrüche}\textsuperscript{1)}. In this table one finds
+the decimal period of the reciprocals of every prime number and
+prime power between 1 and 200; later he continued the table up to 1000. Now $\frac{u_1}{p_1}$ need not be found by multiplication by $u_1$;
+for as soon as one knows which power of 10 is congruent to $u_1\;(\mathrm{mod}\,p_1)$,
+one need only multiply $\frac{1}{p_1}$ by this power of 10; then
+the decimal period of $\frac{u_1}{p_1}$ follows after the decimal point. To facilitate
+this calculation \textsc{Gauss} also drew up a special table for this purpose.
+\setcounter{footnote}{2}\footnotetext{Werke II, S. 411ff.}
+
+But, one will ask, how did he manage the enormous labor of drawing up the
+\par\clearpage\SourceLeaf{566}\ArithmeticHead{11}{R}{II. GAUSS'S METHOD OF DIVISION.}
+\setcounter{footnote}{0}
+\noindent table for the conversion of common fractions? That surely requires
+a great deal of division, and in part to hundreds of decimal places, in order to obtain the complete period. That he applied devices in order to construct this table »as quickly as possible« he himself
+admits\footnote{Werke I, S. 388.}; the devices themselves he passes over in silence and refers to \textsc{Robertson}\footnote{\textsc{Robertson}, \textit{Theory of circulating fractions.} Philos. Transact. 1768, S. 207.} and
+\textsc{Bernoulli}, who before him had already applied similar shortcuts. In \textsc{Bernoulli}\footnote{\textsc{Johann III. Bernoulli}, \textit{Sur les fractions décimales périodiques.} Nouv. Mémoires de l’Acad., Berlin 1771 (1773), S. 273. Cf. also \textsc{Lambert}, Acta Eruditorum 1769, S. 107—128.} the following shortcuts are pointed out:
+
+1) If for the reciprocal of the prime number $p$ the period has the greatest
+number of places $p-1$, then each digit of the 1st half of the period complements the
+corresponding one of the 2nd half to 9. Accordingly one need only
+compute the one half.
+
+2) If one has the quotient $q$ for $\frac{10^m+1}{p}$, then the quotient for $\frac{10^{2m}-1}{p}$ is
+$(10^m-1)q$, and consequently it suffices to subtract $q$ from $10^m\mathpunct{.}q$ in order to obtain the period
+of $\frac{1}{p}$. For since $\frac{10^{2m}-1}{p}=10^m\mathpunct{.}q-q$, it follows that $\frac{1}{p}=\frac{10^m\mathpunct{.}q-q}{10^{2m}-1}$.
+Example:
+\[
+\frac{10^3+1}{13}=77;\quad 77000-77=76923;\quad \frac{1}{13}=0{,}\overline{076923}.
+\]
+\par\noindent\hspace*{\parindent}3) As soon as a remainder arises that is $\frac{1}{2}$, $\frac{1}{3}$, $\frac{1}{4}$ etc. of a remainder that has already occurred,
+the part of the period now following is $\frac{1}{2}$, $\frac{1}{3}$, $\frac{1}{4}$ etc. of the period
+from the original remainder onward. E.g.
+\[
+\frac{1}{71}=0{,}0\MLowComma14^{\prime}0845\MLowComma07^{\prime}04225352112676056338028169\vert01408.
+\]
+\noindent To the first place after the decimal point belongs the remainder 10, to the 7th place
+the remainder 5; hence from the 8th place onward there follows half of the period from the
+2nd place onward. After the 9th place there follows, for the same reason, half
+of the period following after the 3rd place. After the 4th place the remainder is
+60, after the 30th place the remainder is 20; hence from here onward there follows the 3rd part of the
+period after the 4th place, etc. In this way the work can be reduced to
+a convenient division with a one-digit divisor.
+
+There are still further shortcuts of a similar kind, which, however, we shall not
+\par\smallskip\noindent\hfill{\small 2\textsuperscript{*}}\par
+\clearpage\SourceLeaf{567}\ArithmeticHead{12}{L}{PHILIPP MAENNCHEN, GAUSS AS A NUMERICAL CALCULATOR.}
+\setcounter{footnote}{0}
+\noindent go into here, especially since it can hardly be determined which of these devices
+\textsc{Gauss} may have applied. In any case, when such methods are applied, the labor required to produce a table of decimal periods is reduced to a modest amount.
+
+Now if \textsc{Gauss} had a division problem $\frac{a}{p_1\mathpunct{.}p_2\mathpunct{.}p_3\mathpunct{.}p_4}$, he quickly formed from it
+the problem $\frac{\alpha_1}{p_1}+\frac{\alpha_2}{p_2}+\frac{\alpha_3}{p_3}+\frac{\alpha_4}{p_4}$, looked up in the table of periods the decimal values of these 4 terms, wrote them one below the other and added. We now also understand that 10 places more or fewer need not
+have mattered to him there.
+
+That the whole calculation was dispatched by him with great speed
+is evident from the fact that he says about it in his \textit{Disquisitiones}\footnote{Werke I, S. 387.}: »For when
+few [decimal places] suffice, ordinary division or logarithms can
+\textls[100]{equally expeditiously} be employed in most cases«.
+
+The speed with which he handled his procedure was probably a
+consequence of the great practice that he had acquired through its constant application. Among the first exercises one may probably also
+count the following:
+\par\smallskip\noindent\hspace*{3em}\textsc{Leiste}, S. 54.
+\[
+\renewcommand{\arraystretch}{1.35}
+\begin{array}{r@{\quad}l}
+[0{,}]14159\MLowComma26535&[=a]\text{\textsuperscript{2)}}\\
+353981633&[\frac{1}{4}a]\\
+2831853&[\frac{1}{500}a]\\
+356813486&[0{,}252a]\\
+35681348_{6}&[0{,}0252a]\\
+392494835&[0{,}2772a]\\
+{}[0{,}0]3925\;[\mathbin{:}5]\phantom{00000}&\\
+{}[0{,}00]785\phantom{000000000}&[0{,}05544a]
+\end{array}
+\]
+\setcounter{footnote}{2}\footnotetext{The remarks in square brackets have been added by us.}
+\[
+\pi=3\,\frac{785}{5544}=1+\frac{1}{7}+\frac{5}{8}+\frac{5}{9}+\frac{9}{11}.
+\]
+\par\noindent\hspace*{\parindent}The most remarkable thing about this example is the peculiar computational procedure for arriving at the approximate value $\frac{785}{5544}$. Here he applies the
+“Italian practice” customary in commercial reckoning\footnote{“Such reductions of sought results to what has already been determined, by addition or subtraction of simple fractional parts of what has been determined, were practiced, after an originally ancient Egyptian model, chiefly by Italian merchants, through whom the procedure became known throughout Europe by the 15th century at the latest.” (\textsc{M. Cantor}, \textit{Politische Arithmetik}, 2. Aufl., Leipzig 1903, S. 7.)
+\par A simple example from commercial practice may be cited here: 200 lb. cost 8,40 Mk.; what do 162 lb. cost?
+\begin{center}\begin{tabular}{r@{\enspace}c@{\quad}c@{\quad}r@{\enspace}l}
+200&lb.&.\quad .\quad .&8,40&Mk.\\
+20&»&.\quad .\quad .&0,84&»\\\hline
+180&»&.\quad .\quad .&7,56&»\\
+18&»&.\quad .\quad .&0,76&»\\\hline
+162&»&.\quad .\quad .&6,80&» .
+\end{tabular}\end{center}
+\par \textsc{Gauss} in any case received the stimulus to use the Italian practice from \textsc{Remer}, \textit{Arithmetica Theoretico-Practica}, Braunschweig 1737. \textsc{Gauss} already owned this book at the age of 8 and probably studied the instructions for \textit{reckoning to advantage} thoroughly at an early date. Particularly skillfully executed examples of multiplication are found in Caput IV of this arithmetic book, S. 120 u. ff.
+\par On “Italian practice” cf. \textsc{J. Tropfke}, \textit{Geschichte der Elementarmathematik} I, 1921, S. 122 and 154 or \textsc{M. Cantor}, \textit{Geschichte der Mathematik} II, 1900, S. 226.}. We shall
+\par\clearpage\SourceLeaf{568}\ArithmeticHead{13}{R}{III. PRACTICE OF THE DIVISION PROCEDURE ON CONTINUED FRACTIONS.}
+\noindent see later, in another example, with what unusual
+skill he handled this practice. The note possibly dates
+from a time when continued fractions were not yet familiar to him; otherwise he
+would probably have preferred $\frac{355}{113}$. Even more probable, however, is that the whole
+note merely has the character of a practice exercise.
+\par\clearpage\endgroup

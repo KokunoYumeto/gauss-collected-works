@@ -1,0 +1,94 @@
+% GDZ PPN236018647,native568lower–571upper;HKUST569–572.
+\providecommand{\DiaryBracketNote}[2]{\textnormal{[#1)]}\begingroup\renewcommand{\thefootnote}{[#1)}\stepcounter{footnote}\footnotetext{#2]}\endgroup}
+\providecommand{\DiaryMoon}{\tikz[baseline=-.15ex,x=.65ex,y=.65ex]{\draw[line width=.35pt] (.32,.6)..controls(-.42,.6)and(-.42,-.6)..(.32,-.6)..controls(-.18,-.44)and(-.18,.44)..(.32,.6);}}
+\providecommand{\DiaryAquarius}{\tikz[baseline=-.1ex,x=.4ex,y=.4ex]{\draw[line width=.45pt](0,.7)--(.3,.9)--(.6,.7)--(.9,.9)--(1.2,.7)--(1.5,.9);\draw[line width=.45pt](0,.1)--(.3,.3)--(.6,.1)--(.9,.3)--(1.2,.1)--(1.5,.3);}}
+\NumberedItem{97}
+\indent We have derived new \textls[120]{exact} formulas for parallax.
+\par\noindent\hfill Br[unsvigae, 1799] Apr. 8.
+
+\medskip\begingroup\small
+\indent \textsc{Gauss} recorded these formulas (for lunar parallax) in various places, namely, as was his custom, on blank leaves of books in his library. The following entry, which seems to be directly connected with our diary note, is found on the rear endpapers of \textsc{Klügel}'s \textit{Analytischer Geometrie}, 1770, (Nr. 739 of the \textsc{Gauss} library):
+\par\begingroup\normalsize
+\indent If the Moon's declination \(=d\), its hour angle \(=h\), the horizontal parallax \(=\pi\), and the latitude \(=\varphi\), then one has (exactly)
+\[
+\operatorname{cotg}\text{ par[allax] in r[ight] asc[ension]}=\frac{\cos d}{\cos\varphi\sin h\sin\pi}-\operatorname{cotg}h
+\]
+\indent Diameter at the horizon \(=\Delta\)
+\par\indent Augmented diameter \(=\Delta'\)
+\[
+\begin{aligned}
+\sin\tfrac12\Delta'&=\frac{\sin\frac12\Delta\sin(h+p)\cos d'}{\sin h\cos d}\\[1ex]
+\operatorname{tang}d'&=\frac{\sin(h+p)}{\sin h}\left(\operatorname{tang}d-\frac{\sin\pi\sin\varphi}{\cos d}\right)
+\end{aligned}
+\]
+\begin{center}\fbox{\strut REV. GALEN}\ \DiaryBracketNote{*}{See also the inexplicable combination of letters GALEN above, S. 187, from Scheda Ac.}\end{center}
+\par\endgroup
+
+These formulas are discussed most fully in a letter that \textsc{Gauss} wrote in Braunschweig on 17. April 1799 and that is now kept in the \textsc{Darmstaedter} autograph collection of the Royal Library in Berlin. The letter reads:
+\par\bigskip\noindent\hfill68*\hspace*{.14\linewidth}
+\par\endgroup
+
+\clearpage\SourceLeaf{569}\ArithmeticHead{540}{L}{DIARY WITH EXPLANATORY NOTES.}
+\indent Since my last letter I have found again the rough draft of the calculation of the occultation of \(\tau\) \DiaryAquarius\DiaryBracketNote{*}{\(\tau\) aquarii.}. I had carried it out for the most part according to the method of \textsc{Bohnenberger}\DiaryBracketNote{**}{\textit{Anleitung zur geographischen Ortsbestimmung vorzüglich vermittelst des Spiegelsextanten} by M. J. G. F. \textsc{Bohnenberger}, Göttingen 1795, §§ 187—190, S. 341 ff.}, because at the time I had not found my bearings in this work quickly enough to be able to give you the result at once, as you then wished. From this, then, I see how \textsc{Bohnenberger} calculated the parallax in longitude etc. (apart from the spheroidal shape of the Earth, which I had not taken into account at the time, because I mistakenly assumed that the horizontal par[allax] in the Berliner Jahr B[uch] applied to Berlin) and that his method is not an approximation. And indeed, the exact formulas are so easy for anyone with only moderate practice in analytical trigon[ometry] to find that it would be incomprehensible if no one had yet derived them. However, I must confess that the \textls[120]{form} in which B[\textsc{ohnenberger}] presents them\DiaryBracketNote{***}{See loc. cit. S. 346 at the bottom, or S. 350 as applicable.} seems to me less convenient than my own, although he may perhaps have thought the contrary. For he arranges matters so that one can do everything by means of the trigonometric tables; but I believe that the reason for this is a prejudice. .\ .\ . I shall therefore not publish my formulas, especially since they are probably already to be found in other books (perhaps in \textsc{Cagnoli}\DiaryBracketNote{\ensuremath{\dagger}}{\textit{Traité de Trigonométrie rectiligne et sphérique etc.} by M. \textsc{Cagnoli}, translated from the Italian by M. \textsc{Chompré}, Paris 1786.}), but I shall nevertheless always calculate with them. Here they are:
+\par\smallskip
+\begin{tabular}{@{\hspace{\parindent}}ll@{}}
+\(\pi\)&Horizontal parallax at the equator\\
+\(\pi'\)&corrected horiz. par.\\
+\(\rho\)&Distance from the center of the Earth\\
+\(\beta\)&Latitude of the zenith\\
+\(\lambda\)&Longitude of the zenith\\
+\(b\)&Latitude of the \DiaryMoon\ [Moon]\\
+\(l\)&Longitude of the \DiaryMoon\\
+\multicolumn{2}{@{\hspace{\parindent}}l@{}}{\(\delta=l-\lambda\)}\\
+\(r\)&Semidiameter of the \DiaryMoon
+\end{tabular}
+
+\clearpage\SourceLeaf{570}\ArithmeticHead{541}{R}{1799 APR. 8.}
+\noindent\begin{tabular}{@{\hspace{\parindent}}ll@{}}
+\(r'\)&Augmented semidiameter\\
+\(b'\)&Apparent latitude [of the Moon]\\
+\(p\)&Parallax in longitude
+\end{tabular}
+\[
+\begin{array}{r@{\quad}rcl}
+\mathrm{I.}&\sin\pi'&=&\rho\sin\pi\\[1ex]
+\mathrm{II.}&\operatorname{cotang}p&=&\displaystyle\frac{\cos b}{\cos\beta\sin\delta\sin\pi'}-\operatorname{cotang}\delta\\[2ex]
+\mathrm{III.}&\operatorname{tang}b'&=&\displaystyle\frac{\sin\delta+p}{\sin\delta}\left(\operatorname{tang}b-\frac{\sin\pi'\sin\beta}{\cos b}\right)\\[2ex]
+\mathrm{IV.}&\sin r'&=&\displaystyle\frac{\sin\delta+p}{\sin\delta}\,.\,\frac{\cos b'}{\cos b}\sin r\text{[*)].}
+\end{array}
+\]
+\begingroup\renewcommand{\thefootnote}{[*)}\stepcounter{footnote}\footnotetext{Formulas II, III, IV agree, for \(\rho=1,\ \beta=\varphi,\ b=d,\ \delta=h,\ r=\frac12\Delta,\ r'=\frac12\Delta',\ b'=d'\), with those given above from \textsc{Klügel}. \textsc{Gauss} entered them together with the following practical formulas, in the notation used here, in his copy, acquired in 1798, of \textsc{Rösler}'s \textit{Handbuch der praktischen Astronomie}, 1788.]}\endgroup
+
+For practical use the following formulas are the most convenient in most cases.
+
+I. One is to find the logarithm of a number \(M\) from the formula
+\[
+\frac1M=\cos b-\rho\sin\pi\cos\beta\cos\delta,
+\]
+\noindent then one obtains
+\[
+\begin{array}{r@{\quad}rcl}
+\mathrm{II.}&\operatorname{tang}p&=&M\rho\sin\pi\cos\beta\sin\delta\\
+\mathrm{III.}&\operatorname{tang}b'&=&M\sin b\cos p-M\rho\cos p\sin\beta\sin\pi\\
+\mathrm{IV.}&\sin r'&=&M\cos b'\cos p\sin r,
+\end{array}
+\]
+\begin{quote}
+(for which, \textls[120]{in every case}, the approximation
+\[
+r'=M\cos b'\cos p\,.\,r
+\]
+\noindent may be used).
+\end{quote}
+I have enclosed, as an example, the calculation for Seeberg using the latter formulas. I add only that what \textsc{Bohnenberger} calls \(N\) (according to my rough draft\DiaryBracketNote{**}{The notation \(N\) does not occur in \textsc{Bohnenberger}; \textsc{Gauss} probably had in mind the approximation formulas on S. 350 of the \textit{Anleitung}, in which the common denominator \(\cos B\,(\sin\frac12 A)^2\) is, in \textsc{Gauss}'s notation, equal to \(\frac1{2M}\).}) is always equal to the logarithm of \(2M\) .\ .\ .\ .\ .
+
+\medskip\begingroup\small
+\renewcommand{\thefootnote}{***)}
+\indent \textsc{Gauss}'s formulas are found in substance in \textsc{Bohnenberger} loc. cit. § 187, S. 344—346\footnote{\textsc{Gauss}'s notation differs somewhat from \textsc{Bohnenberger}'s; cf. the list of notations in \textsc{Bohnenberger} loc. cit. S. 345.}; the formula for parallax in longitude (II. of \textsc{Gauss}'s formulas) had, according to \textsc{Bohnenberger}'s citation, already been published by »\textsc{Lexell} in the Berliner Ephemeriden for 1777, S. 152 u. f.«.
+\par\endgroup
+
+\clearpage\SourceLeaf{571}\ArithmeticHead{542}{L}{DIARY WITH EXPLANATORY NOTES.}
+\begingroup\small
+\indent The occultation of \(\tau\) aquarii mentioned at the beginning of our passage from the letter is probably the one that, according to the Allgemeinen geographischen Ephemeriden \textbf{3}, 1799, S. 202, took place on 13. December 1798 and was observed in Preußisch-Minden by \textsc{von Lecoq}, then a Royal Prussian colonel and quartermaster general in the Army of Neutrality. Comparison with the letters in the \textsc{Gauss} archive from \textsc{von Lecoq} to \textsc{Gauss} shows that the letter of 17. April 1799 given here in excerpt was addressed to \textsc{von Lecoq}. In his report \textit{Über die trigonometrische Aufnahme in Westphalen}\footnote{Monatliche Correspondenz \textbf{8}, 1803, S. 136 ff., S. 197 ff.} \textsc{von Lecoq} writes (S. 139): »In the astronomical part Doctor \textsc{Gauss} has been of great use to me; his calculations and letters have contributed much to my instruction .\ .\ .«.
+\par\noindent\hfill\textsc{Galle.}
+\par\endgroup

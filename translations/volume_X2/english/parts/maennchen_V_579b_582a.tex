@@ -1,0 +1,111 @@
+\clearpage\begingroup
+\ArithmeticHead{24}{L}{PHILIPP MAENNCHEN, GAUSS AS A CALCULATOR.}
+\renewcommand{\thefootnote}{\arabic{footnote})}\setcounter{footnote}{0}
+\begin{center}V.\\[3pt]{\large\textls[100]{Computation of reciprocal values.}}\end{center}
+\noindent\hspace*{\parindent}In the example presented last, the number itself — or rather a 6-digit piece of it — lent itself to factorization;
+in the preceding example \textsc{Gauss} had to take the reciprocal value,
+which, to be sure, was easy to find in this case. Would he have done so
+otherwise as well? Well, we find examples where he computed reciprocal values even under more difficult
+circumstances. In this too he had acquired considerable skill, and again it was the influence of empiricism that made such practice necessary. When a really or
+supposedly important constant had been determined, it was possible that its
+square, its square root, its logarithm, its reciprocal value or the like had, with other constants already determined, a recognizable
+\clearpage\SourceLeaf{580}\ArithmeticHead{25}{R}{V. COMPUTATION OF RECIPROCAL VALUES.}
+\noindent connection. This could then give rise to new theorems and investigations
+.
+
+With \textsc{Gauss}, moreover, a quite special occasion was added. His
+studies on the arithmetic-geometric mean led him, among other things, also to
+the attempt to obtain the mean to be determined by a series expansion.
+He also succeeded in representing $M(1+x,\;1-x)$ as a power series in $x$,
+but the coefficients of $x$ in this expansion obeyed
+no easily recognizable law. Only when he hit upon the idea of expanding the reciprocal value, that is $\frac{1}{M(1+x,\;1-x)}$, into a series did he arrive at
+the beautiful result:
+\[
+\frac{1}{M(1+x,\;1-x)}=1+\frac14x^2+\frac9{64}x^4+\frac{25}{256}x^6+\frac{1225}{16384}x^8+\cdots.
+\]
+\noindent The coefficients of the successive terms are now the squares
+of $\frac12$, $\frac12\mathord{\cdot}\frac34$, $\frac12\mathord{\cdot}\frac34\mathord{\cdot}\frac56$, $\frac12\mathord{\cdot}\frac34\mathord{\cdot}\frac56\mathord{\cdot}\frac78$ etc.\footnote{Werke III, S. 366 u. ff.}.
+
+This law of formation he again first inferred inductively; but
+he does not stop there; rather, he immediately gives the rigorous proof of
+its validity. On the other hand, however, he also carries out exercises in the numerical determination of arithmetic-geometric means by the newly found procedure, and, in order to be able to compare them with the corresponding value determined by the previous procedure, he must determine for one
+of the two results the reciprocal value.
+
+On a sheet of the posthumous papers\footnote{In capsule 50, Elliptic Functions, Fi, No. 5.} there is a completely worked-out example:
+\[
+\begin{array}{rr}
+\multicolumn{2}{c}{M\sqrt{0{,}96}\text{\textsuperscript{3)}}}\\[3pt]
+1{,}00000\,00000&0{,}00000\,00000\\
+0{,}97979\,58971&9{,}99113\,56165\\
+0{,}98984\,64001&9{,}99559\,04242\rlap{\text{\textsuperscript{4)}}}\\
+0{,}98989\,79485&9{,}99556\,78082\\
+0{,}98987\,21743&9{,}99557\,91162.
+\end{array}
+\]
+\setcounter{footnote}{3}\footnotetext{$M\sqrt{0{,}96}$ means $M(1,\;\sqrt{0{,}96})$, and this has arisen from $M(1+\frac15,\;1-\frac15)$; the variable $x$ thus has here the value $\frac15$.}
+\setcounter{footnote}{4}\footnotetext{In the manuscript \textsc{Gauss} had interchanged the logarithms of the second and third numbers and indicated this by a sign.}
+\par\noindent X 2 Abh. 6.\hfill 4
+\clearpage\SourceLeaf{581}\ArithmeticHead{26}{L}{PHILIPP MAENNCHEN, GAUSS AS A CALCULATOR.}
+\noindent\hspace*{\parindent}The latter computation is confirmed with the aid of the series
+\[
+M\cos\varphi=\frac{1}{1+\frac14xx+\frac{1\mathord{.}9}{4\mathord{.}16}\mathord{\cdot}x^4+\text{etc.}}
+\]
+\begingroup\small\setlength{\arraycolsep}{3pt}
+\[
+\begin{array}{rl}
+1{,}00000\,00000\mathord{.}00&\\
+0{,}01000\,00000\mathord{.}00&\\
+\mathord{.}\;\mathord{.}\;\mathord{.}\;22\,50000\mathord{.}00&\\
+\mathord{.}\;\mathord{.}\;\mathord{.}\;\mathord{.}\;\mathord{.}\;62500\mathord{.}00&\\
+\mathord{.}\;\mathord{.}\;1914\mathord{.}06&\\
+\mathord{.}\;\mathord{.}\;\mathord{.}\;62\mathord{.}02&\\
+\mathord{.}\;\mathord{.}\;\mathord{.}\;\mathord{.}\;2\mathord{.}08&\\
+\mathord{.}7&\\\cline{1-1}
+1{,}01023\,14478\mathord{.}23&\times0{,}99\\
+1010\,23144\;78&\\\cline{1-1}
+1{,}00012\,91333\;45&\times0{,}9999\\
+10\,00129\;13&\\\cline{1-1}
+1{,}00002\,91204\;32&\text{Rec.}\\[3pt]
+0{,}99997\,08804\;16&\left[\frac{1}{1+\varepsilon}=1-\varepsilon+\varepsilon^2-+\cdots\right]\\[3pt]
+9\,99970\;88&[\times\,0{,}99\ \text{as above}]\\\cline{1-1}
+0{,}99987\,08833\;28&[\times\,0{,}9999\ \text{as above}]\\
+999\,87088\;33&\\\cline{1-1}
+0{,}98987\,21744\mathord{.}95.&
+\end{array}
+\]
+\endgroup
+\par\noindent\hspace*{\parindent}This now is the sought reciprocal value, which agrees with the one found by the first
+method to 9 places. One sees that first, by suitable multiplication, and indeed again with skillful use of the Italian practice, a number is produced that is greater than 1 only by a very
+small amount $\varepsilon$. Then the reciprocal value is very nearly
+equal to $1-\varepsilon+\varepsilon^2$, while the following terms of the infinite series can be neglected. With the resulting number $1-\varepsilon+\varepsilon^2$
+the same multiplications are now carried out as with the original
+number, and in this way one then obtains the sought reciprocal value.
+
+Another computation of this kind, moreover with greater expenditure of effort,
+but without any explanatory remark, is found on a slip of paper among the
+\clearpage\SourceLeaf{582}\ArithmeticHead{27}{R}{VI. GAUSS’S METHODS OF FINDING THE FACTORS OF LARGE NUMBERS.}
+\setcounter{footnote}{0}
+\noindent posthumous papers\footnote{Arithmetic a 5, capsule 40.}. The remarks on the previous example facilitate the understanding
+of this computation, which has remained a torso.
+\begingroup\footnotesize\setlength{\arraycolsep}{2pt}
+\[
+\begin{array}{rl}
+603[{,}]5533905\,9327376220\,042218105&[=x]\\
+1207\;1067811\,8654752440\,084436211&[=2x]\\
+18\;1066017\,1779821286\,601266543&[=0{,}03x]\\
+1189\;0001794\,6874931153\,483169668&[=1{,}97x=2x-0{,}03x]\\
+41\;0000061\,8857756246\,671833436\;83&[:29]\\
+1{,}\;0000001\,5094091615\,772483742\;3617&[:41]\\
+1\,5000002264\,113742365\,8725&[\times15\mathord{.}10^{-8}]\\\cline{1-1}
+1{,}\;0000000\,0094089351\,658741376\;4892.&
+\end{array}
+\]
+\endgroup
+\noindent It would require too much going into details if we wished to dwell on the
+interesting trains of thought on which this computation is
+based; it can therefore, with renewed reference to the preceding
+example, be left to the reader\footnote{We shall come back to $29\mathord{.}41=1189$ once more at a later place. Note that \textsc{Gauss} here divides by 29 and 41 without writing down remainders.}. \textsc{Gauss} broke off here, probably because he made an error in the multiplication $15\mathord{.}10^{-8}$ (instead of
+$1500000226\ldots$ the manuscript in fact has $150000225141137423658\ldots$).
+He seems to have noticed the error through some check computation,
+and so he refrained from determining the reciprocal value.
+\clearpage\endgroup

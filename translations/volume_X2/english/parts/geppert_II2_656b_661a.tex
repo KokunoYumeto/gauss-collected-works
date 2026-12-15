@@ -1,0 +1,189 @@
+\clearpage\begingroup\SourceLeaf{656b}
+\ArithmeticHead{21}{R}{II. THE PRINCIPLE OF LEAST CONSTRAINT.}
+\makeatletter\tagsleft@true\let\veqno\@@leqno\makeatother
+\renewcommand{\thefootnote}{\arabic{footnote})}\setcounter{footnote}{37}
+\begin{center}\textls[100]{2. \textsc{Gauss}'s paper on the principle of least constraint.}\end{center}
+\noindent\hspace*{\parindent}\textsc{Gauss} now goes a step further along the path, taken by \textsc{Lagrange},
+of unification and economy, by substituting for the two last-named
+principles a single new one, that of least constraint. He
+feels it to be a defect that statics and dynamics are treated separately,
+whereas from a higher standpoint the former constitutes only a quite
+special case of mechanics. This defect his new principle is meant to
+remedy; it is thus to be the sole law of mechanics as such.
+
+Let $A_1\, .\, .\, .\, A_n$ be the positions of the $n$ mass points with the coordinates
+$x_i$ at the instant $t$, which on the one hand are subject to the applied forces with the
+components $X_i$, and on the other hand satisfy certain $m$ equations of condition
+(1), whose coefficients are functions of the coordinates and of the time.
+The equations of condition manifest themselves in the appearance of forces of constraint,
+whose composition with the applied forces yields the actual
+forces. To the latter the points owe their actual motion,
+by which at the instant $t+\Delta t$ they arrive at the positions $C_1\, .\, .\, .\, C_n$, whose
+coordinates are given by $x_i+\dot x_i\Delta t+\frac12\ddot x_i(\Delta t)^2+ .\, .\, .$; if at the
+points $A_1\, .\, .\, .\, A_n$ only the applied forces acted, with the forces of constraint eliminated,
+then at the instant $t+\Delta t$ the points would have taken the positions $B_1\, .\, .\, .\, B_n$
+with the coordinates $x_i+\dot x_i\Delta t+\dfrac12\dfrac{X_i}{m_i}(\Delta t)^2+ .\, .\, .$. The vectors
+$\overrightarrow{B_\nu C_\nu}\ (\nu=1\, .\, .\, .\, n)$ thus measure by their length the deviation of the actual motion
+from the free motion, i.\,e. the motion taking place without constraints,
+after the lapse of the infinitesimal time $\Delta t$. \textsc{Gauss} then designates $m_{3\nu}|B_\nu C_\nu|^2$
+as the constraint which the $\nu$-th mass point suffers in consequence of the prevailing conditions
+in the time element $\Delta t$, and accordingly
+\[
+Z=\sum_{\nu=1}^{n}m_{3\nu}|B_\nu C_\nu|^2
+=\frac{(\Delta t)^4}{4}\sum_{i=1}^{3n}\frac1{m_i}(X_i-m_i\ddot x_i)^2\tag{5}
+\]
+\clearpage\SourceLeaf{657}\ArithmeticHead{22}{L}{H. GEPPERT, ON GAUSS’ WORKS ON MECHANICS AND POTENTIAL THEORY.}
+\noindent as the constraint of the whole system $\Sigma$. The vectors $\overrightarrow{B_\nu C_\nu}$ are, on the other hand,
+proportional to forces which hold each other in equilibrium by virtue of the conditions,
+i.\,e. which do not become effective because of the latter. If, therefore, one applies to
+them the principle of virtual displacements, it follows that
+\[
+\sum_{i=1}^{3n}(X_i-m_i\ddot x_i)\delta x_i=0
+\]
+\noindent must hold, whereby \textsc{d’Alembert}'s principle results.
+
+\textsc{Gauss}, however, gives this last conclusion a different turn. If
+one regards $Z$ only as a function of the $\ddot x_i$ and seeks those values of these
+variables which make $Z$ an extremum (and indeed evidently a minimum),
+one finds the condition
+\[
+\sum_{i=1}^{3n}(X_i-m_i\ddot x_i)\delta\ddot x_i=0,\tag{6}
+\]
+\noindent which formally agrees with the equation of \textsc{d’Alembert}'s principle (4),
+if the $\delta\ddot x_i$ in addition satisfy the equations of condition corresponding to the relations (3),
+\[
+\sum_{i=1}^{3n}a_{\varkappa i}\delta\ddot x_i=0
+\qquad\qquad(\varkappa=1\, .\, .\, .\, m)\tag{7}
+\]
+\noindent These last equations, however, can be interpreted as follows:
+from (1) it follows that the actual acceleration components $\ddot x_i$ must satisfy $m$ relations
+of the form
+\[
+\sum_{i=1}^{3n}a_{\varkappa i}\ddot x_i+\Phi_\varkappa(x_i,\dot x_i,t)=0
+\qquad(\varkappa=1\, .\, .\, .\, m)\tag{8}
+\]
+\noindent where the functions $\Phi_\varkappa$ do not contain the $\ddot x_i$. If, then,
+we associate with the actual path a varied path in which the coordinates
+and velocities at the instant $t$ remain unchanged:
+\[
+\delta x_i=\delta\dot x_i=0\qquad\qquad(i=1\, .\, .\, .\, 3n),
+\]
+\noindent and only the accelerations are varied by $\delta\ddot x_i$, and if we require that
+this varied path likewise be admissible, that is, satisfy the given conditions
+(1), then besides (8) precisely the relation (7) must hold for the variations.
+The kind of variation set out here is called a \textsc{Gauss}ian
+\clearpage\SourceLeaf{658}\ArithmeticHead{23}{R}{II. THE PRINCIPLE OF LEAST CONSTRAINT.}
+\noindent variation. Thus (6) means that for a \textsc{Gauss}ian variation of the path
+$\delta Z=0$, i.\,e. that the actual path, compared with the paths varied according to \textsc{Gauss},
+makes the constraint a minimum. This is the principle
+of least constraint, and it is evident from its derivation that it is
+completely equivalent to the principle of \textsc{d’Alembert} and to that of virtual displacements — at least
+as long as the above derivation retains its validity.
+
+\textsc{Mach}\footnote{loc.\,cit. S. 338.} has pointed out that this principle is
+identical with the following statement: the work by which, in a time element, the deviation
+of the actual, i.\,e. constrained, motion from the free motion is produced,
+that is, the so-called lost work, is a minimum. From the
+\textsc{Gauss}ian principle one can derive a number of further minimum principles, all of which
+are equivalent to it\footnote{The complete literature is enumerated in \textsc{Voss} loc.\,cit. S. 84.}. In the last-named formulation the \textsc{Gauss}ian
+principle at the same time appears in a new historical light, for already \textsc{Carnot}\footnote{L. N. M. \textsc{Carnot}, \textit{Principes fondamentaux de l’équilibre et des mouvements.} Paris 1803, S. 157.} had,
+in attempting a factual explanation of the metaphysical trains of thought
+with which \textsc{Maupertuis} framed his principle of least action, pointed
+out that in elastic and inelastic impact the lost
+vis viva must be a minimum; in this respect the \textsc{Gauss}ian
+principle appears as the conclusion of a development connected with \textsc{Maupertuis}'s
+principle.
+
+\textsc{Gauss} himself stated his new principle for the first time in the above-cited
+letter to \textsc{Olbers} of 1829, and in the same year made it known in his
+paper on this subject. In his later
+works he did not return to it again, and this may well
+in\,part explain why his principle was recognized and applied in its fundamental
+significance only considerably later. Still shortly before his death
+the dissertation of A. \textsc{Ritter} was written under \textsc{Gauss}'s immediate influence;
+besides a detailed explanation it develops examples and derives the elementary
+theorems of statics from the \textsc{Gauss}ian principle. The first
+textbook that placed the \textsc{Gauss}ian principle among the fundamental laws of dynamics
+was that of \textsc{Earnshaw} (\textit{Dynamics}, Cambridge 1839). The first
+papers on the \textsc{Gauss}ian principle deal only with explanations
+\clearpage\SourceLeaf{659}\ArithmeticHead{24}{L}{H. GEPPERT, ON GAUSS’ WORKS ON MECHANICS AND POTENTIAL THEORY.}
+\noindent and direct applications; thus, e.\,g., \textsc{Reuschle}\footnote{\textsc{Reuschle}, \textit{Über das Prinzip des kleinsten Zwanges und die damit zusammenhängenden mechanischen Prinzipe.} Archiv d. Math. und Phys., 6, 1845, S. 238—270.} gives the application to
+the lever, and \textsc{Scheffler}\footnote{H. \textsc{Scheffler}, \textit{Über das Gausssche Grundgesetz der Mechanik.} Zeitschr. f. Math. und Phys.,
+3, 1858, S. 197—223, 261—274.} in addition the treatment of pendulum motion,
+of inelastic impact and of the motion of a heavy point on
+a surface. To these examples \textsc{Mach} added some further ones from statics and
+dynamics. The first to appreciate the \textsc{Gauss}ian principle in its full
+scope was probably \textsc{Heinrich Hertz}\footnote{H. \textsc{Hertz}, \textit{Die Prinzipien der Mechanik.} Leipzig 1894. Ges. Werke III, cf. S. 184 ff.}, for in his book
+this principle, together with \textsc{Galilei}'s law of inertia, is raised to the cornerstone
+of his force-free mechanics.
+
+The proof that \textsc{Gauss} gave of his principle, which differs only in its
+geometric dress from the considerations reproduced above,
+implies an assumption that \textsc{Gauss} himself did not heed, and
+to which only \textsc{Stäckel}\footnote{P. \textsc{Stäckel}, \textit{Bemerkungen zum Prinzip des kleinsten Zwanges.} Sitzungsber. d. Heidelb. Akad.
+d. Wiss. Abt. A. Jahrg. 1919.} has drawn attention, namely that all the occurring
+equations of condition (1) be linear in the differentials. If one considers
+the $m$-rowed matrix
+\[
+\left(\begin{array}{@{}cccc@{}}
+a_{11},&a_{12},&.\, .\, .&a_{1,3n}\\
+a_{21},&a_{22},&.\, .\, .&a_{2,3n}\\
+\multicolumn{4}{c}{.\; .\; .\; .\; .\; .\; .\; .\; .\; .}\\
+a_{m1},&a_{m2},&.\, .\, .&a_{m,3n}
+\end{array}\right),
+\]
+\noindent which is itself a function of position and time, then it can have either the
+rank $m$ or a rank $r<m$. If the former is the case, we call
+the position of the system $\Sigma$ regular; if on the other hand $r<m$, the position is called
+singular. If the latter occurs, the consequence is that one of the equations
+(1) must be replaced by an equation of higher degree in the differentials,
+as one recognizes from the fact that the conditions (1) indeed concern the
+first terms of Taylor expansions. If one takes, e.g., a
+point of mass one which, on the cone
+\[
+x_1^2+x_2^2-x_3^2=0
+\]
+\clearpage\SourceLeaf{660}\ArithmeticHead{25}{R}{II. THE PRINCIPLE OF LEAST CONSTRAINT.}
+\HistoricalFoot{X 2 Abh. 7.}{4}
+\noindent is constrained to move, then the condition (1) in general reads
+\[
+x_1dx_1+x_2dx_2-x_3dx_3=0.
+\]
+\noindent It fails, however, at the vertex of the cone, the place of the singular position, and
+in its stead the differentials must there satisfy the relation
+\[
+(dx_1)^2+(dx_2)^2-(dx_3)^2=0.
+\]
+\noindent For regular positions \textsc{d’Alembert}'s principle and \textsc{Gauss}'s principle are now
+equivalent; both determine the accelerations uniquely from the instantaneous
+state of motion, and the above
+proof referred to such positions. The situation is different for singular positions; the simplest examples
+show that in such cases \textsc{d’Alembert}'s principle fails and can lead to
+contradictions; the minimum problem of \textsc{Gauss}'s principle,
+on the other hand, retains its meaning even when the variations of the acceleration components
+that lead from the actual path to the path varied according to \textsc{Gauss}
+are connected not by linear but, more generally, by algebraic equations.
+One difference, however, must be emphasized: in a regular
+position \textsc{Gauss}'s principle yields a single absolute minimum of the constraint,
+and thus fixes the accelerations completely uniquely; in a singular position,
+however, there can be several minima of the constraint, which characterize the motions
+possible from this position; the so-called uniqueness theorem
+of mechanics thus becomes invalid for singular positions. That this is so, one easily
+recognizes if one interprets the quantities $\ddot x_i\sqrt{m_i}$ as coordinates of a $3n$-dimensional
+linear space $R_{3n}$; if the position is then regular, so that the conditions
+(1) lead to linear constraints among the $\ddot x_i$, then these single out
+a linear manifold $R_{3n-m}$ embedded in $R_{3n}$, and
+\textsc{Gauss}'s principle, geometrically interpreted, requires the determination of the
+shortest distance of the point with the coordinates $\dfrac{X_i}{\sqrt{m_i}}$ from this $R_{3n-m}$;
+if the position is singular, so that there hold among the $\ddot x_i$ nonlinear algebraic
+equations of condition, then these single out from $R_{3n}$ an algebraic nonlinear
+manifold $V_{3n-m}$, and the determination of the shortest distance
+of the latter from the point $\dfrac{X_i}{\sqrt{m_i}}$ can then lead to several solutions\footnote{The question of the physical possibility or impossibility of singular positions lies outside
+the scope of our task; it is connected with the fact that the mechanical principles are based on an
+idealization that may under certain circumstances be physically inadmissible.}.
+\clearpage\SourceLeaf{661}\ArithmeticHead{26}{L}{H. GEPPERT, ON GAUSS’S WORK ON MECHANICS AND POTENTIAL THEORY.}
+\noindent It follows, therefore, that for singular positions \textsc{Gauss}'s principle accomplishes more than
+\textsc{d’Alembert}'s and thus cannot be derived from it. One
+will rather have to regard the principle of least constraint for singular positions as a
+new, farther-reaching axiom.
+\clearpage\endgroup

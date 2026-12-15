@@ -1,0 +1,52 @@
+\clearpage\begingroup
+\HistoricalHead{184}{L}{PHYSIK.\quad NACHLASS.}
+\begin{center}6.\end{center}
+\noindent\hspace*{\parindent}Haben wir statt eines Rechtecks eine große Anzahl gleicher Vierecke, die in gleichen Abständen auf der Oberfläche eines rechtwinkligen Prismas liegen und alle von gleichen Strömen in derselben Richtung durchlaufen werden, so lässt sich die Summe aller Kräfte durch Integration hinreichend genau bestimmen. Für alle diese Rechtecke haben nämlich $\alpha,\beta,\gamma,\delta$ dieselben Werte, während $k$ verschiedene Werte annimmt, die eine arithmetische Folge bilden. Ist $n$ die Anzahl der Rechtecke und $\lambda$ der Abstand zweier aufeinanderfolgender Rechtecke, und sind die äußersten Werte von $k$ durch $k^0+\frac12\lambda$ und $k'-\frac12\lambda$ gegeben, sodass $k'=k^0+n\lambda$ gilt, so erhält man die Summe aller Werte jeder der drei Kräfte hinreichend genau, wenn man in ihrem Ausdruck $k$ als Variable betrachtet, den Ausdruck mit $dk$ multipliziert, von $k=k^0$ bis $k=k'$ integriert und das gefundene Integral durch $\lambda$ dividiert.
+
+Betrachten wir dieses Integral zunächst für die beiden ersten Teile der ersten Kraft, $\frac{\alpha\delta}{aae}+\frac{\alpha\delta}{dde}$. Dafür ergibt sich
+\[
+=\int\frac{\alpha\delta}{\surd(\alpha\alpha+\delta\delta+kk)}\left(\frac{1}{\alpha\alpha+kk}+\frac{1}{\delta\delta+kk}\right)dk.
+\]
+\noindent Für dieses Integral ergibt sich, wenn man bei $k=0$ beginnt,
+\[
+\begin{aligned}
+&=\operatorname{Arc\,sin}\frac{\delta k}{\surd(\alpha\alpha+\delta\delta)(\alpha\alpha+kk)}+\operatorname{Arc\,sin}\frac{\alpha k}{\surd(\alpha\alpha+\delta\delta)(\delta\delta+kk)}\\[5pt]
+&=\operatorname{Arc\,tg}\frac{\delta k}{\alpha\surd(\alpha\alpha+\delta\delta+kk)}+\operatorname{Arc\,tg}\frac{\alpha k}{\delta\surd(\alpha\alpha+\delta\delta+kk)}
+\end{aligned}
+\]
+\clearpage\SourceLeaf{190}\HistoricalHead{185}{R}{WECHSELWIRKUNGEN ZWISCHEN GALVANISCHEN STRÖMEN UND MAGNETISMUS.}
+\[
+\begin{aligned}
+&=\operatorname{Arc\,tg}\frac{k\surd(\alpha\alpha+\delta\delta+kk)}{\alpha\delta}\\[5pt]
+&=\operatorname{Arc\,cos}\frac{\alpha\delta}{\surd(kk+\alpha\alpha)(kk+\delta\delta)}.
+\end{aligned}
+\]
+\noindent Zwischen den Integrationsgrenzen ergibt sich also
+\[
+=\operatorname{Arc\,tg}\frac{k'\surd(\alpha\alpha+\delta\delta+k'k')}{\alpha\delta}-\operatorname{Arc\,tg}\frac{k^0\surd(\alpha\alpha+\delta\delta+k^0k^0)}{\alpha\delta}.
+\]
+\noindent Setzt man entsprechend $\alpha\alpha+\delta\delta+k^0k^0=e^0e^0$ usw., so ist die gesamte Kraft I
+\[
+\begin{aligned}
+={}&\frac{1}{\lambda}\biggl\{\operatorname{Arc\,tg}\frac{k'e'}{\alpha\delta}+\operatorname{Arc\,tg}\frac{k'f'}{\alpha\beta}+\operatorname{Arc\,tg}\frac{k'g'}{\beta\gamma}+\operatorname{Arc\,tg}\frac{k'h'}{\gamma\delta}\\[5pt]
+&\phantom{\frac{1}{\lambda}}-\operatorname{Arc\,tg}\frac{k^0e^0}{\alpha\delta}-\operatorname{Arc\,tg}\frac{k^0f^0}{\alpha\beta}-\operatorname{Arc\,tg}\frac{k^0g^0}{\beta\gamma}-\operatorname{Arc\,tg}\frac{k^0h^0}{\gamma\delta}\biggr\}.
+\end{aligned}
+\]
+\noindent Ebenso ergibt sich aus einem Teil der Kraft II das Integral
+\[
+\int\frac{\delta k\mathbin{.}dk}{(\alpha\alpha+kk)\surd(\alpha\alpha+\delta\delta+kk)}=-\log\left(\frac{\delta+\surd(\alpha\alpha+\delta\delta+kk)}{\surd(\alpha\alpha+kk)}\right)+\text{Const.},
+\]
+\noindent also zwischen den Integrationsgrenzen
+\[
+\log\frac{\delta+\surd(\alpha\alpha+\delta\delta+k'k')}{\delta+\surd(\alpha\alpha+\delta\delta+k^0k^0)}\left[=\log\frac{\delta+e'}{\delta+e^0}\right].
+\]
+\noindent Die anderen drei Teile und die vier Teile von III ergeben ähnliche Ausdrücke. Folglich ist die gesamte Kraft II
+\[
+=\frac{1}{\lambda}\log\left\{\frac{\delta+e'}{\delta+e^0}\mathbin{.}\frac{\beta+f'}{\beta+f^0}\mathbin{.}\frac{\beta+g^0}{\beta+g'}\mathbin{.}\frac{\delta+h^0}{\delta+h'}\right\}.
+\]
+\noindent Und auf die gleiche Weise ergibt sich die gesamte Kraft III
+\[
+=\frac{1}{\lambda}\log\left\{\frac{\alpha+e^0}{\alpha+e'}\mathbin{.}\frac{\alpha+f'}{\alpha+f^0}\mathbin{.}\frac{\gamma+g'}{\gamma+g^0}\mathbin{.}\frac{\gamma+h^0}{\gamma+h'}\right\}.
+\]
+\noindent Es ist überflüssig zu erwähnen, dass in diesen Formeln natürliche Logarithmen verwendet werden und dass die Bögen in Teilen des Radius auszudrücken sind.
+\clearpage\endgroup

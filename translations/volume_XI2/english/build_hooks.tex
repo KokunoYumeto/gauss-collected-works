@@ -1,0 +1,46 @@
+% Layout hooks of 15 Dec 2026 for the build of the translated edition (the words are not changed).
+% (1) Line breaking: a line that cannot be set within the measure is set loose rather than into the margin.
+\AddToHook{begindocument/end}{\tolerance=9999\relax\emergencystretch=3em\relax}
+% (2) Letterspaced text (microtype's \textls and \lsstyle) is not hyphenated. XeTeX measures the hyphenation fragments of
+%     letterspaced words without their letterspacing, so a line holding such words could come out wider than the line breaker
+%     computed and run into the margin.
+\makeatletter
+\ifdefined\l@nohyphenation \def\GaussNoHyph{\language=\l@nohyphenation\relax}\else \def\GaussNoHyph{\language=255\relax}\fi
+\makeatother
+\AddToHook{begindocument/end}{\let\GaussOrigLsstyle\lsstyle\def\lsstyle{\GaussOrigLsstyle\GaussNoHyph}}
+% (3) In the part files named below: a table (tabular) or a displayed formula wider than the measure is scaled down to it,
+%     and underlined text may break across lines (the translation is longer than the source line it underlines).
+% (4) Characters that Latin Modern lacks are taken from FreeSerif (the capital sharp s of present-day German).
+\RequirePackage{newunicodechar}
+\newunicodechar{ẞ}{{\fontspec{FreeSerif.otf}\symbol{"1E9E}}}
+\RequirePackage{graphicx}
+\RequirePackage[normalem]{ulem}
+\newsavebox{\GaussFitBox}
+\newif\ifGaussFitTables
+\NewCommandCopy{\GaussOrigTabular}{\tabular}
+\NewCommandCopy{\GaussOrigEndtabular}{\endtabular}
+\renewenvironment{tabular}
+  {\ifGaussFitTables\begin{lrbox}{\GaussFitBox}\fi\GaussOrigTabular}
+  {\GaussOrigEndtabular\ifGaussFitTables\end{lrbox}\GaussPutFit{\linewidth}\fi}
+\newcommand{\GaussPutFit}[1]{\ifdim\wd\GaussFitBox>#1\relax\resizebox{#1}{!}{\usebox{\GaussFitBox}}\else\usebox{\GaussFitBox}\fi}
+\AtBeginDocument{\NewCommandCopy{\GaussOrigLBr}{\[}\NewCommandCopy{\GaussOrigRBr}{\]}}
+\def\GaussFitDisplay#1\]{\GaussOrigLBr\sbox{\GaussFitBox}{$\displaystyle #1$}\GaussPutFit{\displaywidth}\GaussOrigRBr}
+\NewCommandCopy{\GaussOrigUnderline}{\underline}
+\newcommand{\GaussBreakUnderline}[1]{\ifmmode\GaussOrigUnderline{#1}\else\uline{#1}\fi}
+\newcommand{\GaussFitTablesFile}[1]{\AddToHook{file/before/#1}{\GaussFitTablestrue}\AddToHook{file/after/#1}{\GaussFitTablesfalse}}
+\newcommand{\GaussFitDisplaysFile}[1]{\AddToHook{file/before/#1}{\let\[\GaussFitDisplay}\AddToHook{file/after/#1}{\let\[\GaussOrigLBr}}
+\newcommand{\GaussBreakUnderlineFile}[1]{\AddToHook{file/before/#1}{\let\underline\GaussBreakUnderline}%
+  \AddToHook{file/after/#1}{\let\underline\GaussOrigUnderline}}
+% (5) Contents rows (X.1): dot leaders to the page number, in place of the fixed rows of dots measured for the German titles, so
+%     that a longer translated title does not push the page number onto a line of its own. The part file's own \ContentsRow is
+%     not used there (its \newcommand acts as \providecommand while the file is read).
+\makeatletter
+\newcommand{\GaussContentsRow}[5]{\par\begingroup\leftskip=#1\relax\rightskip=5em plus 1fil\relax\parfillskip=-\rightskip
+  \parindent=0pt\hangindent=1.5em\hangafter=1\relax #2\nobreak\hskip.4em\leaders\hbox{$\m@th\mkern4.5mu\hbox{.}\mkern4.5mu$}\hfill
+  \nobreak\hb@xt@5em{\hss\mbox{#4\quad #5}}\par\endgroup}
+\makeatother
+\newcommand{\GaussContentsFile}[1]{\AddToHook{file/before/#1}{\let\GaussSavedNewcommand\newcommand\let\newcommand\providecommand
+  \let\ContentsRow\GaussContentsRow}\AddToHook{file/after/#1}{\let\newcommand\GaussSavedNewcommand}}
+\GaussFitTablesFile{brendel_3_goettingen_1813_1816_451b_478a.tex}
+\GaussFitTablesFile{brendel_5_repsold_485b_505a.tex}
+\GaussFitTablesFile{schaefer_I_magnetismus_180_280a.tex}

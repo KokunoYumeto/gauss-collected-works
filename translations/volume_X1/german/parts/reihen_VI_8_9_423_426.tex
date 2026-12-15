@@ -1,0 +1,88 @@
+\clearpage\SourceLeaf{423}\ArithmeticHead{416}{L}{ANALYSIS. NACHLASS.}
+\begin{center}8.\end{center}
+\noindent\hspace*{\parindent}Dieser Mangel lässt sich nur dadurch gründlich beheben, dass man den imaginären Größen völlig gleiche Rechte einräumt, also die Analysis gleichmäßig auf das ganze Gebiet der komplexen Größen ausdehnt. In diesem Gebiet kann man auf unendlich vielen verschiedenen Wegen stetig von einem Wert der veränderlichen Größe \(t\) zu einem anderen gelangen und so bei der Integration \(\int ft\,{.}\,dt\) solche Werte von \(t\) umgehen, für die \(ft\) unendlich groß wird. Eine vollständige Abhandlung über die unter diesem Gesichtspunkt betrachtete Theorie der Integration würde viel mehr Raum erfordern, als hier zulässig ist: Einige für unsere Hauptuntersuchung notwendige Sätze müssen jedoch hier entwickelt werden.
+
+\raisebox{-.4ex}{*}I. Wenn sich eine analytische Funktion \(Ft\) angeben lässt, aus deren Differentiation \(ft\,{.}\,dt\) hervorgeht, und diese Funktion einwertig ist, so ist auch \(ft\) eine einwertige Funktion.\textsuperscript{*} [\textsuperscript{*})]
+\begin{center}9.\end{center}
+\noindent\makebox[\linewidth][s]{.\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .\hfill .}\par
+\begin{center}\rule{.36\linewidth}{.4pt}\\[2pt]{\small [Ein Zettel in Fa, Kapsel {\scriptsize 46}a.]}\\[-2pt]\rule{.36\linewidth}{.4pt}\end{center}
+\noindent\hspace*{\parindent}Die Funktion \(ft\) habe für alle Werte von \(t=x+iy\), deren imaginärer Teil \(iy\) unterhalb bestimmter Grenzen liegt, für die also \(y\) nicht größer als \(h\) ist, bestimmte endliche gewählte Funktionswerte, die stetig zusammenhängen und mit der Periode \(2\pi\) in \(x\) periodisch sind, sodass
+\[f(t+2\pi)=ft.\]
+\noindent Für jeden bestimmten Wert von \(y\), der nicht größer als \(h\) ist, lässt sich \(ft\) durch die konvergente Reihe[\textsuperscript{**})]
+\[\begin{aligned}
+ft={}&P+2P_1\cos x+2P_2\cos 2x+2P_3\cos 3x+\text{u.s.w.}\\
+ &+2Q_1\sin x+2Q_2\sin 2x+2Q_3\sin 3x+\text{u.s.w.}
+\end{aligned}\]
+\par\vfill\noindent\rule{.25\linewidth}{.4pt}\par\smallskip
+{\footnotesize
+\noindent\hspace*{\parindent}[\textsuperscript{*}) Die zwischen \raisebox{-.4ex}{*} und \textsuperscript{*} gesetzte Stelle ist in der Handschrift durchgestrichen.]\par
+\noindent\hspace*{\parindent}[\textsuperscript{**}) Vgl. den auf der ungerechtfertigten Vertauschung zweier Grenzübergänge beruhenden Beweisversuch für die Konvergenz der \textsc{Fourier}reihe einer stetigen Funktion, Werke VII, {\scriptsize 1906}, S. {\scriptsize 470}.]\par}
+\clearpage\SourceLeaf{424}\ArithmeticHead{417}{R}{KONVERGENZ DER ENTWICKLUNG PERIODISCHER FUNKTIONEN.}
+\noindent ausdrücken, wobei gilt
+\[\begin{aligned}
+2\pi P_n&=\int\limits_0^{2\pi}\cos nx\,{.}\,f(x+iy)\,{.}\,dx\\
+2\pi Q_n&=\int\limits_0^{2\pi}\sin nx\,{.}\,f(x+iy)\,{.}\,dx,
+\end{aligned}\]
+\noindent sodass sie bestimmte Funktionen von \(y\) sind. Für \(y=0\) gehe
+\[\begin{array}{cccc}P_n&\text{über}&\text{in}&A_n\\Q_n&\text{„}&\text{„}&B_n.\end{array}\]
+\noindent Setzt man \(dft=f't\,{.}\,dt\), so erhält man
+\[\begin{aligned}
+2\pi\frac{dP_n}{dy}&=i\int\limits_0^{2\pi}\cos nx f'(x+iy)dx\\
+2\pi\frac{dQ_n}{dy}&=i\int\limits_0^{2\pi}\sin nx f'(x+iy)dx,
+\end{aligned}\]
+\noindent wobei man sich leicht davon überzeugen kann, dass diese Ergebnisse auch dann gültig blieben, wenn innerhalb der festgesetzten Grenzen \(f'(x+iy)\) auch einmal oder einige Male unendlich würde\textsuperscript{*}), obwohl dieser Fall schon mit unserer Voraussetzung, dass der gewählte Funktionszweig nur einen Wert hat, unvereinbar ist.
+\par\vfill\noindent\rule{.25\linewidth}{.4pt}\par\smallskip
+{\footnotesize
+\noindent\hspace*{\parindent}\textsuperscript{*}) Die wesentlichen Punkte des Beweises sind folgende. \(Fx,fx\) seien Funktionen von \(x\), die von \(x=A\) bis \(x=A+D\) endliche gewählte Funktionswerte haben, die sich stetig ändern, wobei \(D\) positiv ist. Man kann beweisen, dass \(\frac{dFx}{dx}=fx\) für jeden Wert von \(x\) in diesem Intervall gilt, doch ist der Beweis auf den Fall \(x=A\) nicht anwendbar. Ich behaupte, dass diese Beziehung auch für diesen Wert selbst gilt.
+
+Es sei \(a\) eine unendlich kleine Größe,
+\[FA=G,\quad fA=g,\quad F(A+ab)=G+ac,\]
+\noindent wobei man annehmen darf, dass auch \(b\) und \(c\) unendlich klein sind. Es sei ferner
+\[\begin{gathered}
+f(A+ab)=g+d\\
+\int\limits_{A+ab}^{A+a}fx\,{.}\,dx=(a-ab)(g+d+e),
+\end{gathered}\]
+\noindent wobei \(d,e\) unendlich klein sein werden. Also\par}
+\par\noindent{\footnotesize X1.}\hfill{\footnotesize 53}\par
+\clearpage\SourceLeaf{425}\ArithmeticHead{418}{L}{ANALYSIS. NACHLASS.}
+\noindent\hspace*{\parindent}Betrachtet man aber \(y\) als konstant, so gilt
+\[\begin{aligned}
+\frac{d\cos nx f(x+iy)}{dx}&=-n\sin nx f(x+iy)+\cos nx f'(x+iy)\\
+\frac{d\sin nx f(x+iy)}{dx}&=n\cos nx f(x+iy)+\sin nx f'(x+iy).
+\end{aligned}\]
+\noindent Also
+\[\begin{aligned}
+-n\int\limits_0^{2\pi}\sin nx f(x+iy)dx+\int\limits_0^{2\pi}\cos nx f'(x+iy)dx&=0\\
+n\int\limits_0^{2\pi}\cos nx f(x+iy)dx+\int\limits_0^{2\pi}\sin nx f'(x+iy)dx&=0,
+\end{aligned}\]
+\noindent weil \(\cos nx f(x+iy)\) nach Voraussetzung an den Integrationsgrenzen \(x=0\) und \(x=2\pi\) gleiche Werte annimmt und \(\sin nx f(x+iy)\) an beiden Grenzen \(=0\) ist. Folglich gilt
+\[\begin{aligned}
+-2n\pi Q_n-2\pi i\frac{dP_n}{dy}&=0\\
+2n\pi P_n-2\pi i\frac{dQ_n}{dy}&=0
+\end{aligned}\]
+\noindent d. i.
+\[\frac{dP_n}{dy}=inQ_n,\quad\frac{dQ_n}{dy}=-inP_n\]
+\noindent und folglich
+\[\frac{ddP_n}{dy^2}=nnP_n,\]
+\noindent mit der allgemeinen Lösung
+\[P_n=\alpha_n e^{ny}+\beta_n e^{-ny}\]
+\noindent in der \(\alpha_n,\beta_n\) zwei beliebige Konstanten bezeichnen. Damit ergibt sich dann auch
+\[Q_n=-\alpha_n i e^{ny}+\beta_n i e^{-ny}.\]
+\noindent Diese Konstanten sind dadurch bestimmt, dass für \(y=0\)
+\par\vfill\noindent\rule{.25\linewidth}{.4pt}\par\smallskip
+{\footnotesize
+\[F(A+a)=G+ac+(a-ab)(g+d+e)\]
+\noindent und
+\[\frac{F(A+a)-FA}{a}=(g+d+e)(1-b)+c,\]
+\noindent also von \(g\) um eine unendlich kleine Größe verschieden.\par}
+\clearpage\SourceLeaf{426}\ArithmeticHead{419}{R}{KONVERGENZ DER ENTWICKLUNG PERIODISCHER FUNKTIONEN.}
+\[P_n=A_n,\quad Q_n=B_n\]
+\noindent gelten muss, also
+\[\alpha_n=\tfrac12(A_n+iB_n),\quad\beta_n=\tfrac12(A_n-iB_n).\]
+\noindent Wir haben demnach
+\[P_0=A_0,\quad P_1=\tfrac12 A_1(e^y+e^{-y})+\tfrac12 iB(e^y-e^{-y})\]
+\noindent und allgemein
+\[P_n=\tfrac12 A_n(e^{ny}+e^{-ny})+\tfrac12 iB_n(e^{ny}-e^{-ny}),\]
+\noindent und ebenso
+\[Q_n=\tfrac12 B_n(e^{ny}+e^{-ny})-\tfrac12 iA_n(e^{ny}-e^{-ny}).\]
+\begin{center}\vspace{3em}\rule{.24\linewidth}{.4pt}\end{center}

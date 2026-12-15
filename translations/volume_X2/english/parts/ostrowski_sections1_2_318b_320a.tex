@@ -1,0 +1,79 @@
+\par\medskip
+\textls[100]{1. Zeros of \(U\) and \(T\) outside \((R)\).} Let
+\[
+f(z)\equiv z^n+Az^{n-1}+\cdots+C=T(r,\varphi)+iU(r,\varphi)=0,\quad z=x+iy,
+\]
+be the given algebraic equation, where \(r,\varphi\) are polar coordinates and \(x,y\) are Cartesian
+coordinates. In order to prove that the curves \(T=0,\ U=0\)
+intersect, it is necessary to investigate the course of these curves. In doing so we
+first use polar coordinates.
+\par\clearpage\SourceLeaf{319}\ArithmeticHead{10}{L}{A. OSTROWSKI, ON GAUSS'S FIRST AND FOURTH PROOFS ETC.}
+Let \(\omega=\frac{\pi}{4n}\). If by \(4n\) half-rays \(\varphi=-\omega,\ \varphi=\omega\),
+\(\varphi=3\omega\) etc. we divide the whole plane into \(4n\) angular sectors and denote them in the
+corresponding order by \((1),(2),\ldots,(4n)\), then there exists, as we shall now
+prove, a number \(R\) with the following properties:
+\par
+1) \(f(z)\) has no root of absolute value \(\geqq R\).
+\par
+2) Describe about the origin a circle \((\overline R)\) with radius
+\(\overline R\geqq R\) and consider \(T\) and \(U\) on this circle. Then in the \(\varphi\)-intervals
+\((4n+1)\) \(T\) and \(\frac{\partial U}{\partial\varphi}\) are positive, whereas \(U\) is first \(<0\), then \(>0\), and thus has a
+root within each \(\varphi\)-interval \((4n+1)\) on each circle \((\overline R)\), and indeed only one,
+because of \(\frac{\partial U}{\partial\varphi}>0\). In the \(\varphi\)-intervals \((4n+2)\) we have \(U>0,\ \frac{\partial T}{\partial\varphi}<0\), and \(T\) is first
+\(>0\), then \(<0\), and is thus, within each such interval \((4n+2)\), once and only once
+\(=0\). In the \(\varphi\)-intervals \((4n+3)\) we have \(T<0,\ \frac{\partial U}{\partial\varphi}<0\), and \(U\) changes its sign once
+in each. In the \(\varphi\)-intervals \((4n)\), finally, we have \(U<0,\ \frac{\partial T}{\partial\varphi}>0\),
+and \(T\) changes its sign once in each.
+\par
+In order to find such an \(R\), we denote the absolute values of the
+coefficients \(A,\ldots,C\) of \(f(z)\) by \(a,\ldots,c\) and the sum of these absolute
+values by \(S\). Then \(R=\sqrt{2}S+1\) has the required property. In
+fact, with this value of \(R\) we have for \(\overline R\geqq R\):
+\[
+\begin{aligned}
+|T-\overline R^n\cos n\varphi|&\leqq a\overline R^{n-1}+\cdots+c\leqq\overline R^{n-1}S<\sqrt{\tfrac12}(\overline R)^n,\\
+\left|\frac{\partial U}{\partial\varphi}-n\overline R^n\cos n\varphi\right|&\leqq(n-1)a\overline R^{n-1}+\cdots<n\overline R^{n-1}S<n\sqrt{\tfrac12}(\overline R)^n.
+\end{aligned}
+\]
+\noindent Hence for every \(\varphi\) for which \(|\cos n\varphi|\geqq\sqrt{\tfrac12}\), \(T\) and \(\frac{\partial U}{\partial\varphi}\) then have the sign
+of \(\cos n\varphi\). This therefore takes place for all \(\varphi\) that, for integers \(k\), lie between
+\((8k-1)\omega\) and \((8k+1)\omega\), or between \((8k+3)\omega\) and \((8k+5)\omega\), i.e.
+in the intervals \((1),(3),(5)\ldots\). And indeed in \((1),(5),\ldots\) \(T\) and \(\frac{\partial U}{\partial\varphi}\) are positive,
+in \((3),(7),\ldots\) negative. Quite analogously we see that, as soon as \(|\sin n\varphi|\geqq\sqrt{\tfrac12}\),
+\(U\) for \(\overline R\geqq R\) has the sign of \(\sin n\varphi\) and \(\frac{\partial T}{\partial\varphi}\) the sign of \(-\sin n\varphi\).
+This therefore takes place for all \(\varphi\) that, for integers \(k\), lie between \((8k+1)\omega\)
+and \((8k+3)\omega\) or between \((8k+5)\omega\) and \((8k+7)\omega\), i.e. in \((2),(4)\),
+\((6),\ldots\). And indeed in \((2),(6),\ldots\) \(U\) is positive and \(\frac{\partial T}{\partial\varphi}\) negative, in \((4),(8),\ldots\)
+however \(U\) is negative and \(\frac{\partial T}{\partial\varphi}\) positive. — From this 1) and 2) follow at once.
+\par\clearpage\SourceLeaf{320}\ArithmeticHead{11}{R}{A. OSTROWSKI, ON GAUSS'S FIRST AND FOURTH PROOFS ETC.}
+\HistoricalFoot{}{2\textsuperscript{*}}
+\textls[100]{2. Course of \(U=0\) and \(T=0\) outside \((R)\).} Accordingly it is
+easy to describe the course of, say, the curve \(U=0\) for \(r\geqq R\). Outside
+the circle \((R)\) with radius \(R\) it splits into \(2n\) branches, which
+run separately in the intervals \((1),(3),\ldots\). If we consider, say, the
+zeros of \(U\) outside \((R)\) in (1), then on each circle
+\(r=\overline R(\overline R\geqq R)\) there lies exactly one. All these zeros, however, form a continuous
+curve. To prove this, we need only show the following:
+\par
+If \(w\geqq R\) and \((w,\vartheta)\) is the zero of \(U\) that lies in (1) on the circle
+\(r=w\), then to every \(\varepsilon\) one can assign a \(\delta\) such that, if \(w'\geqq R\),
+\(w-\delta<w'<w+\delta\) and the root lying on the circle \(r=w'\) in (1)
+is denoted by \((w',\vartheta(w'))\), we still have \(|\vartheta-\vartheta(w')|<\varepsilon\).
+\par
+Now since \(U\) at \((w,\vartheta)\) on the circle \(r=w\) passes from negative to positive
+values, for a sufficiently small \(\varepsilon'<\varepsilon\) we have
+\[
+U(w,\vartheta-\varepsilon')<0,\quad U(w,\vartheta+\varepsilon')>0,
+\]
+and both \((w,\vartheta-\varepsilon')\) and \((w,\vartheta+\varepsilon')\) remain within (1). Since \(U\) is continuous
+in the variables \(r,\varphi\), one has for a sufficiently small \(\delta\)
+\[
+U(w',\vartheta-\varepsilon')<0,\quad U(w',\vartheta+\varepsilon')>0,
+\]
+as long as \(w-\delta<w'<w+\delta\) holds. Hence there lies on the circle \(r=w'\)
+in (1) a zero of \(U\) whose argument lies between \(\vartheta-\varepsilon'\) and \(\vartheta+\varepsilon'\),
+and for which therefore \(|\vartheta(w')-\vartheta|<\varepsilon\).
+\par
+And one reasons in exactly the same way for the remaining intervals \((3),(5),\ldots\),
+as well as for the curve \(T=0\).
+\par

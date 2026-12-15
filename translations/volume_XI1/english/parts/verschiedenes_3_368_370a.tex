@@ -1,0 +1,95 @@
+\clearpage\begingroup\setlength{\emergencystretch}{3em}\tolerance=1000
+\SourceLeaf{368}\HistoricalHead{363}{R}{REDUCTION OF CIRCUMMERIDIAN ALTITUDES.}\HistoricalFoot{}{46*}
+\vspace*{8\baselineskip}
+\begin{center}[3.]\\[.3\baselineskip]{\large [ON THE REDUCTION OF CIRCUMMERIDIAN ALTITUDES.]}\end{center}
+\noindent\rule{\textwidth}{.4pt}
+\begin{center}\small [Handwritten entry in \textsc{Gauss}'s copy of \textsc{Bode}, \textit{Astronomisches Jahrbuch} für 1817.]\end{center}
+\noindent\rule{\textwidth}{.4pt}
+\begin{center}{\large [I.] \textls[120]{Simplest method of resolving the reduction of circummeridian altitudes into series.}}\end{center}
+\noindent\hspace*{\parindent}[\(\zeta=\) zenith distance in the meridian,\\
+\(\zeta+x=\)\hspace{4em}»\hspace{4em}, belonging to the hour angle \(h\),]
+\[
+\cos(\zeta+x)=\cos\zeta-2\sin\tfrac{1}{2}h^2\,.\cos\varphi\,.\cos\delta=\cos\zeta-B.
+\]
+Let
+\[
+x=Bu'+BBu''+B^3u'''+\text{etc.},
+\]
+\noindent then, insofar as one regards only \(B\) as variable,
+\[
+\frac{dx}{dB}=u'+2Bu''+3BBu'''+4B^3u^{\mathrm{IV}}+\text{etc.}
+\]
+\noindent Now
+\[
+\frac{d\cos(\zeta+x)}{dB}=-\sin(\zeta+x)\cdot\frac{dx}{dB}=-1.
+\]
+\noindent Hence
+\[
+\frac{dx}{dB}=\frac{1}{{\surd}(1-(\cos\zeta-B)^2)}=\frac{1}{\sin\zeta}\left(1+\frac{2\cos\zeta}{\sin\zeta^2}B-\frac{BB}{\sin\zeta^2}\right)^{-\frac{1}{2}}.
+\]
+\noindent [The expansion in powers of \(B\) gives]
+\[
+\left[\frac{dx}{dB}\right]=\frac{1}{\sin\zeta}-\frac{\cos\zeta}{\sin\zeta^3}B+\left(\frac{1}{2\sin\zeta^3}+\frac{3\cos\zeta^2}{2\sin\zeta^5}\right)BB-\left(\frac{3\cos\zeta}{2\sin\zeta^5}+\frac{5\cos\zeta^3}{2\sin\zeta^7}\right)B^3
+\]
+\[
++\left(\frac{3}{8\sin\zeta^5}+\frac{15\cos\zeta^2}{4\sin\zeta^7}+\frac{35\cos\zeta^4}{8\sin\zeta^9}\right)B^4+\text{etc.}
+\]
+\[
+\Bigg[+(-1)^n\,\frac{1.3.5\ldots(2n-1)}{1.2.3\ldots n}\Bigg\{\frac{\cos\zeta^n}{\sin\zeta^{n+1}}+\frac{n(n-1)}{2(2n-1)}\,\frac{\cos\zeta^{n-2}}{\sin\zeta^{n-1}}
+\]
+\[
+\hspace*{10em}+\frac{n(n-1)(n-2)(n-3)}{2.4(2n-1)(2n-3)}\,\frac{\cos\zeta^{n-4}}{\sin\zeta^{n-3}}+\cdots\Bigg\}B^n+\cdots\Bigg].
+\]
+\clearpage\SourceLeaf{369}\HistoricalHead{364}{L}{SPHERICAL AND PRACTICAL ASTRONOMY. POSTHUMOUS PAPERS.}
+Consequently [, if one sets] \(\frac{B}{\sin\zeta}=C\) [,]
+{\small \begin{align*}
+x={}&C-\tfrac{1}{2}\,\mathrm{cotg}\,\zeta\,.\,CC+(\tfrac{1}{2}\,\mathrm{cotg}\,\zeta^2+\tfrac{1}{6})\,C^3-(\tfrac{5}{8}\,\mathrm{cotg}\,\zeta^3+\tfrac{3}{8}\,\mathrm{cotg}\,\zeta)\,C^4\\
+&+(\tfrac{7}{8}\,\mathrm{cotg}\,\zeta^4+\tfrac{3}{4}\,\mathrm{cotg}\,\zeta^2+\tfrac{3}{40})\,C^5-(\tfrac{21}{16}\,\mathrm{cotg}\,\zeta^5+\tfrac{35}{24}\,\mathrm{cotg}\,\zeta^3+\tfrac{5}{12}\,\mathrm{cotg}\,\zeta)\,C^6\\
+&+(\tfrac{33}{16}\,\mathrm{cotg}\,\zeta^6+\tfrac{45}{16}\,\mathrm{cotg}\,\zeta^4+\tfrac{15}{16}\,\mathrm{cotg}\,\zeta^2+\tfrac{5}{112})\,C^7+\cdots\\
+&-(-1)^n\,\frac{1.3.5\ldots(2n-3)}{1.2.3\ldots n}\Bigl(\mathrm{cotg}\,\zeta^{n-1}+\frac{(n-1)\,(n-2)}{2\,(2n-3)}\,\mathrm{cotg}\,\zeta^{n-3}\\
+&\hspace{14em}+\frac{(n-1)\,(n-2)\,(n-3)\,(n-4)}{2\,.\,4\,(2n-3)\,(2n-5)}\,\mathrm{cotg}\,\zeta^{n-5}+\cdots\Bigr)\,C^n\pm\cdots
+\end{align*}}
+\begin{center}\rule{8em}{0.4pt}\end{center}
+
+[II.] In general [it follows from the equation
+\[
+\cos z=\sin\varphi\,\sin\delta+\cos\varphi\,\cos\delta\,\cos h
+\]
+\noindent when] \(\sin\tfrac{1}{2}\,\delta h=\eta\) and \(\Bigl[\frac{dz}{dh}=\Bigr]\,\frac{\cos\varphi\,\cos\delta\,\sin h}{\sin z}=M\) are put [, by expansion in powers of \(\eta\):]
+\begin{align*}
+\delta z={}&M\delta h+(2M\,\mathrm{cotg}\,h-2MM\,\mathrm{cotg}\,z)\,\eta\eta\\
+&+(-\tfrac{4}{3}M-4MM\,\mathrm{cotg}\,h\,\mathrm{cotg}\,z+\tfrac{4}{3}M^3(1+3\,\mathrm{cotg}\,z^2))\,\eta^3\\
+&+(2MM\,\mathrm{cotg}\,z\,(1-\mathrm{cotg}\,h^2)+4\,M^3\,\mathrm{cotg}\,h\,(1+3\,\mathrm{cotg}\,z^2)\\
+&\hspace{16em}-M^4\,\mathrm{cotg}\,z\,(6+10\,\mathrm{cotg}\,z^2))\,\eta^4+\cdots
+\end{align*}
+\begin{center}\rule{8em}{0.4pt}\end{center}
+
+\begin{center}\rule{\linewidth}{0.4pt}\\[2pt]{\small [Handwritten entry in \textsc{Gauss}'s copy of \textsc{Lalande}, \textit{Tables de Logarithmes}.]}\\[-4pt]\rule{\linewidth}{0.4pt}\end{center}
+
+\noindent\hspace*{\parindent}\begin{tabular}{@{}l@{\qquad}r@{\enspace}l@{}}
+[III.] & \(a\) & altitude near the culmination\\
+ & \(a+x\) & altitude at the culmination\\
+ & \(\delta\) & declination\\
+ & \(\varphi\) & elevation of the pole \(=90^0+\delta-a-x\)\\
+ & [\(h\) & hour angle.
+\end{tabular}
+
+If one forms the difference of the two equations
+\begin{align*}
+\sin a&=\sin\varphi\,\sin\delta+\cos\varphi\,\cos\delta\,\cos h,\\
+\sin(a+x)&=\sin\varphi\,\sin\delta+\cos\varphi\,\cos\delta,
+\end{align*}
+\noindent one obtains]
+\clearpage\SourceLeaf{370}\HistoricalHead{365}{R}{CIRCUMMERIDIAN ALTITUDES.\quad DURATION OF TWILIGHT.}
+\[
+\sin\tfrac{1}{2}x=\frac{\cos\delta\cos\varphi\sin\frac{1}{2}h^2}{\cos(a+\frac{1}{2}x)},
+\]
+\noindent[and if one sets] \(h\) in sec[onds] of time \(=n\),
+
+\noindent[it follows, very nearly:]
+\[
+x=\frac{112{,}5\,n^2\cos\delta\cos\varphi}{206\,265^2\sin(\varphi-\delta)}\cdot\frac{\sqrt[3]{\sec\frac{1}{2}x}}{\sqrt[3]{\sec\frac{1}{2}h^2}}\cdot\frac{\sin(\varphi-\delta)}{\sin(\varphi-\delta+\frac{1}{2}x)}.
+\]
+
+\vspace{4\baselineskip}
+\clearpage\endgroup

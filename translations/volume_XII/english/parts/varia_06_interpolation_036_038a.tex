@@ -1,0 +1,86 @@
+\clearpage\begingroup\setlength{\emergencystretch}{3em}\tolerance=1000
+\SourceLeaf{36}\begingroup\NoSourceHead
+\begin{center}\large\textbf{6. Interpolation method for half intervals of the argument[\begingroup\renewcommand{\thefootnote}{*)}\footnotemark\renewcommand{\thefootnote}{[*)}\footnotetext{Cf. on this the essay \textit{Über Interpolation} by J. F. \textsc{Encke} in the 1830 volume of the Berliner Astronomisches Jahrbuch, Gesammelte mathematische und astronomische Abhandlungen von J. F. \textsc{Encke}, I, Berlin 1888, S. 1---20, of which the author says the following in a footnote (loc. cit., S. 1): »The following essay is taken from the lectures that I had the good fortune to hear in the year 1812 from Court Councilor \textsc{Gauss}. In the whole course of the development I have followed, as far as memory permitted, the presentation of my highly esteemed teacher.\ .\ .\ .«]}\endgroup].}\end{center}
+\begin{center}By \textsc{Gauss}.\end{center}
+\begin{center}\rule{.6\textwidth}{.4pt}\end{center}
+\begin{center}\small[Sammlung von Hülfstafeln, published in the year 1822 by H. C. \textsc{Schumacher},\\
+newly edited and enlarged by \SourceUncertain{G. H. L.}{G. H L.} \textsc{Warnstorff}, Altona 1845, page 133.]\end{center}
+\begin{center}\rule{.6\textwidth}{.4pt}\end{center}
+\indent This method, very convenient in the computation of tables, ephemerides etc.\SourceUncertain{,}{.} in which one needs only the even differences, can easily be surveyed by means of the following scheme
+
+\begin{center}
+\begin{tabular}{c|c|c|c|c|c|c|c|c}
+\hline
+Argument & Function & 1st Diff. & 2nd Diff. & 3rd Diff. & 4th Diff. & 5th Diff. & 6th Diff. & \\
+\hline
+\(*\) & \(*\) & & & & & & & \\
+& & \(*\) & & & & & & \\
+\(*\) & \(*\) & & \(*\) & & & & & \\
+& & \(*\) & & \(*\) & & & & \\
+\(*\) & \(*\) & & \(*\) & & \(*\) & & & \\
+& & \(*\) & & \(*\) & & \(*\) & & \\
+\(p\) & \(a\) & & \(b\) & & \(c\) & & \(d\) & \\
+& & \(*\) & & \(*\) & & \(*\) & & u.s.w. \\
+\(p+\delta\) & \(a'\) & & \(b'\) & & \(c'\) & & \(d'\) & \\
+& & \(*\) & & \(*\) & & \(*\) & & \\
+\(*\) & \(*\) & & \(*\) & & \(*\) & & & \\
+& & \(*\) & & \(*\) & & & & \\
+\(*\) & \(*\) & & \(*\) & & & & & \\
+& & \(*\) & & & & & & \\
+\(*\) & \(*\) & & & & & & & \\
+\end{tabular}
+\end{center}
+
+\noindent To the argument \(p+\tfrac{1}{2}\delta\) there then belongs the value of the function
+\[
+\tfrac{1}{2}\left((a+a')-\tfrac{1}{8}(b+b')+\tfrac{1}{8}\cdot\tfrac{3}{16}(c+c')-\tfrac{1}{8}\cdot\tfrac{3}{16}\cdot\tfrac{5}{24}(d+d')+\cdots\right)
+\]
+\clearpage\endgroup
+\clearpage\SourceLeaf{37}\HistoricalHead{30}{L}{VARIA.}
+The law of progression is self-evident. It is understood that the signs of the quantities concerned must be duly observed. For numerical computation it is more advantageous to put the formula into this form
+\[
+\tfrac{1}{2}\,(a+a'-\tfrac{1}{8}\,(b+b'-\tfrac{\SourceUncertain{3}{8}}{16}\,(c+c'-\tfrac{5}{24}\,(d+d'+\ \text{u.s.w.}
+\]
+\noindent and, correcting the next-to-last differences with the last ones, and so on the immediately preceding ones with the following ones, to begin the computation from the end.
+
+An example will show this more clearly. Given the 10-place logarithms of the sines for whole degrees, one seeks log sin \(30^0\,30'\)
+
+\medskip
+\noindent{\small\renewcommand{\arraystretch}{1.15}%
+\adjustbox{max width=\linewidth}{\begin{tabular}{@{}l|r|r|r|r|r|r|r@{}}
+\hline
+Argument & log sin & 1st Difference & 2nd Difference & 3rd Diff. & 4th Diff. & 5th Diff. & 6th Diff.\\[4pt]
+\(27^0\,0'\) & \(9{,}657\,0467\,649\) & & & & & & \\
+& & \(+\,14\,5625\,260\) & & & & & \\
+\(28\ \ 0\) & \(9{,}671\,6092\,909\) & & \(-\,6005\,878\) & & & & \\
+& & \(+\,13\,9619\,382\) & & \(+\,374\,248\) & & & \\
+\(29\ \ 0\) & \(9{,}685\,5712\,291\) & & \(5631\,630\) & & \(-\,37\,052\) & & \\
+& & \(+\,13\,3987\,752\) & & \(337\,196\) & & \(-\,4688\) & \\
+\(30\ \ 0\) & \(\ast9{,}698\,9700\,043\) & & \(\ast5294\,434\) & & \(\ast32364\) & & \(\ast\,-\,722\)\\
+& & \(+\,12\,8693\,318\) & & \(304\,832\) & & \(3966\) & \\
+\(31\ \ 0\) & \(\ast9{,}711\,8393\,361\) & & \(\ast4989\,602\) & & \(\ast28378\) & & \(\ast\,-\,594\)\\
+& & \(+\,12\,3703\,716\) & & \(276\,454\) & & \(+\,3372\) & \\
+\(32\ \ 0\) & \(9{,}724\,2097\,077\) & & \(4713\,148\) & & \(-\,25\,006\) & & \\
+& & \(+\,11\,8990\,568\) & & \(+\,251\,448\) & & & \\
+\(33\ \ 0\) & \(9{,}736\,1087\,645\) & & \(-\,4461\,700\) & & & & \\
+& & \(+\,11\,4528\,868\) & & & & & \\
+\(34\ \ 0\) & \(9{,}747\,5616\,513\) & & & & & & \\
+\end{tabular}}}
+\medskip
+
+\noindent The computation then looks as follows, as is easily understood with pen in hand:
+\[
+\begin{array}{r@{\qquad}r@{\qquad}r@{\qquad}r}
+-\,1316 & -\,60\,742 & -\,1\,0284\,036 & 19{,}410\,8093\,404\\
+& +\hspace{2em}274 & +\hspace{2em}11\,338 & +\hspace{3em}1284\,088\\
+\cline{2-4}
+& -\,60\,468 & -\,1\,0272\,698 & 19{,}410\,9377\,492\\
+& & & 9{,}705\,4688\,746\\
+\multicolumn{3}{r}{\text{The tables give .\ .\ .}} & 9{,}705\,4688\,745.
+\end{array}
+\]
+\clearpage\SourceLeaf{38}\HistoricalHead{31}{R}{INTERPOLATION. MECHANICAL QUADRATURE.}
+The intermediate computation, namely \({}^{5}\!/\!_{24}\cdot1316=274\), \({}^{3}\!/\!_{16}\cdot60468=11338\), \({}^{1}\!/\!_{8}\cdot10272698=1284087\), is done on a separate sheet of paper. Instead of the last, nearest number, 1284088 has been put, because otherwise an odd sum would result, and in halving one would have to choose between \SourceUncertain{9,7054688745}{9.7054688745} and 9,7054688746.
+
+\bigskip\bigskip
+\clearpage\endgroup

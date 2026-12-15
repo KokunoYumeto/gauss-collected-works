@@ -1,0 +1,86 @@
+\clearpage\begingroup\setlength{\emergencystretch}{3em}\tolerance=1000
+\SourceLeaf{36}\begingroup\NoSourceHead
+\begin{center}\large\textbf{6. Interpolationsmethode für halbe Intervalle des Arguments[\begingroup\renewcommand{\thefootnote}{*)}\footnotemark\renewcommand{\thefootnote}{[*)}\footnotetext{Vgl. hierzu den Aufsatz \textit{Über Interpolation} von J. F. \textsc{Encke} im Jahrgang 1830 des Berliner Astronomischen Jahrbuchs, Gesammelte mathematische und astronomische Abhandlungen von J. F. \textsc{Encke}, I, Berlin 1888, S. 1---20, über den der Verfasser in einer Fußnote (a. a. O., S. 1) Folgendes sagt: »Der folgende Aufsatz ist den Vorlesungen entnommen, die ich im Jahre 1812 bei Herrn Hofrat \textsc{Gauss} zu hören das Glück hatte. Im ganzen Gang der Entwicklung bin ich, soweit die Erinnerung es gestattete, dem Vortrag meines hochverehrten Lehrers gefolgt.\ .\ .\ .«]}\endgroup].}\end{center}
+\begin{center}Von \textsc{Gauss}.\end{center}
+\begin{center}\rule{.6\textwidth}{.4pt}\end{center}
+\begin{center}\small[Sammlung von Hülfstafeln, herausgegeben im Jahre 1822 von H. C. \textsc{Schumacher},\\
+neu herausgegeben und vermehrt von \SourceUncertain{G. H. L.}{G. H L.} \textsc{Warnstorff}, Altona 1845, Seite 133.]\end{center}
+\begin{center}\rule{.6\textwidth}{.4pt}\end{center}
+\indent Diese bei der Berechnung von Tafeln, Ephemeriden usw. sehr bequeme Methode\SourceUncertain{,}{.} bei der man nur die geraden Differenzen braucht, lässt sich nach folgendem Schema leicht überblicken
+
+\begin{center}
+\begin{tabular}{c|c|c|c|c|c|c|c|c}
+\hline
+Argument & Funktion & 1. Diff. & 2. Diff. & 3. Diff. & 4. Diff. & 5. Diff. & 6. Diff. & \\
+\hline
+\(*\) & \(*\) & & & & & & & \\
+& & \(*\) & & & & & & \\
+\(*\) & \(*\) & & \(*\) & & & & & \\
+& & \(*\) & & \(*\) & & & & \\
+\(*\) & \(*\) & & \(*\) & & \(*\) & & & \\
+& & \(*\) & & \(*\) & & \(*\) & & \\
+\(p\) & \(a\) & & \(b\) & & \(c\) & & \(d\) & \\
+& & \(*\) & & \(*\) & & \(*\) & & u.s.w. \\
+\(p+\delta\) & \(a'\) & & \(b'\) & & \(c'\) & & \(d'\) & \\
+& & \(*\) & & \(*\) & & \(*\) & & \\
+\(*\) & \(*\) & & \(*\) & & \(*\) & & & \\
+& & \(*\) & & \(*\) & & & & \\
+\(*\) & \(*\) & & \(*\) & & & & & \\
+& & \(*\) & & & & & & \\
+\(*\) & \(*\) & & & & & & & \\
+\end{tabular}
+\end{center}
+
+\noindent Zu dem Argument \(p+\tfrac{1}{2}\delta\) gehört dann der Wert der Funktion
+\[
+\tfrac{1}{2}\left((a+a')-\tfrac{1}{8}(b+b')+\tfrac{1}{8}\cdot\tfrac{3}{16}(c+c')-\tfrac{1}{8}\cdot\tfrac{3}{16}\cdot\tfrac{5}{24}(d+d')+\cdots\right)
+\]
+\clearpage\endgroup
+\clearpage\SourceLeaf{37}\HistoricalHead{30}{L}{VARIA.}
+Das Gesetz des Fortschreitens ist von selbst klar. Es versteht sich, dass die Vorzeichen der betreffenden Größen gehörig beachtet werden müssen. Für die numerische Berechnung ist es vorteilhafter, die Formel in diese Gestalt zu bringen
+\[
+\tfrac{1}{2}\,(a+a'-\tfrac{1}{8}\,(b+b'-\tfrac{\SourceUncertain{3}{8}}{16}\,(c+c'-\tfrac{5}{24}\,(d+d'+\ \text{u.s.w.}
+\]
+\noindent und die Rechnung von hinten zu beginnen, indem man mit den letzten Differenzen die vorletzten und so weiter mit den folgenden die unmittelbar vorhergehenden korrigiert.
+
+Ein Beispiel wird dies deutlicher zeigen. Man sucht, wenn die 10-stelligen Logarithmen der Sinus für ganze Grade gegeben sind, den log sin \(30^0\,30'\)
+
+\medskip
+\noindent{\small\renewcommand{\arraystretch}{1.15}%
+\adjustbox{max width=\linewidth}{\begin{tabular}{@{}l|r|r|r|r|r|r|r@{}}
+\hline
+Argument & log sin & 1. Differenz & 2. Differenz & 3. Diff. & 4. Diff. & 5. Diff. & 6. Diff.\\[4pt]
+\(27^0\,0'\) & \(9{,}657\,0467\,649\) & & & & & & \\
+& & \(+\,14\,5625\,260\) & & & & & \\
+\(28\ \ 0\) & \(9{,}671\,6092\,909\) & & \(-\,6005\,878\) & & & & \\
+& & \(+\,13\,9619\,382\) & & \(+\,374\,248\) & & & \\
+\(29\ \ 0\) & \(9{,}685\,5712\,291\) & & \(5631\,630\) & & \(-\,37\,052\) & & \\
+& & \(+\,13\,3987\,752\) & & \(337\,196\) & & \(-\,4688\) & \\
+\(30\ \ 0\) & \(\ast9{,}698\,9700\,043\) & & \(\ast5294\,434\) & & \(\ast32364\) & & \(\ast\,-\,722\)\\
+& & \(+\,12\,8693\,318\) & & \(304\,832\) & & \(3966\) & \\
+\(31\ \ 0\) & \(\ast9{,}711\,8393\,361\) & & \(\ast4989\,602\) & & \(\ast28378\) & & \(\ast\,-\,594\)\\
+& & \(+\,12\,3703\,716\) & & \(276\,454\) & & \(+\,3372\) & \\
+\(32\ \ 0\) & \(9{,}724\,2097\,077\) & & \(4713\,148\) & & \(-\,25\,006\) & & \\
+& & \(+\,11\,8990\,568\) & & \(+\,251\,448\) & & & \\
+\(33\ \ 0\) & \(9{,}736\,1087\,645\) & & \(-\,4461\,700\) & & & & \\
+& & \(+\,11\,4528\,868\) & & & & & \\
+\(34\ \ 0\) & \(9{,}747\,5616\,513\) & & & & & & \\
+\end{tabular}}}
+\medskip
+
+\noindent Die Rechnung sieht dann so aus, wie man mit der Feder in der Hand leicht versteht:
+\[
+\begin{array}{r@{\qquad}r@{\qquad}r@{\qquad}r}
+-\,1316 & -\,60\,742 & -\,1\,0284\,036 & 19{,}410\,8093\,404\\
+& +\hspace{2em}274 & +\hspace{2em}11\,338 & +\hspace{3em}1284\,088\\
+\cline{2-4}
+& -\,60\,468 & -\,1\,0272\,698 & 19{,}410\,9377\,492\\
+& & & 9{,}705\,4688\,746\\
+\multicolumn{3}{r}{\text{Die Tafeln geben .\ .\ .}} & 9{,}705\,4688\,745.
+\end{array}
+\]
+\clearpage\SourceLeaf{38}\HistoricalHead{31}{R}{INTERPOLATION. MECHANISCHE QUADRATUR.}
+Die Zwischenrechnung, nämlich \({}^{5}\!/\!_{24}\cdot1316=274\), \({}^{3}\!/\!_{16}\cdot60468=11338\), \({}^{1}\!/\!_{8}\cdot10272698=1284087\), führt man auf einem gesonderten Papier aus. Statt der letzten, am nächsten kommenden Zahl ist 1284088 gesetzt, weil sich sonst eine ungerade Summe ergeben würde und man beim Halbieren zwischen \SourceUncertain{9,7054688745}{9.7054688745} und 9,7054688746 zu wählen hätte.
+
+\bigskip\bigskip
+\clearpage\endgroup

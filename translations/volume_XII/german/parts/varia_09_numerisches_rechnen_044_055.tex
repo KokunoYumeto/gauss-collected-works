@@ -1,0 +1,168 @@
+\clearpage\begingroup\setlength{\emergencystretch}{3em}\tolerance=1000
+\SourceLeaf{44}\NoSourceHead
+\begin{center}{\large\textbf{9.\ Praxis des numerischen Rechnens.}}\end{center}
+\begin{center}\rule{\linewidth}{0.4pt}\\[2pt]{\small [Briefwechsel zwischen \textsc{Gauss} und \textsc{Schumacher} IV, Altona 1862, S. 44, 50, 315.]}\\[-4pt]\rule{\linewidth}{0.4pt}\end{center}
+
+\bigskip
+\begin{center}[1.]\end{center}
+\begin{center}\textsc{Schumacher} an \textsc{Gauss}.\quad Altona, 13. November 1841.\end{center}
+\{.\ .\ .\ .\ .\ Ein Kuriosum muss ich noch hinzufügen. Ich sprach neulich mit \textsc{Lübsen} über Ihre bewunderswürdige Fertigkeit im numerischen Rechnen. Er gestand, dass diese Fertigkeit ihm ganz unbegreiflich sei, wenn Sie nicht eigene Vorteile dabei hätten. Auf meine Frage, welche Vorteile er meine, nannte er die — biquadratischen Reste. Es war dies kein Scherz, wie mitunter Personen witzig zu sein glauben, wenn sie irgendeine ungereimte Behauptung aus der Luft greifen, sondern sein voller Ernst.\ .\ .\ .\ .\ .\}
+
+\bigskip\bigskip
+\begin{center}[2.]\end{center}
+\begin{center}\textsc{Gauss} an \textsc{Schumacher}.\quad Göttingen, den 6. Januar 1842.\end{center}
+.\ .\ .\ .\ .\ In einem früheren Brief erwähnten Sie \textsc{Lübsens} Meinung von der mir zugeschriebenen Fertigkeit im numerischen Rechnen. Die biquadratischen Reste haben, speziell betrachtet, freilich \textls[120]{gar nichts} damit zu schaffen, aber meine jetzt fast 50-jährigen Beschäftigungen mit der höheren Arithmetik überhaupt haben allerdings insofern einen großen Anteil daran, als dadurch von selbst vielerlei Zahlenbeziehungen in meinem Gedächtnis unwillkürlich hängen geblieben sind, die beim Rechnen oft zustattenkommen. Z. B. solche Produkte wie \(13\times29=377\), \(19\times53=1007\) und dergl[eichen] schaue ich unmittelbar an, ohne mich zu besinnen, und bei anderen, die sich aus solchen sogleich ableiten lassen, ist des Besinnens so wenig, dass ich mich dessen
+\clearpage\SourceLeaf{45}\HistoricalHead{38}{L}{VARIA.}
+\noindent kaum selbst bewusst werde. Übrigens habe ich niemals Rechenfertigkeit absichtlich irgendwie \textls[120]{kultiviert}, sonst hätte sie sich ohne Zweifel viel weiter treiben lassen; ich lege darauf gar keinen Wert, außer insofern sie \textls[120]{Mittel}, nicht aber Zweck ist. . . . .
+
+\bigskip\Needspace{13\baselineskip}
+\begin{center}[3.]\end{center}
+\begin{center}\textsc{Gauss} an \textsc{Schumacher}.\quad Göttingen, 3. October 1844.\end{center}
+\indent . . . . für mich ist immer das Subtrahieren etwas bequemer als das Addieren (beim Rechnen, mitunter auch in anderen Dingen). Obgleich der Unterschied sehr gering ist, so steht er doch als Faktum bei mir seit 50 Jahren fest: aber erst heute, da Sie sagen, dass es bei Ihnen umgekehrt sei, habe ich darüber nachgedacht, was wohl bei mir der Grund dafür sein möge: Ich glaube, es ist folgender. Ich bin gewohnt, wenn zwei übereinanderstehende Zahlen addiert oder subtrahiert werden sollen, \textls[120]{immer} die Summe oder die Differenz sogleich von links nach rechts niederzuschreiben. Allen meinen Schülern, die sich Rechenfertigkeit erwerben wollten, habe ich immer gleich anfangs empfohlen, sich daran zu gewöhnen (was in \textls[120]{sehr} kurzer Zeit geschieht), und alle ohne Ausnahme haben es mir nachher sehr gedankt. Der Vorteil davon besteht darin, dass jeder, der kein Jude ist, viel geläufiger und kalligraphischer von links nach rechts schreibt als umgekehrt, und auf ein zierliches Ziffernschreiben und darauf, dass die Ziffern immer recht ordentlich untereinander und nebeneinander stehen, kommt ja sehr viel an.
+
+Dies vorausgesetzt, beantwortet sich obige Frage nun so: Während man Summe oder Differenz von links nach rechts schreibt, muss man immer zugleich die folgenden Ziffern berücksichtigen, die es beim Addieren nötig machen können, eine um 1 größere, beim Subtrahieren eine um 1 kleinere Zahl zu schreiben. Diese \textls[120]{Berücksichtigung} wird nun zwar bald so mechanisch, dass man gar nicht daran denkt, immer aber bleibt \textls[120]{sie} beim Subtrahieren ein klein wenig einfacher als beim Addieren: z. B. wird addiert
+
+\medskip
+\noindent\hspace*{8em}387\ .\ .\ .\\
+\hspace*{8em}218\ .\ .\ .\ so kann die Summe 605 oder 606 sein,
+\clearpage\SourceLeaf{46}\HistoricalHead{39}{R}{PRAXIS DES NUMERISCHEN RECHNENS.}
+\noindent wird subtrahiert, so kann die Differenz 169 oder 168 sein; allein die Entscheidung hängt beim Subtrahieren nur von Gleichheit oder Ungleichheit der übereinanderstehenden folgenden Ziffern ab, beim Addieren aber davon, ob die Summe der übereinanderstehenden die 9 überschreitet, und das Erstere ist einfacher als das andere. Mit Worten ausgedrückt\SourceUncertain{,}{.} würde der Entscheidungsgrund lauten:
+
+Beim Subtrahieren: wenn (von der betreffenden Stelle nach rechts fortschreitend und die übereinanderstehenden Ziffern immer als ein Paar bildend betrachtet) --- \textls[120]{das erste ungleiche} Paar die größere Ziffer \(\left|\begin{array}{@{}c@{}}\text{\scriptsize oben}\\[-3pt]\text{\scriptsize unten}\end{array}\right|\) hat, tritt \(\left|\begin{array}{@{}c@{}}\text{\scriptsize keine}\\[-3pt]\text{\scriptsize eine}\end{array}\right|\) Verminderung um eine Einheit ein.
+
+Beim Addieren: wenn [für] das erste Paar, welches eine von 9 verschiedene Summe gibt, diese Summe \(\left|\begin{array}{@{}c@{}}\text{\scriptsize größer}\\[-3pt]\text{\scriptsize kleiner}\end{array}\right|\) ist als 9, tritt \(\left|\begin{array}{@{}c@{}}\text{\scriptsize eine}\\[-3pt]\text{\scriptsize keine}\end{array}\right|\) Vergrößerung um eine Einheit ein.\ .\ .\ .\ .\ .
+
+\bigskip\bigskip
+\begin{center}\rule{.62\textwidth}{.4pt}\\[2pt]{\small [Briefwechsel zwischen \textsc{Gauss} und \textsc{Schumacher} III, Altona 1861, S. 382 ff.]}\\[-2pt]\rule{.62\textwidth}{.4pt}\end{center}
+\begin{center}[4.]\end{center}
+\begin{center}\textsc{Schumacher} an \textsc{Gauss}.\quad Junius 30. 1840.\end{center}
+\SourceUncertain{[}{\{}.\ .\ .\ .\ Es war hier ein Kopfrechner \textsc{Dahse}, der mitunter auffallende Beweise seines Talents gab, mitunter aber auch sich bedeutend verrechnete, was zu seinem Glück seltener als das Erste vorkam. Vorzugsweise gern zog er im Kopf die fünfte (rationale) Wurzel aus, weil er bemerkt hatte, dass bei der fünften Potenz die Einer dieselben wie bei der Wurzel sind. Ich sah, dass bei unserem Zahlensystem die \((4n+1)\)te Potenz dieselben Einer wie die Wurzel hat, ein Satz, von dem der seinige nur ein einzelner Fall (für \(n=1\)) ist. Lässt sich dies einfach beweisen?
+
+Von Mathematik versteht er übrigens nichts, und \textsc{Petersen} hat sich vergeblich bemüht, ihm nur die ersten Elemente beizubringen. Jetzt ist er einem Hoboisten oder Unteroffizier beim Hamburger Militär in die Hände gefallen, der mit ihm herumreist und von seinen Kunststücken lebt, obgleich ich nicht recht begreife, warum die Leute Geld ausgeben, um ihn im Kopf rechnen \textls[120]{zu sehen}. Wenn man aus glaubwürdigen Zeugnissen weiß, dass er es kann, so erfährt man durch die Vorführung nichts Neues. Man sieht einen
+\clearpage\SourceLeaf{47}\HistoricalHead{40}{L}{VARIA.}
+\noindent jungen Menschen mit einem einfältigen Gesicht, der nach einiger Zeit die verlangten Zahlen ausspricht.\ .\ .\ .\ .\}
+
+\bigskip\Needspace{13\baselineskip}
+\begin{center}[5.]\end{center}
+\begin{center}\textsc{Gauss} an \textsc{Schumacher}.\quad Göttingen, 6. Julius 1840.\end{center}
+.\ .\ .\ .\ Genügender kann ich Ihnen auf Ihre zweite Frage Antwort geben: 1) Wenn \(a\) eine durch 5 nicht teilbare ganze Zahl ist, so ist \(a^4\equiv1\) (mod. 5); dies wird bekanntlich gelesen: \(a^4\) ist kongruent 1 nach dem Modul 5, und bedeutet (vgl. \S\ 1 der \textit{Disq. Ar.}), dass \(a^4-1\) durch 5 teilbar ist. Kongruenz hat sehr große Analogie mit Gleichheit, und unzählige Sätze, die für das Gleichsein gelten, gelten auch für das Kongruentsein. Also z. B., wenn \(a\equiv b\), \(c\equiv d\), so ist auch \(ac\equiv bd\), alles nach \textls[120]{einem und demselben} beliebigen Modul. So mögen Sie obigen Satz \(a^4\equiv1\) (mod. 5) als ein \textls[120]{Faktum} annehmen, für das es genügt, es bloß für \(a\equiv1,\ 2,\ 3,\ 4\) erkannt zu haben. Allgemeiner ist es ein konkreter Fall des sogenannten \textsc{Fermat}schen Satzes (jetzt ein trivialer ABC-Satz), dass allgemein \(a^{p-1}\equiv1\) (mod.\,\(p\)), wenn \(p\) eine beliebige \textls[120]{Primzahl} und \(a\) durch \(p\) nicht teilbar ist.
+
+2) Es ist also auch \(a^{4n}\equiv1\) (mod. 5), wenn \(n\) eine beliebige nichtnegative ganze Zahl ist.
+
+3) Daher auch \(a^{4n+1}\equiv a\) (mod. 5).
+
+Alles dies gilt für jedes \(a\), das durch 5 nicht teilbar ist; offenbar gilt aber (3) auch für den Fall, dass \(a\) durch 5 teilbar ist, also allgemein für \textls[120]{alle} ganzen Zahlen \(a\).
+
+4) Offenbar ist auch \(a^k\equiv a\) (mod. 2), wenn \(a\) eine beliebige ganze Zahl und \(k\) eine positive ganze Zahl ist. Denn offenbar ist jede Potenz einer geraden Zahl gerade, die einer ungeraden ungerade.
+
+5) Wir haben also \(a^{4n+1}\equiv a\) \textls[120]{sowohl} nach mod. 5 \textls[120]{als} nach mod. 2, daraus nach einem anderen ABC-Satz
+
+6) \(a^{4n+1}\equiv a\) (auch mod. 10).
+
+Nämlich \(a^{4n+1}-a\) ist jedes Mal \textls[120]{sowohl} durch 5 \textls[120]{als} durch 2, mithin \textls[120]{auch} durch 10 teilbar.
+
+Entschuldigen Sie diese Ausführlichkeit. Ich schließe aus Ihrer Frage, dass Sie mit der höheren Arithmetik \textls[120]{ganz} unbekannt sind, und wünschte, Ihnen
+\clearpage\SourceLeaf{48}\HistoricalHead{41}{R}{PRAXIS DES NUMERISCHEN RECHNENS.}\HistoricalFoot{XII.}{6}
+\tolerance=9999\emergencystretch=6em
+\noindent nachzuweisen, dass in ihren ersten Teilen nicht bloß \textls[120]{gar} \penalty0 \textls[120]{nichts} \textls[120]{Abschreckendes}, sondern ohne alle Mühe die \textls[120]{Quelle} \penalty0 \textls[120]{mannigfaltigen} \penalty0 \textls[120]{Genusses} zu finden ist, wozu ich Sie gern einladen wollte. . . . .
+
+\bigskip\bigskip
+\begin{center}\rule{.8\textwidth}{.4pt}\\[1pt]{\small [Briefwechsel zwischen \textsc{Gauss} und \textsc{Schumacher} V, Altona 1863, S. 296 ff., S. 302.]}\\[-6pt]\rule{.8\textwidth}{.4pt}\end{center}
+
+\begin{center}[6.]\end{center}
+\begin{center}\textsc{Gauss} an \textsc{Schumacher}.\quad Göttingen, 10. April 1847.\end{center}
+\noindent\hspace*{\parindent}. . . . . Was durch Briefe oder öffentliche Blätter [über \textsc{Dase}] zu meiner Kenntnis gekommen ist, enthält eigentlich noch gar kein Zeugnis \textls[120]{für} \penalty0 \textls[120]{eine} \penalty0 \textls[120]{ganz} \penalty0 \textls[120]{außerordentliche} \penalty0 \textls[120]{Rechenfertigkeit}. Man muss hier zwei Dinge unterscheiden: ein bedeutendes Zahlengedächtnis und eigentliche Rechenfertigkeit. Dies sind eigentlich zwei ganz voneinander unabhängige Eigenschaften, die verbunden sein können, es aber nicht immer sind. Es kann einer ein sehr starkes Zahlengedächtnis haben, ohne gut rechnen zu können, wie z. B. der \textsc{Hirsch Dänemark}, auch ein anderer wandernder Jude, dessen Namen ich vergessen habe. Umgekehrt kann jemand eine überlegene Rechenfertigkeit haben, ohne ein ungewöhnlich starkes Zahlengedächtnis. Das Letztere besitzt H[er]r \textsc{Dase} ohne Zweifel in eminentem Grad; ich gestehe aber, dass ich darauf sehr wenig Wert legen kann. Rechenfertigkeit kann nur danach eingeschätzt werden, ob jemand \textls[120]{auf} \penalty0 \textls[120]{dem} \penalty0 \textls[120]{Papier} ebenso viel oder mehr leistet als andere. Ob dies bei H[er]rn \textsc{Dase} der Fall ist, weiß ich nicht; nur wenn er, um zwei Zahlen, jede von 100 Ziffern, miteinander im Kopf zu multiplizieren, \(8\,{}^{3}\!/\!_{4}\) Stunden braucht, so ist dies doch am Ende eine törichte Zeitverschwendung, da ein einigermaßen geübter Rechner dasselbe auf dem Papier in \textls[120]{viel} kürzerer, in weniger als der halben Zeit leisten könnte. Als Beweis eines stupenden Zahlengedächtnisses --- aber hat man denn die \textls[120]{Richtigkeit} seiner Rechnung kontrolliert? --- ist jene Leistung allerdings etwas Außerordentliches; psychologisch recht interessant könnte es aber erst dadurch werden, dass man sich ein ganz adäquates Bild von dem machen könnte, was dabei in seinem Geist vorgeht. Schwerlich wird der H[er]r \textsc{Dase} uns [die] dazu nötige Erklärung geben können, worüber ich aber weit
+\tolerance=1000\emergencystretch=3em
+\clearpage\SourceLeaf{49}\HistoricalHead{42}{L}{VARIA.}
+\noindent davon entfernt wäre, ihm einen Vorwurf zu machen. Denn in der Tat habe ich bei mir selbst manche Erfahrungen gemacht, die mir selbst rätselhaft bleiben. Eine davon ist folgende. Ich fange zuweilen, wenn ich zu Fuß einen gewissen Weg mache, an, in Gedanken die Schritte zu zählen (nebenbei bemerkt, immer taktmäßig zu gehen, so:
+\begin{center}\begin{tabular}{@{}l@{\qquad\quad}l@{}}
+eins eins eins eins eins & eins eins eins eins eins\\
+zwei zwei zwei zwei zwei & \hspace*{6em}\&c.)
+\end{tabular}\end{center}
+\noindent So zähle ich weiter bis hundert und fange dann wieder bei 1 an. Aber all dies tue ich, wenn es einmal eingeleitet ist, \textls[120]{unbewusst} von selbst; ich denke an ganz andere Dinge, beachte allerlei mir Auffallendes mit Aufmerksamkeit --- nur \textls[120]{sprechen} darf ich nicht dazwischen --- und erst nach einiger Zeit werde ich wieder gewahr, dass ich noch immer im Takt weiterzähle, z. B.
+\begin{center}neun\textbar und\textbar sieb\textbar zig\textbar neun\textbar\quad und\textbar neun\textbar und\textbar sieb\textbar zig\end{center}
+\noindent und immer richtig, natürlich aber ohne zu wissen, ob oder wie oft ich durch hundert gegangen bin.
+
+Ähnliches gilt beim Sekundenzählen (nur dass hier nicht zehn---zehn vereinigt werden, sondern einfach bis sechzig gezählt wird); auch hier kann ich an ganz andere Dinge denken, beobachten, schreiben, auf und ab gehen --- nur nicht \textls[120]{sprechen}! Übrigens hat, wenn ich nicht irre, \textsc{Lalande} diese Fertigkeit von jedem praktischen Astronomen verlangt, auch ohne das \textls[120]{Sprechen} auszuschließen. \textbf{So} kann ich es, wie gesagt, \textls[120]{nicht}. Ich weiß auch niemanden, der es kann. Ich erwähne die Sache hier nur, weil das Zählen bei mir durchaus \textls[120]{unbewusst} sein kann.
+
+\bigskip\Needspace{13\baselineskip}
+\begin{center}[7.]\end{center}
+\begin{center}\textsc{Gauss} an \textsc{Schumacher}.\quad Göttingen, 16. April 1847.\end{center}
+In Nro. 589 der A[stronomischen] N[achrichten] führen Sie die Berechnung von \(\pi\), mein teuerster Freund, als Ihnen von \textsc{Dase} mitgeteilt an. Sie scheinen also nicht gewusst zu haben (was ich selbst auch erst heute bemerkt oder, nachdem ich es vielleicht früher vergessen hatte, \textls[120]{wieder} bemerkt habe), dass das Resultat der \textsc{Dase}schen Rechnung schon vor mehreren Jahren gedruckt worden ist; lesen Sie nur
+\clearpage\SourceLeaf{50}\HistoricalHead{43}{R}{PRAXIS DES NUMERISCHEN RECHNEMS.}\HistoricalFoot{}{6*}
+\noindent freundlicherweise in \textsc{Crelles} Journal 27, S. 198 nach. Da derselbe, wie dort bemerkt ist, auch in Wien mit seinen Vorführungen nicht einmal seine Kosten gedeckt hat, so scheint meine Besorgnis, dass es in Göttingen ebenso gehen werde[\begingroup\renewcommand{\thefootnote}{*)}\footnotemark\renewcommand{\thefootnote}{[*)}\footnotetext{\textsc{Dase} hatte die Absicht, Göttingen zu besuchen, um \textsc{Gauss} seine Aufwartung zu machen und sich dort hören zu lassen, siehe den Brief von \textsc{Schumacher} vom 7. April 1847.]}\endgroup], dadurch eine Bestätigung zu erhalten. Wenn es hier wenigstens \textls[120]{sehr wahrscheinlich} ist, dass seine Erwartung nicht erfüllt werden wird, so ist dagegen ein ähnlicher Ausgang in Bezug auf seine anderen Zwecke[\begingroup\renewcommand{\thefootnote}{**)}\footnotemark\renewcommand{\thefootnote}{[**)}\footnotetext{\textsc{Gauss} sollte seinen Rat geben, wie \textsc{Dase} »große und wirklich nützliche Rechnungen machen« könne; Brief von \textsc{Schumacher} vom 13. April 1847.]}\endgroup] \textls[120]{gewiss}. Ich habe hin und her überlegt, weiß ihm aber keine seinen Kräften angemessene Arbeit nachzuweisen, denen die in Ihrem Brief erwähnten Qualifikationen beigelegt werden könnten. Noch viel weniger aber eine solche, die für ihn irgendein greifbares Resultat ergeben könnte. Ich für meine Person wünschte wohl, dass die Faktorentafel, die \textsc{Burckhardt} bekanntlich bis 3 Millionen geliefert hat, weiter fortgesetzt würde. Allein
+
+1) ist dazu eine besonders große Rechenfertigkeit keineswegs erforderlich, und einer, der nur sehr mäßige Fertigkeit besitzt, wird die Arbeit ebenso gut, ja auch beinahe ebenso schnell machen können.
+
+2) Existiert wirklich schon ein M[anu]s[kri]pt, eine solche Fortsetzung bis 6 Millionen, welches Mspt. sich bei der Akademie in Berlin befindet; es scheint aber nicht, dass diese geneigt ist, die Druckkosten dafür aufzuwenden. In der Tat ist auf eine irgend nennenswerte Anzahl von Käufern wenig zu rechnen, noch weniger auf ein Honorar für den, der eine ähnliche Arbeit ausführt.
+
+Ich selbst habe in meinem Leben sehr viele und zum Teil sehr große Rechnungen ausgeführt, auch zuweilen dabei einige fremde Hilfe in Anspruch genommen; ich wüsste mich aber kaum eines Falles zu erinnern, in dem die Hilfe von jemandem, der \textls[120]{bloß} mechanische Rechenfertigkeit gehabt hätte --- mochte diese auch noch so groß gewesen sein --- mir von irgendeinem Nutzen hätte sein können.
+
+\noindent .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\par
+\indent Ich selbst werde schwerlich jemals noch Arbeiten auf mich nehmen, bei denen ich mechanischen Rechnern Beschäftigung geben könnte. . . . . . .
+\clearpage\SourceLeaf{51}\HistoricalHead{44}{L}{VARIA.}
+\begin{center}[7.]\end{center}
+\begin{center}\textsc{Gauss} an \textsc{Zacharias Dase}.\end{center}
+{\small\begin{center}\rule{.8\textwidth}{.4pt}\\[2pt]
+Aus dem \textls[120]{Vorwort} zu den \textit{Factoren-Tafeln \SourceUncertain{fur}{für} alle Zahlen der Siebenten Million von Zacharias Dase}, Hamburg 1862, \textsc{Perthes-Besser} \& \textsc{Mauke}.\\[-2pt]
+\rule{.8\textwidth}{.4pt}\end{center}}
+\noindent\hspace*{10em}Mein lieber Herr \textsc{Dase}\SourceUncertain{!}{'}\par
+Ich habe keine Bedenken, Ihrem Wunsch gemäß das, was ich Ihnen über Faktorentafeln mündlich erklärt habe, hier schriftlich zu wiederholen.
+
+Das Bedürfnis, vorliegende Zahlen in ihre Faktoren zu zerlegen oder die Unmöglichkeit der Zerlegbarkeit zu erkennen, tritt bei jedem, der sich viel mit Zahlenrechnungen zu beschäftigen hat, sehr häufig auf. Bei kleinen Zahlen sieht jeder, der einige Fertigkeit im Rechnen hat, die Beantwortung einer solchen Frage sogleich unmittelbar, bei größeren mit mehr oder weniger Mühe; diese Mühe wächst aber, wenn die Zahlen größer werden, in steigendem Verhältnis, sodass auch einem sehr geübten Rechner dazu Stunden, ja ganze Tage für eine einzige Zahl erforderlich werden können, und bei noch größeren Zahlen die Ermittlung durch spezielle Rechnung zuletzt als ganz undurchführbar gelten muss. Sind aber ein für alle Mal Tafeln berechnet, so geben sie, soweit sie reichen, die Antwort unmittelbar, die Zahl mag klein oder groß sein. In dieser Erkenntnis hat man schon vor langer Zeit angefangen, solche Tafeln herauszugeben und immer mehr zu erweitern. Als die eigentlichen Epochen müssen folgende Zeitpunkte betrachtet werden:
+
+\par\noindent\hangindent=6.2em\hangafter=1\hspace*{3em}1658 Faktorentafel in \textsc{Rahn}s \textit{deutscher Algebra} bis 24000[\begingroup\renewcommand{\thefootnote}{*)}\footnotemark\renewcommand{\thefootnote}{[*)}\footnotetext{\textsc{Johann Heinrich Rahn}, \textit{Teutsche Algebra oder algebraische Rechenkunst usw.}, Zürich 1659.]}\endgroup].\par
+\noindent\hangindent=6.2em\hangafter=1\hspace*{3em}1668 \textsc{Pell}s bis 100000 erweiterte Tafel in der englischen Übersetzung dieses Werks[\begingroup\renewcommand{\thefootnote}{**)}\footnotemark\renewcommand{\thefootnote}{[**)}\footnotetext{\textit{An Introduction to Algebra}, translated out of the High-Dutch into English by \textsc{Thomas Brancker}, augmented by D. P. [= Dr. \textsc{Pell}], London 1668.]}\endgroup].\par
+\noindent\hangindent=6.2em\hangafter=1\hspace*{3em}1776 \textsc{Felkel}s Tafel bis 336\,000[\begingroup\renewcommand{\thefootnote}{***)}\footnotemark\renewcommand{\thefootnote}{[***)}\footnotetext{\textsc{Anton Felkel}, \textit{Tafel aller einfachen Factoren der durch 2, 3, 5 nicht theilbaren Zahlen von 1 bis 10000\,000}. I. Theil. Enthaltend die Factoren von 1 bis 144\,000. Wien 1776 (auch mit lateinischem Titel). Der zweite (bis 336\,000 reichende) und der dritte (bis 408\,000 reichende) Teil der \textsc{Felkel}schen Tafel ist zwar veröffentlicht, jedoch im Jahre 1788 vernichtet und zu Patronenpapier verarbeitet worden; es gibt nur ganz wenige Exemplare; vgl. weiter unten im Text.]}\endgroup].
+\clearpage\SourceLeaf{52}\HistoricalHead{45}{R}{PRAXIS DES NUMERISCHEN RECHNENS.}
+1811 \textsc{Chernacs} Tafel für die vollständige erste Million[\begingroup\renewcommand{\thefootnote}{*)}\footnotemark\renewcommand{\thefootnote}{[*)}\footnotetext{L. \textsc{Chernac}, \textit{Cribum arithmeticum}, Daventriae 1811 (vgl. \textsc{Gauss}' Werke II, S. 181, 182).]}\endgroup].
+
+1814 und 1816 \textsc{Burckhardts} Tafel für die zweite und dritte Million[\begingroup\renewcommand{\thefootnote}{**)}\footnotemark\renewcommand{\thefootnote}{[**)}\footnotetext{J. K. \textsc{Burckhardt}, \textit{Tables des Diviseurs pour tous les nombres du 1., 2. et 3. million.} Paris 1814—1817. Vgl. \textsc{Gauss}' Werke II, S. 183—186].}\endgroup].
+
+Dies sind vollständig die bisherigen \textls[120]{Originalarbeiten}, die, soweit sie \textls[120]{gedruckt} sind, Gemeingut des Publikums geworden sind.
+
+Diejenigen zwischen diese Zeitpunkte fallenden Publikationen, die \textls[120]{nicht} Originalarbeiten sind, hier anzuführen, würde überflüssig sein\SourceUncertain{,}{.} zumal da sie fast unzählbar sind. Sie unterscheiden sich meistens nur durch die verschiedenen Formen. So ist z. B. \textsc{Pells} Tafel (die zumindest in Deutschland überaus selten ist) vielfach wieder abgedruckt worden, z. B. in \textsc{Lamberts} Supplementen[\begingroup\renewcommand{\thefootnote}{***)}\footnotemark\renewcommand{\thefootnote}{[***)}\footnotetext{J. H. \textsc{Lambert}, \textit{Zusätze zu den logarithmischen und trigonometrischen Tabellen u.\,s.\,w.}, Berlin 1770. Eine lateinische Übersetzung hiervon von A. \textsc{Felkel} erschien unter dem Titel: J. H. \textsc{Lambert}, \textit{Supplementa tabularum logarithmicarum et trigonometricarum}, curante A. \textsc{Felkel}, Olisipone 1798.]}\endgroup], wo jedes Mal nur der kleinste Faktor angegeben ist, in \textsc{Vegas} Tafeln[\begingroup\renewcommand{\thefootnote}{\textdagger)}\footnotemark\renewcommand{\thefootnote}{[\textdagger)}\footnotetext{G. \textsc{Vega}, \textit{Tabulae logarithmico-trigonom.}, Leipzig 1797. Vgl. im Übrigen die auf Faktorentafeln bezüglichen Angaben in L. E. \textsc{Dickson}, \textit{History of the theory of numbers}, vol. I, Washington 1919, S. 347\,ff. und in der Vorrede von F. \textsc{Rudio} zu L. \textsc{Euler}, Opera omnia ser. \textit{I}, vol. 3, \textit{Comm. arithm. II}, Leipzig 1917, S.\,X\,ff.}\endgroup], wo alle Faktoren angegeben sind. Auf den letzten Umstand legt ein Sachkenner durchaus gar keinen Wert und sieht die Konzentrierung auf einen viel kleineren Raum, die möglich ist, wenn nur der kleinste Faktor gegeben wird, als einen viel wichtigeren Vorteil an. \textsc{Chernacs} Tafel gibt alle Faktoren; \textsc{Burckhardt} gibt in den angeführten beiden Tafeln nur den kleinsten und hat 1817 auch die erste Million in derselben handlichen Gestalt nachgeliefert.
+
+Ziemlich viele Originalarbeiten, die nicht publiziert sind, fallen zwischen jene Zeitpunkte. Sie liefern den Beweis, wie viele Personen das Bedürfnis nach solchen Tafeln verspürt haben und dass es allerdings schwierig ist, berechnete Tafeln, die immer nur einen mäßigen Käuferkreis haben, zur Veröffentlichung zu bringen. So hatte z. B. \textsc{Obereit} die Tafel bis 500000 berechnet und in \textsc{Lamberts} Hände gelegt; \textsc{Rosenthal} eine bis 750\,000, die in \textsc{Kästners} Händen war[\begingroup\renewcommand{\thefootnote}{\textdagger\textdagger)}\footnotemark\renewcommand{\thefootnote}{[\textdagger\textdagger)}\footnotetext{Vgl. hierzu in J. H. \textsc{Lambert}, \textit{Deutscher gelehrter Briefwechsel}, herausgegeben von \textsc{Joh. Bernoulli}, \textbf{5}, Berlin und Leipzig 1787, die Briefe von \textsc{Stamford}, \textsc{Rosenthal}, \textsc{Felkel} und \textsc{Hindenburg}.]}\endgroup]; \textsc{Felkel} hatte die Tafel im Manuskript bis 2 Millionen fertig, und der
+\clearpage\SourceLeaf{53}\HistoricalHead{46}{L}{VARIA.}
+\noindent Druck war bis 408\,000 fortgeschritten, dann aber eingestellt worden, und die ganze Auflage wurde bis auf wenige Exemplare des bis 336\,000 gehenden Teils vernichtet, von denen die hiesige Bibliothek eines besitzt. Was aus jenen Manuskripten geworden ist (das \textsc{Felkel}sche hatte \textsc{Felkel} noch 1798, als er in Lissabon lebte), ist unbekannt. \textsc{Burckhardt} selbst erklärt, dass wenig Zeit erforderlich wäre, sein eigenes Manuskript bis 6 Millionen zu vollenden, was aber nicht geschehen ist, da \textsc{Burckhardt} in den 20er Jahren [1825] gestorben ist. \textsc{Felkel} hatte gleich anfangs seinen Plan auf 10 Millionen ausgedehnt, was sogar auf dem Titel des oben erwähnten Werkes (von 1776) steht; in einer späteren Nachricht aus Lissabon ist sogar von 24\,600\,000 die Rede, obwohl man nicht mit Gewissheit erkennt, ob hier nicht vielleicht durch einen Druckfehler eine Null zu viel gesetzt ist.
+
+Die wichtigste Arbeit dieser Art ist aber das Manuskript, das die 4., 5. und 6. Million (also vor 3000000 bis 6000000) enthält und von Herrn \textsc{Crelle} vor mehreren Jahren der Berliner Akademie zur Verwahrung übergeben worden ist. Gegen Untergang ist es also geschützt, und ich zweifle nicht, dass es über kurz oder lang auch publiziert werden wird[\begingroup\renewcommand{\thefootnote}{*)}\footnotemark\renewcommand{\thefootnote}{[*)}\footnotetext{Vgl. hierzu noch die folgende Stelle aus dem Brief von \textsc{Gauss} an \textsc{Schumacher} vom 25. Januar 1842 (Briefwechsel, Bd. IV, S. 54): »dagegen wünschte ich sehr, dass die Faktorentafel von 3\,000\,000 bis 6\,000\,000, deren Berechnung \textsc{Crelle} veranlasst und deren Manuskript er der Berliner Akademie übergeben hat, gedruckt wird«. Tatsächlich ist dieses Manuskript nicht gedruckt worden.]}\endgroup].
+
+In diesem Vertrauen ist also in meinen Augen das zunächst Wünschenswerte, dass auch die vier Millionen von 6000000 bis 10\,000\,000 bearbeitet werden, natürlich unbeschadet einer künftigen noch weiteren Fortsetzung, sofern Kräfte zur Ausführung vorhanden sind. Sie selbst besitzen mehrere dazu erforderliche Eigenschaften in besonderem Grade, eine ausgezeichnete Fertigkeit und Sicherheit in der Handhabung der arithmetischen Operationen und, wie Sie schon in mehreren Fällen bewiesen haben, eine unverwüstliche Beharrlichkeit und Ausdauer\ \ Sollten Sie also durch Unterstützung der begüterten, den wissenschaftlichen Bestrebungen freundlich gesinnten Bürger Ihrer Vaterstadt oder auf andere Weise in den Stand gesetzt werden, sich einer solchen Arbeit zu unterziehen, so könnte dies den Freunden der Arithmetik nur angenehm sein.
+
+Um jedoch alles auf sein gehöriges Maß zurückzuführen und nicht übertriebene Erwartungen zu wecken, darf ich auch die Kehrseite nicht verschweigen.
+\clearpage\SourceLeaf{54}\HistoricalHead{47}{R}{PRAXIS DES NUMERISCHEN RECHNENS.}
+Was den Nutzen betrifft, so darf nicht unbemerkt bleiben, dass das Bedürfnis\SourceUncertain{,}{.} die Faktoren zu ermitteln, bei großen Zahlen lange nicht so oft vorkommt wie bei kleineren. Man braucht also die Tafeln bis 100\,000 viel häufiger als die folgenden Hunderttausende; ebenso die erste Million viel häufiger als die folgenden 9, wenn sie erst einmal alle vorliegen. Es muss aber dagegen auch in Erwägung gezogen werden, dass es, wenn nun doch bei einer sehr großen Zahl ein solches Bedürfnis eintritt, (wie schon oben bemerkt wurde) so gut wie unmöglich wird, dieses ohne Tafeln zu befriedigen\SourceUncertain{,}{.} während man es bei kleineren Zahlen mit einigem Zeitaufwand doch möglich machen könnte\SourceUncertain{,}{.} ohne Tafeln fertig zu werden.
+
+Zweitens muss ich auf das Bestimmteste erklären, dass ein Absatz der Tafeln durch Verkauf niemals ausreichen wird, die Kosten zu decken. Ein Buchhändler\SourceUncertain{,}{.} der sie in Verlag nimmt, kann gewiss kein Honorar zahlen, ja er wird vielleicht nicht einmal die Druckkosten gedeckt sehen, und es wird also auch auf dieser Seite einiger Unterstützung bedürfen. Man muss hoffen, dass, soweit Privatmittel nicht ausreichen, die eine oder andere Akademie hilfreich die Hand bieten wird.
+
+Für wichtig halte ich noch, dass Sie, wenn Sie die Arbeit unternehmen, das Manuskript gleich so einrichten, wie es ohne jede Abänderung demnächst gedruckt werden soll. Unbedingt halte ich hier die Einrichtung der \textsc{Burckhardt}schen Tafel für die beste.
+
+Endlich mache ich Sie noch darauf aufmerksam, dass \textsc{Burckhardt} bei der Ausführung seiner Arbeit mehrere \textls[120]{sehr} wichtige Erleichterungsmittel angewandt hat, ohne die das Geschäft \textls[120]{viel} beschwerlicher und zeitraubender wäre. Sie finden diese erwähnt in der Vorrede von \textsc{Burckhardt}s Tafeln und vielleicht noch etwas deutlicher in meiner Anzeige dieser Tafeln, Göttingische Gelehrte Anzeigen 1814, S. 1758 [Werke II, S. 183, 184]. Auch werden Sie noch allerlei Sie vielleicht interessierende Bemerkungen in den Göttingischen Gelehrten Anzeigen 1812, S. 477 [Werke II, S. 180, 181] und 1816 S. 1776 [Werke II, S. 184, 185] finden, wo \textsc{Chernac}s Tafeln und \textsc{Burckhardt}s dritte Million angezeigt sind.
+
+Göttingen, den 7. Dezember 1850.
+
+\begin{flushright}Ihr ergebenster\\
+C. F. \textsc{Gauss}.\end{flushright}
+\clearpage\SourceLeaf{55}\HistoricalHead{48}{L}{VARIA.}
+\begin{center}BEMERKUNG.\end{center}
+
+Zu der Angabe von \textsc{Gauss} (oben S. 45), die \textsc{Pell}sche Tafel sei in \textsc{Lamberts} \textit{Zusätzen} wieder abgedruckt, vgl. man die Einleitung \textsc{Lamberts} S. 3—7. \SourceUncertain{Ubrigens}{Übrigens} hat \textsc{Gauss} das \textsc{Lambert}sche Tafelwerk schon sehr früh besessen; das im \textsc{Gauss}archiv befindliche Exemplar der \textit{Zusätze} zeigt den eigenhändigen Namenseintrag
+
+\begin{center}\rule{0.2\textwidth}{0.4pt}\\[2pt]{\Large\TextFraktur{K. Gau\ss.} 1793.}\\[-2pt]\rule{0.2\textwidth}{0.4pt}\end{center}
+
+\noindent und enthält noch zahlreiche handschriftliche Notizen von \textsc{Gauss}.
+
+Von \textsc{Dase} erschienen die folgenden Tafelwerke:
+
+\begin{center}\adjustbox{max width=\linewidth}{\begin{tabular}{@{}r@{\ }l@{\ }l@{}}
+I. & Faktoren-Tafel für alle Zahlen der & siebenten Million, 1862,\\
+II. & \hspace*{6em}desgl. & achten Million, 1863,\\
+III. & \hspace*{6em}desgl. & neunten Million, ergänzt von H. \textsc{Rosenberg}, 1865
+\end{tabular}}\end{center}
+
+\noindent alles im Verlag von W. \textsc{Mauke}, Hamburg. Eine Anzeige dieser Tafeln befindet sich in den Astronomischen Nachrichten, Bd. 57, 1862, Nr. 1345, Sp. 11, wo es heißt: »Diese auf Anraten und den Wunsch von \textsc{Gauss} berechneten Tafeln haben dieselbe Einrichtung wie die \textsc{Burckhardt}schen und schließen sich als Fortsetzung an diese und an die von \textsc{Crelle} berechneten Faktorentafeln an, von denen die letzteren jedoch noch nicht veröffentlicht sind.«
+
+\hfill\textsc{Schlesinger}.
+\clearpage\endgroup

@@ -1,0 +1,182 @@
+\clearpage\begingroup
+\ArithmeticHead{27}{R}{VI. GAUSS’S METHODS OF FINDING THE FACTORS OF LARGE NUMBERS.}
+\renewcommand{\thefootnote}{\arabic{footnote})}\setcounter{footnote}{0}
+\begin{center}VI.\\[3pt]{\large\textls[80]{\textsc{Gauss}’s Methods of Finding the Factors of Large Numbers.}}\end{center}
+\noindent\hspace*{\parindent}In most of the examples treated so far the computation begins
+with a factorization, and with this we come to one of the most remarkable points in \textsc{Gauss}’s computational activity, the point where number theory and numerical computation perhaps interlock most perfectly.
+The principal results in this field are set forth in the \textit{Disquisitiones arithmeticae}
+and have long been the common property of all number theorists; we can
+therefore, without going into general developments, confine ourselves to the particular
+devices that he applied from case to case.
+\par\hfill 4\textsuperscript{*}
+\clearpage\SourceLeaf{583}\ArithmeticHead{28}{L}{PHILIPP MAENNCHEN, GAUSS AS A NUMERICAL CALCULATOR.}
+\noindent\hspace*{\parindent}In the computation of $\sqrt[4]{2}$ (p. 23) the number 435607 occurs, and the
+task is to examine whether it can be decomposed into factors. First \textsc{Gauss} finds,
+and this certainly costs him only a few seconds,
+\[
+435607=7+660^2.
+\]
+\noindent Then he seeks to decompose 435607 in a second way into $7\alpha^2+1\mathord{.}\beta^2$. The
+reasoning will probably not have proceeded strictly according to the method of excludents given in the \textit{Disquisitiones}\footnote{Werke I, p. 391 ff. \textsc{Gauss} apparently applied this method in the prescribed manner only when it was a matter of proving that the number under examination was a prime number.}, but perhaps as follows:
+\[
+\begin{gathered}
+7\alpha^2+1\mathord{.}\beta^2=7\mathord{.}1^2+1\mathord{.}660^2\\
+7(\alpha^2-1)=660^2-\beta^2=(660+\beta)(660-\beta).
+\end{gathered}
+\]
+\noindent One of the two factors on the right-hand side must now be divisible by 7.
+Choose the first. The least value for $\beta$ is 5, in general $5+7k$;
+for we have: $665=95\mathord{.}7$. Carry out the division by 7 and one obtains:
+\[
+\alpha^2-1=\frac{660+\beta}{7}(660-\beta)
+\]
+\noindent or
+\[
+\alpha^2=\frac{660+\beta}{7}(660-\beta)+1.
+\]
+\par\noindent\hspace*{\parindent}For $\beta=5$ one obtains $95\mathord{.}655+1$; this number cannot be a square number,
+since it leaves the residue 2 modulo 4, hence a quadratic nonresidue. We keep
+for the time being to multiples of five, and so must put $k=5$. Then we obtain
+$660+40=700$. Hence:
+\[
+\alpha^2=100\mathord{.}620+1=62001=\frac{1000}{4}\mathord{.}248+1=249^2.
+\]
+\noindent Thus one obtains:
+\[
+435607=7\mathord{.}249^2+1\mathord{.}40^2.
+\]
+\par\noindent\hspace*{\parindent}From the system of equations
+\[
+\begin{aligned}
+7\mathord{.}\phantom{249}1^2+1\mathord{.}660^2&=435607\\
+7\mathord{.}249^2+1\mathord{.}\phantom{6}40^2&=435607
+\end{aligned}
+\]
+\noindent it follows: if 435607 can be decomposed into prime factors, then these must
+also be contained in $(249\mathord{.}660+40)(249\mathord{.}660-40)$. The first factor is
+\[
+\frac14\mathord{.}660000-660+40=164380=20\mathord{.}8219.
+\]
+\clearpage\SourceLeaf{584}\ArithmeticHead{29}{R}{VI. GAUSS’S METHODS OF FINDING THE FACTORS OF LARGE NUMBERS.}
+\setcounter{footnote}{0}
+\noindent The factors 2 and 5 cannot come into consideration, so we try
+division by 8219. This division does in fact come out exactly, and with this
+we have the decomposition on p. 23\footnote{The procedure is due to \textsc{Euler}, \textit{Quomodo numeri praemagni sint explorandi, utrum sint primi nec ne}, Novi Comment. Acad. Petropol. \textbf{13} (1768), 1769, p. 67, \textsc{Leonhardi Euleri}, Opera Omnia, ser. I, vol. III, p. 112; but since the majority of the youthful exercises reproduced here by us must be dated \textls[100]{before 1795}, that is, before the significant moment when \textsc{Gauss} became acquainted with \textsc{Euler}’s works in Göttingen, it follows with great probability that \textsc{Gauss} also discovered this route independently}.
+
+The justification is indeed simple:
+\[
+\begin{array}{c}
+a\mathord{.}\alpha_1^2+b\mathord{.}\beta_1^2=n\\
+a\mathord{.}\alpha_2^2+b\mathord{.}\beta_2^2=n\\\hline
+a(\alpha_1^2\beta_2^2-\alpha_2^2\beta_1^2)=n(\beta_2^2-\beta_1^2).
+\end{array}
+\]
+\par\noindent\hspace*{\parindent}If $a$ is relatively prime to $n$, then all factors of $n$ must be contained in the bracketed expression on the left-hand side, q. e. d.
+
+From the proof one recognizes at once that instead of $n$ one can also put any
+multiple of $n$ into the form $a\alpha_1^2+b\beta_1^2$. In the other
+example on p. 22 \textsc{Gauss}, instead of the number 2209139, decomposed the double of this
+number into $3\mathord{.}1209^2+115\mathord{.}17^2$. Now we again obtain:
+\[
+\begin{gathered}
+3(1209^2-\alpha^2)=115(\beta^2-17^2)\\
+3\mathord{.}\frac{1209+\alpha}{115}(1209-\alpha)+17^2=\beta^2.
+\end{gathered}
+\]
+\noindent $\alpha$ has the form $56+\varkappa\mathord{.}115$, and for $\varkappa=0,\;1,\;2,\;3$ one has:
+\[
+\alpha=56,\;171,\;286,\;401\ \ldots\ \text{and}\ \frac{1209+\alpha}{15}=11,\;12,\;13,\;14\ \ldots
+\]
+\begingroup\footnotesize\setlength{\tabcolsep}{2.5pt}
+\begin{center}
+\begin{tabular}{rlllllllll}
+1)&$\varkappa=0$&$3\mathord{.}11\mathord{.}(\ldots\ 3)+17^2$&ends in&8,&so&it&cannot&be a&square.\\
+2)&$\varkappa=1$&$3\mathord{.}12\mathord{.}(\ldots\ 8)+17^2$&»\quad »&7,&»&»&»&»&»\\
+3)&$\varkappa=2$&$3\mathord{.}13\mathord{.}(\ldots23)+17^2$&»\quad »&86,&»&»&»&»&»\\
+\multicolumn{10}{l}{4)\quad $\varkappa=3\quad 3\mathord{.}14\mathord{.}808+17^2=202\mathord{.}168+17^2=(185+17)(185-17)+17^2=185^2.$}
+\end{tabular}
+\end{center}
+\endgroup
+\noindent The rest of the computation is carried out on p. 22.
+
+This factorization also plays an important role in \textsc{Gauss}’s work for another
+reason. Attention has already been drawn to the fact that \textsc{Gauss}
+searched from early youth for a law of the distribution of the prime numbers,
+and that he therefore had to know the prime numbers within as large a
+range of numbers as possible. At the beginning of his career this
+\clearpage\SourceLeaf{585}\ArithmeticHead{30}{L}{PHILIPP MAENNCHEN, GAUSS AS A NUMERICAL CALCULATOR.}
+\setcounter{footnote}{0}
+\noindent range was still small; later it was extended ever further, in particular through the influence of \textsc{Euler}’s
+writings. In his early period, therefore, the task was to enlarge the
+range, and later it was useful to make spot checks on finished
+tables of prime numbers. In addition, he was in the habit of examining large numbers that he encountered in
+his researches for their decomposability into factors, and this probably also explains why the numbers thus examined from so many sides impressed themselves on his memory, already enormous by nature, so
+deeply that he could always draw on them. Hence the written list of the numbers he examined is also not especially extensive.
+On a slip of paper among the posthumous papers\footnote{Arithmetik a 5, capsule 40.} there is such a list, which is to be
+reproduced here:
+
+Numbers whose divisors we have tested by our methods\footnote{Cf. \textit{Calculus numerico-exponentialis}, Werke III, p. 426 ff. and X, 1, p. 551. The number 5), that is, 317827, arises, as \textsc{Goldscheider} has remarked, from 12071067811865 by division by $2\mathord{.}9\mathord{.}211$; here $1{,}2071067811865$ is the approximate value of $\frac12+\frac12\sqrt2$, shortened by its last two decimal places, which we discussed on p. 22.}.
+\begingroup\footnotesize\setlength{\arraycolsep}{3pt}
+\[
+\begin{array}{rl}
+1)&2969257\left(\text{approx. }e^{\frac{-25\pi}{4}}:10\ldots\right)=1657^2+11^2\mathord{.}1848\ \text{and hence prime.}\\
+2)&\phantom{2}556027=33\mathord{.}87^2+10\mathord{.}175^2\ \text{prime.}\\
+3)&\phantom{2}119443=11\mathord{.}29^2+35\mathord{.}81^2.\\
+&\phantom{2119443}\left.\begin{aligned}
+&=\left[\tfrac12\right]\mathord{.}11\mathord{.}29^2+35\mathord{.}81^2\\
+&=\phantom{\left[\tfrac12\right]\mathord{.}}11\mathord{.}69^2+35\mathord{.}73^3
+\end{aligned}\right\}\,31\mathord{.}3853.\\
+4)&\phantom{2}274691=521^2+130\mathord{.}5^2=311^2+130\mathord{.}37^2=31\mathord{.}8861.\\
+5)&\phantom{2}317827=3\mathord{.}81^2+22^2\mathord{.}616\ \text{prime.}\\
+6)&\phantom{2}270071.\\
+7)&\phantom{2}208321=\\
+8)&\phantom{2}241403=\frac{29692569}{123}=491^2+322=475^2+322\mathord{.}49=163\mathord{.}1481.
+\end{array}
+\]
+\endgroup
+\par\noindent\hspace*{\parindent}On this occasion \textsc{Gauss} presumably collected material for his \textit{Disquisitiones}. For here again the characteristic feature is that the
+theorems were found inductively, in order then to be derived deductively from comprehensive
+points of view.
+
+An older collection of inductively obtained material has not been found among the posthumous papers; only the following example is extant\textsuperscript{1)}, perhaps
+\clearpage\SourceLeaf{586}\ArithmeticHead{31}{R}{VI. GAUSS’S METHODS OF FINDING THE FACTORS OF LARGE NUMBERS.}
+\noindent a remnant of a formerly richer collection, which was probably destroyed after it had been settled deductively:
+
+Proposition that awaits a proof. If there is a square which,
+divided by $z$, leaves the residue $r$ — there is likewise a square which, divided by $4r+z$,
+gives the same residue: provided that $4r+z$ is a prime number.
+
+On the slip there was at first also an addition, which apparently left open the possibility that the number $4r+z$ might also be a power of a prime number;
+this addition is struck out.
+
+In the manuscript it is uncertain whether it reads »datur idem quadratum«
+or »item quadratum«. Probably \textsc{Gauss} first wrote idem and
+then corrected the d into t. On this assumption one obtains a theorem which
+can easily be proved with the help of the law of reciprocity. It reads: if
+$r$ is a quadratic residue mod $z$, then $r$ is also a quadratic residue mod $4r+z$, if
+$4r+z$ is a prime number. For the proof we have to distinguish four cases:
+
+a) $r$ is of the form $4n+1$, $z$ likewise, and accordingly also $4r+z$.
+Since by hypothesis $r$ is a quadratic residue mod $z$, by the law of reciprocity $z$ is a quadratic residue mod $r$, hence also $4r+z$ is a quadratic
+residue mod $r$, and hence again conversely $r$ is a quadratic residue mod $4r+z$,
+if $4r+z$ is a prime number.
+
+b) $r$ is of the form $4n+1$, $z$ of the form $4n+3$, $4r+z$ of the
+form $4n+3$; $r$ qu. res. mod $z$, $z$ qu. res. mod $r$, $4r+z$ qu. res. mod $r$, $r$ qu. res.
+mod $4r+z$.
+
+c) $r$ is of the form $4n+3$, $z$ of the form $4n+1$, $4r+z$ of the
+form $4n+1$; $r$ qu. res. mod $z$, $z$ qu. res. mod $r$, $4r+z$ qu. res. mod $r$, $r$ qu. res.
+mod $4r+z$.
+
+d) $r$ is of the form $4n+3$, $z$ likewise; hence also $4r+z$; $r$ qu. res.
+mod $z$, $z$ nonresidue mod $r$, $4r+z$ nonresidue mod $r$, $r$ qu. res. mod $4r+z$, q. e. d.
+One easily recognizes that the proof could also be carried out for every prime modulus of
+the form $4k+z$.
+
+When \textsc{Gauss} wrote down the »proposition«, he did not yet know the reciprocity law;
+this is proved by the addition »which awaits a proof«. It was
+therefore found empirically and possibly served him as a check on his
+table of the quadratic character of the prime numbers, which will now be
+discussed.
+\clearpage\endgroup

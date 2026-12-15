@@ -1,0 +1,184 @@
+\clearpage\begingroup\NoSourceHead
+\makeatletter\tagsleft@true\let\veqno\@@leqno\makeatother
+\renewcommand{\thefootnote}{\arabic{footnote})}\setcounter{footnote}{18}
+\ArithmeticHead{14}{L}{BOLZA, GAUSS AND THE CALCULUS OF VARIATIONS.}
+\noindent\hspace*{\parindent}7. The first attempt to apply the method of variation of the independent variables
+to two-dimensional problems stems from \textsc{Euler}\footnote{\textsc{Euler}, loc. cit. 2), Art. 141—149.} (1770)
+. He interprets the process of variation geometrically: to the variables $x,y,z$, which
+are regarded as rectangular coordinates of a point of a surface $z=z(x,y)$,
+infinitely small increments $\delta x$, $\delta y$, $\delta z$ are given, which are functions
+of the two independent variables $x,y$. In this way there arises a surface infinitely close to the
+first, in which at the same time to the point $x,y,z$ of the
+original surface the point $x+\delta x$, $y+\delta y$, $z+\delta z$ of the second surface
+is assigned.
+
+Now it is first of all a matter of computing the variation of the partial
+derivatives
+\[
+p=\frac{\partial z}{\partial x},\quad q=\frac{\partial z}{\partial y}
+\]
+. \textsc{Euler} concludes from the meaning of $\delta p$ that
+\[
+\delta p=\frac{\partial(z+\delta z)}{\partial(x+\delta x)}-\frac{\partial z}{\partial x}
+=\frac{\partial z+\partial\delta z}{\partial x+\partial\delta x}-\frac{\partial z}{\partial x}
+\]
+and from this, by neglecting infinitely small quantities of higher
+order, obtains
+\begin{equation*}
+\delta p=\frac{\partial\delta z}{\partial x}-p\frac{\partial\delta x}{\partial x}\tag{14}
+\end{equation*}
+and the analogous formula for $\delta q$.
+
+This is the same result that would also have resulted from a purely mechanical application
+of the $\delta$-algorithm according to the formula
+\[
+\delta\left(\frac{\partial z}{\partial x}\right)
+=\frac{\partial x\,\delta\partial z-\partial z\,\delta\partial x}{\partial x^2}
+\]
+with use of the equations $\delta\partial x=\partial\delta x$, $\delta\partial z=\partial\delta z$,
+\par\clearpage\SourceLeaf{472}
+\ArithmeticHead{15}{R}{HISTORY OF THE EXTREMA OF DOUBLE INTEGRALS BEFORE GAUSS.}
+\noindent and indeed \textsc{Lagrange}\footnote{Oeuvres de \textsc{Lagrange}, Bd. XI, S. 105: »One will have, by differentiating« (namely with the symbol $\delta$).} and \textsc{Lacroix}\footnote{\textsc{Lacroix}, loc. cit. 18), Art. 861: »differentiating these fractions in the ordinary manner, and changing a $d$ into $\delta$«.} later derived formula (14) in
+this way.
+
+From the formulas for $\delta p$, $\delta q$ \textsc{Euler} then derives the variations of the second
+partial derivatives, by writing these as
+\[
+r=\frac{\partial p}{\partial x},\quad s=\frac{\partial p}{\partial y}=\frac{\partial q}{\partial x},\quad t=\frac{\partial q}{\partial y}.
+\]
+
+The variation of $\delta s$ can be obtained here in two different ways,
+which, however, lead to different results. To clear up the contradiction,
+\textsc{Euler} now tries to show that \textls[100]{$\delta x$ may depend only on $x$, $\delta y$ only on
+$y$}. Under this specializing assumption the two
+different values of $\delta s$ then coincide.
+
+But \textsc{Euler} himself does not quite trust the matter; he writes: »But
+we shall most happily meet all doubts in this investigation if we ascribe variations to the quantity $z$ alone,
+leaving the two remaining ones $x$ and $y$ entirely unvaried, so that
+both $\delta x=0$ and $\delta y=0$«. Therefore, to be on the safe side, he gives up, in the
+further treatment of double integrals, on which we have already reported in No. 1,
+the variation of the independent variables $x,y$ and varies
+only the function $z$; and he also kept to this in his later paper\footnote{\textsc{Euler}, loc. cit. 3).} of the
+year 1771. Admittedly, since he also does not vary the limits, he has thereby
+blocked his access to problems with a variable domain of integration,
+for which, incidentally, the time was not ripe in any case. —
+
+The considerations by which \textsc{Euler} seeks to prove that $\delta x$ must be assumed to depend
+only on $x$, $\delta y$ only on $y$, are not sound,
+and the true reason for the contradiction between the two expressions for $\delta s$ lies
+in the fact that already \textsc{Euler}'s formulas for $\delta p$, $\delta q$ are wrong. The error
+in \textsc{Euler}'s reasoning was first uncovered by \textsc{M. Ostrogradsky}\footnote{\textit{Mémoire sur le calcul des variations des intégrales multiples}, Journal für r. u. a. Math., Bd. 15 (1836), S. 334.} (1834).
+
+At the same time it is confirmed here that the purely mechanical application, designated above as »formal variation«,
+of the $\delta$-algorithm with simultaneous
+variation of the independent variables can under certain circumstances lead to downright false
+\par\clearpage\SourceLeaf{473}
+\ArithmeticHead{16}{L}{BOLZA, GAUSS AND THE CALCULUS OF VARIATIONS.}
+\noindent results, and is therefore an operation that is inadmissible without a precise determination of the limits
+of its applicability.
+
+8. After this first unsuccessful attempt by \textsc{Euler} it was only forty
+years later that the problem of the variation of double integrals with a variable
+domain of integration was taken up again, namely by \textsc{Lagrange}\footnote{Oeuvres de \textsc{Lagrange}, Bd. XI, S. 103—110.}
+himself in a short excursus on the calculus of variations in the second edition
+of the \textit{Mécanique analytique} (1811).
+
+The task is to compute the first variation of the double integral
+\[
+J=\iint V(x,y,z,p,q,\ldots)\,dx\,dy
+\]
+under simultaneous variation of $x,y,z$. In doing so \textsc{Lagrange} makes
+the same specializing assumption as \textsc{Euler}, that $\delta x$ depends only on $x$, $\delta y$ only on
+$y$, so that
+\begin{equation*}
+\frac{\partial\delta x}{\partial y}=0,\quad\frac{\partial\delta y}{\partial x}=0,\tag{15}
+\end{equation*}
+without, however, asserting that this restriction is necessary, but
+only »in order to simplify the calculation«. Here again everything depends above all
+on the computation of $\delta p$, $\delta q$. After \textsc{Lagrange}, as already mentioned above,
+has derived \textsc{Euler}'s formula (14) for $\delta p$ by »formal variation«,
+he transforms it by adding the term which, under the special assumption
+(15), vanishes,
+\[
+-q\frac{\partial\delta y}{\partial x}
+\]
+to it. He thus obtains for $\delta p$, $\delta q$ the expressions
+\begin{equation*}
+\left\{\begin{aligned}
+\delta p&=\frac{\partial\omega}{\partial x}+\frac{\partial p}{\partial x}\delta x+\frac{\partial q}{\partial x}\delta y,\\
+\delta q&=\frac{\partial\omega}{\partial y}+\frac{\partial p}{\partial y}\delta x+\frac{\partial q}{\partial y}\delta y,
+\end{aligned}\right.\tag{16}
+\end{equation*}
+where now
+\begin{equation*}
+\omega=\delta z-p\delta x-q\delta y.\tag{17}
+\end{equation*}
+
+From the formulas for $\delta p$, $\delta q$ he then derives very simple and clear
+expressions for the variations of the higher derivatives of $z$, with the
+\par\clearpage\SourceLeaf{474}
+\ArithmeticHead{17}{R}{HISTORY OF THE EXTREMA OF DOUBLE INTEGRALS BEFORE GAUSS.}
+\noindent help of which he can now bring $\delta V$ into the simple form
+\begin{equation*}
+\delta V=\frac{\partial V}{\partial x}\delta x+\frac{\partial V}{\partial y}\delta y+N\omega
++P\frac{\partial\omega}{\partial x}+Q\frac{\partial\omega}{\partial y}+\ldots.\tag{18}
+\end{equation*}
+
+Further, \textsc{Lagrange} gives without further explanation, thus presumably on the basis
+of »formal variation«, the expression for the variation of the integral $J$
+\begin{equation*}
+\delta J=\iint\delta(V\,dx\,dy)=\iint(dx\,dy\,\delta V+V\delta(dx\,dy)).\tag{19}
+\end{equation*}
+
+The next difficulty is the computation of $\delta(dx\,dy)$. Here
+\textsc{Lagrange} goes back to the geometric meaning of $dx\,dy$ as the area of the
+rectangle with the vertex coordinates
+\[
+x,\ y;\quad x+dx,\ y;\quad x,\ y+dy;\quad x+dx,\ y+dy
+\]
+and obtains
+\begin{equation*}
+\delta(dx\,dy)=\left(\frac{\partial\delta x}{\partial x}+\frac{\partial\delta y}{\partial y}\right)dx\,dy.\tag{20}
+\end{equation*}
+
+Formula (19) now becomes
+\begin{equation*}
+\begin{aligned}
+\delta J={}&\iint\left(\delta V-\frac{\partial V}{\partial x}\delta x-\frac{\partial V}{\partial y}\delta y\right)dx\,dy\\
+&+\iint\left(\frac{\partial(V\delta x)}{\partial x}+\frac{\partial(V\delta y)}{\partial y}\right)dx\,dy;
+\end{aligned}\tag{21}
+\end{equation*}
+here, — just as already in (18) —, before carrying out the differentiations
+with respect to $x$ and $y$, the quantities $z,p,q,\ldots$ are to be thought of as substituted, as functions of $x,y$, into
+$V$.
+
+For the method of variation of the independent variables this formula is
+the counterpart of the fundamental formula (9) of \textsc{Ohm}; we shall
+call it \textsc{Lagrange}'s \textls[100]{fundamental formula}. It has later
+been generalized by \textsc{Ostrogradsky}\footnote{\textsc{Ostrogradsky}, loc. cit. 23), S. 339, 340.} (1834) and \textsc{G. M. Pagani}\footnote{\textit{Résolution d'un problème relatif au calcul des variations}, Journal für r. u. a. Mathematik, Bd. 15 (1836), S. 84 ff., esp. S. 92.} (1834) to $n$-fold
+integrals.
+
+Substituting the value (18) of $\delta V$ now yields, using the
+formulas (2), for $\delta J$ the \textls[100]{final result}\footnote{\textsc{Lagrange}, incidentally, does not write this final result down explicitly at all, any more than the explicit formula (21); he contents himself with having indicated the course of the computation leading to it.}:
+\begin{equation*}
+\delta J=\iint\Omega\omega\,dx\,dy+\iint\left(\frac{\partial(A+V\delta x)}{\partial x}+\frac{\partial(B+V\delta y)}{\partial y}\right)dx\,dy,\tag{22}
+\end{equation*}
+\par\smallskip\noindent{\small X 2 Essay 5.}\hfill{\small 3}\par
+\clearpage\SourceLeaf{475}
+\ArithmeticHead{18}{L}{BOLZA, GAUSS AND THE CALCULUS OF VARIATIONS.}
+\noindent where the quantities $\Omega,A,B,\omega$ are, through the equations (4) and (17),
+defined.
+
+Formula (22) is the exact analogue of a corresponding formula proved by \textsc{Euler}\footnote{\textsc{Euler}, loc. cit. 2), Art. 86.}
+for simple integrals, which presumably, for \textsc{Lagrange} in his
+investigation, in particular in his derivation of the formulas (16), served
+as a guide.
+
+\textsc{Lagrange} did not go into the further treatment of the second double integral in (22)
+at all; it suffices for him to establish that this integral vanishes for a fixed
+boundary, since in the whole derivation he is concerned solely
+with proving that under simultaneous variation of $x,y,z$ one arrives at
+the same partial differential equation as under variation of
+$z$ alone.
+\par\clearpage\endgroup

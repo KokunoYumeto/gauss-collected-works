@@ -1,0 +1,123 @@
+\clearpage\begingroup
+\NoSourceHead\SourceLeaf{122}
+\makeatletter\tagsleft@true\let\veqno\@@leqno\makeatother
+\begin{center}
+{\Large [DIOPTRIK.]}\par\bigskip
+{\large\textls[150]{NACHLASS.}}\par\bigskip
+[I.]\par\medskip
+NEUER ALGORITHMUS.\par\medskip
+\rule{\linewidth}{.4pt}\par
+{\small [Aus Handbuch 21, Bg, Aufsätze, Notizen und Rechnungen, die zur Mathematik und Astronomie gehören; begonnen im September 1813, S. 27, 28.]}\par
+\rule{\linewidth}{.4pt}
+\end{center}
+\noindent\hspace*{\parindent}Die Größen $A, B, C, D$ usw. entstehen aus $a, b, c, d$ usw. so, dass
+\[
+A=a,\quad B=bA-1,\quad C=cB-A,\quad D=dC-B\quad\text{etc.}
+\]
+\noindent Wir bezeichnen dann
+\[
+A\text{ mit }(a,a),\quad B\text{ mit }(a,b),\quad
+C\text{ mit }(a,c),\quad D\text{ mit }(a,d)\quad\text{etc.},
+\]
+\noindent wobei also die Reihenfolge von $a, b, c, d$ usw. als festgelegt gilt.
+
+Dieser Algorithmus hat die interessante Eigenschaft, dass man\textsuperscript{[*)]}\begingroup\renewcommand{\thefootnote}{}\footnotetext{[*) In der Handschrift steht hier noch das Wort »statt«.]}\endgroup\ \textls[120]{vier} oder mehr aufeinanderfolgende Elemente immer durch \textls[120]{drei} ersetzen kann.
+
+Dann gelten folgende schöne Lehrsätze (Reihenfolge $a,b,c,\, .\, .\, .\ g,h,i,\, .\, .\, .\ p,q,r,\, .\, .\, .\ z$):
+\begin{equation}
+(a,p)\mathbin{.}(i,z)-(i,p)\mathbin{.}(a,z)=(a,g)\mathbin{.}(r,z),,
+\tag*{I.}
+\end{equation}
+\begin{equation}
+\begin{aligned}
+\partial(a,z)={}&(b,z)\partial a+(a,a)(c,z)\partial b\mathbin{+}{}\\
+& (a,b)(d,z)\partial c+(a,c)(e,z)\partial d+\text{etc.}
+\end{aligned}
+\tag*{II.}
+\end{equation}
+
+\clearpage\SourceLeaf{123}\HistoricalHead{118}{L}{PHYSIK.\quad NACHLASS.}
+Diese Formeln werden noch eleganter, wenn man die Bezeichnung\textsuperscript{[*)]}\begingroup\renewcommand{\thefootnote}{}\footnotetext{[*) In der Handschrift steht hier noch das Wort »anders«.]}\endgroup\ ändert und
+\[
+\begin{gathered}
+(a,a)=0,\quad (a,b)=1,\quad (a,c)=b,\\
+(a,d)=c(a,c)-(a,b),\quad (a,e)=d(a,d)-(a,c)\quad\text{etc.}
+\end{gathered}
+\]
+\noindent setzt. Dann erhält man nämlich:
+\begin{equation}
+(a,p)\mathbin{.}(i,z)-(i,p)\mathbin{.}(a,z)=(a,i)\mathbin{.}(p,z),
+\tag*{I[a].}
+\end{equation}
+\begin{equation}
+\begin{aligned}
+\partial(a,z)={}&(a,b)(b,z)\partial b+(a,c)(c,z)\partial c\mathbin{+}{}\\
+& (a,d)(d,z)\partial d+\text{etc.}
+\end{aligned}
+\tag*{II[a].}
+\end{equation}
+
+Auf einer gemeinsamen Achse seien $\mu+1$ Linsen angeordnet, deren Brennweiten $\frac{1}{f},\frac{1}{f'},\frac{1}{f''},\frac{1}{f'''}$ usw. bis $\frac{1}{f^\mu}$ und deren Abstände voneinander $h,h',h'',\, .\, .\, .\ h^{\mu-1}$ sind. Man setze, wobei den obigen Elementen $a,b,c$ usw. jetzt die Größen $f,h,f',h',f'',h''$ usw. entsprechen:
+\[
+\begin{array}{cc}
+[\mathrm{III.}]\left\{\begin{aligned}
+\alpha&=1,\\ \alpha'&=(f,h),\\ \alpha''&=(f,h'),\\ \alpha'''&=(f,h''),
+\end{aligned}\right.
+&[\mathrm{IV.}]\left\{\begin{aligned}
+\beta&=f,\\ \beta'&=(f,f'),\\ \beta''&=(f,f''),\\ \beta'''&=(f,f'''),
+\end{aligned}\right.\\[1em]
+{}[\mathrm{V.}]\left\{\begin{aligned}
+\gamma&=0,\\ \gamma'&=h,\\ \gamma''&=(h,h'),\\ \gamma'''&=(h,h''),
+\end{aligned}\right.
+&[\mathrm{VI.}]\left\{\begin{aligned}
+\delta&=1,\\ \delta'&=(h,f'),\\ \delta''&=(h,f''),\\ \delta'''&=(h,f''')
+\end{aligned}\right.
+\end{array}
+\]
+\begin{center}usw.\end{center}
+\noindent\hspace*{\parindent}Die folgende Abbildung veranschaulicht die Bedeutung dieser Größen:
+\input{parts/dioptrik_I_figures.tex}
+
+\clearpage\SourceLeaf{124}\HistoricalHead{119}{R}{NEUER ALGORITHMUS.}
+Hier gilt nun:
+\par\smallskip\noindent
+\begin{tabular}{@{}p{.29\linewidth}@{\hspace{1em}}p{\dimexpr.71\linewidth-1em\relax}@{}}
+\multicolumn{2}{@{}p{\linewidth}@{}}{$\delta^\mu$ die Vergrößerung; bei geradem $\mu$ ist $\delta^\mu$ bei aufrechtem Bild positiv, bei umgekehrtem negativ,}\\[.5em]
+$\frac{g}{\beta},\ \frac{g}{\beta'},\ \frac{g}{\beta''}$ usw.&Größe der einzelnen Bilder, wenn $g$ das Gesichtsfeld bezeichnet,\\[.5em]
+$g\gamma',\ g\gamma'',\ g\gamma'''$ usw.&Öffnungen der Linsen im Hinblick auf das Gesichtsfeld,\\[.5em]
+$\frac{\omega}{\delta},\ \frac{\omega}{\delta'},\ \frac{\omega}{\delta''}$ usw.&Durchmesser der Strahlenkegel,\\[.5em]
+$\omega\alpha',\ \omega\alpha'',\ \omega\alpha'''$ usw.&Öffnungen der Linsen im Hinblick auf die Helligkeit.
+\end{tabular}
+\par\medskip
+Für weitsichtige Augen muss sich $\beta^\mu=0$ ergeben; für kurzsichtige, deren Sehweite $=k$ ist, muss $\beta^\mu\delta^\mu k=-1$ gelten.
+
+Für die Breite des farbigen Saums um das Gesichtsfeld ergibt sich:
+\begin{equation}
+\tfrac{1}{2}\delta^\mu g(\alpha^\mu\partial\delta^\mu-\beta^\mu\partial\gamma^\mu)
+\tag*{[VII]}
+\end{equation}
+\noindent Dabei ist der Saum blau, wenn diese Größe positiv ist, und rot, wenn sie negativ ist.
+\begin{equation}
+\begin{aligned}
+={}&\frac{1}{2}\delta^\mu g\frac{\partial n}{n-1}\{\alpha'\gamma'f'+\alpha''\gamma''f''\mathbin{+}{}\\
+&\alpha'''\gamma'''f'''+\alpha^{\mathrm{IV}}\gamma^{\mathrm{IV}}f^{\mathrm{IV}}+\text{etc.}+\alpha^\mu\gamma^\mu f^\mu\},
+\end{aligned}
+\tag*{[VIIa]}
+\end{equation}
+\begin{equation}
+\begin{aligned}
+={}&\frac{1}{2}\delta^\mu g\frac{\partial n}{n-1}\{\alpha'(\delta+\delta')+\alpha''(\delta'+\delta'')\mathbin{+}{}\\
+&\alpha'''(\delta''+\delta''')+\text{etc.}+\alpha^\mu(\delta^{\mu-1}+\delta^\mu)\},
+\end{aligned}
+\tag*{[VIIb]}
+\end{equation}
+\begin{equation}
+\begin{aligned}
+={}&\frac{1}{2}\delta^\mu g\frac{\partial n}{n-1}\{\gamma'(\beta+\beta')+\gamma''(\beta'+\beta'')\mathbin{+}{}\\
+&\gamma'''(\beta''+\beta''')+\text{etc.}+\gamma^\mu(\beta^{\mu-1}+\beta^\mu)\}\text{[*)]}.\!
+\end{aligned}
+\tag*{[VIIc]}
+\end{equation}
+\begingroup\renewcommand{\thefootnote}{}\footnotetext{[*) In der Handschrift steht in den drei letzten Formeln $\delta^m$ statt $\delta^\mu$.]}\endgroup
+\begin{center}\rule{.25\linewidth}{.4pt}\end{center}
+\clearpage\endgroup

@@ -1,0 +1,177 @@
+\clearpage\begingroup\SourceLeaf{625b}
+\ArithmeticHead{70}{L}{PHILIPP MAENNCHEN, GAUSS AS A NUMERICAL CALCULATOR.}
+\renewcommand{\thefootnote}{\arabic{footnote})}\setcounter{footnote}{0}
+\begin{center}\textls[120]{Appendix.}\end{center}
+\begin{center}[1.]\\[3pt]
+\textsc{Bessel} to \textsc{Gauss}. Bremen, 8 Sept. 1805.\end{center}
+\noindent\hspace*{\parindent}. . . “I have already made a small beginning on the calculations.
+The logarithms of the fractions that you communicate to me are erroneous in a few places:
+\[
+\begin{array}{rclcl}
+\log\dfrac{1}{528}&\text{must be}&7{,}2773661&\text{instead of}&7{,}3151546\\[5pt]
+\log\dfrac{121}{120}&\text{must be}&0{,}0036041&\text{instead of}&0{,}0036042\\[5pt]
+\log\dfrac{49}{48}&\text{must be}&0{,}0089548&\text{instead of}&0{,}0089549\\[5pt]
+\log\dfrac{9}{8}&\text{must be}&0{,}0511525&\text{instead of}&0{,}0511225.
+\end{array}
+\]
+\clearpage\SourceLeaf{626}\ArithmeticHead{71}{R}{APPENDIX.}
+\noindent\hspace*{\parindent}The last logarithm is merely a slip of the pen; the example communicated to me
+already contains it correctly. I point out these differences to you because they might
+perhaps have an influence on the calculations that you reserve for yourself;
+evidently in place of $\log 528$ you have taken $\log 484$.” . . .
+\begin{center}[2.]\\[3pt]
+\textsc{Bessel} to \textsc{Gauss}. Bremen, 19 September 1805.\end{center}
+\noindent\hspace*{\parindent}Enclosed you will receive, my most highly esteemed friend, a table which
+contains the coefficients whose calculation you entrusted to me. I add
+only the remark that the second column has been retained entirely according to your calculation,
+and that the numbers written in red are set down according to mine;
+only once (at $30^0\,12'$) did I take the mean of your and
+my calculation, for only there did a difference appear in the last
+decimal place of 2 or almost $2\frac{1}{2}$; if one or two units
+of the last digit matter to you, I suggest that you revise your
+calculation for this value of $W$. Incidentally, I consider the coefficients
+correct, which, however, can be true only insofar as one
+neglects the accumulation of small errors in the logarithms of $\frac{1}{1+f^2}$ or $2\log\cos W$,
+which must show itself in the higher coefficients. If
+you, venerable friend, should once again have a calculation to carry out
+of which you would gladly be relieved, just always call on me
+with it; for the small trouble I find ample compensation in the
+thought of working for you, and then also in the letter that you will write me
+with it, even if it were only half as instructive as the last. . . .
+
+[An enclosure contains the table of the coefficients for the expansion of
+$(a^2+a'^2-2aa'\cos\varphi)^{-\frac{1}{2}}$ into an infinite series.]
+\begin{center}[3.]\\[3pt]
+\textsc{Gauss} to \textsc{Bessel}. Braunschweig, 7 October 1805.\end{center}
+\noindent\hspace*{\parindent}I still owe you, my dear friend, the most obliging thanks
+for kindly taking on the laborious calculation. I would
+\clearpage\SourceLeaf{627}\ArithmeticHead{72}{L}{PHILIPP MAENNCHEN, GAUSS AS A NUMERICAL CALCULATOR.}
+\setcounter{footnote}{0}
+\noindent have offered them to you much earlier, had not a change now taking place
+in my domestic situation\begingroup[\footnotemark]\renewcommand{\thefootnote}{[\arabic{footnote})}\footnotetext{On 9 October 1805 \textsc{Gauss}’s marriage to \textsc{Johanna Osthoff} took place.]}\endgroup\ involved me in so many kinds of distractions
+that I have not been able to think of putting in order various remarks
+with which I would gladly have accompanied my thanks.
+Even now I cannot yet do this; but so as not to remain silent all too long,
+I will, reserving a future more detailed conversation,
+in particular about the way in which I calculate the first two coefficients,
+add only a couple of remarks.
+
+First I thank you most obligingly for having drawn my attention to the erroneous
+logarithms. In $\log\frac{1}{528}$ an oversight had really
+been committed, which would probably have caused me some useless work
+had I not fortunately, on receiving your warning,
+not yet made a beginning on that calculation. In $\frac{121}{120}$ and $\frac{49}{48}$,
+however, the difference will probably arise only from my having taken these logarithms
+from larger tables (I cannot say it for certain, because at
+this moment the \textit{Thesaurus} of \textsc{Vega} is still lying packed up); this
+difference is, moreover, of no significance whatever. Likewise the
+difference at $30^0\,12'$, where in my calculation, which I have looked over again,
+I find no error, would at once become one unit smaller if the double
+logarithm of the cosine had been derived from larger tables.
+
+Moreover, in my share of the work I have now also got so far
+that I have both entirely completed the calculation for $\log B'',\,B'''$ etc. for the remaining
+values of $W$, and also already the whole business of interpolation
+for $\log B^0,\,B',\,B''$ and $B'''$. In this work, admittedly also laborious,
+I can, however, make all the less use of outside help,
+since there is not much more to do in it than mere writing. I make use
+in it of the formula
+\[
+\varphi(x)=\frac{9}{16}\{\varphi(x+\Delta)+\varphi(x-\Delta\}
+-\frac{1}{16}\{\varphi(x+3\Delta)+\varphi(x-3\Delta)\}
+\]
+\noindent to which I give the following form, which will be intelligible without further explanation
+:
+\clearpage\SourceLeaf{628}\ArithmeticHead{73}{R}{APPENDIX.}
+\begin{center}
+\begin{tabular}{c@{\qquad}l}
+sequence to be interpolated&\\
+$*$&\\
+$a$&\\
+$*$&$b+c=A$\\
+$b$&\\
+$*$&$a+d=A\mp B$\\
+$c$&\\
+$*$&term between $b$ and $c=\dfrac{A\pm\frac{1}{8}B}{2}$\\
+$d$&\\
+$*$&\\
+etc.&
+\end{tabular}
+\end{center}
+\noindent\hspace*{\parindent}Here only the fourth differences are neglected, which is
+entirely permissible here.
+
+In this business of interpolation any errors must then also,
+provided they amount to more than a couple of units, show themselves of their own accord.
+In this way I found that in your calculation for $22^0\,12'$ an oversight
+must have occurred, and on repeating the calculation for this angle myself
+I obtained the logarithms from $B'''$ onward larger by 21 units.
+Perhaps you will look over your calculation for it at some convenient time. . . .
+\begin{center}[4.]\\[3pt]
+\textsc{Gauss} to \textsc{Encke}. Göttingen, 11 March 1851.\end{center}
+\noindent\hspace*{\parindent}. . . The young \textsc{Dase}, whom I mention in the other letter, was here
+last autumn, but did by no means meet my expectation. His
+skill at rapid counting, e.g. of lentils and the like, is a very remarkable
+talent, but in none of his performances concerning calculation
+do I find anything wonderful. His bravura piece, the multiplication of two many-digit
+numbers \textls[120]{in the head}, is not wonderful at all, because in fact it is
+\textls[120]{no calculation in the head at all}. He must necessarily have the two
+factors continually standing before him. To be sure, when one hears that he multiplied
+a 100-digit number by another equally long one \textls[120]{in his head} (in $8^{\mathrm h}\,45'$
+in Munich, as he tells everyone) and thinks that he had all the operations
+before him merely in his imagination, without having seen the factors for longer than a couple of
+\par\noindent{\footnotesize X 2 Abh. 6.\hfill 10}
+\clearpage\SourceLeaf{629}\ArithmeticHead{74}{L}{PHILIPP MAENNCHEN, GAUSS AS A NUMERICAL CALCULATOR.}
+\setcounter{footnote}{0}
+\noindent seconds, then this appears miraculous. But the matter is
+not like that at all. Since the factors stand continually before his eyes, e.g.
+\[
+\begin{array}{ccccccccc}
+. & . & . & . & . & . & c & b & a\\
+. & . & . & . & . & . & \gamma & \beta & \alpha
+\end{array}
+\]
+\noindent he computes $a\alpha$, writes down the last digit and adds the first together with $a\beta$
+and $b\alpha$, again writes down only the last digit of the sum
+and adds the first successively together with $a\gamma,\,b\beta,\,c\alpha$ etc.\begingroup[\footnotemark]\renewcommand{\thefootnote}{[\arabic{footnote})}\footnotetext{One recognizes here that to \textsc{Gauss} the so-called symmetric multiplication was also known and
+familiar. He seems not to have rated the \textls[120]{practical} value of this procedure highly.]}\endgroup. One
+therefore needs each time to keep only very few digits in memory for a quite short time,
+and every child who knows the multiplication table soon learns
+to carry it out just as well, if not just as quickly. His skill in calculation
+is confined to the mechanical execution of the four basic operations. In
+a (in itself quite easy) problem, where calculation alternates repeatedly with other
+reflection, he easily becomes confused and may well give quite
+incorrect results.
+
+Incidentally, this judgment is only between ourselves. I fear that the many clumsy
+flatterers in his album have done him nothing but a bad turn
+in that they have instilled in him and confirmed a quite foolish opinion of the importance
+of his skills. . . .
+\begin{center}[5.]\\[3pt]
+\textsc{Gauss} to \textsc{Olbers}. 13 February 1821.\end{center}
+\noindent\hspace*{\parindent}. . . But even afterwards I confined myself only to the comet observations
+and the transits of a few stars, in that I used the
+chance interruption of one of my lectures to take up again a
+theoretical work which I had already begun in 1818, but which, given
+my fragmented time and so many varied, partly disagreeable occupations, which do
+not always leave the free serenity of mind needed for \textls[120]{such} work,
+I had often put aside again for long stretches of time. It is
+the new foundation of the so-called method of least squares, or
+rather a fairly extensive general investigation, of which this
+\clearpage\SourceLeaf{630}\ArithmeticHead{75}{R}{APPENDIX.}
+\noindent is only one part. Now the first half is entirely completed, which I intend shortly
+to submit to the Society; the second, which is also finished except for some things
+still to be revised, will presumably also be able to be printed with it before Easter
+as well. You will find many pretty things in it.
+With sorrow I feel how little, in my position with \textls[120]{all} its disproportions, I can accomplish
+of what I might perhaps have been able to accomplish under happier circumstances,
+and that probably even the greater part of my
+earlier lucubrations will perish with me. — Forgive me, dearest
+\textsc{Olbers}, the expression of a feeling which, just now, upon receiving
+a letter written with youthful fire by an 18-year-old
+Florentine named \textsc{Libri}, who sent me a small, very promising treatise
+on higher arithmetic, has become quite vivid
+in me again. . . .
+\begin{center}\rule{.24\linewidth}{.35pt}\end{center}
+\clearpage\endgroup
+

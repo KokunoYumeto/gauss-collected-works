@@ -6,6 +6,8 @@ Original-language LaTeX editions and modern English and German translations of G
 
 **Second pass (December 2026).** The sources of Volumes I–IV, VI and VIII now carry the corrections of the second pass (runs C3 and C4, 13–14 December 2026), which checked every place of these volumes marked for a second look against the scans, 653 places in all: see [second-pass/C3](second-pass/C3/README.md) and [second-pass/C4](second-pass/C4/README.md). The readers of Volumes I–IV linked below, and both collections, were rebuilt from the sources of 14 December 2026. The reader of Volume III lacks one correction made after that (the exponent 2/3 on printed page 485), and the readers of Volumes VI and VIII linked below still have the text from before the second pass; rebuilt readers follow.
 
+**New translations (15 December 2026).** The translations of Volume V are now complete, Volumes X.1, XI.1 and XII are translated into English and modern German, and the essay volumes X.2 and XI.2, whose text is twentieth-century German, into English: [readers](https://github.com/KokunoYumeto/gauss-collected-works/releases/tag/gauss-translations-2026-12-15), sources under `translations/volume_V`, `volume_X1`, `volume_XI1`, `volume_XII`, `volume_X2` and `volume_XI2`. They are AI-translated drafts, checked by script and not read against the source by a person; the notice at the end of each edition names the model and its setting for every part. Texts whose rights belong to their authors or heirs (Ostrowski's and Geppert's essays in X.2, Schaefer's essay in XI.2, and remarks by Schaefer and Boegehold in XI.1 and XII) are marked in the sources and stand under the notice in [Rights](#rights).
+
 ## On Hexagon
 
 Each volume is also deposited on [Hexagon](https://hexagonmath.org), one deposit per volume: the original text with its English and modern German translations, in one PDF. Texts whose rights belong to their authors or heirs (see [Rights](#rights)) are left out of the deposits and stay here.
@@ -13,6 +15,13 @@ Each volume is also deposited on [Hexagon](https://hexagonmath.org), one deposit
 | Volume | Deposit | Published |
 |---|---|---|
 | I (1863): *Disquisitiones Arithmeticae* | [hexagon:2612.00714](https://hexagonmath.org/2612.00714) | 7 December 2026 |
+| II (1876): Higher Arithmetic | [hexagon:2612.00729](https://hexagonmath.org/2612.00729) | 8 December 2026 |
+| III (1866): Analysis | [hexagon:2612.00826](https://hexagonmath.org/2612.00826) | December 2026 |
+| IV (1873): Probability and Geometry | [hexagon:2612.00742](https://hexagonmath.org/2612.00742) | 8 December 2026 |
+| VIII (1900): Supplements to Volumes I-IV | [hexagon:2612.00743](https://hexagonmath.org/2612.00743) | 8 December 2026 |
+| IX (1903): Geodesy, Continuation of Volume IV | [hexagon:2612.00744](https://hexagonmath.org/2612.00744) | 8 December 2026 |
+
+Corrected versions of Volumes I, II, III, IV and VIII, with the second pass's corrections, and the first deposits of Volumes VI and VII were submitted on 15 December 2026; they appear there when Hexagon's review releases them.
 
 ## Original-language editions
 

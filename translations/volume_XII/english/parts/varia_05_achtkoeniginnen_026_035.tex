@@ -1,0 +1,266 @@
+\clearpage\begingroup\setlength{\emergencystretch}{3em}\tolerance=1000
+\SourceLeaf{26}\NoSourceHead\HistoricalFoot{}{3*}
+\begin{center}\textbf{5.\quad Eight Queens Problem.}\end{center}
+
+\begin{center}{\small \SourceUncertain{[}{}Briefwechsel zwischen \textsc{Gauss} und \textsc{Schumacher} VI, Altona 1865, S\SourceUncertain{.}{} 106--121.]}\end{center}
+
+\bigskip
+\begin{center}[1.]\end{center}
+\begin{center}\textsc{Gauss} to \textsc{Schumacher}.\end{center}
+\begin{flushright}Göttingen, 1 September 1850.\end{flushright}
+
+\noindent .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .
+
+\begin{center}
+\begin{tikzpicture}[x=0.5cm,y=0.5cm]
+\draw[thick] (-0.9,-0.9) rectangle (9,8.9);
+\foreach \x in {0,...,8} \draw (\x,0) -- (\x,8);
+\foreach \y in {0,...,7} \draw[very thin] (0,\y) -- (8,\y);
+\foreach \l [count=\i] in {A,B,C,D,E,F,G,H} \node[font=\sffamily\scriptsize] at ({\i-0.5},8.45) {\l};
+\foreach \r in {1,...,8} \node[font=\sffamily\scriptsize] at (-0.45,{\r-0.5}) {\r};
+\foreach \c/\r in {5/8,7/7,1/6,4/5,2/4,8/3,6/2,3/1} \draw ({\c-0.5},{\r-0.5}) circle (0.2);
+\end{tikzpicture}
+
+{\small Figure 3.}
+\end{center}
+
+\noindent You are\SourceUncertain{,}{.} if I am not mistaken, a great friend of the game of chess. So perhaps a problem will interest you which has some similarity to the knight's tour\SourceUncertain{,}{.} and about which you will find further details in No. 361 of the Illustrirte Zeitung \SourceUncertain{(}{}of 1 June 1850). The matter is this: one is to place 8 queens on the chessboard in such a way that none can be taken by the others. The author remarks that there are 60 different arrangements; at first only the one is asked for\SourceUncertain{,}{.} where two queens stand on \(B\)\,1 and \(D\)\,5; it is very easy, he says, to place 7\SourceUncertain{,}{.} but then one does not know where to put the 8\textsuperscript{th}. After a few trials I have easily solved the special case. But altogether I find not 60 but 76 different solutions[\begingroup\renewcommand{\thefootnote}{*)}\footnotemark\renewcommand{\thefootnote}{[*)}\footnotetext{The continuation of this letter is printed in Werke Bd. X\,1, S. 434.]}\endgroup].
+\clearpage\SourceLeaf{27}\HistoricalHead{20}{L}{MISCELLANEOUS.}
+\bigskip\Needspace{13\baselineskip}
+\begin{center}[2.]\end{center}
+\begin{center}\textsc{Schumacher} to \textsc{Gauss}.\quad 4 September 1850.\end{center}
+\indent\{.\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\par
+\indent Your chess problem is very interesting, because it is more difficult than it seems at first sight.\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\par
+\noindent 76 is, after all, the number of solutions of the general problem, not of the special case when two queens stand on \(B4\), \(D5\)?\quad .\ .\ .\ .\quad\}
+
+\bigskip\Needspace{13\baselineskip}
+\begin{center}[3.]\end{center}
+\begin{center}\textsc{Gauss} to \textsc{Schumacher}.\end{center}
+\begin{flushright}Göttingen, 12 September 1850.\hspace*{2em}\end{flushright}
+\noindent\hspace*{\parindent}.\ .\ .\ .\ .\ .\ With regard to the problem mentioned in my last letter I must remark that the number of solutions found by me amounts not to 76 but to 72; I cannot, however, guarantee with certainty that no further ones are possible. For the special problem, where \(B4\) and \(D5\) are prescribed, I have found only the one I communicated to you[\begingroup\renewcommand{\thefootnote}{*)}\footnotemark\renewcommand{\thefootnote}{[*)}\footnotetext{On this passage, however, see in the last paragraph of \textsc{Gauss}'s letter following further below (S. 27) the correction or supplement with which »the special problem« is now exhausted.]}\endgroup]. The 72 solutions, moreover, reduce to only 9 essentially different ones, since each solution represents 8 variations. Namely, first, from each solution 3 others arise by rotation through \(90^0\), \(180^0\), \(270^0\), or, what is the same, by placing each of the sides of the square at the bottom in turn; and each of these 4 solutions yields a new one in its mirror image, or, what is the same, on the back of the paper. With a more or less symmetric arrangement it would be conceivable that the 8 variations reduce to only 4 or 2 or one. But of the last and the next-to-last case I can say that they are incompatible with the conditions of the problem; on the other hand, I cannot yet unconditionally deny the possibility of a symmetry of the kind where the 8 variations merge into 4; indeed, shortly before sending my last letter I had believed I had found such a solution (hence the 76 instead of 72), immediately
+\clearpage\SourceLeaf{28}\HistoricalHead{21}{R}{EIGHT QUEENS PROBLEM.}
+\noindent after sending the letter, when I examined the position more closely, I found that it was incorrect. Nevertheless it seems to me highly probable that a symmetric solution of this kind really does not exist[\begingroup\renewcommand{\thefootnote}{*)}\footnotemark\footnotetext{Corrected by \textsc{Gauss} in the following letter, S. 23]}\endgroup]. . . . . . . . . . .
+
+\bigskip\Needspace{8\baselineskip}
+\begin{center}[4.]\end{center}
+\begin{center}\textsc{Schumacher} to \textsc{Gauss}.\end{center}
+\begin{flushright}Altona, 24 September 1850.\end{flushright}
+[Accept, my dearest friend, my best thanks for the instruction concerning the problem of the 8 queens.
+
+If, as soon as 2 queens have received their place in the \(a\) and \(b\) column, only \textls[120]{one} solution is possible, then the number of possible solutions of the problem could perhaps be decided by the number of positions that may be given to the queens in these two columns.
+
+It seems to me that in the \(a\) column one need only consider the positions \(a\,1\), \(a\,2\), \(a\,3\), \(a\,4\), for by rotation of the board through \(180^0\), and mirror image, there corresponds
+\begin{center}\begin{tabular}{lll}
+\(a\,1\) & to the position & \(a\,8\),\\
+\(a\,2\) & & \(a\,7\),\\
+\(a\,3\) & & \(a\,6\),\\
+\(a\,4\) & & \(a\,5\).
+\end{tabular}\end{center}
+Perhaps, however, the queen may not stand in the corners, and then only 3 positions on the \(a\) column would have to be considered.
+
+Each position in the corner immediately excludes 2 positions in the \(b\) column; thus for the position \(a\,1\) 6 cases are to be considered
+\begin{center}\(a\,1\) with \(b\,3\), \(b\,4\), \(b\,5\), \(b\,6\), \(b\,7\), \(b\,8\).\end{center}
+For every other position on \(a\), 3 squares of the \(b\) column are immediately excluded. Namely
+\begin{center}\begin{tabular}{rlll}
+for & \(a\,2\) & there are possible & \(b\,4\), \(b\,5\), \(b\,6\), \(b\,7\), \(b\,8\),\\
+& \(a\,3\) & & \(b\,1\), \(b\,5\), \(b\,6\), \(b\,7\), \(b\,8\),\\
+& \(a\,4\) & & \(b\,1\), \(b\,2\), \(b\,6\), \(b\,7\), \(b\,8\).
+\end{tabular}\end{center}
+\clearpage\SourceLeaf{29}\HistoricalHead{22}{L}{MISCELLANEOUS.}
+This would thus give 21 possible positions of the queens in the first two columns, unless for reasons unknown to me some of them are inadmissible, and, if the corner positions are excluded, 15. There would thus be \(8\times21=168\), or \(8\times15=120\) different solutions of the problem, of which only 21 or 15 are fundamental solutions, from which the others are derived by rotation of the board and mirror image.
+
+If the number 9 which you mention is exclusive, then the positions on the \(a\) and \(b\) column must be subject to restrictions which I do not know but should gladly like to know, provided that the explanation does not cause you trouble.
+
+\noindent .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .
+
+As I think over the chess problem again, I become concerned that something is presupposed in my conclusions which perhaps does not hold. You told me that if one places 2 queens on \(a\,6\), \(b\,4\), no solution other than the one given by you is possible[\begingroup\renewcommand{\thefootnote}{*)}\footnotemark\renewcommand{\thefootnote}{[*)}\footnotetext{Not correct, and also not asserted by \textsc{Gauss}: what is meant is: \(b\,4\), \(d\,5\).]}\endgroup]; but you did not say that for any arbitrary position of the queens in the \(a\) and \(b\) column only \textls[120]{one} solution of the problem is possible. Only if the latter proposition were true do my conclusions seem correct to me; for in every solution of the problem one queen must stand in the \(a\) column, the other in the \(b\) column, in some position; since now for this position (the proposition not set up by you being assumed as correct) the given solution is the only possible one, the number of solutions depends on the various possible positions in the two columns mentioned.
+
+\noindent .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\}
+
+\bigskip\Needspace{8\baselineskip}
+\begin{center}[5.]\end{center}
+\begin{center}\textsc{Gauss} to \textsc{Schumacher}.\end{center}
+\begin{flushright}Göttingen, 27 September 1850.\qquad\end{flushright}
+Since you, my dearest friend, seem to take an interest in the problem of placing the queens on the chessboard, I will add a few more things about it.
+\clearpage\SourceLeaf{30}\HistoricalHead{23}{R}{EIGHT QUEENS PROBLEM.}
+I had remarked in my last letter that of my 76 solutions \SourceUncertain{1}{4} were to be struck out, because I had included an incorrect symmetric one among them. At that time I left it undecided whether a symmetric one is possible: soon afterwards, however, I did succeed in finding a correct symmetric one: it is No.~1 below[\begingroup\renewcommand{\thefootnote}{*}\footnotemark\renewcommand{\thefootnote}{[*)}\footnotetext{Among the posthumous papers there is also a small pencil sketch by \textsc{Gauss} (which comes from the possession of J. B. \textsc{Listing}, representing the mirror image of No.~1.]}\endgroup]:
+
+\begin{center}
+\begin{tikzpicture}[x=0.45cm,y=0.45cm,font=\scriptsize]
+\draw[thick] (0,0) rectangle (30,21.2);
+\draw[thick] (10,0)--(10,21.2);
+\draw[thick] (20,0)--(20,21.2);
+\draw[thick] (0,11)--(30,11);
+\node at (5,21.8) {\textbf{No. 3}};
+\node at (15,21.8) {\textbf{No. 2}};
+\node at (25,21.8) {\textbf{No. 1}};
+\node[fill=white] at (5,11) {\textbf{No. 4}};
+\node[fill=white] at (15,11) {\textbf{No. 5}};
+\node[fill=white] at (25,11) {\textbf{No. 6}};
+\foreach \xo/\yo in {0/12,10/12,20/12,0/1.5,10/1.5,20/1.5}{
+  \draw (\xo+1,\yo) rectangle (\xo+9,\yo+8);
+  \foreach \i in {1,...,7} \draw (\xo+1+\i,\yo)--(\xo+1+\i,\yo+8);
+  \foreach \j in {1,...,7} \draw[densely dashed] (\xo+1,\yo+\j)--(\xo+9,\yo+\j);
+}
+\foreach \xo in {0,10,20}{
+  \foreach \c [count=\k] in {A,B,C,D,E,F,G,H} \node at (\xo+\k+0.5,20.6) {\textbf{\c}};
+  \foreach \c [count=\k] in {A,B,C,D,E,F,G,H} \node at (\xo+\k+0.5,0.8) {\textbf{\c}};
+}
+\foreach \r in {1,...,8}{
+  \node at (0.5,12+\r-0.5) {\textbf{\r}};
+  \node at (29.5,12+\r-0.5) {\textbf{\r}};
+  \node at (0.5,1.5+\r-0.5) {\textbf{\r}};
+  \node at (29.5,1.5+\r-0.5) {\textbf{\r}};
+}
+\foreach \r [count=\c] in {2,5,7,1,3,8,6,4} \draw[thick] (\c+0.5,12+\r-0.5) circle (0.3);
+\foreach \r [count=\c] in {2,5,7,4,1,8,6,3} \draw[thick] (10+\c+0.5,12+\r-0.5) circle (0.3);
+\foreach \r [count=\c] in {3,5,2,8,1,7,4,6} \draw[thick] (20+\c+0.5,12+\r-0.5) circle (0.3);
+\draw[thick] (1.5,1.5+0.5) circle (0.3);
+\draw[thick] (2.5,1.5+2.5) circle (0.3);
+\foreach \r [count=\c] in {1,5,8,6,3,7,2,4} \draw[thick] (10+\c+0.5,1.5+\r-0.5) circle (0.3);
+\foreach \r [count=\c] in {1,6,8,3,7,4,2,5} \draw[thick] (20+\c+0.5,1.5+\r-0.5) circle (0.3);
+\end{tikzpicture}
+
+\smallskip
+{\small Figure 1.}
+\end{center}
+
+That which you, about a prior determination of the total number of solutions under the two assumptions\par
+\indent 1\SourceUncertain{)}{} that, when two queens are placed in an admissible way in the first a[nd] second vertical rows, there is always one, and\par
+\indent 2) \textls[120]{only} One way to place the remaining 6,\par
+\noindent say, namely that, since these positions in the first two rows can be made in 42 ways or, if one excludes the mirror image each time, in 21 ways, there must then be \(8\times21=168\) solutions,\par
+\noindent I cannot accept; rather, \textls[120]{if} those 2 assumptions were correct, \textls[120]{all} solutions would be exhausted by those 42 ways.
+\clearpage\SourceLeaf{31}\HistoricalHead{24}{L}{VARIA.}
+Both assumptions, however, fail to hold.
+
+The first does not, since there are initial positions, as in No. 4, whose completion is impossible. (It would, by the way, be wrong to believe that the queen may not stand on any corner square; No. 5 proves the opposite, as does No. 6.)
+
+The second does not. For there are particular occupations of the first two vertical rows which admit \textls[120]{several} completions of the remaining ones. A remarkable example is contained in solutions 2 and 3, where not only the first two vertical rows but also the 3rd, 6th and 7th are occupied in the \textls[120]{same} way. I could add a second, quite similar example[\begingroup\renewcommand{\thefootnote}{*)}\footnotemark\renewcommand{\thefootnote}{[*)}\footnotetext{Perhaps the solutions 3\ 5\ 2\ 8\ 1\ 7\ 4\ 6\newline\hspace*{\fill}and 3\ 5\ 8\ 4\ 1\ 7\ 2\ 6 are meant, which likewise agree in their occupation in no fewer than five vertical rows.]}\endgroup].
+
+But the most remarkable thing I still have to report is that the setter of the problem (a certain Dr. \textsc{Nau[c]k} somewhere in Thüringen) in No. 377 of the Illustrirte Zeitung of 21 September himself retracted the number 60 he had given earlier and set it at 92, all of which he also had printed. There are, namely, 11 nonsymmetric ones (with 8 variations each) and One symmetric one (with 4 var.). I write down the 12 essentially different ones for you here. You will easily notice that the numbers are merely the numbering of the horizontal rows in which the queen is to be placed in the successive vertical rows:
+\begin{center}
+\begin{tabular}{r@{\qquad}*{8}{c}@{\quad}l}
+(1) & 1 & 5 & 8 & 6 & 3 & 7 & 2 & 4 & is No. 5 above\\
+(2) & 1 & 6 & 8 & 3 & 7 & 4 & 2 & 5 & is No. 6 above\\
+(3) & 2 & 4 & 6 & 8 & 3 & 1 & 7 & 5 & \\
+(4) & 2 & 5 & 7 & 1 & 3 & 8 & 6 & 4 & is No. 3 above\\
+(5) & 2 & 5 & 7 & 4 & 1 & 8 & 6 & 3 & is No. 2 above\\
+(6) & 2 & 6 & 1 & 7 & 4 & 8 & 3 & 5 & \\
+(7) & 2 & 6 & 8 & 3 & 1 & 4 & 7 & 5 & \\
+(8) & 2 & 7 & 3 & 6 & 8 & 5 & 1 & 4 & \\
+(9) & 2 & 7 & 5 & 8 & 1 & 4 & 6 & 3 & \\
+(10) & 3 & 5 & 2 & 8 & 1 & 7 & 4 & 6 & is No. 1 above\\
+(11) & 3 & 5 & 8 & 4 & 1 & 7 & 2 & 6 & \\
+(12) & 3 & 6 & 2 & 5 & 8 & 1 & 7 & 4 & \\
+\end{tabular}
+\end{center}
+\clearpage\SourceLeaf{32}\HistoricalHead{25}{R}{EIGHT QUEENS PROBLEM.}\HistoricalFoot{XII.}{4}
+Mr. \textsc{Nauck} now asserts that besides the 92 (of which these 12 are the core) there are no others; but since he does not state \textls[120]{in what way} he obtained certainty of this, one may well, since he earlier erroneously gave 60, still doubt it for the time being. It is, by the way, not difficult to obtain this certainty by \textls[120]{methodical} trial and error, if one is willing to spend 1 or a couple of hours on it. On a prepared square grid (best, perhaps, if one scratches the lines somewhat deeply into a slate and writes in the \(\bigcirc\) signs with a slate pencil, so that they are easily erased) one can easily go through the necessary trials. Without a slate the mere numbers can also serve for this, in addition to which I remark the following.
+
+The problem can be stated thus. One is to bring the 8 numbers 1. 2. 3. 4. 5. 6. 7. 8 into such an order that
+
+1) if, following the ordered sequence, one increases them resp. by 1. 2. 3. 4. 5. 6. 7. 8, only unequal sums result;
+
+2) that also, if one adds 8. 7. 6. 5. 4. 3. 2. 1 in order, only unequal sums appear.
+
+For example, these sums for solution 1 are:
+
+2. 7. 11. 10. 8. 13. 9. 12 or ord[ered] 2. 7. 8. 9. 10. 11. 12. 13, all unequal;
+
+and 9. 12. 14. 11. 7. 10. 4. 5 or ordered 4. 5. 7. 9. 10. 11. 12. 14, all unequal
+
+The trial and error is now very easy. E.g. I attempt the beginning
+\begin{center}1.\ 3.\ .\ .\ .\ .\ .\ .\end{center}
+\noindent to complete it. By virtue of those two conditions, in the third row there may stand neither 2 nor 4, hence only 5. 6. 7 or 8. Thus the beginnings
+
+\medskip\noindent\(\left.\begin{tabular}{@{}l@{}}1.\ 3.\ 5.\ .\ .\ .\\ 1.\ 3.\ 6.\ .\ .\ .\\ 1.\ 3.\ 7.\ .\ .\ .\\ 1.\ 3.\ 8.\ .\ .\ .\end{tabular}\right\}\)\hspace{.6em}\parbox[c]{.74\textwidth}{must be tested. I begin with 1. 3. 5. By virtue of those conditions, at the 4\,th place there may stand neither 4 nor 6. Thus there remain only 2. 7. 8, or there are to be}
+
+\noindent tested the beginnings:
+
+\medskip\noindent\(\left.\begin{tabular}{@{}l@{}}1.\ 3.\ 5.\ 2\\ 1.\ 3.\ 5.\ 7\\ 1.\ 3.\ 5.\ 8\end{tabular}\right\}\)\hspace{.6em}\parbox[c]{.78\textwidth}{I begin again with 1. 3. 5. 2, where in consequence of those conditions 6 and 7 may not stand at the 5th place.}
+\clearpage\SourceLeaf{33}\HistoricalHead{26}{L}{VARIA.}
+Thus there remain only the beginnings:
+
+\noindent\hspace*{\parindent}\(\left.\begin{tabular}{@{}l@{}}1. 3. 5. 2. 4[\begingroup\renewcommand{\thefootnote}{*)}\footnotemark\endgroup]\\\llap{and }1. 3. 5. 2. 8\end{tabular}\right\}\)\begingroup\renewcommand{\thefootnote}{[*)}\footnotetext{Here \textsc{Gauss} inadvertently has 6 instead of 4.]}\endgroup\ Taking the above conditions into account shows that with the beginning 1. 3. 5. 2. 4[\begingroup\renewcommand{\thefootnote}{*)}\footnotemark\endgroup] there may not stand at the 6th place 6[\begingroup\renewcommand{\thefootnote}{**)}\footnotemark\renewcommand{\thefootnote}{[**)}\footnotetext{Here \textsc{Gauss} consequently has 4 instead of 6.]}\endgroup] 7. 8. This beginning is therefore dropped. Likewise, for the beginning 1. 3. 5. 2. 8 neither 4 nor 6 nor 7 may stand at the 6th place. So this beginning is dropped as well. The beginning 1. 3. 5. 2 is thus inadmissible altogether. One proceeds in the same way with 1. 3. 5. 7 and 1. 3. 5. 8, which both prove to be inadmissible. Consequently the beginning 1. 3. 5 is altogether inadmissible, and one will likewise test 1. 3. 6; 1. 3. 7; 1. 3. 8.
+
+On a suitably prepared square grid the trials go faster. As soon as One place is occupied, say with a \(\oplus\), many of all the remaining 63 places already drop out, which are regarded as cancelled by a sign \(\bigcirc\). If one occupies a second of the remaining ones, again a great number drop out, and one soon gets to the point. either of finding all places occupied partly with \(\oplus\), partly with \(\bigcirc\), or of arriving at a true solution.
+
+One could easily fill 1 or a couple more sheets on these subjects, but one must know when to stop. It is most elegant to clothe the matter in such a way that it belongs to the \textls[120]{complex numbers}. It then reads: one is to find 8 different complex numbers \(a+bi\), such that
+
+1) both \(a\) and \(b\) denote one of the 8 real positive numbers 1. 2. 3. 4. 5. 6. 7. 8,
+
+2) that each value of \(a\) occurs only Once, and likewise each value of \(b\),
+
+3) that the values which \(a+b\) takes for each of those complex numbers are unequal,
+
+4) that likewise the eight values of \(a-b\) are unequal.
+
+The connection of the 8 solutions belonging together can then be represented neatly as follows:
+\clearpage\SourceLeaf{34}\HistoricalHead{27}{R}{EIGHT QUEENS PROBLEM.}\HistoricalFoot{}{4*}
+\[
+\begin{array}{@{}c@{\;}l@{\qquad\qquad}l@{}}
+ & & \hphantom{9-a+{}}\text{Mirror images}\\[2pt]
+\begin{array}{c}\text{by setting it}\\ \text{on the 4 sides of}\\ \text{the square}\end{array}
+& \left\{\begin{array}{@{}l@{}}
+\phantom{9-{}}a+\phantom{(9-{})}bi\\
+\phantom{9-{}}b+(9-a\SourceUncertain{)}{})i\\
+9-a+(9-b)i\\
+9-b+\phantom{(9-{})}ai
+\end{array}\right.
+& \begin{array}{@{}l@{}}
+\phantom{9-{}}a+(9-b)i\\
+\phantom{9-{}}b+\phantom{(9-{})}ai\\
+9-a+\phantom{(9-{})}bi\\
+9-b+(9-a)i
+\end{array}
+\end{array}
+\]
+\noindent Even more elegant is it\SourceUncertain{,}{.} if for \(a\) and \(b\) one chooses not the real positive numbers but the odd positive and negative ones \(-7\)\SourceUncertain{,}{.} \(-5\), \(-3\), \(-1\), \(+1\), \(+3\), \(+5\), \(+7\), in this case the 8 variations are
+\[
+\begin{array}{r|r}
+a+bi & a-bi\\
+b-ai & b+ai\\
+-a-bi & -a+bi\\
+-b+ai & -b-ai.
+\end{array}
+\]
+\noindent One can also say: if One of the complex numbers is \(n\), and its adjunct \(n'\), then all 8 variations are
+
+\medskip
+\noindent\begin{minipage}[t]{.27\linewidth}
+\hfill\(\begin{array}[t]{r@{\qquad}r}
+n & n'\\
+in & in'\\
+-n & -n'\\
+-in & -in'
+\end{array}\)\hspace*{1em}
+\end{minipage}\hfill\begin{minipage}[t]{.69\linewidth}
+Cf. \textit{Theoria Residuorum Biquadraticorum}, Comm. secunda art. 31 [\begingroup\renewcommand{\thefootnote}{*)}\footnotemark\endgroup], which is perfectly intelligible even if one knows nothing whatever of biquadratic residues.
+\end{minipage}
+\begingroup\renewcommand{\thefootnote}{[*)}\footnotetext{Werke II, S. 102/103.]}\endgroup
+
+\medskip
+I must also mention that the special problem in which \(B4\), \(D5\) are to be occupied admits \textls[120]{two} solutions, which follow from Nro. 5 and 11 (of which one need only take the mirror images); the former was the one I had overlooked.\quad .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .
+
+\bigskip\bigskip
+\begin{center}REMARKS.\end{center}
+\begingroup\small
+The »eight queens problem«, the problem of placing eight queens on the chessboard so that none attacks another, was posed for the first time in the year 1848 in the »Schachzeitung« published by the Berlin Chess Society (Bd. III, S. 363) by an unnamed »chess friend« --- i.e. \textsc{Max Bezzel} in Ansbach\begingroup\renewcommand{\thefootnote}{**)}\footnote{According to \textsc{Max Lange}, \textit{Handbuch der Schachaufgaben}, Leipzig 1862, S. 30, Anm. 6.}\endgroup{} ---. At that time, however, this question called forth only two particular solutions (ibid., Bd. IV, 1849, S. 40) and thus awakened no greater interest in the problem.
+
+Anew, and presumably without any knowledge of the earlier occurrence, Dr. \textsc{Nauck} in Schleusingen then posed the same problem two years later (1850), namely in the »Illustrierte Zeitung« (14. Bd., Nr. 361, 1 June 1850, S. 352), where the »problem falling within the domain of mathematics« now came before the eyes of a considerably larger circle of readers, among them also \textsc{Gauss}. With lively zeal the readers par-\par
+\endgroup
+\clearpage\SourceLeaf{35}\HistoricalHead{28}{L}{MISCELLANEOUS.}
+\noindent ticipated in the solution of the problem. To be sure, the complete sequence of all 92 solutions was given by only \textls[120]{one} reader, a man born blind (see ibid., Bd. 15, Nr. 378 of 28 Sept. 1850, S. 207). All these 92 solutions had already been given before by \textsc{Nauck} himself in Nr. 377 (Bd. 15, 21 Sept. 1850, S. 182), whereas when posing the problem he had possessed only 60 solutions. — For more on the literature of the problem see W. \textsc{Ahrens}, \textit{Mathematische Unterhaltungen und Spiele}, Bd. I, 3. Aufl. 1921, S. 212.
+
+An extension of the question to other chessboards of \(n^2\) squares (\(n=4\), 5, 6, 7, 9, 10, 11, 12 .\ .\ .) suggests itself, and for the smaller values of \(n\) indicated the solutions have been determined (see \textsc{Ahrens}, loc. cit., S. 225 ff.).
+
+Regarding the eight »variations« of a solution, which pass into one another by rotations and reflections, of which \textsc{Gauss} speaks in the second of his letters and which under special conditions of symmetry could or can »reduce« to 4, 2 or 1, the following may still be remarked: A reduction to 1 can, of course, — by the nature of the »conditions of the problem« — not actually occur. Rather, the \textls[120]{reflection} must always supply for each solution a further \SourceUncertain{solution}{solution} different from it (\textsc{Ahrens}, loc.\,cit., S. 222 and 249). A reduction of the 8 »variations« to only 2 is likewise not possible in the case of the \textls[120]{ordinary} chessboard — and \textsc{Gauss} indeed considers only this case. On the other hand, for other square boards such »doubly symmetric« solutions, as one \SourceUncertain{could}{could} call these \SourceUncertain{solutions}{solutions} with the »variation« number 2, do very well exist, thus for example already for \(n=4\) and \(n=5\) and perhaps in general for every \(n\equiv\genfrac{}{}{0pt}{}{1}{0}\) mod 4, except \(n=8\) and \(n=9\) (cf. \textsc{Ahrens}, loc. cit., S. 250/251); on the existence of »doubly symmetric« solutions see in particular also the paper of G. \textsc{Pólya} in \textsc{Ahrens}, loc.\,cit., Bd. II (2. Aufl.), S. 370 ff.
+
+The explanations of \textsc{Gauss} in the third of his letters serve in part for the refutation and correction of the preceding, little thought-out developments of \textsc{Schumacher}'s. This part of \textsc{Gauss}'s letter requires no additions of any kind; on the other hand, regarding the other, more significant explanations of \textsc{Gauss} in this letter the following may be remarked: As is well known, the move of the queen in chess represents a combination of the »rook« move and the »bishop«\,-\,move. If, therefore, the requirements of our problem are to be satisfied, both the »rook« attack and the »bishop« attack must be excluded. Now into \textsc{Gauss}'s formulation of the problem (S. 25) — into the notation 1.\ 2.\ 3.\ 4.\ 5.\ 6.\ 7.\ 8 — the impossibility of a »rook« attack is already built in, and therefore for \textsc{Gauss} it can only remain a matter of also excluding the »bishop« attack, for which he gives an arithmetical criterion. An inversely corresponding method, in which, that is, the »bishop« attack is excluded by the choice of notation and in which the procedure now serves to eliminate all cases of »rook« attack as well, was given by S. \textsc{Günther} (»\textit{Zur mathem. Theorie des Schachbretts}«, Arch. f. Math. u. Phys. 56, 1874, S. 281—292).
+
+Finally, one more word about the notation for the squares chosen by \textsc{Gauss} for the purposes of this problem: \(a+bi\) etc.! »How gladly he [\textsc{Gauss}] worked with the »\(i\)««, says \textsc{Stäckel}\begingroup\renewcommand{\thefootnote}{*)}\footnote{P. \textsc{Stäckel}, \textit{C. F. \textsc{Gauss} als Geometer}, Werke X, 2 Abh. IV, S. 69.}\endgroup, »is shown, incidentally, also by his formulation of the problem of the eight queens, in which the squares of the chessboard are denoted by the numbers \(a+ib\) (\(a\), \(b=1\), 2 .\ .\ ., 8)«. It is, to be sure, basically rather immaterial whether one takes the »\(i\)« of this notation of \textsc{Gauss} to be the imaginary unit or only a symbol for separating »row« and »column« notation. In any case, however, \textsc{Gauss}'s notation is, as he himself says, »elegant« and also suited to render valuable services in many special investigations (see \textsc{Ahrens}, loc. cit., Bd. I, S. 221, and Bd. II, 2. Aufl., S. 349).
+
+The figures 3, 4 above deviate from \textsc{Gauss}'s own sketches insofar as \textsc{Gauss} marks the positions of the queens at the vertices of a square grid, whereas here they have been drawn in the usual way in the squares of a chessboard.\hfill\textsc{Ahrens}.
+
+\begin{center}\rule{.3\textwidth}{.4pt}\end{center}
+\clearpage\endgroup

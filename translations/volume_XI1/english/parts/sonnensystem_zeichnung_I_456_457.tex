@@ -1,0 +1,228 @@
+\clearpage\begingroup\setlength{\emergencystretch}{3em}\tolerance=1000
+\SourceLeaf{456}\HistoricalHead{451}{R}{DRAWING OF THE \SourceUncertain{YEAR}{JAHBE} 1822.}\HistoricalFoot{}{57*}
+\begin{center}
+{\LARGE B) (S. 451---480:) \textbf{DRAWINGS AND TABLES}\\
+\textbf{FROM THE POSTHUMOUS PAPERS.}}
+
+\medskip
+{\large {[}I) S. 451---452: GAUSS' DRAWING OF JANUARY 1822 FOR THE GRAPHICAL-COUNTING DETERMINATION OF THE APEX FROM 71 STARS\begingroup\renewcommand{\thefootnote}{*)}\footnotemark\renewcommand{\thefootnote}{[*)}\footnotetext{The \textit{black quadrilateral} \(ABCD\) on the outer celestial sphere at \(79^0\,10'\)---\(30^0\,50'\) (cf. [33], S. 423) is, according to \textsc{Gauss}'s 3rd definition of the apex (last footnote S. 434), \textit{the most probable region for the antapex,} because of the 71 \textsc{Bessel} stars (S. 453---454) \textit{only eleven stars} move away from this quadrilateral on the celestial sphere and the remaining 60 stars approach the quadrilateral, whereas from every point \(N\) of the surface of the celestial sphere lying \textit{outside} the quadrilateral \(ABCD\) \textit{more than eleven stars} move away. \textsc{Gauss} has written into each sub-polygon of his figures S. 451---452 the number (11 to 16) of the \textsc{Bessel} stars moving away from it.]\par [\textsc{Gauss}'s complete drawing is reproduced on S. 452, and indeed re-}\endgroup].}
+\end{center}
+
+\begin{center}
+\begin{tikzpicture}[x=0.0105cm,y=-0.0105cm,line width=0.6pt]
+% hatched regions (vertical hatching)
+\begin{scope}\clip (807,729) -- (1067,550) -- (1287,550) -- (1287,593) -- (1140,735) -- (820,790) -- cycle;
+\foreach \x in {232,238,...,1290} \draw[line width=0.35pt] (\x,540) -- (\x,1620);\end{scope}
+\begin{scope}\clip (678,818) -- (820,790) -- (835,872) -- cycle;
+\foreach \x in {232,238,...,1290} \draw[line width=0.35pt] (\x,540) -- (\x,1620);\end{scope}
+\begin{scope}\clip (1140,735) -- (1287,712) -- (1287,1027) -- (955,913) -- cycle;
+\foreach \x in {232,238,...,1290} \draw[line width=0.35pt] (\x,540) -- (\x,1620);\end{scope}
+\begin{scope}\clip (835,872) -- (955,913) -- (860,1005) -- cycle;
+\foreach \x in {232,238,...,1290} \draw[line width=0.35pt] (\x,540) -- (\x,1620);\end{scope}
+\begin{scope}\clip (232,1368) -- (485,1368) -- (232,1607) -- cycle;
+\foreach \x in {232,238,...,1290} \draw[line width=0.35pt] (\x,540) -- (\x,1620);\end{scope}
+\begin{scope}\clip (929,1368) -- (1057,1368) -- (945,1451) -- cycle;
+\foreach \x in {232,238,...,1290} \draw[line width=0.35pt] (\x,540) -- (\x,1620);\end{scope}
+% the black quadrilateral ABCD
+\fill[black] (820,790) -- (835,872) -- (955,913) -- (1140,735) -- cycle;
+% frame
+\draw[dashed] (232,550) rectangle (1287,1607);
+% the great circles of the stars
+\draw (232,665) -- (1287,1027);   % tau Cygni
+\draw (232,897) -- (1287,712);    % 3 Cygni
+\draw (232,1125) -- (1067,550);   % mu Herculis
+\draw (237,1607) -- (1287,593);   % x Herculis
+\draw (773,550) -- (975,1607);    % m Tauri
+\draw (232,1368) -- (1287,1368);  % w Herculis
+\draw (735,1607) -- (1287,1198);  % b Aquilae
+% combs beside the lines
+\begin{scope}[shift={(478,722)},rotate=-19]\foreach \i in {-8,...,8} \draw (\i*7,-27) -- (\i*7,27);\end{scope}
+\begin{scope}[shift={(410,880)},rotate=10]\foreach \i in {-8,...,8} \draw (\i*7,-20) -- (\i*7,20);\end{scope}
+\begin{scope}[shift={(392,1037)},rotate=34.5]\foreach \i in {-8,...,8} \draw (\i*7,-25) -- (\i*7,25);\end{scope}
+\begin{scope}[shift={(660,1170)},rotate=44]\foreach \i in {-9,...,8} \draw (\i*7,-27) -- (\i*7,27);\end{scope}
+\begin{scope}[shift={(918,1190)},rotate=-79]\foreach \i in {-10,...,10} \draw (\i*6,-27) -- (\i*6,27);\end{scope}
+\begin{scope}[shift={(675,1390)}]\foreach \i in {-9,...,9} \draw (\i*7,-18) -- (\i*7,18);\end{scope}
+\begin{scope}[shift={(1165,1250)},rotate=36.5]\foreach \i in {-8,...,8} \draw (\i*7,-25) -- (\i*7,25);\end{scope}
+% names of the stars
+\node[font=\sffamily\large,rotate=-19] at (455,772) {$\tau$\,Cygni};
+\node[font=\sffamily\large,rotate=10] at (392,845) {3\,Cygni};
+\node[font=\sffamily\large,rotate=34.5] at (370,1008) {$\mu$\,Herculis};
+\node[font=\sffamily\large,rotate=44] at (690,1215) {\SourceUncertain{x}{$\chi$}\,Herculis};
+\node[font=\sffamily\large,rotate=-79] at (860,1195) {m Tauri};
+\node[font=\sffamily\large] at (672,1340) {w\,Herculis};
+\node[font=\sffamily\large,rotate=36.5] at (1182,1300) {b\,Aquilae};
+\draw[-stealth,line width=0.9pt] (793,1308) -- (793,1428);
+% the points A, B, C, D
+\foreach \p in {(820,790),(835,872),(955,913),(1140,735)} \draw[fill=white] \p circle[radius=0.045cm];
+\node[font=\bfseries\Large] at (843,765) {A};
+\node[font=\bfseries\Large] at (812,895) {B};
+\node[font=\bfseries\Large] at (958,950) {C};
+\node[font=\bfseries\Large] at (1162,722) {D};
+% the counts in the regions
+\node[font=\sffamily\Large] at (882,598) {13};
+\node[font=\sffamily\Large] at (585,660) {14};
+\node[circle,draw,fill=white,inner sep=0.6pt,font=\sffamily\large] at (1072,660) {12};
+\node[font=\sffamily\Large] at (1248,682) {13};
+\node[font=\sffamily\Large] at (333,768) {15};
+\node[font=\sffamily\Large] at (787,772) {13};
+\node[circle,draw,fill=white,inner sep=0.6pt,font=\sffamily\large] at (790,826) {12};
+\node[circle,draw,fill=white,inner sep=0.6pt,font=\sffamily\large] at (940,838) {11};
+\node[circle,draw,fill=white,inner sep=0.6pt,font=\sffamily\large] at (1170,875) {12};
+\node[font=\sffamily\Large] at (338,945) {14};
+\node[circle,draw,fill=white,inner sep=0.6pt,font=\sffamily\large] at (885,933) {12};
+\node[font=\sffamily\Large] at (540,1095) {13};
+\node[font=\sffamily\Large] at (1073,1118) {13};
+\node[font=\sffamily\Large] at (780,1248) {14};
+\node[font=\sffamily\Large] at (1250,1335) {14};
+\node[circle,draw,fill=white,inner sep=0.6pt,font=\sffamily\large] at (310,1448) {12};
+\node[circle,draw,fill=white,inner sep=0.6pt,font=\sffamily\large] at (965,1405) {12};
+\node[font=\sffamily\Large] at (622,1488) {13};
+\node[font=\sffamily\Large] at (1133,1498) {13};
+\node[font=\sffamily\Large] at (895,1558) {14};
+% the quarters of the sky
+\node[font=\sffamily\Large] at (768,520) {NORTH};
+\node[font=\sffamily\Large] at (785,1662) {SOUTH};
+\node[font=\sffamily\Large,rotate=90] at (203,1090) {WEST};
+\node[font=\sffamily\Large,rotate=90] at (1307,1085) {EAST};
+% scale of declination
+\draw[-stealth] (1345,1363) -- (1345,548);
+\foreach \y in {598,853,1108,1363} \draw[fill=white] (1345,\y) circle[radius=0.045cm];
+\node[font=\sffamily,anchor=west] at (1352,598) {-\,30\textdegree};
+\node[font=\sffamily,anchor=west] at (1352,853) {-\,31\textdegree};
+\node[font=\sffamily,anchor=west] at (1352,1108) {-\,32\textdegree};
+\node[font=\sffamily,anchor=west] at (1352,1363) {-\,33\textdegree};
+\draw[-stealth] (1328,668) -- (1328,612);
+\node[font=\sffamily\small,rotate=90] at (1322,757) {Declin};
+% scale of right ascension
+\draw[-stealth] (693,1698) -- (1265,1698);
+\foreach \x in {693,910,1123} \draw[fill=white] (\x,1698) circle[radius=0.045cm];
+\node[font=\sffamily] at (700,1728) {78\textdegree};
+\node[font=\sffamily] at (913,1728) {79\textdegree};
+\node[font=\sffamily,anchor=west] at (1100,1728) {80\textdegree\ A.R.};
+\end{tikzpicture}
+
+\smallskip
+Figure 8.
+\end{center}
+\clearpage\SourceLeaf{457}\HistoricalHead{452}{L}{MOTION OF THE SOLAR SYSTEM. PART B: TABLES.}
+\begingroup\renewcommand{\thefootnote}{}\footnotetext{\hspace*{-1.8em}duced to half the scale and provided with some explanatory additions by the editor; the square portion of \textsc{Gauss}'s drawing shown enlarged in Fig. 8, S. 451 is made recognizable by the editor by a frame in Fig. 9, S. 452 in its upper left quadrant.]}\endgroup
+\begin{center}
+\begin{tikzpicture}[x=0.85cm,y=0.85cm,font=\sffamily\footnotesize]
+\def\Hatch{\foreach \hx in {0,0.06,...,13.56} \draw[line width=0.3pt] (\hx,0)--(\hx,13.57);}
+\tikzset{comb/.pic={\draw[line width=0.4pt] (-0.45,0)--(0.45,0); \foreach \t in {-0.45,-0.40,...,0.46} \draw[line width=0.4pt] (\t,0)--(\t,0.22);}}
+\coordinate (mT1) at (2.05,13.57); \coordinate (mT2) at (4.55,0);
+\coordinate (xH1) at (0,6.00); \coordinate (xH2) at (8.10,13.57);
+\coordinate (mu1) at (0,7.45); \coordinate (mu2) at (9.28,13.57);
+\coordinate (bA1) at (0,5.45); \coordinate (bA2) at (11.33,13.57);
+\coordinate (cC1) at (0,8.68); \coordinate (cC2) at (13.55,10.83);
+\coordinate (tC1) at (0,10.00); \coordinate (tC2) at (13.55,5.07);
+\coordinate (aA1) at (0,0.45); \coordinate (aA2) at (13.55,11.72);
+\coordinate (wH1) at (0,7.85); \coordinate (wH2) at (13.55,7.85);
+\coordinate (vV1) at (0,5.33); \coordinate (vV2) at (13.55,5.63);
+\coordinate (pC1) at (3.17,0); \coordinate (pC2) at (13.55,9.02);
+\coordinate (eE1) at (0,3.58); \coordinate (eE2) at (13.55,2.10);
+\coordinate (zH1) at (0,6.08); \coordinate (zH2) at (10.45,0);
+% hatched regions (12)
+\begin{scope}\clip (intersection of xH1--xH2 and mu1--mu2) -- (intersection of mu1--mu2 and cC1--cC2) -- (intersection of xH1--xH2 and cC1--cC2) -- cycle; \Hatch\end{scope}
+\begin{scope}\clip (intersection of cC1--cC2 and tC1--tC2) -- (intersection of cC1--cC2 and bA1--bA2) -- (intersection of tC1--tC2 and bA1--bA2) -- cycle; \Hatch\end{scope}
+\begin{scope}\clip (intersection of wH1--wH2 and tC1--tC2) -- (intersection of wH1--wH2 and aA1--aA2) -- (intersection of tC1--tC2 and aA1--aA2) -- cycle; \Hatch\end{scope}
+\begin{scope}\clip (intersection of vV1--vV2 and mT1--mT2) -- (intersection of vV1--vV2 and aA1--aA2) -- (intersection of mT1--mT2 and aA1--aA2) -- cycle; \Hatch\end{scope}
+\begin{scope}\clip (0,7.85) -- (intersection of wH1--wH2 and xH1--xH2) -- (0,6.00) -- cycle; \Hatch\end{scope}
+% black region (11)
+\fill (intersection of mT1--mT2 and cC1--cC2) -- (intersection of xH1--xH2 and cC1--cC2) -- (intersection of mT1--mT2 and xH1--xH2) -- cycle;
+% the twelve lines
+\foreach \a in {mT,xH,mu,bA,cC,tC,aA,wH,vV,pC,eE,zH} \draw[line width=0.5pt] (\a1)--(\a2);
+% frame, dashed lines, dashed square
+\draw[line width=0.7pt] (0,0) rectangle (13.55,13.57);
+\draw[dashed] (6.77,13.57)--(6.77,-0.1);
+\draw[dashed] (0,6.82)--(13.55,6.82);
+\draw[dashed] (1.58,7.33) rectangle (3.90,9.67);
+% intersection marks in the small square
+\foreach \p in {(2.88,9.15),(2.92,8.98),(3.18,8.88),(3.60,9.24)} \draw[fill=white] \p circle (0.05);
+% combs
+\pic[rotate=-80] at (2.40,12.20) {comb};
+\pic[rotate=43] at (7.30,12.88) {comb};
+\pic[rotate=33] at (8.40,12.88) {comb};
+\pic[rotate=36] at (9.00,12.00) {comb};
+\pic[rotate=9] at (9.63,10.15) {comb};
+\pic[rotate=40] at (10.40,9.30) {comb};
+\pic[rotate=0] at (10.50,7.70) {comb};
+\pic[rotate=-20,scale=1.2] at (9.40,6.80) {comb};
+\pic[rotate=1] at (8.03,5.30) {comb};
+\pic[rotate=41] at (8.10,4.55) {comb};
+\pic[rotate=-6] at (9.68,2.60) {comb};
+\pic[rotate=-32] at (8.75,1.05) {comb};
+% star labels
+\node[rotate=-80] at (2.08,12.10) {m Tauri};
+\node[rotate=43] at (7.55,12.55) {$x$ Herculis};
+\node[rotate=33] at (8.35,13.25) {$\mu$ Herculis};
+\node[rotate=36] at (9.20,11.75) {b Aquilae};
+\node[rotate=9] at (9.55,10.35) {3 Cygni};
+\node[rotate=40] at (10.65,9.25) {$\alpha$ Aquilae};
+\node at (10.48,8.03) {w Herculis};
+\node[rotate=-22] at (9.25,6.40) {$\tau$ Cygni};
+\node at (7.95,5.70) {33 Virginis};
+\node[rotate=41] at (8.25,4.60) {$\pi$ Cancri};
+\node[rotate=-5] at (9.48,2.32) {12 Eridani};
+\node[rotate=-32] at (8.45,0.90) {$\xi$ Herculis};
+% region numbers
+\foreach \x/\y/\n in {1.13/11.63/14, 4.20/11.90/13, 7.38/11.45/13, 11.33/11.92/14, 8.25/13.37/14, 13.20/11.08/15, 0.80/9.35/15, 8.00/9.00/13, 12.05/9.10/14, 0.73/8.34/14, 1.97/8.24/13, 2.78/8.12/14, 3.39/8.37/13, 4.38/8.13/14, 13.17/8.27/15, 2.45/7.60/13, 4.96/7.12/13, 9.85/7.32/13, 2.57/6.54/14, 8.02/6.38/14, 12.20/6.52/14, 0.55/5.55/15, 10.47/5.83/15, 13.25/5.42/13, 3.03/4.92/13, 1.68/4.14/14, 5.91/4.35/13, 10.52/4.02/14, 3.75/3.37/15, 4.27/3.37/14, 1.12/2.55/15, 4.88/2.40/15, 2.77/1.50/16, 5.92/1.38/16, 10.80/1.30/15} \node[font=\sffamily\small\bfseries] at (\x,\y) {\n};
+\foreach \x/\y/\n in {0.20/7.72/13, 0.23/5.80/14} \node[font=\sffamily\scriptsize] at (\x,\y) {\n};
+% numbers with arrows
+\node[font=\sffamily\scriptsize] at (2.45,9.40) {13}; \draw[->] (2.62,9.32)--(2.78,9.18);
+\node[font=\sffamily\scriptsize] at (2.55,8.72) {12}; \draw[->] (2.70,8.74)--(2.86,8.82);
+\node[font=\sffamily\small\bfseries] at (3.62,7.58) {12}; \draw[->] (3.42,7.70)--(3.20,7.86);
+\node[font=\sffamily\small\bfseries] at (3.38,3.70) {13}; \draw[->] (3.60,3.75)--(3.85,3.80);
+\node[font=\sffamily\small\bfseries] at (5.90,3.25) {14}; \draw[->] (5.95,3.05)--(6.08,2.75);
+% circled numbers
+\foreach \x/\y in {3.40/9.45, 3.65/8.98, 0.78/7.28, 7.88/7.55, 4.35/4.85} \node[circle,draw,fill=white,inner sep=0.8pt,font=\sffamily\small\bfseries] at (\x,\y) {12};
+\node[circle,draw=white,text=white,fill=black,inner sep=0.5pt,font=\sffamily\scriptsize\bfseries] at (3.10,9.03) {11};
+% declination marks on the dashed line
+\foreach \y in {12.70,9.67,3.75,0.70} \draw[fill=white] (6.77,\y) circle (0.08);
+\node[left] at (6.69,12.70) {$-25^0$};
+\node[right] at (6.85,9.67) {$-30^0$};
+\node[left] at (6.69,3.75) {$-40^0$};
+\node[left] at (6.69,0.70) {$-45^0$};
+\node at (5.85,6.68) {$-35^0$}; \draw[->] (6.20,6.70)--(6.55,6.72);
+% P
+\draw[line width=0.8pt] (6.77,6.82) circle (0.2); \draw[fill=white] (6.77,6.74) circle (0.08);
+\node[font=\rmfamily\large\bfseries] at (6.55,7.12) {P};
+% N
+\node[font=\rmfamily\Large\bfseries] at (12.15,4.25) {N};
+\draw (12.18,3.85) circle (0.07); \fill (12.18,3.85) circle (0.025);
+\draw[->] (11.93,1.65)--(12.08,2.90);
+% frame labels
+\node[font=\sffamily\normalsize] at (6.77,13.88) {NORTH};
+\node[font=\sffamily\normalsize] at (7.25,-0.38) {SOUTH};
+\node[rotate=90,font=\sffamily\normalsize\bfseries] at (-1.15,6.82) {WEST};
+\node[rotate=90] at (-0.78,6.82) {Herculis};
+\node at (-0.50,6.80) {$\left\{\vcenter{\hbox{\rule{0pt}{2.0cm}}}\right.$};
+\node at (-0.22,7.85) {w};
+\node at (-0.22,7.38) {$\mu$};
+\node at (-0.22,6.15) {$\xi$};
+\node at (-0.22,5.80) {$x$};
+\node[rotate=-90,font=\sffamily\normalsize\bfseries] at (13.95,6.82) {EAST};
+% right ascension scale
+\foreach \x in {1.18,3.68,6.13,8.57,11.02} \draw[line width=0.7pt] (\x,0)--(\x,0.18);
+\node at (1.18,-0.32) {$75^0$};
+\node at (3.68,-0.32) {$80^0$};
+\node at (6.13,-0.32) {$85^0$};
+\node at (8.57,-0.32) {$90^0$};
+\node at (11.02,-0.32) {$95^0$};
+\draw[->,line width=0.6pt] (11.45,-0.32)--(12.05,-0.32);
+\node at (12.45,-0.32) {A.R.};
+\node at (13.55,-0.32) {$100^0$};
+\end{tikzpicture}
+
+Figure 9 [\begingroup\renewcommand{\thefootnote}{*)}\footnotemark\renewcommand{\thefootnote}{[*)}\footnotetext{On this \textit{graphical counting method of determining the antapex} cf. the following \textit{passages in the letters}:\\
+\hspace*{1.5em}\begin{tabular}{@{}l@{\ }r@{\ }l@{\ }l@{}}
+\textsc{Gauss}, text of the letter, S. 422 middle, & 22.—23. January & 1822 & (3rd apex letter),\\
+\textsc{Gauss}, [33] and [33\,a], S. 423—424, & 29. January & 1822 & (4th apex letter),\\
+\textsc{Gauss}, [42] and [43], S. 435, & 16. February & 1838 & (to \textsc{Argelander}),\\
+Criticism by \textsc{Encke}, S. 445—446, & & 1847, & \\
+\textsc{Gauss}'s reply, S. 446—447, & 27. October & 1847, & \\
+(v. \textsc{Humboldt}), [66], S. 450, & & 1850; &
+\end{tabular}\\
+further the \textit{Explanations} S. 451 and in note 34) in Part C at the end of this section.]}\endgroup].
+\end{center}
+\clearpage\endgroup

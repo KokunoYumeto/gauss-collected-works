@@ -1,0 +1,164 @@
+\clearpage\begingroup\setlength{\emergencystretch}{3em}\tolerance=1000
+\SourceLeaf{56}\NoSourceHead\HistoricalFoot{XII.}{7}
+\begin{center}{\large\textbf{10. Three Notes on the Calculus of Variations.}}\end{center}
+\begin{center}[1.]\end{center}
+\noindent\rule{\textwidth}{.4pt}
+\begin{center}\small [From Handbuch 16, Bb, Dedicated to the Astronomical Sciences, November 1801, S. 107.]\end{center}
+\noindent\rule{\textwidth}{.4pt}
+
+\begin{center}\textls[120]{The homogeneous body of greatest attraction.}\end{center}
+One easily \SourceUncertain{sees}{übersicht} that every particle on its surface must contribute an equally strong attraction. Hence the body arises by rotation of a curve whose equation
+\[
+\frac{\cos u}{rr}=\frac{1}{A^2}\,\mbox{[\begingroup\renewcommand{\thefootnote}{*)}\footnotemark\endgroup]}.
+\]
+\begingroup\renewcommand{\thefootnote}{[*)}\footnotetext{In the manuscript the constant appearing to the right of the equals sign is denoted by \(A\); but if one wishes to remain in agreement with the following formulas for the mass and the attraction, one must make the change of notation introduced in the text.]}\endgroup
+\begin{center}
+\begin{tabular}{@{}r@{}l|c@{}l@{}}
+\multicolumn{2}{@{}l|}{Hence, the dens[ity] being set \(=1\),} & \multicolumn{2}{l@{}}{\ for the sphere of radius \(r\)}\\
+the mass of this body \(=\) & \(\dfrac{4\pi A^3}{15}\) & \(\dfrac{4\pi r^3}{3}\) & \\[1ex]
+the attraction \(=\) & \(\dfrac{4\pi A}{5}\) & \(\dfrac{4\pi r}{3}\) & \ at the surface.
+\end{tabular}
+\end{center}
+\noindent If, therefore, the masses are equal, then \(r=A\sqrt[3]{\tfrac{1}{5}}\), and the attractions are in the ratio \(3\sqrt[3]{5}:5\) or \(3:\sqrt[3]{25}=\sqrt[3]{\tfrac{27}{25}}:1=1{,}025985\)[\begingroup\renewcommand{\thefootnote}{**)}\footnotemark\renewcommand{\thefootnote}{[**)}\footnotetext{Cf. the statement in the \textit{Principia generalia theor. fig. fluid. etc.} 1829, Werke V, S. 31 footnote.]}\endgroup].
+
+If one calls \(a\) the semi-major axis of a spheroid and \(a\cos\varphi\) the semi-minor one, then
+\begin{align*}
+\text{Attraction of the spheroid at the pole}&=\frac{4\pi a\cos\varphi^2}{\sin\varphi^3}(\mathrm{tg}\,\varphi-\varphi)\\
+\text{Mass}&=\frac{4\pi}{3}a^3\cos\varphi.
+\end{align*}
+\noindent The radius \(r\) of the sphere which has the same mass thus becomes \(=a\sqrt[3]{\cos\varphi}\), and the attraction of the sphere \(=\tfrac{4}{3}a\pi\sqrt[3]{\cos\varphi}\). Hence, the latter attraction being \(=1\)
+\clearpage\SourceLeaf{57}\HistoricalHead{50}{L}{MISCELLANEOUS.}
+\noindent set, that of the spheroid becomes
+\[
+=\frac{3\cos\varphi^{\frac{5}{3}}}{\sin\varphi^3}\,(\mathrm{tg}\,\varphi-\varphi).
+\]
+\noindent This expression becomes a maximum when
+\[
+\varphi=\frac{9\,\mathrm{tg}\,\varphi+2\,\mathrm{tg}\,\varphi^3}{9+5\,\mathrm{tg}\,\varphi^2},\quad\text{hence for }\varphi=43^0\,59'\,2'',
+\]
+\noindent and that value itself
+\[
+=\frac{\mathrm{secans}\,\varphi^{\frac{4}{3}}}{1+\frac{5}{9}\,\mathrm{tg}\,\varphi^2}=1{,}02204.
+\]
+A similar investigation is said to have been carried out by Mr. \textsc{Playfair} in Vol. VI of the Transactions of the Royal Society of Edinburgh (1812) [S. 187 to 243], see the Göttinger Gel. Anz. for 1818, p. 860[\begingroup\renewcommand{\thefootnote}{*)}\footnotemark\renewcommand{\thefootnote}{[*)}\footnotetext{The last paragraph appears to be a later addition, since the handwriting is different and the ink darker. The title of the paper presented by J. \textsc{Playfair} on 5 Jan. 1807 reads: \textit{Of the solids of greatest attraction, or those wich, among all the solids that have certain properties, attract with the greatest force in a given direction.}]}\endgroup].
+
+\bigskip\Needspace{12\baselineskip}
+\begin{center}[2.]\end{center}
+\begin{center}\rule{12em}{0.4pt}\\[2pt]{\small [From Handbuch 21, Bf, S. 48.]}\\[-2pt]\rule{12em}{0.4pt}\end{center}
+\begin{center}\textls[200]{On the calculus of variations.}\end{center}
+It is required that
+\[
+\int n\,ds=\int n\surd(1+pp)\,dx
+\]
+\noindent become a minimum, where
+\[
+p=\frac{\partial y}{\partial x},\qquad ds=\surd(\partial x^2+\partial y^2).
+\]
+\noindent The variation of it is
+\[
+\begin{aligned}
+&\int\Big\{\partial x\Big(\frac{\partial n}{\partial y}\Big)\surd(1+pp)\,\delta y+\frac{np}{\surd(1+pp)}\,\partial\delta y\Big\}=\int\Big\{\partial x\Big(\frac{\partial n}{\partial y}\Big)\frac{\delta y}{\cos\varphi}+n\sin\varphi\,\partial\delta y\Big\}\\
+&\quad=n\sin\varphi\,.\,\delta y+\int\Big(\partial x\Big(\frac{\partial n}{\partial y}\Big)\frac{\delta y}{\cos\varphi}-n\cos\varphi\,.\,\partial\varphi\,.\,\delta y-\sin\varphi\,.\,\delta y\Big(\frac{\partial n}{\partial x}\Big)\partial x\\
+&\hspace{14em}-\sin\varphi\,.\,\delta y\Big(\frac{\partial n}{\partial y}\Big)\partial y\Big)\\
+&\quad=n\sin\varphi\,.\,\delta y+\int\partial x\,.\,\delta y\Big\{\Big(\frac{\partial n}{\partial y}\Big)\frac{1}{\cos\varphi}-n\cos\varphi\cdot\frac{\partial\varphi}{\partial x}-\sin\varphi\cdot\Big(\frac{\partial n}{\partial x}\Big)-\Big(\frac{\partial n}{\partial y}\Big)\frac{\sin\varphi^2}{\cos\varphi}\Big\}\\
+&\quad=n\sin\varphi\,.\,\delta y+\int\partial x\,.\,\delta y\Big\{\Big(\frac{\partial n}{\partial y}\Big)\cos\varphi-\Big(\frac{\partial n}{\partial x}\Big)\sin\varphi-n\cos\varphi\cdot\frac{\partial\varphi}{\partial x}\Big\}
+\end{aligned}
+\]
+\clearpage\SourceLeaf{58}\HistoricalHead{51}{R}{ON THE CALCULUS OF VARIATIONS.}\HistoricalFoot{}{7*}
+\noindent The condition of the minimum therefore requires that
+\[
+\left(\frac{\partial n}{\partial y}\right)\cos\varphi-\left(\frac{\partial n}{\partial x}\right)\sin\varphi=n\cos\varphi\cdot\frac{\partial\varphi}{\partial x}=\frac{n\,\partial\varphi}{\partial s}
+\]
+\noindent hold.
+
+\bigskip\Needspace{8\baselineskip}
+\begin{center}[3.]\end{center}
+\begin{center}\rule{8em}{.4pt}\\[.3ex]{\small [Single slip of paper].}\\[-.6ex]\rule{8em}{.4pt}\end{center}
+
+\indent\textbf{Problem.}
+
+\indent Between two given points a curved line is to be drawn\\
+\hspace*{2\parindent}1) of given length \(=S\),\\
+\hspace*{2\parindent}2) with given directions of the tangents at the initial and end points,\\
+\hspace*{2\parindent}3) of such a nature that the integral
+\[
+\int_0^S\frac{ds}{\rho\rho}
+\]
+\noindent become a minimum.
+
+\noindent\hspace*{4\parindent}\begin{tabular}{@{}r@{\ }l@{}}
+\(\rho\) & here denotes the radius of curvature,\\
+\(ds\) & an element of length.
+\end{tabular}
+
+\medskip
+\indent\textbf{Solution.}
+
+\indent We call
+
+\noindent\hspace*{4\parindent}\begin{tabular}{@{}r@{\ }l@{}}
+\(x,\ y\) & the coordinates of an arbitrary point of the curve\\
+\(s\) & the length of the curve up to this point,\\
+\(\varphi\) & the angle which the element \(ds\) makes with the axis of the \(x\).
+\end{tabular}
+
+\indent We thus have
+\[
+\rho=\frac{ds}{d\varphi},
+\]
+\[
+\delta\int\frac{ds}{\rho\rho}=\delta\int\left(\frac{d\varphi}{ds}\right)^2ds=2\int\frac{d\varphi}{ds}\,d\delta\varphi=2\,\delta\varphi\,\frac{d\varphi}{ds}-2\int\delta\varphi\,\frac{dd\varphi}{ds^2}\,ds.
+\]
+\noindent Further,
+\[
+\begin{array}{r@{\;=\;}l@{\qquad}r@{\;=\;}l}
+x & \int\cos\varphi\,.\,ds & \delta x & -\int\delta\varphi\sin\varphi\,.\,ds\\[1ex]
+y & \int\sin\varphi\,.\,ds & \delta y & \phantom{-}\int\delta\varphi\cos\varphi\,.\,ds.
+\end{array}
+\]
+\clearpage\SourceLeaf{59}\HistoricalHead{52}{L}{MISCELLANEOUS.}
+From the prescribed conditions it thus follows easily that
+\[
+\frac{dd\varphi}{ds^2}+A\cos\varphi+B\sin\varphi=0
+\]
+\noindent must hold, where \(A\), \(B\) denote constants. By integration there also follows from this
+\[
+\frac{1}{\rho}=\frac{d\varphi}{ds}=-Ax-By-C.
+\]
+Here one can choose the arbitrary position of the abscissas so that \(A=0\), \(C=0\) and \(B\) positive. Hence
+\[
+\frac{1}{\rho}=\frac{d\varphi}{ds}=[-]\,By=\frac{\sin\varphi\,.\,d\varphi}{\sin\varphi\,.\,ds}=\frac{\sin\varphi\,.\,d\varphi}{dy}
+\]
+\noindent or
+\[
+\cos\varphi=\tfrac12Byy+\cos2\theta,
+\]
+\noindent where \(\cos2\theta\) is a constant. This equation shows that \(y\) may not exceed the limits
+\[
+\pm\sqrt{\frac{2-2\cos2\theta}{B}}=\pm\frac{2\sin\SourceUncertain{\theta}{0}}{\surd B}
+\]
+\noindent just as \(\varphi\) may not exceed the limits \(\pm2\theta\). We may therefore introduce a new variable \(u\) such that
+
+\noindent\hspace*{2em}1)\hfill\(\sin\tfrac12\varphi=\cos u\,.\,\sin\theta.\)\hfill\null
+
+\noindent This gives
+
+\noindent\hspace*{2em}2)\hfill\(\displaystyle y=\frac{2}{\sqrt{B}}\sin\SourceUncertain{\theta}{0}\,.\,\sin u\)\hfill\null
+\[
+ds=[-]\,\frac{d\varphi}{2\surd B\sin\SourceUncertain{\theta}{0}\,.\,\sin u}=\frac{du}{\surd B\cos\frac12\varphi}=\frac{du}{\sqrt{B}\,\surd(1-\sin\theta^2\cos u^2)}
+\]
+\[
+dx=\cos\varphi\,.\,ds=\frac{(1-2\cos u^2\sin\theta^2)\,du}{\sqrt{B}\,\surd(1-\sin\theta^2\cos u^2)}.
+\]
+
+\bigskip
+\begin{center}REMARK.\end{center}
+{\small
+The three notes printed above probably date from the time around 1825. \textsc{Gauss} probably made the addition to [1.] relating to \textsc{Playfair} when he wrote the \textit{Principia generalia}; for the footnote Werke V, S. 31 cited above on S. 49 begins with the word »Constat«, which can only refer to \textsc{Playfair}'s work.
+
+A detailed analysis of the three notes printed above is given by O. \textsc{Bolza} in the essay \textit{Gauss und die Variationsrechnung}, Werke X, 2, Essay 5, Part IV, S. 84 ff.
+
+\hfill\textsc{Schlesinger}.\par}
+
+\begin{center}\rule{.3\textwidth}{.4pt}\end{center}
+\clearpage\endgroup

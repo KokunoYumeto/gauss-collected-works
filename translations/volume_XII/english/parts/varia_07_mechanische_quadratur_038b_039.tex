@@ -1,0 +1,39 @@
+\clearpage\begingroup\setlength{\emergencystretch}{3em}\tolerance=1000
+\hypertarget{native-38b}{}\HistoricalHead{31}{R}{INTERPOLATION. MECHANICAL QUADRATURE.}
+\begin{center}\textbf{7. Mechanical quadrature}[\begingroup\renewcommand{\thefootnote}{*)}\footnotemark\renewcommand{\thefootnote}{[*)}\footnotetext{Cf. on this the essays \textit{Über mechanische Quadratur} (1837) and \textit{Über die Cotesischen Integrations-Faktoren} (1863) by J. F. \textsc{Encke} in the Berliner Astronomisches Jahrbuch, Gesammelte Abhandlungen von J. F. \textsc{Encke}, I, S. 21—60, and 100—124 respectively, the first of which is introduced by the author with the following words (loc. cit., S. 21, footnote): »During my stay in Göttingen in the year 1812, Court Councilor \textsc{Gauss} entrusted to me the computation of the special perturbations of Pallas, and for this purpose derived for me his methods and formulas, which he had been using for a long time. At that time he intended to make something known on this subject himself, and reserved this explanation for himself. Now that, unfortunately, the prospect of a separate work by \textsc{Gauss} seems as good as vanished, owing to his many other important investigations, he has permitted me to publish here what I have taken from his lectures for the subsequent frequent application to comets and small planets. . . .«]}\endgroup].\end{center}
+\begin{center}\small[Briefwechsel zwischen \textsc{Gauss} und \textsc{Bessel}, Berlin 1885, S. 228, 230.]\end{center}
+
+\begin{center}\textsc{Bessel} to \textsc{Gauss}.\quad Königsberg, 10 January 1816.\end{center}
+\noindent\hspace*{\parindent}\{. . . . Allow me a question, dear \textsc{Gauss}! — it is clear that by the \textsc{Cotes}ian formulas one always obtains more accuracy the more ordinates one assumes between \textls[120]{two given ones}; — but this does not always hold if the outer ones move apart through the increase in the number of those lying between them; — or, if the ordinates once have fixed intervals, it will often be more advantageous to combine fewer of them with one another than more. — Can a \textls[120]{definite rule} be given for this? . . .\}
+
+\bigskip
+\begin{center}\textsc{Gauss} to \textsc{Bessel}.\quad Göttingen, 27 January 1816.\end{center}
+\noindent\hspace*{\parindent}. . . . Integration by approximation at \textls[120]{fixed} intervals I have always carried out, in my first perturbation computations on Pallas, in the following
+\clearpage\SourceLeaf{39}\HistoricalHead{32}{L}{VARIA.}
+\noindent form
+\begin{center}
+Sequences of differences\\[4pt]
+\begin{tabular}{l|c|c|c|c|c|l}
+\hline
+\multicolumn{1}{l|}{} & I & II & III & IV & V & \\[10pt]
+$\varphi(x-2)$ & & & & & & \\
+ & $*$ & & & & & \\
+$\varphi(x-1)$ & & $*$ & & & & \\
+ & $*$ & & $*$ & & & \\
+$\varphi x$ & & $*$ & & $*$ & & \\
+ & $A$ & & $B$ & & $C$ & etc. \\
+$\varphi(x+1)$ & & $*$ & & $*$ & & \\
+ & $*$ & & $*$ & & & \\
+$\varphi(x+2)$ & & & & & & \\
+\end{tabular}
+\end{center}
+\begin{align*}
+&\int\varphi x\,dx=fx\\
+&f(x+\tfrac{1}{2})=\Sigma x+\frac{1}{24}A-\frac{17}{5760}B+\frac{367}{967\,680}C-\frac{27\,859}{464\,486\,400}D+\text{ etc.}
+\end{align*}
+As a rule this series diverges if it is continued \textls[120]{far}; I believe that one must stop when the divergence begins; but I have always taken my intervals so small, 50 days, that I could close with \(\tfrac{1}{24}A\), indeed could usually even neglect this term. The coefficients of the above series are found if one divides 1 by
+\[
+1-\frac{1}{6}\left(\frac{x}{2}\right)+\frac{3}{40}\left(\frac{x}{2}\right)^{2}-\frac{5}{112}\left(\frac{x}{2}\right)^{3}+\text{ etc.}
+\]
+\noindent as divisor; in this divisor the coeff[icients] are the same as in Arc.\ sin., apart from the change of signs.\ .\ .\ .\ .\ .
+\clearpage\endgroup

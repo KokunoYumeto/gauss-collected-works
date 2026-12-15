@@ -1,0 +1,160 @@
+\clearpage\begingroup\setlength{\emergencystretch}{3em}\tolerance=1000
+\hypertarget{native-586b}{}\HistoricalHead{187}{R}{THEORETICAL ASTRONOMY.\quad HYPERBOLIC AND PARABOLIC ORBITS.}
+\begin{center}\textbf{III.\quad Orbit correction from a larger series of observations.}\end{center}
+\begin{center}1.\ \textls[120]{Introductory remarks}.\end{center}
+\textsc{Gauss}'s methods for correcting a planetary orbit from a larger series of observations confront us in many scattered places in his publications and his posthumous papers, and therefore a compilation may be welcome. In the third section of the \textit{Theoria}
+\clearpage\SourceLeaf{587}\HistoricalHead{188}{L}{MARTIN BRENDEL, ON THE ASTRONOMICAL WORKS OF GAUSS.}
+\noindent\textit{motus} we find first and foremost the foundation of the method of least squares that is applied, whereas in the \textit{Disquisitio de elementis ellipticis Palladis} we find the astronomical formulas proper.
+
+\textsc{Gauss} speaks of the formation of the normal places in art. 173---174 of the \textit{Theoria motus}; in his practical computations he usually places the normal places at the moment of opposition in longitude, whereby the computation is simplified as much as possible. The time of opposition results from the equality of the heliocentric longitude of the Earth and the geocentric longitude of the planet that follows from the observations; the heliocentric longitude of the planet is then also equal to both, and this, together with the geocentric latitude that follows from the observations, provides the basis for the orbit correction. This method is of course applicable only when observations are available in sufficient number near the opposition\begingroup\renewcommand{\thefootnote}{1)}\footnotemark\footnotetext{Compare on this also the notes Werke VII, 1906, S. 310.}\endgroup.
+
+\bigskip
+\begin{center}2. \textls[120]{Orbit correction from four oppositions.}\end{center}
+
+In the \textit{Disquisitio de elementis ellipticis Palladis} \textsc{Gauss} uses two different procedures for the orbit correction; the first (art. 5---8), which is also applied in a similar way in his perturbation computations (cf. S. 192), shall be described here as it is used in the \textit{Disquisitio}, namely with only four oppositions being used; for the second see page 193. In the first, the method of least squares is applied only in part; it can be described as follows:
+
+Since the inclination and the longitude of the node are usually already known fairly accurately, so is the reduction to the ecliptic, and therefore the longitudes in the orbit can be computed affected only by a very small error\begingroup\renewcommand{\thefootnote}{2)}\footnotemark\footnotetext{For this the direct formula
+\[
+\mathrm{tg}\,(v-\AscNode)=\frac{\mathrm{tg}\,(\alpha-\AscNode)}{\cos i}
+\]
+\noindent can be used; one computes more precisely by the formula (cf. \textit{Theoria motus,} art. 50)
+\[
+\sin\,(v-\alpha)=2\sin^2\frac{i}{2}\sin\,(v-\AscNode)\cos\,(\alpha-\AscNode)
+\]
+\noindent using for \(v-\AscNode\) the value computed from the former, whereby one obtains a check at the same time.\par
+\hspace*{\parindent}Here denote: \begin{tabular}[t]{@{}l@{}}\(v\) the true longitude in the orbit,\\ \(\alpha\) the heliocentric longitude.\end{tabular}}\endgroup. One thereby gains the advantage that one can carry out the correction
+\clearpage\SourceLeaf{588}\HistoricalHead{189}{R}{THEORETICAL ASTRONOMY. ORBIT CORRECTION FROM FOUR OPPOSITIONS.}
+\noindent of the elements separately, on the one hand for the longitude of the perihelion, the eccentricity, the mean daily motion and the longitude at the epoch, and on the other hand for the inclination and the longitude of the node; thus one has to operate with only four unknowns, of which one more, the correction of the longitude at the epoch, can be eliminated at once.
+
+From the longitudes in the orbit \(v\), \textsc{Gauss} computes, with the approximate values of \(\pi\) and \(\varphi\), the mean anomaly \(M\) and its derivatives\begingroup\renewcommand{\thefootnote}{1)}\footnotemark\footnotetext{\(\begin{array}[t]{@{}r@{\;=\;}l@{}}M&\text{mean anomaly,}\\(M)&\text{computed approximate value of the mean anomaly}\\\mu&\text{mean motion,}\\\varepsilon&\text{mean longitude at the epoch,}\\t,\,t'\ \ldots&\text{time elapsed since the perihelion passage,}\\w&v-\pi=\text{true anomaly,}\\\varphi&\text{angle of eccentricity; }e=\sin\varphi.\end{array}\)}\endgroup
+
+\medskip\noindent\hspace*{2em}34)\hfill\(\displaystyle\frac{\partial M}{\partial\pi}=-\frac{\cos^3\varphi}{(1+e\cos w)^2}=m\)\hfill\null\par
+\noindent and\par
+\noindent\hspace*{2em}35)\hfill\(\displaystyle\frac{\partial M}{\partial\varphi}=m\,\frac{(2+e\cos w)\sin w}{\cos\varphi}=n\)\hfill\null\par
+\noindent and thus obtains for each normal place a relation of the form\begingroup\renewcommand{\thefootnote}{1)}\footnotemark\endgroup
+
+\medskip\noindent\hspace*{2em}36)\hfill\(\displaystyle M=(M)+m\Delta\pi+n\Delta\varphi,\)\hfill\null\par\medskip
+\noindent hence, with four oppositions, four such equations for \(M\), \(M'\), \(M''\), \(M'''\).\quad Since
+\[
+\begin{gathered}
+\begin{aligned}
+M\;&=\varepsilon-\pi+\mu t\\
+M'&=\varepsilon-\pi+\mu t'
+\end{aligned}\\
+\text{etc.}
+\end{gathered}
+\]
+\noindent elimination of \(\varepsilon-\pi\) yields three equations
+
+\medskip\noindent\hspace*{2em}37)\hfill\(\displaystyle\begin{aligned}
+\mu(t'-t)\;\;&=(M')-(M)+(m'-m)\,\Delta\pi+(n'-n)\,\Delta\varphi\\
+\mu(t''-t')\;&=(M'')-(M')+(m''-m')\,\Delta\pi+(n''-n')\,\Delta\varphi\\
+\mu(t'''-t'')&=(M''')-(M'')+(m'''-m'')\,\Delta\pi+(n'''-n'')\,\Delta\varphi.
+\end{aligned}\)\hfill\null\par\medskip
+\noindent From these \(\mu\) can also be eliminated at once, and therefore \(\Delta\pi\) and \(\Delta\varphi\) can be determined by a short computation, whereupon \(\mu\) and \(\varepsilon\) are also found immediately.
+
+The values of \(\mu\), \(\varepsilon\), \(\pi\) and \(\varphi\) found in this way are still affected by the error of the assumed values of \(i\) and \AscNode{}, but only insofar as this enters through the reduction to the ecliptic, hence by a very small amount. From them one computes the radii vectores in the
+\clearpage\SourceLeaf{589}\HistoricalHead{190}{L}{MARTIN BRENDEL, ON THE ASTRONOMICAL WORKS OF GAUSS.}
+\noindent four observations and from these obtains the heliocentric latitudes \(\gamma\) by the formula\begingroup\renewcommand{\thefootnote}{1}\footnotemark\renewcommand{\thefootnote}{1)}\footnotetext{\begin{tabular}[t]{@{}r@{\ }l@{}}\(\varbeta={}\) & geocentric latitude,\\ \(\gamma={}\) & heliocentric latitude,\\ \(r={}\) & radius vector,\\ \(R={}\) & radius vector of the Earth.\end{tabular}}\endgroup):
+
+\noindent\hspace*{2.5em}38)\hfill\(\displaystyle\sin\,(\varbeta-\gamma)=\frac{R\sin\varbeta}{r}.\)\hfill\hspace*{5em}\par
+
+In order to take into account the influence of the errors in \(i\) and \(\Node\), \textsc{Gauss} sets
+
+\noindent\hspace*{2.5em}39)\hfill\(\displaystyle\gamma=(\gamma)+\left(\frac{d\gamma}{d\Node}\right)\Delta\Node+\left(\frac{d\gamma}{di}\right)\Delta i=(\gamma)+a\Delta\,\Node+b\Delta i,\)\hfill\hspace*{2em}\par
+
+\noindent where \((\gamma)\) is the computed value of the heliocentric latitude. Concerning the derivatives \(\left(\frac{d\gamma}{d\Node}\right)\) and \(\left(\frac{d\gamma}{di}\right)\), \textsc{Gauss} says that he wishes to determine them not analytically but numerically. The reason for this is perhaps that the former mode of determination, if carried out rigorously, is somewhat involved; for \(\left(\frac{d\gamma}{d\,\Node}\right)\) and \(\left(\frac{d\gamma}{di}\right)\) are not equal to the partial derivatives of \(\gamma\) in the ordinary sense, because \(\gamma\) is derived not from the elements alone but from the observed \(\varbeta\), and the errors \(\Delta i\) and \(\Delta\,\Node\) enter here only in the reduction to the ecliptic and thereby implicitly into the elements \(\pi\) and \(\varphi\), as well as into \(r\). \textsc{Gauss} determines \(\left(\frac{d\gamma}{d\,\Node}\right)\) and \(\left(\frac{d\gamma}{di}\right)\) by repeating the entire preceding computation on the assumption of somewhat altered initial values of \(i\) and \(\Node\), so that he obtains three determinations in all; thus with him, e.g., for the opposition of Pallas\begingroup\renewcommand{\thefootnote}{2}\footnotemark\renewcommand{\thefootnote}{2)}\footnotetext{Werke VI, S. 12--13.}\endgroup) of 1805
+\begin{center}
+\begin{tabular}{c|c|c|c}
+Hypothesis & \(\Node\) & \(i\) & \((\gamma)\)\\
+I & \(172^0\,28'\,46\overset{\prime\prime}{,}8\) & \(34^0\,37'\,31\overset{\prime\prime}{,}5\) & \(-33^0\,39'\,48\overset{\prime\prime}{,}15\)\\
+II & \(172\quad 29\;\;46{,}8\) & \(34\quad 37\;\;31{,}5\) & \(-33\quad 39\;\;51{,}10\)\\
+III & \(172\quad 28\;\;46{,}8\) & \(34\quad 38\;\;31{,}5\) & \(-33\quad 39\;\;35{,}63\)
+\end{tabular}
+\end{center}
+\noindent and from this
+\[
+\gamma=-33^0\,39'\,48\overset{\prime\prime}{,}15-0{,}0492\,\Delta\Node+0{,}2087\,\Delta i
+\]
+\noindent He thus applies the procedure that we already came to know in his first orbit deter-
+\clearpage\SourceLeaf{590}\HistoricalHead{191}{R}{THEORETICAL ASTRONOMY. ORBIT CORRECTION FROM FOUR OPPOSITIONS.}\providecommand{\Knoten}{\text{\fontspec{DejaVu Sans}\symbol{9738}}}
+\noindent minations and that we today call numerical differentiation, although here, to be sure, only the first differences are taken into account.
+
+Three further similar equations result for the remaining oppositions.
+
+Whereas the values of the heliocentric latitudes just found follow from the observed geocentric latitudes, \textsc{Gauss} on the other hand computes the heliocentric latitudes from the observed longitudes, with the values of \(i\) and \(\Knoten\) assumed (in Hypothesis I), by the formula\begingroup\renewcommand{\thefootnote}{1)}\footnote{Here denote:\\\hspace*{1.5em}\((\delta)\) the heliocentric latitude, computed by formula 40),\\\hspace*{1.5em}\(\delta\)\enspace the true value of the heliocentric latitude\\\hspace*{1.5em}\(\alpha\)\enspace the heliocentric longitude.}\endgroup
+
+\noindent\hspace*{2em}40)\hfill\(\mathrm{tang}\,\delta=\mathrm{tang}\,i\,.\,\sin\,(\alpha-\Knoten),\)\hfill\null\par
+\noindent and one has\par
+\noindent\hspace*{2em}41)\hfill\(\displaystyle\delta=(\delta)+\tfrac{\partial\delta}{\partial\Knoten}\,\Delta\Knoten+\tfrac{\partial\delta}{\partial i}\,\Delta i=c\,\Delta\Knoten+f\Delta i,\)\hfill\null\par
+\noindent where\par
+\noindent\hfill\(c=-\tfrac{1}{2}\sin 2\,\delta\,.\,\mathrm{cotang}\,(\alpha-\Knoten)\)\hfill\null\par
+\noindent\hspace*{2em}42)\hfill\(\displaystyle f=\tfrac{\sin 2\delta}{\sin 2i}.\)\hfill\null\par
+
+For the opposition of 1805, for example, \textsc{Gauss} finds
+\[
+\delta=-33^0\,40'\,50\overset{\prime\prime}{,}63+0{,}1252\,\Delta\Knoten-0{,}9870\,\Delta i.
+\]
+\noindent Since \(\delta=\gamma\) must hold, the opposition of 1805 yields the equation\par
+\noindent\hspace*{2em}43)\hfill\(62\overset{\prime\prime}{,}48-0{,}1744\,\Delta\Knoten+1{,}1957\,\Delta i=0.\)\hfill\null\par
+\noindent In addition, the three remaining oppositions yield three further similar equations, and since \(\Delta i\) and \(\Delta\,\Knoten\) are thereby overdetermined, \textsc{Gauss} derives their values by the method of least squares.
+
+Now, in order finally to improve further the four remaining elements found above as well, by eliminating the influence of \(\Delta i\) and \(\Delta\,\Knoten\), one can either determine their exact values by interpolation from the three hypotheses for \(i\) and \(\Knoten\), or, which is more reliable, repeat the determination with the precise values of \(i\) and \(\Knoten\)\begingroup\renewcommand{\thefootnote}{2)}\footnote{Cf. \textit{Disquisitio de elementis Palladis}, art. 8, Werke VI, S. 14---15.}\endgroup.
+\clearpage\SourceLeaf{591}\HistoricalHead{192}{L}{MARTIN BRENDEL, ON THE ASTRONOMICAL WORKS OF GAUSS.}
+\begin{center}\textbf{3. \textls[120]{Orbit improvement from several oppositions and with consideration of the perturbations.}}\end{center}
+
+If more than four oppositions are taken as the basis of the improvement of the elements, one obtains more than four equations of the form 37) and can solve these, like the equations 43), by the method of least squares. If one also takes the perturbations into account, the computation is essentially the same, only one must use the perturbed values of the elements. The procedure that \textsc{Gauss} usually applied here follows on from the one mentioned above. It too shall be set forth here\begingroup\renewcommand{\thefootnote}{1}\footnotemark\endgroup):
+
+Let \(i_0\), \(\AscNode_0\), \(\pi_0\), \(\varphi_0\) etc. be the true and \((i_0)\), \((\AscNode_0)\), \((\pi_0)\), \((\varphi_0)\) etc. approximate values of the mean or normal elements, as \textsc{Gauss} calls them.
+
+By adding the perturbations to \((i_0)\), \((\AscNode_0)\), \((\pi_0)\), \((\varphi_0)\), one obtains the approximate values for the perturbed (osculating) elements, which may be denoted by \((i)\), \((\AscNode)\), \((\pi)\), \((\varphi)\). With the latter one computes, as in the foregoing (equation 36), the mean anomaly \((M)\) and from this the mean longitude \((L)=(M)+(\pi)\), so that, in accordance with equation 36), the true value of the perturbed mean longitude is
+\par\noindent\hspace*{\parindent}44)\hfill\(L=(L)+(m+1)\Delta\pi+n\Delta\varphi.\)\hfill\null\par
+For the mean longitude the following expression holds here
+\par\noindent\hspace*{\parindent}45)\hfill\(L=\varepsilon+\int\mu\,dt.\)\hfill\null\par
+\noindent If the perturbations of this quantity are combined as perturbations of the mean longitude, by setting\begingroup\renewcommand{\thefootnote}{2}\footnotemark\endgroup)
+\[
+\delta L=\delta\varepsilon+\delta\int\mu\,dt,
+\]
+\noindent then one has
+\par\noindent\hspace*{\parindent}46)\hfill\(L=\varepsilon_0+\mu_0t+\delta L=\varepsilon_0+(\mu_0)t+\delta L+t\,.\,\Delta\mu.\)\hfill\null\par
+\noindent If, therefore, one subtracts from \((L)\) the perturbations \(\delta L\) and the mean motion since the epoch \(t=0\) that follows from the approximate value of \(\mu\), where one may put
+\par\noindent\hspace*{\parindent}47)\hfill\((\varepsilon_0)=(L)-\delta L-(\mu_0)t,\)\hfill\null\par
+\begingroup\renewcommand{\thefootnote}{1)}\footnotetext{Compare on this Werke VII, 1906, S. 479—482, 486—488, 561—564.}\endgroup
+\begingroup\renewcommand{\thefootnote}{2)}\footnotetext{According to Werke VII, 1906, page 480.}\endgroup
+\clearpage\SourceLeaf{592}\HistoricalHead{193}{R}{THEORETICAL ASTRONOMY. DIRECT PROCEDURE FOR ORBIT IMPROVEMENT.}\HistoricalFoot{XI\,2 Abh.~3.}{25}
+\noindent then one obtains for each opposition an equation of the form
+\begin{alignat*}{2}
+&\text{48)}\qquad\qquad & \varepsilon_0&=(\varepsilon_0)+(m+1)\,\Delta\pi+n\,\Delta\varphi-t\,\Delta\mu.
+\end{alignat*}
+\noindent From these equations, whose number may be $s$, \textsc{Gauss} first eliminates the epoch $\varepsilon_0$ by taking the mean:
+\begin{alignat*}{2}
+&\text{49)}\qquad\qquad & \varepsilon_0&=\frac{1}{s}\{\Sigma(\varepsilon_0)+\Delta\pi\,.\,\Sigma(m+1)+\Delta\varphi\,.\,\Sigma n-\Delta\mu\,.\,\Sigma t\}
+\end{alignat*}
+\noindent and subtracting this from each of the $s$ equations; he then solves the resulting $s$ equations for $\Delta\pi$, $\Delta\varphi$ and $\Delta\mu$ by the method of least squares.
+
+The further course of the computation for improving the values of $i$ and $\Node$ is the same as in the foregoing (S. 190); the coefficients $a$ and $b$ can as a rule be omitted here on account of their smallness, whereby the computation is considerably simplified\begingroup\renewcommand{\thefootnote}{1)}\footnote{Cf. Werke VII, 1906, S. 482.}\endgroup.
+
+\bigskip
+In contrast to the procedure just discussed, which \textsc{Gauss} applies in his perturbation computations, stands the second direct procedure for orbit improvement from a larger series of oppositions, which is found in the \textit{Disquisitio de elementis ellipticis Palladis}, art. 10—14. Here \textsc{Gauss} sets up the generally valid equations for the differential changes of the heliocentric longitude and of the geocentric latitude; namely\begingroup\renewcommand{\thefootnote}{2)}\footnote{$l\ =$ heliocentric longitude,\newline $\beta\ =$ geocentric latitude,\newline $(l)$ and $(\beta)$ approximate values of the aforementioned quantities,\newline $b\ =$ heliocentric latitude.}\endgroup
+\begin{alignat*}{2}
+&\text{50)}\quad & l&=(l)+\frac{a^2\cos\varphi\cos i}{r^2\cos^2 b}\,\Delta L+\frac{t\,a^2\cos\varphi\cos i}{r^2\cos^2 b}\,\Delta n+\left(\frac{\cos i}{\cos^2 b}-\frac{a^2\cos\varphi\cos i}{r^2\cos^2 b}\right)\Delta\pi\\
+&& &\quad+\frac{a^2\cos i}{r^2\cos^2 b}(2-e\cos E-e^2)\sin E\,\Delta\varphi\\
+&& &\quad+\left(1-\frac{\cos i}{\cos^2 b}\right)\Delta\,\Node-\mathrm{tg}\,b\cos(l-\Node)\,\Delta i,\\[1ex]
+&\text{51)}\quad & \beta&=(\beta)-\frac{a\sin\beta\sin(\beta-b)\,\mathrm{tg}\,\varphi\sin w}{r\sin b}\,\Delta L\\
+&& &\quad+\left\{\frac{2\sin\beta\sin(\beta-b)}{3\,\mu\sin b}-\frac{at\sin\beta\sin(\beta-b)\,\mathrm{tg}\,\varphi\sin w}{r\sin b}\right\}\Delta\mu\\
+&& &\quad+\frac{a\sin\beta\sin(\beta-b)\,\mathrm{tg}\,\varphi\sin w}{r\sin b}\,\Delta\pi+\frac{a\sin\beta\sin(\beta-b)\cos\varphi\cos w}{r\sin b}\,\Delta\varphi\\
+&& &\quad+\frac{2\sin\beta\cos(\beta-b)\cos b}{\sin 2i}\,\Delta i-\sin\beta\cos(\beta-b)\cos b\,\mathrm{ctg}\,(l-\Node)\,\Delta\,\Node.
+\end{alignat*}
+\clearpage\SourceLeaf{593}\HistoricalHead{194}{L}{MARTIN BRENDEL, ON THE ASTRONOMICAL WORKS OF GAUSS.}
+Since oppositions are concerned, one can take the geocentric longitude everywhere in place of \(l\) and therefore solve the equations with six unknowns directly by the method of least squares. In the \textit{Disquisitio} \textsc{Gauss} makes use of the method of elimination, which he describes there in detail.
+
+A more convenient form for the foregoing equations is found in the \textit{Handbuch} Be, S. 49; this is printed in Werke VII, 1906, S. 311---312.
+
+\bigskip\Needspace{4\baselineskip}
+\begin{center}4. \textls[120]{General formulas for orbit improvement.}\end{center}
+General formulas for orbit improvement, in which it is not presupposed that the observations relate to oppositions, \textsc{Gauss} probably applied only in his first orbit determinations; here the computation turns out less simple. \textsc{Gauss} describes two different methods that come into consideration for this in broad outline in the \textit{Theoria motus}, art. 187---189, and, with consideration of the perturbations, in the same place, art. 190---192. He gives the corresponding differential formulas in art. 76---77 of the \textit{Theoria motus} and in the \textit{Handbuch} Be, pages 56---57\begingroup\renewcommand{\thefootnote}{1)}\footnotemark\footnotetext{Werke VII, 1906, S. 296---297.}\endgroup; \textsc{Gauss}, however, seems to have made hardly any use of them.
+
+On the detailed justification of the method of least squares, which \textsc{Gauss} gives in the \textit{Theoria motus} art. 175---186, a report has been given elsewhere\begingroup\renewcommand{\thefootnote}{2)}\footnotemark\footnotetext{A. \textsc{Galle}, \textit{Über die geodätischen Arbeiten von Gauss,} Werke XI, 2, Abh. 1, S. 4---15.}\endgroup.
+
+\bigskip\bigskip\Needspace{6\baselineskip}
+\clearpage\endgroup

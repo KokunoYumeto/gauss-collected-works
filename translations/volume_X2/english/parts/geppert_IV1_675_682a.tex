@@ -1,0 +1,292 @@
+\clearpage\begingroup\SourceLeaf{675}
+\ArithmeticHead{40}{L}{H. GEPPERT, ON GAUSS’S WORKS ON MECHANICS AND POTENTIAL THEORY.}
+\makeatletter\tagsleft@true\let\veqno\@@leqno\makeatother
+\renewcommand{\thefootnote}{\arabic{footnote})}\setcounter{footnote}{71}
+\begin{center}\textbf{IV. Potential Theory.}\par\medskip
+\textls[100]{1. The “Allgemeine Lehrsätze”.}\end{center}
+\noindent\hspace*{\parindent}The methods developed in the \textit{Theoria attractionis} were made fruitful by \textsc{Gauss} in the
+period that followed chiefly for potential theory, which he worked on in
+connection with his works on function theory and terrestrial magnetism.
+He set down his investigations relating to this in the large treatise
+\textit{Allgemeine Lehrsätze in Beziehung auf die im verkehrten Verhältnisse des Quadrats
+der Entfernung wirkenden Anziehungs- und Abstossungs-Kräfte},
+which appeared in the “Resultate aus den Beobachtungen des magnetischen Vereins” in the
+year 1839\footnote{Werke V, S. 195—242. \textsc{Ostwalds} Klassiker, Volume 2, 1889.}. We shall first discuss the content of this treatise, insofar as
+it is of interest from the mechanical and analytical point of view,
+and then go into the origin of \textsc{Gauss}’s lines of thought.
+
+\textsc{Lagrange}, as we already mentioned above, was the first to recognize the expediency
+of introducing the potential, and \textsc{Laplace} used it in
+the treatment of the ellipsoid problem in his \textit{Mécanique céleste.} But it was only
+\textsc{Gauss} who raised the potential to the proper subject of a far-reaching
+theory. The name “potential,” too, which draws on the scholastic
+distinction between “potentia” and “actus”\footnote{Cf. \textsc{Schaefer}, \textit{Über Gauss’ physikalische Arbeiten}, Werke XI, 2, S. 95.}, originates with \textsc{Gauss}.
+It is true that \textsc{Gauss}’s treatise is preceded in time by that of \textsc{Green}\footnote{\textsc{George Green}, \textit{Essay on the application of mathematical analysis on the theories of electricity
+and magnetism.} Nottingham 1828; reprinted in \textsc{Crelles} Journal f. d. reine u. angew. Mathematik 39,
+44, 47, 1850—54. \textsc{Ostwalds} Klassiker, Volume 61, 1895.}, but
+his works became known only much later, and the actual dissemination
+of the concept of potential is due solely to \textsc{Gauss}’s treatise.
+The complete independence of \textsc{Gauss} and \textsc{Green} is certain\footnote{\textsc{Schaefer}, loc.\,cit. S. 95—103.}.
+
+\textsc{Gauss}’s treatise consists of two parts; in the first, for the
+first time, an exact theory of the volume and surface potential, of its characteristic
+properties and of the distribution of its values is given; the second part
+\clearpage\SourceLeaf{676}\ArithmeticHead{41}{R}{IV. POTENTIAL THEORY.}
+\HistoricalFoot{X 2 Abh. 7.}{6}
+\noindent contains the proof of existence and uniqueness for the first boundary value problem
+of potential theory.
+
+In the first section \textsc{Gauss} treats the point, volume and surface potential.
+The course of the values of the potential is represented vividly by
+the level surfaces \(V=\mathrm{const.}\) and their orthogonal trajectories, the lines of force.
+If \(p(x,y,z)\) is the resultant force and \(C\) an arbitrary curve of
+arc length \(s\), then
+\[
+p\cos(p,s)=\frac{\partial V}{\partial s},\tag{3}
+\]
+\noindent and therefore the line integral \(\int\limits_C p\cos(p,s)\,ds\) is independent of the path. If only
+one mass is present at the point \(O\), and \(r\) is the distance of the variable point of the curve
+from \(O\), then the last theorem — also for the logarithmic potential — takes the form
+\[
+\oint\frac{\cos(r,s)}{r^2}\,ds=0,\tag{4}
+\]
+\noindent and thus appears as an immediate transfer of the theorem on the apparent
+magnitude from the \textit{Theoria attractionis.} These concept formations, suggested by the theory
+of electricity, also occur in substance in \textsc{Faraday}
+(1831), but, as we shall see, in \textsc{Gauss} they are to be dated much earlier, to about 1814.
+Outside the attracting masses \(V\) and all its
+derivatives exist; already \textsc{Laplace} had remarked that the second derivatives
+outside the point masses satisfy the equation
+\[
+\Delta V=0\tag{5}
+\]
+\noindent In 1782 he had come upon it in treating the ellipsoid problem
+and had stated it first in polar coordinates, then in 1789 in rectangular
+coordinates. \textsc{Gauss} undoubtedly knew the potential equation from
+these works; it provided him with an essential bridge to his early
+studies on function theory. In his treatise \textsc{Gauss} now turns
+to the transfer of this potential equation to volume potentials, which
+\textsc{Poisson} had already investigated before him. If \(B\) is the attracting body bounded by the closed
+surface \(O\), whose mass density is \(f(\xi,\eta,\zeta)\),
+then the task is to investigate the quantity
+\[
+V=\iiint\limits_B\frac{f(\xi,\eta,\zeta)}{r}\,d\xi\,d\eta\,d\zeta.\tag{6}
+\]
+\clearpage\SourceLeaf{677}\ArithmeticHead{42}{L}{H. GEPPERT, ON GAUSS’S WORKS ON MECHANICS AND POTENTIAL THEORY.}
+\noindent The use of polar coordinates then shows that \(V\) and its first derivatives
+remain finite and continuous even when the field point \(x,y,z\)
+passes from the exterior into the interior of the body. This, however, no longer holds
+for the higher derivatives.
+
+In order to compute these and to transfer the \textsc{Laplace} equation to the interior
+of \(B\), \textsc{Gauss} uses a method peculiar to him, which
+again rests on the application of integral theorems. If \(r\) is the distance
+of the field point \(x,y,z\) from the variable point \(\xi,\eta,\zeta\), then the direct formation
+of the second derivative from (6) gives
+\begingroup\small
+\[
+\frac{\partial^2V}{\partial x^2}
+=\iiint\limits_B\frac{\partial f}{\partial\xi}\,\frac{\partial r}{\partial\xi}\,\frac1{r^2}\,d\xi\,d\eta\,d\zeta
+-\iint\limits_O f(\xi,\eta,\zeta)\frac{\partial r}{\partial\xi}\,\frac1r\cos(n,\xi)\,dO,\tag{7}
+\]
+\endgroup
+\noindent hence
+\[
+\Delta V=\iiint\limits_B\frac{\partial f}{\partial r}\,\frac1{r^2}\,d\xi\,d\eta\,d\zeta
+-\iint\limits_O f(\xi,\eta,\zeta)\frac1{r^2}\cos(r,n)\,dO,\tag{8}
+\]
+\noindent and this relation always holds, except when the field point falls on \(O\),
+in which case the second derivatives of \(V\) are discontinuous there, so that \(\Delta V\)
+lacks a definite meaning. There now follows in \textsc{Gauss} the important theorem
+that
+\begingroup\small
+\[
+\iiint\limits_B\frac{\partial f}{\partial r}\,\frac1{r^2}\,d\xi\,d\eta\,d\zeta
+=\iint\limits_O\frac{f(\xi,\eta,\zeta)\cos(r,n)}{r^2}\,dO
++\left\{\begin{array}{l}0\\-4\pi f(x,y,z)\end{array}\right.\tag{9}
+\]
+\endgroup
+\noindent according as the field point falls outside or inside \(B\), from which immediately
+the \textsc{Laplace-Poisson} equation
+\[
+\Delta V=\left\{\begin{array}{l}0\\-4\pi f(x,y,z)\end{array}\right.\tag{10}
+\]
+\noindent results. The proof of (9) is carried out by decomposition into elementary cones with
+their vertex at the field point, and altogether this theorem takes its place beside the three
+last theorems of the \textit{Theoria attractionis}, from which it can
+immediately be derived.
+
+By this proof \textsc{Gauss} filled a serious gap which
+\textsc{Poisson}, from whom equation (10) originates, had left. \textsc{Poisson}\footnote{\textsc{Poisson}, \textit{Remarques sur une équation qui se présente dans la théorie des attractions des sphéroïdes.}
+Nouv. Bull. de la soc. philomatique 3, 1813, S. 388—392.} had
+\clearpage\SourceLeaf{678}\ArithmeticHead{43}{R}{IV. POTENTIAL THEORY.}
+\HistoricalFoot{}{6\textsuperscript{*}}
+\noindent in 1813, on the occasion of the spheroid problem, first discovered the general equation
+(10), and in the period that followed had developed three proofs of it, of which
+the second (1823)\footnote{\textsc{Poisson}, \textit{Mémoire sur la théorie du magnétisme en mouvement.} Mém. de l’Acad. de Paris 6,
+1823, S. 455—463.} runs parallel to \textsc{Gauss}’s and likewise rests on the
+integral theorems of the \textit{Theoria attractionis}; but \textsc{Poisson}, like his imitators,
+falls into the error of examining only the right-hand side of (8), and
+a rigorous proof of the identity with \(\Delta V\) is lacking, as is the remark that
+the latter quantity possesses no unique meaning at a point of discontinuity of \(f\);
+it therefore also makes no sense when \textsc{Poisson}, in the case of the field point lying in \(O\),
+replaces the right-hand side of (10) by \(-2\pi f(x,y,z)\).
+
+The proofs of equation (10), classical today, by \textsc{Dirichlet}\footnote{\textsc{P. G. Lejeune-Dirichlet}, \textit{Vorlesungen über die im umgekehrten Verhältnis des Quadrats der
+Entfernung wirkenden Kräfte}, 2. Aufl. Leipzig 1887, S. 18—28.} and
+\textsc{Riemann}\footnote{\textsc{B. Riemann}, \textit{Schwere, Elektrizität und Magnetismus.} Edited by \textsc{Hattendorff}, Hannover
+1876, S. 44 ff.} likewise rest on \textsc{Gauss}’s theorems of 1813, and
+when \textsc{Gauss} in Art. 1 of the \textit{Theoria attractionis} points to further applications of his
+integral theorems, he is likely to have had in view first and foremost these potential-theoretic
+consequences.
+
+\textsc{Gauss} now turns to the analysis of the characteristic properties
+of the surface potential. This concept had been founded by the works of \textsc{Coulomb}
+and \textsc{Poisson} on the theory of electricity, but appears only
+in \textsc{Gauss} as the bearer of an independent theory. \textsc{Poisson} always regards the surface potential
+as a volume potential generated by very thin layers of mass,
+whereas \textsc{Gauss} introduces ideal masses spread out only over a surface.
+\textsc{Poisson}\footnote{\textsc{Poisson}, \textit{Mémoire sur la distribution de l’électricité à la surface des corps conducteurs.} Mém.
+de l’Institut, 12, Paris 1811.} had shown synthetically in 1811 that on
+crossing the attracting surface such a potential satisfies
+the relation
+\[
+\frac{\partial V}{\partial n_+}-\frac{\partial V}{\partial n_-}=-4\pi f,\tag{11}
+\]
+\noindent where \(n\) denotes the direction of the inner normal, \(f\) the surface density; \textsc{Cauchy}\footnote{\textsc{A. L. Cauchy}, \textit{De la différence entre les attractions.\, .\, .} Bull. de la soc. philomatique 1815,
+S. 53—56.}
+\clearpage\SourceLeaf{679}\ArithmeticHead{44}{L}{H. GEPPERT, ON GAUSS’S WORKS ON MECHANICS AND POTENTIAL THEORY.}
+\noindent in 1815 supplied the first analytic proof of this formula; however, \textsc{Gauss}
+and \textsc{Green} retain the merit of a first rigorous and systematic
+investigation of surface potentials and their derivatives.
+
+The surface potential \(V\) is everywhere finite and continuous, its derivatives,
+on the other hand, only except at the points of the surface itself. If \(A\) is a point of
+the latter, \(t\) an arbitrary direction passing through it and \(p_t^A\) the force component acting at \(A\) in this
+direction, then \textsc{Gauss} proves the following formula:
+\[
+\left.\frac{\partial V}{\partial t}\right|_A=p_t^A\mp2\pi f^A\cos(n,t),\tag{12}
+\]
+\noindent according as \(dt\) is positive or negative. From it there follows in particular \textsc{Poisson}'s
+formula (11); (12), however, goes further insofar as, first, it admits the approach to
+\(A\) in an arbitrary direction, and secondly it connects not only the values of the potential
+on the two sides of the surface with each other, but these in turn
+with the force in the surface itself. Thus, on crossing
+the surface, as \textsc{Gauss} puts it, a double jump takes place.
+\textsc{Gauss}'s proof of (12), which rests on exact integral theorems, is also
+followed by the later proofs of \textsc{Dirichlet}, \textsc{Riemann} and others.
+
+With Art. 19 there begins the theory peculiar to \textsc{Gauss}, whose foundation
+is formed by the reciprocity between center of attraction and field point, i.e.
+the remark that, if the masses \(M_i\) are located at \(P_i\), the masses \(m_\kappa\) at \(p_\kappa\),
+and the potentials produced are \(V\) and \(v\) respectively, then the equation holds
+\[
+\sum_i M_i v(P_i)=\sum_\kappa m_\kappa V(p_\kappa),\tag{13}
+\]
+\noindent which can also be carried over in the appropriate sense to volume and surface potentials.
+If one takes for \(v\), say, the surface potential of a spherical surface \(O\) of
+radius \(R\), then (13) yields \textsc{Gauss}'s formulation of the theorem of the arithmetic
+mean:
+\begingroup\small
+\[
+\text{Mean value of }V\text{ over the sphere}=\frac1{4\pi R^2}\iint V\,dO=V^0+\frac{M^0}{R};\tag{14}
+\]
+\endgroup
+\noindent where \(V^0\) denotes the potential of the masses located outside \(O\) at the center of the sphere,
+\(M^0\) the total mass located in the interior of the sphere. This
+theorem, which was later formulated by \textsc{C. Neumann} for an arbitrary closed surface,
+permits a large number of consequences; e.g., from
+it there follows the fundamental theorem of analytic continuation: In a mass-free,
+\clearpage\SourceLeaf{680}\ArithmeticHead{45}{R}{IV. POTENTIAL THEORY.}
+\noindent connected space the potential is constant as soon as it is constant in a
+part of this space.
+
+The theorem of apparent magnitude, i.e., Theorem 4 of the \textit{Theoria attractionis},
+yields as a direct potential-theoretic consequence the formula
+\[
+\text{Flux of force through }O=\iint\limits_O p_n\,dO=4\pi M+2\pi M';\tag{15}
+\]
+\noindent here \(O\) denotes a closed surface, \(M\) the total mass lying inside, \(M'\) that lying on \(O\),
+and \(p_n\) the force component produced, in the direction of the
+inner normal. The combination with the discontinuity theorem (12) yields
+the so-called \textsc{Gauss}'s theorem or second mean value theorem
+\[
+\iint\limits_O\frac{\partial V}{\partial n}\,dO=4\pi M,\tag{16}
+\]
+\noindent where \(M\) is the total mass enclosed by \(O\), to which \(M'\) is to be added
+or not, according as one considers \(\frac{\partial V}{\partial n_-}\) or \(\frac{\partial V}{\partial n_+}\). The discovery of the
+three last-mentioned theorems, which nowadays are usually derived from \textsc{Green}'s general
+formula, goes back very far with \textsc{Gauss}, in any case
+into the first decade of the 19th century.
+
+\textsc{Gauss} now turns to the theorems on the distribution of values of \(V\). The starting point
+is offered him by the formula obtained through decomposition of space
+into prisms
+\begingroup\small
+\[
+\iiint\limits_B\left\{\left(\frac{\partial V}{\partial x}\right)^2+\left(\frac{\partial V}{\partial y}\right)^2+\left(\frac{\partial V}{\partial z}\right)^2\right\}\,dx\,dy\,dz
++\iint\limits_O V\frac{\partial V}{\partial n}\,dO=0,\tag{17}
+\]
+\endgroup
+\noindent which is derived entirely in \textsc{Green}'s manner and is likewise a special case
+of \textsc{Green}'s general theorem. Above all, it yields the
+uniqueness theorem of potential theory and function theory: If no masses lie inside and
+on a closed level surface of \(V\), then \(V\) is constant in the interior
+of it. \textsc{Gauss} particularly emphasizes this theorem in his author's own notice
+and thereby makes precise a remark made by \textsc{Poisson}\footnote{\textsc{Schaefer}, loc.\,cit. S. 99.}. As a further
+theorem of this group the following is of importance: If \(O\) is a closed
+level surface \(V=A\), and if the masses lie only inside and on \(O\), then
+outside \(O\): \(|V|<|A|\) and \(\operatorname{sign}V=\operatorname{sign}A\), or \(V=0\) if \(A=0\)
+\clearpage\SourceLeaf{681}\ArithmeticHead{46}{L}{H. GEPPERT, ON GAUSS’S WORKS ON MECHANICS AND POTENTIAL THEORY.}
+\noindent holds, and these cases occur according as \(M\neq0\) or \(M=0\). \textsc{Gauss} also carries
+this theorem over to nonclosed surfaces. All these theorems on the distribution of values
+rest mainly on the first mean value theorem; by
+systematic application of this tool \textsc{C. Neumann}\footnote{\textsc{C. Neumann}, \textit{Untersuchungen über das Newtonsche und logarithmische Potential}, Leipzig 1877,
+S. 27—52.} later brought the
+investigation of extreme values of the potential to a conclusion and
+obtained general theorems in which \textsc{Gauss}'s theorems are contained
+as special cases.
+
+To these theorems \textsc{Gauss} now attaches the solution of the boundary value problem.
+Let \(O\) be a closed surface; then at first only the associated
+surface potentials \(V\) of the total mass \(M\) are considered that belong to a
+distribution of like kind, i.e., one in which the mass density
+\(f\) everywhere has one and the same sign. The first theorem, on which everything that follows
+rests, is the following: If \(U\) is a function given continuously on \(O\), then
+the integral
+\[
+\iint\limits_O(V-2U)f\,dO=\Omega\tag{18}
+\]
+\noindent for a distribution of like kind \(f\geq0\) attains a minimum at which, where \(f>0\)
+holds, \(W=V-U\) is constant, and where \(f=0\) holds, \(W\) is not smaller than this
+constant. That the inference to the existence of the minimum under consideration
+is not binding is known; for a critique cf. the essay of \textsc{Bolza}\footnote{\textsc{Bolza}, \textit{Gauss und die Variationsrechnung}, Werke X, 2, S. 77—84.}.
+
+From the theorem mentioned \textsc{Gauss} now concludes that there is one and only one
+covering of like kind of \(O\) for which \(\iint\limits_O Vf\,dO\) becomes a minimum, and
+indeed \(V\) is then constant on \(O\), and in no part of \(O\) is \(f=0\).
+A device effects the transition to distributions of unlike kind of the
+total mass \(M\); it follows that there always exists one and only one distribution, of like or unlike kind,
+for which the difference \(W=V-U\) is constant on \(O\),
+and this constant can take any value if one chooses \(M\)
+suitably. This is the existence and uniqueness theorem of the first boundary value problem.
+It admits manifold applications: If one takes for \(U\) the
+potential of a given mass system, e.g., of masses that \(O\) encloses, then
+\clearpage\SourceLeaf{682}\ArithmeticHead{47}{R}{IV. POTENTIAL THEORY.}
+\noindent one can replace its effect outside \(O\) by that of a mass distributed on \(O\);
+if in particular \(O\) is a level surface of the potential \(U\), the new density of the covering
+on \(O\) can be determined by means of (11) as \(f=\frac{p}{4\pi}\), where \(p\) is the force produced by \(U\)
+on \(O\). In his notice \textsc{Gauss} makes a further application:
+A given mass \(M\) can always be distributed on \(O\), and
+indeed in one and only one way, such that in the interior of \(O\) the attractive forces
+destroy each other; this theorem is a generalization of \textsc{Mac-Laurin}'s
+theorem for ellipsoids.
+
+\textsc{Gauss} already possessed the theorems mentioned in 1832, for he applied them
+in that year in the \textit{Intensitas vis magneticae}\footnote{Werke V, S. 87.} and likewise in 1838 in the \textit{Allgemeinen
+Theorie des Erdmagnetismus} to the phenomena of terrestrial magnetism.
+Let it also be remarked that these last fundamental theorems of \textsc{Gauss}
+are more general than the corresponding ones of \textsc{Green}'s treatise;
+for in the latter the covering function \(U\) must be a potential function,
+whereas with \textsc{Gauss} it is an arbitrary, continuous and finite function.
+\clearpage\endgroup

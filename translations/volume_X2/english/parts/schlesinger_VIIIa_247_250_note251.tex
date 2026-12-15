@@ -1,0 +1,164 @@
+\clearpage\SourceLeaf{247}\ArithmeticHead{162}{L}{L. SCHLESINGER, ON GAUSS'S WORK IN FUNCTION THEORY.}
+\noindent\hspace*{\parindent}The \textit{Demonstratio tertia} rests on function-theoretic considerations
+on the integration of a function of a complex variable.
+For
+\[
+X=x^m+A_1x^{m-1}+\cdots+A_m,
+\]
+where the \(A_1,\ldots,A_m\) denote real quantities \((A_m\ne0)\), let \(x=re^{\varphi i}\) and \(X=t+ui\)
+be put. Further let
+\[
+F(x)=x\frac{X'}{X}=P+Qi,\quad X'=\frac{dX}{dx}.
+\]
+\textsc{Gauss} then considers the expression
+\[
+\begin{aligned}
+y&=\frac{\partial P}{\partial r}=\frac{\partial}{\partial r}
+\left\{\frac{r\left(t\frac{\partial t}{\partial r}+u\frac{\partial u}{\partial r}\right)}{t^2+u^2}\right\}\\
+&=\frac1r\frac{\partial Q}{\partial\varphi}=\frac1r\frac{\partial}{\partial\varphi}
+\left\{\frac{r\left(t\frac{\partial u}{\partial r}-u\frac{\partial t}{\partial r}\right)}{t^2+u^2}\right\}
+\end{aligned}
+\]
+and first shows in Art. 1 that for sufficiently large values of \(R\), in particular
+for \(R\geqq\max\sqrt[\nu]{m|A_\nu|\sqrt2}\), the expressions
+\[
+r\left(t\frac{\partial t}{\partial r}+u\frac{\partial u}{\partial r}\right)\text{ and }t^2+u^2,
+\]
+and hence also \(P\), are essentially positive for \(r=R\), which, incidentally, follows
+from the asymptotic behavior of \(X\) and \(F(x)\)
+\[
+\lim_{x\to\infty}X\mathbin{.}x^{-m}=1,\quad\lim_{x\to\infty}(P+Qi)=m
+\]
+immediately. Now \textsc{Gauss} says (\textit{Notice}, Werke III, S. 109): if in the
+interior of the circle with center \(0\) and radius \(R\), that is, for
+\(0\leqq r<R,\ 0\leqq\varphi<2\pi\), there were no system of values \(r,\varphi\) for which
+simultaneously \(t=0,u=0\), then it follows that \(t^2+u^2\), for all values of
+\(r\) and \(\varphi\) between the stated limits, must always be positive, and consequently \(y\)
+must always be finite«\footnote{Likewise in Art. 2 of the treatise itself, Werke III, S. 61.}. This is to say that \(t^2+u^2\) must then lie above
+a specifiable positive bound, and consequently \(y\) below such a
+bound. The assertion concerning \(t^2+u^2\), however, still requires
+a special proof, namely in that, in the sense of the fourth objection
+to the proof of \textsc{D'Alembert}\footnote{In the \textit{Dissertation}, Werke III, S. 10, ad 4, cf. above S. 58, 59. A reference to this »gap« in the \textit{Demonstr. tertia} is found in A. \textsc{Fraenkel}, loc. cit. \textsuperscript{74)}, S. 13.}, it must be shown what \textsc{Gauss}
+states there, namely that a polynomial actually attains its upper
+and lower bound in a closed region.\par
+\clearpage\SourceLeaf{248}\ArithmeticHead{163}{R}{VIIIa. THE THIRD PROOF OF THE EXISTENCE OF ROOTS.}
+\noindent If one assumes this to be correct, the proof proceeds further as follows:
+If \(y\) were bounded, then the double integral extended over the closed circular disk
+\(C,r\leqq R\),
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+\iint\limits_C y\,dr\,d\varphi\tag{2}
+\end{equation*}
+\endgroup
+\noindent would have a well-determined finite value \(\Omega\), for whose determination the integration
+with respect to the two variables \(r,\varphi\) might be carried out in any order.
+Now, if one integrates first with respect to \(\varphi\), it follows from consideration
+of the indefinite integral that for an arbitrary \(r\)
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+\int_0^{2\pi}\frac{\partial P}{\partial r}\,d\varphi=0,\tag{3}
+\end{equation*}
+\endgroup
+\noindent and hence also \(\Omega=0\); on the other hand, if one integrates first with respect to \(r\) and then
+with respect to \(\varphi\), one obtains
+\[
+\Omega=\int_0^{2\pi}(P(R,\varphi)-P(0,\varphi))\,d\varphi,
+\]
+so it would be
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+\frac1{2\pi}\int_0^{2\pi}P(R,\varphi)\,d\varphi=P(0,\varphi),\tag{4}
+\end{equation*}
+\endgroup
+\noindent which, since \(P(R,\varphi)\) is essentially positive, but \(P(0,\varphi)\) is equal to \(0\), involves a
+contradiction. We remark that equation (3) represents the so-called
+\textsc{Gauss} theorem, and equation (4) the so-called mean value theorem of potential theory,
+applied to the circle \(r=R\) and the potential function \(P\)\footnote{Cf. M. \textsc{Bôcher}, Bulletin of the American Math. Soc. (2) 1, 1894, S. 205ff.}.
+If, in the sense of the remark made above (S. 156) on the \textit{Theoria attractionis},
+we may assume that these theorems, which are indeed immediate consequences
+of the theorem of the apparent magnitude, were already known to \textsc{Gauss} in 1813,
+then one could well conjecture that it was precisely through
+these theorems that he was led to the consideration of the double integral (2).
+But it still requires explanation why \textsc{Gauss} took precisely the function
+\(F(x)\) and not, say,\footnote{See \textsc{Bôcher} loc. cit. and American Journal of Mathem. 17, 1895, S. 260ff.} the more easily handled \(x^mX^{-1}\) or \(X^{-1}\) as the basis of his
+consideration. This explanation results if, in\par
+\HistoricalFoot{}{21\textsuperscript{*}}
+\clearpage\SourceLeaf{249}\ArithmeticHead{164}{L}{L. SCHLESINGER, ON GAUSS'S WORK IN FUNCTION THEORY.}
+\noindent the double integral (2), one replaces \(P\) by the monogenic function \(P+Qi=F(x)\),
+that is, considers \(\displaystyle\iint\frac{\partial F(x)}{\partial r}\,dr\,d\varphi\), and extends the integration, as \textsc{Gauss} does in
+Art. 4 of the treatise, over the region given by the inequalities \(k\leqq r\leqq l\),
+\(\kappa\leqq\varphi\leqq\lambda\), the region \(G\). Since \(\frac{\partial F}{\partial r}=-i\frac1r\frac{\partial F}{\partial\varphi}\), one
+then has
+\[
+\iint\limits_G\frac{\partial F}{\partial r}\,dr\,d\varphi
++i\iint\limits_G\frac1r\frac{\partial F}{\partial\varphi}\,dr\,d\varphi=0.
+\]
+Now if in \(G\) there lies no zero of \(X\), then in the first integral one can
+carry out the integration with respect to \(r\), in the second that with respect to \(\varphi\), and one obtains
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+\int_\kappa^\lambda[F(le^{\varphi i})-F(ke^{\varphi i})]\,d\varphi
++i\int_k^l\frac1r[F(re^{\lambda i})-F(re^{\kappa i})]\,dr=0.\tag{5}
+\end{equation*}
+\endgroup
+\noindent If one notes that \(dx=e^{\varphi i}(dr+ir\,d\varphi)\), and puts
+\[
+x^{-1}F(x)=X^{-1}X'=\frac{d\log X}{dx}=L(x),
+\]
+then the left-hand side of equation (5) can, in the form
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+\frac1i\left\{\begin{aligned}
+&\int_\kappa^\lambda L(ke^{\varphi i})\,dx+\int_\lambda^\kappa L(le^{\varphi i})\,dx\\
+&+\int_k^l L(re^{\kappa i})\,dx+\int_l^k L(re^{\lambda i})\,dx
+\end{aligned}\right\}\tag{6}
+\end{equation*}
+\endgroup
+\noindent or more briefly
+\[
+\frac1i\int\limits_{\overline G}L(x)\,dx,
+\]
+be written, where \(\overline G\) is to denote the boundary, traversed in the positive sense, of the region
+\(G\). This expression represents the change that \(\frac1i\log X\) undergoes
+when \(x\) traverses the boundary of \(G\) in the positive sense. As
+is evident from the letter to \textsc{Bessel} of 18 December 1811 (Werke X, 1, S. 365, cf.
+above S. 152), \textsc{Gauss} knew that the logarithm, on a positive circuit
+around a zero, increases by \(2\pi i\), and hence that the integral (6) must have the value
+\(2p\pi\) if in the region \(G\) there lie exactly \(p\) zeros of \(X\).
+For \(k=0,l=R,\kappa=0,\lambda=2\pi\), where \(G\) thus passes over into the circumference \(C\) of the circle,
+we have, however, since \(L(x)\) is asymptotically equal to \(mx^{-1}\),
+\[
+\int\limits_C L(x)\,dx=2m\pi i,
+\]
+and thus \(m\) is the number of zeros of \(X\), each counted simply, on the\par
+\clearpage\SourceLeaf{250}\ArithmeticHead{165}{R}{VIIIa. THE THIRD PROOF OF THE EXISTENCE OF ROOTS.}
+\noindent circular disk \(C\). That this line of thought in fact corresponds to the one followed by \textsc{Gauss}
+is evident, on the one hand, from the fact that in the footnote to
+Art. 2 (Werke III, S. 62) he actually gives the value of the integral (6) for the case of the circle
+\(C\) as equal to \(2m\pi\), and on the other hand also from a passage of the
+letter to \textsc{Drobisch} (Werke X, 1, S. 107), where he says of the third proof:
+»It can also be made perceptible to the senses in the highest degree, which, however, I would have had to regard
+as a hors d'oeuvre there, where I wanted to present everything in purely algebraic
+form. Otherwise, however, I find \textsc{Cauchy}'s
+proof\footnote{Meant is the proof in the \textit{Analyse algébrique}, 1821, S. 329; cf. on this the remark Werke X, 1, S. 109, 110 and above S. 59, 60.} just as elegant in its basic idea. \mbox{.\,.\,.\,.\,.} But it is probably most instructive
+to develop both basic ideas, where indeed the consideration
+of the, as it were, geometric meaning of both has something quite
+delightful for the understanding«. This »geometric meaning« of the third proof should
+probably agree essentially with the line of thought sketched above.
+Moreover, \textsc{Gauss} gives a direct hint of integration in the complex
+domain in Art. 4, when he describes the contradiction in which one becomes entangled
+if one wants to develop an integral over a function that becomes infinite,
+such as \(x^{-2}\), according to the usual rules, and adds:
+»but what these and similar analytic paradoxes signify shall, on
+another occasion, be pursued in detail«; to be sure, this hint is
+intelligible only to someone who already knows that one can evade the point of infinity
+by a suitable choice of the path of integration in the complex
+plane.
+\par
+Since the change of \(\frac1i\log X\) on traversing the circumference \(C\)
+is nothing other than the change of \(\operatorname{arctg}\frac ut\), or thus that of \(\arg X\),
+the third proof touches upon the conception, indicated at the end of Section III (above
+S. 61, 62), of the proof of the \textit{Dissertation}.
+\textsc{Gauss} himself pointed to such a connection in a lecture \textit{On the Theory
+of Imaginary Quantities}, which he gave from New Year to Easter 1840,
+and of which a written elaboration is in the Gauss archive\footnote{Cf. on this the work of A. \textsc{Fraenkel} cited in footnote \textsuperscript{80)}. Presentations of the third proof are found in the work of \textsc{Bôcher} named in footnote \textsuperscript{239)}, as well as in E. \textsc{Goursat}'s \textit{Cours d'Analyse} I, 1910, S. 240. On the history of integration through the imaginary domain and \textsc{Gauss}'s influence on the development of this theory, one may compare P. \textsc{Stäckel}'s essays, Bibliotheca Math. (3) 1, 1900, S. 109; 2, 1901, S. 111, as well as remarks by the same author on his edition of \textsc{Cauchy}'s treatise of 1825, \textsc{Ostwalds} Klassiker Nr. 112, S. 67—72.}.\par

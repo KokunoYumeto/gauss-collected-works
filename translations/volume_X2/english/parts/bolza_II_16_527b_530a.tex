@@ -1,0 +1,87 @@
+\clearpage\begingroup\NoSourceHead\SourceLeaf{527b}
+\renewcommand{\thefootnote}{\arabic{footnote})}\setcounter{footnote}{23}
+\ArithmeticHead{70}{L}{BOLZA, GAUSS AND THE CALCULUS OF VARIATIONS.}
+\begin{center}\textls[100]{C. Geodesic curvature and the theorem on total}\\
+\textls[100]{curvature.}\end{center}
+\begin{center}\textls[100]{1. Geodesic curvature and its generalization.}\end{center}
+\noindent\hspace*{\parindent}16. Geodesic curvature does not, it is true, occur in the \textit{Disquisitiones generales circa superficies curvas}, but it does occur in an earlier work, presumably
+dating from the period between 1822 and 1825, which is to be regarded as a preliminary study
+\clearpage\SourceLeaf{528}
+\ArithmeticHead{71}{R}{GEODESIC CURVATURE.}
+\noindent for the \textit{Disquisitiones} and which was found in \textsc{Gauss}'s posthumous papers\footnote{C. F. \textsc{Gauss}, Werke, Bd. VIII, S. 386—395. As to the dating, compare the remark
+of \textsc{Stäckel}, ibid. S. 395.}. In it \textsc{Gauss} defines the geodesic curvature — or, as
+he says, the ``lateral curvature'' — of a curve lying on a surface as
+the product of the absolute curvature of the curve at the point under consideration
+and the sine of the angle $\psi$ between the direction of the principal normal of the
+curve and the (negative) surface normal
+\[
+K_g=\frac{\sin\psi}{r}.
+\]
+\par\noindent\hspace*{\parindent}He computes its value for the case that the surface is represented by two parameters $p$, $q$ and the curve on the surface is given by
+$p$ and $q$ being taken as functions of an independent variable $t$\footnote{\textsc{Gauss} writes $t$, $\theta$; $u$; $P$, $Q$, $R$; $\chi$ in place of $p$, $q$; $t$; $E$, $F$, $G$; $\theta$.}.
+As the result he obtains the well-known expression, later first published by \textsc{Minding}\footnote{F. \textsc{Minding}, \textit{Bemerkungen über die Abwickelung krummer Linien auf Flächen}, Journal für r. u. a.
+Mathematik, Bd. 6 (1830), S. 160.}, for the geodesic curvature, in which, apart from the first and
+second derivatives of $p$ and $q$ with respect to $t$, only the fundamental quantities of the first
+order $E$, $F$, $G$ and their first derivatives with respect to $p$ and $q$ occur.
+\par\noindent\hspace*{\parindent}The relations between geodesic curvature and the calculus of variations now emerge when \textsc{Weierstrass}'s formula for the
+first variation of the general integral (8)
+\begin{equation*}\tag{8}
+J=\int_{t_0}^{t_1}F(x,y,x',y')\,dt,
+\end{equation*}
+namely
+\[
+\delta J=[F_{x'}\delta x+F_{y'}\delta y]_{t_0}^{t_1}+\int_{t_0}^{t_1}T(y'\delta x-x'\delta y)\,dt,
+\]
+where
+\[
+\begin{aligned}
+T&=F_{xy'}-F_{yx'}+F_1(x'y''-y'x''),\\
+F_1&=\frac{F_{x'x'}}{y'^2}=-\frac{F_{x'y'}}{x'y'}=\frac{F_{y'y'}}{x'^2},
+\end{aligned}
+\]
+to the length integral (4)
+\begin{equation*}\tag{4}
+s=\int_{t_0}^{t_1}\sqrt{Ep'^2+2Fp'q'+Gq'^2}\,dt
+\end{equation*}
+\clearpage\SourceLeaf{529}
+\ArithmeticHead{72}{L}{BOLZA, GAUSS AND THE CALCULUS OF VARIATIONS.}
+\noindent is applied. One then obtains\footnote{Cf. O. \textsc{Bolza}, \textit{Lectures on the Calculus of Variations}, Chicago 1904, S. 129.}
+\[
+T=\sqrt{EG-F^2}\,K_g
+\]
+and from this, for the first variation of the arc\footnote{T. J. I'A. \textsc{Bromwich}, Bulletin of the American Mathematical Society, Bd. 9 (1905), S. 547.}:
+\begin{equation*}\tag{41}
+\delta s=[\cos\varphi\,\delta e]_0^1-\int_{s_0}^{s_1}K_g\sin\varphi\mathpunct{.}\,\delta e\mathpunct{.}\,ds,
+\end{equation*}
+where $\varphi$ denotes the angle between the tangent of the curve and the variation vector
+$(\delta x,\delta y,\delta z)$, and
+\[
+\delta e=\sqrt{(\delta x)^2+(\delta y)^2+(\delta z)^2}.
+\]
+\par\noindent\hspace*{\parindent}For the special case
+\[
+\varphi=-\frac{\pi}{2},\quad\delta e=1
+\]
+the expression (41) reduces to the formula
+\begin{equation*}\tag{42}
+\delta s=\int_{s_0}^{s_1}K_g\,ds,
+\end{equation*}
+upon which \textsc{Landsberg}\footnote{G. \textsc{Landsberg}, \textit{Ueber die Krümmung in der Variationsrechnung}, Mathematische Annalen, Bd. 65
+(1908), S. 316.} founds his ``inner'' definition of the geodesic
+curvature.
+\par\noindent\hspace*{\parindent}Thus, as the generalization of geodesic curvature in the transition from
+the length integral (4) to the general integral (8), there appears the
+expression
+\begin{equation*}\tag{43}
+K_e=\frac{T}{F_1^{\frac12}F^{\frac32}},
+\end{equation*}
+which \textsc{Landsberg} therefore calls the ``extremal curvature'' of the curve under consideration
+at the point $x$, $y$. It is an absolute invariant\footnote{G. \textsc{Landsberg}, loc. cit. 29), S. 329 and A. L. \textsc{Underhill}, \textit{Invariants of the Function $F(x,y,x',y')$
+in the Calculus of Variations}, Transactions of the American Mathematical Society, Bd. 9 (1908), S. 332, 337.
+Cf. further P. \textsc{Funk}, Mathematische Zeitschrift, Bd. 3 (1919), S. 87.} both with respect to
+all point transformations of the $x,y$-plane and their extensions and also
+with respect to all parameter transformations of the curve parameter $t$, in which the
+\clearpage\SourceLeaf{530}
+\ArithmeticHead{73}{R}{THE THEOREM ON TOTAL CURVATURE.}
+\noindent corresponding invariance properties of the geodesic curvature are contained as a special case.
+\clearpage\endgroup

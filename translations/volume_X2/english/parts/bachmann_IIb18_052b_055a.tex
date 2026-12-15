@@ -1,0 +1,61 @@
+\begin{center}\textls[100]{b. The later proofs of the fundamental theorem (1808—1818).}\end{center}
+\begin{center}\bfseries 18.\end{center}
+\noindent\hspace*{\parindent}After the D. A. \textsc{Gauss} first published the three treatises: \textit{Theorematis arithmetici demonstratio nova} (Comm. Gotting. \textbf{16}, 1808, presented 15 January); \textit{Summatio quarundam serierum singularium} (Comm. Gotting. rec. \textbf{1}, 1811, presented on 24 Aug. 1808); \textit{Theorematis fundamentalis in doctrina de residuis quadraticis demonstrationes et ampliationes novae} (ibid. \textbf{4}, 1818, presented on 10 Febr. 1817). They contain four new proofs of the fundamental theorem. The second of them, like the \textit{Disquisitionum circa aequationes puras ulterior evolutio}, whose continuation it was originally intended to form (see W. II, S. 265, Remarks), arose directly from cyclotomy. There, in art. 356 of the D. A., one already finds the so-called \textsc{Gauss} sums, to which one can give, in summary, the form
+\[
+W_q=\sum_{i=0}^{n-1}r^{qi^2}
+\]
+where
+\[
+r=\cos\frac{2\pi}{n}+\sqrt{-1}\sin\frac{2\pi}{n}
+\]
+has been put, and whose value for the case of an odd prime number \(n\) is given there exactly up to the sign of a square root. Even
+\newpage\SourceLeaf{53}\ArithmeticHead{46}{L}{BACHMANN, ON GAUSS’S NUMBER-THEORETIC WORKS.}
+\noindent without determining this sign, \textsc{Gauss} here already recognized, in the middle of May 1801 (Nr. 118 T.), a new path to the proof of the law of reciprocity. But the determination of the sign itself turned into a problem as attractive as it was difficult, the mastering of which required four years. In several places (W. II, S. 16, 156; Nr. 123 T.), but with particular vividness in a letter to \textsc{Olbers} of September 1805 (W. X 1, S. 25), \textsc{Gauss} described the labors that arose for him from that problem, until at last — as lightning strikes, and without his being able to say by what means — the liberating idea came to him (30 August 1805, Nr. 123 T.). The solution rests on the one hand on the transformation of the sum \(W_q\) into a product, on the other hand on the properties of the two peculiarly constructed series
+\[
+f(x,m)=\sum_{i=0}^{\infty}(-1)^i\mathbin{.}(m,i),\quad F(x,m)=\sum_{i=0}^{\infty}x^{\frac{i}{2}}\mathbin{.}(m,i),
+\]
+where
+\[
+(m,i)=\frac{(1-x^m)(1-x^{m-1})\ldots(1-x^{m-+1})}{(1-x)(1-x^2)\ldots(1-x^i)},
+\]
+and each of which is suited to accomplish that transformation. From their properties there arises, among other things, the formula, significant for additive number theory,
+\[
+\prod_{i=1}^{\infty}\frac{1-x^{2i}}{1-x^{2i-1}}=1+\sum_{i=1}^{\infty}x^{\frac{i(i-1)}{2}},
+\]
+as well as, for the case of an odd \(n\), the equation
+\[
+W_q=(r^q-r^{-q})(r^{2q}-r^{-2q})\ldots(r^{(n-2)q}-r^{-(n-2)q})
+\]
+and from this, for an odd \(n\),
+\[
+W_1=+\sqrt{(-1)^{\frac{n-1}{2}}\mathbin{.}n},
+\]
+while \(W_1=+(1+i)\sqrt{n}\) or equal to zero, according as \(n\equiv0\) or \(n\equiv2\) (mod. 4). Further it follows, when \(n\) is an odd prime number, in general
+\[
+W_q=\left(\frac{q}{n}\right)\mathbin{.}\sqrt{(-1)^{\frac{n-1}{2}}\mathbin{.}n}.
+\]
+\newpage\SourceLeaf{54}\ArithmeticHead{47}{R}{THE LATER PROOFS OF THE FUNDAMENTAL THEOREM.}
+\noindent But if \(n=abc\ldots\) is a product of distinct odd prime numbers, the relation holds
+\[
+W_1=\prod_{a,b,c,\ldots}\biggl(1+r^{\frac{n^2}{a^2}}+r^{4\frac{n^2}{a^2}}+\ldots+r^{(a-1)^2\frac{n^2}{a^2}}\biggr),
+\]
+from which the following theorem results: The number of the \(a,b,c,\ldots\) of which \(\frac{n}{a},\frac{n}{b},\frac{n}{c},\ldots\) respectively are nonresidues is even or odd, according as the number \(\nu\) of the numbers \(a,b,c,\ldots\) which have the form \(4\mu+3\) is congruent to \(0,1\) or \(2,3\) (mod. 4). If \(n\) is thought of as the product of only two such prime numbers, the law of reciprocity follows from this. Similar considerations also yield the two supplementary theorems.
+
+At the beginning of his treatise \textsc{Gauss} describes the sums \(W_q\) as a rich source of investigations, whose exposition he promises for another place. Whether \textsc{Gauss} here had in mind relations of these sums to the \(\theta\)-series, which, according to passages of the posthumous papers that have been found\footnote{See in particular W. III, S. 433 ff. and the supplements to analysis in W. X 1, S. 145 ff.; cf. also the essay “Über Gauss’ Arbeiten zur Funktionentheorie” by L. \textsc{Schlesinger}, which follows further below.}\ did not remain unknown to him, may be left undecided. More probably what is meant here is the continuation of the \textit{Disquisitionum circa aequationes puras ulterior evolutio} (W. II, S. 263—65), beginning with art. 19 but breaking off quickly, though possibly also the second of the two proofs of the fundamental theorem contained in the third of the treatises named above. It too stems from cyclotomy, but is presented by \textsc{Gauss} in a form that brings it nearer to the theory of higher congruences. If \(g\) denotes a primitive root for the odd prime number \(p\) and \(\xi\) the expression
+\[
+x-x^g+x^{g^2}-\ldots-x^{g^{p-2}},
+\]
+then it can be shown that \(\xi^2-(-1)^{\frac{p-1}{2}}\mathbin{.}p\), and hence also, if \(q\) denotes another odd prime number,
+\[
+\xi^{q-1}-(-1)^{\frac{p-1}{2}\mathbin{.}\frac{q-1}{2}}\mathbin{.}p^{\frac{q-1}{2}}
+\]
+is divisible by \(\frac{1-x^p}{1-x}\), and likewise
+\newpage\SourceLeaf{55}\ArithmeticHead{48}{L}{BACHMANN, ON GAUSS’S NUMBER-THEORETIC WORKS.}
+\[
+x^q-x^{qg}+x^{qg^2}-\ldots-x^{qg^{p-2}}-\left(\frac{q}{p}\right)\mathbin{.}\xi.
+\]
+By combining these circumstances with the congruence
+\[
+x^q-x^{qg}+x^{qg^2}-\ldots-x^{qg^{p-2}}\equiv\xi^q\ (\mathrm{mod.}\ q)
+\]
+one is led simply to the law of reciprocity.

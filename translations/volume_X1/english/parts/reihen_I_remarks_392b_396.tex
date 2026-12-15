@@ -1,0 +1,151 @@
+\ArithmeticHead{385}{R}{SUMMATION OF A DIVERGENT SERIES.}
+\begingroup
+\small
+\makeatletter\tagsleft@true\let\veqno\@@leqno\makeatother
+\begin{center}REMARKS.\end{center}
+\noindent\hspace*{\parindent}The problem of finding the »sum« of the divergent series
+\begin{equation}
+1-1+2!-3!+4!-5!+{.}\,{.}\,{.}\tag*{(\(\alpha\))}
+\end{equation}
+\noindent was taken up by \textsc{Euler} in his treatise \textit{De seriebus divergentibus}\textsuperscript{**}). The series, as \textsc{Euler} (loc. cit. S. 213, § 13) remarks, is »called hypergeometric by \textsc{Wallisio}, furnished with alternating signs«\textsuperscript{***}). In art. 1. of the preceding fragment \textsc{Gauss} follows \textsc{Euler} entirely. \textsc{Euler} forms (loc. cit. § 19, S. 220) the series [1], shows that it formally satisfies the differential equation [2], then represents the general solution of [1] in the form [11] and defines the »sum« of \((\alpha)\) by the equation
+\begin{equation}
+c=1-1+2-6+{.}\,{.}\,{.}=e\int_0^1e^{-\frac1x}\frac{dx}{x}\mathpunct{\raisebox{.45ex}{.}}\tag*{(\(\beta\))}
+\end{equation}
+\noindent By transforming the series [1] into a continued fraction (loc. cit. § 21, S. 224), \textsc{Euler} then finds for \(c\) the value \(0{,}5963473621237\)\textsuperscript{\(\dagger\)}). In the sense of H. \textsc{Poincaré}, one may state the relation of the divergent
+\par\medskip\noindent\rule{.24\linewidth}{.4pt}\par\smallskip
+{\footnotesize
+\noindent\hspace*{\parindent}\textsuperscript{**}) Novi Commentarii Acad. Petropol. \textbf{5} (1754/5) 1760, S. 205
+\par\noindent\hspace*{\parindent}\textsuperscript{***}) According to J. \textsc{Wallis} (\textit{Arithmetica infinitorum}, 1655, Proposition 190), a series is called hypergeometric if its \(n\)-th term is the product of the first \(n\) terms of an arithmetic series. \textsc{Gauss} also uses this technical term in art. 29 of the treatise \textit{circa seriem}, Werke III, S. 159.
+\par\noindent\hspace*{\parindent}\textsuperscript{\(\dagger\)}) In the \textit{Institutiones calculi differentialis}, 1755, Part Two, Cap. I, § 10, III (L. \textsc{Euleri} Opera
+\par}
+\par\smallskip\noindent X1.\hfill49
+\clearpage\SourceLeaf{393}\ArithmeticHead{386}{L}{ANALYSIS.\quad POSTHUMOUS PAPERS.}
+\noindent power series [1] to the differential equation [2], which it formally satisfies, as follows: the expression
+\[
+\frac1{x^n}\bigl(\xi_0-x+1!x^2-2!x^3+{.}\,{.}\,{.}+(-1)^n(n-1)!x^n\bigr),
+\]
+\noindent where
+\begin{equation}
+\xi_0=e^{\frac1x}\int_0^x e^{-\frac1x}\frac{dx}{x}\tag*{(\(\gamma\))}
+\end{equation}
+\noindent holds, approaches the limit zero for every positive integer value of \(n\) when \(x\) approaches the point \(x=0\) as a positive real quantity\textsuperscript{*}); one says that the series [1] represents the solution \((\gamma)\) of the differential equation [2] asymptotically for small positive values of \(x\).
+
+\indent\textsc{Gauss}, in order to determine the constant defined by equation \((\beta)\), namely \(c\), takes the following course in artt. 2.—5. of the preceding note. He expands the general solution of the differential equation [2] in powers of \(\omega=1-x\); convergent in the neighborhood of the regular point \(x=1\), i.e., for \(|\omega|<1\), this expansion [3] depends linearly on the value \(c\) that the solution takes at \(x=1\); in [3], specifically, the series multiplied by \(c\) is the expansion of \(e^{\frac1x-1}\), and the series in parentheses in the second line is the expansion of
+\[
+-e^{\frac1x}\int_1^x e^{-\frac1x}\frac{dx}{x}
+\]
+\noindent in powers of \(\omega\). In [4], then, the quotient on the right of the equals sign represents the function
+\begin{equation}
+-e\int_1^x e^{-\frac1x}\frac{dx}{x}=e\int_0^\omega e^{-\frac1{1-\omega}}\frac{d\omega}{1-\omega}\tag*{(\(\delta\))}
+\end{equation}
+\par\medskip\noindent\rule{.24\linewidth}{.4pt}\par\smallskip
+{\footnotesize
+\noindent omnia, ser. I, vol. 10, S. 225) \textsc{Euler} considers the divergent series
+\begin{equation}
+1-2!+3!-4!+{.}\,{.}\,{.}\tag*{(\(\alpha'\))}
+\end{equation}
+\noindent and gives its »sum« as \(0{,}4036524077\), which differs in the last four places from the value \(1-c\). That the last places of the value given by \textsc{Euler} in the \textit{Calculus differentialis} for the »sum« of \((\alpha')\) are incorrect is noted by \textsc{Mascheroni} in his \textit{Adnotationes} cited above on S. 369, footnote, see loc. cit. S. 426), where the relation between the »sum« \(c\) of the series \((\alpha)\) and the \textsc{Euler-Mascheroni} constant \(A=0{,}57721\,{.}\,{.}\,{.}\)
+\[
+c+e\left(A-1+\frac1{2{.}2!}-\frac1{3{.}3!}+\frac1{4{.}4!}-{.}\,{.}\right)=0
+\]
+\noindent is derived by him. The solution [11] of the differential equation [2] is converted by the transformation \(x=-\dfrac1{\log z}\), if one also takes \(0\) as the lower limit of the integral, into \(-\dfrac1z\operatorname{li}z\); the series [1] becomes, under the same transformation, the divergent expansion of the logarithmic integral given by \textsc{Mascheroni} loc. cit. S. 426 in equation (3).
+\par\noindent\hspace*{\parindent}\textsuperscript{*}) Cf. J. \textsc{Horn}, \textit{Über das Verhalten der Integrale einer linearen Differentialgleichung erster Ordnung in der Umgebung einer Unbestimmtheitsstelle}, \textsc{Crelles} Journal für Mathematik \textbf{120}, 1899, S. 1, where on S. 17 this very differential equation [2] is treated as an example.
+\par}
+\clearpage\SourceLeaf{394}\ArithmeticHead{387}{R}{REMARKS ON THE THEORY OF SERIES.\quad SECTION I.}
+\noindent and in [5] the expansion of this function in the neighborhood of \(x=1\) or \(\omega=0\) appears on the right of the equals sign, after suppression of the factor \(\omega\).
+
+\indent The function \((\delta)\) approaches the limit \(c\) when \(x\), with an argument lying between \(-\dfrac\pi2\) and \(\dfrac\pi2\), approaches the point \(0\), and hence certainly when the approach takes place between two chords drawn from \(x=0\) in the circle of convergence of the series appearing in [5]. \textsc{Gauss}'s statement that this series for \(\omega=1\) or \(x=0\) represents the constant defined by equation \((\beta)\), namely \(c\), will thus\textsuperscript{*}) be confirmed if one succeeds in proving the convergence of that series for \(\omega=1\). \textsc{Gauss} has not supplied this proof of convergence in the present note, but it can be given in the following way.
+
+\indent As L. \textsc{Fejér} has shown\textsuperscript{**}), the coefficients of the expansion
+\[
+\frac{e{.}\,e^{-\frac1{1-\omega}}}{1-\omega}=\gamma_0+\gamma_1\omega+\gamma_2\omega^2+{.}\,{.}
+\]
+\noindent have the asymptotic representation
+\[
+\gamma_n=\sqrt{\frac e\pi}\,\frac{\sin\left(2\surd n+\frac\pi4\right)+\frac{\lambda(n)}{n^{\frac14}}}{n^{\frac14}},\qquad(n=1,2,3,{.}\,{.}\,{.}),
+\]
+\noindent where \(\lambda(n)\) is smaller in absolute value for every \(n\) than a constant that can be specified. From this there follow for the expansion of the function \((\delta)\)
+\[
+e\int_0^\omega e^{-\frac1{1-\omega}}\frac{d\omega}{1-\omega}=g_1\omega+g_2\omega^2+g_3\omega^3+{.}\,{.}\,{.}
+\]
+\noindent two consequences that we take from a letter by L. \textsc{Fejér}. »First, one has
+\[
+|g_n|=\left|\frac{\gamma_{n-1}}n\right|<\frac{\text{const.}}{n^{\frac54}},
+\]
+\noindent which shows the unconditional convergence of the series
+\[
+g_1+g_2+g_3+{.}\,{.}\,{.},
+\]
+\noindent i.e., of the series [5] for \(\omega=1\). Second, the asymptotic representation of \(\gamma_n\) shows that the \(g_n\) fall into infinitely many groups in which the positive and negative signs prevail alternately«. —
+
+\indent The latter circumstance explains why \textsc{Gauss}, in his summation (at the end of art. 5, S. 383) of the first terms, obtained a poor approximation to the true value of the constant \(c\).
+\par\medskip\noindent\rule{.24\linewidth}{.4pt}\par\smallskip
+{\footnotesize
+\noindent\hspace*{\parindent}\textsuperscript{*}) By a well-known theorem of \textsc{Abel}, see Oeuvres, nouv. édit. I, Christiania 1881, S. 223, Theorem IV, cf. A. \textsc{Pringsheim}, Münchener Sitzungsberichte \textbf{27}, 1897, S. 347.
+\par\noindent\hspace*{\parindent}\textsuperscript{**}) See Comptes Rendus \textbf{147}, Paris 1908, S. 1040; the proof, which is based on a procedure given by \textsc{Riemann} in his habilitation thesis on trigonometric series (§ 13, \textsc{Riemanns} Werke, 2. Aufl., S. 260 ff.), is carried out in the Mathem. und naturw. Anzeiger (Értesitö) der ungar. Akademie der Wissensch. \textbf{27}, 1909, S. 1; one finds another proof of \textsc{Fejér}'s formula in O. \textsc{Perron}, Archiv der Mathem. und Physik, 3. series, \textbf{22}, 1914, S. 329.
+\par}
+\begin{flushright}49\textsuperscript{*}\end{flushright}
+\clearpage\SourceLeaf{395}\ArithmeticHead{388}{L}{ANALYSIS.\quad POSTHUMOUS PAPERS.}
+\indent In art. [6.] \textsc{Gauss} then tried to clarify the relation of the divergent series [1] to the differential equation [2] by establishing a connection with the investigations of \textsc{Laplace} on the homogeneous linear differential equation with linear coefficients (see equation [6])\textsuperscript{*}). Formula [7] clearly points to the asymptotic series ansatzes of \textsc{Laplace}. \textsc{Gauss} passes by differentiation from the differential equation [2] or [8] to the second-order homogeneous linear differential equation [9], for which, if one introduces \(\dfrac1x\) as the new independent variable, the form
+\begin{equation}
+x\frac{d^2y}{dx^2}+(1-x)\frac{dy}{dx}-y=0\tag*{\([9]'\)}
+\end{equation}
+\noindent is obtained. This equation \([9]'\) is indeed a special case of \textsc{Laplace}'s differential equation [6]; it is not expressly given in \textsc{Gauss}'s text, but the ansatz [10], which, like [7], belongs to the asymptotic representation near \(x=\infty\), refers not to [9] but to \([9]'\).
+
+\indent To the fragment comprising artt. 1.—[6.] we have added, in artt. [7.] and [8.], two other notes, which are closely connected in particular with the considerations of art. [6.]. The series introduced in [7.], \(\varphi\) and \(\psi\), are so-called \textsc{Bessel} or cylinder functions, and in the notation now customary we have
+\[
+\varphi=J_0(2\sqrt{x}),\quad\psi=-x\varphi'=-\sqrt{x}\,J'_0(2\sqrt{x})=\sqrt{x}\,J_1(2\sqrt{x}),
+\]
+\noindent where
+\[
+\begin{aligned}
+J_0(t)&=\sum_{n=0}^\infty\frac{(-1)^n}{(n!)^2}\left(\frac t2\right)^{2n},\\[.5em]
+J_1(t)&=\sum_{n=0}^\infty\frac{(-1)^n}{n!(n+1)!}\left(\frac t2\right)^{2n+1}
+\end{aligned}
+\]
+\noindent hold\textsuperscript{**}). The differential equation [12], which \(\varphi\) satisfies, is a special case of \textsc{Laplace}'s equation [6] of art. [6.]. That \textsc{Gauss} considered the asymptotic representations, valid for large values of \(x\), of the entire transcendental functions \(\varphi\) and \(\psi\) is shown by the note reproduced in art. [8.], No. 82 of the \textit{diary}, where in equation [17] an asymptotic determination of the zeros of the function \(\psi\) is given\textsuperscript{***}) J. \textsc{Horn} confirms equation [17] by the following calculation.
+\par\medskip\noindent\rule{.24\linewidth}{.4pt}\par\smallskip
+{\footnotesize
+\noindent\hspace*{\parindent}\textsuperscript{*}) See \textsc{de la Place}, \textit{Mémoire sur les approximations des formules qui sont fonctions de très-grands nombres}, Histoire de l’Académie des Sciences, year 1782, Paris 1785, Mémoires, S. 1 ff.; see especially S. 47 ff.
+\par\noindent\hspace*{\parindent}\textsuperscript{**}) The function \(J_0(t)\) is probably first found in \textsc{Daniel Bernoulli}, \textit{Theoremata de oscillationibus corporum etc.} Commentarii Acad. Petrop. \textbf{6} (1732/33) 1738, S. 116, 118, and the differential equation that it satisfies is found in the same journal \textbf{7} (1734/35) 1740, S. 171. The general \textsc{Bessel} function \(J_\nu(t)\) occurs in \textsc{Euler}'s treatise \textit{De motu vibratorio tympanorum}, Novi Commentarii Acad. Petropol. \textbf{10}, (1764) 1766, S. 243, on S. 256; \textsc{Gauss} certainly knew this treatise.
+\par\noindent\hspace*{\parindent}\textsuperscript{***}) The asymptotic representation of \(J_0(t)\) was first published by S. D. \textsc{Poisson}, \textit{Sur la distribution de la chaleur dans les corps solides}, Journal de l’École Polytechnique, cah. 19, 1823, S. 249, on S. 350; the analogous representation for \(J_1(t)\) was probably first given by P. A. \textsc{Hansen}, \textit{Ermittelung der absoluten Störungen u.s.w.} Part I, Schriften der Sternwarte Seeberg, Gotha, 1843, S. 115, § 51, in whose footnote on S. 116 one also finds the asymptotic formula
+\par}
+\clearpage\SourceLeaf{396}\ArithmeticHead{389}{R}{REMARKS ON THE THEORY OF SERIES.\quad SECTION I.}
+\indent »For the \textsc{Bessel} function \(J_1(x)\) one has\textsuperscript{*}) the asymptotic representation
+\[
+J_1(x)=\sqrt{\frac2{\pi x}}\left\{P\cos\left(\frac{3\pi}4-x\right)+Q\sin\left(\frac{3\pi}4-x\right)\right\},
+\]
+\noindent where
+\[
+P=1+\frac{15}{128x^2}-{.}\,{.}\,{.},\quad Q=\frac3{8x}-\frac{105}{1024x^3}+{.}\,{.}\,{.}
+\]
+\noindent hold. The equation \(J_1(x)=0\) can thus be written
+\[
+\operatorname{cotg}\left(\frac{3\pi}4-x\right)=\operatorname{tg}\left(x-\left(k+\frac14\right)\pi\right)=-\frac QP=-\frac3{8x}+\frac{75}{512x^3}\,{.}\,{.}\,{.},
+\]
+\noindent where \(k\) denotes an integer; from this it follows that
+\[
+\left(k+\frac14\right)\pi-x=\operatorname{arctg}\left(\frac3{8x}-\frac{75}{512x^3}\,{.}\,{.}\,{.}\right)=\frac3{8x}-\frac{21}{128x^3}\,{.}\,{.}\,{.},
+\]
+\noindent thus
+\[
+x+\frac3{8x}-\frac{21}{128x^3}\,{.}\,{.}\,{.}=\left(k+\frac14\right)\pi.
+\]
+\noindent From the equation \(\psi=0\) or \(J_1(2\sqrt{x})=0\) it therefore follows that
+\[
+2\sqrt{x}+\frac3{16\sqrt{x}}-\frac{21}{1024x\sqrt{x}}\,{.}\,{.}\,{.}=\left(k+\frac14\right)\pi,
+\]
+\noindent which agrees with formula [17]«.
+
+\indent It is thus established that \textsc{Gauss} knew the asymptotic representation of the function \(\psi\), at least to the extent that it is used in the preceding calculation, on 16 October 1797, when he wrote diary entry No. 82. The Leiste note in art. [7.] and the slip containing artt. 1.—[6.] probably also date from the same time. Investigations into \textsc{Kepler}'s problem, which \textsc{Gauss} carried out some years later and which are connected with the approaches discussed here, are printed further below in Section [VII.]; cf. the remarks on Section [VII.] and on the correspondence following that section.
+\begin{flushright}\textsc{Schlesinger}.\end{flushright}
+\par\medskip\noindent\rule{.24\linewidth}{.4pt}\par\smallskip
+{\footnotesize
+\[
+\lambda=\frac12\pi\left(k+\frac12\right)-\frac3{32\lambda}+\frac{21}{2048\lambda^3}-\frac{1899}{327680\lambda^5}\pm\text{etc.}
+\]
+\noindent set out for the roots of the equation \(J_1(t)=0\). As one can see, this formula agrees with \textsc{Gauss}'s equation [17].
+\par\noindent\hspace*{\parindent}\textsuperscript{*}) See \textsc{Hansen} loc. cit.
+\par}
+\ClosingRule
+\clearpage\endgroup

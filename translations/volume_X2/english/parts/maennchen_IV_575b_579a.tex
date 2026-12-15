@@ -1,0 +1,190 @@
+\clearpage\begingroup
+\ArithmeticHead{20}{L}{PHILIPP MAENNCHEN, GAUSS AS A NUMERICAL CALCULATOR.}
+\renewcommand{\thefootnote}{\arabic{footnote})}\setcounter{footnote}{0}
+\begin{center}IV.\\[3pt]{\large\textls[100]{Calculations with Logarithms.}}\end{center}
+\noindent\hspace*{\parindent}We return once more to the first stage, in order to examine \textsc{Gauss}’s calculation of logarithms somewhat more closely. It has already been
+mentioned that \textsc{Wolfram} calculated the natural logarithms in \textsc{Schulze}’s tables
+to 48 places, namely up to 2200 for all numbers and up to 10009
+for the prime numbers and some selected composite numbers. \textsc{Gauss} seems,
+when he came into possession of the fine table of logarithms, to have attempted
+to extend the table further. One calculation has largely been carried out and will be discussed here. It concerns $\ln10037$. We
+find (\textsc{Leiste}, S. 110 and 109):
+\[
+\begin{gathered}
+10037\mathord{.}97\mathord{.}691+1=672750000=225\mathord{.}10000\mathord{.}299,\\
+\ln10037=\ln10000+\ln225+\ln299-\ln97-\ln691\\
+-\frac{1}{a}=\frac{1}{1000000}\left(\frac{2}{9}+\frac{9}{13}+\frac{2}{23}-1\right)\text{\textsuperscript{1)}}.
+\end{gathered}
+\]
+\setcounter{footnote}{1}\footnotetext{\textsc{Gauss} entered the result in his copy of \textsc{Lambert}’s table of logarithms, S. 258, at the bottom.}
+\noindent This example appears particularly instructive. \textsc{Gauss} intends
+to calculate $\ln10037$ as “elegantly” as possible — an expression he uses
+with particular fondness — and therefore looks for a factor that yields a product
+lying as close as possible to a number with several zeros at the end.
+Undoubtedly the thought first occurs to him with lightning speed: $37\mathord{.}27=999$; the
+factor must therefore end in 027; let it now have $a$ thousands. Then $7a$ thousands arise in the product; these again are to be 9; hence $a=7$.
+The factor sought must therefore end in 7027. He chooses 67027; for
+that is $(700-9)(100-3)=691\mathord{.}97$. Fortune now favors him especially,
+since he comes near 672750000, i.e. $\frac14\mathord{\cdot}2691000000$.
+Hence, for the correction:
+\[
+-\frac{1}{a}=\frac{1}{1000000}\mathord{\cdot}\frac{4}{2692}=\frac{1}{1000000}\mathord{\cdot}\frac{4}{9\mathord{.}13\mathord{.}23}=\frac{1}{1000000}\left(\frac{2}{9}+\frac{9}{13}+\frac{2}{23}-1\right).
+\]
+\clearpage\SourceLeaf{576}\ArithmeticHead{21}{R}{IV. CALCULATIONS WITH LOGARITHMS.}
+\noindent That with this calculation he merely wished to familiarize himself with a new procedure is obvious; for only a quite unpractical
+calculator can fail to notice that $10000\left(1+\frac{37}{10000}\right)$ leads much more conveniently and quickly
+to the goal. He wanted to be equipped for the case in which a number whose
+logarithm he wished to determine did not lie near another number
+that could be decomposed into prime factors below 1000. Since no other example
+was found in the posthumous papers, we shall construct one ourselves, so as to be able to attach some
+further explanations to it.
+
+We choose the number 13553, which occurs in an example, to be discussed further below,
+of \textsc{Gauss}. The considerations are the same as before, only now the calculation is done in writing:
+\[
+\begin{array}{r}
+13553\\
+783\\\hline
+40659\\
+108424\phantom{0}\\
+94871\phantom{00}\\\hline
+10611999
+\end{array}
+\]
+\par\noindent\hspace*{\parindent}One sees first that the multiplier must have a 3 at the end.
+To the 5 tens of $13553\mathord{.}3$ another 4 tens must be added; hence
+the multiplier sought must have 8 tens. $13553\mathord{.}83$ has $6+2=8$ hundreds, to which another 1 hundred must be added; hence the multiplier must
+have 7 hundreds. Here we stop; for 783 is $3\mathord{.}3\mathord{.}3\mathord{.}29$ and
+\[
+10611999=1000\mathord{.}4\mathord{.}7\mathord{.}379-1.
+\]
+\noindent Accordingly
+\begingroup\small
+\[
+\begin{aligned}
+\ln13553&=\ln1000+\ln4+\ln7+\ln379-3\ln3-\ln29-\frac{1}{1000\mathord{.}4\mathord{.}7\mathord{.}379}-\ldots\\
+&=\ln1000+\ln4+\ln7+\ln379-3\ln3-\ln29-\left(\frac{173}{379}-\frac{683}{4000}-\frac{2}{7}\right).
+\end{aligned}
+\]
+\endgroup
+\par\noindent\hspace*{\parindent}The point here is to stop at a suitable place, in such a way that the multiplier can be decomposed into prime factors that are not too large, and likewise the result increased by 1. If this does not work, one tries in the same way
+to approach a number ending in $\ldots\,0001$. Undoubtedly such
+calculations have a certain charm, since, through the constant occasion
+\clearpage\SourceLeaf{577}\ArithmeticHead{22}{L}{PHILIPP MAENNCHEN, GAUSS AS A NUMERICAL CALCULATOR.}
+\setcounter{footnote}{0}
+\noindent to examine multiplier and result for their decomposability, they guard against dreary mechanism\footnote{A more extensive example is found in \textsc{Leiste}, S. 79:
+\[
+\begin{array}{r@{\;}l@{\qquad}l}
+&\multicolumn{2}{l}{1585682973\mathord{.}10037=15915500000001}\\
+81)&19576333&\\
+49)&399517&31831=139\mathord{.}229.\\
+17)&23501&\\
+71)&331&
+\end{array}
+\]
+\noindent This presumably concerns, as in the example explained on pages 20 and 21, the more precise calculation of the logarithm of 10037. The suitable factor yielded the decomposition into $81\mathord{.}49\mathord{.}17\mathord{.}71\mathord{.}331$. The product is greater by 1 than $5\mathord{.}31831\mathord{.}10^8$. To this is now attached the decomposition of $\frac{2}{31831}$ explained on S. 9 and 10.}.
+
+The number 13553 in our example just treated occurs in \textsc{Gauss} in
+the following example\footnote{Slip in Abt. E, capsule 44.}:
+\par\noindent\hspace*{\parindent}The hyperbolic logarithm is sought of
+\[
+\tfrac12+\tfrac12\sqrt{2}=1{,}207106781186547\ .\,.\,.\,.
+\]
+\noindent Now \textsc{Gauss} presumably first examined the number formed from the first 6 digits of this number $A$ for its decomposability. Since the result was not satisfactory,
+he tried the same with the reciprocal value, which he wrote down straightaway:
+\[
+\frac{1}{A}=0{,}82842712474619\text{\textsuperscript{3)}}
+\]
+\setcounter{footnote}{3}\footnotetext{For indeed
+\[
+\frac{1}{A}=\frac{1}{\frac12+\frac12\sqrt{2}}=2\sqrt{2}-2=4A-4.
+\]}
+\[
+6627417\quad\text{[Mult. by 8]}
+\]
+\[
+\left.\begin{aligned}
+2209139&=3\mathord{.}1209^2+115\mathord{.}17^2\\
+&=3\mathord{.}\phantom{1}401^2+115\mathord{.}185^2
+\end{aligned}\right\}
+\begin{array}{l}\text{[gives twice the}\\\text{number standing on the left].}\end{array}
+\]
+\[
+\begin{array}{r@{\quad}l}
+1209\phantom{00}&\\
+9672\phantom{0}&[1209\mathord{.}185]\\
+6045&\\\cline{1-1}
+223665&\\
+6817&[401\mathord{.}17]\\\cline{1-1}
+216848&\text{[Div. by 16]}\\
+13553&
+\end{array}
+\]
+\[
+[2209139]=163\mathord{.}13553.
+\]
+\clearpage\SourceLeaf{578}\ArithmeticHead{23}{R}{IV. CALCULATIONS WITH LOGARITHMS.}
+\setcounter{footnote}{0}
+\noindent\hspace*{\parindent}Here the calculation breaks off, and our example carried out above
+would be conceivable as a continuation. Admittedly, even then only a rough approximate value has been reached, and the further interpolation still remains to be discussed.
+For this purpose, however, we choose an example that \textsc{Gauss} worked out on a
+slip found among the posthumous papers\footnote{Abt. E d, capsule 44.}. This, it is true, concerns the inverse problem, of determining, for a logarithm of many places, the
+number:
+\[
+\begin{aligned}
+&\sqrt[4]{2}\ \text{in passing}\ 1{,}189207115\\
+&\phantom{\sqrt[4]{2}}118920711=3\mathord{.}7\mathord{.}13\mathord{.}435607\\
+&\phantom{\sqrt[4]{2}1189}435607=7+660^2\\
+&\phantom{\sqrt[4]{2}1189435607}=7\mathord{.}249^2+40^2\\
+&\phantom{\sqrt[4]{2}1189435607}=53\mathord{.}8219.
+\end{aligned}
+\]
+\par\noindent\hspace*{\parindent}With this the decomposition into factors whose logarithms
+stand in \textsc{Wolfram}’s table has been achieved. Now comes the interpolation between
+this logarithm and $\frac14\mathord{\cdot}\ln2$, and, based on it, the determination of $\sqrt[4]{2}$
+itself. Note the extremely skillful use of the Italian practice.
+\begingroup\footnotesize\renewcommand{\arraystretch}{1.4}
+\begin{center}
+\begin{tabular}{@{}r@{\quad}p{.37\linewidth}@{}}
+$\log8219=9{,}0142038261485000124342426$&\\
+$\log159=5{,}0689042022202315255397144$&\\
+$\log91=4{,}5108595065168500411588402$&\\
+$\text{Compl. }9\log10=1{,}5793192560476345278560684$&[d. h. $\log10-9\log\log10=-8\log10$]\\\cline{1-1}
+$0{,}1732867909332161069888656$&$[\log A]$\\
+$0{,}1732867951399863273543080$&[d. i. $\frac14\log2=\log(A+\varepsilon)$]\\\cline{1-1}
+$42067702203654424$&$[=\delta,$ d. i. $\log(A+\varepsilon)-\log A=\frac{\varepsilon}{A}-\frac12\frac{\varepsilon^2}{A^2}]$\\
+$88484582$&$[=\frac{\delta^2}{2},$ the last digit too large by 3 units]\\\cline{1-1}
+$42067702292139006$&[d. i. $\delta+\frac{\delta^2}{2}=\frac{\varepsilon}{A}]$\\
+$4206770229213900_{6}$&\\\cline{1-1}
+$46274472521352906_{6}$&$[=\frac{\varepsilon}{A}\mathord{\cdot}1{,}1]$\\
+$3701957801708232_{5}$&$[=\frac{\varepsilon}{A}\mathord{\cdot}1{,}1\mathord{\cdot}0{,}08]$\\
+$50481242750566_{8}$&$[=\frac{\varepsilon}{A}\mathord{\cdot}0{,}0012]$\\\cline{1-1}
+$50026911565811705_{9}$&$[=\frac{\varepsilon}{A}\mathord{\cdot}1{,}1892]$
+\end{tabular}
+\end{center}
+\endgroup
+\clearpage\SourceLeaf{579}\ArithmeticHead{24}{L}{PHILIPP MAENNCHEN, GAUSS AS A NUMERICAL CALCULATOR.}
+\setcounter{footnote}{0}
+\begingroup\small
+\[
+\begin{array}{r@{\quad}l}
+294473916044_{9}&[=\frac{\varepsilon}{A}\mathord{\cdot}0{,}000007]\\
+4627447252_{1}&[=\frac{\varepsilon}{A}\mathord{\cdot}0{,}000000011]\\\cline{1-1}
+\sqrt[4]{2}=1{,}18920711500272106671\,(75002_{9})&[=A+\frac{\varepsilon}{A}\mathord{\cdot}A]\\
+74999705685.&
+\end{array}
+\]
+\endgroup
+\par\noindent\hspace*{\parindent}The addition has indeed been carried out correctly; nevertheless \textsc{Gauss} struck out the last 6
+places (here set in parentheses) and applied an improvement extending 5 places
+further. This peculiarity will be discussed
+later. Such skillfully executed multiplications as, here,
+the one by 1,18920711 with the use of the Italian practice are found quite
+often in \textsc{Gauss}’s posthumous papers; some particularly brilliant examples are printed in
+the \textit{Sammlung von Rechnungen}\footnote{Werke III, S. 426ff.}. The first example treated loc. cit.
+moreover bears a certain resemblance to the one just presented, only
+it is, both with regard to its structure and with regard to the goal set,
+far more generous in scope still than the one offered by us, which it moreover
+surpasses by 25 decimal places. Admittedly, a period of more
+than 10 years also lies between the working out of the two problems.
+\par\clearpage\endgroup

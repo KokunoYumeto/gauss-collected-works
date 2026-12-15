@@ -1,0 +1,83 @@
+\begingroup
+\fancyhead{}\fancyhead[R]{\small283}\fancyhead[C]{\scriptsize BEMERKUNGEN ZUM AGM-BRIEFWECHSEL.}
+\SourceLeaf{290b}
+\pdfbookmark[1]{Erläuterungen zum Briefwechsel}{x1-agm-erlaeuterung-briefwechsel}
+\begin{center}\textls[120]{Erläuterungen zum Briefwechsel.} S. 232—251.\end{center}
+\par\indent Dem Brief [1.] zufolge hat \textsc{Gauss} die in der Tagebuchnotiz Nr. 98 vom 30. Mai 1799 festgehaltene Bemerkung (siehe oben S 260) \textsc{Pfaff} brieflich mitgeteilt\textsuperscript{$\dagger$)}. Die Ausführungen zur Theorie des AGM, die \textsc{Pfaff} daraufhin in seinem Brief macht, sind sehr bemerkenswert. Er beobachtet nämlich, dass für $a=1,\ b=1+x$ in den Entwicklungen der aufeinanderfolgenden arithmetischen und geometrischen Mittel nach Potenzen von $x$ jeweils einige der ersten Koeffizienten übereinstimmen und dass diese übereinstimmenden Koeffizienten in allen folgenden Reihenentwicklungen (also auch in der Grenzreihe) erhalten bleiben\textsuperscript{$\dagger\dagger$)}. Diese Beobachtung wird durch den folgenden Satz erklärt und bestätigt, der zugleich die Antwort auf die von \textsc{Pfaff} aufgeworfenen Fragen gibt.
+\Needspace{4\baselineskip}
+\par\smallskip\noindent\rule{.25\linewidth}{.4pt}\par
+{\small
+\par\indent $\dagger$) Zum Briefwechsel \textsc{Gauss-Pfaff} vgl. die Bemerkung auf S. 109 dieses Bandes.
+\par\indent $\dagger\dagger$) \textsc{Pfaff} hat in der Tat, wie er befürchtet, einen Rechenfehler begangen; es gilt nämlich $\delta''=-\frac{11}{4.128}$, also ist dieser Wert von $D''=-\frac5{2.128}$ verschieden. Erst ab $n=3$ gilt
+\[\delta^n=D^n=\frac12(\delta''+D'')=-\frac{21}{8.128}\mathpunct{\raisebox{.5ex}{.}}\]
+\noindent Dass die von \textsc{Pfaff} »für jedes $n$« gefundenen Werte der Koeffizienten von $x,x^2,x^3,x^4$ in der Grenzreihe auftreten, lässt sich anhand der z. B. oben auf S. 172 in Gl. [1] angegebenen Reihe für $\operatorname{Tm}(1+x)=M(1+x,1)$ bestätigen.
+\par}
+\par\smallskip\hfill36\textsuperscript{*}\par
+\clearpage
+\ArithmeticHead{284}{L}{ANALYSIS. NACHLASS.}
+\SourceLeaf{291}
+\par\indent Wendet man auf die für $|x|<\rho$ konvergenten Reihen
+\[\begin{aligned}
+a&=1+\alpha_1x+\alpha_2x^2+\ldots,\\
+b&=1+\beta_1x+\beta_2x^2+\ldots
+\end{aligned}\]
+\noindent den Algorithmus des AGM so an, dass alle $a_n,b_n$ für $x=0$ den Wert 1 annehmen, so lassen sich auch die $a_n,b_n$ und $M(a,b)$ als Potenzreihen darstellen, die in einer gewissen Umgebung\textsuperscript{*)} von $x=0$ konvergieren; in den Reihen für $a_n,b_n$ stimmen die Koeffizienten gleich hoher Potenzen von $x$ bis einschließlich der $(2^n-1)$-ten Potenz überein, und diese übereinstimmenden Koeffizienten bleiben bei allen folgenden $a_{n+k},b_{n+k}$ und damit auch in der Grenzpotenzreihe für $M(a,b)$ erhalten\textsuperscript{**)}.
+\par\indent Für $a_1,b_1$ ist der Satz unmittelbar einleuchtend. Nimmt man ihn für $a_k,b_k$ als bewiesen an, setzt also
+\[\begin{aligned}
+a_k&=1+\varphi_1x+\ldots+\varphi_\lambda x^\lambda+\alpha^{(k)}_{\lambda+1}x^{\lambda+1}+\ldots,\\
+b_k&=1+\varphi_1x+\ldots+\varphi_\lambda x^\lambda+\beta^{(k)}_{\lambda+1}x^{\lambda+1}+\ldots,
+\end{aligned}\]
+\noindent wobei $\lambda=2^k-1$ gilt, so ist zunächst klar, dass in den Entwicklungen von
+\[a_{k+1}=\tfrac12(a_k+b_k),\quad b_{k+1}=\sqrt{a_kb_k}\]
+\noindent die Koeffizienten der Potenzen von $x$ bis einschließlich der $(2\lambda+1)$-ten durch
+\[\varphi_1,\ldots,\varphi_\lambda,\ \alpha^{(k)}_{\lambda+1},\ldots,\alpha^{(k)}_{2\lambda+1},\ \beta^{(k)}_{\lambda+1},\ldots,\beta^{(k)}_{2\lambda+1}\]
+\noindent bestimmt werden. Für das arithmetische Mittel erhält man, wie auch \textsc{Pfaff} bemerkt, unmittelbar\textsuperscript{***)}
+\[a_{k+1}=s_{2\lambda+1}+\tfrac12(\alpha^{(k)}_{2\lambda+2}+\beta^{(k)}_{2\lambda+2})x^{2\lambda+2}+\ldots,\]
+\noindent wobei
+\[\begin{aligned}
+s_{2\lambda+1}={}&1+\varphi_1x+\ldots+\varphi_\lambda x^\lambda+\tfrac12(\alpha^{(k)}_{\lambda+1}+\beta^{(k)}_{\lambda+1})x^{\lambda+1}\\
+&+\ldots+\tfrac12(\alpha^{(k)}_{2\lambda+1}+\beta^{(k)}_{2\lambda+1})x^{2\lambda+1}
+\end{aligned}\]
+\noindent gilt. Da aber in $s^2_{2\lambda+1}$ die Glieder bis einschließlich $x^{2\lambda+1}$ mit den entsprechenden Gliedern im Produkt $a_kb_k$ übereinstimmen, folgt, dass auch in $b_{k+1}$ die Glieder bis einschließlich $x^{2\lambda+1}$ durch $s_{2\lambda+1}$ gegeben sind, womit unser Satz allgemein bewiesen ist.
+\par\indent Zur Bemerkung \textsc{Pfaffs} über die \textls[120]{inverse Tangentenmethode} vgl. die Schrift \textit{Viro illustri A. G. Kaestner de problemate e geometria curvarum respondet Jo. Frid. Pfaff}, 1799, die als Gratulationsschrift zum 80. Geburtstag \textsc{Kaestners} (27. September 1799) gedruckt wurde, aber die eigentliche Behandlung des geometrischen Problems nicht enthält. Diese sollte vielmehr (nach Blatt 3a, Zeile 15, 16 der Gratulationsschrift; vgl. auch die von \textsc{Kaestner} selbst verfasste Anzeige, Göttingische gelehrte Anzeigen, 1799, III, S. 1761) in einem gesonderten \textit{Tractatus geometrico-analyticus de methodo angentium inversa} erfolgen, der aber niemals erschienen ist.
+\par\indent Zu dem in [2.] von \textsc{Pfaff} erörterten Mittel vgl. die im »Anhang« zu diesem Brief zusammengestellten Auszüge aus den »\textit{Gaussiana}« \textsc{Schumachers}\textsuperscript{$\dagger$)}. Die ersten in $\bigl\{\ \bigr\}$ eingeschlossenen Zeilen
+\Needspace{4\baselineskip}
+\par\smallskip\noindent\rule{.25\linewidth}{.4pt}\par
+{\small
+\par\indent *) Diese wird einerseits durch $\rho$ bestimmt, andererseits dadurch, dass sie keine Lösung einer der Gleichungen $a=0,\ b=0,\ a^2-b^2=0$ ($x=0$ ausgenommen) enthalten darf; vgl. L. v. \textsc{Dávid}, \textsc{Crelles} Journal für Mathematik \textbf{140}, 1911, S. 292.
+\par\indent **) Siehe H. \textsc{Schapira}, \textit{Über ein allgemeines Princip algebraischer Iterationen}, Verhandlungen des Naturhistorisch-med. Vereins zu Heidelberg, N. F. \textbf{4}, 1887, S. 25 ff., wo auf S. 40—42 ein allgemeiner Satz formuliert ist, der den oben angegebenen als Spezialfall einschließt.
+\par\indent ***) Man beachte, dass bei \textsc{Pfaff} $a^n$ das geometrische Mittel bezeichnet und $b^n$ das arithmetische.
+\par\indent $\dagger$) Ausführlich behandelt dieses Mittel C. W. \textsc{Borchardt}, In memoriam \textsc{Dominici Chelini},
+\par}
+\clearpage
+\fancyhead{}\fancyhead[R]{\small285}\fancyhead[C]{\scriptsize BEMERKUNGEN ZUM AGM-BRIEFWECHSEL.}
+\SourceLeaf{292}
+\noindent dieses »Anhangs« sind einer von \textsc{Schumacher} verfassten Aufzeichnung entnommen, während das Folgende eine eigenhändige Aufzeichnung von \textsc{Gauss} wiedergibt. Die Entdeckung, zu der \textsc{Pfaff} am Schluss seines Schreibens [2.] \textsc{Gauss} »im Voraus« Glück wünscht, ist wahrscheinlich die in den Tagebuchnotizen Nr. 114 vom 30. November und Nr. 115 vom 3. Dezember 1800 vermerkte Darstellung der Klassenzahl binärer quadratischer Formen durch unendliche Produkte und unendliche Reihen; vgl. Werke II, S. 285, 286 und die Bemerkungen ebenda auf S. 297.
+\par\indent Zum Brief an \textsc{Bessel} [3.] sind die Stellen zur Bestimmung der Koeffizienten der dort behandelten Reihenentwicklung oben auf S. 183, 185 sowie in Werke VIII, S. 84 zu vergleichen. Diesen Brief an \textsc{Bessel} hatte \textsc{Gauss} einem Brief an \textsc{Olbers} vom 3. September 1805 (\textit{Wilhelm Olbers, sein Leben und seine Werke} II, \textit{Briefwechsel zwischen Olbers und Gauss} 1. Abt. 1900, S. 269) mit der Bitte beigelegt, ihn an den Empfänger weiterzuleiten. Im Brief an \textsc{Olbers} heißt es:
+{\large
+\par\indent »Ich werde daneben meine begonnenen Arbeiten über die Störung der Planeten fortsetzen, sowohl was zur allgemeinen Theorie als auch was zur Anwendung auf die Asteroiden gehört. In der allgemeinen Theorie ist es besonders wichtig, die Koeffizienten, die sich aus
+\[\begin{aligned}
+(a^2+a'^2-2aa'\cos\varphi)^{-\frac12}={}&A^0+2A'\cos\varphi+2A''\cos2\varphi\\
+&+2A'''\cos3\varphi\ \text{etc.}
+\end{aligned}\]
+\noindent ergeben, leicht angeben zu können, weil man sie für sehr viele Werte von $a,a'$ braucht.«\par}
+\noindent Vgl. auch die wahrscheinlich aus dem Oktober 1802 stammende Aufzeichnung im Handbuch 17, Bc (betitelt »Astronomische Untersuchungen und Rechnungen vornehmlich über die Ceres-Ferdinandea, 1802«), S. 24, die in Werke VII, S. 384 abgedruckt ist, ferner den Brief [7.] von \textsc{Gauss} an \textsc{Schumacher}, besonders aber in der aus dem Handbuch 19, Be, S. 36 ff. stammenden, weiter unten abgedruckten Abhandlung »\textit{Einiges über die unendliche Reihe} $1+\frac{\alpha\cdot\beta}{1\cdot\gamma}x+\ldots$« die artt. [5.] und [6.], S. 42 ff. des Handbuchs, in denen die Beweise für die im Brief an \textsc{Bessel} mitgeteilten Formeln stehen.
+\par\indent Zu der im Brief [4.] von \textsc{Schumacher} und im Antwortschreiben [5.] von \textsc{Gauss} genannten Aufgabe von \textsc{Pedrayes} vgl. die ausführlichen Angaben in Abschnitt VI. des Aufsatzes »Über \textsc{Gauss}' Arbeiten zur Funktionentheorie«. \textsc{Don Pedro Caro y Sureda Marquis de la Romaña} (1761—1811) war Befehlshaber der spanischen Truppen, die auf Befehl \textsc{Napoleons} in den Monaten März, April und Mai des Jahres 1808 auf den dänischen Inseln landeten, um die Vorhut der für den Einsatz gegen Schweden vorgesehenen Armee des Generals \textsc{Bernadotte} zu bilden\textsuperscript{*)}.
+\Needspace{4\baselineskip}
+\par\smallskip\noindent\rule{.25\linewidth}{.4pt}\par
+{\small
+\noindent Collectanea mathematica etc. 1881, S. 206—212, \textsc{Borchardts} Werke (1888), S. 455. Das im Gaussarchiv aufbewahrte Tagebuch \textsc{Schumachers} \textit{Gaussiana} stammt aus der Zeit, in der sich \textsc{Schumacher} in Göttingen aufhielt, um unter der Anleitung von \textsc{Gauss} astronomische Studien zu betreiben, also aus dem Winter 1808/09 (vgl. \textsc{Gauss} an \textsc{Olbers}, \textit{Wilhelm Olbers, sein Leben und seine Werke} II, 1, 1900, S. 430); es enthält teils Aufzeichnungen \textsc{Schumachers} über Mitteilungen von \textsc{Gauss}, teils von \textsc{Gauss} selbst geschriebene Notizen. Zu der im Anhang zu [2.] wiedergegebenen Notiz vgl. auch noch die Bemerkung \textsc{Schumachers} im Brief an \textsc{Gauss} vom 8. Juni 1816, \textit{Briefwechsel zwischen Gauss und Schumacher} I, 1860, S. 127: »wie Ihre elementaren Mittel, über die ich ein paar Zettel von Ihrer Hand unter den {\fontspec{Times New Roman}Kostbarkeiten} aufbewahre«.
+\par\indent *) Vgl. \textit{Biographie universelle}, \textbf{38} (1824), S. 497—504.
+\par}
+\clearpage
+\ArithmeticHead{286}{L}{ANALYSIS. NACHLASS.}
+\SourceLeaf{293}
+\par\indent Aus historischer Sicht sind die beiden Briefe [6.] und [7.] besonders wichtig; vgl. Abschnitt VIII des oben genannten Aufsatzes. \textsc{Carl Ferdinand Degen} war in der Tat ein Landsmann von \textsc{Gauss}, denn er wurde am 1. November 1766 in Braunschweig geboren; biografische Angaben über ihn findet man in der \textit{Festskrift ved hundredaarsjubilaeet for N. H. Abels födsel}, Kristiania 1902, Artikel von \textsc{Holst}, S. 13, französische Übersetzung: \textit{N. H. Abel, Mémorial publié à l’occasion du centenaire de sa naissance}, S. 14, 15. \textsc{Joh. Nik. Tetens} (1736—1807) war 1776—1799 Professor in Kiel, dann Etatsrat in Kopenhagen. Die Äußerung von \textsc{Gauss} (siehe oben S. 248), dass er im zweiten Teil seiner Abhandlung \textit{circa seriem} $1+\frac{\alpha\cdot\beta}{1\cdot\gamma}x+\ldots$ einiges aus seinen Untersuchungen über das arithmetisch-geometrische Mittel bekannt machen wolle, stimmt mit dem ursprünglichen Entwurf dieser Abhandlung überein, den wir weiter unten abdrucken (siehe die bereits erwähnte Abhandlung \textit{Einiges über die unendliche Reihe} $1+\frac{\alpha\cdot\beta}{1\cdot\gamma}x+\ldots$ aus Handbuch 19, Be, besonders den art. [5.]). In der späteren (in Werke III, S. 207, abgedruckten) Bearbeitung der Fortsetzung der von \textsc{Gauss} selbst veröffentlichten Abhandlung von 1812 wird das arithmetisch-geometrische Mittel nicht ausdrücklich erwähnt; doch im art. 46, Werke III, S. 217, steht als Gleichung [90]
+\[F\Bigl(\frac12,\frac12,1,1-x\Bigr)=\frac1{M(1,\sqrt{x})}\mathpunct{\raisebox{.5ex}{.}}\]
+\par\indent Die Äußerung von \textsc{Gauss} über \textsc{Abel} im Brief [8.] ist deshalb bemerkenswert, weil sie ein helles Licht auf den Weg wirft, den \textsc{Gauss} 1798 bei den lemniskatischen und dann 1800 bei den allgemeinen elliptischen Funktionen eingeschlagen hat. Ganz ähnlich äußert sich \textsc{Gauss} auch in einem Brief an \textsc{Crelle} (siehe Werke III, S. 495, letzter Absatz) und in einem Brief an \textsc{Schumacher} vom 30. Mai 1828 (\textit{Briefwechsel zwischen Gauss und Schumacher} II, 1860, S. 177, 178). Vgl. Abschnitt IX des mehrfach erwähnten Aufsatzes.
+\par\indent Zum zweiten Teil des Briefes [8.] und zu den Briefstellen [a.] und [b.], die sich darauf beziehen, ist Folgendes anzumerken. \textsc{Joh. Friedrich Posselt} (1794—1823) war seit 1819 Professor für Mathematik in Jena und damit Nachfolger von \textsc{Karl Dietrich v. Münchow} (1778—1836), der 1810—1818 Professor in Jena und dann in Bonn war. Während man \textsc{Gauss}' Gedächtnis in Bezug auf Ereignisse aus seiner Jugendzeit als fast untrüglich bezeichnen kann, erweist es sich hier im Jahr 1828 bei dem nur wenige Jahre zurückliegenden Anlass als nicht ebenso zuverlässig; der Brief von \textsc{Pfaff} war nicht mehrere Jahre, sondern genau ein halbes Jahr vor dessen Tod geschrieben worden.
+\par\indent Mit Ausnahme der Briefstelle [b] sind alle hier wiedergegebenen Briefstellen, auch die bereits anderweitig veröffentlichten, nach den Originalhandschriften im Gaussarchiv ohne jede Änderung abgedruckt worden.
+\par\smallskip\hfill\textsc{Schlesinger.}\par
+\ClosingRule
+\clearpage
+\endgroup

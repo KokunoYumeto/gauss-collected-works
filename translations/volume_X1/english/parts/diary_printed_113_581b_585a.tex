@@ -1,0 +1,163 @@
+% GDZ PPN236018647,native581lower–585upper;HKUST582–586.
+\NumberedItem{113}
+\noindent\hspace*{\parindent}We have solved a problem in the calculus of probability concerning continued fractions that was once attempted in vain.
+\par\noindent\hfill[1800] Oct. 25.
+
+\par\medskip\begingroup\small
+\renewcommand{\thefootnote}{***)}
+\noindent\hspace*{\parindent}The problem in question here is mentioned by \textsc{Gauss} in the letter printed above on S. 371, addressed to \textsc{Laplace} and dated 30. Januar 1812, in which he writes of a problem in the calculus of probability on which he had worked 12 years earlier. Accordingly, the question is as follows: Let \(M\) be an unknown quantity lying between 0 and 1, for which all values are equally probable; one is to convert \(M\) into a continued fraction
+\[
+M=\cfrac1{a'+\cfrac1{a''+\text{etc.}}}
+\]
+\noindent with positive integer denominators \(a',a'',\ldots\) and ask for the probability \(P(n,x)\) that the value of the continued fraction
+\[
+\cfrac1{a^{(n+1)}+\cfrac1{a^{(n+2)}+\text{etc.}}}
+\]
+\noindent lies between the limits 0 and \(x\), where \(x\) too denotes a positive proper fraction. — It follows from this that an entry dated 5. Februar 1799\footnote{This entry was noticed by \textsc{Schlesinger} in Scheda Ab and prepared for printing below.} in the notebook designated Scheda Ab among the posthumous papers records the investigations to which \textsc{Gauss} refers in the present diary note with the words: \textit{once attempted in vain.} We first reproduce this earlier entry here.
+\par\endgroup
+
+\clearpage\SourceLeaf{582}\ArithmeticHead{553}{R}{1800 IUN. 12—1800 OCT. 25.}
+\HistoricTitle{Investigations pertaining to the Calculus of Probability.\quad Febr. 5.}
+\HistoricCitation{[From Scheda Ab, Exercitationes atque Schedae analyticae, 1798 Nov., S. 5 and 4.]}
+\begingroup
+\makeatletter\tagsleft@true\let\veqno\@@leqno\makeatother
+\noindent\hspace*{\parindent}A certain unknown quantity \(A\), which is assumed to lie between 0 and 1 in such a way that the probability of its lying between any two closer limits is the same for equal distances between them, is converted into a continued fraction of the form\textsuperscript{[*)]}
+\renewcommand{\thefootnote}{[*)}\footnotetext[1]{In the manuscript the denominators occurring below are denoted not by \(a',a'',a''',\ldots\) but by [1], [2], [3], \(\ldots\).]}
+\[
+\cfrac1{a'+\cfrac1{a''+\cfrac1{a'''+\text{etc.}}}}
+\]
+\noindent What is the probability that one of the denominators \(a',a'',a'''\) etc., whose position is given, is equal to a given integer?
+\par\noindent\hspace*{\parindent}For brevity we denote by \(\varphi'x\) the probability that the first fraction is between 0 and \(x\); by \(\varphi''x\) the prob[ability] that the second fraction
+\[
+\cfrac1{a''+\cfrac1{a'''+\text{etc.}}}
+\]
+\noindent lies between 0 and \(x\); and similarly for \(\varphi'''x\) etc. Then we have
+\begin{equation*}\tag*{[1]}\varphi'x=x,\end{equation*}
+\begin{equation*}\tag*{[2]}\varphi^{n+1}x=\varphi^n1-\varphi^n\frac1{1+x}+\varphi^n\frac12-\varphi^n\frac1{2+x}+\text{etc.}\end{equation*}
+\noindent Hence we have
+\begin{equation*}\tag*{[3]}\varphi''x=1\left[-\frac1{1+x}\right]+\frac12\left[-\frac1{2+x}\right]+\frac13\left[-\frac1{3+x}\right]+\ldots\text{\textsuperscript{[**)]}}.\end{equation*}
+\renewcommand{\thefootnote}{[**)}\footnotetext[2]{In the manuscript this passage reads: »Hence \(\varphi''x\) will be \(=1+\frac12+\ldots+\frac1x\)«, but this holds only for positive integer values of \(x\), cf. \textit{Disquisitiones circa seriem}, 1812, art. 31., Gl. [67], Werke III, S. 154.]}
+\noindent\begin{minipage}[t]{.50\linewidth}
+\small
+\begin{equation*}\tag*{[4]}\varphi^{n+1}\frac12=1-\varphi^n\frac23+\ldots,\end{equation*}
+\[
+\left[\psi x=\varphi^n\frac1x,\quad\psi'x=\varphi^{n+1}\frac1x,\right]
+\]
+\[
+\begin{aligned}
+\psi'\frac1x&=\psi1-\psi(1+x)\\
+&\quad+\psi2-\psi(2+x)\\
+&\quad+\mathord{.}\;\mathord{.}\;\mathord{.}\;\mathord{.}\;\mathord{.}\;\mathord{.}\;\mathord{.}\;\mathord{.}
+\end{aligned}
+\]
+\end{minipage}\hfill\vrule width.3pt\hfill\begin{minipage}[t]{.45\linewidth}
+\small
+\[
+\begin{aligned}
+\varphi''\frac12&=\frac22-\frac23+\frac24-\frac25+\ldots\\[1ex]
+\varphi''\frac23&=\frac33-\frac35+\frac36-\frac38+\ldots\\[1ex]
+\varphi''\frac25&=\frac55-\frac57+\frac5{10}-\frac5{12}+\ldots
+\end{aligned}
+\]
+\end{minipage}
+\par\noindent{\small X1.\hfill70}
+\par\endgroup
+
+\clearpage\SourceLeaf{583}\ArithmeticHead{554}{L}{DIARY WITH EXPLANATORY NOTES.}
+\begingroup
+\renewcommand{\arraystretch}{1.8}
+\[
+\begin{array}{c|c|c}
+x&\varphi''x&\varphi'''x\\\hline
+0&0&\\
+1&1&\\
+\frac12=0{,}5&2-2\,l2=0{,}6137&0{,}5748\\
+\frac13=0{,}333\ldots&3-\frac32\,l3-\frac\pi{\surd12}=0{,}4451818&\\
+\frac23=0{,}666\ldots&\frac32-\frac32\,l3+\frac\pi{\surd12}=0{,}7590&
+\end{array}
+\]
+\endgroup
+\noindent{\small[S. 4]}\par
+\noindent\hspace*{\parindent}They turn out to be so complicated that no hope seems to remain.
+\ClosingRule
+
+\par\medskip\begingroup\small
+\makeatletter\tagsleft@true\let\veqno\@@leqno\makeatother
+\noindent\hspace*{\parindent}The following should be noted in this connection. If, at the first step in the continued fraction expansion of the positive proper fraction \(M\),
+\[
+M=\frac1{a'+\mu}
+\]
+\noindent holds, where \(a'\) denotes a positive integer and \(\mu\) in turn a proper fraction, then the positive proper fractions \(M\) can be divided according to the values of \(a'\) into \textls[120]{classes}, and the values of a class are traversed in decreasing order as \(\mu\) increases from 0 inclusive to 1 exclusive; they are the numbers in the interval from \(\frac1{a'}\) to \(\frac1{a'+1}\), whose length is \(\frac1{a'}-\frac1{a'+1}\).
+\par\noindent\hspace*{\parindent}In accordance with the question posed by \textsc{Gauss}, the numbers for which \(\mu\) lies between 0 and \(x\), where \(0<x<1\), are now singled out. In the class \(a'\) these are the numbers between \(\frac1{a'}\) and \(\frac1{a'+x}\). If these are equally probable, the interval therefore contributes \(\frac1{a'}-\frac1{a'+x}\), and since the full interval of values of \(M\) has length 1, one obtains for the sought probability, in agreement with equation [3] on the preceding page,
+\begin{equation*}\tag*{(5)}P(1,x)=\varphi''(x)=\sum_{a'=1}^{\infty}\left\{\frac1{a'}-\frac1{a'+x}\right\}=\Psi(x)-\Psi(0),\end{equation*}
+\noindent if (cf. the \textit{Disquis. circa seriem}, 1812, Werke III, S. 153)
+\[
+\Psi(x)=\frac{d\log\Pi(x)}{dx}
+\]
+\noindent denotes the logarithmic derivative of \textsc{Gauss}'s \(\Pi\)-function. Thus the statement by \textsc{Gauss} in the letter to \textsc{Laplace} (see above on S. 372) that \(P(1,x)\) has \textsc{Euler}'s inexplicable function
+\[
+1+\frac12+\frac13+\ldots+\frac1x
+\]
+\noindent as the function on which it depends is confirmed.
+\par\noindent\hspace*{\parindent}At the next step
+\[
+M=\cfrac1{a'+\cfrac1{a''+\nu}}
+\]
+\noindent is taken, where \(a',a''\) are positive integers and \(\nu\) denotes a proper fraction. One finds
+\par\endgroup
+
+\clearpage\SourceLeaf{584}\ArithmeticHead{555}{R}{1800 OCT. 25.}
+\par\begingroup\small
+\makeatletter\tagsleft@true\let\veqno\@@leqno\makeatother
+\renewcommand{\thefootnote}{*)}
+\[
+P(2,x)=\varphi'''(x)=\sum_{a'=1}^{\infty}\sum_{a''=1}^{\infty}\left\{\cfrac1{a'+\cfrac1{a''+x}}-\cfrac1{a'+\cfrac1{a''}}\right\},
+\]
+\noindent by dividing the numbers in the class \(a'\) according to the value of the numbers \(a''\) into subclasses, which are now traversed in increasing order as \(\nu\) increases from 0 to 1.
+\par\noindent\hspace*{\parindent}In general we have\footnote{For this paragraph we use a communication by letter from \textsc{O. Perron}.}
+\[
+P(n,x)=\varphi^{(n+1)}(x)=\sum_{a',\ldots,a^{(n)}}\left|\cfrac1{a'+\cfrac1{a''+\ddots\cfrac1{a^{(n)}}}}-\cfrac1{a'+\cfrac1{a''+\ddots\cfrac1{a^{(n)}+x}}}\right|.
+\]
+\noindent If one denotes the \(n\)-th convergent of the continued fraction for \(M\) by \(\frac{A_n}{B_n}\), where
+\[
+|A_nB_{n-1}-A_{n-1}B_n|=1
+\]
+\noindent holds, then one obtains
+\begin{equation*}\tag*{(6)}
+\begin{aligned}
+P(n,x)&=\sum_{a',\ldots,a^{(n)}}\left|\frac{A_n}{B_n}-\frac{A_n+xA_{n-1}}{B_n+xB_{n-1}}\right|\\
+&=\sum_{a',\ldots,a^{(n)}}\frac{x}{B_n(B_n+xB_{n-1})}.
+\end{aligned}
+\end{equation*}
+\noindent Now since
+\[
+B_{n+1}=a^{(n+1)}B_n+B_{n-1}
+\]
+\noindent holds, it follows that
+\[
+\begin{aligned}
+P(n+1,x)&=\sum_{a',\ldots,a^{(n+1)}}\frac{x}{(a^{(n+1)}B_n+B_{n-1})(a^{(n+1)}B_n+B_{n-1}+xB_n)}\\[1ex]
+&=\sum_{a',\ldots,a^{(n)}}\sum_{a^{(n+1)}=1}^{\infty}\Biggl\{\frac{\dfrac1{a^{(n+1)}}}{B_n\left(B_n+\dfrac1{a^{(n+1)}}B_{n-1}\right)}\\[1ex]
+&\hspace{9em}-\frac{\dfrac1{a^{(n+1)}+x}}{B_n\left(B_n+\dfrac1{a^{(n+1)}+x}B_{n-1}\right)}\Biggr\},
+\end{aligned}
+\]
+\noindent hence, on evaluating the \(n\)-fold sum by (6),
+\begin{equation*}\tag*{(7)}P(n+1,x)=\sum_{\nu=1}^{\infty}\left\{P\left(n,\frac1\nu\right)-P\left(n,\frac1{\nu+x}\right)\right\},\end{equation*}
+\noindent and this is nothing other than the equation set up by \textsc{Gauss}, [2].
+\par\noindent\hspace*{\parindent}According to diary entry Nr. 113, \textsc{Gauss} succeeded in Oktober 1800 in »solving the problem«. What is meant by this is the asymptotic value he gave in the letter to \textsc{Laplace} (above S. 372)
+\begin{equation*}\tag*{(8)}\lim_{n\to\infty}P(n,x)=\frac{\log(1+x)}{\log2}.\end{equation*}
+\noindent It has not been possible to determine how \textsc{Gauss} may have found this value. On the assumption that \(\displaystyle\lim_{n\to\infty}P(n,x)=f(x)\) exists, it follows from (7)
+\begin{equation*}\tag*{(9)}f(x)=\sum_{\nu=1}^{\infty}\left\{f\left(\frac1\nu\right)-f\left(\frac1{\nu+x}\right)\right\}\end{equation*}
+\noindent and this functional equation is evidently one that the value
+\begin{equation*}\tag*{(10)}f(x)=\text{const.}\log(1+x)\end{equation*}
+\par\noindent\hfill70*
+\par\endgroup
+
+\clearpage\SourceLeaf{585}\ArithmeticHead{556}{L}{DIARY WITH EXPLANATORY NOTES.}
+\par\begingroup\small
+\noindent satisfies. Since it follows immediately from \(P(n,x)\) being a probability that \(P(n,1)=1\), we also have \(f(1)=1\); hence (10) gives, in agreement with (8),
+\[
+f(x)=\frac{\log(1+x)}{\log2}.
+\]
+\par\noindent\hfill\textsc{Stäckel.}
+\par\endgroup

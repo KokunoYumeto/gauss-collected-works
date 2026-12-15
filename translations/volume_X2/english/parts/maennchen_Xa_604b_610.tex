@@ -1,0 +1,288 @@
+\clearpage\begingroup\SourceLeaf{604b}
+\ArithmeticHead{49}{R}{X. CHRONOLOGICAL WORKS.}
+\renewcommand{\thefootnote}{\arabic{footnote})}\setcounter{footnote}{1}
+\begin{center}\large X.\par\textls[120]{Chronological Works.}\end{center}
+\noindent\hspace*{\parindent}In the August 1800 issue of the Monatliche Correspondenz zur Beförderung der Erd- und Himmelskunde, edited by Baron v. \textsc{Zach},
+there is a publication by \textsc{Gauss} on a method for computing the date of Easter\footnote{Werke VI, S. 73.}. The discovery took place a few months earlier;
+this is shown by entry No. 107 in the \textit{diary}\footnote{Werke X, 1, S. 547.}:
+
+»In the same days, around (Mai. 16. [1800]), we elegantly solved the chronological problem of the
+feast of Easter.«
+\par\noindent X 2 Abh. 6.\hfill 7
+\clearpage\SourceLeaf{605}\ArithmeticHead{50}{L}{PHILIPP MAENNCHEN, GAUSS AS A NUMERICAL CALCULATOR.}
+\setcounter{footnote}{0}
+\noindent\hspace*{\parindent}As one sees from the introduction to the paper mentioned, the chronological problem
+is not an astronomical problem but a number-theoretic one. \textsc{Gauss} writes: »The purpose of this
+paper is not to discuss the usual procedure for determining Easter, which one finds in every manual of mathematical chronology, and which is also easy enough in itself once one knows the
+meaning and the use of the technical terms customary in it, \textls[120]{golden number},
+\textls[120]{epact}, \textls[120]{Easter limit}, \textls[120]{solar cycle} and \textls[120]{dominical letter},
+and has the necessary auxiliary tables at hand: but rather to give for this problem a
+purely analytic solution, independent of those auxiliary notions and resting merely on the simplest arithmetical operations.« The question
+naturally arises what external occasion may have
+led him to this problem.
+
+Did he find the problem in the literature? The possibility exists, since already
+\textsc{Joh. H. Lambert} had attempted such an analytic solution. This solution
+is found in the Astronomisches Jahrbuch for the year 1778 under the title:
+\textit{Einige Anmerkungen über die Kirchenrechnung}. \textsc{Lambert} computes in turn
+the golden number, from it the epact, from this the Easter limit, entirely according to the
+ecclesiastical prescriptions, in full detail. To this is attached a
+rule of computation for getting from the Easter limit to the next Sunday.
+This rule too, once it has been explained, is indeed purely analytic, but
+it is not practical, and above all no passable road leads from it
+to the Gregorian reform. \textsc{Lambert} himself recognized this; for he
+says in the paper mentioned, with regard to the Gregorian calendar,
+the following:
+
+»A general formula is partly too lengthy in itself, partly it ceases to be general insofar as \textsc{Clavius}, who arranged the Gregorian calendar,
+from the general rules taken as its basis in doing so, himself
+departed a few times.«
+
+It is not out of the question that \textsc{Gauss} read this paper and was thereby stimulated to create something better. But much more probable is a conjecture put forward by \textsc{Brendel}\footnote{Oral communication.}: \textsc{Gauss} wished to determine the exact
+\clearpage\SourceLeaf{606}\ArithmeticHead{51}{R}{X. CHRONOLOGICAL WORKS.}
+\setcounter{footnote}{0}
+\noindent date of his birth, about which there was probably no documentary record in his parents' house\footnote{The entry concerning the birth of \textsc{Gauss} in the parish register of St. Katharinen
+in Braunschweig is reproduced in facsimile in H. \textsc{Mack}'s publication \textit{C. F. Gauss und die Seinen} (Braunschweig 1927);
+it reads:
+\par\noindent\hspace*{\parindent}»Master \textsc{Gebhard Diterich Gass}, citizen and street butcher, has with his wife \textsc{Dorothea} née \textsc{Benzen} begotten a son \{the 30th of April\}, whose godparents are 1) \textsc{Christine
+Margaretha Friderica Sieversen} 2) Mr. \textsc{Johann Gottlieb Wagenknecht} 3) Mons. \textsc{Georg
+Carl Ritter}. The child is called:
+\par\centerline{\textsc{Johann Friderich Carl}«}
+\par\noindent\hspace*{\parindent}The date placed here in \{brackets\} is written in the manuscript in smaller script above the actual text; \textsc{Mack} says about it (loc. cit. S. X) that the keeper of the parish register at that time had at first forgotten to state the date of birth and, though still himself, had to all appearances added it only after
+some time.}, and his mother could only tell him that he
+had been born in 1777 on the Wednesday before Rogate. It is highly probable
+that \textsc{Gauss} used the manuals and auxiliary tables accessible to him, and that on this occasion the idea occurred to him to make these aids dispensable by means of a formula to be derived in a number-theoretic way.
+
+\textsc{Gauss} refrained from giving the justification of his Easter formula. He excuses the suppression of the proof with the words\footnote{Werke VI, S. 75.}: »The analysis by means of which the above formula is found actually rests on principles
+of higher arithmetic, with regard to which I can at present not yet refer
+to any publication, and therefore it cannot, of course, be presented here in its entire
+simplicity .\ .\ ..«
+
+If one wishes to follow the traces of his lines of thought, two
+ways are conceivable: 1) A number-theoretic connection with the chronological stipulations in the decrees of the Council of Nicaea, or in the Gregorian reform of these decrees. 2) The setting up of a formula by
+observation of the available tables of the Easter dates and Easter limits\footnote{By the expression »Easter limit« one denotes in chronology the date of the vernal full moon.}.
+
+It is very probable that \textsc{Gauss} first took the second way, and that only here and there did he subsequently choose the first,
+in order to give his conclusions the force of proof. We shall now attempt
+to reconstruct such a way.
+
+First a formula for the Julian calendar is to be derived
+\par\hfill $7^{\ast}$
+\clearpage\SourceLeaf{607}\ArithmeticHead{52}{L}{PHILIPP MAENNCHEN, GAUSS AS A NUMERICAL CALCULATOR.}
+\noindent which is then suitably reworked for the Gregorian
+calendar. Tables of Easter dates and Easter limits, which were undoubtedly accessible to \textsc{Gauss}, serve as observational material.
+
+A cursory survey of an Easter table readily yields the observation that all Easter dates of the Julian calendar recur after 532 years in
+the same order. From this it follows that the Easter date depends solely and exclusively on the residues of the number of the year $(\mathrm{mod}\ 19)$, $(\mathrm{mod}\ 4)$ and
+$(\mathrm{mod}\ 7)$.
+
+If one denotes these residues in turn by $a$, $b$, $c$, then
+the Easter date must result as a function of $a$, $b$ and $c$.
+
+Quite particularly simple is the table of the Easter limits. These dates
+recur already after 19 years in the same order and follow an immediately recognizable law, namely:
+
+If we begin the 19-year cycle with a year which, divided by 19, leaves the residue zero, then for this year the Easter limit is on April 5,
+which in what follows I shall denote as March 36. For each following year
+either 19 days are to be added or 11 days to be subtracted (since an
+upper and a lower limit have been fixed for the vernal full moon), in order
+to obtain the Easter limit for the respective following year. The table
+for such a cycle, which is called the \textls[120]{Metonic cycle},
+thus reads:
+\begin{center}\small\setlength{\tabcolsep}{6pt}
+\begin{tabular}{c|c|c||c|c|c}
+Residue $(\mathrm{mod}\ 19)$ & Easter limit & $d$ & Residue $(\mathrm{mod}\ 19)$ & Easter limit & $d$\\
+0&36&15&10&46&25\\
+1&25&4&11&35&14\\
+2&44&23&12&24&3\\
+3&33&12&13&43&22\\
+4&22&1&14&32&11\\
+5&41&20&15&21&0\\
+6&30&9&16&40&19\\
+7&49&28&17&29&8\\
+8&38&17&18&48&27\\
+9&27&6&&&
+\end{tabular}\end{center}
+\noindent\hspace*{\parindent}On passing to the new cycle 12 days are subtracted (instead of 11),
+so that one comes back to the initial date. The arrangement rests
+\clearpage\SourceLeaf{608}\ArithmeticHead{53}{R}{X. CHRONOLOGICAL WORKS.}
+\noindent on the fact that 19 years are nearly an integral multiple of the synodic
+month. According to the decrees of the Council of Nicaea, Easter falls on
+the first Sunday after the vernal full moon. Accordingly \textsc{Gauss}
+composes the Easter date $O$ of the Easter limit, which he denotes by $d+21$,
+and the number of days up to the next Sunday, $e+1$. Thus he obtains:
+\[
+O=22+d+e.
+\]
+\noindent By this notation it is achieved that $d<30$ and $e<7$.
+For $d=0$ one obtains March 21 as Easter limit, and this one finds
+in the above table at $a=15$ as the lowest. For $d=29$ one would
+obtain March 50; our table shows, however, that March 49 (for
+$a=7$) is the extreme Easter limit. $e+1$ was chosen since in the
+case that the Easter limit falls on a Sunday one must add 7 days,
+while $e$ can only grow up to 6.
+
+In the table (S. 52) we have placed, next to the column for the Easter limits,
+a further column for the associated values of $d$. One recognizes
+easily that these values can also be derived, independently of those of the Easter limit, from the
+first value $d=15$, by adding 19 each time and taking the residue $(\mathrm{mod}\ 30)$ of the result. Hence
+\[
+d\equiv19a+k\; (\mathrm{mod}\ 30),
+\]
+\noindent and from $d=15$ for $a=0$ one recognizes that $k\equiv15$ must hold. Hence the
+formula:
+\[
+d\equiv19a+15\; (\mathrm{mod}\ 30).
+\]
+
+We now investigate the dependence of the quantity $e$ on the other
+quantities introduced, $a$, $b$, $c$, $d$. Of the quantities $a$ and $d$ we can
+eliminate one, since by the above formula the one is linked with the other.
+We eliminate $a$; for we can use the final Easter formula:
+\[
+O=22+d+e
+\]
+\noindent in order to determine the dependence of $d$ and $e$. For this purpose we
+start from the fact that in the year $J+28$ every date
+falls again on the same day of the week as in the year $J$. Consequently
+the congruence must hold:
+\[
+O_J\equiv O_{J+28}\; (\mathrm{mod}\ 7).
+\]
+\clearpage\SourceLeaf{609}\ArithmeticHead{54}{L}{PHILIPP MAENNCHEN, GAUSS AS A NUMERICAL CALCULATOR.}
+\noindent Since $28=4\mathord{.}7$, $b$ and $c$ have the same values for $J$ as for $J+28$
+and of course also for $J+\lambda\mathord{.}28$ $(\lambda=1,2,3,\mathord{.}\mathord{.}\mathord{.})$.
+
+For the years $J+\lambda\mathord{.}28$, therefore, the residue modulo seven of $O_{J+\lambda\mathord{.}28}$ is a quantity independent of
+$a$ and $d$, once one has determined the residue modulo seven of $O_J$, which we
+shall denote by $\nu$. One thus has:
+\[
+22+d+e\equiv\nu\; (\mathrm{mod}\ 7),
+\]
+\noindent from which it follows:
+\[
+e\equiv\nu-22-d\qquad(\mathrm{mod}\ 7)
+\]
+\noindent or
+\[
+e\equiv\nu+6+6d\; (\mathrm{mod}\ 7).
+\]
+\noindent Here $e$ depends only on the values of $b$ and $c$ for the year $J$ and
+is certainly independent of $d$. It thus turns out:
+\begin{center}$e$ is a linear function of $d$.\end{center}
+\noindent\hspace*{\parindent}Now we shall put together a group of 28 consecutive years, a so-called solar cycle. We begin, namely, with
+a year for which $b=0$. Beside each year we write the weekday number of some day; the weekday numbers of the table then refer
+of course all to the same day.
+\begin{center}\footnotesize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}c||c||c||c@{}}
+\begin{tabular}[t]{@{}c|c@{}}
+&\shortstack{Weekday\\number}\\
+$J+0$&$n$\\
+$J+1$&$n+1$\\
+$J+2$&$n+2$\\
+$J+3$&$n+3$\\
+$J+4$&$n+5$\\
+$J+5$&$n+6$\\
+$J+6$&$n$\\
+$J+7$&$n+1$
+\end{tabular}&
+\begin{tabular}[t]{@{}c|c@{}}
+&\shortstack{Weekday\\number}\\
+$J+8$&$n+3$\\
+$J+9$&$n+4$\\
+$J+10$&$n+5$\\
+$J+11$&$n+6$\\
+$J+12$&$n+1$\\
+$J+13$&$n+2$\\
+$J+14$&$n+3$\\
+$J+15$&$n+4$
+\end{tabular}&
+\begin{tabular}[t]{@{}c|c@{}}
+&\shortstack{Weekday\\number}\\
+$J+16$&$n+6$\\
+$J+17$&$n$\\
+$J+18$&$n+1$\\
+$J+19$&$n+2$\\
+$J+20$&$n+4$\\
+$J+21$&$n+5$\\
+$J+22$&$n+6$
+\end{tabular}&
+\begin{tabular}[t]{@{}c|c@{}}
+&\shortstack{Weekday\\number}\\
+$J+23$&$n$\\
+$J+24$&$n+2$\\
+$J+25$&$n+3$\\
+$J+26$&$n+4$\\
+$J+27$&$n+5$
+\end{tabular}
+\end{tabular}\end{center}
+\noindent One sees that the weekday number increases by 1 if the integral
+part of the 4th part of the new year number remains unchanged, but by
+2 if this part increases by 1. The weekday number of the year
+$J+\lambda$ therefore takes the following form for $\lambda=4k+\nu$ $(\nu=0,1,2,3)$:
+\[
+n_{J+\lambda}\equiv n_J+\lambda+k\; (\mathrm{mod}\ 7).
+\]
+\noindent We now set up the following group:
+\clearpage\SourceLeaf{610}\ArithmeticHead{55}{R}{X. CHRONOLOGICAL WORKS.}
+\begin{center}
+$\left.\begin{array}{l}J\\J+133\\J+266\\J+399\end{array}\right\}$
+\begin{minipage}{.39\linewidth}For these years\newline
+$a$ and $c$ have the same\newline values. $d$ too has\newline the same value.\end{minipage}
+\end{center}
+\noindent\hspace*{\parindent}Since $133\equiv21\; (\mathrm{mod}\ 28)$, it follows:
+\[
+n_{J+133}\equiv n_{J+21}\equiv n_J+21+5\equiv n_J+5\; (\mathrm{mod}\ 7).
+\]
+\noindent Here, to be sure, it is still assumed that $b_J=0$.
+
+Since $d$ is constant within the chosen group. so
+\[
+d_{J+133}=d_J.
+\]
+\noindent Now
+\[
+n_{J+133}\equiv n_J+5,
+\]
+\noindent hence
+\[
+e_{J+133}\equiv e_J-5\equiv e_J+2\; (\mathrm{mod}\ 7).
+\]
+\noindent I.e.: if $b$ increases from 0 to 1 (since $133\equiv1\; (\mathrm{mod}\ 4)$), while $a$, $c$, $d$ remain unchanged, then $e$ increases by 2. We shall follow the group further:
+\[
+\begin{gathered}
+n_{J+266}\equiv n_{J+42}\equiv n_{J+14}\equiv n_J+14+3\equiv n_J+3\; (\mathrm{mod}\ 7)\\
+e_{J+266}\equiv e_J-3\equiv e_J+4\; (\mathrm{mod}\ 7)
+\end{gathered}
+\]
+\noindent and
+\[
+\begin{gathered}
+n_{J+399}\equiv n_{J+63}\equiv n_{J+7}\equiv n_J+7+1=n_J+1\; (\mathrm{mod}\ 7)\\
+e_{J+399}\equiv e_J-1\equiv e_J+6\; (\mathrm{mod}\ 7).
+\end{gathered}
+\]
+\noindent Result: $e$ is a linear function of $b$, namely
+\[
+e\equiv2b+\rho\; (\mathrm{mod}\ 7),
+\]
+\noindent where $\rho$ is independent of $b$. For $J+532$, as is well known, the same
+values occur as for $J$; hence also $e_{J+532}=e_J$. $b$ has gone back by 3,
+$e$ by 6, entirely in accordance with the result just established.
+
+Finally we choose the group:
+\begin{center}
+$\left.\begin{array}{l}J\\J+76\\J+152\\J+228\\J+304\\J+380\\J+456\end{array}\right\}$
+\begin{minipage}{.81\linewidth}Here too $d$ has the same value for all year numbers of the group.
+The residue modulo seven $c$ increases each time by 6, or, what
+amounts to the same, decreases by 1. Now
+\[
+n_{J+76}\equiv n_{J+20}\equiv n_J+20+5\equiv n_J+4\; (\mathrm{mod}\ 7),
+\]
+\noindent hence
+\[
+e_{J+76}\equiv e_J-4\; (\mathrm{mod}\ 7).
+\]
+\end{minipage}
+\end{center}
+\clearpage\endgroup

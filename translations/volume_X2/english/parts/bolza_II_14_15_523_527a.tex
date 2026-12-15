@@ -1,0 +1,203 @@
+\clearpage\begingroup
+\emergencystretch=4em\relax\NoSourceHead\SourceLeaf{523}
+\renewcommand{\thefootnote}{\arabic{footnote})}\setcounter{footnote}{20}
+\newcommand{\BolzaEqualAboveLess}{\mathrel{\vcenter{\offinterlineskip\hbox{$\scriptstyle=$}\kern-.15ex\hbox{$<$}}}}
+\ArithmeticHead{66}{L}{BOLZA, GAUSS AND THE CALCULUS OF VARIATIONS.}
+\begin{center}\textls[100]{3) The \textsc{Darboux-Kneser} sufficiency proof.}\end{center}
+\noindent\hspace*{\parindent}14. A further important impetus was given to the calculus of variations by
+\textsc{Gauss}'s normal form for the line element (Art. 19, 22) when it is based
+on geodesic polar or parallel coordinates. On this
+normal form, namely, \textsc{Darboux}\footnote{G. \textsc{Darboux}, \textit{Leçons sur la théorie générale des surfaces}, Bd. 2, (Paris 1889), Nr. 521. The basic idea
+of the method, incidentally, is already found in F. \textsc{Minding} (1864) in the
+work cited in footnote 13a); cf. on this footnote 23b).} has founded a simple sufficiency proof
+for the geodesic line as the shortest line between two points on a
+surface: If $AB$ is an arc of a geodesic line of length
+$r_1$, one makes the point $A$ the origin of a system of geodesic
+polar coordinates $r,\varphi$. If one then draws on the surface from $A$ to $B$ any
+second curve, its length is, according to \textsc{Gauss}, given by the integral
+\[
+\int_0^{r_1}\sqrt{dr^2+m^2d\varphi^2}
+\]
+and this integral is certainly greater than the length
+\[
+r_1=\int_0^{r_1}dr
+\]
+of the geodesic arc $AB$. The proof presupposes that the curves to be compared
+lie in the interior of a region in which no two of the
+geodesic lines issuing from $A$ intersect a second time,
+an assumption which is equivalent to \textsc{Jacobi}'s condition. The same
+inference was also applied by \textsc{Darboux}\footnote{G. \textsc{Darboux}, loc. cit. 21), Nr. 545.} to the action integral
+\[
+\int\sqrt{2(U+h)}\,ds
+\]
+for the plane motion of a material point.
+\par\noindent\hspace*{\parindent}15. This idea of \textsc{Darboux} was later developed further by \textsc{Kneser}\footnote{\textsc{Kneser}, \textit{Lehrbuch}, § 16.} into a
+sufficiency proof for the extremum of the general integral
+\begin{equation*}\tag{8}
+J=\int F(x,y,x',y')\,dt
+\end{equation*}
+and indeed not only for the case of fixed end points, but
+\clearpage\SourceLeaf{524}
+\ArithmeticHead{67}{R}{THE SUFFICIENCY PROOF.}
+\noindent also for the case where one of the two end points is fixed and the other is movable on a
+given curve. For this purpose \textsc{Kneser} introduces into the integral $J$, in place
+of the rectangular coordinates $x,y$, curvilinear coordinates $u,v$ by
+a transformation
+\begin{equation*}\tag{12}
+x=X(u,v),\quad y=Y(u,v),
+\end{equation*}
+in which the curves $v=\text{const.}$ are a family of extremals, forming a field, of the
+integral $J$, while the curves $u=\text{const.}$ are the transversals of this
+family. The integral $J$ is thereby transformed into a new integral
+\[
+J'=\int G(u,v,u',v')\,dt
+\]
+of the same type, where, on account of the special character of the transformation
+(12), the function $G$ — corresponding to the relations $E=1$, $F=0$
+in the case of geodesic lines — satisfies the following relations
+\begin{equation*}\tag{38}
+G(u,v,u',0)=u',\quad G_{v'}(u,v,u',0)=0.
+\end{equation*}
+
+If one now considers in the $x,y$-plane an arc of an extremal $AB$, defined
+by $u_0\BolzaEqualAboveLess u\BolzaEqualAboveLess u_1$, $v=v_0$, and an arbitrary second curve $CB$ which
+leads from any point $C$ of the transversal passing through the point $A$,
+$u=u_0$, to the same end point $B$ and runs entirely in the field, and
+if $A'B'$ and $C'B'$ respectively are the images of the two curves in the $u,v$-plane, then
+the increment $\Delta J$ which the integral $J$ undergoes in the passage from $AB$ to $CB$
+is equal to the increment $\Delta J'$ which the integral $J'$ undergoes in the passage from $A'B'$
+to $C'B'$. Now, however,
+\[
+\Delta J'=\int_{t_0}^{t_1}G(u,v,u',v')\,dt-(u_1-u_0),
+\]
+the integral taken along the curve $C'B'$, and since, because of the position of the
+end points of the arc $CB$: $u(t_0)=u_0$, $u(t_1)=u_1$, one can write
+\[
+u_1-u_0=\int_{t_0}^{t_1}u'\,dt
+\]
+and thus convert the total variation $\Delta J'$ into an integral taken
+over the curve $C'B'$
+\begin{equation*}\tag{39}
+\Delta J'=\int_{t_0}^{t_1}[G(u,v,u',v')-u']\,dt.
+\end{equation*}
+\par\smallskip\noindent\hfill$9^*$\par
+\clearpage\SourceLeaf{525}
+\ArithmeticHead{68}{L}{BOLZA, GAUSS AND THE CALCULUS OF VARIATIONS.}
+\noindent\hspace*{\parindent}From the properties (38) of the function $G$, however, conclusions can now be drawn
+about the sign of the integrand which lead to sufficient conditions
+for an extremum of the integral $J'$ and thus at the same time of the integral $J$.
+Moreover, it follows at the same time from the relations (38) that equation (39) is nothing
+other than \textsc{Weierstrass}'s expression of the complete variation by means of
+the $E$-function, applied to the integral $J'$.
+
+Recently \textsc{Kneser} has extended his generalization, briefly sketched here, of
+\textsc{Gauss}'s theory of geodesic lines to the so-called \textsc{Mayer}
+problem\begingroup\renewcommand{\thefootnote}{23a)}\footnote{\textit{Die Gausssche Theorie der geodätischen Linie übertragen auf das Mayersche Problem der
+Variationsrechnung}, Journal für r. u. a. Math., Bd. 146 (1915), S. 116.}\endgroup. Since in this work a direct and strong
+influence of \textsc{Gauss} is present, it may be briefly reported on here,
+but with restriction to the simplest case of the \textsc{Mayer}
+problem with two unknown functions $y,z$ of $x$, between which a
+differential equation holds. The initial values $x_0,y_0,z_0$ are given, as are
+the final values $x_1,y_1$; the final value $z_1$ is to be made an extremum.
+
+With $x,y,z$ thought of as functions of a parameter $t$,
+the given differential equation is assumed in the form
+\[
+z'=F(x,y,z,x',y'),
+\]
+where $F$ is homogeneous of the first dimension in $x',y'$.
+
+\textsc{Kneser} now considers a one-parameter family of extremals
+\begin{equation*}\tag{$12'$}
+x=X(t,a),\quad y=Y(t,a),\quad z=Z(t,a),
+\end{equation*}
+and forms, corresponding to \textsc{Gauss}'s function $S$, the expression
+\begin{equation*}\tag{$14'$}
+S(t,a)=\Omega_{x'}X_a+\Omega_{y'}Y_a+\Omega_{z'}Z_a,
+\end{equation*}
+where
+\[
+\Omega=\lambda\bigl(z'-F(x,y,z,x',y')\bigr)
+\]
+and the arguments of the derivatives of $\Omega$ refer to the family of extremals $(12')$.
+He then proves, corresponding to equation (15), the equation
+\begin{equation*}\tag{$15'$}
+\frac{\partial S}{\partial t}=0
+\end{equation*}
+and from it the theorem: If the family of extremals $(12')$ is cut by a curve
+\clearpage\SourceLeaf{526}
+\ArithmeticHead{69}{R}{THE SUFFICIENCY PROOF.}
+\noindent transversally, then it is cut by every curve that cuts it at all
+transversally. Here »transversally« is to be understood in the sense that
+a curve
+\[
+x=X(\tau(a),a)\equiv\tilde x(a),\quad y=Y(\tau(a),a)\equiv\tilde y(a),\quad Z(\tau(a),a)\equiv\tilde z(a)
+\]
+cuts the family of extremals $(12')$ transversally if
+\[
+\left.\Omega_{x'}\tilde x_a+\Omega_{y'}\tilde y_a+\Omega_{z'}\tilde z_a\right|^{t=\tau(a)}=0.
+\]
+
+Corresponding to \textsc{Gauss}'s geodesic parallel coordinates, now
+\textsc{Kneser} introduces in the following manner in the $x,y$-plane curvilinear coordinates $u,v$:
+He assumes an arbitrary curve $\mathfrak K$ in the $x,y$-plane and erects at
+its points perpendiculars $z=z_0$, whose end points form a space curve $\mathfrak K'$.
+Then one can always determine a one-parameter family of extremals $(12')$
+which is cut transversally by this space curve. Then,
+by the above theorem, all the curves of intersection of the family of planes $z=\text{const.}$
+with the family of extremals likewise cut the latter transversally. The projections
+of the extremals on the one hand, and of these curves of intersection on the other, onto the $x,y$-plane
+then furnish the system of curves determining the curvilinear coordinates $u,v$,
+$u=\text{const.}$, $v=\text{const.}$ in the $x,y$-plane.
+
+After introduction of $u,v$ in place of $x,y$, the differential equation
+for $z$ takes the form:
+\[
+z'=G(u,v,z,u'\mathpunct{.}v'),
+\]
+where $G$ is again homogeneous of the first dimension in $u',v'$ and, corresponding to the
+equations (38), possesses the two characteristic
+properties
+\begin{equation*}\tag{$38'$}
+G(u,v,u,1,0)=1,\quad G_{v'}(u,v,u,1,0)=0,
+\end{equation*}
+from which \textsc{Kneser} then derives for the complete variation of the final value $z_1$, corresponding to the
+equation (39), an expression from which conclusions can be drawn about the sign
+of this complete variation, and indeed
+not only for the case of given initial values $x_0,y_0,z_0$, but also for
+the case where the point $x_0,y_0$ can move freely on the curve $\mathfrak K$.
+\clearpage\SourceLeaf{527}
+\ArithmeticHead{70}{L}{BOLZA, GAUSS AND THE CALCULUS OF VARIATIONS.}
+\noindent\hspace*{\parindent}In another direction F. \textsc{Minding}\begingroup\renewcommand{\thefootnote}{23b)}\footnote{loc. cit. 13a); the passage referring to the minimum of the integral $(19')$ is found on S. 131
+and reads, with some omissions: »The true foundation of this doctrine is manifestly placed in
+the decomposition of the aggregate $\Omega\,dt^2$ into several squares, of which one has a root integrable by itself. This
+decomposition, not only the differential equations of the minimum, which in our notation will be $L_1=0$, $L_2=0$, $\ldots$,
+$L_{p-1}=0$, and the minimum $\int dV$ itself, but also the limits beyond which it is not permitted to extend the integration, unless the
+minimum ceases, cannot fail to indicate«.
+\par In the same connection one should also mention R. \textsc{Lipschitz}, \textit{Untersuchung eines Problems der
+Variationsrechnung, in welchem das Problem der Mechanik enthalten ist}, Journal für die r. u. a. Mathematik,
+Bd. 74 (1872), S. 116—149, especially S. 119 and 129.}\endgroup\ has generalized \textsc{Gauss}'s normal form
+for the square of the line element, by solving the problem
+of transforming a positive quadratic differential form in $n$ variables $p_1,p_2,\ldots,p_n$
+into a sum of $n$ squares of linear differential forms,
+one of which is an exact differential:
+\[
+\Omega\,dt^2\equiv\sum_{i,k}E_{ik}\,dp_i\,dp_k=(dV)^2+(L_1^2+L_2^2+\cdots+L_{n-1}^2)\,dt^2,
+\]
+where
+\[
+L_i=C_{ii}\,dp_i+C_{i,i+1}\,dp_{i+1}+\cdots+C_{in}\,dp_n,
+\]
+while the quantities $E_{ik}$ are given functions, the quantities $V,C_{ik}$ sought functions
+of $p_1,p_2,\ldots,p_n$.
+
+He then makes an application of his results to the variational problem
+of making the integral
+\begin{equation*}\tag{$19'$}
+\int\sqrt{\Omega}\,dt
+\end{equation*}
+a minimum. In doing so he admittedly confines himself to a
+brief indication; from it, however, it is evident that already in the
+year 1864 the basic idea of the later \textsc{Darboux-Kneser} sufficiency proof
+was familiar to him.
+\par\clearpage\endgroup

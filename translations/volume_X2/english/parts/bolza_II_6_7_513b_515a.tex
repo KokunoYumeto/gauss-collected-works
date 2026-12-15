@@ -1,0 +1,112 @@
+\clearpage\begingroup\NoSourceHead\SourceLeaf{513b}
+\renewcommand{\thefootnote}{\arabic{footnote})}\setcounter{footnote}{5}
+\ArithmeticHead{56}{L}{BOLZA, GAUSS AND THE CALCULUS OF VARIATIONS.}
+\begin{center}\textls[100]{1) The transversal theorem.}\end{center}
+\noindent\hspace*{\parindent}a) \textsc{Gauss}’s theorem for geodesic lines.
+\par\noindent\hspace*{\parindent}6. In the first place we have to cite here \textsc{Gauss}’s theorem on geodesic
+polar coordinates (Art. 15): “If on a surface one draws from the same
+starting point geodesic lines in all directions of
+equal length, then the curve joining their endpoints cuts all the
+geodesic lines perpendicularly”, and the analogous theorem on geodesic
+parallel coordinates (Art. 16): “If from the points of a curve given on a
+surface one draws, at right angles and toward the same side,
+geodesic lines of equal length, then the curve joining
+their endpoints cuts all the geodesic lines perpendicularly”. As already
+\textsc{Gauss} remarked, one can regard the first theorem as a special case of the second
+by letting the given curve shrink to a point (infinitely small
+circle).
+
+\textsc{Gauss}’s proof\footnote{This proof is already found in the first draft of the \textit{Disquisitiones} of the year 1825,
+\textit{Neue allgemeine Untersuchungen über die krummen Flächen}, Art. 17, \textsc{Gauss}’s Werke, Bd. VIII, S. 437.} of the two theorems amounts to this: he introduces on the
+surface geodesic polar or parallel coordinates $r,\varphi$, respectively, and then
+shows that for such a system of curvilinear coordinates the quantity (otherwise
+denoted by \textsc{Gauss} by $F$)
+\begin{equation*}\tag{9}
+S(r,\varphi)=\frac{\partial x}{\partial r}\frac{\partial x}{\partial\varphi}
++\frac{\partial y}{\partial r}\frac{\partial y}{\partial\varphi}
++\frac{\partial z}{\partial r}\frac{\partial z}{\partial\varphi}
+\end{equation*}
+vanishes. For the partial derivative
+\[
+\begin{aligned}
+\frac{\partial S}{\partial r}={}&\frac{\partial^2x}{\partial r^2}\frac{\partial x}{\partial\varphi}
++\frac{\partial^2y}{\partial r^2}\frac{\partial y}{\partial\varphi}
++\frac{\partial^2z}{\partial r^2}\frac{\partial z}{\partial\varphi}\\
+&+\frac12\frac{\partial}{\partial\varphi}\left(\left(\frac{\partial x}{\partial r}\right)^2+\left(\frac{\partial y}{\partial r}\right)^2+\left(\frac{\partial z}{\partial r}\right)^2\right)
+\end{aligned}
+\]
+vanishes, because, by the geometric meaning of $r$ as the arc length
+of a geodesic line, on the one hand
+\clearpage\SourceLeaf{514}
+\ArithmeticHead{57}{R}{THE TRANSVERSAL THEOREM.}
+\begin{equation*}\tag{10}
+\left(\frac{\partial x}{\partial r}\right)^2+\left(\frac{\partial y}{\partial r}\right)^2+\left(\frac{\partial z}{\partial r}\right)^2=1
+\end{equation*}
+and on the other hand, on the basis of the fundamental property (2) of geodesic
+lines, the first sum also vanishes. Hence
+\begin{equation*}\tag{11}
+S(r,\varphi)=S(0,\varphi),
+\end{equation*}
+and the latter quantity is zero, as follows for the second theorem from the construction,
+for the first from the passage to the limit indicated above.
+\par\noindent\hspace*{\parindent}b) \textsc{Kneser}’s transversal theorem.
+\par\noindent\hspace*{\parindent}7. In the attempt to extend these theorems to the general integral (8),
+everything now depends on what one has to regard as the generalization of the
+perpendicular intersection of a geodesic line by an intersecting curve.
+\textsc{Kneser}\footnote{A. \textsc{Kneser}, \textit{Lehrbuch der Variationsrechnung}, Braunschweig 1900, § 15.} recognized as such the \textls[100]{transversal} intersection of the
+extremal by an intersecting curve and accordingly obtained, as
+generalization of \textsc{Gauss}’s second theorem, the \textls[100]{transversal theorem}:
+“If on the various extremals of a family of extremals one cuts off,
+from their points of intersection with a transversal $\mathfrak C_0$, in the positive
+direction arcs that yield the same constant value for the integral $J$,
+then the curve joining the endpoints of these arcs is again a transversal
+of the family”, and a corresponding theorem for the special case
+where the initial curve $\mathfrak C_0$ shrinks to a point. In proving this theorem \textsc{Kneser}
+starts from the consideration of a field of extremals
+and derives the theorem from \textsc{Hamilton}’s formulas (24), to be discussed further below,
+for the partial derivatives of the field integral. The theorem
+is, however, independent of the assumption that the family of extremals under consideration forms a
+field, and can be proved without use of the formulas (24) by
+an immediate generalization of \textsc{Gauss}’s line of reasoning.
+
+Indeed, let a family of extremals with the parameter $v$ be given, and
+a curve $\mathfrak C_0$ that cuts each extremal of the family in one point. If
+then the function $F$ is positive along the extremals of the family, one can
+mark off on the extremal $v$, from its point of intersection $Q$ with the curve $\mathfrak C_0$,
+toward the positive side an arc $QP$ for which the integral
+$J$ takes a prescribed positive value $u$. The coordinates $x,y$
+\par\smallskip\noindent{\small X 2 Abh. 5.}\hfill{\small 8}\par
+\clearpage\SourceLeaf{515}
+\ArithmeticHead{58}{L}{BOLZA, GAUSS AND THE CALCULUS OF VARIATIONS.}
+\noindent of the point $P$ are then single-valued functions of $u$ and $v$
+\begin{equation*}\tag{12}
+x=X(u,v),\quad y=Y(u,v),
+\end{equation*}
+and by the meaning of $u$, corresponding to equation (10),
+\begin{equation*}\tag{13}
+F(X,Y,X_u,Y_u)=1.
+\end{equation*}
+
+Now form the expression
+\begin{equation*}\tag{14}
+S(u,v)=F_{x'}(X,Y,X_u,Y_u)X_v+F_{y'}(X,Y,X_u,Y_u)Y_v,
+\end{equation*}
+whose vanishing expresses that the curve passing through the point $P$
+$u=\text{const.}$ cuts the extremal $QP$ transversally at the point $P$. Then
+\begin{equation*}\tag{15}
+\frac{\partial S}{\partial u}=\frac{\partial F}{\partial v}
+-\left[X_v\left(F_x-\frac{\partial}{\partial u}F_{x'}\right)+Y_v\left(F_y-\frac{\partial}{\partial u}F_{y'}\right)\right].
+\end{equation*}
+Since the curve $QP$ is an extremal, it follows that
+\begin{equation*}\tag{16}
+\frac{\partial S}{\partial u}=\frac{\partial F}{\partial v},
+\end{equation*}
+hence, by (13): $\frac{\partial S}{\partial u}=0$ and therefore
+\begin{equation*}\tag{17}
+S(u,v)=S(0,v).
+\end{equation*}
+
+If now in particular the curve $\mathfrak C_0$ is a transversal of the family of extremals,
+then $S(0,v)=0$ and hence in general $S(u,v)=0$, whereby the theorem
+is proved.
+\par\clearpage\endgroup

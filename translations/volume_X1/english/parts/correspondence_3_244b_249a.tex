@@ -1,0 +1,131 @@
+\begingroup
+\ArithmeticHead{237}{R}{\scriptsize FROM SCHUMACHER'S GAUSSIANA.}
+\SourceLeaf{244b}
+\pdfbookmark[1]{[3.] Gauss to Bessel, 3. September 1805}{x1-correspondence-3}
+\NumberedItem{3}
+\begin{center}\textsc{Gauss} to \textsc{Bessel}.\quad Braunschweig, 3. September 1805.\end{center}
+\HistoricCitation{[Briefwechsel zwischen \textsc{Gauss} und \textsc{Bessel}, Leipzig 1880, S. 10—14.]}
+\noindent .\quad .\quad .\quad .\quad .\quad .\quad You have most kindly permitted me to call now and then on your readiness to oblige in my astronomical work: once before you were kind enough to undertake a laborious calculation for me, and I again take the liberty of asking you to take on another. I have for some time been occupied with perturbation calculations, and chiefly for use with planets such as Pallas and Juno, which have a large eccentricity or inclination, I have devised a method of my own that admittedly involves much, very much work, but that cannot be held against it, since, in my judgment, all previous methods are wholly inadequate in such a case. A characteristic feature of this method is that the expansion
+\clearpage
+\ArithmeticHead{238}{L}{ANALYSIS. CORRESPONDENCE.}
+\SourceLeaf{245}
+\noindent of the coefficients of an expression of this kind
+\[
+\begin{aligned}
+(aa+a'a'-2aa'\cos\varphi)^{-\frac12}
+&=\tfrac12 A^0+A'\cos\varphi+A''\cos2\varphi\\
+&\qquad{}+A'''\cos3\varphi\ \text{etc.}
+\end{aligned}
+\]
+\noindent become necessary not, as in the methods hitherto in use, merely for one particular value of $a,a'$ but for a large number of different values. For example, in a calculation that I undertook for Ceres\textsuperscript{[*)]}, I needed 50; for Pallas and Juno still more will be required.
+
+\par\indent Now I have at my disposal some special devices, based in part on investigations that appear quite unrelated, for determining those coefficients very rapidly. Yet their great number still makes the work laborious, and I therefore have it [in mind], especially since the work will have to be done several times for each planet (with the successively improved elements), to calculate a table once and for all, with the aid of which one could then \textls[120]{with very little work} give the coefficients sought, and on this occasion I am so immodest as to ask you for some assistance.
+
+\par\indent It is plain that the table must not give $A^0,A'$ etc. themselves, since it would then have to have two arguments. On the other hand, for $aA^0,aA',aA''$ etc. or $a'A^0,a'A',a'A''$ etc. one needs only one argument, since these quantities are functions only of $\dfrac a{a'}$. It is not difficult, on setting $\dfrac a{a'}=f$ (on the assump[tion] that $a<a'$), to derive the following series:
+\[
+\begin{aligned}
+\tfrac12 a'A^0&=1+\frac14ff+\frac14.\frac9{16}f^4+\frac14.\frac9{16}.\frac{25}{36}f^6+\text{etc.}\\[.7em]
+&=1+\frac12.\frac12ff+\frac{1.3}{2.4}.\frac{1.3}{2.4}f^4\\[.5em]
+&\qquad{}+\frac{1.3.5}{2.4.6}.\frac{1.3.5}{2.4.6}f^6+\text{etc.}\\[.7em]
+\tfrac12 a'A'&=\frac12 f\Bigl(1+\frac12.\frac34ff+\frac{1.3}{2.4}.\frac{3.5}{4.6}f^4\\[.5em]
+&\qquad{}+\frac{1.3.5}{2.4.6}.\frac{3.5.7}{4.6.8}f^6+\text{etc.}\Bigr)\\[.7em]
+\tfrac12 a'A''&=\frac12.\frac34ff\Bigl(1+\frac12.\frac56ff+\frac{1.3}{2.4}.\frac{5.7}{6.8}f^4\\[.5em]
+&\qquad{}+\frac{1.3.5}{2.4.6}.\frac{5.7.9}{6.8.10}f^6+\text{etc.}\Bigr)
+\end{aligned}
+\]
+\centerline{etc.}
+\par\vfill\noindent\rule{.25\linewidth}{.4pt}\par\smallskip
+\begingroup\footnotesize\noindent [*) In the manuscript the corresponding symbol is used here and, in what follows, for Pallas and Juno as well.]\par\endgroup
+\clearpage
+\ArithmeticHead{239}{R}{GAUSS TO BESSEL.}
+\SourceLeaf{246}
+\noindent It is further known that the following equations hold:
+\[
+\begin{aligned}
+A^0-2\left(f+\frac1f\right)A'+3A''&=0\\[.6em]
+3A'-4\left(f+\frac1f\right)A''+5A'''&=0\\[.6em]
+5A''-6\left(f+\frac1f\right)A'''+7A^{\mathrm{IV}}&=0\ \text{etc.}
+\end{aligned}
+\]
+\noindent Ordinarily one calculates $A^0$ and $A'$ from the above series, and then from these, by means of the formulas just mentioned, $A''$, $A'''$, $A^{\mathrm{IV}}$ etc. But this procedure cannot be used for my purpose, »for if $A^0$ or $A'$ is even slightly\newline
+»in error, e.g. by only 1 in the $7^{\mathrm{ten}}$ decimal place, the resulting errors\newline
+»in $A''$, $A'''$ etc. grow ever larger, almost in geometric\newline
+»progression; the smaller $f$ is, the more considerable this is, and one can obtain for\newline
+»the more remote coefficients, e.g. for $A^{\mathrm X}$, which for Pallas may well\newline
+»be needed, \textls[120]{entirely false} values.« To my knowledge this remark has not yet been made, but it is important. I have therefore devised an entirely different method by which I obtain, with ordinary tables of logarithms, the logarithms even of $A^{\mathrm X}$ accurately to the $6^{\mathrm{te}}$ digit. Before I explain it, I remark further that I do not enter $a'A^0,a'A',a'A'',a'A'''$ etc. in my table. 1) Logarithms are better suited to my purposes, 2) the logarithms of these quantities would vary too much and make interpolation too laborious. I have instead found it most expedient to use the logarithms of
+\[
+\begin{aligned}
+A^0\surd(a'a'-aa)&=B^0\\[.5em]
+\frac{A'}f\surd(a'a'-aa)&=B'\\[.5em]
+\frac{A''}{ff}\surd(a'a'-aa)&=B''\\[.5em]
+\frac{A'''}{f^3}\surd(a'a'-aa)&=B'''\ \text{etc.}
+\end{aligned}
+\]
+\noindent as entries, and to take as the argument of the table the angle $(=W)$ whose tangent is $\dfrac a{a'}=f$. The table itself is to go from minute to minute, and for the present only as far as suffices for the three new planets, namely from $17^0$ to $35^0$. Naturally, however, I do not calculate the table di-
+\clearpage
+\ArithmeticHead{240}{L}{ANALYSIS. CORRESPONDENCE.}
+\SourceLeaf{247}
+\noindent rectly from minute to minute, but at first only from $32'$ to $32'$ and thereafter from $16'$ to $16'$ (namely from $33^0$ onward); the rest is then found just as accurately by interpolation methods of my own.
+
+\par\indent Under my plan I accordingly need\newline
+the logarithms of $B^0,B',B''\ldots B^{\mathrm X}$ for the values of $W$
+\[
+\begin{gathered}
+16^0\,20',\quad16^0\,52',\quad17^0\,24'\ .\ .\ .\ .\ .\ 32^0\,20',\\
+32^0\,36',\quad32^0\,52'\ .\ .\ .\ .\ .\ 36^0\,4'
+\end{gathered}
+\]
+\noindent for 45 values in all. I now take upon myself
+\begin{list}{}{\leftmargin=3em\itemsep=0pt\parsep=0pt\topsep=.5em}
+\item[1)] the whole work of interpolation
+\item[2)] the whole calculation for the last 17 values
+\item[3)] the calculation of $B^0$ and $B'$ for the first 28
+\end{list}
+\noindent and ask you to undertake the calculation of the remaining coefficients for the first 28 values, from $16^0\,20'$ to $30^0\,44'$ inclus[ive].
+
+\par\indent My method of calculation is then as follows.
+
+\par\indent I set
+\newcommand{\BesselMoon}{\mathord{\vcenter{\hbox{\begin{tikzpicture}[x=1cm,y=1cm]\draw[line width=.35pt] (.12,.16) .. controls (-.16,.16) and (-.16,-.16) .. (.12,-.16) .. controls (-.05,-.12) and (-.05,.12) .. cycle;\end{tikzpicture}}}}}
+\[
+\left.\begin{aligned}
+B^0&=2N^0B'(1+ff)\\
+3B'&=4N'B''(1+ff)\\
+5B''&=6N''B'''(1+ff)\\
+7B'''&=8N'''B^{\mathrm{IV}}(1+ff)\\
+&\qquad\text{etc.}
+\end{aligned}\right\}\ (\odot)
+\]
+\noindent which gives
+\[
+\left.\begin{aligned}
+N^0&=1-\frac98\left(\frac f{1+ff}\right)^2\frac1{N'}\\[.6em]
+N'&=1-\frac{25}{24}\left(\frac f{1+ff}\right)^2\frac1{N''}\\[.6em]
+N''&=1-\frac{49}{48}\left(\frac f{1+ff}\right)^2\frac1{N'''}\\
+&\qquad\text{etc.}
+\end{aligned}\right\}\ (\BesselMoon)
+\]
+\par\indent By means of this formula one can readily represent $N^0,N',N''$ etc. by continued fractions; but the following expression, which I have arrived at, is far more useful still:
+\clearpage
+\ArithmeticHead{241}{R}{GAUSS TO BESSEL.}
+\SourceLeaf{248}
+\[
+\frac1{N^n}=\cfrac{1+ff}{1-\cfrac{\frac1{(2n+3)^2-1}ff}{1-\cfrac{\frac{(2n+3)^2}{(2n+5)^2-1}ff}{1-\cfrac{\frac9{(2n+7)^2-1}ff}{1-\cfrac{\frac{(2n+5)^2}{(2n+9)^2-1}ff}{1-\cfrac{\frac{25}{(2n+11)^2-1}ff}{1-\cfrac{\frac{(2n+7)^2}{(2n+13)^2-1}ff}{1-\text{etc.}}}}}}}}
+\]
+\noindent where the alternating rule is plain enough. It follows that
+\[
+(1+ff)N^{\mathrm X}=1-\cfrac{\frac1{528}ff}{1-\cfrac{\frac{529}{624}ff}{1-\cfrac{\frac9{728}ff}{1-\cfrac{\frac{625}{840}ff}{1-\cfrac{\frac{\mathbf{25}}{\mathbf{960}}\mathbf{ff}}{1-\cfrac{\frac{\mathbf{729}}{\mathbf{1088}}\mathbf{ff}}{1-\cfrac{\frac{\mathbf{49}}{\mathbf{1224}}\mathbf{ff}}{1-\text{etc.}}}}}}}}
+\]
+\noindent Here you can safely neglect the red\textsuperscript{[*)]} quantities altogether, since they can scarcely amount to one unit in the $7^{\mathrm{ten}}$ decimal place. For the last values of $W$ I have taken a couple more.
+
+\par\indent Now, by means of this formula I calculate $\log N^{\mathrm X}$, and thence, working backward by formula $(\BesselMoon)$, $N^{\mathrm{IX}},N^{\mathrm{VIII}}\ldots N^0$, all of which will be reliable to the $7^{\mathrm{te}}$ decimal place. I further calculate, by a special, exceedingly convenient method, which I shall also be glad to communicate to you in due course, $\log B^0$ and $\log B'$ (the latter merely as a check), and finally, from $\log B^0$ and the log[arithms] of $N^0,N'\ldots N^{\mathrm{IX}}$, by means of formulas $(\odot)$, the log[a-
+\par\vfill\noindent\rule{.25\linewidth}{.4pt}\par\smallskip
+\begingroup\footnotesize\noindent [*) The numbers and letters written in red ink in the manuscript are printed here in bold type.]\par\endgroup
+\smallskip\noindent\small X 1.\hfill31\normalsize
+\clearpage
+\ArithmeticHead{242}{L}{ANALYSIS. CORRESPONDENCE.}
+\SourceLeaf{249}
+\noindent rithms] of $B',B''\ldots B^{\mathrm X}$; the logarithm of $B'$ must not differ from the one found by the other method by more than 2 in the $7^{\mathrm{ten}}$ place, in which case, to derive $B''$ from it, I ordinarily take the mean; if the difference is 1, I prefer the latter; if it is greater, there is certainly an error in one calculation or the other.
+\par\noindent .\quad .\quad .\quad .\quad .
+\clearpage
+\endgroup

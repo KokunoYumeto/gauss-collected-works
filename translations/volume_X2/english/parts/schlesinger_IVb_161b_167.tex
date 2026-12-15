@@ -1,0 +1,285 @@
+\par
+From now on we shall always make use of the theta functions \(\vartheta_{gh}(\psi|x)\),
+but, for the sake of a shorter notation, for their zero values \textsc{Gauss}'s
+symbols \(p,q,r\), thus
+\[
+\vartheta_{00}(0|x)=p(x),\quad \vartheta_{01}(0|x)=q(x),\quad \vartheta_{10}(0|x)=r(x)
+\]
+\noindent will be set. We then have
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+\left\{\begin{aligned}
+W\varphi&=\sqrt{M(1,\cos v)}\,\vartheta_{00}(\psi|x),\\[1ex]
+T\varphi&=\frac1{\sqrt\mu}\sqrt{M(1,\cos v)}\,\vartheta_{11}(\psi|x),\\[1ex]
+\operatorname{Sl}\varphi&=\frac1{\sqrt\mu}\frac{\vartheta_{11}(\psi|x)}{\vartheta_{00}(\psi|x)}\mathpunct{\vcenter{\hbox{.}}}\\[1ex]
+T(\tfrac12\varpi-\varphi)&=\frac1{\sqrt\mu}\sqrt{M(1,\cos v)}\,\vartheta_{10}(\psi|x),\\[1ex]
+W(\tfrac12\varpi-\varphi)&=\sqrt{M(1,\cos v)}\,\vartheta_{01}(\psi|x),
+\end{aligned}\right.\tag{22}
+\end{equation*}
+\endgroup
+\clearpage\SourceLeaf{162}\ArithmeticHead{77}{R}{IVb. GENERAL ELLIPTIC FUNCTIONS.}
+\indent \textsc{Gauss} now sets up the ansatz (Werke X, 1, S. 195, Art. 3)
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+\left\{\begin{aligned}
+\vartheta_{11}(\psi|x)^2&=A\vartheta_{00}(2\psi|x^2)+B\vartheta_{10}(2\psi|x^2),\\
+\vartheta_{00}(\psi|x)^2&=C\vartheta_{00}(2\psi|x^2)+D\vartheta_{10}(2\psi|x^2).
+\end{aligned}\right.\tag{22\,a}
+\end{equation*}
+\endgroup
+\noindent He has thus recognized that the squares of the \(\vartheta_{gh}(\psi|x)\) and the \(\vartheta_{gh}(2\psi|x^2)\) belong to a
+common type of function — at present one designates these
+as theta functions of the second order —, and that between any three associated functions of these there exists a homogeneous linear relation with coefficients independent of \(\psi\). He thus applies here, for the case of the
+second order, the principle that is usually traced back to \textsc{Hermite}\footnote{See \textsc{Hermite}'s letter to \textsc{Jacobi} of August 1844, \textsc{Jacobi}'s Werke II, S. 96, \textsc{Hermite} Oeuvres I, S. 24, 25. This principle appears even more clearly in a treatise recorded in Handbuch 16, Bb, dating from 1808 (Werke X, 1, S. 287, especially Art. 5, 11, 12), cf. also the treatise from Handbuch 18, Bd, which is printed in Werke III, S. 416 and dates from 1809, especially S. 457. That the latter computation is founded on \textsc{Hermite}'s principle was pointed out by P. \textsc{Günther} in his habilitation lecture (Göttinger Nachrichten 1894, S. 102).}. — \textsc{Gauss} determines the coefficients \(A,B,C,D\) — probably
+by substituting special values for \(\psi\) — in their dependence on \(\mu=\operatorname{tg}v\).
+The connection that exists between this quantity and the theta zero values
+\(p,q,r\) he gives in the formula (Werke X, 1, S. 194, Gl. (3))
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+T(90^{0})=\sqrt{\cos v},\tag{23}
+\end{equation*}
+\endgroup
+\noindent which, since here \(90^{0}\) (\textsc{Gauss} thinks, so to speak, lemniscatically!) is to be taken in radian measure equal to
+\(\tfrac12\varpi\), agrees with
+\[
+\frac1{\sqrt{\operatorname{tg}v}}\sqrt{M(1,\cos v)}\,r(x)=\sqrt{\cos v},
+\]
+\noindent or, squared, with
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+\frac{\sin v}{M(1,\cos v)}=r(x)^2\tag{23\,a}
+\end{equation*}
+\endgroup
+\noindent and is thus, if one observes that our
+\[
+x=e^{-\pi\frac{\varpi'}{\varpi}}=e^{-\pi\frac{M(1,\cos v)}{M(1,\sin v)}}
+\]
+\noindent is connected with the \(z\) used in the \textit{Leiste} (see section IVa, S. 65) by
+\(z=x^{\frac12}\), nothing other than the Leiste equation (5). In
+reproducing \textsc{Gauss}'s formulas we shall at once express the factors independent of \(\psi\) by the \(p,q,r\), and first write down the\par
+\clearpage\SourceLeaf{163}\ArithmeticHead{78}{L}{L. SCHLESINGER, ON GAUSS’ FUNCTION-THEORETIC WORKS.}
+\noindent two equations (Werke X, 1, S. 196, (14), (15))
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{align*}
+2p(x^2)\vartheta_{00}(2\psi|x^2)&=\vartheta_{00}(\psi|x)^2+\vartheta_{01}(\psi|x)^2,\tag{24}\\
+2p(x^2)\vartheta_{10}(2\psi|x^2)&=\vartheta_{10}(\psi|x)^2-\vartheta_{11}(\psi|x)^2\tag{25}
+\end{align*}
+\endgroup
+\noindent which \textsc{Gauss} derives from those corresponding to (22\,a) by taking the
+expressions, obtained by the said \textsc{Hermite} principle, of \(\vartheta_{10}^{2},\vartheta_{01}^{2}\) in terms of the
+\(\vartheta_{00}^{2},\vartheta_{11}^{2}\) (loc. cit. Gln. (16))
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+\left\{\begin{aligned}
+p(x)^2\vartheta_{10}(\psi|x)^2&=r^2\vartheta_{00}(\psi|x)^2-q^2\vartheta_{11}(\psi|x)^2,\\
+p(x)^2\vartheta_{01}(\psi|x)^2&=q^2\vartheta_{00}(\psi|x)^2+r^2\vartheta_{11}(\psi|x)^2
+\end{aligned}\right.\tag{26}
+\end{equation*}
+\endgroup
+\noindent into account. — In the same way one obtains the equation (loc. cit. Gl. (17))
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+2\vartheta_{01}(\psi|x)\vartheta_{11}(\psi|x)=r(\sqrt x)\vartheta_{11}(\psi|\sqrt x),\tag{27}
+\end{equation*}
+\endgroup
+\noindent which belongs to the so-called \textsc{Gauss} transformation, while the equations (24), (25) represent the \textsc{Landen} transformation, to which we shall shortly have to return in detail. Here we also give the remaining
+equations belonging to these transformations, which, though they are missing at this
+place in \textsc{Gauss}, can be derived in an entirely analogous
+way\footnote{See in \textsc{Gauss}, Werke III, S. 471, 472, in \textsc{Weber} loc. cit.\textsuperscript{102)}, § 18, 27.}:
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{align*}
+q(x^2)\vartheta_{01}(2\psi|x^2)&=\vartheta_{00}(\psi|x)\vartheta_{01}(\psi|x)\tag{25\,a}\\
+\vartheta_{00}(\psi|x)^2+\vartheta_{10}(\psi|x)^2&=p(\sqrt x)\vartheta_{00}(\psi|\sqrt x)\tag{27\,a}\\
+2\vartheta_{00}(\psi|x)\vartheta_{10}(\psi|x)&=r(\sqrt x)\vartheta_{10}(\psi|\sqrt x).\tag{27\,b}
+\end{align*}
+\endgroup
+
+These formulas now yield first of all the connection with the theory of the agM. announced in diary entry 105. Namely, by
+setting \(\psi=0\), one obtains from (24), (25), (25\,a), (27\,a) the formulas (which \textsc{Gauss} has
+in a treatise dating from 1825, \textit{Hundert Theoreme etc.} Werke III, S. 466,
+recorded):
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+\left\{\begin{aligned}
+2p(x^2)^2&=p(x)^2+q(x)^2,\\
+2p(x^2)r(x^2)&=r(x)^2,\\
+q(x^2)^2&=p(x)q(x),\\
+p(x^2)^2+r(x^2)^2&=p(x)^2,\\
+p(x^2)^2-r(x^2)^2&=q(x)^2.
+\end{aligned}\right.\tag{28}
+\end{equation*}
+\endgroup
+\clearpage\SourceLeaf{164}\ArithmeticHead{79}{R}{IVb. GENERAL ELLIPTIC FUNCTIONS.}
+\noindent If we therefore set
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+\left\{\begin{aligned}
+a&=p(x)^2,& b&=q(x)^2,& c&=r(x)^2,\\
+a_1&=p(x^2)^2,& b_1&=q(x^2)^2,& c_1&=r(x^2)^2,
+\end{aligned}\right.\tag{29}
+\end{equation*}
+\endgroup
+\noindent then (cf. S. 65) the relations of the agM. hold between these quantities:
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+\left\{\begin{aligned}
+c^2&=a^2-b^2,& c_1^2&=a_1^2-b_1^2,\\
+a_1&=\tfrac12(a+b),& b_1&=\sqrt{ab},\\
+a&=a_1+c_1,& b&=a_1-c_1.
+\end{aligned}\right.\tag{28\,a}
+\end{equation*}
+\endgroup
+\noindent We therefore obtain, if we raise \(x\) successively to the 4th, 8th, \(\ldots\) power and form the agM.\footnote{See in \textsc{Gauss}, Werke III, S. 467.}
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+M(a,b)=M(p(x)^2,\ q(x)^2)=\lim_{n\to\infty}p(x^{2^n})^2=1,\tag{30}
+\end{equation*}
+\endgroup
+\noindent where we have made use of the assumption, tacitly made so far, that \(x\) is smaller than 1 in absolute value.
+
+Indeed, the indicated setting-up of the above system of formulas was based on
+the quantity \(x\), which need only be subjected to the restriction that
+its absolute value be less than 1, so that the convergence of the series
+\(\vartheta_{gh}(\psi|x)\) appears assured. — With \textsc{Gauss}, because he starts from a
+quantity \(\mu=\operatorname{tg}v\), a further difficulty arises, to which we now wish to point,
+before we go further. — \textsc{Gauss} forms with the given
+\(\operatorname{tg}v\) first the agM. \(M(1,\cos v)\) and \(M(1,\sin v)\) and then further the
+quantities given by the equations (18)
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+\varpi=\frac{\pi\cos v}{M(1,\cos v)}\mathpunct{\vcenter{\hbox{,}}}\quad
+\varpi'=\frac{\pi\cos v}{M(1,\sin v)}\mathpunct{\vcenter{\hbox{.}}}\tag{18\,a}
+\end{equation*}
+\endgroup
+\noindent As long as these are positive, the \(x\) formed with them is positive and less
+than 1, hence the convergence of the series \(\vartheta_{gh}(\psi|x)\) assured. The
+theory of the agM. sketched above then yields, besides equation (23\,a), also the equations
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+1=M(1,\cos v)p(x)^2,\quad\cos v=M(1,\cos v)q(x)^2,\tag{23\,b}
+\end{equation*}
+\endgroup
+\noindent which, in conjunction with (23\,a), also
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+\mu=\operatorname{tg}v=\frac{r(x)^2}{q(x)^2}\tag{23\,c}
+\end{equation*}
+\endgroup
+\clearpage\SourceLeaf{165}\ArithmeticHead{80}{L}{L. SCHLESINGER, ON GAUSS’S FUNCTION-THEORETIC WORKS.}
+\noindent yield as determination\footnote{The equations (16) above, S. 69, read, if we take \(\nu=\sin v\),
+\[
+\begin{gathered}
+\sin v=M(1,\cos v)\,.\,2p(x^2)r(x^2),\\
+1=M(1,\cos v)(p(x^2)^2+r(x^2)^2),
+\end{gathered}
+\]
+which, however, by the formulas (28) agrees with the equations (23\,a, b).}.
+For an arbitrary real or complex \(\mu\) there arises here first the problem of proving that the real part of \(M(1,\cos v)/M(1,\sin v)\)
+is always essentially positive, provided that among the infinitely many
+values of the agM. two »corresponding« ones are in each case used for forming this quotient. How \textsc{Gauss} mastered this question we shall
+explain later; for the present, in order to be able to pursue further, unburdened by the difficulty thus indicated, the path pointed out by diary entry 106.,
+we wish to think of the function \(\operatorname{Sl}\varphi\) as defined in such a way
+that, in accordance with equations (23\,a)—(23\,c), which indeed in general mediate the
+transition from the expressions of the coefficients occurring in \textsc{Gauss} in
+equations (24)—(27) to those used by us, we replace the factor
+\(1/\sqrt\mu\) occurring in Sl (see Eq. (22)) by \(q(x)/r(x)\) and
+leave the factor \(\varpi\) occurring in \(\varphi=\psi\varpi\) undetermined for the present. — We
+thus start from the definition
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+\operatorname{Sl}\psi\varpi=\frac{q(x)}{r(x)}\frac{\vartheta_{11}(\psi|x)}{\vartheta_{00}(\psi|x)}\tag{31}
+\end{equation*}
+\endgroup
+\noindent and now read in diary entry 108. of the end of May the first
+sentence: »It has proved possible to reduce numerator and denominator of the lemniscatic sine (in the most general form) to integral quantities«. — The meaning of this
+sentence can be nothing other than the verification that, by Sl, a
+differential equation of the form
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+\frac{du}{d\varphi}=\sqrt{1+\mu^2\sin^2u}\tag{32}
+\end{equation*}
+\endgroup
+\noindent is actually satisfied, when one
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+\sin u=\operatorname{Sl}\psi\varpi\tag{31\,a}
+\end{equation*}
+\endgroup
+\noindent puts. — Such a verification is not found in the Scheda Ac, nor
+in any other record dating from the same time, but
+\textsc{Gauss} did carry it out in a note of Handbook 16, Bb, written in 1825 (Werke X, 1, S. 308—310), and this calculation fits in here quite naturally if only
+because it too rests essentially on the principle
+that underlies the derivation of the formulas (24) to (27). For\par
+\clearpage\SourceLeaf{166}\ArithmeticHead{81}{R}{IVb. GENERAL ELLIPTIC FUNCTIONS.}
+\HistoricalFoot{X\textsubscript{2} Abh. 2.}{11}
+\noindent the numerator \(\vartheta_{11}'\vartheta_{00}-\vartheta_{00}'\vartheta_{11}\) occurring in the differentiation of Sl is
+(where the prime denotes differentiation with respect to \(\psi\) and, as also in what follows, the arguments \(\psi,x\) of the \(\vartheta_{gh}\) are suppressed) a theta function of the second order, which differs from the product \(\vartheta_{10}\vartheta_{01}\) only by a factor independent of
+\(\psi\). Concerning the determination of this factor
+a few things will have to be remarked later; one obtains\footnote{See \textsc{Weber}, loc. cit.\textsuperscript{102)}, § 20, Eq. (7).}
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+\vartheta_{11}'\vartheta_{00}-\vartheta_{00}'\vartheta_{11}=\pi p(x)^2\vartheta_{10}\vartheta_{01}.\tag{33}
+\end{equation*}
+\endgroup
+\noindent If one squares this equation and expresses the squares of the \(\vartheta_{10},\vartheta_{01}\) occurring on the right-hand side by means of the equations (26) recorded by \textsc{Gauss} in the Scheda Ac, one finds, derived in the note of 1825
+(Werke X, 1, S. 310) by \textsc{Gauss} in a somewhat different way\footnote{\textsc{Gauss} considers loc. cit. (cf. \textsc{Geppert}, loc. cit.\textsuperscript{83)}, § 24, S. 95), in place of the expression (33), the expressions containing the second derivatives \(\vartheta_{gh}''\) with respect to \(\psi\)
+\[
+\vartheta_{gh}^{\prime 2}-\vartheta_{gh}\vartheta_{gh}''
+\]
+for \(g,h=0,0\) and \(1,1\). These are likewise theta functions of the second order and can be represented linearly by the squares of the \(\vartheta_{00},\vartheta_{11}\) (cf. \textsc{Weber}, loc. cit.\textsuperscript{102)}, § 20). That this procedure does not differ essentially from that of the text is evident from the fact that the \(\vartheta_{gh}\) satisfy the partial differential equation
+\[
+\frac{\partial^2\vartheta}{\partial\psi^2}+4\pi^2x\frac{\partial\vartheta}{\partial x}=0
+\]
+(\textsc{Weber}, loc. cit., § 17, (4)). A difference arises only in the determination of the factors independent of \(\psi\), and this is probably also the reason why \textsc{Gauss} did not operate directly with (33) at this point.}, the equation:
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+(\vartheta_{11}'\vartheta_{00}-\vartheta_{00}'\vartheta_{11})^2
+=\pi^2(r^2\vartheta_{00}^2-q^2\vartheta_{11}^2)(q^2\vartheta_{00}^2+r^2\vartheta_{11}^2).\tag{34}
+\end{equation*}
+\endgroup
+\noindent Now \textsc{Gauss} differentiates the equation (31\,a) and obtains, taking into account
+\[
+\cos u=\frac1{r\vartheta_{00}}(r^2\vartheta_{00}^2-q^2\vartheta_{11}^2)^{\frac12}
+\]
+\noindent the differential equation
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+\frac{du}{d\varphi}=\frac{\pi q^2}{\varpi}\sqrt{1+\frac{r^4}{q^4}\sin^2u}\text{\textsuperscript{109)}}.\tag{35}
+\end{equation*}
+\endgroup
+\setcounter{footnote}{109}
+\footnotetext{\textsc{Gauss} merely has (Werke X, 1, S. 310), instead of the factor \(q(x)/r(x)\) which we have written in (31) (cf. \textsc{Geppert} loc. cit.\textsuperscript{83)}, S. 146), the factor
+\[
+\sqrt{\frac{p(x^2)^2-r(x^2)^2}{2p(x^2)r(x^2)}},
+\]
+which, however, by virtue of the equations (28) agrees with ours; cf. also footnote 106).}
+\clearpage\SourceLeaf{167}\ArithmeticHead{82}{L}{L. SCHLESINGER, ON GAUSS’S FUNCTION-THEORETIC WORKS.}
+\noindent If one puts here
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+\varpi=\pi q^2,\quad\frac{r^4}{q^4}=\mu^2\tag{36}
+\end{equation*}
+\endgroup
+\noindent then (35) takes the form (32), and with this the goal is reached.
+
+We now turn first to the question of the determination of the factors independent of
+\(\psi\) that occur in the trial expressions given by the \textsc{Hermite}
+principle. — This determination is very substantially facilitated
+if one draws on the representation of the \(\vartheta_{gh}\) and of their zero values \(p,q,r\) in the form
+of \textls[100]{infinite products}. Calculations relating to this we find
+in the Scheda Ac from page 40 on (Werke X 1, S. 201ff., Art. 9—14);
+they culminate in the famous identity between the representations of the theta function as an infinite series and as an infinite product, which we reproduced above
+(Section II, Eq. (3), S. 16) from \textsc{Jacobi}'s \textit{Fundamenta},
+and which is found in \textsc{Gauss} here in Art. 12 (loc. cit., S. 204). — \textsc{Gauss}
+later came back repeatedly to the connection between the product and series representations of the \(\vartheta_{gh}\); in particular he derived that identity repeatedly\footnote{See Werke X, 1, S. 287, especially Art. 4, S. 292, 293, further \textit{Hundert Theoreme}, Werke III, S. 461, especially Art. 4, S. 464, the »fourth theorem«.}. Probably he had already proved it in 1800 in a similar
+way as later in the \textit{Hundert Theoreme}, namely by passage to the limit from an identity between a finite sum and a finite product (Werke III, S. 462, the »first theorem«), thus just as
+\textsc{Cauchy} did later. — In the Scheda there then follows (Werke X, 1, S. 205, Art. 13)
+the setting up of the zeros of the functions \(\vartheta_{11}\) and \(\vartheta_{00}\), as well as (loc. cit.,
+S. 206, Art. 14) their product representation in the definitive form.
+
+One will have to connect these developments with the second sentence of diary entry 108.: »also the expansion, drawn from genuine principles,
+of all conceivable lemniscatic functions into
+infinite series; an exceedingly beautiful invention, which is probably inferior to none of the preceding ones«. Indeed, on the basis of that identity \textsc{Gauss} is able to transform the product expansion that results from the knowledge of the zeros of an arbitrary theta function
+into a series expansion.
+How elegantly, with the help of the product representation, the determination of the factors
+in Eqs. (24)—(27) turns out is shown by the calculation entered in 1827 into Handbook 16, Bb (Werke III, S. 470).

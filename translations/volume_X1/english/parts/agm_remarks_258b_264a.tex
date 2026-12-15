@@ -1,0 +1,267 @@
+\begingroup
+\makeatletter\tagsleft@true\let\veqno\@@leqno\makeatother
+\newcommand{\AgmNotEqual}{\mathrel{\ooalign{\hfil$=$\hfil\cr\hfil$|$\hfil\cr}}}
+\ArithmeticHead{251}{R}{GAUSS TO BESSEL.}
+\SourceLeaf{258b}
+\pdfbookmark[1]{Remarks: Outline of the theory of the arithmetic-geometric mean}{x1-agm-abriss}
+\HistoricTitle{REMARKS.}
+\par\indent The notes printed above (beginning on S. 172) for the first time as a connected whole, taken together with the pieces from the posthumous papers already published in volumes III and VIII of the Werke and with artt. 16.—19. of the work published by \textsc{Gauss} himself, \textit{Determinatio attractionis} (1818, Werke III, S. 352), give virtually all that has come down to us of \textsc{Gauss}'s work on the theory of the \textls[120]{arithmetic-geometric mean}\textsuperscript{***)}. Some of the foregoing notes are so fragmentary that they require detailed explanations. For this purpose we shall use a fixed and uniform notation, which we shall choose by following \textsc{Gauss} closely and which we intend to set out here first, together with an outline of the theory of the AGM. The arrangement of this outline is also intended to illustrate the course of development of \textsc{Gauss}'s investigations in this field. The explanations proper then follow, arranged by section.
+\begin{center}\textls[120]{Outline of the theory of the arithmetic-geometric mean.}\end{center}
+\begin{center}1.\end{center}
+\par\indent Let $a,b$ be two arbitrary numbers, $a\AgmNotEqual0$, $b\AgmNotEqual0$, $a^2\AgmNotEqual b^2$. We form the algorithm\textsuperscript{$\dagger$)}
+\begin{equation*}\tag*{(1)}
+\left\{\begin{array}{r@{}l@{\quad}r@{}l}
+a_1&=\dfrac{a+b}{2},& b_1&=\sqrt{ab},\\[5pt]
+a_2&=\dfrac{a_1+b_1}{2},& b_2&=\sqrt{a_1b_1},\\[4pt]
+\multicolumn{4}{c}{.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.}\\[4pt]
+a_{n+1}&=\dfrac{a_n+b_n}{2},& b_{n+1}&=\sqrt{a_nb_n},\\[4pt]
+\multicolumn{4}{c}{.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.}
+\end{array}\right.
+\end{equation*}
+\vfill
+\par\smallskip\noindent\rule{.25\linewidth}{.4pt}\par
+{\small
+\par\indent ***) In what follows we always write AGM for short.
+\par\indent $\dagger$) It is already found in \textsc{Lagrange}, \textit{Sur une nouvelle Méthode de calcul intégral}, Mémoires de l’Acad. de Turin, \textbf{2}, 1784—85, Oeuvres II, S. 251, see especially S. 272 ff., 304 ff.
+\par}
+\begin{flushright}32\textsuperscript{*}\end{flushright}
+\clearpage
+\ArithmeticHead{252}{L}{ANALYSIS. POSTHUMOUS PAPERS.}
+\SourceLeaf{259}
+\noindent Then there exists\textsuperscript{*)}
+\begin{equation*}\tag*{(2)}
+\lim_{n\to\infty}a_n=\lim_{n\to\infty}b_n=M(a,b)=M(a_n,b_n)
+\end{equation*}
+\noindent and this is called the AGM of $a$ and $b$. For any $\rho$ one has
+\begin{equation*}\tag*{(3)}M(\rho a,\rho b)=\rho M(a,b).\end{equation*}
+\par\indent If one sets
+\begin{equation*}\tag*{(4)}c^2=\sqrt{a^2-b^2}\end{equation*}
+\noindent and forms the algorithm
+\begin{equation*}\tag*{(5)}
+\left\{\begin{array}{r@{}l@{\quad}r@{}l}
+\bar a_1&=\dfrac{a+c}{2},& \bar c_1&=\sqrt{ac},\\[4pt]
+\multicolumn{4}{c}{.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.}\\[4pt]
+\bar a_{n+1}&=\dfrac{\bar a_n+\bar c_n}{2},&\bar c_{n+1}&=\sqrt{\bar a_n\bar c_n},\\[4pt]
+\multicolumn{4}{c}{.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.}
+\end{array}\right.
+\end{equation*}
+\noindent which leads to the limit
+\begin{equation*}\tag*{(6)}\lim_{n\to\infty}\bar a_n=\lim_{n\to\infty}\bar c_n=M(a,c)\end{equation*}
+\noindent then a connection between the two algorithms (1) and (5) can be established by \textls[120]{backward extension}. To this end one forms:
+\begin{equation*}\tag*{(4a)}c_n=\sqrt{a_n^2-b_n^2}\qquad(n=1,2,3,\ldots).\end{equation*}
+\noindent Then one has
+\begin{equation*}\tag*{(7)}
+\left\{\begin{array}{r@{}l@{\quad}r@{}l}
+a&=a_1+c_1,&b&=a_1-c_1,\\[3pt]
+\multicolumn{4}{c}{.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.\enspace.}\\[3pt]
+a_{n-1}&=a_n+c_n,&b_{n-1}&=a_n-c_n.
+\end{array}\right.
+\end{equation*}
+\noindent If one now forms in the same way
+\begin{equation*}\tag*{$(1')$}
+\left\{\begin{aligned}
+&a_{-1}=a+c,\qquad b_{-1}=a-c,\\
+&c_{-1}=\sqrt{a_{-1}^2-b_{-1}^2},\\[3pt]
+&.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\\[3pt]
+&a_{-n-1}=a_{-n}+c_{-n},\qquad b_{-n-1}=a_{-n}-c_{-n},\\
+&c_{-n-1}=\sqrt{a_{-n-1}^2-b_{-n-1}^2},
+\end{aligned}\right.
+\end{equation*}
+\noindent then in the two sequences
+\[
+\begin{gathered}
+\ldots a_{-2},\ a_{-1},\ a,\ a_1,\ a_2,\ldots\\
+\ldots b_{-2},\ b_{-1},\ b,\ b_1,\ b_2,\ldots
+\end{gathered}
+\]
+\noindent the relations established for positive indices also hold for negative indices, and furthermore one has
+\begin{equation*}\tag*{(8)}\frac{1}{2^n}a_{-n}=\bar a_n,\qquad\frac{1}{2^n}c_{-n}=\bar c_n.\end{equation*}
+\noindent The backward extension of algorithm (5) is obtained by setting
+\par\smallskip\noindent\rule{.25\linewidth}{.4pt}\par
+{\small\par\indent *) \textsc{Gauss} gives the existence proof (Werke III, S. 361) only for positive real $a,b$ and under the assumption that in algorithm (1) all square roots are chosen with the positive sign. The direct and complete existence proof for the most general case was first given by L. v. \textsc{Dávid}, \textsc{Crelles} Journal für Mathematik \textbf{135} (1907), S. 62.\par}
+\clearpage
+\fancyhead{}\fancyhead[R]{\small253}\fancyhead[C]{\scriptsize REMARKS ON THE AGM. OUTLINE OF THE THEORY.}
+\SourceLeaf{260}
+\begin{equation*}\tag*{(8)}\bar b_n^2=\bar a_n^2-\bar c_n^2\qquad(n=1,2,3,\ldots)\end{equation*}
+\noindent and
+\begin{equation*}\tag*{$(5)'$}
+\left\{\begin{aligned}
+&\bar a_{-1}=a+b,\qquad\bar c_{-1}=a-b,\\
+&\bar b_{-1}=\sqrt{\bar a_{-1}^2-\bar c_{-1}^2},\\[3pt]
+&.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\\[3pt]
+&\bar a_{-n-1}=\bar a_{-n}+\bar b_{-n},\qquad\bar c_{-n-1}=\bar a_{-n}-\bar b_{-n},\\
+&\bar b_{-n-1}=\sqrt{\bar a_{-n-1}^2-\bar c_{-n-1}^2}\\[3pt]
+&.\,.\,.\,.\,.\,.\,.\,\raisebox{.4ex}{.}\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.
+\end{aligned}\right.
+\end{equation*}
+\noindent Then for $n=1,2,3,\ldots$ one has
+\begin{equation*}\tag*{(8a)}2^na_n=\bar a_{-n},\qquad2^nb_n=\bar b_{-n},\qquad2^nc_n=\bar c_{-n}\end{equation*}
+\noindent and furthermore
+\begin{equation*}\tag*{(9)}
+\left\{\begin{aligned}
+\lim_{n\to\infty}a_n&=\lim_{n\to\infty}b_n=\lim_{n\to\infty}\frac{\bar a_{-n}}{2^n}=\lim_{n\to\infty}\frac{\bar b_{-n}}{2^n}\\
+&=M(a,b)=M(a_n,b_n)=M(a_{-n},b_{-n})\\
+&=2^{-n}M(\bar a_{-n},\bar b_{-n})=2^nM(\bar a_n,\bar b_n),\\[6pt]
+\lim_{n\to\infty}\bar a_n&=\lim_{n\to\infty}\bar c_n=\lim_{n\to\infty}\frac{a_{-n}}{2^n}=\lim_{n\to\infty}\frac{b_{-n}}{2^n}\\
+&=M(a,c)=M(\bar a_n,\bar c_n)=M(\bar a_{-n},\bar c_{-n})\\
+&=2^nM(a_n,c_n)=2^{-n}M(a_{-n},c_{-n}).
+\end{aligned}\right.
+\end{equation*}
+\noindent Finally, the following equations hold
+\begin{equation*}\tag*{(10)}
+\left\{\begin{aligned}
+\sqrt{a_n}+\sqrt{b_n}&=2\sqrt{a_{n+2}},\\
+\sqrt{a_n}-\sqrt{b_n}&=2\sqrt{c_{n+2}}.
+\end{aligned}\right.
+\end{equation*}
+\noindent where one is to take $a_0=a$, $b_0=b$, $c_0=c$.
+\begin{center}2.\end{center}
+\par\indent From the defining equations of the algorithm there follow (see Werke III, S. 373, cf. also the discussion by \textsc{Schering}, ibid. S. 380) the equations
+\begin{equation*}\tag*{(11)}
+\begin{aligned}
+\frac{1}{c^2}d\log\frac ab&=\frac1{2^n}\frac1{c_n^2}d\log\frac{a_n}{b_n}\\
+&=\frac1{2^n}\frac1{b_n^2}d\log\frac{c_n}{a_n}=\frac1{2^n}\frac1{a_n^2}d\log\frac{c_n}{b_n}.
+\end{aligned}
+\end{equation*}
+\noindent Thus, if we let $n$ increase to infinity through positive integers, we have
+\[\frac1{c^2}d\log\frac ab=-\lim_{n\to\infty}\frac1{2^n}\frac1{b_n^2}d\log\frac{a_n}{c_n}\]
+\noindent or, since by (9)
+\begin{equation*}\tag*{(12)}\frac1{2^n}\log\frac{4a_n}{c_n}=\frac{M(a,b)}{M(a,c)}\, .\,\frac{M(a_n,c_n)}{M(a_n,b_n)}\log\frac{4a_n}{c_n}\end{equation*}
+\noindent holds,
+\begin{equation*}\tag*{(13)}\frac1{c^2}d\log\frac ab=-C\frac1{M(a,b)^2}d\frac{M(a,b)}{M(a,c)},\end{equation*}
+\noindent where for the moment
+\begin{equation*}\tag*{(14)}C=\lim_{n\to\infty}\frac{M(a_n,c_n)}{M(a_n,b_n)}\log\frac{4a_n}{c_n}=\lim_{\varepsilon\to0}M(1,\varepsilon)\log\frac4\varepsilon\end{equation*}
+\noindent has been set. To determine this limit, \textsc{Gauss} adopts the following procedure in the note [IX.] art. [4.], S. 220.
+\clearpage
+\ArithmeticHead{254}{L}{ANALYSIS. POSTHUMOUS PAPERS.}
+\SourceLeaf{261}
+\par\indent We set
+\begin{equation*}\tag*{(15)}k=\sqrt{\frac{a^2-b^2}{a^2}}=\frac ca,\quad k'=\frac ba,\quad k^2+k'^2=1,\end{equation*}
+\begin{equation*}\tag*{(16)}
+\left\{\begin{aligned}
+A&=\frac a{M(a,c)}=\frac1{M(1,k)},\\[4pt]
+B&=\frac a{M(a,b)}=\frac1{M(1,k')}.
+\end{aligned}\right.
+\end{equation*}
+\noindent Then equation (13) reads
+\[-\frac1{c^2}d\log k'=-\frac C{a^2}(AdB-BdA)\]
+\noindent or (cf. Werke III, S. 222, Gl. [96] and above [IX.] art. [4.], S. 220)
+\begin{equation*}\tag*{(17)}\frac1C=k'(k'^2-1)\left(A\frac{dB}{dk'}-B\frac{dA}{dk'}\right).\end{equation*}
+\noindent For $A,B$ the following series expansions hold
+\begin{equation*}\tag*{(18)}
+\begin{aligned}
+A&=1+\frac14k'^2+\left(\frac{1\, .\,3}{2\, .\,4}\right)^2k'^4+\ldots\\
+&=F\left(\frac12,\frac12,1,k'^2\right),\qquad |k'|<1,
+\end{aligned}
+\end{equation*}
+\begin{equation*}\tag*{(19)}
+\begin{aligned}
+B&=1+\frac14k^2+\left(\frac{1\, .\,3}{2\, .\,4}\right)^2k^2+\ldots\\
+&=F\left(\frac12,\frac12,1,k^2\right),\qquad |k|<1,
+\end{aligned}
+\end{equation*}
+\noindent which can be derived most simply by the method given by \textsc{Gauss} in the treatise of 1800 (Werke III, S. 366)\textsuperscript{*)}.
+\par\indent It follows from them (cf. art. 8. of the treatise of 1800, Werke III, S. 370) first of all that with $A,B$ a system of linearly independent solutions of the differential equation
+\begin{equation*}\tag*{(20)}k'(k'^2-1)\frac{d^2u}{dk'^2}+(3k'^2-1)\frac{du}{dk'}+k'u=0\end{equation*}
+\noindent is formed. It follows from this by simple integration that the right-hand side of (17), and hence $C$ as well, is independent of $k'$ (see above [IX.] art. [4.], S. 220\textsuperscript{**)}).
+\par\indent Furthermore, with the aid of the series expansions (18), (19) one can easily give the relation that connects the AGM with the quadrant of an ellipse.
+\par\indent For an ellipse with semiaxes $a$ and $b$, $a>b$, one has the well-known representations of the quadrant $q$ by an integral and a series\textsuperscript{***)}
+\begin{equation*}\tag*{(21)}
+\left\{\begin{aligned}
+q&=a\int_0^1\frac{(1-k^2x^2)dx}{\sqrt{(1-x^2)(1-k^2x^2)}}\\[4pt]
+&=\frac\pi2a\left(1-\left(\frac12\right)^2\frac{k^2}1-\left(\frac{1\, .\,3}{2\, .\,4}\right)^2\frac{k^4}3-\ldots\right).
+\end{aligned}\right.
+\end{equation*}
+\noindent Comparison with (19) yields (see [II.] above, art. [2.], Gl. [14], S. 178)
+\par\smallskip\noindent\rule{.25\linewidth}{.4pt}\par
+{\small
+\par\indent *) Cf. H. v. \textsc{Mangoldt}, \textit{Über eine Stelle aus den von Gauss nachgelassenen Schriften über das arithm.-geom. Mittel}, Zeitschrift für Mathem. und Physik \textbf{20}, 1875, S. 362.
+\par\indent **) Cf. also art. [4.] of section [VII.], S. 211.
+\par\indent ***) See, for example, \textsc{Euler}, \textit{Animadversiones in Rectificationem Ellipsis}, Opuscula varii argumenti II (1750), S. 128; Opera omnia, ser. I, vol. 20, S. 21. Cf. [II.] above, art. [1.], S. 177.
+\par}
+\clearpage
+\fancyhead{}\fancyhead[R]{\small255}\fancyhead[C]{\scriptsize REMARKS ON THE AGM. OUTLINE OF THE THEORY.}
+\SourceLeaf{262}
+\begin{equation*}\tag*{(22)}q=\frac\pi2a\left(k(1-k^2)\frac{dB}{dk}+(1-k^2)B\right).\end{equation*}
+\par\indent Now it follows from the differential equation (20) by elementary means that
+\begin{equation*}\tag*{(23)}\lim_{k\to1}(1-k)B=0,\end{equation*}
+\noindent furthermore, it is \textls[120]{geometrically} evident that for fixed $a$ and for $b$ decreasing toward zero, the quadrant of the ellipse tends to the limit $a$, so that
+\begin{equation*}\tag*{(24)}\lim_{k\to1}q=a\end{equation*}
+\noindent holds. Thus (22) yields
+\begin{equation*}\tag*{(25)}\lim_{k\to1}k(1-k^2)\frac{dB}{dk}=\frac2\pi.\end{equation*}
+\par\indent Since $A$ depends on $k'$ in the same way as $B$ on $k$, it follows from (23) and (25) that
+\begin{equation*}\tag*{(26)}\lim_{k'\to1}(1-k')A=0,\quad\lim_{k'\to1}k'(1-k'^2)\frac{dA}{dk'}=\frac2\pi,\end{equation*}
+\noindent and since it is evident from (19) that
+\[\lim_{k'\to1}B=1,\qquad\lim_{k'\to1}\frac{dB}{dk'}=-\frac12\]
+\noindent hold, we find, by letting $k'$ converge to $1$ in equation (17),
+\begin{equation*}\tag*{(27)}\frac1C=\frac2\pi\end{equation*}
+\noindent whereby the limit (14) is found to be $\dfrac\pi2$, and hence equation
+\begin{equation*}\tag*{(14a)}\lim_{\varepsilon\to0}M(1,\varepsilon)\log\frac4\varepsilon=\frac\pi2\end{equation*}
+\noindent is obtained. Equation (13) accordingly takes the form
+\begin{equation*}\tag*{(13a)}\frac1{c^2}d\log\frac ab=-\frac\pi2\frac1{M(a,b)^2}d\frac{M(a,b)}{M(a,c)},\end{equation*}
+\noindent and from (12) one obtains, by letting $n$ increase to infinity,
+\begin{equation*}\tag*{(12a)}\lim_{n\to\infty}\frac1{2^n}\log\frac{4a_n}{c_n}=\frac\pi2\, .\,\frac{M(a,b)}{M(a,c)}.\end{equation*}
+\par\indent Equation (13a) was regarded by \textsc{Gauss} as extraordinarily important; he recorded it repeatedly, in [IX.] above, art. [4.], as a \textls[120]{Beautiful Theorem}, and in the note printed in Werke VIII, S. 98, as a \textls[120]{Most Elegant Theorem}.
+\Needspace{10\baselineskip}
+\begin{center}3.\end{center}
+\par\indent The series convergent for $|x|<1$, whose exponents are the square numbers,
+\begin{equation*}\tag*{(28)}\left\{\begin{aligned}p(x)&=1+2x+2x^4+2x^9+\ldots\\q(x)&=1-2x+2x^4-2x^9+\ldots\end{aligned}\right.\end{equation*}
+\noindent satisfy (cf. Werke III, S. 466) the equations
+\begin{equation*}\tag*{(29)}\left\{\begin{aligned}\tfrac12[p(x)^2+q(x)^2]&=p(x^2)^2,\\p(x)\, .\,q(x)&=q(x^2)^2.\end{aligned}\right.\end{equation*}
+\clearpage
+\ArithmeticHead{256}{L}{ANALYSIS. POSTHUMOUS PAPERS.}
+\SourceLeaf{263}
+\noindent If one therefore sets
+\begin{equation*}\tag*{(30)}a=\mu p(x)^2,\qquad b=\mu q(x)^2,\end{equation*}
+\noindent then one has
+\begin{equation*}\tag*{(31)}a_n=\mu p(x^{2^n})^2,\quad b_n=\mu q(x^{2^n})^2.\quad(n=\pm1,\pm2,\ldots)\end{equation*}
+\noindent The question now arises whether, for given $a,b$, the quantities $\mu$ and $x$ can always be determined so that equations (30) hold.
+\par\indent Since
+\[\lim_{n\to\infty}p(x^{2^n})=\lim_{n\to\infty}q(x^{2^n})=1\]
+\noindent holds, the AGM of $p(x)^2$ and $q(x)^2$ is equal to one (cf. Werke III, S. 467, Theorem (23)), so we have
+\begin{equation*}\tag*{(32)}\mu=M(a,b).\end{equation*}
+\noindent If one now forms $r(x)$ so that
+\[r(x)^4=p(x)^4-q(x)^4,\]
+\noindent then it follows that
+\begin{equation*}\tag*{(33)}c=M(a,b)r(x)^2\end{equation*}
+\noindent and in general
+\begin{equation*}\tag*{(33a)}c_n=M(a,b)r(x^{2^n})^2,\qquad(n=\pm1,\pm2,\ldots)\end{equation*}
+\noindent and from the second of equations (10), with $n=0$, one obtains
+\begin{equation*}\tag*{(34)}2r(x^4)=p(x)-q(x),\end{equation*}
+\begin{equation*}\tag*{(35)}r(x)=2x^{\frac14}(1+x^2+x^6+x^{10}+\ldots)\end{equation*}
+\noindent We thus have
+\begin{equation*}\tag*{(36)}\lim_{n\to\infty}\left\{\frac{r(x^{2^n})}{2}\right\}^{\frac1{2^{n-2}}}=x,\end{equation*}
+\noindent hence by (33)
+\begin{equation*}\tag*{(37)}x=\lim_{n\to\infty}\left\{\frac{c_n}{4M(a,b)}\right\}^{\frac1{2^{n-1}}}=\lim_{n\to\infty}\left(\frac{c_n}{4a_n}\right)^{\frac1{2^{n-1}}}\end{equation*}
+\noindent (cf. [IX.] above, art. [11.], S. 227)), so that by comparison with (12a) the determination
+\begin{equation*}\tag*{(38)}x=e^{-\pi\frac{M(a,b)}{M(a,c)}}\end{equation*}
+\noindent is obtained.
+\Needspace{10\baselineskip}
+\begin{center}4.\end{center}
+\par\indent The relation of the AGM to the complete elliptic integral of the first kind is what the formulas (cf. (15), (16))
+\begin{equation*}\tag*{(39)}
+\left\{\begin{aligned}
+A&=\frac a{M(a,c)}=\frac1{M(1,k)}=\frac2\pi\int_0^1\frac{dx}{\sqrt{(1-x^2)(1-k'^2x^2)}}\\[6pt]
+B&=\frac a{M(a,b)}=\frac1{M(1,k')}=\frac2\pi\int_0^1\frac{dx}{\sqrt{(1-x^2)(1-k^2x^2)}}
+\end{aligned}\right.
+\end{equation*}
+\clearpage
+\fancyhead{}\fancyhead[R]{\small257}\fancyhead[C]{\scriptsize REMARKS ON THE AGM. SECTION I.}
+\SourceLeaf{264a}
+\noindent express. For their derivation \textsc{Gauss} gave two different methods. In the earlier one\textsuperscript{*)}, it is first shown with the aid of the series expansion (18) of $A$ that in the expansion, in cosines of multiples of $\varphi$, of the function
+\[\frac1{\sqrt{1-k'^2\cos^2\varphi}}=P+2Q\cos2\varphi+2R\cos4\varphi+\ldots\]
+\noindent for the part independent of $\varphi$ the equation
+\[P=\frac1{M(1,\sqrt{1-k'^2})}=A\]
+\noindent holds, from which, by integration with respect to $\varphi$ between the limits $0$ and $\dfrac\pi2$, the integral representation (39) of $A$ then follows. In the later one\textsuperscript{**)}, directly by application of the \textsc{Landen} transformation\textsuperscript{***)}, the invariance of the integral
+\[\int_0^{\frac\pi2}\frac{d\varphi}{\sqrt{a^2\cos^2\varphi+b^2\sin^2\varphi}}\]
+\noindent under the transition from $a,b$ to $a_1,b_1$ is shown, and from this the representation (39) is obtained by passage to the limit.
+\ClosingRule
+\vfill
+\par\smallskip\noindent\rule{.25\linewidth}{.4pt}\par
+{\small
+\par\indent *) See the notes [III.] art. [2.], S. 182 above, and [IV.] artt. [1.], [2.], S. 184, 185, and also the treatise of 1800, art. 8, Werke III, S. 370 and Werke VIII, S. 84.
+\par\indent **) See the note [IX.] art. [10.], S. 227 above, and the \textit{Determinatio attractionis} (1818), art. 16, Werke III, S. 352.
+\par\indent ***) This is already found in \textsc{Lagrange}, loc. cit., Oeuvres II, S. 273.
+\par}
+\clearpage
+\endgroup

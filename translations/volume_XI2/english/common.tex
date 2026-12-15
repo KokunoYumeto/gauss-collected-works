@@ -1,0 +1,87 @@
+\documentclass[11pt,oneside,openany]{book}
+\usepackage[paperwidth=7.4in,paperheight=10.4in,margin=.75in,headheight=20pt]{geometry}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf,SmallCapsFont=lmromancaps10-regular.otf]
+\usepackage[german,ngerman,latin,main=english]{babel}
+\usepackage{amsmath,amssymb,microtype,fancyhdr,needspace,tikz}
+\usepackage[unicode,hidelinks]{hyperref}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0pt plus .3pt}
+\setlength{\emergencystretch}{1.4em}
+\widowpenalty=10000\clubpenalty=10000\displaywidowpenalty=10000
+\pagestyle{fancy}\fancyhf{}\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0pt}\raggedbottom
+\newcommand{\SourceLeaf}[1]{\hypertarget{native-#1}{}\label{native-#1}}
+\newcommand{\NoSourceHead}{\fancyhead{}\fancyfoot[L]{}\fancyfoot[R]{}}
+\newcommand{\HistoricalHead}[3]{\NoSourceHead\fancyhead[#2]{\small #1}\fancyhead[C]{\fontsize{7.5}{9}\selectfont #3}}
+\newcommand{\HistoricalFoot}[2]{\fancyfoot[L]{\small #1}\fancyfoot[R]{\small #2}}
+% Added 9 Dec 2026 for the pages transcribed on 8 Dec 2026 (XI.1 from scan 343, XI.2, XII).
+\usepackage{array}
+\usepackage{ragged2e}
+\usepackage{newunicodechar}
+\usepackage{environ}
+\usepackage{yfonts}
+\usepackage{adjustbox}
+\usetikzlibrary{calc}
+% An uncertain reading: \SourceUncertain{more likely reading}{the other readings the ink allows}. The page shows the first
+% argument; every such place is listed with its alternatives in DOUBTS.tsv beside this file.
+\providecommand{\SourceUncertain}[2]{#1}
+% Signs: every sign is a character of a font that has it (DejaVu Sans for the astronomical signs, FreeSerif for Greek,
+% Cyrillic and the Thaler sign), never an image. A sign typed directly as a character is mapped to the same font.
+\newfontfamily\AstroFont{DejaVu Sans}
+\newfontfamily\GreekFont{FreeSerif}
+\newfontfamily\CyrFont{FreeSerif}
+\newfontfamily\SignSerif{FreeSerif}
+\newcommand{\AstroSign}[1]{\ensuremath{\mathord{\text{\AstroFont\symbol{"#1}}}}}
+% sun, moon, earth, planets, asteroids
+\providecommand{\Sun}{\AstroSign{2609}}\providecommand{\SunSign}{\AstroSign{2609}}\providecommand{\SignSun}{\AstroSign{2609}}
+\providecommand{\Sunsign}{\AstroSign{2609}}\providecommand{\AstroSun}{\AstroSign{2609}}
+\providecommand{\MoonSign}{\AstroSign{263E}}\providecommand{\Moon}{\AstroSign{263E}}\providecommand{\SignMoon}{\AstroSign{263E}}
+\providecommand{\AstroMoon}{\AstroSign{263E}}
+\providecommand{\SignEarth}{\AstroSign{2641}}\providecommand{\AstroEarth}{\AstroSign{2641}}
+\providecommand{\Mercury}{\AstroSign{263F}}\providecommand{\PlanetMercury}{\AstroSign{263F}}
+\providecommand{\Venus}{\AstroSign{2640}}\providecommand{\PlanetVenus}{\AstroSign{2640}}
+\providecommand{\Mars}{\AstroSign{2642}}\providecommand{\PlanetMars}{\AstroSign{2642}}\providecommand{\mars}{\AstroSign{2642}}
+\providecommand{\Jupiter}{\AstroSign{2643}}\providecommand{\PlanetJupiter}{\AstroSign{2643}}\providecommand{\jupiter}{\AstroSign{2643}}
+\providecommand{\Saturn}{\AstroSign{2644}}\providecommand{\PlanetSaturn}{\AstroSign{2644}}\providecommand{\Saturnsign}{\AstroSign{2644}}
+\providecommand{\Uranus}{\AstroSign{2645}}
+\providecommand{\Ceres}{\AstroSign{26B3}}\providecommand{\Pallas}{\AstroSign{26B4}}\providecommand{\PallasSign}{\AstroSign{26B4}}
+\providecommand{\PlanetPallas}{\AstroSign{26B4}}\providecommand{\Juno}{\AstroSign{26B5}}\providecommand{\Vesta}{\AstroSign{26B6}}
+% nodes and aspects, the vernal equinox
+\providecommand{\AscNode}{\AstroSign{260A}}\providecommand{\AscendingNode}{\AstroSign{260A}}\providecommand{\Node}{\AstroSign{260A}}
+\providecommand{\Knoten}{\AstroSign{260A}}\providecommand{\DescNode}{\AstroSign{260B}}
+\providecommand{\Conjunction}{\AstroSign{260C}}\providecommand{\Opposition}{\AstroSign{260D}}
+\providecommand{\VernalEquinox}{\AstroSign{2648}}
+% other signs
+\providecommand{\PointingHand}{\AstroSign{261B}}
+\providecommand{\Thaler}{{\SignSerif\symbol{"211F}}}
+\providecommand{\Reichsthaler}{\raisebox{.3ex}{\scriptsize.}\kern-.05em\textit{\symbol{"0192}}}
+\providecommand{\ThalerSign}{\raisebox{.3ex}{\scriptsize.}\kern-.05em\textit{\symbol{"0192}}}
+\providecommand{\UprightNeq}{\mathrel{\ooalign{$=$\cr\hidewidth$\vert$\hidewidth\cr}}}
+\providecommand{\varbeta}{\text{\GreekFont\itshape\symbol{"03D0}}}
+% Greek and Cyrillic passages, Fraktur
+\providecommand{\GreekText}[1]{{\GreekFont #1}}
+\providecommand{\CyrText}[1]{{\CyrFont #1}}
+\providecommand{\cyrillicfont}{\CyrFont}
+\providecommand{\TextFraktur}[1]{\textfrak{#1}}
+% a plate (map) of the atlas: the image across the line width
+\providecommand{\SourcePlate}[2]{\begin{center}\includegraphics[width=\linewidth]{#1}\end{center}}
+\newunicodechar{☉}{\AstroSign{2609}}\newunicodechar{☽}{\AstroSign{263D}}\newunicodechar{☾}{\AstroSign{263E}}
+\newunicodechar{☿}{\AstroSign{263F}}\newunicodechar{♀}{\AstroSign{2640}}\newunicodechar{♁}{\AstroSign{2641}}
+\newunicodechar{♂}{\AstroSign{2642}}\newunicodechar{♃}{\AstroSign{2643}}\newunicodechar{♄}{\AstroSign{2644}}
+\newunicodechar{♅}{\AstroSign{2645}}\newunicodechar{⚳}{\AstroSign{26B3}}\newunicodechar{⚴}{\AstroSign{26B4}}
+\newunicodechar{⚵}{\AstroSign{26B5}}\newunicodechar{⚶}{\AstroSign{26B6}}\newunicodechar{☊}{\AstroSign{260A}}
+\newunicodechar{☋}{\AstroSign{260B}}\newunicodechar{☌}{\AstroSign{260C}}\newunicodechar{☍}{\AstroSign{260D}}
+\newunicodechar{♈}{\AstroSign{2648}}\newunicodechar{☛}{\AstroSign{261B}}\newunicodechar{☞}{\AstroSign{261E}}
+% the environment for a passage whose rights belong to its author or heirs (terms/OTHER_RIGHTS.tex of the project): the edition
+% on GitHub prints the passage; a deposit build that sets \OmitOtherRightstrue prints one line saying what was left out.
+\providecommand{\OtherRightsOmittedText}[1]{[\textit{A passage by #1 is left out of this deposit: its rights belong to its author or
+  heirs. It is in our edition on GitHub.}]}
+\newif\ifOmitOtherRights
+\NewEnviron{OtherRights}[1]{%
+  \ifOmitOtherRights\par\noindent\OtherRightsOmittedText{#1}\par
+  \else\par\BODY\par\fi}
+% a whole part file whose rights belong to its author or heirs: left out when \OmitOtherRightstrue (15 Dec 2026)
+\providecommand{\OtherRightsInput}[2]{\ifOmitOtherRights\clearpage\par\noindent\OtherRightsOmittedText{#1}\par\else\input{#2}\fi}
+% build hooks of 15 Dec 2026 (layout only)
+\IfFileExists{build_hooks.tex}{\input{build_hooks.tex}}{}

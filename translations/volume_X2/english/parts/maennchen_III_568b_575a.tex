@@ -1,0 +1,294 @@
+\clearpage\begingroup
+\ArithmeticHead{13}{R}{III. PRACTICE OF THE DIVISION METHOD ON CONTINUED FRACTIONS.}
+\renewcommand{\thefootnote}{\arabic{footnote})}\setcounter{footnote}{0}
+\newcommand{\MDown}[2]{\mathord{\raisebox{#1}{$\displaystyle #2$}}}
+\begin{center}III.\\[3pt]{\large\textls[100]{Practice of the Division Method on Continued Fractions.}}\end{center}
+\noindent\hspace*{\parindent}Another introductory exercise is the determination of $\sqrt{5}$\footnote{Posthumous papers, box 44.}:
+\[
+\sqrt{5}=3-\frac{1}{4}-\frac{6}{13}+\frac{6}{29}+\frac{34}{211}-\frac{177}{421}=\frac{299537289}{133957148}.
+\]
+\noindent Here he already uses the continued fraction expansion for $\sqrt{5}$, namely the
+12th convergent, decomposes the denominator into the factors $4\mathord{.}13\mathord{.}29\mathord{.}211\mathord{.}421$,
+then carries out the partial fraction decomposition in the manner described above and
+thus obtains the aggregate standing to the right of $\sqrt{5}$. He also gives the 8th approximation
+of the same continued fraction expansion beneath it:
+\[
+\sqrt{5}=\frac{930249}{416020}\qquad 416020=4\mathord{.}5\mathord{.}11\mathord{.}31\mathord{.}61.
+\]
+\clearpage\SourceLeaf{569}\ArithmeticHead{14}{L}{PHILIPP MAENNCHEN, GAUSS AS A NUMERICAL CALCULATOR.}
+\setcounter{footnote}{0}
+\noindent We find a fully worked exercise of this kind in \textsc{Leiste},
+S. 50. It concerns $\sqrt{17}=4+\frac{1}{8}\MDown{-.4ex}{+\frac{1}{8}}\MDown{-.8ex}{+\ldots\ \text{in inf.}}$
+Note again the practical arrangement.
+\begingroup\small\setlength{\arraycolsep}{3pt}
+\[
+\begin{array}{ccccccccc}
+\scriptstyle1&\scriptstyle2&\scriptstyle3&\scriptstyle4&\scriptstyle5&\scriptstyle6&\scriptstyle7&\scriptstyle8&\scriptstyle9\\
+\frac{4}{1}&\frac{33}{8}&\frac{268}{65}&\frac{2177}{528}&\frac{17684}{4289}&\frac{143649}{34840}&\frac{1166876}{283009}&\frac{9478657}{2298912}&\frac{}{65\mathord{.}287297}\\
+&&&&\text{pr.}&&\text{pr.}&&
+\end{array}
+\]
+\endgroup
+\[
+\frac{9478657}{2298912}=\frac{5}{7}+\frac{2}{3}+\frac{4}{11}+\frac{1}{32}+\frac{730}{311}
+\]
+\begingroup\small
+\[
+\begin{array}{r@{\;}l}
+\frac{730}{311}={}&2{,}347266881028938906752411575562\\[5pt]
+\frac{1}{32}={}&\phantom{0{,}0}3125\\[5pt]
+\text{The rest}={}&1{,}744588744588744588744588744588\\\hline
+&4{,}12310562561768349549
+\end{array}\text{\textsuperscript{1)}}.
+\]
+\endgroup
+\setcounter{footnote}{1}\footnotetext{He first adds $\frac{2}{3}+\frac{4}{11}=1+\frac{1}{33}=1{,}030303$, and he adds this result to $\frac{5}{7}=0{,}714285714285$ in the decimal fraction table.}
+\par\noindent\hspace*{\parindent}One sees that the 5th approximation had already been examined for its usefulness;
+but the denominator turned out to be a prime number (pr.).
+It was the same with the denominator of the 7th approximation. The 6th was indeed
+usable, for the denominator is $40\mathord{.}13\mathord{.}67$; but it was probably set aside
+for the time being. An approximation for a square root appears to be unusable if the denominator cannot be decomposed into prime factors below 1000,
+since in this case the decimal fraction table cannot be used. One
+can, however, if the numerator is decomposable in this way,
+\[
+\frac{1}{N}\approx\frac{1}{\sqrt{17}}=\frac{1}{17}\sqrt{17}
+\]
+\noindent compute and then multiply by 17, or in general by the radicand. Such attempts to decompose the numerator are found occasionally
+in \textsc{Gauss}.
+
+\textsc{Gauss} now rises above this stage through his attempts to \textls[100]{sharpen the accuracy}. In box 44 of the posthumous papers there is a
+sheet with the following example:
+\[
+\begin{aligned}
+\sqrt{2}&=\frac{275807^2+2\mathord{.}195025^2}{2\mathord{.}195025\mathord{.}275807}=\frac{152139002499}{107578520350}\quad\text{as nearly as possible}\\
+&=\frac{7}{50}+\frac{1}{7}+\frac{2}{29}+\frac{37}{41}+\frac{134}{269}+\frac{636}{961}-1.
+\end{aligned}
+\]
+\clearpage\SourceLeaf{570}\ArithmeticHead{15}{R}{III. PRACTICE OF THE DIVISION METHOD ON CONTINUED FRACTIONS.}
+\noindent The line of thought was presumably the following: For
+\[
+\sqrt{2}=1+\frac{1}{2}\MDown{-.4ex}{+\frac{1}{2}}\MDown{-.8ex}{+\ldots\ \text{in inf.}}
+\]
+\noindent the 14th approximation is $\frac{275807}{195025}$. Now let $\frac{u}{v}$ be an approximation for $\sqrt{n}$, and
+indeed $\frac{u}{v}>\sqrt{n}$; then $\frac{u}{v\sqrt{n}}>1$ and $\frac{v\sqrt{n}}{u}<1$. Then, with a much
+smaller deviation still, the equation is satisfied:
+\[
+\frac{u}{v\sqrt{n}}+\frac{v\sqrt{n}}{u}=2,
+\]
+\noindent from which it follows:
+\[
+\frac{u}{v}+\frac{nv}{u}=2\sqrt{n},
+\]
+\noindent and from this:
+\[
+\frac{u^2+nv^2}{2uv}=\sqrt{n},
+\]
+\par\noindent\hspace*{\parindent}More probable still, however, is the following line of thought, which
+allows a better judgment of the degree of accuracy attained:
+\[
+\begin{aligned}
+&\sqrt{n}\approx\frac{u}{v};\quad v^2\mathord{.}n=u^2\pm\varepsilon\\
+&\hspace{3em}n=\frac{u^2\pm\varepsilon}{v^2}=\frac{u^2}{v^2}\left(1\pm\frac{\varepsilon}{u^2}\right)\\
+&\hspace{2em}\sqrt{n}=\frac{u}{v}\left(1\pm\frac{\varepsilon}{u^2}\right)^{\frac12}=\frac{u}{v}\left(1\pm\frac{\varepsilon}{2u^2}+\ldots\right)=\frac{u}{v}\pm\frac{\varepsilon}{2uv}\\
+&\hspace{2em}\sqrt{n}=\frac{2u^2\pm\varepsilon}{2uv},
+\end{aligned}
+\]
+\noindent and since $u^2\pm\varepsilon=v^2\mathord{.}n$,
+\[
+\sqrt{n}=\frac{u^2+nv^2}{2uv}.
+\]
+\par\noindent\hspace*{\parindent}At the next stage \textsc{Gauss} already displays a computational dexterity that
+is hard to follow. The continued fraction expansion gives him for $\sqrt{15}$:
+\begingroup\small
+\[
+\begin{aligned}
+\text{1)}\quad\sqrt{15}\ \text{as nearly as possible}&=\frac{457470751}{118118440}=4+\frac{3}{8}+\frac{2}{5}-\frac{2}{11}-\frac{9}{19}-\frac{20}{71}+\frac{7}{199}\\[4pt]
+\text{2)}\quad\sqrt{15}\ \text{as nearly as possible}&=\frac{28355806081}{7321437648}=5+\frac{5}{16}-\frac{1}{7}+\frac{1}{9}-\frac{9}{23}-\frac{11}{31}-\frac{21}{61}-\frac{53}{167}.
+\end{aligned}
+\]
+\endgroup
+\noindent Now he writes down the result and interpolations:
+\begingroup\small\setlength{\arraycolsep}{2pt}
+\[
+\begin{array}{r@{\;}r@{\;}l}
+\text{for 1)}&3{,}872983\,346207\,416894\,432401\,917939\,315825\,708500\,721817\,8635&\text{etc.}\\
+&-\quad9\,253136\,518156\,916248\,036269\,795441\,7885&\text{etc.}\\
+&416885\,179265\,399782\,399577\,672230\,926376\,0750&\text{etc.}\\
+&+\qquad33\,160690\,778915\,5160&\text{etc.}\\[-2pt]
+&\overline{399610\,832921\,705291\,5910}&
+\end{array}
+\]
+\endgroup
+\clearpage\SourceLeaf{571}\ArithmeticHead{16}{L}{PHILIPP MAENNCHEN, GAUSS AS A NUMERICAL CALCULATOR.}
+\begingroup\small\setlength{\arraycolsep}{2pt}
+\[
+\begin{array}{r@{\;}r@{\;}l}
+\text{for 2)}&3{,}872983\,346207\,416885\,181673\,816530\,193032\,929862\,629624\,3505&\text{etc.}\\
+&-\quad2408\,416747\,793422\,096943\,170845\,6075&\text{etc.}\\
+&179265\,399782\,399610\,832919\,458778\,7430&\text{etc.}\\
+&+\qquad2\,246512\,8480&\text{etc.}\\[-2pt]
+&\overline{832921\,705291\,5910}&\text{etc.}
+\end{array}
+\]
+\endgroup
+\par\noindent\hspace*{\parindent}One sees: the first approximation gives $\sqrt{15}$ to 16 decimal places;
+the second to 19 places; the twofold interpolation to more than 50
+places! No indication of the method could be found anywhere; we shall
+therefore try to uncover the path that \textsc{Gauss} may have taken.
+
+If one denotes the value given by \textsc{Gauss} under 1), obtained from the continued fraction expansion
+\[
+\sqrt{15}=4-\frac{1}{8}\MDown{-.4ex}{-\frac{1}{8}}\MDown{-.8ex}{-\ \text{in inf.}}
+\]
+\noindent by $\frac{Z}{N}$, then on the basis of this expansion there holds the
+equation
+\[
+15N^2=Z^2-1,
+\]
+\noindent hence
+\[
+\begin{aligned}
+15&=\frac{Z^2-1}{N^2}=\frac{Z^2}{N^2}\left(1-\frac{1}{Z^2}\right);\\
+\sqrt{15}&=\frac{Z}{N}\left(1-\frac{1}{Z^2}\right)^{\frac12}.
+\end{aligned}
+\]
+\noindent If one takes into account only the first three terms of the binomial series, there results the equation:
+\[
+\sqrt{15}=\frac{Z}{N}\left(1-\frac{1}{2}\mathord{.}\frac{1}{Z^2}-\frac{1}{8}\mathord{.}\frac{1}{Z^4}\right).
+\]
+\par\noindent\hspace*{\parindent}This expansion was naturally not »elegant« enough for \textsc{Gauss}. For
+the division by $Z^2$, that is, here by $457470751^2$, was unavoidable, and
+we do see that he had already avoided the division by $N$, that is, by 118118440,
+by decomposing $\frac{Z}{N}$ into partial fractions, which he
+could easily write down to any desired number of places with the help of his table of the reciprocals of the prime numbers. For this purpose he had decomposed 118118440
+into its prime factors; and now he would have to decompose 457470751 in the same way.
+That would, first, be cumbersome, and, second, the outcome would be doubtful.
+\clearpage\SourceLeaf{572}\ArithmeticHead{17}{R}{III. PRACTICE OF THE DIVISION PROCEDURE ON CONTINUED FRACTIONS.}
+\noindent\hspace*{\parindent}On the other hand, the division by $Z^2-1$ is promising; for this number
+is, by our first formula, equal to $15N^2$, and $N$ has, after all, already been decomposed into factors.
+Instead of the division by $457470751^2$, therefore, the one by
+\[
+457470751^2-1=15\mathord{.}(8\mathord{.}5\mathord{.}11\mathord{.}19\mathord{.}71\mathord{.}199)^2
+\]
+\noindent is chosen.
+\par\noindent\hspace*{\parindent}Now
+\[
+\begin{gathered}
+\frac{1}{Z^2-1}=\frac{\frac{1}{Z^2}}{1-\frac{1}{Z^2}}=\frac{1}{Z^2}\left(1+\frac{1}{Z^2}+\frac{1}{Z^4}+\ldots\right);\quad\text{hence}\quad\frac{1}{Z^2}=\frac{1}{Z^2-1}-\frac{1}{Z^4}-\ldots\\[6pt]
+\begin{aligned}
+\sqrt{15}&=\frac{Z}{N}-\frac{1}{2}\mathord{.}\frac{Z}{N}\left(\frac{1}{Z^2}+\frac{1}{4}\mathord{.}\frac{1}{Z^4}\right)=\frac{Z}{N}-\frac{1}{2}\mathord{.}\frac{Z}{N}\mathord{.}\frac{1}{Z^2}\left(1+\frac{1}{4}\mathord{.}\frac{1}{Z^2}\right)\\
+&=\frac{Z}{N}-\frac{1}{2}\mathord{.}\frac{Z}{N}\mathord{.}\frac{1}{Z^2-1}\left(1-\frac{3}{4}\mathord{.}\frac{1}{Z^2}\right).
+\end{aligned}
+\end{gathered}
+\]
+\noindent In the expression in parentheses one puts for $\frac{1}{Z^2}$ the value $\frac{1}{Z^2-1}$, without impairing the accuracy
+delimited above. One therefore obtains:
+\[
+\sqrt{15}=\frac{Z}{N}-\left(\frac{Z}{N}\right)\mathord{.}\frac{1}{2}\mathord{.}\frac{1}{Z^2-1}+\left(\frac{Z}{N}\mathord{.}\frac{1}{2}\mathord{.}\frac{1}{Z^2-1}\right)\mathord{.}\frac{3}{4}\mathord{.}\frac{1}{Z^2-1}.
+\]
+\par\noindent\hspace*{\parindent}The bracketing is meant to indicate that something already computed is used for the further computation, that is, first the approximate value $\frac{Z}{N}$, then the first interpolation quantity.
+\par\noindent\hspace*{\parindent}After this theoretical discussion the whole computation shall now be carried out.
+\begingroup\small\setlength{\arraycolsep}{3pt}\renewcommand{\arraystretch}{1.2}
+\[
+\begin{array}{r@{\;}l}
+\frac{Z}{N}={}&3{,}872983\,346207\,416894\,432401\,917939\,315825\,708500\,721817\,8635\\
+{}[:\;40]&0{,}096824\,583655\,185422\,360810\,047948\,482895\,642712\,518045\,4465\\
+{}[:\;40]&0{,}002420\,614591\,379635\,559020\,251198\,712072\,391067\,812951\,1361\\
+{}[:\;11]&0{,}000220\,055871\,943603\,232638\,204654\,428370\,217369\,801177\,3760\\
+{}[:\;11]&0{,}000020\,005079\,267600\,293876\,200423\,129851\,837942\,709197\,9432\\
+{}[:\;19]&0{,}000001\,052898\,908821\,068098\,747390\,691044\,833575\,932063\,0496\\
+{}[:\;19]&0{,}000000\,055415\,732043\,214110\,460388\,983739\,201767\,154319\,1078\\
+{}[:\;71]&0{,}000000\,000780\,503268\,214283\,245920\,971601\,960588\,269779\,1423\\
+{}[:\;71]&0{,}000000\,000010\,993003\,777665\,961210\,154529\,605078\,708025\,0583\\
+{}[:\;199]&0{,}000000\,000000\,055241\,225013\,396790\,000776\,530678\,787477\,5128\\
+{}[:\;199]&0{,}000000\,000000\,000277\,594095\,544707\,487441\,088093\,863253\,6558\\
+{}[:\;30]&0{,}000000\,000000\,000009\,253136\,518156\,916248\,036269\,795441\,7885.
+\end{array}
+\]
+\endgroup
+\par\smallskip\noindent{\small X\textsubscript{2} Abh. 6.}\hfill{\small 3}\par
+\clearpage\SourceLeaf{573}\ArithmeticHead{18}{L}{PHILIPP MAENNCHEN, GAUSS AS A CALCULATOR.}
+\noindent\hspace*{\parindent}With this the first interpolation value
+\[
+J_1=\frac{Z}{N}\mathord{.}\frac{1}{2}\mathord{.}\frac{1}{Z^2-1}=\frac{Z}{N}\mathord{.}\frac{1}{2}\mathord{.}\frac{1}{15}\mathord{.}\frac{1}{(8\mathord{.}5\mathord{.}11\mathord{.}19\mathord{.}71\mathord{.}199)^2}
+\]
+\noindent has been computed. From this one obtains the second by multiplying the first by\linebreak
+$\frac{3}{4}\mathord{.}\frac{1}{15}\mathord{.}\frac{1}{(8\mathord{.}5\mathord{.}11\mathord{.}19\mathord{.}71\mathord{.}199)^2}$. We shall also carry out this computation and, as \textsc{Gauss} too was often in the habit of doing, take no account of the preceding zeros.
+\begingroup\small\setlength{\arraycolsep}{3pt}\renewcommand{\arraystretch}{1.2}
+\[
+\begin{array}{r@{\;}l}
+J_1={}&.\quad.\quad.\quad9253136\,518156\,916248\,036269\,795441\,7885\\
+{}[:\;40]&.\quad.\quad.\quad231328\,412953\,922906\,200906\,744886\,0447\\
+{}[:\;40]&.\quad.\quad.\quad.\quad5783\,210323\,848072\,655022\,668622\,1511\\
+{}[:\;11]&.\quad.\quad.\quad.\quad.\quad525\,746393\,077097\,514092\,969874\,7410\\
+{}[:\;11]&.\quad.\quad.\quad.\quad.\quad47\,795126\,643372\,501281\,179079\,5219\\
+{}[:\;19]&.\quad.\quad.\quad.\quad.\quad2\,515532\,981230\,131646\,377847\,3432\\
+{}[:\;19]&.\quad.\quad.\quad.\quad.\quad.\quad132396\,472696\,322718\,440939\,3338\\
+{}[:\;71]&.\quad.\quad.\quad.\quad.\quad.\quad.\quad1864\,739052\,060883\,358323\,0892\\
+{}[:\;71]&.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad26\,263930\,310716\,667018\,6350\\
+{}[:\;199]&.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad131979\,549300\,083753\,8624\\
+{}[:\;199]&.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad663\,213815\,578310\,3209\\
+{}[:\;20]&.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad33\,160690\,778915\,5160.
+\end{array}
+\]
+\endgroup
+\par\noindent\hspace*{\parindent}With this we have the second interpolation value $J_2$, which agrees exactly with that computed by
+\textsc{Gauss}. Whoever wishes to obtain a particularly clear picture of
+the dexterity, sureness and perseverance of the 16- to 17-year-old \textsc{Gauss} should for once work through the above example completely himself.
+With regard to the computational execution, a few further remarks may be
+appropriate.
+
+Here again the presentation is, as with other examples treated in this
+work, such that the number of places can be increased at will
+without computations carried out earlier having to be repeated.
+For how one determines, for any place of a division result, using the preceding and the following places, the remainder belonging to the
+place in question, that surely need not be specially
+explained. The young \textsc{Gauss} certainly mastered this procedure, and it
+\clearpage\SourceLeaf{574}\ArithmeticHead{19}{R}{III. PRACTICE OF THE DIVISION PROCEDURE ON CONTINUED FRACTIONS.}
+\setcounter{footnote}{0}
+\noindent undoubtedly stood him in very good stead, among other things, in the use of his table of decimal fractions\footnote{Werke II, S. 411ff.}.
+The remainders of the divisions by 40, 11, 19, 71, 199 were, by \textsc{Gauss},
+most probably »kept in mind«, even though it is not ruled out
+that here and there, in order to take a rest, he noted down one or the
+other remainder on a small tablet. Now, admittedly, the prime numbers occurring in our
+example are quite well suited to this. For 11 and 19
+this needs no special demonstration; the multiples of 71 are easy
+to form, and $199=200-1$ makes it possible to compute the division remainders easily
+in one's head. The execution is therefore, in the \textsc{Gauss}ian sense,
+»elegant«, even though it takes the delight in computation of a \textsc{Gauss} to go as far as
+52 decimal places.
+
+For the approximate value given by \textsc{Gauss} under 2)
+\[
+\frac{Z'}{N'}=\frac{28355806081}{7321437648}=5+\frac{5}{16}-\frac{1}{7}+\frac{1}{9}-\frac{9}{23}-\frac{11}{31}-\frac{21}{61}-\frac{53}{167}
+\]
+\noindent the same relations hold for $Z'$, $N'$, $J'_1$ and $J'_2$ as for $Z$, $N$, $J_1$, $J_2$.
+The execution seemingly turns out less pleasant, since the division
+by 23, and still more that by 167, are daunting.
+
+We may, however, be sure that \textsc{Gauss} avoided this inconvenience too.
+Thus one can, e.g., use the results
+\[
+3\mathord{.}23=70-1
+\]
+\noindent and
+\[
+3\mathord{.}167=500+1
+\]
+\noindent in order to divide far more conveniently. Whether \textsc{Gauss} used precisely these relations, or whether he tracked down others, that, admittedly, cannot
+be established; in any case, when the two relations mentioned are used, the computational difficulties are again reduced to a modest measure.
+
+Why did \textsc{Gauss} solve the problem twice? Was it the joy of
+computing, was it the intention to increase his skill in computation through practice,
+did the one computation serve as a check on the other, did he want to fathom the degree of
+accuracy by computation? Presumably at that time all these
+reasons still played a part. And then possibly yet another cause
+was added. Of the two values $\frac{Z}{N}$ and $\frac{Z'}{N'}$, the second, as the later
+approximate value in the continued fraction expansion, is the more accurate one, and the question
+\par\smallskip\noindent\hfill{\small 3\textsuperscript{*}}\par
+\clearpage\SourceLeaf{575}\ArithmeticHead{20}{L}{PHILIPP MAENNCHEN, GAUSS AS A CALCULATOR.}
+\noindent naturally arises how, with the help of these two approximate values, one can come as close as possible to the true
+value. As is well known, this question, in a more general formulation,
+occupied him intensively and found its conclusion in the famous method of
+least squares.
+\par\clearpage\endgroup

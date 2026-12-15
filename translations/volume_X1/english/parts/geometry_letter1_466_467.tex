@@ -1,0 +1,78 @@
+% Principal GDZ PPN236018647, native466–467; HKUST467–468.
+\clearpage\SourceLeaf{466}\NoSourceHead
+\pdfbookmark[1]{Geometry: Correspondence}{geometry-correspondence}
+\HistoricTitle{\textls[180]{CORRESPONDENCE.}}
+\NumberedItem{1}
+\begin{center}\textsc{Schumacher} to \textsc{Gauss}.\quad Altona, 19. March 1836.\end{center}
+\HistoricCitation{[Briefwechsel zwischen \textsc{Gauss} und \textsc{Schumacher} III, Altona 1861, S. 7—8.]}
+\indent \{.\enspace.\enspace.\enspace.\quad I recently came across a paradox that I take the liberty of laying before you. I cannot yet explain it adequately.
+
+\indent As is well known, if in a quadrilateral \(ABCD\) one seeks a point from which the sum of the lines drawn to the vertices is a minimum, the point sought is the point of intersection of the diagonals, \(E\). If one now lets the points \(A,\ B\) move farther and farther up the lines \(DA,\ BC\) until they finally coincide at \(F\), then \(E\) likewise falls on \(F\) at the same time, the quadrilateral is transformed into the triangle \(DFC\), and one would have the point \(F\) as the one from which the sum of the lines drawn to the vertices \(F,\ C,\ D\) of the triangle is a minimum. But, as is well known, this is true only if the angle satisfies \(F\geqq120^{0}\).
+\begin{center}
+\begin{tikzpicture}[x=.012cm,y=-.012cm,line width=.45pt]
+\draw (0,500)--(162,174)--(311,175)--(425,500)--cycle;
+\draw (162,174)--(229,260)--(425,500);
+\draw (0,500)--(229,260)--(311,175);
+\draw[dash pattern=on 1.6pt off 2.9pt] (162,174)--(247,0)--(311,175);
+\draw[fill=white] (0,500) circle[radius=4.8];
+\draw[fill=white] (425,500) circle[radius=4.8];
+\draw[fill=white] (162,174) circle[radius=4.8];
+\draw[fill=white] (311,175) circle[radius=4.8];
+\draw[fill=white] (229,260) circle[radius=4.8];
+\node[above left] at (162,174) {$A$};
+\node[right] at (311,175) {$B$};
+\node[below] at (425,500) {$C$};
+\node[below left] at (0,500) {$D$};
+\node[below] at (229,265) {$E$};
+\node[above] at (247,0) {$F$};
+\end{tikzpicture}
+\end{center}
+
+\indent What is more, one can carry out the same construction at each of the other two vertices of the triangle and would, if the sides of the triangle are \(a,\ b,\ c\), thus obtain 3 equations:
+\par\vfill\noindent\hfill 58\textsuperscript{*}
+\clearpage\SourceLeaf{467}\ArithmeticHead{460}{L}{GEOMETRY. CORRESPONDENCE.}
+\[
+\begin{aligned}
+a+b&=\text{Minimum}\\
+b+c&=\text{Minimum}\\
+a+c&=\text{Minimum},
+\end{aligned}
+\]
+\noindent thus \(a+b=b+c=a+c\), which is absurd. It follows from this that \(a=b=c\).
+
+\indent Likewise, if one considers the quadrilateral \(ABCD\), the point sought is again \(E\). If one now lets \(D\) move along \(AD\) ever closer to \(E\) until this point falls on \(CB\), the quadrilateral is transformed into the triangle \(ABC\), and the point sought must, since the intersection ceases, lie somewhere on the line \(CB\). Obviously every point on this line (that lies between \(C\) and \(B\)\footnotemark{}) satisfies the condition for the points \(C,\ B\); if it is also to satisfy the condition for the point \(A\), it must be the perpendicular from \(A\) to \(CB\). One can reason likewise for each of the other two sides of the triangle. Thus, if the sides are \(s,\ s',\ s''\) and the perpendiculars dropped to them are \(p,\ p',\ p''\), one has:
+\footnotetext{also \(C\) and \(B\) themselves. Then one has
+\[\begin{aligned}BC+BA&=\text{Minimum}\\CA+BC&=\text{Minimum},\end{aligned}\]
+\noindent thus \(CA=BA\), which is absurd.}
+\begin{center}
+\begin{tikzpicture}[x=.012cm,y=-.012cm,line width=.45pt]
+\draw (0,161)--(232,0)--(522,161)--(300,340)--cycle;
+\draw (0,161)--(268,161)--(522,161);
+\draw (232,0)--(268,161)--(277,218)--(289,274)--(300,340);
+\draw (0,161)--(277,218)--(522,161);
+\draw (0,161)--(289,274)--(522,161);
+\draw[fill=white] (0,161) circle[radius=4.8];
+\draw[fill=white] (232,0) circle[radius=4.8];
+\draw[fill=white] (522,161) circle[radius=4.8];
+\draw[fill=white] (268,161) circle[radius=4.8];
+\draw[fill=white] (277,218) circle[radius=4.8];
+\draw[fill=white] (289,274) circle[radius=4.8];
+\draw[fill=white] (300,340) circle[radius=4.8];
+\node[above] at (232,0) {$A$};
+\node[right] at (522,161) {$B$};
+\node[left] at (0,161) {$C$};
+\node[above right] at (268,161) {$E$};
+\node[below right] at (277,218) {$D$};
+\node[below right] at (289,274) {$D$};
+\node[below right] at (300,340) {$D$};
+\end{tikzpicture}
+\end{center}
+\[
+\begin{aligned}
+s+p&=\text{Min.}\\
+s'+p'&=\text{Min.}\\
+s''+p''&=\text{Min.},
+\end{aligned}
+\]
+\noindent thus \(s+p=s'+p'=s''+p''\), which is again absurd, since, as is well known:
+\[sp=s'p'=s''p''.\text{\}}\]

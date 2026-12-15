@@ -1,0 +1,209 @@
+\par\medskip
+\begin{center}
+\textls[90]{c) The years 1809, 1810. The bilinear algorithm. Personal matters.}
+\end{center}
+\noindent\hspace*{\parindent}From June 1809 we have two diary notes relating to the theory of elliptic
+functions: 139. of 20 June, »The series belonging to the
+ag means developed further« and 140. of 29 June, »The
+division into five for the ag means settled«.
+\par
+The treatise printed in Werke III, S. 446—460 comes from
+handbook 18, Bd, begun in October 1805, where it is recorded on S. 221—233 immediately
+after an astronomical computation, to which the remark
+is appended: »finished on 28 April 1809«. Since it
+begins with the words: »The theorems relating to those series and infinite
+products which belong to the theory of the arithmetic-geometric mean
+we arrange as follows«, its connection with the diary note 139. is
+unmistakable; furthermore, the treatment of the division of the periods into five
+on S. 456—460 proves that the concluding part of this treatise originated around the time of the
+diary entry 140. Related in content to this treatise
+is the record taken from pages 37—40 of the Scheda An and
+printed in Werke X, 1, S. 213—216, which, because
+on S. 35 of the Scheda An, at the end of an astronomical computation, the remark\par
+\HistoricalFoot{X 2 Abh. 2.}{17}
+\clearpage\SourceLeaf{215}\ArithmeticHead{130}{L}{L. SCHLESINGER, ON GAUSS'S WORK IN FUNCTION THEORY.}
+\noindent is found: »finished on 2 May 1809«, can be dated with certainty to the time of the
+diary notes 139., 140.
+\par
+Besides formulas for the theory of the agM. already known to us and the
+transformations of series into products, the record in the Scheda
+An contains as a novel element an algorithm which represents an extension of the agM.
+in the sense that it is built upon the theta functions
+of two variables in a similar way as the agM. upon the summatory
+functions \(p,q,r\). This algorithm, \textls[100]{bilinear} in its form, is obtained
+as follows: \textsc{Gauss} puts (Werke X, 1, S. 214, Gl. (5))\footnote{We write the formulas in the usual notation; in \textsc{Gauss} \(x^4\) stands in place of our \(x\) and \(y=e^{\pi i\psi}\) instead of our \(\psi\).}
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+A=H\vartheta_{00}(\psi|x)^2,\quad B=H\vartheta_{01}(\psi|x)^2.\tag{1}
+\end{equation*}\endgroup
+\noindent Just as the agM. is defined by the sequence
+\[
+\frac{b}{a}=\frac{q(x)^2}{p(x)^2},\quad
+\frac{b_1}{a_1}=\frac{q(x^2)^2}{p(x^2)^2},\quad
+\frac{b_2}{a_2}=\frac{q(x^4)^2}{p(x^4)^2},\ \ldots
+\]
+with \(a_1=\tfrac12(a+b),\ a_2=\tfrac12(a_1+b_1),\ \ldots\), \textsc{Gauss} now forms, in accordance with
+(1), the sequence
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+\frac{B}{A}=\frac{\vartheta_{01}(\psi|x)^2}{\vartheta_{00}(\psi|x)^2},\quad
+\frac{B_1}{A_1}=\frac{\vartheta_{01}(2\psi|x^2)^2}{\vartheta_{00}(2\psi|x^2)^2},\quad
+\frac{B_2}{A_2}=\frac{\vartheta_{01}(4\psi|x^4)^2}{\vartheta_{00}(4\psi|x^4)^2},\ \ldots\tag{2}
+\end{equation*}\endgroup
+\noindent and, to secure a strong convergence, puts, as for the agM.,
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+A_1=\tfrac12(A+B),\quad A_2=\tfrac12(A_1+B_1),\ \ldots.\tag{3}
+\end{equation*}\endgroup
+\noindent With the formulas of the \textsc{Landen} transformation, as they were given in the Scheda Ac
+for the theta series (see our formulas (24), (25), (25a)
+Section IV, S. 78), it now follows from (2) that
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+\frac{B_1}{A_1}=\frac{AB}{\left(\frac{A+B}{2}\right)^2}\frac{a_1}{b_1},\quad
+\frac{B_2}{A_2}=\frac{A_1B_1}{\left(\frac{A_1+B_1}{2}\right)^2}\frac{a_2}{b_2},\ \ldots,\tag{4}
+\end{equation*}\endgroup
+\noindent hence, in view of the stipulation (3),
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+B_1=\frac{2AB}{A+B}\frac{a_1}{b_1},\quad
+B_2=\frac{2A_1B_1}{A_1+B_1}\frac{a_2}{b_2},\ \ldots,\tag{5}
+\end{equation*}\endgroup
+\noindent which, in combination with (3), represents the bilinear algorithm given by \textsc{Gauss}
+loc. cit. S. 214, Gl. (3). Just as from the setting
+\[
+a=\mu p(x)^2,\quad b=\mu q(x)^2
+\]
+for the agM., with arbitrarily given \(a,b\), the associated quantities \(\mu,x\)\par
+\clearpage\SourceLeaf{216}\ArithmeticHead{131}{R}{VIc. THE BILINEAR ALGORITHM.}
+\noindent can be determined, namely (cf. above S. 107)
+\[
+\mu=M(a,b),\quad x=\frac{a^2-b^2}{16a_1a_2}
+\left(\frac{a_2}{a_3}\right)^{\frac12}
+\left(\frac{a_3}{a_4}\right)^{\frac14}\ldots
+=e^{-\pi\frac{M(a,b)}{M(a,c)}},
+\]
+so \textsc{Gauss} shows that from the setting (1) the quantities \(H\) and \(\psi\)
+can be computed. The former quantity is obtained immediately\footnote{Cf. the presentation in \textsc{Geppert} loc. cit. \textsuperscript{83)}, § 42, S. 177 ff.}, if
+from the expressions that follow according to (2) and (3),
+\[
+A_1=H\sqrt{\frac{a_1}{\mu}}\vartheta_{00}(2\psi|x^2),\quad
+A_2=H\sqrt{\frac{a_1}{\mu}\frac{a_2}{\mu}}\,
+\frac{\vartheta_{00}(4\psi|x^4)}{\vartheta_{00}(2\psi|x^2)},\ \ldots
+\]
+one forms the product \(A_1^{\frac12}A_2^{\frac14}\ldots\), in the form (Werke X, 1, S. 214, (4))
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+H=\mu\frac{A_1^{\frac12}A_2^{\frac14}\ldots}{a_1^{\frac12}a_2^{\frac14}\ldots}.\tag{6}
+\end{equation*}\endgroup
+\noindent Further, in order to obtain \(\psi\) or \(y\), \textsc{Gauss} sets up a trigonometric algorithm, very well suited for
+logarithmic computation (loc. cit. Art. 2),
+namely
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+\left\{\begin{aligned}
+&\frac{b}{a}=\cos 2M,\quad\frac{b_1}{a_1}=\cos 2M_1,\quad\frac{b_2}{a_2}=\cos 2M_2,\ \ldots\\
+&\sin\Phi\sqrt{\sin 2M}=\operatorname{tg}\Psi,\quad
+\sin 2\Psi_1=\operatorname{tg}\Psi\sqrt{\sin 2M},\\
+&\sin\Phi_1\sqrt{\sin 2M_1}=\operatorname{tg}\Psi_1,\quad
+\sin 2\Psi_2=\operatorname{tg}\Psi_1\sqrt{\sin 2M_1}\\
+&\sin\Phi_2\sqrt{\sin 2M_2}=\operatorname{tg}\Psi_2,\\
+&\hspace{10em}\text{etc.}
+\end{aligned}\right.\tag{7}
+\end{equation*}\endgroup
+\noindent which, if one puts (loc. cit. S. 215)
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+\operatorname{tg}\Psi=\frac{\vartheta_{10}(\psi|x)}{\vartheta_{00}(\psi|x)}\tag{8}
+\end{equation*}\endgroup
+\noindent amounts to this, that
+\[
+\begin{aligned}
+\sin\Phi&=\frac{p(x)}{r(x)}\frac{\vartheta_{10}(\psi|x)}{\vartheta_{00}(\psi|x)}
+=\operatorname{Cl}\varphi,\quad\varphi=\pi\psi q(x)^2,\\
+\sin\Phi_1&=\frac{p(x^2)}{r(x^2)}\frac{\vartheta_{10}(\psi|x^2)}{\vartheta_{00}(\psi|x^2)}
+=\operatorname{Cl}\varphi_1,\quad\varphi_1=\pi\psi q(x^2)^2
+\end{aligned}
+\]
+holds, hence (cf. above S. 109) to \textsc{Gauss}'s transformation
+\[
+\sin\Phi=\frac{2a\sin\Phi_1}{a+b+(a-b)\sin^2\Phi_1}.
+\]
+\HistoricalFoot{}{17\textsuperscript{*}}
+\clearpage\SourceLeaf{217}\ArithmeticHead{132}{L}{L. SCHLESINGER, ON GAUSS'S WORK IN FUNCTION THEORY.}
+\noindent By repeated application one obtains
+\[
+\sin\Phi_n=\operatorname{Cl}\varphi_n,\quad\varphi_n=\pi\psi q(x^{2^n})^2,
+\]
+so that therefore
+\begingroup\makeatletter\tagsleft@true\let\veqno\leqno\makeatother
+\begin{equation*}
+\lim_{n\to\infty}\sin\Phi_n=\cos\psi\pi\tag{9}
+\end{equation*}\endgroup
+\noindent holds, which \textsc{Gauss} (loc. cit. S. 215, (7)) in the form
+\[
+y+\frac{1}{y}=2\sin\Phi_\infty
+\]
+writes\footnote{The algorithm (3), (5) is indeed mentioned by \textsc{Schering}, Werke III, S. 389; \textsc{Schering} also recognized that \textsc{Gauss} forms this algorithm in precisely this way with good forethought, in order to achieve a good convergence (cf. the remarks S. 389, line 8, 7 from the bottom and S. 390, line 7, 8); nevertheless, in place of \textsc{Gauss}'s algorithm, \textsc{Schering} developed in Werke III, S. 387 ff., Articles 18—25, an algorithm of four quantities \(\alpha,\beta,\gamma,\delta\) that does not originate from \textsc{Gauss} at all, and that was formerly always regarded as \textsc{Gauss}'s. The relations between \textsc{Gauss}'s algorithm and \textsc{Schering}'s are indeed very simple, since \textsc{Schering}'s \(\alpha,\beta,\gamma,\delta\) are directly proportional to the squares of the four theta functions, \(\vartheta_{00}(\psi|x)^2,\) \(\vartheta_{01}(\psi|x)^2,\ \vartheta_{10}(\psi|x)^2,\ -\vartheta_{11}(\psi|x)^2,\) but \textsc{Schering}, through his presentation, gives the impression that for \textsc{Gauss} this algorithm was the prius, and that with its help he advanced to the theta functions. From the statements of P. \textsc{Günther} (Gött. Nachr. 1894, S. 94 and 104) it appears that \textsc{Weierstrass} too had let himself be misled by \textsc{Schering}'s presentation. We now know that \textsc{Gauss} had already been in possession of the theta functions for 9 years when, starting from the transformation formulas of the second order of these functions, he set up the algorithm (3), (5), probably only for the purpose of a development well suited for numerical computations.\par
+Cf. the presentation of \textsc{Schering}'s algorithm starting from the theta functions, which v. \textsc{Dávid} gave in 1903, Mathem. Naturw. Berichte aus Ungarn XXV, 1907, S. 153 ff. The historical statements of this paper are of course to be corrected in accordance with the above.}. The relation between this algorithm and the one serving for the determination
+of the integral of the first kind (Werke X, 1, S. 227—229)
+is obvious.
+\par
+We see that \textsc{Gauss}, in his works relating to the elliptic transcendents
+from the years 1808—1809, moves essentially within the same
+circle of ideas as in the time of the tremendous productivity
+into which the \textit{diary} and the Scheda Ac have given us an insight.
+Much is smoothed out, much that is new is added, but it is nevertheless an
+activity which, more collecting and ordering, seeks to restrike the existing treasures into current
+coin rather than to dig in the depths for new veins of gold.
+Perhaps the material for the great work on the transcendental
+functions was already to be made ready, now that in the \textit{Theoria motus} (1809)\par
+\clearpage\SourceLeaf{218}\ArithmeticHead{133}{R}{VIc. PERSONAL MATTERS 1809, 1810.}
+\noindent some fruits of the astronomical work of the last years had been handed over
+to the public.
+\par
+This conjecture is confirmed by the circumstance that in
+handbook 18, Bd, already on S. 52 ff. (Werke X, 1, S. 326) and then in immediate
+connection with the above-mentioned treatise printed in Werke III, S. 446—460,
+on pages 234—235 (Werke X, 1, S. 332), records
+on the series \(F(\alpha,\beta,\gamma,x)\) are found, on which the following section
+reports.
+\par
+In the second half of the year 1809 and in the whole of the following
+year, \textsc{Gauss}'s personal circumstances had an inhibiting effect on his scientific
+production. Conditions in the ephemeral Kingdom of Westphalia
+may have been little gratifying; the repeatedly promised
+new building of the observatory is not carried out, and in a letter to
+\textsc{Olbers} of 4 October 1809\footnote{\textit{Briefwechsel Olbers-Gauss} I, S. 441.} \textsc{Gauss} even expresses the fear that
+with the end of the year 1809 the dissolution of the Society of Sciences
+might be imminent. Far deeper, however, went the effect of the events in
+\textsc{Gauss}'s closest family. After the birth of a son (10 September 1809)
+his wife could not recover and died on 11 October 1809.
+"Yesterday evening," he writes on 12 October to \textsc{Olbers}\footnote{\textit{Briefwechsel Olbers-Gauss} I, S. 442; cf. also "\textsc{Gauss}' Totenklage um seine Frau" in H. \textsc{Mack}, \textit{C. F. Gauss und die Seinen}, Braunschweig 1927, S. 16, 17.}, "at 8 o'clock I
+closed her angel's eyes, in which for five years I had found a heaven.
+May Heaven give me strength to bear this blow." On
+14 December 1809 he writes to \textsc{Schumacher}\footnote{\textit{Briefwechsel Gauss-Schumacher} I, S. 17.}: "My work is
+not yet really going well. I have begun to take up the biquadratic
+residues again, but I still feel too little and
+too seldom in the mood," and on 13 January 1810 to \textsc{Heyne}\footnote{The secretary of the Society of Sciences; letter in the archive of the G. d. W.}: "A treatise begun
+earlier I hope still to be able to submit to the Society this winter,
+as soon as partly my state of mind, not always disposed to such work,
+partly the two lecture courses that I am giving this winter,
+permit it." What is meant is probably the treatise on \(F(\alpha,\beta,\gamma,x)\), which, however, was presented only
+two years later, and then only in its first part.\par
+\clearpage\SourceLeaf{219}\ArithmeticHead{134}{L}{L. SCHLESINGER, ON GAUSS'S FUNCTION-THEORETIC WORKS.}
+\noindent Still on 10 February 1810 he writes to \textsc{Schumacher}\footnote{\textit{Briefwechsel Gauss-Schumacher} I, S. 26.}: "My scientific
+occupations amount to little this winter. My
+two lecture courses \mbox{.\ .\ .\ .}\ chop up my time and make me disinclined to work for part
+of the day; whenever I have lectured, I am always driven
+out of the house into the open." On 1 March 1810 the barely
+half-year-old little son died, but soon afterwards, as he writes to \textsc{Olbers}
+in a letter\footnote{Beginning of April 1810, \textit{Briefwechsel Olbers-Gauss} I, S. 448.}, "a strange, almost novel-like concatenation of circumstances,
+in which I might almost be inclined to perceive hints of a higher hand"
+gives him new courage for life, and on 4 August 1810, with a friend
+of his late wife, the daughter of his Göttingen colleague \textsc{Waldeck},
+he enters into a second marriage. Very gradually his capacity and desire for work
+also return; on 25 November 1810 he presents to the Society of Sciences
+the great treatise on Pallas\footnote{Werke VI, S. 1 and \textit{Notice}, S. 61.}, and in the letter to
+\textsc{Bessel} of 21 October 1810 (Werke X, 1, S. 360) he gives a survey
+of his method of treating the integral logarithm.

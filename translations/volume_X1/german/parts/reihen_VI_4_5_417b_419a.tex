@@ -1,0 +1,39 @@
+\begin{center}4.\end{center}
+\noindent\hspace*{\parindent}Um dies an einem einfachen Beispiel zu erläutern, seien \(A,a,a',A'\) reelle Größen, wobei jede folgende algebraisch größer ist als die vorhergehende, das heißt, \(a-A\), \(a'-a\), \(A'-a'\) sind alle positiv; Entsprechendes gilt für die reellen Größen \(B,b,b',B'\). Ich bezeichne die acht komplexen Größen
+\[
+\begin{gathered}
+A+Bi,\quad A'+Bi,\quad A+B'i,\quad A'+B'i,\\
+a+bi,\quad a'+bi,\quad a+b'i,\quad a'+b'i
+\end{gathered}
+\]
+\noindent der Reihe nach mit \(C^{0,0},\,C^{1,0},\,C^{0,1},\,C^{1,1},\,c^{0,0},\,c^{1,0},\,c^{0,1},\,c^{1,1}\). Ferner bezeichne ich den Bereich der komplexen Größen \(x+yi\), in dem \(x\) zwischen \(A\) und \(A'\), \(y\) hingegen zwischen \(B\) und \(B'\) liegt, mit \(S\). Ebenso bezeichne ich denjenigen Bereich, in dem \(x\) zwischen \(a\) und \(a'\), \(y\) hingegen zwischen \(b\) und \(b'\) liegt, mit \(s\). Schließlich ist zu beachten, dass \(S\) durch den geschlossenen Weg \(Z\) begrenzt wird, der sich aus vier Teilwegen von \(C^{00}\) nach \(C^{10}\), von \(C^{10}\) nach \(C^{11}\), von \(C^{11}\) nach \(C^{01}\) und von \(C^{01}\) nach \(C^{00}\) zusammensetzt, und zwar so, dass im ersten und dritten Abschnitt der Imaginärteil konstant bleibt, im zweiten und vierten hingegen der Realteil. Entsprechend sei \(z\) der geschlossene Weg, der den Bereich \(s\) begrenzt und dessen vier Bestandteile man erhält, wenn man in denen von \(Z\) einfach überall \(C\) durch \(c\) ersetzt. Man erkennt leicht, dass auf diese Weise sowohl der Bereich \(S\)
+\clearpage\SourceLeaf{418}\ArithmeticHead{411}{R}{KONVERGENZ DER ENTWICKLUNG PERIODISCHER FUNKTIONEN.}
+\noindent zum Weg \(Z\) als auch der Bereich \(s\) zum Weg \(z\), wenn bei beiden Wegen die angegebene Durchlaufrichtung vorausgesetzt wird, in einem positiven Verhältnis stehen oder dass diese Durchlaufrichtungen für \(Z\) in Bezug auf \(S\) und für \(z\) in Bezug auf \(s\) gleich sind.
+
+Nehmen wir nun aber aus den komplexen Größen in \(S\) diejenigen heraus, die den Bereich \(s\) bilden, und zugleich diejenigen, die den Weg \(z\) bilden, so bleibt ein einziger zusammenhängender Bereich übrig, den ich mit \(\Sigma\) bezeichne und dessen vollständigen Rand die beiden Wege \(Z,z\) bilden. In Bezug auf diesen Bereich \(\Sigma\) sind nun die oben angegebenen Durchlaufrichtungen der Wege nicht gleich, sondern entgegengesetzt: Der Durchlaufrichtung \(C^{00}\ C^{10}\ C^{11}\ C^{01}\ C^{00}\) würde die folgende entsprechen: \(c^{00}\ c^{01}\ c^{11}\ c^{10}\ c^{00}\). Vgl. die räumliche Darstellung, in der die gleichen Durchlaufrichtungen durch die Pfeile gekennzeichnet sind.
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,line width=.5pt]
+\draw (0,0) rectangle (6,4.8);
+\draw (1.33,1.8) rectangle (2.88,3.88);
+\node[above left,inner sep=2pt] at (0,4.8) {\(C^{11}\)};
+\node[above right,inner sep=2pt] at (6,4.8) {\(C^{01}\)};
+\node[below left,inner sep=2pt] at (0,0) {\(C^{10}\)};
+\node[below right,inner sep=2pt] at (6,0) {\(C^{00}\)};
+\node[above left,inner sep=2pt] at (1.33,3.88) {\(c^{11}\)};
+\node[above right,inner sep=2pt] at (2.88,3.88) {\(c^{01}\)};
+\node[below left,inner sep=2pt] at (1.33,1.8) {\(c^{10}\)};
+\node[below right,inner sep=2pt] at (2.88,1.8) {\(c^{00}\)};
+\draw[->,>=stealth] (-.42,1.23)--(-.42,3.65);
+\draw[->,>=stealth] (4.2,-.48)--(1.5,-.48);
+\draw[->,>=stealth] (2.1,1.27) .. controls (3.2,1.02) and (3.72,1.83) .. (3.63,2.78);
+\end{tikzpicture}
+\end{center}
+\begin{center}5.\end{center}
+\noindent\hspace*{\parindent}Hier muss noch der Satz hervorgehoben werden, dass sich ein Bereich \(\Sigma\), der durch zwei oder mehr geschlossene Wege begrenzt ist, in ebenso viele Teilbereiche zerlegen lässt, die jeweils nur von einem einzigen Weg begrenz\raisebox{.45ex}{t} werden. Zum Beweis dieses Satzes braucht man nur zu zeigen, dass sich \(\Sigma\) stets in zwei andere Bereiche \(\Sigma'\) und \(\Sigma''\) zerlegen lässt, sodass \(\Sigma'\) nur durch einen einzigen Weg begrenzt wird und die Anzahl der Wege, durch die \(\Sigma''\) begrenzt ist, um eins kleiner ist als die Zahl der Randwege von \(\Sigma\). Es seien \(Z\) und \(z\) zwei voneinander getrennte Randwege von \(\Sigma\) und \(\zeta=Cc\), \(\zeta'=C'c'\) zwei weitere Wege, die so beschaffen sind, dass ihre Anfangspunkte \(C\) und \(C'\) zu \(Z\) und ihre Endpunkte \(c\) und \(c'\) zu \(z\) gehören, dass sie selbst keinen Punkt gemeinsam haben und dass der Bereich, der durch den geschlossenen Weg \(CC'c'cC\) begrenzt wird (wobei \(CC',\,cc'\) jeweils Teile von \(Z,z\) sind), ganz zum Bereich \(\Sigma\) gehört, also einen Teil davon bildet. Von der Möglich-
+\par\vfill\hfill{\small 52\textsuperscript{*}}\par
+\clearpage\SourceLeaf{419}\ArithmeticHead{412}{L}{ANALYSIS. NACHLASS.}
+\noindent keit, diese Bedingungen zu erfüllen, überzeugt man sich leicht, wenn man bedenkt, dass sich aufgrund des Wegzusammenhangs des Bereichs \(\Sigma\) die beiden Wege \(Z,z\) durch einen ganz in diesem Bereich liegenden Weg \(Cc\) verbinden lassen und dass man nötigenfalls den zweiten Weg \(C'c'\) beliebig nahe am ersten wählen darf. Der durch den Weg \(CC'c'cC\) begrenzte Bereich ist also das geforderte \(\Sigma'\); bezeichnet man das, was nach dem Abtrennen dieses Bereichs von \(\Sigma\) übrig bleibt, mit \(\Sigma''\), so gehören zu seinem Rand erstens diejenigen Wege, die gegebenenfalls außer \(Z\) und \(z\) noch den Rand von \(\Sigma\) bildeten, und zweitens anstelle dieser beiden Wege \(Z,z\) der einfache, ebenfalls geschlossene Weg \(Ccc''c'C'C''C\), wobei \(c''\) einen beliebigen Punkt auf dem nicht geschlossenen Weg bezeichnet, der von \(z\) übrig bleibt, wenn man \(cc'\) davon abtrennt, und ebenso \(C''\) einen beliebigen Punkt auf \(Z\) außerhalb von \(CC'\).
+
+Es ließe sich übrigen[s] auch nachweisen, dass auf diese Weise \(\Sigma''\) tatsächlich einen einzigen wegzusammenhängenden Bereich bildet, was ich hier aber unterlasse, teils weil dazu noch einige weitere Erörterungen erforderlich wären, teils weil es für den vorliegenden Zweck ausreicht, dass \(\Sigma''\), ob es nun einen einzigen zusammenhängenden [Bereich] oder mehrere getrennte darstellt, insgesamt gewiss eine um eins geringere Anzahl geschlossener Randwege aufweist als \(\Sigma\).
+
+Man beachte noch, dass in der Gesamtheit der Randwege von \(\Sigma'\) und \(\Sigma''\) erstens die Randwege von \(\Sigma\) wieder auftreten und zweitens noch die Wege \(\zeta\) und \(\zeta'\) hinzukommen, und zwar jeder zweimal. Man sieht aber leicht, dass für \(\zeta\) als Randweg von \(\Sigma'\) und für \(\zeta\) als Randweg von \(\Sigma''\) entgegengesetzte Durchlaufrichtungen gelten müssen, wenn diese Bereiche in demselben Verhältnis zu ihm stehen sollen, und dasselbe gilt für \(\zeta'\). In den Anwendungen also, in denen sich zwei an sich gleiche, aber mit entgegengesetzten Durchlaufrichtungen auftretende Wege als einander aufhebend betrachten lassen, kann man die Gesamtheit der Randwege von \(\Sigma\) mit der Gesamtheit der Randwege von \(\Sigma'\) und \(\Sigma''\) gleichsetzen und demnach auch mit der Gesamtheit der einfachen Randwege sämtlicher Bereiche, die aus weiterer Zerlegung hervorgehen.

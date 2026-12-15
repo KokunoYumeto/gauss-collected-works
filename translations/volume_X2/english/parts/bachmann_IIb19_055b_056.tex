@@ -1,0 +1,39 @@
+\begin{center}\bfseries 19.\end{center}
+\noindent\hspace*{\parindent}The two other proofs of the law of reciprocity rest on an essentially different, entirely elementary foundation. As \textsc{Gauss} states (W. II, S. 50, 161), they are owed to the efforts he expended in order to get at the analogous theorems of the theory of cubic and biquadratic residues. Presumably the division, which presents itself here, of the residues modulo a given modulus into thirds or quarters of their total number led him to the distribution of the absolutely least residues (mod. \(p\)) into the two halves which are positive and which are negative, and the combination with \textsc{Euler}'s criterion led him to the important theorem that is called \textsc{Gauss}'s lemma and reads as follows: If \((q,p)\) is the number of those of the numbers
+\[
+q,2q,3q,\ldots,\frac{p-1}{2}q,
+\]
+whose absolutely least residues (mod. \(p\)) are negative, then
+\[
+q^{\frac{p-1}{2}}\equiv(-1)^{(q,p)}\ (\mathrm{mod.}\ p).
+\]
+The determination of the number \((q,p)\), to which \textsc{Gauss} gave the name “decident”, is now carried out in the first of the proofs mentioned (in the treatise of January 1808) by means of the function \([x]\), introduced by \textsc{Gauss} in this place, which denotes the greatest integer not greater than \(x\), a function which since then, in works of \textsc{Kronecker} and younger mathematicians, has given occasion to the most varied investigations. \textsc{Gauss}'s argument rests essentially on the determination of the “decident” by the relation
+\[
+(q,p)=\sum_i\left[\frac{2iq}{p}\right]-2\mathbin{.}\sum_i\left[\frac{iq}{p}\right],
+\]
+\newpage\SourceLeaf{56}\ArithmeticHead{49}{R}{THE LATER PROOFS OF THE FUNDAMENTAL THEOREM.}\HistoricalFoot{X\textsubscript{2}.}{7}
+\noindent where \(i=1,2,\ldots,\frac{p-1}{2}\), as well as on the property of the function in question expressed by the equation
+\[
+\sum_{i=1}^n[ix]+\sum_{k=1}^{[nx]}\left[\frac{k}{x}\right]=n\mathbin{.}[nx]
+\]
+With its help it can be shown that each of the expressions
+\[
+L=(q,p)+\sum_{i=1}^{\frac{p-1}{2}}\left[\frac{iq}{p}\right],\quad M=(p,q)+\sum_{k=1}^{\frac{q-1}{2}}\left[\frac{kp}{q}\right]
+\]
+is equal to an even number, and that
+\[
+L+M=(q,p)+(p,q)+\frac{(p-1)(q-1)}4
+\]
+from which the law of reciprocity then follows at once.
+
+Founded on the same \textsc{Gauss}'s lemma, the second of those proofs (in the treatise of the year 1818) finds the relation between the two decidents \((p,q),\ (q,p)\) on which the law depends, by a distribution of the numbers \(\gamma=1,2,3,\ldots,\frac{pq-1}{2}\) into eight groups according to the signs of \(\mathfrak{R}\left(\frac{\gamma}{p}\right),\ \mathfrak{R}\left(\frac{\gamma}{q}\right)\), where \(\mathfrak{R}(x)\) denotes \textsc{Kronecker}'s symbol for the difference between \(x\) and the nearest integer, and by the relations which hold between the numbers of the numbers present in these individual groups and from which one can conclude that of the three numbers \((p,q),\ (q,p),\ \frac{(p-1)(q-1)}4\) either only one or all three are even.
+
+Finally, to these proofs is attached a simple algorithm by which the quadratic character of one number with respect to another can be determined. It rests on the \textsc{Euclidean} algorithm and on the equation
+\[
+\varphi(a,b)+\varphi(b,a)=a'\mathbin{.}b',
+\]
+in which \(a'=\left[\frac{a}{2}\right],\ b'=\left[\frac{b}{2}\right]\) and
+\[
+\varphi(a,b)=\sum_{i=1}^{a'}\left[\frac{ib}{a}\right]
+\]
+holds.

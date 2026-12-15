@@ -46,8 +46,7 @@ standard to the original-language text and both translations.
 ## The whole volumes
 
 The whole volumes built from these sources (the original text with both translations in one document, pdfLaTeX) were submitted
-to Hexagon on 15 December 2026: Volumes I, II, III and IV as the next version of their deposits, and Volume VI as its first;
-Volume VIII's next version is in preparation. Each was built and checked here as a whole: no TeX error, no missing character,
+to Hexagon on 15 December 2026: Volumes I, II, III, IV and VIII as the next version of their deposits, and Volume VI as its first. Each was built and checked here as a whole: no TeX error, no missing character,
 no line more than 2 pt into the margin, and the words of each part compared with the readers of the same text.
 
 No human has read these editions in full.

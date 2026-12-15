@@ -1,0 +1,461 @@
+\clearpage\begingroup\setlength{\emergencystretch}{3em}\tolerance=1000
+\hypertarget{native-613b}{}\HistoricalHead{214}{L}{MARTIN BRENDEL, ON THE ASTRONOMICAL WORKS OF GAUSS.}
+\begin{center}\textbf{V.\ Perturbations of Ceres.}\end{center}
+\begin{center}1.\ \textls[120]{First Method.}\end{center}
+
+In October (or already in September) 1802 \textsc{Gauss} set about the first computation of the perturbations of Ceres\begingroup\renewcommand{\thefootnote}{1}\footnotemark\endgroup), which he carried out in the form of perturbations of the coordinates, essentially according to the methods given by \textsc{Laplace} and \textsc{Schubert}, by which \textsc{Oriani} had also computed the principal perturbations of Ceres and \textsc{Burckhardt} those of Pallas. He developed his formulas himself, however; the developments are found in the posthumous papers, extraordinarily scattered, in the \textit{Schedae} and the \textit{Handbooks}.\begingroup\renewcommand{\thefootnote}{1)}\footnotetext{Werke VII, 1906, S. 377\,ff.}\endgroup
+
+What is his own is above all the expansion of the perturbing function, in which he was able to make use of his investigations on the arithmetic-geometric mean.
+
+The equations for the perturbations\begingroup\renewcommand{\thefootnote}{2}\footnotemark\endgroup) take the following form with him\begingroup\renewcommand{\thefootnote}{3}\footnotemark\endgroup):\begingroup\renewcommand{\thefootnote}{2)}\footnotetext{Ibid., S. 381.}\endgroup\begingroup\renewcommand{\thefootnote}{3)}\footnotetext{\(r,\ r'\) radius vectors of Ceres and Jupiter,\newline \(\delta r\) perturbations of the radius vector,\newline \(\delta v\) perturbations of the longitude in the orbit,\newline \(\theta\) latitude above the unperturbed orbital plane, assumed fixed,\newline \(\mu\) mass of Jupiter,\newline \(a,\ e,\ n\) orbital elements of Ceres,\newline \(V\) true anomaly, for which the true longitude \(v\) may also be put,\newline \(\rho=\delta r\).}\endgroup
+\[
+\begin{aligned}
+&&\delta r&=\frac{\mu a}{\sqrt{1-e^2}}\{\cos V\!\int\! rQ\sin V.n\,dt-\sin V\!\int\! rQ\cos V.n\,dt\}\\
+\text{52)}\qquad&&\delta v&=\frac{1}{\sqrt{1-e^2}}\Big\{\frac{2r\,d\rho+\rho\,dr}{a^2n\,dt}+3\mu a\iint\partial R.n\,dt+2\mu a\!\int\! r\Big(\frac{dR}{dr}\Big)n\,dt\Big\}\\
+&&\theta&=\frac{\mu a}{\sqrt{1-e^2}}\Big\{\cos V\!\int\! r\Big(\frac{dR}{dz}\Big)\sin V.n\,dt-\sin V\!\int\! r\Big(\frac{dR}{dz}\Big)\cos V.n\,dt\Big\}
+\end{aligned}
+\]
+\clearpage\SourceLeaf{614}\HistoricalHead{215}{R}{THEORETICAL ASTRONOMY.\ \ PERTURBATIONS OF CERES, FIRST METHOD.}
+\noindent where\begingroup\renewcommand{\thefootnote}{1}\footnotemark\renewcommand{\thefootnote}{1)}\footnotetext{\(z=r\theta\) distance of Ceres from the unperturbed orbital plane,\\
+\(z'\) distance of Jupiter from the unperturbed orbital plane,\\
+\(\mathfrak{R}\) distance between Jupiter and Ceres,\\
+\(w\) angle between the radius vectors of Ceres and Jupiter,\\
+\(\left(\dfrac{dR}{dr}\right)\) and \(\left(\dfrac{dR}{dz}\right)\) partial derivatives of \(R\),\\
+\(\partial R\) result of the differentiation of \(R\) when only the coordinates of Ceres are varied.}\endgroup)
+
+\noindent 53)\hfill\(\displaystyle\begin{aligned}
+R&=\frac{r\cos w}{r'^2}-\frac{1}{\mathfrak{R}}\\
+\mathfrak{R}&=\sqrt{r^2+r'^2-2rr'\cos w}\\
+Q&=2\int\partial R+r\left(\frac{dR}{dr}\right)\\
+\left(\frac{dR}{dz}\right)&=z'\left(\frac{1}{r'^3}-\frac{1}{\mathfrak{R}^3}\right).
+\end{aligned}\)\hfill\null
+
+What matters is to expand all quantities occurring under the integral signs in multiples of \(nt\) or of the mean longitudes and anomalies of Ceres and Jupiter, so that the integrations can be carried out directly. This requires first the expansion of \(r\), \(r'\), \(w\), \(\sin V\), \(\cos V\), and then that of \(R\) and \(Q\), in multiples of the mean anomalies \(M\) and \(M'\) and thereby also in powers of the eccentricities; \textsc{Gauss} carries out this expansion directly, taking into account only the first powers of the eccentricities.
+
+Namely, if for instance
+\[
+\frac{1}{\mathfrak{R}}=f(r,r',w)\qquad f_0=f(a,a',D)=(a^2+a'^2-2aa'\cos D)^{-\frac{1}{2}},
+\]
+\noindent where \(D=M-M'+\mathrm{constans}\), and if one puts
+\begin{alignat*}{2}
+r\ &=a(1+\Delta r)&\qquad\qquad\Delta r\ &=e\cos M\\
+r'&=a'(1+\Delta r')&\qquad\qquad\Delta r'&=e'\cos M'\\
+w&=D+\Delta w&\qquad\qquad\Delta w&=-2e\sin M+2e'\sin M',
+\end{alignat*}
+\noindent where \(\Delta r\), \(\Delta r'\), \(\Delta w\) contain the eccentricities, then
+\[
+\frac{1}{\mathfrak{R}}=f_0+\frac{\partial f_0}{\partial a}\,a\Delta r+\frac{\partial f_0}{\partial a'}\,a'\Delta r'+\frac{\partial f_0}{\partial D}\,\Delta w.
+\]
+\noindent But then \(f_0\) and its derivatives must be expanded in multiples of \(D\).
+\clearpage\SourceLeaf{615}\HistoricalHead{216}{L}{MARTIN BRENDEL, ON THE ASTRONOMICAL WORKS OF GAUSS.}
+For the expansion of \(f_0\) one needs that of the quantity
+
+\noindent\hspace*{\parindent}54)\hfill\(\displaystyle (a^2+a'^2-2aa'\cos D)^{-\frac{1}{2}}=\tfrac{1}{2}P^0+P'\cos D+P''\cos 2D+\cdots\)\hfill\null
+
+\noindent and for the expansion of \(\frac{\partial f_0}{\partial a}\), \(\frac{\partial f_0}{\partial a'}\), \(\frac{\partial f_0}{\partial D}\) that of the quantity
+
+\noindent\hspace*{\parindent}55)\hfill\(\displaystyle (a^2+a'^2-2aa'\cos D)^{-\frac{3}{2}}=\tfrac{1}{2}Q^0+Q'\cos D+\cdots.\)\hfill\null
+
+\noindent In addition one also needs the expansion of
+\[
+(a^2+a'^2-2aa'\cos D)^{-\frac{5}{2}}
+\]
+\noindent in order to form the expressions for \(\partial R\) and \(\left(\frac{dR}{dr}\right)\).
+
+Already \textsc{Laplace}\begingroup\renewcommand{\thefootnote}{1)}\footnote{\textit{Mécanique céleste}, t. I., S. 267 ff.}\endgroup{} and before him \textsc{Euler}\begingroup\renewcommand{\thefootnote}{2)}\footnote{\textit{Institutiones calculi integralis} I \S\ 279. \textsc{Leonhardi Euleri}, Opera omnia, series I, vol. 11, S. 165 ff.}\endgroup{} showed that all the coefficients of these series can be computed by recursion as soon as one knows \(P^0\) and \(P'\), and \textsc{Gauss} too derives such recursion formulas for himself. They are developed chiefly in the \textit{Handbook} Bb, p. 16, and are also found at other places in the posthumous papers; they are printed in Werke VII, 1906, S. 384. For the computation of \(P^0\) and \(P'\), however, \textsc{Laplace} is forced to use the series, slowly convergent when \(\alpha\) is not very small,
+
+\noindent\hspace*{\parindent}56)\hfill\(\displaystyle\begin{aligned}
+\frac{1}{2}a'P^0&=1+\left(\frac{1}{2}\right)^2\alpha^2+\left(\frac{1.1}{2.4}\right)^2\alpha^4+\left(\frac{1.1.3}{2.4.6}\right)^2\alpha^6+\left(\frac{1.1.3.5}{2.4.6.8}\right)^2\alpha^8+\cdots\\
+-\frac{a'^2}{a}P'&=1-\frac{1.1}{2.4}\alpha^2+\frac{1}{4}\cdot\frac{1.1.3}{2.4.6}\alpha^4-\frac{1.3}{4.6}\cdot\frac{1.1.3.5}{2.4.6.8}\alpha^6+\cdots
+\end{aligned}\)\hfill\null
+
+\noindent where \(\alpha=\frac{a}{a'}\).
+
+As a result of his investigations on the arithmetic-geometric mean, \textsc{Gauss} was in a position to adopt a very rapidly convergent procedure for the computation of these coefficients, since \(P^0\) is nothing other than the reciprocal arithmetic-geometric mean of \(\tfrac{1}{2}(a+a')\) and \(\tfrac{1}{2}(a-a')\), and \(P'\) too can be found in a similar way. At that time (1802) the integral representations
+\[
+P^{(n)}=\frac{2}{a\pi}\alpha^{n+1}\int_0^\pi\frac{\sin^{2n}\varphi\,d\varphi}{\sqrt{1-\alpha^2\sin^2\varphi}}
+\]
+\noindent were certainly familiar to him, and likewise the relations of these integrals for \(n=0\) and 1 to the
+\clearpage\SourceLeaf{616}\HistoricalHead{217}{R}{THEORETICAL ASTRONOMY. PERTURBATIONS OF CERES, FIRST METHOD.}\HistoricalFoot{XI 2 Abh. 3.}{28}
+\noindent arithmetic-geometric mean. In the unfinished manuscript \textit{De origine proprietatibusque generalibus numerorum mediorum arithm.-geometricorum}\begingroup\renewcommand{\thefootnote}{1)}\footnote{Werke III, S. 361.}\endgroup, in which he refers expressly to the application of his investigations to the expansion of the perturbing function, he follows the following line of thought for the computation of \(P^0\)\begingroup\renewcommand{\thefootnote}{2)}\footnote{Cf. also \textsc{Schlesinger}, \textit{Über Gauss' Arbeiten zur Funktionentheorie,} Materialien, Heft III, S. 53 f.}\endgroup:
+
+Let
+\begin{flalign*}
+&\text{57)}&&\frac{1}{\sqrt{1-u^2\cos^2\varphi}}=P+2\,Q\cos 2\varphi+2\,R\cos 4\,\varphi+2\,S\cos 6\,\varphi+\cdots&&
+\end{flalign*}
+\noindent By integrating both sides between the limits \(0\) and \(\pi\), one obtains
+\begin{flalign*}
+&\text{58)}&&\int_0^\pi\frac{d\varphi}{\sqrt{1-u^2\cos^2\varphi}}=\pi P.&&
+\end{flalign*}
+\noindent On the other hand, however,
+\begin{flalign*}
+&\text{59)}&&\begin{aligned}\int_0^\pi\frac{d\varphi}{\sqrt{1-u^2\cos^2\varphi}}&=\int_0^\pi\Bigl\{1+\tfrac{1}{2}\,u^2\cos^2\varphi+\tfrac{1.3}{2.4}\,u^4\cos^4\varphi+\cdots\Bigr\}\,d\varphi\\&=\Bigl\{1+\Bigl(\tfrac{1}{2}\Bigr)^2u^2+\Bigl(\tfrac{1.3}{2.4}\Bigr)^2u^4+\cdots\Bigr\}\,\pi.\end{aligned}&&
+\end{flalign*}
+\noindent Thus
+\begin{flalign*}
+&\text{60)}&&P=1+\Bigl(\tfrac{1}{2}\Bigr)^2u^2+\Bigl(\tfrac{1.3}{2.4}\Bigr)^2u^4+\cdots.&&
+\end{flalign*}
+
+In the \textit{manuscript} it is now proved that the expansion of the reciprocal arithmetic-geometric mean of \(1+u\) and \(1-u\) in powers of \(u\) likewise yields the series above; thus
+\begin{flalign*}
+&\text{61)}&&P=\frac{1}{M(1+u,\ 1-u)}=\frac{1}{M(1,\ \sqrt{1-u^2})}.&&
+\end{flalign*}
+\noindent The expression \((a^2+a'^2-2\,aa'\cos D)^{-\frac{1}{2}}\) can be brought into the form \(\dfrac{1}{c\sqrt{1-u^2\cos^2\varphi}}\) if one puts
+\begin{flalign*}
+&\text{62)}&&u^2=\frac{4\,aa'}{(a+a')^2},\quad c=a+a',\quad \varphi=\frac{D}{2}.&&
+\end{flalign*}
+\clearpage\SourceLeaf{617}\HistoricalHead{218}{L}{MARTIN BRENDEL, ON THE ASTRONOMICAL WORKS OF GAUSS.}
+\begingroup\renewcommand{\thefootnote}{\arabic{footnote})}\setcounter{footnote}{0}
+\noindent Thus
+\[
+\text{63)}\qquad P^0=\frac{2}{c}\,P=\frac{1}{M\left(\frac{c}{2},\,\frac{c}{2}\sqrt{1-u^2}\right)}=\frac{1}{M\left(\frac{a'+a}{2},\,\frac{a'-a}{2}\right)}.
+\]
+\noindent For the determination of \(Q\), and thereby also of \(P'=\frac{2}{c}\,Q\), the second part of the \textit{manuscript} offers only the expansion of \(dM(x,\,y)\). Since \textsc{Gauss} here takes a numerical example from the planet Ceres, it is probably to be assumed that the relations for the determination of \(Q\) were also to be derived here. However, the \textit{manuscript} breaks off here. On the other hand, expansions for the computation of \(P\) and \(Q\) are found at other places in the posthumous papers. In the \textit{Scheda} \textls[120]{Ac} there is expanded\footnote{Werke X, 1, S. 188.} by \textsc{Gauss} the expression
+\[
+(\mu^2-\cos^2\varphi)^{-\frac{1}{2}}=A+2\,B\cos 2\varphi+\cdots.
+\]
+\noindent and, by putting \(A=F(\mu)\), \(B=G(\mu)\), he obtains the functional equations
+\begin{align*}
+F\left(\frac{1}{2}\left(\mu+\frac{1}{\mu}\right)\right)&=2\,\mu\,F(\mu^2)\\
+G\left(\frac{1}{2}\left(\mu+\frac{1}{\mu}\right)\right)&=\frac{1}{\mu}\,G(\mu^2)+\frac{1}{\mu}\,F(\mu^2).
+\end{align*}
+\noindent For the quotient \(\frac{G}{F}=\frac{A}{B}\) he then gives the series stated there\footnote{Ibid., equation [28].}, which corresponds to the one derived below under 74).
+
+In the same \textit{Scheda} he expands at another place\footnote{Ibid., S. 198, [6.]} the expression
+\[
+\frac{1}{\sqrt{1-\mu^2\sin\varphi^2}}=A-2\,A'\cos 2\varphi+\cdots
+\]
+\noindent and gives the explicit series for \(A\) and \(A'\), with which one can compare the series 64) and 65) derived below\footnote{Cf. on this H. \textsc{Geppert}, \textit{Nachlass zur Theorie des arithmetisch-geometrischen Mittels und der Modulfunktion von C. F. Gauss}, \textsc{Ostwalds} Klassiker der exakten Wissenschaften Nr. 225, 1927, §§ 8---10, in particular S. 46---47.}.
+
+To supplement the expansions given in the said \textit{manuscript}, the following line of reasoning may serve: One has
+\[
+\frac{\cos 2\varphi}{\sqrt{1-u^2\cos^2\varphi}}=Q+(P+R)\cos 2\varphi+(Q+S)\cos 4\varphi+\cdots
+\]
+\clearpage\endgroup
+\clearpage\SourceLeaf{618}\HistoricalHead{219}{R}{THEORETICAL ASTRONOMY. PERTURBATIONS OF CERES, FIRST METHOD.}\HistoricalFoot{}{28*}
+\noindent and from this
+\[
+\int_0^\pi\frac{\cos 2\varphi d\varphi}{\sqrt{1-u^2\cos^2\varphi}}=\pi Q,
+\]
+\noindent hence
+\begin{flalign*}
+\quad\text{64)}&&\int_0^\pi\frac{\cos^2\varphi d\varphi}{\sqrt{1-u^2\cos^2\varphi}}=\frac{\pi}{2}(P+Q).&&&
+\end{flalign*}
+If one expands this expression in a similar way to expression 59), one obtains
+\begin{flalign*}
+\quad\text{65)}\qquad\frac{1}{2}(P+Q)=\frac{1}{2}+\left(\frac{1}{2}\right)^2\cdot\frac{3}{4}u^2+\left(\frac{1.3}{2.4}\right)^2\frac{5}{6}u^4+\left(\frac{1.3.5}{2.4.6}\right)^2\cdot\frac{7}{8}u^6+\cdots;&&
+\end{flalign*}
+\noindent from this and from 60) it follows that
+\begin{flalign*}
+\quad\text{66)}\qquad\frac{1}{2}(P-Q)=\frac{1}{2}+\left(\frac{1}{2}\right)^2\cdot\frac{1}{4}u^2+\left(\frac{1.3}{2.4}\right)^2\cdot\frac{1}{6}u^4+\left(\frac{1.3.5}{2.4.6}\right)^2\cdot\frac{1}{8}u^6+\cdots.&&
+\end{flalign*}
+\noindent From the last two expansions one can also construct the one for \(Q\), which, however, we forgo here.
+
+If one differentiates 60) with respect to \(u^2\), one gets
+\begin{flalign*}
+\quad\text{67)}&&\frac{dP}{du^2}=\left(\frac{1}{2}\right)^2+\left(\frac{1.3}{2.4}\right)^2 2u^2+\left(\frac{1.3.5}{2.4.6}\right)^2 3u^4+\cdots&&&
+\end{flalign*}
+\noindent and from this one finds
+\begin{flalign*}
+\quad\text{68)}\qquad(1-u^2)\frac{dP}{du^2}=\frac{1}{4}+\left(\frac{1}{2}\right)^2\frac{1}{8}u^2+\left(\frac{1.3}{2.4}\right)^2\frac{1}{12}u^4+\left(\frac{1.3.5}{2.4.6}\right)^2\frac{1}{16}u^6+\cdots,&&
+\end{flalign*}
+\noindent hence, by 66),
+\[
+(1-u^2)\frac{dP}{du^2}=\frac{1}{4}(P-Q)\text{\begingroup\renewcommand{\thefootnote}{1)}\footnotemark\endgroup}
+\]
+\begingroup\renewcommand{\thefootnote}{1)}\footnotetext{Compare on this the remarks of \textsc{Schlesinger}, Werke X, 1, S. 265.}\endgroup
+\noindent and
+\begin{flalign*}
+\quad\text{69)}&&\frac{Q}{P}=1-2\frac{1-u^2}{u}\frac{1}{P}\frac{dP}{du}.&&&
+\end{flalign*}
+\noindent By 61), however,
+\begin{flalign*}
+\quad\text{70)}&&\frac{1}{P}\frac{dP}{du}=-\frac{1}{M(1,\sqrt{1-u^2})}\frac{dM(1,\sqrt{1-u^2})}{du}.&&&
+\end{flalign*}
+At the end of the said manuscript\begingroup\renewcommand{\thefootnote}{2)}\footnote{Werke III, S. 373.}\endgroup{} \textsc{Gauss} gives the formula
+\begin{flalign*}
+\quad\text{71)}\qquad dM(x,y)=\frac{M(x,y)}{2z}\left\{\frac{dx}{x}(z+2z'+4z''+\cdots)+\frac{dy}{y}(z-2z'-4z''\ldots)\right\}&&
+\end{flalign*}
+\clearpage\SourceLeaf{619}\HistoricalHead{220}{L}{MARTIN BRENDEL, ON THE ASTRONOMICAL WORKS OF GAUSS.}
+\noindent where
+
+\noindent\hspace*{2em}72)\hfill$\displaystyle\begin{aligned}z\;&=x^2-y^2\\z'&=x'^2-y'^2\\z''&=x''^2-y''^2\\&\hspace{-1.2em}\cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\end{aligned}$\hfill\null
+
+\noindent and
+\[
+x'=\frac{x+y}{2},\;\;y'=\sqrt{xy},\;\;x''=\frac{x'+y'}{2},\;\;y''=\sqrt{x'y'},
+\]
+\noindent are the quantities formed according to the algorithm of the arithmetic-geometric mean.\quad From this one has
+
+\noindent\hspace*{2em}73)\hfill$\displaystyle\frac{1}{M(1,\sqrt{1-u^2})}\,\frac{dM(1,\sqrt{1-u^2})}{du}=-\frac{1}{2z}\,\frac{u}{1-u^2}(z-2z'-4z''-\cdots)$\hfill\null
+
+\noindent and therefore, by 69) and 70),
+
+\noindent\hspace*{2em}74)\hfill$\displaystyle\frac{Q}{P}=\frac{2}{z}(z'+2z''+4z'''+\cdots);$\hfill\null
+
+\noindent the quantities $z$, $z'$, $z''$ \dots\ are to be formed according to 72), and indeed, since they may be multiplied by a factor of proportionality, with the values
+\[
+x=C,\quad y=C\sqrt{1-u^2}.
+\]
+If we apply formula 74) to the expansion 54), we get, in agreement with the equation\begingroup\renewcommand{\thefootnote}{1)}\footnotemark\footnotetext{Werke VII, 1906, S. 385.}\endgroup{} for $P'$,
+
+\noindent\hspace*{2em}75)\hfill$\displaystyle\frac{P'}{P^0}=\frac{2}{z}(z'+2z''+3z'''+\cdots)$\hfill\null
+
+\noindent where by 62)
+\[
+x=C,\quad y=\frac{a'-a}{a'+a}.
+\]
+\noindent If one chooses
+\[
+C=\frac{a'+a}{2},
+\]
+\noindent one also obtains for $z$, $z'$, $z''$, \dots\ the same values as in Werke VII.
+
+In the letter to \textsc{Bessel} printed in Werke X, 1, page 237, \textsc{Gauss} gives a method of expansion found by him later, concerning which one may compare below, page 231\,ff.\quad A continued-fraction expansion for the quotient $\frac{P'}{P^0}$ is, however, already found from the year 1800 in the \textit{Scheda} Ac\begingroup\renewcommand{\thefootnote}{2)}\footnotemark\footnotetext{Printed in Werke X, 1, S. 185; compare the remarks of \textsc{Schlesinger}, ibid., S. 268.}\endgroup.
+\clearpage\SourceLeaf{620}\HistoricalHead{221}{R}{THEORETICAL ASTRONOMY. TABLES FOR THE PERTURBATIONS OF CERES.}
+The integrations, once the expansions have been carried out, offer nothing special, since only the divisors have to be applied; \textsc{Gauss} converts the secular terms into perturbations of the eccentricity and of the longitude of the aphelion, or respectively of the inclination and of the longitude of the node.
+
+\textsc{Gauss} based his computation on the Ceres elements VII; with the help of the perturbations thus found he improved these elements and computed the perturbations anew, in order finally to derive from them the elements VIII. By the middle of October 1802 he had completed this work, as he informs \textsc{Olbers} in a letter of 12 October of that year; the perturbation equations have appeared in the Monatl. Corresp., Bd. VI, pages 492---498\begingroup\renewcommand{\thefootnote}{1)}\footnote{Werke VI, S. 227---230.}\endgroup\ in print.
+
+\bigskip
+\begin{center}2. \textls[120]{Tables of the Perturbations of Ceres.}\end{center}
+
+For the comparison of the observations with the computation, and for the improvement of the elements based on it, the amount of the perturbations has to be computed from the perturbation equations obtained. This tedious work can be shortened by constructing tables.
+
+\textsc{Gauss} says about this\begingroup\renewcommand{\thefootnote}{2)}\footnote{Letter to \textsc{Olbers} of 12 October 1802.}\endgroup: »In the time in which I compute the numerical value from the perturbation formulae, I could make more than one orbit determination« and constructs, according to the following principles, a table of the perturbations of Ceres:
+
+The perturbation terms independent of the eccentricities depend only on the argument \(\Ceres-\Jupiter\)\begingroup\renewcommand{\thefootnote}{3)}\footnote{\Ceres\ mean longitude of Ceres,\newline\hspace*{0pt}\Jupiter\ mean longitude of Jupiter.}\endgroup\ and its multiples, and can therefore be tabulated for this argument. This part of the perturbations \textsc{Gauss} calls the first part, and he tabulates it\begingroup\renewcommand{\thefootnote}{4)}\footnote{Werke VI, S. 237, cf. also Werke VII, 1906, S. 396\,f.}\endgroup\ in Table I (longitude) and Table III (radius vector). The perturbation terms that contain the first power of the eccentricities are of the form
+\[
+a_i\genfrac{}{}{0pt}{}{\sin}{\cos}(iD-\Ceres-c_i),
+\]
+\noindent where \(a_i\) and \(c_i\) are numerically given constants, \(D=\Ceres-\Jupiter\), and \(i\) denotes a
+\clearpage\SourceLeaf{621}\HistoricalHead{222}{L}{MARTIN BRENDEL, ON THE ASTRONOMICAL WORKS OF GAUSS.}
+\noindent positive or negative integer or zero. The sum of all these terms with different \(i\) can be brought into the form\begingroup\renewcommand{\thefootnote}{1)}\footnote{Cf. Werke VI, S. 236.}\endgroup
+\[
+A\sin\,(\varphi-\Ceres),
+\]
+\noindent where \(A\) and \(\varphi\) depend only on \(D\) and can be tabulated for this argument. Here \textsc{Gauss} uses a special device; namely, in place of \(\varphi\) one can in general also introduce a quantity \(B+nD\), where \(B\) can then likewise be tabulated as a function of \(D\), and the form
+\[
+A\sin\,(B+nD-\Ceres)
+\]
+\noindent is taken on by the above sum. The advantage of introducing \(B\) lies in the fact that one can choose \(n\) so that \(B\) changes as slowly as possible with time, that is, with \(D\), whereby taking values from the table is considerably facilitated. \textsc{Gauss} chooses \(n=2\) for Ceres, evidently because the principal perturbation term has the argument \(2D-\Ceres-c_2\).
+
+It is striking that \textsc{Gauss} takes into account even the smallest perturbation terms and only incidentally\begingroup\renewcommand{\thefootnote}{2)}\footnote{Ibid., S. 235.}\endgroup{} speaks of the omission of the smaller ones, »which individually amount to less than \(2''\)«, and that he gives the table values to tenths of seconds, although he has already not taken into account the terms depending on the second powers of the eccentricities.
+
+Here too there appears, as on many other occasions, \textsc{Gauss}'s inclination to carry out the computation with far more places than corresponds to the accuracy of the underlying numbers
+
+\bigskip\Needspace{6\baselineskip}
+\begin{center}3.\ \textls[120]{\textsc{Gauss}'s second method for computing the perturbations}\\ \textls[120]{of Ceres.}\quad (\textit{Theoria interpolationis.})\end{center}
+
+Since \textsc{Gauss} was not satisfied with the results of his first method, he took a new path to the expansion of the disturbing function and of the quantities depending on it.
+
+Entirely new points of view were offered to him here by his investigations on the theory of interpolation, as they are set down in his posthumous manuscript \textit{Theoria}
+\clearpage\SourceLeaf{622}\HistoricalHead{223}{R}{THEORETICAL ASTRONOMY. PERTURBATIONS OF CERES, SECOND METHOD.}
+\noindent\textit{interpolationis methodo nova tractata}\begingroup\renewcommand{\thefootnote}{1)}\footnote{Werke III, S. 265.}\endgroup. It appears that this manuscript arose in part under the influence of the idea of its application to the computation of perturbations; in particular the investigations of art. 10\,f. come into consideration.
+
+Here the place of the analytic expansion of a periodic function into a series, in which the derivation of the general expressions for the coefficients becomes all too complicated, is taken by the interpolatory, purely numerical expansion\begingroup\renewcommand{\thefootnote}{2)}\footnote{This method, as is well known, was also applied by \textsc{Hansen}. Cf. the correspondence between \textsc{Gauss} and him, Werke VII, 1906, S. 433---437.}\endgroup. The numerical value of the function to be expanded is computed for a sequence of values of the argument which are regularly distributed over the whole circumference of \(2\pi\), that is, over the period, and from these the numerical values of the coefficients follow by a simple computation. The more of these coefficients one wishes to compute, the more values of the argument the computation of the function must be carried out for, and thus the more parts the circumference must be divided into.
+
+A similar procedure, as is well known, is nowadays frequently used for the expansion of observed quantities, thus in astronomy for the expansion of the expressions for the graduation errors, or for the errors of a divided circle arising from its mechanical construction, and in meteorology, under the name harmonic analysis, for the representation of any phenomena assumed to be periodic by a trigonometric series, as well as for many other purposes. For a better overview, the foundations of the procedure, as it appears in \textsc{Gauss}, may be set out here:
+
+Let \(S\) be a periodic function of \(x\) with the period \(2\pi\) which by the series
+\par\smallskip\noindent\hspace*{2em}76)\hfill\(S=\sum\alpha_m\cos mx+\sum\beta_m\sin mx\)\hfill\null\par\smallskip
+\noindent can be represented, and let the numerical values of \(S\) be known for a sequence of values of \(x\) distributed uniformly over the period, namely \(x=0,\ \omega,\ 2\omega\ldots(r-1)\,\omega\). Let these numerical values be \(S_0\), \(S_1\), \(S_2\ldots S_{r-1}\); from them the \(\alpha_m\) and \(\beta_m\) can be computed. Namely, if one puts\begingroup\renewcommand{\thefootnote}{3)}\footnote{Cf. art. 20 of the \textit{Theoria interpolationis}; Werke III, S. 295.}\endgroup
+\clearpage\SourceLeaf{623}\HistoricalHead{224}{L}{MARTIN BRENDEL, ON THE ASTRONOMICAL WORKS OF GAUSS.}
+\[
+\text{77)}\qquad\quad
+\begin{array}{l@{\qquad}l}
+\alpha_0=\frac{1}{r}\sum\limits_0^{r-1}S_i & \\[1.5ex]
+\alpha_1=\frac{2}{r}\sum\limits_0^{r-1}S_i\cos i\omega & \beta_1=\frac{2}{r}\sum\limits_0^{r-1}S_i\sin i\omega\\[1.5ex]
+\alpha_2=\frac{2}{r}\sum\limits_0^{r-1}S_i\cos 2i\omega & \beta_2=\frac{2}{r}\sum\limits_0^{r-1}S_i\sin 2i\omega\\[1ex]
+\multicolumn{2}{l}{.\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .}\\[1ex]
+\alpha_m=\frac{2}{r}\sum\limits_0^{r-1}S_i\cos mi\omega & \beta_m=\frac{2}{r}\sum\limits_0^{r-1}S_i\sin mi\omega\\[1ex]
+\multicolumn{2}{l}{.\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .}
+\end{array}
+\]
+\noindent then the following is to be noted, for which \textsc{Gauss} provides the proofs:
+
+If the series 76) breaks off with a certain term \(m=\mu\), the number of coefficients to be determined is equal to \(2\mu+1\); if the number \(r\) of the given values of \(S\), is likewise equal to \(2\mu+1\), then the coefficients are not only uniquely determined, but the representation of \(S\) by 76---77) is also strictly correct; if \(r=2\mu\), thus an even number, then by the above formulas all coefficients \(\alpha\) and \(\beta\), with the exception of the last ones, \(\alpha_\mu\) and \(\beta_\mu\), are strictly determined; the latter two remain undetermined. There exists, however, a relation between them\begingroup\renewcommand{\thefootnote}{1)}\footnote{If the division of the circumference is chosen so that the given values of \(S\) include the values for \(x=0\) and \(x=\pi\), then \(\alpha_\mu\) is determined, \(\beta_\mu\) undetermined. If the given values lie symmetrically with respect to \(x=0\) and \(x=\pi\) without including these themselves, then \(\alpha_\mu\) is undetermined, \(\beta_\mu\) determined. The former case usually occurs in numerical application.}\endgroup.
+
+If, however, the number of coefficients is greater than the number of the given values \(S_i\), and thus in particular if the series is an infinite one, then, when \(r=2\mu+1\), the coefficients up to \(\alpha_\mu\), \(\beta_\mu\), and when \(r=2\mu\), up to \(\alpha_{\mu-1}\), \(\beta_{\mu-1}\), are indeed uniquely determined; the representation of the function \(S\) is, however, only an approximate one, and indeed the coefficients \(\alpha\), \(\beta\) are found with an approximation that is given by the neglect of the coefficients following \(\alpha_\mu\), \(\beta_\mu\) or \(\alpha_{\mu-1}\), \(\beta_{\mu-1}\) respectively.
+
+From this the following conclusion results for practical application: if the coefficients \(\alpha\), \(\beta\) proceed according to powers of a quantity \(\varepsilon\), if thus, say, \(\alpha_i=a_i\varepsilon^i\), \(\beta_i=b_i\varepsilon^i\), and if the series is infinite, then the representation 76) holds approximately up to quantities of the order \(\varepsilon^\mu\) inclusive if \(r=2\mu+1\), and exclusive if \(r=2\mu\). The formulas 77) have been, in Werke VII, 1906,
+\clearpage\SourceLeaf{624}\HistoricalHead{225}{R}{THEORETICAL ASTRONOMY. PERTURBATIONS OF CERES. THEORIA INTERPOLATIONIS.}\HistoricalFoot{XI2 Abh.\ 3.}{29}
+\noindent S. 496f., brought into a simplified form for practical computation for the values \(\mu=48,\ 24,\ 12\), and illustrated by examples printed from the posthumous papers.
+
+\textsc{Gauss} also uses this method to test the correctness of his investigation of the convergence of the expansion of the equation of the center\begingroup\renewcommand{\thefootnote}{1}\footnotemark\endgroup)\begingroup\renewcommand{\thefootnote}{1)}\footnotetext{Werke X, 1, S. 424 (cf. also ibid. S. 432---433 and the \textit{Erläuterungen} S. 442).}\endgroup.
+
+In the perturbation computations it is a matter of the expansion of a function in two variables, the mean longitudes of the perturbing and of the perturbed body; \textsc{Gauss} does not come to speak of this case in the \textit{Theoria interpolationis}, and nowhere in the posthumous papers are there notes on it either, apart from the numerical computations for the perturbations of Ceres and of Pallas. It presents no difficulties, however, to develop the procedure for this case as well:
+
+Let \(S\) be a periodic function with the period \(2\pi\) of two variables \(x\) and \(y\) which in the form:
+\begin{flalign*}
+\text{78)} && S=\sum\sum\alpha_{m.n}\cos(mx+ny)+\sum\sum\beta_{m.n}\sin(mx+ny) &&
+\end{flalign*}
+\noindent can be represented.
+
+Further, let the numerical values of \(S\) be known for all pairs of values \(x, y\) that are obtained when the period for \(x\) is divided into \(r\) parts and that for \(y\) into \(s\) parts; let the interval of division for \(x\) be \(\omega=\frac{2\pi}{r}\), that for \(y\) be \(\omega'=\frac{2\pi}{s}\), and let the numerically known values of \(S\), whose number is \(rs\), be
+\[
+\begin{array}{l@{\quad}l|l@{\quad}l}
+S_{0.0} & \text{for } x=0,\ \ y=0 & S_{1.0} & \text{for } x=\omega,\ \ y=0\\
+S_{0.1} & \text{for } x=0,\ \ y=\omega' & S_{1.1} & \text{for } x=\omega,\ \ y=\omega'\\
+S_{0.2} & \text{for } x=\ \ 0,y=2\,\omega' & S_{1.2} & \text{for } x=\omega,\ \ y=2\,\omega'\\
+\multicolumn{2}{l|}{.\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .} & \multicolumn{2}{l}{.\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .\ \ .}\\
+S_{0.s-1} & \text{for } x=0,\ \ y=(s-1)\,\omega' & S_{1.s-1} & \text{for } x=\omega,\ \ y=(s-1)\,\omega'
+\end{array}
+\]
+\centerline{etc.}
+
+\noindent Further, let
+\[
+S_0,\ S_1\ldots S_{r-1}\ \text{be the values of } S \text{ for } x=0,\ \omega,\ 2\,\omega\ldots(r-1)\,\omega;
+\]
+\noindent then these values are periodic functions of \(y\), and one can set up the expan-
+\clearpage\SourceLeaf{625}\HistoricalHead{226}{L}{MARTIN BRENDEL, ON THE ASTRONOMICAL WORKS OF GAUSS.}
+\noindent sions:
+\[
+\begin{array}{@{}l@{\qquad\qquad}l@{\;}l@{}l@{}}
+ & S_0 & =p_{0.0} & {}+p_{0.1}\cos y+p_{0.2}\cos 2y+\cdots\\
+ & & & {}+q_{0.1}\sin y+q_{0.2}\sin 2y+\cdots\\
+ & S_1 & =p_{1.0} & {}+p_{1.1}\cos y+p_{1.2}\cos 2y+\cdots\\
+\text{79)} & & & {}+q_{1.1}\sin y+q_{1.2}\sin 2y+\cdots\\[1ex]
+ & \multicolumn{3}{l}{.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.}\\[1ex]
+ & S_{r-1} & =p_{r-1.0} & {}+p_{r-1.1}\cos y+p_{r-1.2}\cos 2y+\cdots\\
+ & & & {}+q_{r-1.1}\sin y+q_{r-1.2}\sin 2y+\cdots
+\end{array}
+\]
+\noindent and, by the interpolation method described in the foregoing, compute the coefficients \(p\) and \(q\) in these series numerically, namely
+\[
+\begin{array}{@{}l@{\qquad}l@{}}
+p_{0.0},\ p_{0.1}\ldots; & q_{0.1},\ q_{0.2}\ldots\ \text{from}\ S_{0.0},\ S_{0.1}\ldots S_{0.s-1};\\
+p_{1.0},\ p_{1.1}\ldots; & q_{1.1},\ q_{1.2}\ldots\ \text{from}\ S_{1.0},\ S_{1.1}\ldots S_{1.s-1}\ \text{etc.}
+\end{array}
+\]
+\noindent If one further sets
+\[
+\begin{array}{@{}l@{\qquad\qquad}l@{\;}l@{}l@{}}
+\raisebox{-0.6\normalbaselineskip}[0pt][0pt]{80)} & S & =p_0 & {}+p_1\cos y+p_2\cos 2y+\cdots\\
+ & & & {}+q_1\sin y+q_2\sin 2y+\cdots,
+\end{array}
+\]
+\noindent then the coefficients \(p\) and \(q\) in this expression are periodic functions of \(x\), and indeed \(p_{0.0},\ p_{1.0}\ldots p_{r-1.0}\) are the numerical values of \(p_0\) for \(x=0\), \(\omega\), \(\ldots\ (r-1)\,\omega\); \(p_{1.0},\ p_{1.1},\ \ldots\ p_{r-1.1}\) the numerical values of \(p_1\) for the same \(x\)-values, etc.\ \ Hence in the series
+\[
+\begin{array}{@{}l@{\qquad\qquad}l@{\;}l@{}l@{}}
+ & p_0 & =\gamma_{0.0} & {}+\gamma_{0.1}\cos x+\gamma_{0.2}\cos 2x+\cdots\\
+ & & & {}+\delta_{0.1}\sin x+\delta_{0.2}\sin 2x+\cdots\\
+\text{81)} & p_1 & =\gamma_{1.0} & {}+\gamma_{1.1}\cos x+\gamma_{1.2}\cos 2x+\cdots\\
+ & & & {}+\delta_{1.1}\sin x+\delta_{1.2}\sin 2x+\cdots\\[1ex]
+ & \multicolumn{3}{l}{.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.\quad.}
+\end{array}
+\]
+\noindent the coefficients \(\gamma\) and \(\delta\) can again be computed numerically.
+
+It now only remains to substitute the series 81) found for \(p_0\), \(p_1\ldots\) into 80) and to multiply out the products of the cosines and sines, so that one obtains the expansion in the form 78).
+
+In the discussion of the Pallas perturbations we shall come to know further artifices that \textsc{Gauss} used in these expansions of his.
+
+Since the expansion of the functions occurring in the perturbing function into trigonometric series in multiples of the mean longitudes or
+\clearpage\SourceLeaf{626}\HistoricalHead{227}{R}{THEORETICAL ASTRONOMY. PERTURBATIONS OF CERES, SECOND METHOD.}\HistoricalFoot{}{29*}
+\begingroup\renewcommand{\thefootnote}{\arabic{footnote})}\setcounter{footnote}{0}
+\noindent anomalies proceeds simultaneously in powers of the eccentricities (and inclinations), without, however, being a proper power series, the division of the period into a definite number of parts also means the neglect of a definite power of the eccentricities.
+
+According to a remark of \textsc{Gauss} in a letter to \textsc{Olbers} of 25 March 1805, he planned the expansion up to the 11th powers of the eccentricities, but then, according to a further letter of 10 May of the same year, restricted himself to the 5th powers.
+
+He began his computations with the perturbations in latitude of Ceres; these are printed in Werke VII, 1906, S. 401f. The method applied here, however, by no means yet shows the perfection of the one applied to the perturbations of Pallas. One reason for this may lie in the fact that \textsc{Gauss} at first computed perturbations of the coordinates, in which the perturbations are not found, as in the perturbations of the elements, by simple quadratures.
+
+The equation for the perturbations in latitude is the same as above, namely:
+\[
+\text{82)}\qquad\theta=\frac{\mu a}{\sqrt{1-e^2}}\left\{\cos V\int r\left(\frac{dR}{dz}\right)\sin V.\,n\,dt-\sin V\int r\left(\frac{dR}{dz}\right)\cos V.\,n\,dt\right\}\text{\footnotemark}.
+\]
+\footnotetext{Cf. also Werke VII, 1906, S. 402.}
+
+Here the right-hand side cannot be expanded directly according to the \textit{Theoria interpolationis}; rather, the quantities under the integral signs must first be expanded, then the integrations carried out, and then the multiplications by the quantities \(\cos V\) and \(\sin V\), which are likewise to be expanded, carried out.
+
+The quantities under the integral signs are represented by trigonometric series that proceed according to two arguments, the mean longitudes of the perturbing and of the perturbed body.
+
+In order to make clear the somewhat intricate procedure applied here by \textsc{Gauss}, we shall take the term under the first integral sign, namely
+\[
+\mathrm{X}=r\left(\frac{dR}{dz}\right)\sin V
+\]
+\noindent into consideration. We have, as above in equation 53)\footnotemark[1],
+\[
+\left(\frac{dR}{dz}\right)=z'\left(\frac{1}{r'^3}-\frac{1}{\mathfrak{R}^3}\right)
+\]
+\endgroup
+\clearpage\SourceLeaf{627}\HistoricalHead{228}{L}{MARTIN BRENDEL, ON THE ASTRONOMICAL WORKS OF GAUSS.}
+\noindent and\begingroup\renewcommand{\thefootnote}{1)}\footnote{$J$ inclination of the two orbits to each other,\\ $v'$ true longitude of Jupiter,\\ $\Node$ longitude of the node,\\ $\varepsilon'$ \SourceUncertain{equation of the center}{Mittelpunktagleichung} of Jupiter.}\endgroup
+\[
+z'=r'\sin J\sin\,(v'-\Node)=r'\sin J\sin\,(\Jupiter+\varepsilon'-\Node).
+\]
+\noindent With this one obtains:
+
+\noindent\hspace*{2.5em}83)\hfill$\begin{aligned}
+X\ &=X_1X_2\\
+X_1&=rr'\sin J.\sin V.\sin\,(\Jupiter+\varepsilon'-\Node)\\
+X_2&=\Bigl(\tfrac{1}{r'^3}-\tfrac{1}{\mathfrak{R}^3}\Bigr).
+\end{aligned}$\hfill\hbox{}\par
+
+The quantity $\sin J$ is regarded as constant, since the terms depending on the square of the perturbing mass are not taken into account; the quantities $r$ and $\sin V$ can be expanded in multiples of the mean anomaly $M$ in the form
+
+\noindent\hspace*{2.5em}84)\hfill$\Sigma a_\varkappa\genfrac{}{}{0pt}{}{\cos}{\sin}nM,$\hfill\hbox{}\par
+
+\noindent where the $a_\varkappa$ are of the form
+
+\noindent\hspace*{2.5em}85)\hfill$a_\varkappa=e^\varkappa\Sigma b_ie^i$\hfill\hbox{}\par
+
+\noindent The series in multiples of $M$ thus proceeds in powers of the eccentricity $e$, but in such a way that $a_\varkappa$ is not equal to the product of $e^\varkappa$ into a constant factor, but is itself equal to a power series in $e$ that begins with the term in $e^\varkappa$. Since the analytical expansion on the one hand leads to rather unwieldy expressions (it is best carried out by the use of \textsc{Bessel} functions), and on the other hand, for $e$ not too large, the terms decrease sufficiently rapidly, the interpolatory method is to be recommended here. The same holds for the expansion of the quantity $r'$ and for that of the quantity $\sin\,(\Jupiter+\varepsilon'-\Node)$, which proceed in multiples of the mean anomaly of Jupiter $M'$ and simultaneously in powers of its eccentricity $e'$.
+
+\textsc{Gauss} therefore expands $X_1$ on principle by the interpolatory method and divides the circumference into 10 parts, thus carrying out the computation for the values of $M$ and $M'$ equal to \(18^0\), \(54^0\), \(90^0\), .\ .\ .\ \(342^0\). This simplifies it. For this the formulas 77) require a transformation, which
+\clearpage\SourceLeaf{628}\HistoricalHead{229}{R}{THEORETICAL ASTRONOMY. PERTURBATIONS OF CERES, SECOND METHOD.}
+\begingroup\renewcommand{\thefootnote}{\arabic{footnote})}\setcounter{footnote}{0}
+\noindent is given in Werke VII, 1906, S. 404. According to the above, the division of the circumference into 10 parts corresponds to the neglect of the 5th powers of the eccentricities.
+
+The situation is different for the quantity \(\frac{1}{\mathfrak{R}^3}\); one has
+\[
+\mathfrak{R}=(r^2+r'^2-2\,rr'\cos w)^{\frac{1}{2}}.
+\]
+\noindent If for brevity one sets\footnote{\(\SourceUncertain{\alpha}{a}\) equation of the center of Ceres minus reduction to the orbit of Jupiter,\\ \(b\) heliocentric latitude of Ceres.} \(x=\Jupiter-\Ceres+\varepsilon'-\SourceUncertain{\alpha}{a}\), then \(\cos w=\cos b\cos x\) and one can put\footnote{Werke VII, 1906, S. 404.}
+\begin{flalign*}
+\text{86)}&&\mathfrak{R}^2=\frac{rr'\cos b}{\beta}\,(1+\beta^2-2\,\beta\cos x),&&
+\end{flalign*}
+\noindent where
+\begin{flalign*}
+\text{87)}&&\beta=\frac{\sqrt{r^2+r'^2+2rr'\cos b}-\sqrt{r^2+r'^2-2\,rr'\cos b}}{\sqrt{r^2+r'^2+2rr'\cos b}+\sqrt{r^2+r'^2-2\,rr'\cos b}}.&&
+\end{flalign*}
+\noindent\textsc{Gauss} expands
+\begin{flalign*}
+\text{88)}&&\frac{2}{\mathfrak{R}^3}=\frac{1}{2}\,Q+Q'\cos x+Q''\cos 2\,x+\cdots&&
+\end{flalign*}
+\noindent and thereby obtains
+\begin{flalign*}
+\text{89)}&&-2\,X_2=\frac{2}{\mathfrak{R}^3}-\frac{2}{r'^3}=\frac{1}{2}\,Q^{(0)}+Q'\cos x+\cdots,&&
+\end{flalign*}
+\noindent where \(Q^{(0)}=Q-\frac{4}{r'^3}\), and where the \(Q\), apart from the factor \(\frac{rr'\cos b}{\beta}\), depend only on \(\beta\). Since \(\cos b\) is nearly equal to one, \(\beta\) is nearly equal to \(\frac{r}{r'}\), since we assume \(r'>r\). Now if the ratio \(\frac{r}{r'}\) does not differ considerably from one, the terms of the series decrease less strongly; for they proceed essentially by powers of \(\beta\). It is desirable to go rather far in the expansion. Herein is presumably to be sought the reason why \textsc{Gauss} expands the factor \(X_2\) analytically. Probably he already used here, at least in part, the method for the computation of the \(Q\) described in the letter to \textsc{Bessel}\footnote{Werke X, 1, S. 238; cf. below here, S. 231.}.
+
+The execution of the whole, somewhat intricate computation proceeds roughly as follows:
+
+If first the expansion 89) of \(X_2\) by the analytic method for every combination of values \(r\), \(r'\), \(\cos b\), that is, for every pair of values \(\boldsymbol{M}\), \(\boldsymbol{M}'\) which
+\clearpage\endgroup
+\clearpage\SourceLeaf{629}\HistoricalHead{230}{L}{MARTIN BRENDEL, ON THE ASTRONOMICAL WORKS OF GAUSS.}
+\noindent is needed for the interpolatory method, has been carried out, then the numerical values of the \(Q\) for each of these pairs of values, 100 in number, are thereby known\begingroup\renewcommand{\thefootnote}{1)}\footnotemark\footnotetext{Cf. the values of log \(Q''\) in the table Werke VII, 1906, S. 405.}\endgroup. In the first method of the Ceres perturbations (above, equation 55 ff.) this expansion had to be carried out only once, for the constant quantities \(a\) and \(a'\). \textsc{Gauss} computed the \(Q\) here up to the term \(Q^{(10)}\), thus still taking into account the 10th power of \(\frac{r}{r'}\); for \(r'^{3}\,Q^{(n)}\) is of the order of magnitude \(\left(\frac{r}{r'}\right)^{n}\).
+
+If one substitutes the series 89) for \(X_{2}\) into the expression 83) for \(X\), one obtains, e.g., for the part of \(X\) multiplied by \(Q''\)\begingroup\renewcommand{\thefootnote}{2)}\footnotemark\footnotetext{Cf. also Werke VII, 1906, S. 403, equation 2).}\endgroup:
+\begin{multline*}
+90)\qquad\mathrm{pars}\,X=\frac{rr'}{4}\sin J\sin V.\,Q''\{\sin(D-\Ceres+\varepsilon'-2a+\Node)\\
+-\sin(3D+\Ceres+3\varepsilon'-2a-\Node)\}.
+\end{multline*}
+
+The numerical values of these terms are again computed for every pair of values \(M\), \(M'\), and thereby, through the interpolation by the formulas 77)---81), the expansion of this part of \(X\) is found.
+
+The details of \textsc{Gauss}'s method of computation, which is described here only in broad outline, are set out in Werke VII, 1906, S. 403---406, with the second term of the above expression 90) as an example.
+
+Once the quantity \(X\) has been expanded in multiples of \(M\) and \(M'\), the integration is to be carried out according to 82) by applying the divisors, and the result is then to be multiplied by the expansion of \(\cos V\), likewise obtained by way of interpolation, and by the constant factor \(\frac{\mu a}{\sqrt{1-e^{2}}}\).
+
+As already mentioned, \textsc{Gauss} computed by the method just discussed only the perturbations in latitude, which he communicates in a letter to \textsc{Olbers} of 2\ July 1805\begingroup\renewcommand{\thefootnote}{3)}\footnotemark\footnotetext{Ibid., S. 408---409.}\endgroup. These perturbations contain in all 27 terms, and, after combining the terms of equal period, 16 terms.
+
+The computation is simplified by various symmetries that occur, in particular also by that of the two terms in equation 82), of which we have considered above only the first. It is nevertheless extremely laborious. The computation of the perturbations in latitude, despite the space-
+\clearpage\SourceLeaf{630}\HistoricalHead{231}{R}{THEORETICAL ASTRONOMY. CERES PERTURBATIONS, SECOND METHOD.}
+\noindent saving notation of \SourceUncertain{\textsc{Gauss}}{\textsc{Gaüss}}, in which on average 2000---3000 digits stand on one quarto page of the \textit{Handbuch} Bc, extends over 11 pages.
+
+From his investigations on Ceres \textsc{Gauss} concludes, in the aforementioned letter of 2 July 1805, that »all the equations of longitude, latitude and radius vector that are perceptible for Pallas may easily rise to 500« and »that one may perhaps need several days to compute a single place« and continues: »By similar, but of course far more numerous tables, like my older ones\begingroup\renewcommand{\thefootnote}{1)}\footnote{Cf. above S. 221. --- \textsc{Brdl}.}\endgroup{} for the Ceres perturbations, the work can however be greatly eased, but the computation of such tables will also cost months, after the formulas have been developed«.
+
+\bigskip\bigskip
+\clearpage\endgroup

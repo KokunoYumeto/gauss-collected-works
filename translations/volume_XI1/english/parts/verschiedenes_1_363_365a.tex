@@ -1,0 +1,85 @@
+\clearpage\begingroup\setlength{\emergencystretch}{3em}\tolerance=1000
+\SourceLeaf{363}\NoSourceHead
+\begin{center}
+{\LARGE MISCELLANEA ON SPHERICAL AND\\ PRACTICAL ASTRONOMY.\par}
+\vspace{1.5ex}
+{\Large PUBLICATIONS, POSTHUMOUS PAPERS AND\\ CORRESPONDENCE.\par}
+\vspace{1ex}
+\rule{0.85\linewidth}{0.4pt}\\[0.3ex]
+{\small [Sammlung von Hülfstafeln, published in the year 1822 by H. C. \textsc{Schumacher};\\ newly published and \textit{enlarged} by G. H. L. \textsc{Warnstorff}, Altona 1845, S. 135 and 127.]\par}
+\vspace{-0.5ex}
+\rule{0.85\linewidth}{0.4pt}
+\end{center}
+
+\begin{center}[1.]\end{center}
+
+\begin{center}\{Table for computing, for a given polar altitude, azimuth, altitude and parallactic angle from the hour angle and the declination.\}\end{center}
+
+\{This table, whose arrangement rests on a kind communication from Court Councilor \textsc{Gauss}, makes, because of the short computation, the setting of a star with \textit{a} telescope that has an azimuth circle and an altitude quadrant \textit{almost} as easy as its setting with a parallactically mounted telescope. It is given here as an example for the polar altitude of Altona.
+
+The argument is the hour angle in time, and it is computed from minute to minute from \(0^{\mathrm{h}}\) to \(6^{\mathrm{h}}\), which, as will be shown afterwards, suffices for every need. It contains 5 columns, which are designated by \(A\), \(B\), \(\log C\), \(\log D\) and \(\log E\), of which the 5\,th, incidentally, follows of itself (apart from the possible deviation of the last digit by one unit) from the 3\,rd and 4\,th, since \(C=DE\). The intention is actually not that one should interpolate, but in the first place only that one can easily find every star, since one
+\clearpage\SourceLeaf{364}\HistoricalHead{359}{R}{SPHERICAL AND PRACTICAL ASTRONOMY. AUXILIARY TABLES.}
+\noindent learns where the star stands for every round minute, and so one could also have been content to compute the table from 5 to 5 minutes. If, however, it is computed, as here, for every minute, then one can also use it with interpolation for particular purposes, e.g. when the influence of refraction on circle-micrometer observations is to be computed, which still goes conveniently enough.
+
+In its computation the following formulas have been taken as the basis, in which \(t\) denotes the hour angle, \(\varphi\) the polar altitude.
+\begin{flalign*}
+&\text{1)} & \sin\varphi\,.\,\mathrm{tg}\,t &= \mathrm{tg}\,A &&\\
+&\text{2)} & \mathrm{cotg}\,\varphi\,.\cos t &= \mathrm{tg}\,B &&\\
+&\text{3)} & \sin B\,.\,\mathrm{tg}\,t &= \mathrm{cotg}\,\varphi\,.\sin A=E. &&
+\end{flalign*}
+One computes by the formulas (1) and (2) the angles \(A\) and \(B\), then from \textls[120]{one} of the two formulas (3) \(E\), whereupon, when one
+\[
+E=\mathrm{tg}\,\theta
+\]
+\noindent puts,
+\[
+\begin{gathered}
+C=\sin\theta\\
+D=\cos\theta
+\end{gathered}
+\]
+\noindent are obtained.
+
+The use of this table is the following: one reckons azimuth and hour angle from the south point toward the side where the star stands. Both therefore cannot grow beyond \(180^0\). If one then denotes the declination by \(\delta\), the altitude by \(h\), then
+\begin{flalign*}
+&\text{1)} & C\,.\,\mathrm{tg}\,(B+\delta) &= \mathrm{tg}\,u\qquad\qquad\text{azimuth}\;=A+u &&\\
+&\text{2)} & D\,.\sin(B+\delta) &= \sin h. &&
+\end{flalign*}
+In so short and convenient a way, what one usually seeks can be found from this table. If the altitude is very great, which, however, rarely occurs in use, one obtains it more precisely from
+\begin{flalign*}
+&\text{3)} & \frac{\sin u}{E} &= \mathrm{tg}\,h. &&
+\end{flalign*}
+\noindent For the parallactic angle \((=p)\) one has
+\begin{flalign*}
+&\text{4)} & \frac{E}{\cos(B+\delta)} &= \mathrm{tg}\,p. &&
+\end{flalign*}
+\noindent If (as in refraction computations) one does \textls[120]{not} need the azimuth, but does need \(p\), so that formula (1) drops out, then for the more precise com-
+\clearpage\SourceLeaf{365}\HistoricalHead{360}{L}{SPHERICAL AND PRACTICAL ASTRONOMY.\ \ PUBLICATIONS.}
+\noindent putation of \(h\) one can also
+
+\noindent\hspace*{2em}5)\hfill\(\cos p\,.\,\mathrm{tg}\,(B+\delta)=\mathrm{tg}\,h\)\hfill\null
+
+\noindent use.
+
+For the values of \(t\) beyond 6 hours one has only to observe that, as to
+\begin{center}
+\begin{tabular}{r@{\quad}l@{\ }l@{\ }l@{\ }l@{\ }l}
+\(t<6^{\mathrm{h}}\) belong: & \(A\), & \(B\), & \(C\), & \(D\), & \(E\)\\
+to \(12^{\mathrm{h}}-t\) will belong: & \(180^0-A\), & \(-B\), & \(C\), & \(D\), & \(E\),
+\end{tabular}
+\end{center}
+\noindent i.\ e. instead of \(A\) one takes the complement to \(180^0\), \(B\) one merely makes negative, and \(C\), \(D\), \(E\) remain unchanged.
+
+Just as easily one can, by means of this table, solve the inverse problem, when azimuth and altitude are given and hour angle and declination are sought. The argument is then not, as before, the hour angle, but the \textls[120]{azimuth converted into time}. With this argument one takes, as before, \(A\), \(B\), \(\log C\), \(\log D\), \(\log E\). Then
+\begin{alignat*}{2}
+C\,.\,\mathrm{tg}\,(h-B)&=\mathrm{tg}\,u &\qquad\qquad\qquad t&=A-u\\
+D\,.\,\sin\,(h-B)&=\sin\delta &&
+\end{alignat*}
+\noindent or for very large declinations
+\[
+\frac{\sin u}{E}=\mathrm{tg}\,\delta.
+\]
+\noindent [There follows the table for the polar altitude of Altona\begingroup\renewcommand{\thefootnote}{*)}\footnotemark\renewcommand{\thefootnote}{[*)}\footnotetext{In the posthumous papers (Lb 1) there is a table of exactly the same kind for the polar altitude of Göttingen.]}\endgroup.]\}
+
+\bigskip
+\clearpage\endgroup
