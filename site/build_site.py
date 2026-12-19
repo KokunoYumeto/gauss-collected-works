@@ -1,11 +1,11 @@
 """Build the Gauss site (GitHub Pages, served from docs/) from what is already in this repository: README.md (the
-original-language table, the authorship and sources section, kept word for word), the newest English-German release
+original-language table, the authorship and sources section, kept word for word), the translation releases and original readers
 (its reader PDFs), and site/scans.tsv (the scans the transcription follows). Rerun after every release or README change:
     python -I -B site/build_site.py [--fetch]   (needs the GitHub CLI `gh`, logged in, for the release list)
 Writes docs/index.html. Every reader gets "Read online" (docs/read.html, a PDF.js viewer of the copy served by the site in docs/pdf/, so it never downloads)
 and "Download" (the release asset). With --fetch (the Pages workflow, .github/workflows/pages.yml) the newest
 PDFs are downloaded into docs/pdf/ at build time; docs/pdf/ is never committed, so the repository does not grow."""
-import html, json, pathlib, re, subprocess, sys
+import html, json, pathlib, re, shutil, subprocess, sys
 
 SERVED = {}   # file name -> release asset URL, the PDFs the site serves under pdf/
 RELDL = re.compile(r"https://github.com/KokunoYumeto/gauss-collected-works/releases/download/[^/\s\"]+/([^/\s\"]+\.pdf)")
@@ -13,7 +13,10 @@ RELDL = re.compile(r"https://github.com/KokunoYumeto/gauss-collected-works/relea
 
 def pair(url, label="Read online"):
     """'Read online' (the Pages copy) and 'Download' (the release asset) for one release PDF."""
-    name = RELDL.fullmatch(url).group(1)
+    match = RELDL.fullmatch(url)
+    if not match:
+        raise ValueError(f"Unknown reader URL {url}")
+    name = match.group(1)
     SERVED[name] = url
     return f'<a href="read.html?file={name}">{label}</a> · <a class="dl" href="{url}">Download</a>'
 
@@ -34,7 +37,15 @@ def inline(md):
 
 
 def readers(cell_html):
-    """In a table cell, a release-PDF link becomes 'Read online · Download'."""
+    """Give local original readers and release assets the same controls."""
+    def original(m):
+        path = pathlib.PurePosixPath(m.group(1))
+        if ".." in path.parts or path.suffix != ".pdf":
+            raise ValueError(path)
+        SERVED[path.name] = path
+        return (f'<a href="read.html?file={path.name}">Read online</a> · '
+                f'<a class="dl" href="https://github.com/{REPO}/raw/main/{path}">Download</a>')
+    cell_html = re.sub(rf'<a href="(?:https://github.com/{REPO}/tree/main/)?(original-language/[^"]+\.pdf)">[^<]*</a>' , original, cell_html)
     return re.sub(r'<a href="(https://github.com/[^"]+/releases/download/[^"]+\.pdf)">[^<]*</a>',
                   lambda m: pair(m.group(1)), cell_html)
 
@@ -55,10 +66,22 @@ intro = readme.split("\n## ")[0].split("\n", 1)[1].strip()
 
 rel = json.loads(subprocess.run(["gh", "release", "list", "-R", REPO, "--limit", "50", "--json", "tagName,publishedAt"],
                                 capture_output=True, text=True, encoding="utf-8").stdout)
-tag = sorted((r for r in rel if r["tagName"].startswith("gauss-english-german")), key=lambda r: r["publishedAt"])[-1]["tagName"]
-assets = json.loads(subprocess.run(["gh", "release", "view", tag, "-R", REPO, "--json", "assets"], capture_output=True,
-                                   text=True, encoding="utf-8").stdout)["assets"]
-url = {a["name"]: a["url"] for a in assets}
+# Treat the combined collection and the individual translations as one catalogue.
+# A later publication of a particular title takes precedence.
+series = sorted((r for r in rel if r["tagName"].startswith(("gauss-english-german-", "gauss-translations-"))
+                 and r.get("publishedAt")), key=lambda r: r["publishedAt"])
+tags = {prefix: next(r["tagName"] for r in reversed(series) if r["tagName"].startswith(prefix))
+        for prefix in ("gauss-english-german-", "gauss-translations-")}
+tag = tags["gauss-english-german-"]
+url = {}
+for rec in series:
+    if rec["tagName"] not in tags.values():
+        continue
+    info = subprocess.run(["gh", "release", "view", rec["tagName"], "-R", REPO, "--json", "assets"],
+                          capture_output=True, text=True, encoding="utf-8", check=True)
+    for a in json.loads(info.stdout)["assets"]:
+        url[a["name"]] = a["url"]
+
 VOLS = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X.1", "X.2", "XI.1", "XI.2", "XII"]
 
 
@@ -67,7 +90,9 @@ def tr_link(vol, lang):
     for n in url:
         if re.fullmatch(rf"Gauss_Werke_{v}_{lang}(_Selection|_Auswahl)?\.pdf", n):
             return f'{"English" if lang == "English" else "Deutsch"}: {pair(url[n])}'
-    return '<span class="none">—</span>'
+    if lang == "Deutsch" and vol in {"X.2", "XI.2"}:
+        return '<span class="none">Original in German</span>'
+    raise ValueError(f"No {lang} reader for {vol}")
 
 
 scans = {}
@@ -109,11 +134,13 @@ thead th{{font-size:.85rem;color:var(--mute)}}
  td:nth-of-type(3):before{{content:"Translations: ";color:var(--mute)}} td:nth-of-type(4):before{{content:"Scan: ";color:var(--mute)}}}}
 </style></head><body><main>
 <h1>Carl Friedrich Gauss, <em>Werke</em></h1>
-<p>{inline(intro.splitlines()[0])}</p>
-<p><strong>Read in translation:</strong> {coll}</p>
+<p>{inline(intro.splitlines()[0].split("[Read online]")[0])}</p>
+<p><strong>Collected translations of I–VI, VIII and IX</strong><br> {coll}</p>
 <h2>Volumes</h2>
 <p class="small">Original language: the reader PDF and the editable LaTeX of each volume. Translations: the English and
-modern German readers of release <a href="https://github.com/{REPO}/releases/tag/{tag}">{tag}</a>. Scan: the
+modern German readers from the <a href="https://github.com/{REPO}/releases/tag/{tag}">collected edition</a> and the
+<a href="https://github.com/{REPO}/releases/tag/{tags['gauss-translations-']}">individual translations</a>.
+The scans come from the
 Göttingen State and University Library (GDZ) digitization of the volume.</p>
 <div class="wrap"><table><thead><tr><th>Vol.</th><th>Coverage</th><th>Original language</th><th>Translations</th><th>Scan</th></tr></thead>
 <tbody>
@@ -124,7 +151,7 @@ Göttingen State and University Library (GDZ) digitization of the volume.</p>
 sources</a>, <a href="https://github.com/{REPO}/tree/main/translations">English and German sources</a>, and the
 <a href="https://github.com/{REPO}/blob/main/docs/english-german.md">translation guide</a>. All releases:
 <a href="https://github.com/{REPO}/releases">github.com/{REPO}/releases</a>.</p>
-<h2>Authorship and sources</h2>
+<p><a href="https://github.com/{REPO}#rights">Rights and conditions of use</a> · <a href="https://github.com/{REPO}#on-hexagon">Hexagon editions</a></p>\n<h2>Authorship and sources</h2>
 {chr(10).join(f"<p>{inline(p)}</p>" for p in authorship)}
 <p class="small">This page is generated by <code>site/build_site.py</code> from the repository's README and releases.</p>
 </main></body></html>
@@ -133,6 +160,9 @@ sources</a>, <a href="https://github.com/{REPO}/tree/main/translations">English 
 if "--fetch" in sys.argv:   # the Pages workflow: the newest PDFs into docs/pdf/
     out = ROOT / "docs" / "pdf"; out.mkdir(exist_ok=True)
     for name, u in sorted(SERVED.items()):
+        if isinstance(u, pathlib.PurePosixPath):
+            shutil.copyfile(ROOT / u, out / name)
+            continue
         tag = u.split("/download/")[1].split("/")[0]
         r = subprocess.run(["gh", "release", "download", tag, "-R", REPO, "-p", name, "-D", str(out), "--clobber"])
         if r.returncode != 0: sys.exit(f"download failed: {name}")
