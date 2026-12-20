@@ -1,6 +1,6 @@
 Carl Friedrich Gauss — Werke, Volume III
 
-Complete original-language edition, 542 pages. The prose, formulas, tables, historical notes, contents and mathematical figures are editable LaTeX. Six TikZ sources contain the four-figure plate, the signed-region plate, two complex-domain strips and the two pentagram figures. The historical portrait is the sole raster illustration.
+Original-language reader, 544 PDF pages. The prose, formulas, tables, historical notes, contents and mathematical figures are editable LaTeX. Six TikZ sources contain the four-figure plate, the signed-region plate, two complex-domain strips and the two pentagram figures. The historical portrait is the sole raster illustration.
 
 Historical wording, spelling, expressions, figure labels and references are retained. The typography and geometric rendering use modern fonts and vector paths. Historical printed-page references refer to the source volume. DIAGRAM_NOTES.txt describes the representation and qualified source readings outside the diplomatic reading text.
 
