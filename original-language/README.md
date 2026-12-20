@@ -22,3 +22,11 @@ The Göttingen shelfmarks link to the scanned copies. Use the printed page numbe
 | [XII](volume-XII/) | [468 pages](https://github.com/KokunoYumeto/gauss-collected-works/blob/main/original-language/volume-XII/edition-20261209/Gauss_XII_Original.pdf) | [LaTeX](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/original-language/volume-XII/edition-20261209/) | [PPN236060120](https://gdz.sub.uni-goettingen.de/id/PPN236060120) | The 43 items of the Varia, the index and the atlas of terrestrial magnetism. |
 
 The original-language texts are AI-transcribed and AI-typeset. The historical authors, correspondents and editors are identified with each work. The digital readers use modern type and page breaks. See the [credits](../README.md#authorship-and-sources) and the edition notices for the transcription and the other copies used in reading damaged pages.
+
+## Reading the notes in XI and XII
+
+The PDF links above identify dated editions. For the working texts, compile source.tex in the linked LaTeX folders with XeLaTeX. The tables and notes in XI.1, XI.2 and XII use the marks printed beside the passage. Several marks can refer to the same note. In XI.1, for example, the mark in the heading of column 7 on printed page 453 leads to note 5. The table in XII on printed page 64 and both of its notes fit on one page. The resulting page numbers in the PDF can differ from the dated copy.
+
+On printed page 465 of XI.1 the available scans cut off the right edge of the large stellar table and of the note below it. The final inequality in the note is incomplete. The [table source](volume-XI1/edition-20261209/parts/sonnensystem_tabellen_III_460_485.tex) records uncertain readings.
+
+OpenAI Codex (GPT-6.3 Astra, reasoning effort max) typeset the note links and worked on the table and continuing note in XII. The historical texts retain their own attribution.

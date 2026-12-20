@@ -11,7 +11,7 @@
 \bigskip
 \begin{center}2. \textls[120]{Orbit correction from four oppositions.}\end{center}
 
-In the \textit{Disquisitio de elementis ellipticis Palladis} \textsc{Gauss} uses two different procedures for the orbit correction; the first (art. 5---8), which is also applied in a similar way in his perturbation computations (cf. S. 192), shall be described here as it is used in the \textit{Disquisitio}, namely with only four oppositions being used; for the second see page 193. In the first, the method of least squares is applied only in part; it can be described as follows:
+In the \textit{Disquisitio de elementis ellipticis Palladis} \textsc{Gauss} uses two different procedures for the orbit correction; the first (art. 5---8), which is also applied in a similar way in his perturbation computations (cf. p.~192), shall be described here as it is used in the \textit{Disquisitio}, namely with only four oppositions being used; for the second see page 193. In the first, the method of least squares is applied only in part; it can be described as follows:
 
 Since the inclination and the longitude of the node are usually already known fairly accurately, so is the reduction to the ecliptic, and therefore the longitudes in the orbit can be computed affected only by a very small error\begingroup\renewcommand{\thefootnote}{2)}\footnotemark\footnotetext{For this the direct formula
 \[
@@ -26,12 +26,12 @@ Since the inclination and the longitude of the node are usually already known fa
 \clearpage\SourceLeaf{588}\HistoricalHead{189}{R}{THEORETICAL ASTRONOMY. ORBIT CORRECTION FROM FOUR OPPOSITIONS.}
 \noindent of the elements separately, on the one hand for the longitude of the perihelion, the eccentricity, the mean daily motion and the longitude at the epoch, and on the other hand for the inclination and the longitude of the node; thus one has to operate with only four unknowns, of which one more, the correction of the longitude at the epoch, can be eliminated at once.
 
-From the longitudes in the orbit \(v\), \textsc{Gauss} computes, with the approximate values of \(\pi\) and \(\varphi\), the mean anomaly \(M\) and its derivatives\begingroup\renewcommand{\thefootnote}{1)}\footnotemark\footnotetext{\(\begin{array}[t]{@{}r@{\;=\;}l@{}}M&\text{mean anomaly,}\\(M)&\text{computed approximate value of the mean anomaly}\\\mu&\text{mean motion,}\\\varepsilon&\text{mean longitude at the epoch,}\\t,\,t'\ \ldots&\text{time elapsed since the perihelion passage,}\\w&v-\pi=\text{true anomaly,}\\\varphi&\text{angle of eccentricity; }e=\sin\varphi.\end{array}\)}\endgroup
+From the longitudes in the orbit \(v\), \textsc{Gauss} computes, with the approximate values of \(\pi\) and \(\varphi\), the mean anomaly \(M\) and its derivatives\begingroup\renewcommand{\thefootnote}{1)}\GaussNoteCall{588-1}\GaussNoteText{588-1}{\(\begin{array}[t]{@{}r@{\;=\;}l@{}}M&\text{mean anomaly,}\\(M)&\text{computed approximate value of the mean anomaly}\\\mu&\text{mean motion,}\\\varepsilon&\text{mean longitude at the epoch,}\\t,\,t'\ \ldots&\text{time elapsed since the perihelion passage,}\\w&v-\pi=\text{true anomaly,}\\\varphi&\text{angle of eccentricity; }e=\sin\varphi.\end{array}\)}\endgroup
 
 \medskip\noindent\hspace*{2em}34)\hfill\(\displaystyle\frac{\partial M}{\partial\pi}=-\frac{\cos^3\varphi}{(1+e\cos w)^2}=m\)\hfill\null\par
 \noindent and\par
 \noindent\hspace*{2em}35)\hfill\(\displaystyle\frac{\partial M}{\partial\varphi}=m\,\frac{(2+e\cos w)\sin w}{\cos\varphi}=n\)\hfill\null\par
-\noindent and thus obtains for each normal place a relation of the form\begingroup\renewcommand{\thefootnote}{1)}\footnotemark\endgroup
+\noindent and thus obtains for each normal place a relation of the form\begingroup\renewcommand{\thefootnote}{1)}\GaussNoteCall{588-1}\endgroup
 
 \medskip\noindent\hspace*{2em}36)\hfill\(\displaystyle M=(M)+m\Delta\pi+n\Delta\varphi,\)\hfill\null\par\medskip
 \noindent hence, with four oppositions, four such equations for \(M\), \(M'\), \(M''\), \(M'''\).\quad Since
@@ -103,7 +103,7 @@ Now, in order finally to improve further the four remaining elements found above
 \clearpage\SourceLeaf{591}\HistoricalHead{192}{L}{MARTIN BRENDEL, ON THE ASTRONOMICAL WORKS OF GAUSS.}
 \begin{center}\textbf{3. \textls[120]{Orbit improvement from several oppositions and with consideration of the perturbations.}}\end{center}
 
-If more than four oppositions are taken as the basis of the improvement of the elements, one obtains more than four equations of the form 37) and can solve these, like the equations 43), by the method of least squares. If one also takes the perturbations into account, the computation is essentially the same, only one must use the perturbed values of the elements. The procedure that \textsc{Gauss} usually applied here follows on from the one mentioned above. It too shall be set forth here\begingroup\renewcommand{\thefootnote}{1}\footnotemark\endgroup):
+If more than four oppositions are taken as the basis of the improvement of the elements, one obtains more than four equations of the form 37) and can solve these, like the equations 43), by the method of least squares. If one also takes the perturbations into account, the computation is essentially the same, only one must use the perturbed values of the elements. The procedure that \textsc{Gauss} usually applied here follows on from the one mentioned above. It too shall be set forth here\begingroup\renewcommand{\thefootnote}{1}\GaussNoteCall{591-1}\endgroup):
 
 Let \(i_0\), \(\AscNode_0\), \(\pi_0\), \(\varphi_0\) etc. be the true and \((i_0)\), \((\AscNode_0)\), \((\pi_0)\), \((\varphi_0)\) etc. approximate values of the mean or normal elements, as \textsc{Gauss} calls them.
 
@@ -111,7 +111,7 @@ By adding the perturbations to \((i_0)\), \((\AscNode_0)\), \((\pi_0)\), \((\var
 \par\noindent\hspace*{\parindent}44)\hfill\(L=(L)+(m+1)\Delta\pi+n\Delta\varphi.\)\hfill\null\par
 For the mean longitude the following expression holds here
 \par\noindent\hspace*{\parindent}45)\hfill\(L=\varepsilon+\int\mu\,dt.\)\hfill\null\par
-\noindent If the perturbations of this quantity are combined as perturbations of the mean longitude, by setting\begingroup\renewcommand{\thefootnote}{2}\footnotemark\endgroup)
+\noindent If the perturbations of this quantity are combined as perturbations of the mean longitude, by setting\begingroup\renewcommand{\thefootnote}{2}\GaussNoteCall{591-2}\endgroup)
 \[
 \delta L=\delta\varepsilon+\delta\int\mu\,dt,
 \]
@@ -119,8 +119,8 @@ For the mean longitude the following expression holds here
 \par\noindent\hspace*{\parindent}46)\hfill\(L=\varepsilon_0+\mu_0t+\delta L=\varepsilon_0+(\mu_0)t+\delta L+t\,.\,\Delta\mu.\)\hfill\null\par
 \noindent If, therefore, one subtracts from \((L)\) the perturbations \(\delta L\) and the mean motion since the epoch \(t=0\) that follows from the approximate value of \(\mu\), where one may put
 \par\noindent\hspace*{\parindent}47)\hfill\((\varepsilon_0)=(L)-\delta L-(\mu_0)t,\)\hfill\null\par
-\begingroup\renewcommand{\thefootnote}{1)}\footnotetext{Compare on this Werke VII, 1906, S. 479—482, 486—488, 561—564.}\endgroup
-\begingroup\renewcommand{\thefootnote}{2)}\footnotetext{According to Werke VII, 1906, page 480.}\endgroup
+\begingroup\renewcommand{\thefootnote}{1)}\GaussNoteText{591-1}{Compare on this Werke VII, 1906, S. 479—482, 486—488, 561—564.}\endgroup
+\begingroup\renewcommand{\thefootnote}{2)}\GaussNoteText{591-2}{According to Werke VII, 1906, page 480.}\endgroup
 \clearpage\SourceLeaf{592}\HistoricalHead{193}{R}{THEORETICAL ASTRONOMY. DIRECT PROCEDURE FOR ORBIT IMPROVEMENT.}\HistoricalFoot{XI\,2 Abh.~3.}{25}
 \noindent then one obtains for each opposition an equation of the form
 \begin{alignat*}{2}

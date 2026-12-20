@@ -30,3 +30,11 @@ For the eight collected books, use the [LaTeX archive](https://github.com/Kokuno
 OpenAI GPT-6.1 Sol (max) produced the principal AI translations and typesetting in these eight volumes. OpenAI Codex (GPT-6.3 Astra, reasoning effort max) supplied the typesetting at the page breaks in the Pfaff review in III, the electrodynamics manuscript in V and the Vesta letter in VI. Claude Opus 5.5 (high) translated the material on Göttingen scan leaves 292–350 of V into English and modern German. The [English](volume_V/english/edition_note_20261215.tex) and [German](volume_V/german/edition_note_20261215.tex) notices identify the individual pieces. The [guide](../docs/english-german.md#translation-sources-and-terminology) identifies inherited wording in the 1828 English version of the mapping paper in IV and distinguishes it from terminology references.
 
 The closing notices for X.1–XII identify the contributions of OpenAI GPT-6.2 Sol, GPT-6.1 Sol and Anthropic Claude Opus 5.5 by book and language. The accompanying translation tables identify individual parts. The names of the historical authors, editors and correspondents remain attached to their contributions.
+
+## Reading references in X.1 to XII
+
+An English page reference may point to a notebook, another volume or an article. The historical page numbers follow the cited edition. German titles and some bibliographical abbreviations retain their printed forms. In XI.1, XI.2 and XII the LaTeX links repeated calls to the same note and distinguishes the notes called from tables. For example, on printed page 453 of XI.1 note 5 belongs to column 7. On page 465 the available scans cut off the right edge of the table and note. The English and modern German texts share that gap.
+
+Use main.tex with XeLaTeX for these working texts. In XII, read the table on printed page 64 with the two notes below it. The note on the magnetic elements continues across printed pages 371–373. Page numbers in a fresh build can differ from those in the dated downloads.
+
+OpenAI Codex (GPT-6.3 Astra, reasoning effort max) edited English page references and dates, selected passages and table settings in XII, and footnote navigation in XI.1, XI.2 and XII.

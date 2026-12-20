@@ -86,3 +86,22 @@
 \renewcommand{\OtherRightsOmittedText}[1]{[\textit{Ein Text von #1 ist in dieser Ausgabe ausgelassen: Die Rechte daran liegen bei seinem Verfasser oder dessen Erben. Er steht in unserer Ausgabe auf GitHub.}]}
 % build hooks of 15 Dec 2026 (layout only)
 \IfFileExists{build_hooks.tex}{\input{build_hooks.tex}}{}
+
+% A repeated mark leads to the same note. A table can call its notes out of order.
+\makeatletter
+\newcommand{\GaussNoteCall}[1]{%
+  \begingroup
+  \def\hyper@makecurrent##1{\def\@currentHref{gaussnote.#1}}%
+  \footnotemark
+  \endgroup}
+\newcommand{\GaussNoteText}[2]{%
+  \begingroup
+  \def\Hy@footnote@currentHref{gaussnote.#1}%
+  \footnotetext{#2}%
+  \endgroup}
+\newcommand{\GaussNoteInline}[2]{%
+  \begingroup
+  \def\hyper@makecurrent##1{\def\@currentHref{gaussnote.#1}}%
+  \footnote{#2}%
+  \endgroup}
+\makeatother
