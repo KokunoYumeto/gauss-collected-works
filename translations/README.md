@@ -4,6 +4,8 @@
 
 [Original-language editions](../original-language/) · [Translation sources and terminology](../docs/english-german.md) · [Rights](../README.md#rights)
 
+The PDF links open dated editions. The LaTeX folders contain the working texts and can differ from those editions in wording or coverage.
+
 The eight books in the collections are also available individually. The two German essay volumes X.2 and XI.2 have English translations. Use the original text for the German. The translation PDFs of VII omit the second Pallas fragment on pp. 561–564. Both [extended sources](volume_VII/) include it.
 
 | Volume | English PDF | LaTeX | German PDF | LaTeX |
@@ -25,6 +27,6 @@ The eight books in the collections are also available individually. The two Germ
 
 For the eight collected books, use the [LaTeX archive](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-english-german-2026-11-11g/Gauss_English_German_Collected_LaTeX.zip) or the folders above. The archive covers Volumes I–VI, VIII and IX. For the comparison copy in IX, use [carlfriedrichga01gausgoog](https://archive.org/details/carlfriedrichga01gausgoog).
 
-OpenAI GPT-6.1 Sol (max) produced the principal AI translations and typesetting in these eight volumes. Claude Opus 5.5 (high) translated the material on Göttingen scan leaves 292–350 of V into English and modern German. The [English](volume_V/english/edition_note_20261215.tex) and [German](volume_V/german/edition_note_20261215.tex) notices identify the individual pieces. The [guide](../docs/english-german.md#translation-sources-and-terminology) identifies inherited wording in the 1828 English version of the mapping paper in IV and distinguishes it from terminology references.
+OpenAI GPT-6.1 Sol (max) produced the principal AI translations and typesetting in these eight volumes. OpenAI Codex (GPT-6.3 Astra, reasoning effort max) supplied the typesetting at the page breaks in the Pfaff review in III, the electrodynamics manuscript in V and the Vesta letter in VI. Claude Opus 5.5 (high) translated the material on Göttingen scan leaves 292–350 of V into English and modern German. The [English](volume_V/english/edition_note_20261215.tex) and [German](volume_V/german/edition_note_20261215.tex) notices identify the individual pieces. The [guide](../docs/english-german.md#translation-sources-and-terminology) identifies inherited wording in the 1828 English version of the mapping paper in IV and distinguishes it from terminology references.
 
 The closing notices for X.1–XII identify the contributions of OpenAI GPT-6.2 Sol, GPT-6.1 Sol and Anthropic Claude Opus 5.5 by book and language. The accompanying translation tables identify individual parts. The names of the historical authors, editors and correspondents remain attached to their contributions.
