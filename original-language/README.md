@@ -31,4 +31,6 @@ For the [ranking of 390 stars](volume-XI1/edition-20261209/parts/sonnensystem_ta
 
 OpenAI Codex (GPT-6.3 Astra, reasoning efforts ultra and max) compared selected XI.1 passages, figures and tables with the Göttingen and Hong Kong scans and edited the text and layout. Three readings are marked as uncertain in the LaTeX. They concern the decimal point or comma for η Cephei on p. 348, the first digit of 9.98714 on p. 477 and the last two digits of the year 1906 in the publisher’s list. The [edition notice](volume-XI1/edition-20261209/edition_notice.tex) describes the sources and contributors.
 
-OpenAI Codex (GPT-6.3 Astra, reasoning effort max) typeset the note links and worked on the table and continuing note in XII. The historical texts retain their own attribution.
+Two pieces can share a printed page. In XII, for instance, the end of item 33 and the opening of item 34 appear together on p. 165. Item 34 concerns Gauss’s letter to J. Bertrand. Use the printed page number in the running head when citing these texts.
+
+OpenAI Codex (GPT-6.3 Astra, reasoning effort max) typeset the note links and passages that cross file boundaries in XI.1, XI.2 and XII and worked on the table and continuing note in XII. The historical texts retain their own attribution. We dedicate all rights we hold in our contributions under CC0 1.0. Other contributors retain their rights.

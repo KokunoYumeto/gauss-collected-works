@@ -41,4 +41,6 @@ OpenAI Codex (GPT-6.3 Astra, reasoning efforts ultra and max) compared selected 
 
 Use main.tex with XeLaTeX for these working texts. In XII, read the table on printed page 64 with the two notes below it. The note on the magnetic elements continues across printed pages 371–373. Page numbers in a fresh build can differ from those in the dated downloads.
 
-OpenAI Codex (GPT-6.3 Astra, reasoning effort max) edited English page references and dates, selected passages and table settings in XII, and footnote navigation in XI.1, XI.2 and XII.
+When two pieces occupy a single printed page, the first lines of a letter or section can follow the previous piece on the same page. For example, item 34 of XII concerns Gauss’s letter to J. Bertrand. It begins on printed p. 165 with the end of item 33 above it.
+
+OpenAI Codex (GPT-6.3 Astra, reasoning effort max) edited English references and dates, the setting of the contents and closing signatures in X.1, selected passages and tables in XII, and the placement of notes and section breaks in XI.1, XI.2 and XII.
