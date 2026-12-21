@@ -78,7 +78,7 @@ $}\]
 Die weitere Entwicklung ergibt für das Vorhandensein von 2, 3, 4, . . . \(n\) Doppelsternen die Wahrscheinlichkeiten
 \[
 \begin{array}{@{}r@{\;=\;}l@{}}
-W_2 & (1-\alpha)(1-2\,\alpha)\;\;.\;.\;.\;\Big\{1-(i-3)\,\alpha\Big\}\,\alpha^2k_2^{\SourceUncertain{i+2}{i-2}}\\
+W_2 & (1-\alpha)(1-2\,\alpha)\;\;.\;.\;.\;\Big\{1-(i-3)\,\alpha\Big\}\,\alpha^2k_2^{i+2}\\
 W_3 & (1-\alpha)\,(1-2\,\mathrm{a})\;\;.\;.\;.\;\Big\{1-(i-4)\,\alpha\Big\}\,\alpha^3\,k_3^{i-3}\\
 \multicolumn{2}{@{}l@{}}{.\;\;.\;\;.\;\;.\;\;.\;\;.\;\;.\;\;.\;\;.\;\;.\;\;.\;\;.\;\;.\;\;.\;\;.\;\;.}\\
 W_n & (1-\alpha)\,(1-2\,\alpha)\;\;.\;.\;.\;\Big\{1-(i-n-1)\,\alpha\Big\}\,\alpha^n\,k_n^{i-n},
@@ -157,7 +157,7 @@ f_3\,(m,\nu)&=\tfrac{1}{48}\bigl\{(\nu^2-m^2)^3+(\nu-m)\,(\nu^2-m^2)\,(\nu^2+4\,
 \text{u. s. w.}&
 \end{aligned}
 $}\]
-\clearpage\SourceLeaf{398}\HistoricalHead{393}{R}{FREQUENZ VON DOPPELSTERNEN.}
+\clearpage\SourceLeaf{398}\HistoricalHead{393}{R}{FREQUENZ VON DOPPELSTERNEN.}\HistoricalFoot{XI1.}{50}
 Wird \(\nu\) als sehr groß vorausgesetzt, sodass nur die höchste Potenz in diesen Ausdrücken berücksichtigt werden muss, so kann, weil \(m<\nu\) ist, gesetzt werden:
 \[
 f_n(m,\nu)=\int\limits_m^\nu xf_{n-1}(x,\nu)\,dx,
@@ -175,7 +175,7 @@ f_n(m,\nu)&=\frac{1}{n!}\left(\frac{\nu^2-m^2}{2}\right)^n,
 \[
 f_n(0,\nu)=\frac{1}{n!}\left(\frac{\nu^2}{2}\right)^n.
 \]
-\noindent Da nun \(k_n^{i-n}=f_n\SourceUncertain{(}{,}0,i-n-1)\), so wird, wenn wieder \(n\) klein im Vergleich zu \(i\) angenommen wird,
+\noindent Da nun \(k_n^{i-n}=f_n(0,i-n-1)\), so wird, wenn wieder \(n\) klein im Vergleich zu \(i\) angenommen wird,
 \[
 k_n^{i-n}=\frac{1}{n!}\left(\frac{i^2}{2}\right)^n
 \]

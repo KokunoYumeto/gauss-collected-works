@@ -33,7 +33,11 @@ The closing notices for X.1–XII identify the contributions of OpenAI GPT-6.2 S
 
 ## Reading references in X.1 to XII
 
-An English page reference may point to a notebook, another volume or an article. The historical page numbers follow the cited edition. German titles and some bibliographical abbreviations retain their printed forms. In XI.1, XI.2 and XII the LaTeX links repeated calls to the same note and distinguishes the notes called from tables. For example, on printed page 453 of XI.1 note 5 belongs to column 7. On page 465 the available scans cut off the right edge of the table and note. The English and modern German texts share that gap.
+An English page reference may point to a notebook, another volume or an article. The historical page numbers follow the cited edition. German titles and some bibliographical abbreviations retain their printed forms. In XI.1, XI.2 and XII the LaTeX links repeated calls to the same note and distinguishes the notes called from tables. For example, on printed page 453 of XI.1 note 5 belongs to column 7.
+
+The XI.1 [English](volume_XI1/english/parts/sonnensystem_tabellen_III_460_485.tex) and [modern German](volume_XI1/german/parts/sonnensystem_tabellen_III_460_485.tex) tables include the angles for stars 351–390 and the full note from the [HKUST Library copy of p. 465](https://lbezone.hkust.edu.hk/obj/4/o/b761099/v11,1/pg00473.jpg). The letter *u* stands for *ungünstig* (unfavorable) and marks |ω| > 90°. In English, P.M. means proper motion, the German *Eigenbewegung* (E.-B.).
+
+OpenAI Codex (GPT-6.3 Astra, reasoning efforts ultra and max) compared selected XI.1 passages, diagrams and tables with the Göttingen and Hong Kong scans and edited the translations and their layout. The [original-language guide](../original-language/README.md#reading-the-notes-in-xi-and-xii) identifies three uncertain readings shared by the translations. The [English](volume_XI1/english/edition_notice.tex) and [German](volume_XI1/german/edition_notice.tex) notices credit the translators. The archive includes third-party material. CC0 applies to the rights we hold in our own contributions.
 
 Use main.tex with XeLaTeX for these working texts. In XII, read the table on printed page 64 with the two notes below it. The note on the magnetic elements continues across printed pages 371–373. Page numbers in a fresh build can differ from those in the dated downloads.
 
