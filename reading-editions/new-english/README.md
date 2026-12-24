@@ -2,7 +2,7 @@
 
 On 24 December 2026 the English of six of the fourteen books was made anew from the original: volumes IV, X.1, X.2, XI.1, XI.2 and XII, 603,205 words of German, Latin and French in 9,852 paragraphs. This page says how it was done, so that others can do the same for another book or another language.
 
-**Why.** Many people speak in these volumes: Gauss in a memoir, Gauss jotting something down for himself, letters to Olbers, Bessel and Schumacher, petitions to a ministry, the dry remark of an editor, long essays about Gauss's work. The first English often kept the sentences of the German and the Latin, and it made everybody sound alike. The new one is meant to be understood at the first reading and to let you hear who is speaking.
+**Why.** Many people speak in these volumes: Gauss in a memoir, Gauss jotting something down for himself, letters to Olbers, Bessel and Schumacher, petitions to a ministry, the dry remark of an editor, long essays about Gauss's work. The first English often kept the sentences of the German and the Latin, and it made everybody sound alike. The new one is meant to be understood at the first reading and to let you hear who is speaking. [Eight passages](passages.md) show the original, the first English and the new one.
 
 ## The steps
 
