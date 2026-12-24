@@ -21243,9 +21243,7 @@ Langwarden&53&36&20,450&$+$&1&38&7,093\\
 \begingroup
 \edef\HannoverPageWidth{\the\pdfpagewidth}
 \edef\HannoverPageHeight{\the\pdfpageheight}
-\newgeometry{layoutwidth=420mm,layoutheight=594mm,margin=20mm}
-\pdfpagewidth=420mm\relax
-\pdfpageheight=594mm\relax
+\newgeometry{left=18mm,right=8mm,top=8mm,bottom=16mm}
 \begin{GPfold}
 \thispagestyle{empty}
 \SourceLeaf{441a}
@@ -21260,8 +21258,7 @@ Langwarden&53&36&20,450&$+$&1&38&7,093\\
 \definecolor{HannoverHarz}{RGB}{77,111,134}
 \definecolor{HannoverOber}{RGB}{167,147,111}
 \definecolor{HannoverAller}{RGB}{163,92,91}
-\begin{center}
-\begin{tikzpicture}[
+\setbox0\hbox{\begin{tikzpicture}[
   x=.14mm,y=-.14mm,
   mapMain/.style={line width=.40pt},
   mapFine/.style={line width=.20pt},
@@ -25198,8 +25195,8 @@ Langwarden&53&36&20,450&$+$&1&38&7,093\\
 \node[mapTick] at (1832,2530.5) {10};
 \node[mapTown,anchor=west] at (1837,2540) {geogr. miles.};
 \node[mapTown] at (1536,2564) {\(\dfrac{1}{1000000}\) of the true length.};
-\end{tikzpicture}
-\end{center}
+\end{tikzpicture}}%
+\noindent\hbox to\linewidth{\hfil\resizebox{!}{.985\textheight}{\box0}\hfil}\par
 \endgroup
 \end{GPfold}
 \restoregeometry

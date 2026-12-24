@@ -1,6 +1,6 @@
 # Carl Friedrich Gauss: Werke, Band VIII
 
-[442 Seiten](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24c/Gauss_VIII_Original.pdf) · [LaTeX](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/original-language/volume-VIII/) · [PPN236010751](https://gdz.sub.uni-goettingen.de/id/PPN236010751) · [Alle Bände](../)
+[442 Seiten](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24d/Gauss_VIII_Original.pdf) · [LaTeX](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/original-language/volume-VIII/) · [PPN236010751](https://gdz.sub.uni-goettingen.de/id/PPN236010751) · [Alle Bände](../)
 
 ## Nachträge zu den Bänden I, II, III
 

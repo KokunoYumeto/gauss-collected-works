@@ -1,6 +1,6 @@
 # Carl Friedrich Gauss: Werke — Volume VI
 
-[1,113 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24c/Gauss_VI_Original.pdf) · [LaTeX](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/original-language/volume-VI/edition-20261114/) · [PPN236007467](https://gdz.sub.uni-goettingen.de/id/PPN236007467) · [All volumes](../)
+[1,113 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24d/Gauss_VI_Original.pdf) · [LaTeX](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/original-language/volume-VI/edition-20261114/) · [PPN236007467](https://gdz.sub.uni-goettingen.de/id/PPN236007467) · [All volumes](../)
 
 Historical content of the supplied 1874 collected volume through printed page 664 and the printer imprint.
 

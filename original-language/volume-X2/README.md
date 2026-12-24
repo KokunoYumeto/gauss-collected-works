@@ -1,6 +1,6 @@
 # Carl Friedrich Gauss: Werke — Volume X, part 2
 
-[752 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24c/Gauss_X2_Original.pdf) · [LaTeX](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/original-language/volume-X2/edition-20261209/) · [PPN236019856](https://gdz.sub.uni-goettingen.de/id/PPN236019856) · [All volumes](../) · [Reading notes](edition-20261209/README.md)
+[752 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24d/Gauss_X2_Original.pdf) · [LaTeX](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/original-language/volume-X2/edition-20261209/) · [PPN236019856](https://gdz.sub.uni-goettingen.de/id/PPN236019856) · [All volumes](../) · [Reading notes](edition-20261209/README.md)
 
 Studies of number theory, function theory, geometry and mechanics through Geppert, with the publisher’s catalogue.
 

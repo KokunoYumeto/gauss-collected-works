@@ -1,6 +1,6 @@
 # Carl Friedrich Gauss — Werke, Band I
 
-[416 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24c/Gauss_I_Original.pdf) · [LaTeX](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/original-language/volume-I/) · [PPN235993352](https://gdz.sub.uni-goettingen.de/id/PPN235993352) · [All volumes](../)
+[416 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24d/Gauss_I_Original.pdf) · [LaTeX](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/original-language/volume-I/) · [PPN235993352](https://gdz.sub.uni-goettingen.de/id/PPN235993352) · [All volumes](../)
 
 The 416-page original-language reader contains the historical titles, dedication, preface, Disquisitiones Arithmeticae, additamenta, tables, contents, manuscript appendix, editorial remarks and colophons of the 1863 Volume I witness, GDZ PPN235993352, native leaves 2–483.
 
