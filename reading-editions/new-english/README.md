@@ -34,7 +34,7 @@ So a mistake can still be there. If you find one, please open an [issue](https:/
 
 On the same day the original texts of all fourteen books were compared with the scans of the print. A program for the recognition of printed text (Tesseract) read every page, and its words were compared with ours, 1.96 million in all. Where the two differed by more than the letters that such programs commonly confuse, Claude Opus 5.6 looked at the scan. In this way 973 words and signs were corrected, mostly older spellings, endings and misprints that the transcription had smoothed over (*einmal* for *einmahl*, *gegebenen* for *gegebnen*).
 
-The translator and the readers had also marked places in formulas, numbers and words that looked wrong to them. In the six volumes above, 1,717 such places were looked up in the scan: 239 were mistakes of the transcription and are corrected; the others stand in the print as we have them. Formulas that nobody marked were not compared again.
+The translator and the readers had also marked places in formulas, numbers and words that looked wrong to them. In the six volumes above, 1,717 such places were looked up in the scan: 239 were mistakes of the transcription and are corrected; the others stand in the print as we have them. Formulas that nobody marked were not compared again; the numbers in the tables were, see below.
 
 | Volume | Words compared | Words corrected | Marked places looked up | Of these corrected |
 |---|---:|---:|---:|---:|
@@ -54,6 +54,29 @@ The translator and the readers had also marked places in formulas, numbers and w
 | XII | 142,802 | 13 | 208 | 11 |
 
 Misprints of the edition stay in the original as they are printed. The English has what is meant where a word is misprinted and in a few plain cases of dates and numbers; its formulas, and most of its dates and numbers, are those of the print. Worn commas, specks of dust and lost dots over letters are not copied.
+
+## The numbers in the tables
+
+The tables of the fourteen books hold about 178,600 numbers. A program written for this work, two small neural networks trained on the figures of these very volumes, read them in the scans, and its reading was compared with our texts number by number. About 95 percent agreed. Wherever the program clearly read another number, Claude Opus 5.6 at effort max looked at the scan. Columns that run smoothly, add up or are the differences of others were also tested by calculation: that is how three broken zeros in volume VII came out that look like a 6. In volume IV the directions on pp. 451 to 480 were computed again from the coordinates on pp. 415 to 445, and every number that the program had not confirmed was looked at. In the other volumes about 7,500 numbers were neither confirmed by the program nor all looked at.
+
+125 misread numbers were corrected, most of them in volume IV, and 92 decimal points set that the scan does not show. The original keeps the wrong numbers of the print. Those of volumes IV and X.1 to XII are in the lists described below. The other volumes have no list; in II, V, VI, VII and IX the German and the English have the right figures in brackets at 37 places where the misprint is beyond doubt, for example 1.[3]2840.
+
+| Volume | Numbers in tables | Misread, corrected | Lost points set | Misprints with the right figures in brackets |
+|---|---:|---:|---:|---:|
+| I | 1,589 |  |  |  |
+| II | 30,241 | 5 |  | 1 |
+| III | 3,200 | 3 | 2 |  |
+| IV | 26,156 | 102 | 15 |  |
+| V | 10,143 | 3 | 23 | 12 |
+| VI | 25,534 |  | 18 | 8 |
+| VII | 37,557 | 7 | 3 | 15 |
+| VIII | 914 |  |  |  |
+| IX | 20,322 | 5 | 1 | 1 |
+| X.1 | 2,073 |  |  |  |
+| X.2 | 704 |  |  |  |
+| XI.1 | 15,564 |  | 30 |  |
+| XI.2 | 865 |  |  |  |
+| XII | 3,783 |  |  |  |
 
 ## The misprints of the print
 
