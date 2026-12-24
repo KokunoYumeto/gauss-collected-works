@@ -1,0 +1,821 @@
+% Verlagsanzeige, from translations/volume_VIII/german/parts/08_elementare_geometrie/source.tex. See the edition notice for scope and credits.
+%% the edition's own definitions, from its preamble, set inside its part
+\GaussNewcommand{\SourceLeaf}[1]{\hypertarget{native-#1}{}}
+\GaussNewcommand{\BareRoot}[1]{\mathord{\surd}#1}
+\setlength{\parindent}{1.2em}
+\setlength{\emergencystretch}{1.4em}
+\widowpenalty=10000\clubpenalty=10000\raggedbottom
+\GaussNewcommand{\HistoricalNote}[3]{\begingroup\GaussNewcommand{\thefootnote}{#1}\footnotemark\GaussNewcommand{\thefootnote}{#2}\footnotetext{#3}\endgroup}
+\makeatletter
+\long\def\@makefntext#1{\parindent1em\noindent\hb@xt@2.4em{\hss\@thefnmark\ }#1}
+\makeatother
+\GaussNewcommand{\EqualsOverGreater}{\mathrel{\vcenter{\offinterlineskip\hbox{$=$}\kern1pt\hbox{$>$}}}}
+\providecommand{\CyrillicFont}{\fontencoding{OT2}\fontfamily{wncyr}\selectfont}
+\GaussNewcommand{\gausscyr}[1]{{\CyrillicFont #1}}
+\GaussNewcommand{\TripleParallel}{\mathrel{\rotatebox{-12}{$\vert$}\mkern-2mu\rotatebox{-12}{$\vert$}\mkern-2mu\rotatebox{-12}{$\vert$}}}
+\GaussNewcommand{\SourceLeaf}[1]{\GPleaf{\GPlang}{#1}}
+
+%% the text
+
+%% ---- begin native294.tex (inlined; the line after its last line continues the line that input it)
+\pdfbookmark[0]{Elementare Geometrie}{de08-div-294-0}\hypertarget{de08-div-294-0}{}\zlabel{de08-div-294-0}\SourceLeaf{294}
+\thispagestyle{empty}
+\vspace*{4cm}
+\begin{center}
+\textbf{\Large AUFGABEN UND LEHRSÄTZE}\par\medskip
+\textbf{DER ELEMENTAREN GEOMETRIE}\par\medskip
+\textbf{ANGEHÖRIG.}\par\bigskip
+NACHTRÄGE ZU BAND IV.
+\end{center}
+\clearpage
+%
+%% GDZ scan leaf 295 is blank in the 1900 volume.
+%% ---- begin native296.tex (inlined; the line after its last line continues the line that input it)
+\pdfbookmark[1]{Zur sphärischen Trigonometrie}{de08-div-296-0}\SourceLeaf{296}
+\begin{center}
+\textbf{NACHLASS UND BRIEFWECHSEL.}
+
+\vspace{1em}
+
+\textbf{[ZUR SPHÄRISCHEN TRIGONOMETRIE.]}
+
+\vspace{0.5em}
+
+\end{center}
+
+\vspace{1em}
+
+\begin{center}[1.]\end{center}
+
+\begin{center}
+\textsc{Gauss} an \textsc{Gerling}. Göttingen, 18. Februar 1815.
+\end{center}
+
+Ich danke Ihnen sehr, lieber \textsc{Gerling}, für die Mitteilungen aus
+Ihrer Arbeit über die Trigonometrie. Ihren Beweis für die 4 Gleichungen finde
+ich für Ihren Zweck sehr passend. Zur Vollständigkeit fehlt ihm nur,
+dass die Vorzeichen noch gesondert bewiesen werden müssen,
+da zum\,Beispiel aus
+\[
+\sin \tfrac12 A^2 \cos \tfrac12 (b+c)^2 = \cos \tfrac12 (B+C)^2 \cos \tfrac12 a^2
+\]
+eigentlich nur folgt, dass
+\[
+\begin{array}{r@{\ }c@{\ }l}
+\sin \tfrac12 A \cos \tfrac12 (b+c) & \text{entweder} & {}=\cos \tfrac12 (B+C) \cos \tfrac12 a \\[4pt]
+ & \text{oder} & {}=-\cos \tfrac12 (B+C) \cos \tfrac12 a.
+\end{array}
+\]
+
+Eine solche Ergänzung des Beweises kann man aus anderen Sätzen herleiten,
+doch wird dadurch das Ganze weitschweifiger. In letzter Zeit habe ich mich immer an
+die folgende Herleitungsmethode gehalten.
+
+Ich setze die 5 Gleichungen voraus, da sie tatsächlich ohnehin alle
+notwendig sind.
+%% ---- begin native297.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{297}\[
+\begin{aligned}
+1) \quad & \cos a = \cos b \cos c + \sin b \sin c \cos A \\
+2) \quad & \sin a \cos B = \cos b \sin c - \sin b \cos c \cos A \\
+3) \quad & \sin a \sin B = \sin b \sin A \\
+4) \quad & \cos B \sin C + \sin B \cos C \cos a = \cos b \sin A \\
+5) \quad & -\cos B \cos C + \sin B \sin C \cos a = \cos A.
+\end{aligned}
+\]
+
+Daraus leiten Sie leicht die folgenden 6 neuen Gleichungen ab
+\[
+\left.\begin{aligned}
+6) \quad & \sin a(\cos C - \cos B) = (1+\cos A)\sin(b-c) \\
+7) \quad & \sin a(\cos C + \cos B) = (1-\cos A)\sin(b+c)
+\end{aligned}\right\}\ \text{aus 2),}
+\]
+\[
+\left.\begin{aligned}
+8) \quad & \sin A(\sin b + \sin c) = \sin a(\sin B + \sin C) \\
+9) \quad & \sin A(\sin b - \sin c) = \sin a(\sin B - \sin C)
+\end{aligned}\right\}\ \text{aus 3),}
+\]
+\[
+\left.\begin{aligned}
+10) \quad & \sin A(\cos c + \cos b) = (1+\cos a)\sin(B+C) \\
+11) \quad & \sin A(\cos c - \cos b) = (1-\cos a)\sin(B-C)
+\end{aligned}\right\}\ \text{aus 4).}
+\]
+
+[Dabei verwendet man die Gleichung 2)] teils in ihrer ursprünglichen Form,
+teils indem man $B$, $b$ mit $C$, $c$ vertauscht. Dasselbe gilt für die
+folgenden [Gleichungen 3) und 4)].
+
+Zerlegt man nun alles in Faktoren und setzt, um weniger
+schreiben zu müssen,
+\[
+\begin{array}{ll}
+\cos \tfrac12 A \cos \tfrac12 (b-c) = P & \cos \tfrac12 a \cos \tfrac12 (B+C) = p \\[4pt]
+\cos \tfrac12 A \sin \tfrac12 (b-c) = Q & \cos \tfrac12 a \sin \tfrac12 (B+C) = q \\[4pt]
+\sin \tfrac12 A \cos \tfrac12 (b+c) = R & \sin \tfrac12 a \cos \tfrac12 (B-C) = r \\[4pt]
+\sin \tfrac12 A \sin \tfrac12 (b+c) = S & \sin \tfrac12 a \sin \tfrac12 (B-C) = s,
+\end{array}
+\]
+so erhalten die letzten 6 Gleichungen die folgende Form.
+\[
+\begin{aligned}
+6^\ast) \quad & PQ = qs \\
+7^\ast) \quad & RS = pr \\
+8^\ast) \quad & PS = qr \\
+9^\ast) \quad & QR = ps \\
+10^\ast) \quad & PR = pq \\
+11^\ast) \quad & QS = rs.
+\end{aligned}
+\]
+%
+%% ---- begin native298.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{298}
+Aus $\dfrac{6^\ast\times 8^\ast}{11^\ast}$ oder $\dfrac{6^\ast\times 10^\ast}{9^\ast}$ oder $\dfrac{8^\ast\times 10^\ast}{7^\ast}$ folgt
+
+\[
+PP=qq,
+\]
+
+woraus notwendig
+
+\[
+P=+q
+\]
+
+geschlossen werden muss, sofern man nur Dreiecke betrachtet, deren Seiten und Winkel nicht über $180^{0}$ hinausgehen. Dann folgt unmittelbar
+
+\[
+Q=+s,\qquad R=+p,\qquad S=+r,
+\]
+
+und dies sind zusammen die vier gewünschten Sätze.
+
+Ich überlasse es Ihnen, inwieweit Sie hiervon oder von anderen mir geläufigen Anordnungen der Rechnung in Ihrem Werk Gebrauch machen möchten. \mbox{.\,.\,.}
+
+\medskip
+
+\Needspace{8\baselineskip}
+\begin{center}
+[2.]
+
+\textsc{Gauss} an \textsc{Gerling}. Göttingen, 26. Juni 1816.
+\end{center}
+
+\mbox{.\,.\,.\,.\,.\,.\,.} Ich war bisher durch so viele andere Dinge abgelenkt, dass ich noch nicht über die zweckmäßigste Reihenfolge der ersten Sätze der sphärischen Trigonometrie bei einer geometrischen Behandlung nachdenken konnte. Ich meine jedoch, am einfachsten wäre es, Euklid XI. 20. 21 zugrunde zu legen und den Satz, dass $A+B+C>180^{0}$ ist, aus dem Polardreieck abzuleiten. Ich glaube kaum, dass die Betrachtung des ebenen Dreiecks zwischen den Eckpunkten des sphärischen Dreiecks einen erheblichen Gewinn bringt, da es zwischen dessen Winkeln keine \textls{sehr} einfachen Beziehungen zu geben scheint. Die folgende ist wohl eine der elegantesten. Sind $A^{\prime}$, $B^{\prime}$, $C^{\prime}$ die Winkel des ebenen Dreiecks und gilt
+
+\[
+A+B+C-180^{0}=u,
+\]
+
+so ist
+
+\[
+\cos A^{\prime}=\cos\tfrac{1}{2}a\cos(A-\tfrac{1}{2}u).
+\]
+
+\mbox{.\,.\,.\,.\,.\,.\,.\,.\,.}
+%
+%% ---- begin native299.tex (inlined; the line after its last line continues the line that input it)
+\par\Needspace{10\baselineskip}\medskip
+\pdfbookmark[1]{Geometrischer Ort der Spitze des sphärischen Dreiecks}{de08-div-299-0}\SourceLeaf{299}
+\begin{center}
+\textbf{[GEOMETRISCHER ORT}\par\medskip
+\textbf{DER SPITZE DES SPHÄRISCHEN DREIECKS}\par\medskip
+\textbf{AUF GEGEBENER BASIS MIT GEGEBENEM INHALT.]}
+\end{center}
+
+\medskip
+
+\begin{center}
+\textsc{Gauss} an \textsc{Schumacher}. Göttingen, 29. Dezember 1841.
+\end{center}
+
+\mbox{.\,.\,.\,.\,.\,.\,.} Kennen Sie eine \textls{gedruckte} Lösung der Aufgabe, den geometrischen Ort der Spitze eines sphärischen Dreiecks mit gegebener Basis und gegebenem Flächeninhalt zu finden? Ich hatte neulich Anlass, danach zu suchen, und war etwas verwundert, dass die analytische Lösung auf einem gewissen Umweg zu einem höchst einfachen Ergebnis führt, dessen synthetischer Beweis sich in ein paar Zeilen geben lässt. \mbox{.\,.\,.\,.\,.\,.\,.}
+
+\medskip
+
+\begin{center}
+[\textsc{Schumacher} \emph{an} \textsc{Gauss}.\ \emph{Altona, 3. Januar 1842.}]
+\end{center}
+
+\{Eine geometrische Lösung des von Ihnen, mein liebster Freund, erwähnten Problems hat vor nicht allzu langer Zeit \textsc{Steiner} in \textsc{Crelle}s Journal (Bd.\ 2.\ p.\ 45) gegeben, wo er aber seine Vorgänger nicht richtig zitiert. \textsc{Lexell}s Aufsatz steht nicht, wie dort angegeben, in Nova Acta Petrop.\ V.\ Pars 1, sondern in Acta Petrop.\ pro 1781, Pars I. \textsc{Euler} ist später in Nova Acta Tom.\ X.\ p.\ 47 (Variae speculationes etc.) darauf zurückgekommen. \textsc{Legendre} hat ihn
+%% ---- begin native300.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{300}auch in seiner Géométrie, Note X, wo auch er \textsc{Lexell} unrichtig zitiert, und \textsc{Grunert} in der Fortsetzung von \textsc{Klügel}s Wörterbuch, Artikel Trigonometrie (ebenfalls mit unrichtigem Zitat von \textsc{Lexell}. Sie scheinen von \textsc{Legendre} abgeschrieben zu haben).
+
+\textsc{Clausen} hat mich gebeten, Ihnen seine Lösung vorzulegen. Aus ihr folgt, dass die Mittelpunkte der beiden anderen Seiten des Dreiecks (die Basis ist die dritte Seite) auf Großkreisen liegen. Mit der folgenden einfachen Konstruktion findet man den Pol des Ortskreises.
+
+\begin{quote}
+Man halbiere die beiden anderen Seiten und lasse von den Halbierungspunkten aus Bögen von $90^{0}$ einander schneiden. Ihr Schnittpunkt ist der gesuchte Pol des kleinen Kreises, auf dem die Spitzen der Dreiecke liegen.
+\end{quote}
+
+Hat man dies durch geometrische Überlegungen schon gefunden? \mbox{.\,.\,.\,.\,.\,.\,.\,.}\}
+
+\medskip
+
+\Needspace{6\baselineskip}
+\begin{center}
+\textsc{Gauss} an \textsc{Schumacher}. Göttingen, 6. Januar 1842.
+\end{center}
+
+\mbox{.\,.\,.\,.\,.\,.\,.} An der ganzen Sache war für mich nur bemerkenswert, dass der analytische Lösungsweg diesmal so viel weitschweifiger ist als der synthetische Beweis des Satzes, wenn man ihn schon kennt. Ich selbst hatte das Ergebnis für mich so formuliert. Man verbinde die Mittelpunkte der beiden Seiten des vorgegebenen Dreiecks (wobei man die gegebene Basis als dritte Seite bezeichnet) durch einen Großkreis. Der dazu parallel durch die Spitze des Dreiecks gezogene kleine Kreis ist der gesuchte geometrische Ort. Dass dies die Aufgabe löst, sieht man sofort.
+
+\Needspace{10\baselineskip}
+\begin{center}%% ---- begin figure300a.tex (inlined; the line after its last line continues the line that input it)
+\resizebox{7.3cm}{!}{%
+\GaussFigure{g08-001}{\begin{tikzpicture}[x=1pt,y=-1pt]
+\path[use as bounding box] (0,0) rectangle (1095,589);
+\GaussContours{black}{%
+\GM(8,301)\GL(11,303)\GL(21,303)\GL(22,302)\GL(30,302)\GL(31,301)\GL(34,301)\GL(35,302)\GL(40,302)\GL(41,301)
+\GL(52,301)\GL(53,300)\GL(55,300)\GL(56,301)\GL(60,301)\GL(61,300)\GL(63,300)\GL(66,302)\GL(68,302)\GL(69,301)
+\GL(72,301)\GL(73,302)\GL(75,302)\GL(76,301)\GL(78,301)\GL(79,302)\GL(81,302)\GL(82,301)\GL(86,301)\GL(88,302)
+\GL(89,301)\GL(104,301)\GL(105,300)\GL(113,300)\GL(114,301)\GL(120,301)\GL(122,300)\GL(123,301)\GL(133,301)\GL(134,302)
+\GL(148,302)\GL(149,301)\GL(151,301)\GL(152,302)\GL(154,301)\GL(157,301)\GL(158,302)\GL(165,302)\GL(166,301)\GL(176,301)
+\GL(177,302)\GL(179,301)\GL(191,301)\GL(192,302)\GL(194,302)\GL(195,301)\GL(209,301)\GL(210,302)\GL(213,302)\GL(214,301)
+\GL(226,301)\GL(227,302)\GL(231,302)\GL(232,301)\GL(239,301)\GL(240,300)\GL(242,300)\GL(243,301)\GL(265,300)\GL(267,302)
+\GL(267,304)\GL(268,305)\GL(268,307)\GL(267,308)\GL(267,312)\GL(268,313)\GL(267,315)\GL(268,317)\GL(267,327)\GL(269,330)
+\GL(269,338)\GL(267,341)\GL(268,343)\GL(268,346)\GL(269,347)\GL(268,353)\GL(267,354)\GL(268,358)\GL(269,359)\GL(267,364)
+\GL(269,366)\GL(269,369)\GL(268,370)\GL(268,375)\GL(267,376)\GL(267,378)\GL(268,379)\GL(268,383)\GL(267,384)\GL(267,392)
+\GL(268,393)\GL(268,397)\GL(269,398)\GL(269,402)\GL(268,403)\GL(269,405)\GL(269,408)\GL(268,409)\GL(269,410)\GL(268,411)
+\GL(269,412)\GL(269,423)\GL(268,424)\GL(269,426)\GL(269,439)\GL(268,440)\GL(268,443)\GL(267,445)\GL(269,448)\GL(269,452)
+\GL(267,454)\GL(267,455)\GL(269,457)\GL(269,458)\GL(267,460)\GL(267,461)\GL(269,463)\GL(268,465)\GL(269,466)\GL(269,472)
+\GL(270,473)\GL(269,475)\GL(269,478)\GL(268,479)\GL(269,480)\GL(269,483)\GL(272,486)\GL(272,487)\GL(270,489)\GL(270,491)
+\GL(268,493)\GL(268,496)\GL(270,498)\GL(269,504)\GL(267,506)\GL(267,508)\GL(268,509)\GL(270,509)\GL(271,508)\GL(279,508)
+\GL(280,509)\GL(288,509)\GL(289,510)\GL(302,510)\GL(303,509)\GL(306,509)\GL(307,510)\GL(315,510)\GL(316,509)\GL(323,509)
+\GL(324,510)\GL(328,510)\GL(329,509)\GL(336,509)\GL(337,510)\GL(359,509)\GL(361,510)\GL(362,509)\GL(364,509)\GL(365,510)
+\GL(368,510)\GL(370,508)\GL(371,508)\GL(372,509)\GL(384,509)\GL(385,510)\GL(387,510)\GL(388,509)\GL(400,509)\GL(401,510)
+\GL(403,510)\GL(404,509)\GL(408,509)\GL(409,510)\GL(412,510)\GL(413,509)\GL(425,509)\GL(426,510)\GL(435,510)\GL(438,508)
+\GL(450,508)\GL(451,509)\GL(453,508)\GL(464,508)\GL(465,509)\GL(478,509)\GL(479,510)\GL(490,510)\GL(492,511)\GL(493,510)
+\GL(499,510)\GL(500,509)\GL(504,509)\GL(505,508)\GL(507,508)\GL(508,509)\GL(526,509)\GL(527,508)\GL(534,508)\GL(535,509)
+\GL(550,509)\GL(551,510)\GL(553,510)\GL(554,509)\GL(562,509)\GL(563,510)\GL(571,510)\GL(572,509)\GL(576,509)\GL(577,510)
+\GL(579,509)\GL(583,509)\GL(584,510)\GL(590,510)\GL(591,509)\GL(593,509)\GL(594,510)\GL(597,510)\GL(598,509)\GL(600,510)
+\GL(602,510)\GL(603,509)\GL(612,509)\GL(614,510)\GL(616,508)\GL(620,508)\GL(621,509)\GL(632,509)\GL(633,508)\GL(635,509)
+\GL(639,509)\GL(640,508)\GL(650,508)\GL(651,507)\GL(654,507)\GL(655,508)\GL(656,507)\GL(667,508)\GL(669,506)\GL(671,507)
+\GL(676,507)\GL(677,508)\GL(679,507)\GL(693,507)\GL(694,508)\GL(704,508)\GL(705,509)\GL(707,508)\GL(712,508)\GL(713,507)
+\GL(716,507)\GL(717,508)\GL(720,508)\GL(721,509)\GL(724,509)\GL(725,508)\GL(730,509)\GL(732,507)\GL(734,508)\GL(736,508)
+\GL(737,507)\GL(739,508)\GL(745,507)\GL(746,508)\GL(749,508)\GL(750,509)\GL(752,508)\GL(759,508)\GL(760,507)\GL(762,507)
+\GL(763,508)\GL(771,508)\GL(772,509)\GL(774,509)\GL(777,507)\GL(784,507)\GL(785,506)\GL(811,506)\GL(812,505)\GL(812,500)
+\GL(810,498)\GL(810,496)\GL(813,489)\GL(812,485)\GL(813,484)\GL(813,481)\GL(814,480)\GL(814,477)\GL(813,476)\GL(813,473)
+\GL(814,472)\GL(814,467)\GL(812,464)\GL(812,462)\GL(814,459)\GL(813,458)\GL(813,441)\GL(812,440)\GL(812,436)\GL(813,435)
+\GL(813,430)\GL(812,429)\GL(812,427)\GL(814,425)\GL(813,419)\GL(812,418)\GL(812,414)\GL(813,413)\GL(813,408)\GL(812,407)
+\GL(813,405)\GL(813,397)\GL(812,395)\GL(814,391)\GL(812,389)\GL(812,385)\GL(811,384)\GL(813,380)\GL(811,376)\GL(811,372)
+\GL(813,369)\GL(813,367)\GL(812,366)\GL(812,361)\GL(813,360)\GL(812,358)\GL(813,356)\GL(813,349)\GL(812,348)\GL(812,333)
+\GL(813,332)\GL(813,328)\GL(812,327)\GL(812,320)\GL(813,318)\GL(812,317)\GL(812,310)\GL(811,309)\GL(810,303)\GL(811,302)
+\GL(811,300)\GL(813,298)\GL(815,298)\GL(816,297)\GL(819,297)\GL(820,298)\GL(822,298)\GL(823,297)\GL(835,297)\GL(837,298)
+\GL(840,296)\GL(842,297)\GL(845,297)\GL(846,298)\GL(848,298)\GL(849,297)\GL(863,297)\GL(864,296)\GL(869,296)\GL(870,297)
+\GL(876,297)\GL(878,296)\GL(879,297)\GL(884,297)\GL(885,298)\GL(889,298)\GL(890,297)\GL(900,297)\GL(901,296)\GL(903,297)
+\GL(907,297)\GL(908,296)\GL(912,296)\GL(913,297)\GL(916,297)\GL(917,296)\GL(943,296)\GL(944,297)\GL(946,297)\GL(947,296)
+\GL(957,296)\GL(958,297)\GL(960,296)\GL(971,296)\GL(974,298)\GL(977,296)\GL(985,296)\GL(986,295)\GL(990,297)\GL(992,296)
+\GL(995,296)\GL(996,295)\GL(1000,295)\GL(1001,296)\GL(1005,296)\GL(1006,295)\GL(1008,295)\GL(1009,296)\GL(1028,296)\GL(1029,297)
+\GL(1041,297)\GL(1042,298)\GL(1046,296)\GL(1049,296)\GL(1050,297)\GL(1077,297)\GL(1082,292)\GL(1082,291)\GL(1081,290)\GL(1073,290)
+\GL(1072,291)\GL(1050,291)\GL(1049,290)\GL(1043,290)\GL(1042,291)\GL(1029,291)\GL(1028,290)\GL(1026,290)\GL(1025,291)\GL(1015,291)
+\GL(1014,290)\GL(1011,290)\GL(1009,291)\GL(1008,290)\GL(992,290)\GL(991,289)\GL(985,289)\GL(984,290)\GL(982,290)\GL(981,289)
+\GL(975,289)\GL(974,290)\GL(966,290)\GL(965,289)\GL(957,289)\GL(956,290)\GL(948,289)\GL(947,290)\GL(945,290)\GL(944,289)
+\GL(939,289)\GL(937,290)\GL(935,288)\GL(934,288)\GL(931,290)\GL(917,290)\GL(916,289)\GL(913,290)\GL(912,289)\GL(909,289)
+\GL(907,291)\GL(905,291)\GL(904,290)\GL(892,290)\GL(891,291)\GL(887,291)\GL(886,290)\GL(884,291)\GL(882,291)\GL(881,290)
+\GL(874,290)\GL(873,291)\GL(871,291)\GL(870,290)\GL(865,290)\GL(864,291)\GL(862,290)\GL(840,290)\GL(837,292)\GL(835,291)
+\GL(831,291)\GL(830,292)\GL(825,292)\GL(824,293)\GL(822,292)\GL(809,292)\GL(808,293)\GL(806,292)\GL(783,292)\GL(782,291)
+\GL(776,292)\GL(773,290)\GL(772,291)\GL(765,291)\GL(764,292)\GL(762,292)\GL(761,291)\GL(759,291)\GL(758,292)\GL(752,292)
+\GL(751,291)\GL(705,291)\GL(704,292)\GL(698,292)\GL(697,291)\GL(695,291)\GL(694,292)\GL(686,292)\GL(685,291)\GL(672,291)
+\GL(668,287)\GL(666,287)\GL(664,289)\GL(662,289)\GL(660,291)\GL(655,291)\GL(652,288)\GL(652,284)\GL(650,282)\GL(650,281)
+\GL(646,278)\GL(646,277)\GL(641,272)\GL(640,269)\GL(628,256)\GL(628,254)\GL(620,245)\GL(619,242)\GL(615,238)\GL(614,235)
+\GL(608,228)\GL(607,225)\GL(603,221)\GL(602,218)\GL(593,208)\GL(591,203)\GL(589,201)\GL(589,199)\GL(574,182)\GL(572,177)
+\GL(563,167)\GL(563,166)\GL(560,163)\GL(557,158)\GL(553,154)\GL(552,151)\GL(546,145)\GL(545,142)\GL(540,137)\GL(540,135)
+\GL(538,133)\GL(537,130)\GL(534,127)\GL(533,124)\GL(532,124)\GL(530,122)\GL(528,117)\GL(521,109)\GL(521,107)\GL(518,104)
+\GL(518,102)\GL(516,98)\GL(518,96)\GL(527,96)\GL(530,93)\GL(530,91)\GL(529,90)\GL(519,90)\GL(518,91)\GL(514,91)
+\GL(512,90)\GL(511,91)\GL(506,91)\GL(505,92)\GL(505,95)\GL(504,97)\GL(506,99)\GL(504,101)\GL(502,100)\GL(497,106)
+\GL(494,112)\GL(490,115)\GL(489,118)\GL(486,122)\GL(486,125)\GL(483,131)\GL(479,136)\GL(478,139)\GL(475,142)\GL(475,145)
+\GL(472,148)\GL(472,150)\GL(466,158)\GL(466,160)\GL(464,162)\GL(463,165)\GL(458,172)\GL(456,177)\GL(450,184)\GL(448,188)
+\GL(448,190)\GL(446,193)\GL(446,195)\GL(443,198)\GL(442,203)\GL(435,212)\GL(436,214)\GL(435,217)\GL(432,219)\GL(432,220)
+\GL(425,228)\GL(425,230)\GL(421,238)\GL(408,257)\GL(408,260)\GL(403,266)\GL(402,270)\GL(400,272)\GL(397,278)\GL(393,282)
+\GL(393,285)\GL(390,291)\GL(388,293)\GL(368,293)\GL(367,294)\GL(346,294)\GL(345,293)\GL(336,293)\GL(335,294)\GL(328,294)
+\GL(327,293)\GL(324,293)\GL(323,294)\GL(314,294)\GL(313,293)\GL(301,293)\GL(300,294)\GL(290,294)\GL(289,295)\GL(267,295)
+\GL(266,294)\GL(264,294)\GL(262,296)\GL(260,296)\GL(259,295)\GL(255,295)\GL(254,294)\GL(246,294)\GL(245,295)\GL(241,295)
+\GL(240,294)\GL(234,294)\GL(233,295)\GL(221,295)\GL(220,294)\GL(217,294)\GL(216,295)\GL(214,295)\GL(213,294)\GL(209,294)
+\GL(208,295)\GL(184,295)\GL(183,294)\GL(163,294)\GL(162,295)\GL(157,295)\GL(156,294)\GL(146,294)\GL(145,295)\GL(142,295)
+\GL(141,294)\GL(119,294)\GL(118,295)\GL(116,295)\GL(115,294)\GL(100,294)\GL(99,293)\GL(98,294)\GL(90,294)\GL(89,295)
+\GL(82,295)\GL(81,294)\GL(61,294)\GL(59,295)\GL(58,294)\GL(50,294)\GL(49,293)\GL(47,293)\GL(46,294)\GL(34,294)
+\GL(33,295)\GL(31,294)\GL(30,295)\GL(23,295)\GL(22,296)\GL(15,296)\GL(14,295)\GL(10,295)\GL(8,297)\GZ
+\GM(281,494)\GL(284,498)\GL(286,498)\GL(288,500)\GL(288,502)\GL(286,504)\GL(283,504)\GL(280,506)\GL(278,506)\GL(275,503)
+\GL(277,501)\GL(277,498)\GL(278,496)\GL(280,494)\GZ
+\GM(383,299)\GL(385,301)\GL(384,304)\GL(380,308)\GL(377,315)\GL(372,321)\GL(372,323)\GL(370,325)\GL(368,333)\GL(364,337)
+\GL(361,344)\GL(359,346)\GL(358,350)\GL(351,357)\GL(350,362)\GL(347,365)\GL(346,368)\GL(341,375)\GL(341,378)\GL(339,380)
+\GL(333,390)\GL(333,392)\GL(334,393)\GL(327,401)\GL(327,402)\GL(325,404)\GL(325,406)\GL(320,413)\GL(320,415)\GL(321,416)
+\GL(318,419)\GL(317,419)\GL(313,424)\GL(312,428)\GL(309,431)\GL(309,434)\GL(304,440)\GL(302,447)\GL(296,454)\GL(296,456)
+\GL(293,460)\GL(293,463)\GL(291,467)\GL(287,472)\GL(286,476)\GL(280,484)\GL(279,488)\GL(276,491)\GL(274,491)\GL(273,490)
+\GL(273,481)\GL(274,480)\GL(274,473)\GL(275,472)\GL(275,468)\GL(274,467)\GL(274,465)\GL(276,463)\GL(277,463)\GL(277,460)
+\GL(273,457)\GL(273,455)\GL(274,454)\GL(273,451)\GL(275,449)\GL(275,441)\GL(274,440)\GL(274,438)\GL(275,437)\GL(275,433)
+\GL(274,432)\GL(274,427)\GL(275,426)\GL(274,424)\GL(274,414)\GL(276,412)\GL(276,408)\GL(274,405)\GL(274,396)\GL(273,395)
+\GL(274,394)\GL(273,392)\GL(274,380)\GL(272,378)\GL(273,372)\GL(274,371)\GL(274,365)\GL(275,364)\GL(275,362)\GL(274,361)
+\GL(274,351)\GL(275,350)\GL(275,345)\GL(273,342)\GL(273,341)\GL(275,339)\GL(274,337)\GL(274,332)\GL(275,331)\GL(275,329)
+\GL(273,327)\GL(274,325)\GL(274,322)\GL(273,321)\GL(274,315)\GL(273,314)\GL(273,304)\GL(272,302)\GL(274,300)\GL(284,300)
+\GL(285,301)\GL(287,300)\GL(292,300)\GL(293,301)\GL(298,301)\GL(301,299)\GL(306,299)\GL(307,300)\GL(317,300)\GL(318,299)
+\GL(320,299)\GL(321,300)\GL(329,300)\GL(330,299)\GL(331,300)\GL(332,299)\GL(333,300)\GL(344,300)\GL(345,299)\GL(347,300)
+\GL(357,300)\GL(358,299)\GL(366,300)\GL(368,298)\GL(370,298)\GL(371,299)\GZ
+\GM(281,492)\GL(283,490)\GL(284,487)\GL(287,484)\GL(287,482)\GL(292,475)\GL(293,471)\GL(295,469)\GL(296,469)\GL(299,465)
+\GL(299,461)\GL(301,459)\GL(303,454)\GL(305,452)\GL(305,450)\GL(307,448)\GL(307,446)\GL(310,443)\GL(310,441)\GL(314,437)
+\GL(314,435)\GL(318,430)\GL(319,427)\GL(322,424)\GL(326,414)\GL(331,410)\GL(334,404)\GL(334,400)\GL(338,396)\GL(337,393)
+\GL(339,391)\GL(339,390)\GL(343,387)\GL(345,382)\GL(347,380)\GL(347,378)\GL(349,374)\GL(359,361)\GL(359,359)\GL(365,349)
+\GL(365,347)\GL(368,342)\GL(368,340)\GL(370,338)\GL(372,334)\GL(372,332)\GL(376,327)\GL(375,326)\GL(376,323)\GL(384,313)
+\GL(386,306)\GL(392,298)\GL(394,299)\GL(397,299)\GL(398,298)\GL(404,297)\GL(408,299)\GL(413,299)\GL(414,300)\GL(416,299)
+\GL(428,299)\GL(429,298)\GL(434,298)\GL(435,299)\GL(436,298)\GL(440,298)\GL(441,297)\GL(443,297)\GL(447,299)\GL(449,299)
+\GL(450,298)\GL(456,298)\GL(457,299)\GL(467,299)\GL(468,300)\GL(469,299)\GL(493,299)\GL(494,300)\GL(498,300)\GL(499,299)
+\GL(502,299)\GL(505,297)\GL(507,297)\GL(508,298)\GL(510,298)\GL(511,297)\GL(520,297)\GL(521,298)\GL(534,298)\GL(535,299)
+\GL(536,298)\GL(540,298)\GL(541,299)\GL(551,299)\GL(552,300)\GL(555,300)\GL(556,299)\GL(563,299)\GL(564,298)\GL(567,298)
+\GL(568,299)\GL(570,299)\GL(571,298)\GL(577,298)\GL(578,299)\GL(583,299)\GL(584,298)\GL(587,298)\GL(588,299)\GL(609,299)
+\GL(610,298)\GL(612,299)\GL(622,299)\GL(623,298)\GL(638,298)\GL(643,303)\GL(643,304)\GL(645,305)\GL(647,302)\GL(647,300)
+\GL(646,299)\GL(648,297)\GL(649,297)\GL(654,301)\GL(654,303)\GL(663,312)\GL(665,316)\GL(665,318)\GL(668,321)\GL(669,324)
+\GL(670,324)\GL(672,326)\GL(672,328)\GL(674,330)\GL(675,333)\GL(678,336)\GL(678,337)\GL(682,340)\GL(682,341)\GL(688,348)
+\GL(688,350)\GL(692,354)\GL(694,358)\GL(697,361)\GL(698,364)\GL(703,369)\GL(703,370)\GL(709,375)\GL(709,378)\GL(714,383)
+\GL(716,388)\GL(724,396)\GL(725,398)\GL(725,401)\GL(732,408)\GL(735,415)\GL(739,419)\GL(739,421)\GL(742,424)\GL(742,426)
+\GL(750,435)\GL(750,437)\GL(755,442)\GL(757,446)\GL(764,454)\GL(764,455)\GL(770,460)\GL(772,465)\GL(775,467)\GL(775,469)
+\GL(777,471)\GL(777,473)\GL(779,474)\GL(786,481)\GL(786,483)\GL(788,485)\GL(790,489)\GL(799,497)\GL(799,499)\GL(796,502)
+\GL(792,501)\GL(791,502)\GL(784,502)\GL(783,503)\GL(780,503)\GL(779,502)\GL(775,502)\GL(774,503)\GL(736,502)\GL(734,503)
+\GL(733,502)\GL(730,502)\GL(729,501)\GL(725,501)\GL(724,502)\GL(721,502)\GL(720,501)\GL(718,502)\GL(716,502)\GL(715,501)
+\GL(707,501)\GL(705,503)\GL(697,502)\GL(696,501)\GL(679,501)\GL(678,502)\GL(668,502)\GL(667,501)\GL(646,501)\GL(645,502)
+\GL(642,502)\GL(640,501)\GL(639,502)\GL(633,502)\GL(631,501)\GL(630,502)\GL(627,502)\GL(626,503)\GL(620,503)\GL(619,502)
+\GL(594,502)\GL(593,503)\GL(589,503)\GL(588,502)\GL(582,502)\GL(581,501)\GL(578,501)\GL(577,502)\GL(572,502)\GL(571,503)
+\GL(546,503)\GL(544,502)\GL(543,503)\GL(531,503)\GL(530,504)\GL(517,504)\GL(516,503)\GL(505,503)\GL(504,504)\GL(458,504)
+\GL(457,503)\GL(453,503)\GL(452,504)\GL(446,504)\GL(445,503)\GL(442,503)\GL(441,504)\GL(439,503)\GL(437,504)\GL(430,504)
+\GL(429,503)\GL(427,503)\GL(426,504)\GL(423,504)\GL(422,503)\GL(399,503)\GL(398,502)\GL(391,501)\GL(390,502)\GL(383,502)
+\GL(382,503)\GL(372,502)\GL(369,504)\GL(356,504)\GL(355,505)\GL(352,505)\GL(351,504)\GL(344,504)\GL(343,505)\GL(341,505)
+\GL(340,504)\GL(334,504)\GL(333,505)\GL(326,504)\GL(324,505)\GL(321,503)\GL(317,503)\GL(316,502)\GL(313,502)\GL(311,504)
+\GL(303,504)\GL(302,505)\GL(300,504)\GL(299,505)\GL(297,505)\GZ
+\GM(663,298)\GL(665,298)\GL(666,299)\GL(670,297)\GL(699,297)\GL(700,298)\GL(702,298)\GL(706,296)\GL(709,296)\GL(710,297)
+\GL(718,296)\GL(719,297)\GL(728,297)\GL(729,298)\GL(736,298)\GL(737,297)\GL(741,297)\GL(742,298)\GL(762,298)\GL(763,299)
+\GL(766,299)\GL(767,298)\GL(772,298)\GL(773,297)\GL(803,297)\GL(805,299)\GL(806,301)\GL(805,303)\GL(805,306)\GL(806,307)
+\GL(806,310)\GL(805,311)\GL(805,318)\GL(806,319)\GL(806,323)\GL(807,324)\GL(806,325)\GL(806,340)\GL(805,341)\GL(805,346)
+\GL(806,347)\GL(806,349)\GL(805,350)\GL(805,354)\GL(804,355)\GL(804,357)\GL(805,358)\GL(805,373)\GL(806,374)\GL(806,376)
+\GL(805,377)\GL(805,382)\GL(806,383)\GL(805,385)\GL(805,388)\GL(807,391)\GL(807,395)\GL(805,398)\GL(805,405)\GL(806,406)
+\GL(806,412)\GL(807,413)\GL(807,415)\GL(804,418)\GL(804,426)\GL(805,427)\GL(804,429)\GL(804,436)\GL(805,437)\GL(805,440)
+\GL(806,441)\GL(804,451)\GL(805,452)\GL(805,458)\GL(807,462)\GL(806,463)\GL(807,464)\GL(806,465)\GL(806,482)\GL(807,483)
+\GL(806,493)\GL(807,495)\GL(805,497)\GL(801,496)\GL(797,492)\GL(796,487)\GL(794,485)\GL(794,484)\GL(790,481)\GL(788,476)
+\GL(784,472)\GL(783,469)\GL(779,465)\GL(776,460)\GL(773,458)\GL(772,455)\GL(767,450)\GL(767,447)\GL(761,441)\GL(760,438)
+\GL(758,436)\GL(757,432)\GL(744,418)\GL(744,415)\GL(740,411)\GL(740,410)\GL(735,406)\GL(735,402)\GL(730,397)\GL(729,394)
+\GL(722,389)\GL(722,386)\GL(719,383)\GL(719,381)\GL(713,375)\GL(713,372)\GL(709,368)\GL(709,366)\GL(706,363)\GL(706,361)
+\GL(704,359)\GL(704,357)\GL(700,354)\GL(700,353)\GL(697,350)\GL(697,348)\GL(693,344)\GL(688,336)\GL(684,332)\GL(683,329)
+\GL(681,327)\GL(680,327)\GL(673,319)\GL(671,314)\GL(667,310)\GL(666,306)\GL(661,301)\GL(661,300)\GZ
+\GM(502,110)\GL(503,111)\GL(502,112)\GL(502,114)\GL(504,116)\GL(503,120)\GL(505,122)\GL(505,124)\GL(504,125)\GL(504,127)
+\GL(505,128)\GL(505,130)\GL(504,131)\GL(504,133)\GL(505,134)\GL(504,136)\GL(504,138)\GL(505,139)\GL(504,141)\GL(504,144)
+\GL(505,145)\GL(505,155)\GL(504,156)\GL(504,160)\GL(503,161)\GL(505,165)\GL(504,166)\GL(504,181)\GL(503,183)\GL(506,186)
+\GL(504,188)\GL(504,190)\GL(505,191)\GL(505,194)\GL(504,196)\GL(505,198)\GL(504,199)\GL(504,215)\GL(503,216)\GL(503,218)
+\GL(505,221)\GL(505,225)\GL(506,226)\GL(505,228)\GL(506,232)\GL(504,234)\GL(504,243)\GL(505,244)\GL(505,248)\GL(504,249)
+\GL(504,265)\GL(505,266)\GL(506,272)\GL(504,274)\GL(504,280)\GL(505,281)\GL(505,283)\GL(503,285)\GL(503,287)\GL(504,288)
+\GL(503,292)\GL(502,293)\GL(496,293)\GL(495,292)\GL(492,292)\GL(491,293)\GL(467,293)\GL(466,294)\GL(457,294)\GL(456,293)
+\GL(436,293)\GL(435,294)\GL(423,294)\GL(422,293)\GL(420,294)\GL(398,294)\GL(395,291)\GL(395,289)\GL(399,286)\GL(404,276)
+\GL(407,273)\GL(409,273)\GL(410,272)\GL(409,271)\GL(409,269)\GL(411,265)\GL(414,262)\GL(415,260)\GL(415,257)\GL(417,255)
+\GL(418,251)\GL(421,248)\GL(422,244)\GL(426,239)\GL(430,231)\GL(433,228)\GL(435,222)\GL(439,218)\GL(440,215)\GL(442,213)
+\GL(442,209)\GL(445,206)\GL(448,200)\GL(453,194)\GL(453,192)\GL(452,191)\GL(453,189)\GL(456,186)\GL(457,182)\GL(461,178)
+\GL(462,175)\GL(464,173)\GL(464,171)\GL(467,168)\GL(467,166)\GL(469,164)\GL(469,162)\GL(473,158)\GL(473,156)\GL(475,154)
+\GL(477,149)\GL(484,139)\GL(484,137)\GL(487,134)\GL(488,130)\GL(493,124)\GL(492,122)\GL(494,120)\GL(495,117)\GL(497,115)
+\GL(497,114)\GL(501,110)\GZ
+\GM(509,102)\GL(510,102)\GL(514,106)\GL(514,108)\GL(517,111)\GL(522,121)\GL(527,125)\GL(528,128)\GL(534,134)\GL(534,136)
+\GL(538,140)\GL(543,149)\GL(553,161)\GL(555,165)\GL(555,167)\GL(557,169)\GL(558,172)\GL(563,177)\GL(563,178)\GL(565,179)
+\GL(568,184)\GL(571,186)\GL(572,189)\GL(575,192)\GL(575,193)\GL(579,196)\GL(580,200)\GL(587,207)\GL(588,210)\GL(594,216)
+\GL(595,220)\GL(603,229)\GL(604,233)\GL(614,245)\GL(617,252)\GL(620,255)\GL(620,256)\GL(626,261)\GL(627,264)\GL(632,269)
+\GL(635,275)\GL(641,280)\GL(641,283)\GL(643,285)\GL(643,286)\GL(636,292)\GL(616,292)\GL(615,291)\GL(613,291)\GL(612,292)
+\GL(593,292)\GL(592,293)\GL(590,292)\GL(587,292)\GL(586,293)\GL(584,293)\GL(583,292)\GL(580,292)\GL(579,293)\GL(576,293)
+\GL(575,292)\GL(566,293)\GL(565,292)\GL(563,292)\GL(562,293)\GL(552,293)\GL(550,294)\GL(549,293)\GL(535,293)\GL(534,292)
+\GL(530,292)\GL(529,293)\GL(510,293)\GL(508,291)\GL(508,286)\GL(509,285)\GL(509,276)\GL(510,275)\GL(510,272)\GL(509,271)
+\GL(509,259)\GL(508,258)\GL(508,240)\GL(509,239)\GL(509,233)\GL(508,232)\GL(508,228)\GL(509,227)\GL(509,225)\GL(508,224)
+\GL(508,218)\GL(510,215)\GL(510,191)\GL(508,187)\GL(508,185)\GL(509,184)\GL(509,177)\GL(508,176)\GL(508,157)\GL(509,156)
+\GL(509,150)\GL(508,148)\GL(509,147)\GL(509,143)\GL(507,139)\GL(507,136)\GL(508,135)\GL(507,129)\GL(509,127)\GL(509,126)
+\GL(507,123)\GL(507,118)\GL(505,114)\GL(507,112)\GL(507,104)\GZ
+\GM(462,92)\GL(462,93)\GL(467,97)\GL(469,97)\GL(470,96)\GL(478,96)\GL(479,97)\GL(482,97)\GL(483,96)\GL(484,97)
+\GL(490,94)\GL(490,93)\GL(488,91)\GL(484,91)\GL(483,90)\GL(481,90)\GL(480,91)\GL(478,90)\GL(471,90)\GL(470,91)
+\GL(463,91)\GZ
+\GM(340,91)\GL(340,93)\GL(341,94)\GL(343,94)\GL(347,96)\GL(358,96)\GL(359,95)\GL(366,95)\GL(366,92)\GL(365,91)
+\GL(361,91)\GL(360,90)\GL(341,90)\GZ
+\GM(254,92)\GL(254,94)\GL(255,95)\GL(259,95)\GL(260,96)\GL(278,96)\GL(281,94)\GL(281,92)\GL(277,90)\GL(258,90)
+\GZ
+\GM(243,93)\GL(239,90)\GL(232,90)\GL(231,91)\GL(217,91)\GL(216,92)\GL(214,92)\GL(213,93)\GL(213,95)\GL(217,98)
+\GL(219,97)\GL(231,97)\GL(232,96)\GL(234,96)\GL(235,97)\GL(241,97)\GL(243,95)\GZ
+\GM(174,93)\GL(176,95)\GL(178,95)\GL(179,96)\GL(198,96)\GL(201,94)\GL(201,92)\GL(199,90)\GL(183,90)\GL(182,91)
+\GL(176,91)\GZ
+\GM(136,93)\GL(137,95)\GL(139,95)\GL(140,96)\GL(146,96)\GL(147,97)\GL(149,96)\GL(151,97)\GL(153,97)\GL(154,96)
+\GL(157,96)\GL(159,97)\GL(163,95)\GL(163,92)\GL(162,91)\GL(143,91)\GL(142,90)\GL(140,90)\GZ
+\GM(126,93)\GL(120,90)\GL(117,90)\GL(116,91)\GL(101,91)\GL(100,92)\GL(100,94)\GL(101,95)\GL(105,95)\GL(106,96)
+\GL(114,96)\GL(115,97)\GL(117,97)\GL(118,96)\GL(123,96)\GL(125,95)\GZ
+\GM(589,91)\GL(590,93)\GL(594,93)\GL(598,95)\GL(600,94)\GL(606,94)\GL(608,95)\GL(609,94)\GL(613,94)\GL(614,93)
+\GL(614,91)\GL(610,89)\GL(591,89)\GZ
+\GM(424,92)\GL(424,93)\GL(427,95)\GL(433,95)\GL(434,94)\GL(445,94)\GL(448,96)\GL(450,96)\GL(451,95)\GL(451,92)
+\GL(447,89)\GL(437,89)\GL(433,91)\GL(425,91)\GZ
+\GM(380,91)\GL(380,93)\GL(381,94)\GL(384,94)\GL(385,95)\GL(404,95)\GL(406,93)\GL(406,91)\GL(405,90)\GL(403,91)
+\GL(400,91)\GL(399,90)\GL(396,90)\GL(394,91)\GL(393,90)\GL(387,90)\GL(386,89)\GL(383,89)\GZ
+\GM(297,92)\GL(297,94)\GL(298,95)\GL(299,94)\GL(300,95)\GL(305,95)\GL(306,96)\GL(313,96)\GL(314,95)\GL(322,96)
+\GL(324,93)\GL(324,92)\GL(321,90)\GL(308,90)\GL(307,89)\GL(305,89)\GL(304,90)\GL(299,90)\GZ
+\GM(61,93)\GL(61,94)\GL(65,97)\GL(68,97)\GL(69,96)\GL(75,96)\GL(76,97)\GL(81,96)\GL(82,97)\GL(85,97)
+\GL(88,95)\GL(88,93)\GL(86,91)\GL(84,91)\GL(83,90)\GL(68,90)\GL(67,89)\GL(65,89)\GL(63,90)\GZ
+\GM(746,92)\GL(747,93)\GL(755,93)\GL(756,94)\GL(761,94)\GL(762,95)\GL(764,95)\GL(765,94)\GL(770,94)\GL(773,91)
+\GL(773,89)\GL(772,88)\GL(770,89)\GL(761,89)\GL(760,88)\GL(754,89)\GL(753,88)\GL(749,88)\GL(746,91)\GZ
+\GM(708,90)\GL(708,91)\GL(710,93)\GL(714,93)\GL(715,92)\GL(717,93)\GL(725,93)\GL(726,92)\GL(736,93)\GL(738,91)
+\GL(737,89)\GL(735,89)\GL(734,88)\GL(710,88)\GZ
+\GM(544,91)\GL(544,93)\GL(547,96)\GL(559,96)\GL(560,95)\GL(562,95)\GL(563,96)\GL(568,96)\GL(572,92)\GL(572,91)
+\GL(570,89)\GL(568,90)\GL(560,90)\GL(559,89)\GL(552,89)\GL(551,88)\GL(547,89)\GZ
+\GM(931,89)\GL(931,91)\GL(933,93)\GL(939,92)\GL(941,94)\GL(943,93)\GL(947,93)\GL(948,94)\GL(956,94)\GL(960,90)
+\GL(959,88)\GL(957,88)\GL(956,87)\GL(952,87)\GL(951,88)\GL(937,87)\GL(936,88)\GL(932,88)\GZ
+\GM(853,89)\GL(853,90)\GL(855,92)\GL(858,92)\GL(859,93)\GL(867,93)\GL(868,92)\GL(870,92)\GL(871,93)\GL(879,93)
+\GL(881,91)\GL(881,89)\GL(878,87)\GL(858,87)\GL(857,88)\GL(854,88)\GZ
+\GM(817,92)\GL(819,94)\GL(838,94)\GL(841,89)\GL(839,87)\GL(828,87)\GL(827,88)\GL(823,88)\GL(822,87)\GL(820,87)
+\GL(818,89)\GZ
+\GM(783,89)\GL(783,91)\GL(786,94)\GL(788,93)\GL(792,93)\GL(793,94)\GL(805,94)\GL(809,91)\GL(809,90)\GL(807,88)
+\GL(804,88)\GL(803,87)\GL(786,87)\GZ
+\GM(671,90)\GL(671,91)\GL(673,93)\GL(682,93)\GL(683,94)\GL(691,94)\GL(693,92)\GL(693,90)\GL(691,88)\GL(683,88)
+\GL(681,89)\GL(677,87)\GZ
+\GM(921,89)\GL(918,87)\GL(914,87)\GL(913,86)\GL(908,86)\GL(905,88)\GL(903,88)\GL(902,87)\GL(898,87)\GL(896,89)
+\GL(894,89)\GL(893,90)\GL(893,92)\GL(896,94)\GL(898,93)\GL(900,93)\GL(901,94)\GL(905,94)\GL(906,93)\GL(917,94)
+\GL(921,90)\GZ
+\GM(654,90)\GL(652,88)\GL(650,88)\GL(646,86)\GL(642,86)\GL(641,87)\GL(636,87)\GL(634,89)\GL(631,89)\GL(630,90)
+\GL(630,92)\GL(634,95)\GL(635,95)\GL(637,93)\GL(647,93)\GL(648,94)\GL(652,94)\GZ
+}
+\node[inner sep=0pt,font=\fontsize{10}{10}\selectfont] at (511.5,53.0) {\scalebox{7.0}{$C$}};
+\node[inner sep=0pt,font=\fontsize{10}{10}\selectfont] at (274.5,267.0) {\scalebox{4.7}{$\beta$}};
+\node[inner sep=0pt,font=\fontsize{10}{10}\selectfont] at (809.5,265.5) {\scalebox{6.3}{$\alpha$}};
+\node[inner sep=0pt,font=\fontsize{10}{10}\selectfont] at (509.0,330.0) {\scalebox{6.3}{$\gamma$}};
+\node[inner sep=0pt,font=\fontsize{10}{10}\selectfont] at (466.5,238.5) {\scalebox{5.5}{$1$}};
+\node[inner sep=0pt,font=\fontsize{10}{10}\selectfont] at (553.0,239.5) {\scalebox{5.5}{$2$}};
+\node[inner sep=0pt,font=\fontsize{10}{10}\selectfont] at (309.5,360.0) {\scalebox{5.5}{$1$}};
+\node[inner sep=0pt,font=\fontsize{10}{10}\selectfont] at (759.0,365.0) {\scalebox{5.5}{$2$}};
+\node[inner sep=0pt,font=\fontsize{10}{10}\selectfont] at (509.0,426.0) {\scalebox{6.5}{$s$}};
+\node[inner sep=0pt,font=\fontsize{10}{10}\selectfont] at (245.5,541.0) {\scalebox{7.0}{$B$}};
+\node[inner sep=0pt,font=\fontsize{10}{10}\selectfont] at (825.0,538.5) {\scalebox{7.0}{$A$}};
+\end{tikzpicture}}%
+}
+\end{center}
+
+Fällt man nämlich die Lote $A\alpha$, $B\beta$, $C\gamma$ auf den erwähnten Großkreis, so entstehen in der nebenstehenden Figur vier rechtwinklige Dreiecke $1,1,2,2$. Die Gleichheit von $1=1$ und $2=2$ ist offensichtlich. Das Dreieck $ABC$ hat also denselben Flächeninhalt wie das Viereck $A\alpha\beta B$. Dieses Viereck ist jedoch von der Lage von $C$ auf dem
+%% ---- begin native301.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{301}punktierten kleinen Kreis unabhängig. Also hat $ABC$ für jede Lage von $C$ auf diesem kleinen Kreis immer denselben Flächeninhalt. Falls $\gamma$ nicht im Dreieck liegt, muss man (wie bei synthetischen Beweisen immer nötig) eine andere Figur zeichnen, die zeigt, dass sowohl das Dreieck $ABC$ als auch das Viereck $A\alpha\beta B$ jeweils den Flächeninhalt $=1+2+3$ hat.
+
+\begin{center}%% ---- begin figure301a.tex (inlined; the line after its last line continues the line that input it)
+\resizebox{8.0cm}{!}{%
+\GaussFigure{g08-002}{\begin{tikzpicture}[x=1pt,y=-1pt]
+\path[use as bounding box] (0,0) rectangle (1195,606);
+\GaussContours{black}{%
+\GM(14,309)\GL(16,311)\GL(18,311)\GL(19,312)\GL(24,312)\GL(28,310)\GL(30,311)\GL(39,311)\GL(41,312)\GL(42,311)
+\GL(54,311)\GL(55,310)\GL(69,310)\GL(70,311)\GL(71,310)\GL(108,310)\GL(109,311)\GL(111,311)\GL(112,310)\GL(123,310)
+\GL(124,311)\GL(131,311)\GL(132,310)\GL(134,311)\GL(136,310)\GL(144,310)\GL(145,311)\GL(147,311)\GL(148,310)\GL(188,310)
+\GL(190,309)\GL(191,310)\GL(200,310)\GL(201,311)\GL(203,311)\GL(204,310)\GL(213,310)\GL(214,309)\GL(219,309)\GL(220,310)
+\GL(233,310)\GL(234,309)\GL(241,309)\GL(243,310)\GL(244,309)\GL(246,309)\GL(247,310)\GL(251,310)\GL(252,309)\GL(271,309)
+\GL(272,308)\GL(290,308)\GL(291,307)\GL(296,307)\GL(297,308)\GL(305,308)\GL(306,307)\GL(307,308)\GL(311,308)\GL(312,307)
+\GL(315,307)\GL(316,308)\GL(326,308)\GL(327,309)\GL(329,309)\GL(330,308)\GL(334,308)\GL(335,309)\GL(337,308)\GL(344,308)
+\GL(345,309)\GL(349,309)\GL(350,308)\GL(402,308)\GL(403,307)\GL(405,308)\GL(407,307)\GL(415,308)\GL(417,307)\GL(419,308)
+\GL(426,315)\GL(428,320)\GL(438,333)\GL(439,336)\GL(442,339)\GL(443,342)\GL(446,345)\GL(452,355)\GL(455,358)\GL(456,361)
+\GL(459,364)\GL(460,367)\GL(465,372)\GL(465,374)\GL(470,379)\GL(473,386)\GL(478,391)\GL(479,394)\GL(484,401)\GL(484,403)
+\GL(489,408)\GL(489,409)\GL(496,418)\GL(498,423)\GL(505,432)\GL(505,434)\GL(513,443)\GL(520,454)\GL(526,461)\GL(530,468)
+\GL(535,473)\GL(535,475)\GL(539,479)\GL(540,482)\GL(546,488)\GL(549,494)\GL(553,498)\GL(554,501)\GL(557,504)\GL(559,509)
+\GL(566,516)\GL(568,516)\GL(571,514)\GL(587,514)\GL(588,515)\GL(591,515)\GL(592,514)\GL(594,514)\GL(595,515)\GL(598,515)
+\GL(599,514)\GL(600,515)\GL(611,515)\GL(612,514)\GL(619,514)\GL(620,515)\GL(622,515)\GL(623,514)\GL(625,515)\GL(627,514)
+\GL(630,514)\GL(631,515)\GL(634,515)\GL(635,514)\GL(643,514)\GL(644,515)\GL(646,514)\GL(661,514)\GL(663,515)\GL(664,514)
+\GL(692,514)\GL(693,513)\GL(695,514)\GL(760,514)\GL(762,513)\GL(763,514)\GL(782,514)\GL(783,515)\GL(787,515)\GL(788,514)
+\GL(815,514)\GL(818,512)\GL(820,513)\GL(824,513)\GL(825,514)\GL(827,513)\GL(839,513)\GL(840,514)\GL(842,513)\GL(863,513)
+\GL(864,512)\GL(869,512)\GL(870,513)\GL(899,513)\GL(900,512)\GL(902,513)\GL(930,513)\GL(931,512)\GL(932,513)\GL(937,513)
+\GL(938,514)\GL(940,513)\GL(950,513)\GL(951,512)\GL(953,512)\GL(954,513)\GL(968,513)\GL(969,512)\GL(971,512)\GL(972,513)
+\GL(983,513)\GL(984,512)\GL(986,513)\GL(992,513)\GL(994,512)\GL(995,513)\GL(1011,513)\GL(1012,514)\GL(1017,514)\GL(1018,513)
+\GL(1047,513)\GL(1049,512)\GL(1050,513)\GL(1068,513)\GL(1069,514)\GL(1072,514)\GL(1073,513)\GL(1082,513)\GL(1083,514)\GL(1085,513)
+\GL(1096,513)\GL(1097,514)\GL(1102,514)\GL(1103,513)\GL(1106,513)\GL(1107,514)\GL(1111,514)\GL(1114,510)\GL(1113,508)\GL(1113,505)
+\GL(1115,503)\GL(1114,501)\GL(1114,489)\GL(1115,488)\GL(1114,484)\GL(1115,482)\GL(1113,480)\GL(1113,479)\GL(1115,477)\GL(1115,476)
+\GL(1113,474)\GL(1114,472)\GL(1114,457)\GL(1113,456)\GL(1113,453)\GL(1114,452)\GL(1114,430)\GL(1115,429)\GL(1115,425)\GL(1114,424)
+\GL(1114,422)\GL(1115,421)\GL(1115,415)\GL(1116,414)\GL(1116,413)\GL(1113,410)\GL(1113,401)\GL(1115,398)\GL(1115,396)\GL(1113,394)
+\GL(1113,391)\GL(1114,390)\GL(1113,381)\GL(1115,377)\GL(1115,375)\GL(1114,374)\GL(1114,370)\GL(1113,369)\GL(1113,360)\GL(1114,359)
+\GL(1113,357)\GL(1114,355)\GL(1114,351)\GL(1113,350)\GL(1113,340)\GL(1114,339)\GL(1113,331)\GL(1114,329)\GL(1112,327)\GL(1113,325)
+\GL(1113,322)\GL(1114,321)\GL(1113,319)\GL(1113,305)\GL(1115,303)\GL(1117,303)\GL(1118,304)\GL(1140,304)\GL(1141,303)\GL(1143,303)
+\GL(1144,304)\GL(1178,304)\GL(1180,302)\GL(1180,299)\GL(1179,298)\GL(1127,298)\GL(1126,299)\GL(1120,299)\GL(1118,298)\GL(1117,299)
+\GL(1115,299)\GL(1112,297)\GL(1109,297)\GL(1107,299)\GL(1095,299)\GL(1094,298)\GL(1089,298)\GL(1088,299)\GL(1084,299)\GL(1083,298)
+\GL(1066,298)\GL(1065,299)\GL(1062,299)\GL(1061,298)\GL(972,298)\GL(971,297)\GL(969,298)\GL(957,298)\GL(956,297)\GL(953,297)
+\GL(952,298)\GL(939,298)\GL(937,297)\GL(936,298)\GL(929,298)\GL(928,299)\GL(922,299)\GL(921,298)\GL(898,298)\GL(897,299)
+\GL(890,299)\GL(889,298)\GL(887,298)\GL(886,299)\GL(884,298)\GL(881,298)\GL(880,299)\GL(878,298)\GL(869,298)\GL(868,299)
+\GL(863,299)\GL(862,298)\GL(860,298)\GL(859,299)\GL(848,299)\GL(846,298)\GL(845,299)\GL(841,299)\GL(839,298)\GL(838,299)
+\GL(830,299)\GL(829,298)\GL(827,298)\GL(826,299)\GL(812,299)\GL(811,300)\GL(809,300)\GL(808,299)\GL(803,299)\GL(802,300)
+\GL(798,300)\GL(797,299)\GL(771,299)\GL(770,300)\GL(768,299)\GL(764,299)\GL(763,300)\GL(761,299)\GL(746,299)\GL(745,300)
+\GL(740,300)\GL(739,299)\GL(737,299)\GL(736,300)\GL(713,300)\GL(712,301)\GL(710,300)\GL(708,301)\GL(705,301)\GL(704,300)
+\GL(691,300)\GL(685,297)\GL(683,297)\GL(680,295)\GL(678,295)\GL(675,292)\GL(673,292)\GL(670,289)\GL(666,288)\GL(664,286)
+\GL(661,286)\GL(659,284)\GL(654,282)\GL(652,280)\GL(650,280)\GL(648,278)\GL(645,278)\GL(641,274)\GL(638,274)\GL(636,272)
+\GL(629,270)\GL(627,268)\GL(623,266)\GL(618,265)\GL(616,263)\GL(614,263)\GL(610,260)\GL(606,259)\GL(604,257)\GL(599,255)
+\GL(597,253)\GL(595,253)\GL(594,252)\GL(592,252)\GL(590,250)\GL(585,249)\GL(567,240)\GL(564,237)\GL(562,237)\GL(556,234)
+\GL(554,232)\GL(551,232)\GL(547,229)\GL(537,224)\GL(535,224)\GL(531,222)\GL(529,220)\GL(525,218)\GL(523,218)\GL(521,216)
+\GL(517,214)\GL(515,214)\GL(512,211)\GL(508,210)\GL(504,207)\GL(500,206)\GL(498,204)\GL(495,204)\GL(490,201)\GL(488,201)
+\GL(481,196)\GL(478,196)\GL(473,192)\GL(469,191)\GL(465,189)\GL(463,187)\GL(458,186)\GL(456,184)\GL(452,182)\GL(450,182)
+\GL(442,177)\GL(439,177)\GL(432,172)\GL(430,172)\GL(426,169)\GL(420,166)\GL(418,166)\GL(413,162)\GL(409,160)\GL(407,160)
+\GL(405,158)\GL(403,158)\GL(396,155)\GL(393,152)\GL(386,150)\GL(381,146)\GL(376,145)\GL(373,142)\GL(371,142)\GL(369,140)
+\GL(367,140)\GL(366,139)\GL(361,138)\GL(358,136)\GL(356,136)\GL(353,133)\GL(349,132)\GL(346,130)\GL(344,130)\GL(337,125)
+\GL(331,124)\GL(328,121)\GL(326,120)\GL(323,120)\GL(320,117)\GL(312,113)\GL(310,113)\GL(306,110)\GL(303,110)\GL(298,107)
+\GL(296,107)\GL(292,104)\GL(290,104)\GL(288,102)\GL(283,101)\GL(281,104)\GL(281,106)\GL(282,107)\GL(282,116)\GL(281,117)
+\GL(282,119)\GL(282,122)\GL(281,123)\GL(282,124)\GL(282,133)\GL(281,134)\GL(281,136)\GL(282,137)\GL(282,146)\GL(283,147)
+\GL(283,154)\GL(282,155)\GL(282,159)\GL(283,160)\GL(283,162)\GL(282,163)\GL(282,175)\GL(281,176)\GL(282,178)\GL(282,187)
+\GL(281,188)\GL(281,192)\GL(282,193)\GL(281,195)\GL(281,197)\GL(282,198)\GL(282,213)\GL(281,214)\GL(281,216)\GL(282,217)
+\GL(282,224)\GL(283,226)\GL(281,228)\GL(281,229)\GL(283,232)\GL(282,234)\GL(282,237)\GL(283,238)\GL(283,240)\GL(282,241)
+\GL(283,243)\GL(283,246)\GL(282,247)\GL(282,253)\GL(283,254)\GL(283,260)\GL(282,261)\GL(282,265)\GL(283,266)\GL(283,274)
+\GL(282,276)\GL(283,277)\GL(283,287)\GL(284,288)\GL(283,290)\GL(284,301)\GL(282,303)\GL(280,303)\GL(279,304)\GL(272,304)
+\GL(271,303)\GL(266,303)\GL(265,302)\GL(258,302)\GL(257,303)\GL(235,303)\GL(234,302)\GL(224,302)\GL(223,303)\GL(200,303)
+\GL(199,304)\GL(119,304)\GL(118,305)\GL(116,304)\GL(96,304)\GL(95,305)\GL(88,305)\GL(87,304)\GL(85,304)\GL(84,305)
+\GL(60,305)\GL(59,304)\GL(57,305)\GL(38,305)\GL(37,304)\GL(32,304)\GL(31,305)\GL(26,305)\GL(25,306)\GL(22,306)
+\GL(21,307)\GL(15,308)\GZ
+\GM(569,308)\GL(571,306)\GL(583,306)\GL(584,307)\GL(606,307)\GL(607,306)\GL(619,306)\GL(621,308)\GL(623,308)\GL(624,307)
+\GL(628,307)\GL(629,306)\GL(694,306)\GL(697,309)\GL(702,312)\GL(704,312)\GL(707,315)\GL(709,315)\GL(712,317)\GL(715,317)
+\GL(723,323)\GL(725,323)\GL(729,326)\GL(732,326)\GL(736,328)\GL(738,330)\GL(743,332)\GL(745,334)\GL(747,334)\GL(750,336)
+\GL(757,338)\GL(759,340)\GL(763,341)\GL(766,344)\GL(769,344)\GL(773,347)\GL(780,349)\GL(783,352)\GL(790,354)\GL(795,358)
+\GL(802,360)\GL(804,362)\GL(811,365)\GL(814,368)\GL(818,368)\GL(827,373)\GL(829,373)\GL(836,378)\GL(839,378)\GL(843,382)
+\GL(846,382)\GL(854,386)\GL(856,388)\GL(860,389)\GL(864,392)\GL(871,394)\GL(876,398)\GL(878,398)\GL(886,402)\GL(888,402)
+\GL(892,405)\GL(895,405)\GL(899,409)\GL(902,409)\GL(905,412)\GL(909,413)\GL(913,416)\GL(915,416)\GL(920,420)\GL(924,422)
+\GL(929,423)\GL(933,426)\GL(935,426)\GL(951,435)\GL(954,435)\GL(959,439)\GL(965,442)\GL(971,443)\GL(975,446)\GL(978,447)
+\GL(980,449)\GL(982,449)\GL(987,453)\GL(991,453)\GL(995,456)\GL(997,456)\GL(999,458)\GL(1001,458)\GL(1003,460)\GL(1007,461)
+\GL(1009,463)\GL(1012,463)\GL(1018,468)\GL(1022,469)\GL(1025,472)\GL(1027,472)\GL(1033,476)\GL(1038,477)\GL(1042,480)\GL(1045,480)
+\GL(1049,484)\GL(1052,484)\GL(1054,486)\GL(1058,488)\GL(1061,488)\GL(1064,491)\GL(1069,493)\GL(1071,495)\GL(1074,495)\GL(1078,498)
+\GL(1081,498)\GL(1083,500)\GL(1086,500)\GL(1089,503)\GL(1094,504)\GL(1096,506)\GL(1094,508)\GL(1069,508)\GL(1068,507)\GL(1063,507)
+\GL(1062,508)\GL(1060,507)\GL(1054,507)\GL(1053,508)\GL(1051,507)\GL(1037,507)\GL(1036,508)\GL(1024,508)\GL(1023,507)\GL(1021,507)
+\GL(1020,508)\GL(1017,508)\GL(1016,507)\GL(1014,507)\GL(1013,508)\GL(990,508)\GL(989,507)\GL(983,508)\GL(982,507)\GL(974,507)
+\GL(973,508)\GL(971,508)\GL(970,507)\GL(966,506)\GL(965,507)\GL(955,507)\GL(954,508)\GL(947,508)\GL(946,507)\GL(944,507)
+\GL(943,508)\GL(939,508)\GL(938,507)\GL(929,507)\GL(928,508)\GL(915,508)\GL(914,507)\GL(912,507)\GL(911,508)\GL(907,508)
+\GL(906,507)\GL(889,507)\GL(888,508)\GL(886,507)\GL(860,507)\GL(859,508)\GL(857,508)\GL(856,507)\GL(851,507)\GL(850,508)
+\GL(827,508)\GL(826,509)\GL(823,509)\GL(822,508)\GL(799,508)\GL(798,509)\GL(796,509)\GL(795,508)\GL(783,508)\GL(782,509)
+\GL(780,509)\GL(776,507)\GL(764,507)\GL(763,508)\GL(760,507)\GL(759,508)\GL(752,508)\GL(751,509)\GL(749,508)\GL(747,508)
+\GL(746,509)\GL(744,508)\GL(736,508)\GL(735,509)\GL(733,508)\GL(726,508)\GL(725,509)\GL(723,509)\GL(722,508)\GL(712,508)
+\GL(711,509)\GL(707,509)\GL(706,508)\GL(700,508)\GL(698,507)\GL(697,508)\GL(675,508)\GL(674,509)\GL(671,509)\GL(670,508)
+\GL(655,508)\GL(654,509)\GL(642,509)\GL(641,510)\GL(639,509)\GL(633,509)\GL(632,510)\GL(629,510)\GL(628,509)\GL(617,509)
+\GL(616,508)\GL(614,509)\GL(582,509)\GL(581,510)\GL(579,510)\GL(578,509)\GL(574,509)\GL(573,510)\GL(571,510)\GL(569,508)
+\GL(569,506)\GL(568,505)\GL(568,503)\GL(570,500)\GL(570,491)\GL(569,490)\GL(570,488)\GL(570,481)\GL(569,479)\GL(571,476)
+\GL(570,474)\GL(570,471)\GL(571,470)\GL(570,468)\GL(570,463)\GL(571,461)\GL(569,459)\GL(571,455)\GL(571,452)\GL(570,451)
+\GL(571,449)\GL(571,445)\GL(570,444)\GL(570,427)\GL(569,426)\GL(569,424)\GL(570,423)\GL(570,414)\GL(569,412)\GL(571,410)
+\GL(571,406)\GL(570,405)\GL(570,396)\GL(571,395)\GL(571,393)\GL(570,392)\GL(570,388)\GL(571,386)\GL(569,384)\GL(569,382)
+\GL(571,379)\GL(569,375)\GL(570,373)\GL(570,367)\GL(569,366)\GL(570,364)\GL(570,350)\GL(569,349)\GL(570,347)\GL(570,342)
+\GL(569,341)\GL(569,339)\GL(570,338)\GL(570,332)\GL(569,331)\GL(569,329)\GL(570,328)\GL(570,324)\GL(569,323)\GL(569,318)
+\GL(570,317)\GL(570,315)\GL(569,314)\GZ
+\GM(430,306)\GL(440,306)\GL(443,308)\GL(445,308)\GL(446,307)\GL(448,307)\GL(449,308)\GL(451,307)\GL(461,307)\GL(462,308)
+\GL(476,308)\GL(477,307)\GL(479,307)\GL(480,308)\GL(490,308)\GL(491,307)\GL(493,307)\GL(494,308)\GL(523,308)\GL(524,307)
+\GL(525,308)\GL(542,308)\GL(543,307)\GL(553,307)\GL(554,306)\GL(560,306)\GL(564,309)\GL(564,333)\GL(563,334)\GL(563,336)
+\GL(564,337)\GL(564,353)\GL(565,354)\GL(564,357)\GL(565,359)\GL(564,360)\GL(564,365)\GL(563,367)\GL(565,370)\GL(565,372)
+\GL(564,373)\GL(564,384)\GL(565,385)\GL(564,391)\GL(565,393)\GL(563,397)\GL(564,398)\GL(564,405)\GL(565,406)\GL(565,410)
+\GL(564,411)\GL(564,422)\GL(565,423)\GL(565,429)\GL(564,430)\GL(564,440)\GL(566,442)\GL(564,446)\GL(565,447)\GL(565,450)
+\GL(564,452)\GL(566,455)\GL(565,457)\GL(565,487)\GL(566,488)\GL(566,490)\GL(565,491)\GL(565,493)\GL(566,494)\GL(565,496)
+\GL(565,500)\GL(566,501)\GL(566,503)\GL(564,505)\GL(563,505)\GL(555,497)\GL(555,495)\GL(553,493)\GL(552,490)\GL(548,486)
+\GL(548,484)\GL(541,476)\GL(539,470)\GL(531,461)\GL(528,454)\GL(521,446)\GL(521,443)\GL(517,439)\GL(516,436)\GL(511,430)
+\GL(511,428)\GL(503,419)\GL(498,409)\GL(491,402)\GL(491,400)\GL(485,393)\GL(481,385)\GL(476,380)\GL(475,377)\GL(470,372)
+\GL(469,369)\GL(463,362)\GL(464,360)\GL(455,350)\GL(452,344)\GL(448,340)\GL(447,337)\GL(445,335)\GL(443,331)\GL(435,321)
+\GL(434,317)\GL(428,310)\GL(428,308)\GZ
+\GM(1108,505)\GL(1106,506)\GL(1103,504)\GL(1101,504)\GL(1099,502)\GL(1097,502)\GL(1095,500)\GL(1090,498)\GL(1088,496)\GL(1084,495)
+\GL(1081,492)\GL(1076,491)\GL(1071,487)\GL(1068,487)\GL(1061,482)\GL(1058,482)\GL(1056,480)\GL(1054,480)\GL(1050,476)\GL(1047,476)
+\GL(1045,474)\GL(1043,474)\GL(1041,472)\GL(1038,472)\GL(1033,467)\GL(1030,467)\GL(1029,466)\GL(1025,467)\GL(1022,463)\GL(1019,462)
+\GL(1017,460)\GL(1015,460)\GL(1013,458)\GL(1009,456)\GL(1007,456)\GL(1004,453)\GL(994,448)\GL(992,448)\GL(990,446)\GL(987,446)
+\GL(980,442)\GL(978,442)\GL(972,437)\GL(969,437)\GL(967,435)\GL(963,434)\GL(960,431)\GL(958,431)\GL(954,428)\GL(950,428)
+\GL(948,426)\GL(945,426)\GL(940,421)\GL(938,421)\GL(927,415)\GL(924,415)\GL(922,413)\GL(919,412)\GL(916,409)\GL(913,409)
+\GL(909,406)\GL(904,404)\GL(902,402)\GL(900,402)\GL(898,400)\GL(896,400)\GL(888,396)\GL(886,394)\GL(882,393)\GL(878,390)
+\GL(875,390)\GL(873,388)\GL(871,388)\GL(869,386)\GL(866,386)\GL(864,384)\GL(859,382)\GL(857,380)\GL(854,380)\GL(850,377)
+\GL(843,375)\GL(837,372)\GL(835,370)\GL(832,370)\GL(824,366)\GL(822,364)\GL(820,364)\GL(816,362)\GL(814,360)\GL(807,358)
+\GL(805,356)\GL(798,353)\GL(795,350)\GL(792,350)\GL(789,347)\GL(787,347)\GL(783,344)\GL(779,344)\GL(777,342)\GL(773,340)
+\GL(771,340)\GL(766,336)\GL(763,336)\GL(757,332)\GL(754,332)\GL(752,330)\GL(750,330)\GL(745,326)\GL(742,326)\GL(738,324)
+\GL(736,322)\GL(734,322)\GL(730,319)\GL(728,319)\GL(724,316)\GL(720,315)\GL(716,312)\GL(714,312)\GL(712,310)\GL(711,310)
+\GL(709,308)\GL(709,307)\GL(712,304)\GL(716,304)\GL(717,305)\GL(720,305)\GL(721,306)\GL(723,306)\GL(725,304)\GL(727,305)
+\GL(729,305)\GL(730,304)\GL(732,305)\GL(734,305)\GL(735,304)\GL(747,304)\GL(748,305)\GL(753,305)\GL(755,306)\GL(756,305)
+\GL(763,305)\GL(764,304)\GL(767,304)\GL(768,305)\GL(770,305)\GL(771,304)\GL(775,304)\GL(776,305)\GL(777,304)\GL(778,305)
+\GL(782,305)\GL(783,304)\GL(786,304)\GL(787,305)\GL(800,305)\GL(801,304)\GL(803,305)\GL(807,305)\GL(808,304)\GL(811,304)
+\GL(812,305)\GL(817,305)\GL(818,304)\GL(820,305)\GL(823,305)\GL(824,304)\GL(830,304)\GL(831,305)\GL(837,305)\GL(838,304)
+\GL(856,304)\GL(857,305)\GL(861,305)\GL(862,304)\GL(872,304)\GL(873,305)\GL(887,304)\GL(888,305)\GL(894,305)\GL(895,304)
+\GL(907,304)\GL(909,305)\GL(910,304)\GL(955,304)\GL(956,303)\GL(964,303)\GL(965,304)\GL(975,304)\GL(976,303)\GL(979,303)
+\GL(980,304)\GL(984,304)\GL(985,303)\GL(987,303)\GL(988,304)\GL(990,303)\GL(993,303)\GL(994,304)\GL(998,304)\GL(999,303)
+\GL(1001,304)\GL(1020,304)\GL(1021,303)\GL(1027,303)\GL(1028,304)\GL(1047,304)\GL(1048,303)\GL(1050,304)\GL(1073,304)\GL(1074,303)
+\GL(1086,303)\GL(1087,302)\GL(1089,303)\GL(1106,303)\GL(1109,307)\GL(1109,313)\GL(1108,314)\GL(1108,333)\GL(1107,334)\GL(1107,336)
+\GL(1108,337)\GL(1107,340)\GL(1109,342)\GL(1108,348)\GL(1107,349)\GL(1108,351)\GL(1108,354)\GL(1109,355)\GL(1109,357)\GL(1108,358)
+\GL(1108,370)\GL(1109,372)\GL(1108,373)\GL(1108,386)\GL(1107,387)\GL(1108,393)\GL(1109,394)\GL(1109,396)\GL(1108,397)\GL(1108,409)
+\GL(1107,410)\GL(1108,414)\GL(1109,415)\GL(1108,417)\GL(1108,429)\GL(1107,430)\GL(1107,432)\GL(1108,433)\GL(1108,454)\GL(1109,455)
+\GL(1109,457)\GL(1108,458)\GL(1108,475)\GL(1107,476)\GL(1107,481)\GL(1108,482)\GL(1108,487)\GL(1107,489)\GL(1108,490)\GL(1108,495)
+\GL(1109,496)\GL(1109,498)\GL(1108,499)\GZ
+\GM(290,117)\GL(297,125)\GL(300,131)\GL(305,137)\GL(308,144)\GL(315,152)\GL(315,154)\GL(318,157)\GL(324,167)\GL(328,171)
+\GL(330,176)\GL(335,181)\GL(337,185)\GL(337,187)\GL(339,189)\GL(339,190)\GL(345,196)\GL(345,197)\GL(348,200)\GL(348,202)
+\GL(350,204)\GL(354,211)\GL(357,214)\GL(358,217)\GL(363,222)\GL(364,226)\GL(368,230)\GL(368,232)\GL(377,243)\GL(377,245)
+\GL(380,248)\GL(383,254)\GL(393,266)\GL(396,272)\GL(402,278)\GL(402,280)\GL(404,282)\GL(406,286)\GL(416,298)\GL(416,300)
+\GL(414,302)\GL(405,302)\GL(404,303)\GL(398,303)\GL(397,302)\GL(383,302)\GL(382,303)\GL(378,303)\GL(377,302)\GL(368,302)
+\GL(367,303)\GL(365,303)\GL(364,302)\GL(354,302)\GL(353,303)\GL(350,303)\GL(349,302)\GL(346,302)\GL(345,303)\GL(342,303)
+\GL(341,302)\GL(322,302)\GL(321,303)\GL(298,303)\GL(297,304)\GL(292,304)\GL(288,301)\GL(288,250)\GL(289,249)\GL(289,247)
+\GL(288,246)\GL(288,235)\GL(289,234)\GL(289,229)\GL(288,228)\GL(288,198)\GL(287,197)\GL(287,195)\GL(289,191)\GL(288,190)
+\GL(288,179)\GL(287,178)\GL(287,176)\GL(288,175)\GL(288,157)\GL(287,156)\GL(287,152)\GL(288,151)\GL(288,145)\GL(289,144)
+\GL(288,143)\GL(288,139)\GL(287,138)\GL(288,136)\GL(288,126)\GL(287,125)\GL(288,124)\GL(287,123)\GL(288,122)\GL(287,121)
+\GZ
+\GM(293,113)\GL(295,111)\GL(297,111)\GL(300,114)\GL(304,115)\GL(307,118)\GL(310,118)\GL(312,120)\GL(314,120)\GL(322,124)
+\GL(324,126)\GL(331,128)\GL(334,131)\GL(340,132)\GL(344,134)\GL(349,138)\GL(351,138)\GL(353,140)\GL(355,140)\GL(357,142)
+\GL(359,142)\GL(363,146)\GL(365,146)\GL(370,149)\GL(374,149)\GL(378,153)\GL(382,154)\GL(385,157)\GL(387,157)\GL(391,160)
+\GL(394,160)\GL(401,164)\GL(408,166)\GL(412,169)\GL(421,173)\GL(423,175)\GL(426,175)\GL(431,179)\GL(437,180)\GL(447,187)
+\GL(451,188)\GL(456,191)\GL(458,191)\GL(465,196)\GL(468,196)\GL(470,198)\GL(472,198)\GL(475,201)\GL(479,202)\GL(481,204)
+\GL(485,206)\GL(487,206)\GL(494,210)\GL(496,210)\GL(498,212)\GL(500,212)\GL(508,217)\GL(515,219)\GL(519,223)\GL(522,223)
+\GL(524,225)\GL(528,227)\GL(530,227)\GL(534,230)\GL(536,230)\GL(538,232)\GL(542,233)\GL(561,243)\GL(563,243)\GL(566,245)
+\GL(569,245)\GL(573,247)\GL(575,249)\GL(574,251)\GL(575,252)\GL(585,257)\GL(583,255)\GL(583,254)\GL(585,253)\GL(587,255)
+\GL(589,255)\GL(591,257)\GL(595,258)\GL(602,263)\GL(606,264)\GL(610,266)\GL(612,268)\GL(614,268)\GL(623,273)\GL(626,273)
+\GL(631,277)\GL(637,278)\GL(642,282)\GL(644,282)\GL(646,284)\GL(648,284)\GL(650,286)\GL(652,286)\GL(662,292)\GL(664,292)
+\GL(671,296)\GL(673,296)\GL(675,298)\GL(675,299)\GL(674,300)\GL(671,300)\GL(670,301)\GL(632,301)\GL(631,302)\GL(629,301)
+\GL(627,302)\GL(622,302)\GL(621,301)\GL(619,302)\GL(617,302)\GL(616,301)\GL(609,302)\GL(608,301)\GL(605,301)\GL(604,302)
+\GL(586,302)\GL(585,303)\GL(583,303)\GL(582,302)\GL(580,303)\GL(564,303)\GL(562,301)\GL(560,301)\GL(557,303)\GL(551,303)
+\GL(550,302)\GL(548,302)\GL(547,303)\GL(541,303)\GL(540,302)\GL(459,302)\GL(458,303)\GL(454,303)\GL(453,302)\GL(448,302)
+\GL(447,303)\GL(445,303)\GL(444,302)\GL(441,303)\GL(439,302)\GL(438,303)\GL(436,303)\GL(435,302)\GL(432,302)\GL(431,303)
+\GL(425,303)\GL(418,296)\GL(415,290)\GL(408,281)\GL(403,272)\GL(400,269)\GL(394,259)\GL(391,256)\GL(387,248)\GL(378,237)
+\GL(376,232)\GL(370,226)\GL(370,224)\GL(368,222)\GL(365,216)\GL(360,211)\GL(360,209)\GL(358,207)\GL(356,203)\GL(353,200)
+\GL(347,190)\GL(336,176)\GL(335,173)\GL(333,171)\GL(331,167)\GL(325,160)\GL(324,157)\GL(317,148)\GL(317,146)\GL(311,140)
+\GL(310,137)\GL(303,128)\GL(301,124)\GL(298,121)\GL(298,119)\GZ
+}
+\node[inner sep=0pt,font=\fontsize{10}{10}\selectfont] at (282.5,50.0) {\scalebox{7.0}{$C$}};
+\node[inner sep=0pt,font=\fontsize{10}{10}\selectfont] at (286.0,349.0) {\scalebox{7.2}{$\gamma$}};
+\node[inner sep=0pt,font=\fontsize{10}{10}\selectfont] at (553.0,274.0) {\scalebox{4.7}{$\beta$}};
+\node[inner sep=0pt,font=\fontsize{10}{10}\selectfont] at (1108.0,267.5) {\scalebox{6.7}{$\alpha$}};
+\node[inner sep=0pt,font=\fontsize{10}{10}\selectfont] at (324.0,241.0) {\scalebox{6.3}{$1$}};
+\node[inner sep=0pt,font=\fontsize{10}{10}\selectfont] at (442.0,231.5) {\scalebox{6.3}{$2$}};
+\node[inner sep=0pt,font=\fontsize{10}{10}\selectfont] at (522.0,376.0) {\scalebox{6.3}{$1$}};
+\node[inner sep=0pt,font=\fontsize{10}{10}\selectfont] at (725.5,416.0) {\scalebox{6.3}{$3$}};
+\node[inner sep=0pt,font=\fontsize{10}{10}\selectfont] at (978.0,369.0) {\scalebox{6.3}{$1+2$}};
+\node[inner sep=0pt,font=\fontsize{10}{10}\selectfont] at (557.5,554.5) {\scalebox{7.0}{$B$}};
+\node[inner sep=0pt,font=\fontsize{10}{10}\selectfont] at (1106.0,552.0) {\scalebox{7.0}{$A$}};
+\end{tikzpicture}}%
+}
+\end{center}
+
+Mir fehlt jetzt die Zeit, alles ganz lehrbuchgerecht aufzuschreiben, aber das Gesagte wird genügen, um den Kern des synthetischen Beweises zu \mbox{zeigen. \mbox{.\,.\,.}}
+
+\medskip
+
+\Needspace{7\baselineskip}
+\begin{center}
+BEMERKUNG.
+\end{center}
+
+\textsc{Gauss} hat sich den vorstehenden Beweis auch in einem Notizbuch unter demselben Titel notiert, unter dem hier die Briefauszüge stehen. Genau derselbe Beweis war schon 1836 von \textsc{Lobatschewski} in \S\,68 der Abhandlung \gausscyr{Новыя начала геометріи} (Neue Anfangsgründe der Geometrie) gegeben worden.
+
+\par\nobreak\begin{flushright}
+\textsc{Stäckel}.
+\end{flushright}
+%
+%% ---- begin native302.tex (inlined; the line after its last line continues the line that input it)
+\par\Needspace{10\baselineskip}\medskip
+\pdfbookmark[1]{Zu Möbius’ baryzentrischem Kalkül}{de08-div-302-0}\SourceLeaf{302}
+\begin{center}
+\textbf{[ZU MÖBIUS’ BARYZENTRISCHEM KALKÜL.]}
+
+\medskip
+
+[I.]
+\end{center}
+
+\begin{center}\textsc{Gauss} an \textsc{Schumacher}. Göttingen, 12. Mai 1843.\end{center}
+
+Ich schulde Ihnen, mein teuerster Freund, noch meinen Dank für mehrere Ihrer Briefe und sonstige
+interessante Mitteilungen. Sie dürfen aber nicht zu genau mit
+mir rechnen. Seit 4---6 Wochen bin ich, anfangs durch zufällige Umstände, in einige
+mathematische Spekulationen hineingezogen worden, in denen mich neue Aussichten immer wieder in
+andere Richtungen gelenkt haben und ich vieles erreicht, vieles verfehlt habe. Bei einem
+solchen Umhertreiben ist man (oder bin ich wenigstens) fast unfähig, sich auf irgendwelche
+anderen Gegenstände einzulassen. So ist besonders in meiner Korrespondenz sehr viel liegen geblieben.
+Bei jenen Spekulationen ging es größtenteils weniger um neue Dinge als um die Durchführung
+meiner eigenen Methoden, zuletzt unter anderem bei mehreren Fragen zu den
+Kegelschnitten. Dabei ist mir wieder eingefallen, dass ich vor einem halben
+Jahrhundert, als ich zum ersten Mal \textsc{Newtons} Principia las, manches unbefriedigend
+fand, namentlich auch seine an sich herrlichen Sätze über die Kegelschnitte.
+Doch las ich immer mit dem Gefühl, durch das Gelernte nicht Herr der Sache
+zu werden. Besonders quälte mich die Gerade, mit deren Hilfe ein Kegelschnitt
+beschrieben werden kann. \textsc{Newton} löst die Aufgabe, durch 5 Punkte $A$, $B$,
+$C$, $D$, $E$ einen Kegelschnitt zu legen, indem er zuerst mithilfe der vier
+%% ---- begin native303.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{303}Punkte $A$, $B$, $C$, $D$ (ich verwende hier meine eigene Bezeichnung, da ich \textsc{Newtons}
+in diesem Fall für unhandlich halte) einen Punkt $\delta$ jener Geraden
+sucht und dann mithilfe von $A$, $B$, $C$, $E$ einen anderen Punkt $\varepsilon$ jener
+Geraden. Damit ist die Gerade selbst der Lage nach gegeben. Für jeden anderen
+Punkt auf ihr, $\mu$, liefert seine Konstruktion einen entsprechenden
+Punkt $M$ auf dem Kegelschnitt. Er lässt den Winkel $BAC$ (mit unbestimmter Schenkellänge)
+um $A$ rotieren und hält die Stellung fest, in der $AB$ durch $\mu$ geht. Dann muss $AC$
+durch $M$ gehen. Dreht sich ebenso der Winkel $ABC$ um $B$, so muss, wenn
+$BA$ durch $\mu$ geht, auch $BC$ durch $M$ gehen. Diese Konstruktion ist
+überaus elegant, aber Herr der Sache ist man erst, wenn man
+alle anderen Fragen zu dieser magischen Geraden beantworten kann.
+Namentlich will man wissen, in welchen Beziehungen diese Gerade zu den Elementen des
+Kegelschnitts steht und ob sich diese Elemente selbst mit Leichtigkeit aus der Lage jener
+Geraden und der Lage von $A$, $B$, $C$ ableiten lassen. Manches dieser Art kann
+ich jetzt recht elegant ausführen. Ich weiß aber nicht, ob ich das Ganze selbst
+durchführen kann, da mich andere Geschäfte zwingen, abzubrechen.
+
+\mbox{.\,.\,.\,.\,.\,.\,.} Früher haben Sie sich, wenn ich mich nicht irre, viel mit den Kegelschnitten
+beschäftigt und gewiss viel mehr darüber gelesen als ich. Sie führen zum Beispiel schon in
+Monatliche Correspondenz, 1810 November, S. 508, einen eleganten Satz über die Ellipse
+aus einem Buch\HistoricalNote{[*)]}{[*)}{\textsc{Puissant}, Recueil de diverses propositions de géométrie. Paris 1801.
+Vgl. auch Bd. IV, S. 396.]} an, das ich bisher noch nicht angesehen habe, obwohl unsere Bibliothek es
+vermutlich besitzt. Wegen historischer Hinweise kann man also wohl zuerst bei Ihnen nachfragen.
+Kennen Sie eine elegante Konstruktion, um den \textls{Mittelpunkt}
+eines Kegelschnitts aus 5 seiner Punkte --- \textls{ohne alle überflüssigen Umwege} --- zu
+finden? Schwer wird es gewiss nicht sein, aber gerade diese Herleitung habe ich noch
+nicht \mbox{ausgeführt. .\,.\,.\,.\,.\,.\,.}
+%
+%% ---- begin native304.tex (inlined; the line after its last line continues the line that input it)
+\par\Needspace{6\baselineskip}
+\SourceLeaf{304}\begin{center}\textsc{Gauss} an \textsc{Schumacher}. Göttingen, 15. Mai 1843.\end{center}
+
+Ich füge meinem letzten Brief an Sie, mein teuerster Freund, noch ein paar Worte
+hinzu, um einem Buch gerecht zu werden, das ich bisher, zum
+Teil infolge eines vor zwanzig Jahren von Ihnen (freilich ganz unschuldig)
+veranlassten Umstands, weniger beachtet habe, als es verdient.
+
+Sie erinnern sich vielleicht noch, dass Sie mir damals in Ihrem Haus eine an sich
+recht elegante geometrische Aufgabe von \textsc{Möbius} vorlegten, für die ich
+fast augenblicklich eine Lösung niederschrieb, die nichts zu wünschen übrig ließ. Infolge
+dieses Vorfalls hatte ich das Buch von \textsc{Möbius}, barycentrischer Calcul, in
+dessen Vorrede jene Aufgabe ebenfalls erwähnt wurde, mit einer Art Vorurteil zur
+Hand genommen. Ich zweifelte nämlich, ob es die Mühe wert sei, sich ein recht geschickt
+erdachtes Rechenverfahren anzueignen, wenn sich damit nichts leisten
+ließe, was sich ohne dieses Verfahren nicht ebenso leicht leisten lässt. Ich hatte deshalb das
+Buch --- zumal ich es in einer Zeit erhielt, in der mich andere Dinge ganz
+in Anspruch nahmen --- zunächst ohne große Erwartungen beiseitegelegt
+und später, wie es mir mit manchem ergangen ist, völlig vergessen.
+
+In den allerletzten Tagen (genauer gesagt gestern) fiel mir das Buch zufällig in die
+Hände. Ich stellte bald mit großem Vergnügen fest, dass darin die Quintessenz der
+Lehre von den Kegelschnitten auf knappstem Raum zusammengefasst ist und dass gerade sein
+baryzentrischer Kalkül auf dem einfachsten Weg zur Lösung aller einschlägigen
+Aufgaben führt. Beim Blättern fand ich darin auch manches andere Interessante,
+zum Beispiel den schönen Satz von \textsc{Mac Laurin} und \textsc{Brackenridge},
+der mir entweder unbekannt geblieben war oder den ich wieder vergessen hatte. Mit
+seiner Hilfe lässt sich die Aufgabe, durch 5 gegebene Punkte einen Kegelschnitt zu legen, so
+elegant lösen.
+%
+%% ---- begin native305.tex (inlined; the line after its last line continues the line that input it)
+\par\SourceLeaf{305}
+\indent Überhaupt verhält es sich mit allen solchen neuen Kalkülen so, dass man durch sie
+nur leisten kann, was auch ohne sie zu leisten wäre. Der Vorteil ist aber,
+dass, wenn ein solcher Kalkül dem innersten Wesen häufig wiederkehrender
+Bedürfnisse entspricht, jeder, der ihn sich ganz angeeignet hat, auch ohne die
+gleichsam unbewussten Eingebungen des Genies, die niemand \textls{erzwingen} kann, die betreffenden
+Aufgaben lösen kann, und zwar selbst in so verwickelten Fällen gleichsam mechanisch,
+in denen ohne eine solche Hilfe auch das Genie ohnmächtig wird. So ist es mit
+der Erfindung der Buchstabenrechnung überhaupt, so war es mit der Differenzialrechnung,
+und so ist es auch (wenn auch in begrenzteren Bereichen) mit \textsc{Lagranges}
+Variationsrechnung, mit meiner Kongruenzenrechnung und mit \textsc{Möbius}' Kalkül. Es
+werden durch solche Konzeptionen unzählige Aufgaben, die sonst vereinzelt stehen und
+jedes Mal neue Anstrengungen (kleinere oder größere) des Erfindungsgeistes erfordern,
+gleichsam zu einem organischen Reich. \mbox{.\,.\,.\,.\,.\,.\,.\,.\,.}
+
+\Needspace{9\baselineskip}\begin{center}
+\medskip
+
+[II.]
+
+\textbf{[DER BARYZENTRISCHE KALKÜL UND DER RESULTANTENKALKÜL.]}
+
+[1.]
+\end{center}
+
+Der baryzentrische Kalkül findet sein Gegenstück in einem anderen (vermutlich noch
+umfassenderen) Kalkül, den man Resultantenkalkül nennen könnte. Der erste befasst
+sich mit Punkten, in denen man schwere Massen voraussetzt. Der zweite würde
+Linien zum Gegenstand haben, auf denen Kräfte wirken. Sind $a$, $b$, $c$,
+$d$ usw. solche Linien, auf denen jeweils in einer bestimmten Richtung Kräfte wirken, die
+den Zahlen $\alpha$, $\beta$, $\gamma$, $\delta$ usw. proportional sind, so würde
+die Gleichung
+
+\[
+\alpha a + \beta b + \gamma c + \delta d + \text{usw.} = 0
+\]
+\noindent bedeuten, dass sich diese Kräfte gegenseitig im Gleichgewicht halten.
+%
+%% ---- begin native306.tex (inlined; the line after its last line continues the line that input it)
+\par\Needspace{5\baselineskip}
+\SourceLeaf{306}\begin{center}
+[2.]
+\end{center}
+
+Wenn $B, C$ zwei Punkte auf $a$ sind, kann man ohne Weiteres $B - C = ai$ setzen.
+
+\Needspace{5\baselineskip}\begin{center}
+[3.]
+\end{center}
+
+Die Hauptfrage ist nun, welche Kräfte man im baryzentrischen Kalkül an den Eckpunkten oder im Resultantenkalkül an den Seiten des Pentagons ansetzen muss, damit zwischen ihnen und ihren Äquivalenten am inneren Pentagon möglichst einfache Verhältnisse bestehen.
+
+\Needspace{5\baselineskip}\begin{center}
+[4.]
+\end{center}
+
+Die Kollinearität zweier Systeme aus Punkten oder Geraden lässt sich wohl am treffendsten so definieren, dass sich immer zwischen je 5 Punkten (Geraden) des einen Systems und den 5 entsprechenden des anderen dieselbe lineare Gleichung aufstellen lässt.
+
+\Needspace{5\baselineskip}\begin{center}
+[5.]
+\end{center}
+
+Das Charakteristische der Kollineation lässt sich wohl am einfachsten so ausdrücken.
+
+Es seien $A, B.\,.\,.$ Geraden und $P,Q.\,.\,.$ Punkte, alle im selben System, denen im anderen die Geraden $a,b.\,.\,.$ und die Punkte $p,q.\,.\,.$ entsprechen. Bezeichnet man nun mit $PA$ den (senkrechten) Abstand des Punktes $P$ von der Geraden $A$, so gilt allgemein
+\[
+\frac{PA.QB.pb.qa}{pa.qb.PB.QA} = 1.
+\]
+%
+%% ---- begin native307.tex (inlined; the line after its last line continues the line that input it)
+\par\Needspace{8\baselineskip}
+\pdfbookmark[1]{Stäckels Bemerkungen}{de08-div-307-0}\SourceLeaf{307}\begingroup\small
+\begin{center}
+BEMERKUNGEN.
+\end{center}
+
+Die Notiz \emph{Zur Theorie der Kegelschnitte} bezieht sich auf die im Brief vom 12. Mai 1843 erwähnten Untersuchungen. Sie ist aus dem Nachlass in der folgenden Abteilung Verwendung complexer Grössen für die Geometrie auf S. 341 bis 344 dieses Bandes abgedruckt.
+
+\textsc{Gauss}' Lösung der von \textsc{Möbius} gestellten geometrischen Aufgabe hat \textsc{Schumacher} in den Astronomischen Nachrichten Nr. 42, 1823 November, veröffentlicht. Sie ist in Bd. IV, S. 406---407, wieder abgedruckt.
+
+Die Notiz [II] steht auf einem einzelnen Blatt. Sie stammt wahrscheinlich aus derselben Zeit wie die unter [I] abgedruckten Briefstellen. \textsc{Gauss} hat den baryzentrischen Kalkül, wie unter [3] angedeutet, insbesondere auf die Theorie des Fünfecks angewandt. Die betreffenden Entwicklungen, die mit dem Pentagramma mirificum zusammenhängen, findet man unter dem Titel \emph{Weitere Fragmente über das Pentagramma mirificum}, Nr. 11, S. 109 bis 111 dieses Bandes (vgl. auch die zugehörigen Bemerkungen \textsc{Frickes}, S. 117). Hinzuweisen ist auch auf die Notiz \emph{Beziehung der Raumverhältnisse auf ein gegebenes Tetraeder}, Bd. II, S. 307 bis 308. Sie stammt wahrscheinlich schon aus dem Juli 1831.
+
+\par\nobreak\begin{flushright}
+\textsc{Stäckel}.
+\end{flushright}
+\par\endgroup
+%

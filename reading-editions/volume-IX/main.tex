@@ -1,0 +1,142 @@
+% Carl Friedrich Gauss, Werke, volume IX (1903): Geodesy, continuing volume IV. Reading edition in the original language, English and modern German.
+% Run pdflatex on main.tex until the references and page numbers settle (four or five runs). https://github.com/KokunoYumeto/gauss-collected-works/tree/main/reading-editions
+\documentclass[11pt,oneside,openany]{book}
+\usepackage[a4paper,margin=20mm,headheight=20pt]{geometry}
+\usepackage[X2,LGR,T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage[latin,ngerman,english]{babel}
+% Greek letters in running text (such as the polytonic quotation in VI) in the LGR Greek fonts; T1 stays the default
+\usepackage{textalpha}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{longtable}
+\usepackage{pdflscape}
+\usepackage{tikz}
+\usepackage{graphicx}
+\usepackage[protrusion=false,expansion=false]{microtype}
+\usepackage{xcolor}
+\usepackage[unicode,colorlinks=true,linkcolor={blue!50!black},urlcolor={blue!50!black},bookmarksnumbered=false,bookmarksopen=true,bookmarksopenlevel=-1,pdfpagemode=UseOutlines,hypertexnames=false,hyperfootnotes=false]{hyperref}
+\usepackage[user,abspage]{zref}
+\newcommand{\DepositEntry}[3]{\par\noindent\ifnum#1<0 \medskip\textbf{\hyperlink{#3}{#2}}\else\hspace*{1.6em}\hyperlink{#3}{#2}\fi\dotfill\zref[abspage]{#3}\par}
+\hypersetup{pdftitle={Carl Friedrich Gauss, Collected Works (Werke), Volume IX (1903). Geodesy, Continuation of Volume IV. AI-transcribed German and Latin with English and modern German AI translations},pdfauthor={Carl Friedrich Gauss}}
+\setlength{\emergencystretch}{6em}\tolerance=2000\relax
+\newcommand{\EdPrefix}{}
+% a bookmark name built from an argument such as 358.\ 359 must not keep the control space (it breaks main.out):
+% the name is expanded with \ and ~ as hyphens; the bookmark's title is not touched
+% (\NewCommandCopy, not \let: hyperref's \pdfbookmark has an optional argument, so \let would copy only its outer
+% shell, which calls the inner macro by name; the \renewcommand below replaces that inner macro, and the wrapper
+% would then call itself forever: every compile of 7 Dec 21:0x-21:4x UTC hung that way)
+\makeatletter\NewCommandCopy\Gauss@pdfbookmark\pdfbookmark\renewcommand*{\pdfbookmark}[3][0]{\begingroup\def\ {-}\def~{-}\let\protect\@empty\edef\x{\endgroup\noexpand\Gauss@pdfbookmark[#1]{\unexpanded{#2}}{#3}}\x}\makeatother
+% an edition's \newcommand or \renewcommand, inside its part: undefine the name, then define it as the edition does
+\makeatletter\newcommand{\GaussNewcommand}{\@ifstar{\Gauss@nc{*}}{\Gauss@nc{}}}\def\Gauss@nc#1#2{\let#2\@undefined\newcommand#1{#2}}\makeatother
+\providecommand{\BookRunningTitle}{}
+\makeatletter\@ifpackageloaded{graphicx}{}{\usepackage{graphicx}}\@ifpackageloaded{microtype}{}{\usepackage{microtype}}\@ifpackageloaded{adjustbox}{}{\usepackage{adjustbox}}\makeatother
+% fontspec's letter spacing (\addfontfeatures{LetterSpace=10 or 12}, headings in III and VI) as microtype's
+\providecommand{\addfontfeatures}[1]{\lsstyle}\providecommand{\addfontfeature}[1]{\lsstyle}
+%% Unicode values for extensible mathematical symbols in Latin Modern.
+\pdfglyphtounicode{tfm:lmex10/parenleftbig}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightbig}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftbig}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightbig}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftbig}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightbig}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalbig}{221A}
+\pdfglyphtounicode{tfm:lmex10/parenleftBig}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightBig}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftBig}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightBig}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftBig}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightBig}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalBig}{221A}
+\pdfglyphtounicode{tfm:lmex10/parenleftbigg}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightbigg}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftbigg}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightbigg}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftbigg}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightbigg}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalbigg}{221A}
+\pdfglyphtounicode{tfm:lmex10/parenleftBigg}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightBigg}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftBigg}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightBigg}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftBigg}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightBigg}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalBigg}{221A}
+\pdfglyphtounicode{tfm:lmex10/summationtext}{2211}
+\pdfglyphtounicode{tfm:lmex10/producttext}{220F}
+\pdfglyphtounicode{tfm:lmex10/integraltext}{222B}
+\pdfglyphtounicode{tfm:lmex10/summationdisplay}{2211}
+\pdfglyphtounicode{tfm:lmex10/productdisplay}{220F}
+\pdfglyphtounicode{tfm:lmex10/integraldisplay}{222B}
+\pdfglyphtounicode{tfm:lmex10/tildewide}{0303}
+\pdfglyphtounicode{tfm:lmex10/vextendsingle}{23D0}
+\pdfglyphtounicode{tfm:lmex10/vextenddouble}{2016}
+\pdfglyphtounicode{tfm:lmex10/radicalbt}{23B7}
+\pdfglyphtounicode{tfm:lmex10/radicaltp}{250C}
+\pdfglyphtounicode{tfm:lmex10/radicalvertex}{2502}
+\pdfglyphtounicode{tfm:lmex10/bracehtipdownleft}{256D}
+\pdfglyphtounicode{tfm:lmex10/bracehtipdownright}{256E}
+\pdfglyphtounicode{tfm:lmex10/bracehtipupleft}{2570}
+\pdfglyphtounicode{tfm:lmex10/bracehtipupright}{256F}
+\usepackage{array,longtable,needspace}
+\input{navigation}
+\begin{document}
+\frontmatter\pagenumbering{arabic}
+\pdfbookmark[-1]{Title page}{deposit-title}
+\input{gauss_werke_09_about}
+\clearpage
+\markboth{}{}
+\renewcommand{\EdPrefix}{orig-}\gdef\GPlang{orig}\gdef\GPedition{Original}
+\pdfbookmark[-1]{Part I. Original text}{orig-edition}
+\hypertarget{part-orig}{}\zlabel{part-orig}
+\begingroup
+\input{gauss_werke_09_original}
+\clearpage
+\endgroup
+\clearpage
+\markboth{}{}
+\renewcommand{\EdPrefix}{en-}\gdef\GPlang{en}\gdef\GPedition{English}
+\pdfbookmark[-1]{Part II. English translation}{en-edition}
+\hypertarget{part-en}{}\zlabel{part-en}
+\begingroup
+\input{gauss_werke_09_english}
+\clearpage
+\endgroup
+\clearpage
+\markboth{}{}
+\renewcommand{\EdPrefix}{de-}\gdef\GPlang{de}\gdef\GPedition{Deutsch}
+\pdfbookmark[-1]{Part III. Modern German translation}{de-edition}
+\hypertarget{part-de}{}\zlabel{part-de}
+\begingroup
+\input{gauss_werke_09_german}
+\clearpage
+\endgroup
+\clearpage
+\begingroup\markboth{}{}\thispagestyle{empty}
+\pdfbookmark[-1]{Terminology and notation}{reading-key}\gdef\GPedition{Glossary}\hypertarget{editorial-end}{}\zlabel{editorial-end}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}\normalfont\normalsize\raggedright
+{\small\scshape Editorial appendix\par}\medskip
+{\LARGE\bfseries Terminology and notation\par}\medskip
+
+An azimuth gives a direction in the local horizontal plane. Before comparing two station lists, identify the reference meridian and the sense in which each list counts angles.\par\medskip
+Each headword is followed by its English and present-day German equivalents. Numbers link to sources. Italic links return to the terms.\par\smallskip
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-1}{}}\textbf{Triangulation}\enspace{\footnotesize [\hyperlink{gl-ref-1}{1},~\hyperlink{gl-ref-2}{2}]}\par triangulation\enspace\textperiodcentered\enspace\textit{Triangulation}\par
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-2}{}}\textbf{Azimuth}\enspace{\footnotesize [\hyperlink{gl-ref-1}{1},~\hyperlink{gl-ref-5}{5}]}\par azimuth\enspace\textperiodcentered\enspace\textit{Azimut}\par
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-3}{}}\textbf{Methode der kleinsten Quadrate}\enspace{\footnotesize [\hyperlink{gl-ref-3}{3},~\hyperlink{gl-ref-4}{4}]}\par method of least squares\enspace\textperiodcentered\enspace\textit{Methode der kleinsten Quadrate}\par
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-4}{}}\textbf{Normalgleichung}\enspace{\footnotesize [\hyperlink{gl-ref-3}{3},~\hyperlink{gl-ref-4}{4}]}\par normal equation\enspace\textperiodcentered\enspace\textit{Normalgleichung}\par
+\medskip{\small\bfseries Reading the notation\par}\smallskip
+\begingroup\small
+The raised zeros in \(f^0,g^0,h^0,k^0\) label approximate values to which corrections are to be applied. Here \(f,g\) are the two collimation errors, \(h\) is the latitude difference and \(k\) is the true zenith distance of the star at Göttingen.\par\smallskip
+{\footnotesize Source. \hyperlink{results-art-5}{Results, Art.~5, p.~33} in the original text.\par}
+\endgroup
+\medskip{\small\bfseries Further reading\par}\smallskip\footnotesize
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-1}{}}\makebox[1.7em][l]{[1]}\href{https://geodesy.noaa.gov/PUBS_LIB/Geodesy4Layman/geo4lay.pdf}{NOAA, Geodesy for the Layman}\hfill \hyperlink{gl-term-1}{\textit{triangulation}}\enspace/\enspace \hyperlink{gl-term-2}{\textit{azimuth}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-2}{}}\makebox[1.7em][l]{[2]}\href{https://www.spektrum.de/lexikon/kartographie-geomatik/triangulation/4987}{Spektrum, Triangulation}\hfill \hyperlink{gl-term-1}{\textit{triangulation}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-3}{}}\makebox[1.7em][l]{[3]}\href{https://encyclopediaofmath.org/wiki/Least_squares\%2C_method_of}{Encyclopedia of Mathematics, Least squares}\hfill \hyperlink{gl-term-3}{\textit{least squares}}\enspace/\enspace \hyperlink{gl-term-4}{\textit{normal equation}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-4}{}}\makebox[1.7em][l]{[4]}\href{https://cvg.cit.tum.de/_media/teaching/ws2016/numerics/in0019-04_qr.pdf}{TU München, Methode der kleinsten Quadrate}\hfill \hyperlink{gl-term-3}{\textit{least squares}}\enspace/\enspace \hyperlink{gl-term-4}{\textit{normal equation}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-5}{}}\makebox[1.7em][l]{[5]}\href{https://www.spektrum.de/lexikon/kartographie-geomatik/azimut/369}{Spektrum, Azimut}\hfill \hyperlink{gl-term-2}{\textit{azimuth}}\par\smallskip
+\vfill\smallskip\footnotesize AI-produced editorial glossary, corrections and typesetting by Codex (OpenAI GPT-6.3 Astra, reasoning effort max).\par
+\clearpage\endgroup
+\end{document}

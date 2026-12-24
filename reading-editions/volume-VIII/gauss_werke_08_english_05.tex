@@ -1,0 +1,710 @@
+% Publisher’s notice, from translations/volume_VIII/english/parts/05_wahrscheinlichkeit/source.tex. See the edition notice for scope and credits.
+%% the edition's own definitions, from its preamble, set inside its part
+\GaussNewcommand{\SourceLeaf}[1]{\hypertarget{native-#1}{}}
+\GaussNewcommand{\BareRoot}[1]{\mathord{\surd}#1}
+\setlength{\parindent}{1.2em}
+\setlength{\emergencystretch}{1.4em}
+\widowpenalty=10000\clubpenalty=10000\raggedbottom
+\GaussNewcommand{\HistoricalNote}[3]{\begingroup\GaussNewcommand{\thefootnote}{#1}\footnotemark\GaussNewcommand{\thefootnote}{#2}\footnotetext{#3}\endgroup}
+\makeatletter
+\long\def\@makefntext#1{\parindent1em\noindent\hb@xt@2.4em{\hss\@thefnmark\ }#1}
+\makeatother
+\providecommand{\SourceUncertain}[2]{#1}
+\GaussNewcommand{\SourceLeaf}[1]{\GPleaf{\GPlang}{#1}}
+
+%% the text
+
+%% ---- begin native138.tex (inlined; the line after its last line continues the line that input it)
+\pdfbookmark[0]{Probability theory}{en05-div-138-0}\hypertarget{en05-div-138-0}{}\zlabel{en05-div-138-0}\SourceLeaf{138}
+\thispagestyle{empty}
+\vspace*{.27\textheight}
+\begin{center}
+{\Large THEORY OF PROBABILITY.}\par\bigskip
+SUPPLEMENTS TO VOLUME IV.
+\end{center}
+\clearpage
+%
+%% GDZ scan leaf 139 is blank in the 1900 volume.
+%% ---- begin native140.tex (inlined; the line after its last line continues the line that input it)
+\pdfbookmark[1]{Posthumous papers and correspondence I}{en05-div-140-0}\SourceLeaf{140}
+\begin{center}
+POSTHUMOUS PAPERS AND CORRESPONDENCE.
+\end{center}
+
+\begin{center}
+[I.]
+\end{center}
+
+\begin{center}
+[A PROBLEM IN THE THEORY OF PROBABILITY.]
+\end{center}
+
+\bigskip
+\hrule
+\bigskip
+
+Let $\mu$ be the probability of a particular outcome $E$ in a
+single trial. Then $1-\mu$ is the probability that this
+outcome fails to occur.
+
+The probability that, among $n$ independent trials, $k$
+produce the outcome $E$ is
+
+\[
+\frac{n(n-1)(n-2)....(n-k+1)}{1.2.3....k}(1-\mu)^{n-k}\mu^k = \varphi k.
+\]
+
+\begin{center}
+\small\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lllllcl}
+The & mean & value & of & $k$ & is & $n\mu$, \\
+» & » & » & » & $k(k-1)$ & » & $n(n-1)\mu\mu$, \\
+» & » & » & » & $k(k-1)(k-2)$ & » & $n(n-1)(n-2)\mu^3$, \\
+\multicolumn{7}{c}{and\,so\,on}\\
+» & » & » & » & $(k-n\mu)^2$ & » & $n\mu(1-\mu)$. \\
+\end{tabular}
+\end{center}
+
+\bigskip
+\hrule
+%
+%% ---- begin native141.tex (inlined; the line after its last line continues the line that input it)
+
+\par\Needspace{11\baselineskip}\medskip
+\pdfbookmark[1]{II. Problem}{en05-div-141-0}\SourceLeaf{141}
+\begin{center}
+[II.]
+\end{center}
+
+\begin{center}
+PROBLEM.
+\end{center}
+
+\bigskip
+\hrule
+\bigskip
+
+There are $p$ positions among which $m$ objects are distributed
+entirely at random. For each object, each position is assumed to have
+the same probability.
+
+We denote the probability that the number of positions thus occupied is $= m-n$
+by $(m,n)$ and set $\dfrac{1}{p}=x$.
+
+
+Then we have
+
+\[
+\begin{array}{l}
+(2,0) = 1-x \\
+(2,1) = x \\
+(3,0) = (1-x)(1-2x) \\
+(3,1) = 3x(1-x) \\
+(3,2) = xx \\
+(4,0) = (1-x)(1-2x)(1-3x) \\
+(4,1) = 6x(1-x)(1-2x) \\
+(4,2) = 7xx(1-x) \\
+(4,3) = x^3 \\
+(5,0) = (1-x)(1-2x)(1-3x)(1-4x) \\
+(5,1) = 10x(1-x)(1-2x)(1-3x) \\
+(5,2) = 25xx(1-x)(1-2x) \\
+(5,3) = 15x^3(1-x) \\
+(5,4) = x^4.
+\end{array}
+\]
+\begin{center}
+Coefficients for the following values\\
+of $m$:
+
+\smallskip
+\begin{tabular}{c||c|c|c|c|c}
+$n$ & 5 & 6 & 7 & 8 & 9 \\ \hline\hline
+0 & 1 & 1 & 1 & 1 & 1 \\ \hline
+1 & 10 & 15 & 21 & 28 & 36 \\ \hline
+2 & 25 & 65 & 140 & 266 & 462 \\ \hline
+3 & 15 & 90 & 350 & 1050 & 2646 \\ \hline
+4 & 1 & 31 & 301 & 1701 & 6951 \\ \hline
+5 & & 1 & 63 & 966 & 7770 \\ \hline
+6 & & & 1 & 127 & 3025 \\ \hline
+7 & & & & 1 & 255 \\ \hline
+8 & & & & & 1 \\
+\end{tabular}
+
+\end{center}
+%
+%% ---- begin native142.tex (inlined; the line after its last line continues the line that input it)
+
+\par\Needspace{7\baselineskip}
+\SourceLeaf{142}
+The mean value of $n$ [for $m=5$ and $6$] is
+
+\[
+(5,1)+2(5,2)+3(5,3)+4(5,4)
+\]
+\[
+= 10x-10xx+5x^3-x^4,
+\]
+\[
+(6,1)+2(6,2)+3(6,3)+4(6,4)+5(6,5)
+\]
+\[
+= 15x-20xx+15x^3-6x^4+x^5
+\]
+
+and in general
+
+\[
+(m,1)+2(m,2)+3(m,3)+\cdots = \frac{(1-x)^m-(1-mx)}{x}.
+\]
+
+Denote the numerical coefficients as follows. For example, for $(8,5)$ use
+$C^{8.5}$. Then, for\,example, $3C^{8.5}+C^{8.6}=C^{9.6}$,
+[and in general
+
+\[
+(m-n)C^{m.n}+C^{m.n+1}=C^{m+1.n+1}.
+\]
+
+Further,] in general
+
+\[
+(m-n)x(m,n)+(1-(m-n-1)x)(m,n+1)=(m+1,n+1).
+\]
+
+It follows readily, on setting
+
+\[
+(m,1)+2(m,2)+3(m,3)+4(m,4)+\cdots = S_m
+\]
+
+and recalling that
+
+\[
+(m,0)+(m,1)+(m,2)+(m,3)+\cdots = 1
+\]
+
+that
+
+\[
+S_{m+1} = (1-x)S_m+mx,
+\]
+
+and from this we obtain the value given above
+
+\[
+\frac{(1-x)^m-(1-mx)}{x}.
+\]
+
+\bigskip
+\hrule
+%
+%% ---- begin native143.tex (inlined; the line after its last line continues the line that input it)
+
+\par\Needspace{11\baselineskip}\medskip
+\pdfbookmark[1]{III. On the discovery of the method of least squares}{en05-div-143-0}\SourceLeaf{143}
+\begin{center}
+[III.]
+
+{[ON THE HISTORY OF THE DISCOVERY OF THE METHOD OF\\
+LEAST SQUARES.]}
+\end{center}
+
+\begin{center}
+Allgemeine Geographische Ephemeriden. Edited by F.\ \textsc{von Zach}.\\
+Fourth volume. 4th issue. October 1799. P.\,378. Weimar, 1799.
+\end{center}
+
+Allow me to report a misprint noticed in the July issue\ of the A.\,G.\,E. On p.\,xxxv of the introduction, in the value given for the arc between the Panthéon and Évaux, for 76545,74 read 76145,74. The sum is correct, and the error can lie only in this particular segment\HistoricalNote{*)}{*)}{The misprint is correctly identified, and can also be seen from the accompanying decimal degree $2^{\circ}\!,66868$. v.\,Z.}. I discovered this error by applying my method, of which I have given you a sample\HistoricalNote{**)}{**)}{More on this another time. v.\,Z.}, to determine the ellipse from these four measured segments alone, and found a flattening of $\frac{1}{150}$. After correcting that error, I found $\frac{1}{187}$, and the entire quadrant to be 2565006 modules (that is, disregarding the degree in Peru). The difference between $\frac{1}{150}$ and $\frac{1}{187}$ is not particularly significant in this case, since the endpoints are too close together.
+
+\bigskip
+\noindent Braunschweig, 24 Aug.\ 1799. \hfill C.\,F.\,\textsc{Gauss}.
+
+%
+%% ---- begin native144.tex (inlined; the line after its last line continues the line that input it)
+
+\par\Needspace{7\baselineskip}\medskip
+\SourceLeaf{144}
+\begin{center}
+Monatliche Correspondenz zur Beförderung der Erd- und Himmelskunde. Edited by F.\ \textsc{von Zach}.\\
+First volume. P.\,193. Gotha, 1800.
+\end{center}
+
+\begin{center}
+\textls{Corrections to Volume IV of the Allg.\ Geogr.\ Ephemer.}
+\end{center}
+
+\begin{center}
+. . . . . . . . . .
+\end{center}
+
+Ibid. p.\,378 no.\,3 line 9, for a flattening of $\frac{1}{150}$ read a flattening of $\frac{1}{50}$. In line 12, for the words »\emph{The difference between $\frac{1}{150}$ and $\frac{1}{187}$ is not particularly significant in this case}« one may substitute the following for greater clarity »\emph{The difference between $\frac{1}{150}$, [which flattening] the French arc measurers (A.\,G.\,E. vol.\,IV.\ p.\,XXXVII of the introduction and p.\,42) and $\frac{1}{187}$, which I found, is not particularly significant in this case}«.
+
+\bigskip
+\begin{center}
+[\textsc{Schumacher} \emph{to} \textsc{Gauss}. \emph{Altona, 30 November 1831.}]
+\end{center}
+
+\begin{center}
+. . . . . . . . . . .
+\end{center}
+
+\{I believe I have already told you that \textsc{Zach} had a letter of yours printed in the Geographische Ephemeriden (1799, October.\ p.\,378) in which you plainly mention the method of least squares, which you had therefore already communicated to \textsc{Zach} at that time. You refer to the French meridian-arc measurement:
+
+\begin{quote}
+»I discovered this error by applying my method, of which I \textls{have given you a sample}« and\,so\,on.
+\end{quote}
+
+\textsc{Zach} remarks there »More on this another time«, but that other occasion never came. Since you give the results of your calculation, it seems to me easy to show that they were obtained by the method of least squares. Moreover, \textsc{Zach} is still alive and has surely kept your letter. Would you not find it worth the trouble to settle the matter once and for all beyond dispute, even in the face of the Frenchmen's \textls{polite} doubts, which I find more repugnant than any other?\}
+
+\begin{center}
+. . . . . . . . . . . . .
+\end{center}
+%
+%% ---- begin native145.tex (inlined; the line after its last line continues the line that input it)
+
+\par\Needspace{7\baselineskip}\medskip
+\SourceLeaf{145}
+\begin{center}
+\textsc{Gauss} to \textsc{Schumacher}. Göttingen, 3 December 1831.
+\end{center}
+
+\begin{center}
+. . . . . . . . . . .
+\end{center}
+
+The passage you mention in \textsc{Zach}'s A.\,G.\,E. is well known to me. The application of the method of least squares mentioned there concerns an excerpt printed earlier in the same journal from \textsc{Ulugh Beigh}'s table of the equation of time, which had led to some quite curious results. I had communicated these results to \textsc{Zach}, remarking that in doing so I had used a method of my own, which I had employed for years, to combine quantities affected by accidental errors in a consistent manner free of arbitrariness, without, however, telling him the nature of the method itself. I believe I have already written to you that under no circumstances shall I call attention to this passage, in which the method was first publicly hinted at, nor do I wish any of my friends to do so with my consent. That would be \textls{tantamount to admitting that} my statement (Theoria Motus Corporum Coelestium) that I had often used this method since 1794 stood in need of justification, and I will never consent to that. When \textsc{Olbers} attested\HistoricalNote{[*)]}{[*)}{In his paper Über den veränderlichen Stern im Halse des Schwans; v.\,\textsc{Lindenau} and \textsc{Bohnenberger}, Zeitschrift für Astronomie. Volume II. Page 192. September-October 1816.]} that I had communicated the entire method to him in 1802\HistoricalNote{[**)]}{[**)}{Should read »1803«.]}, he meant well, but had he asked me beforehand, I would have strongly disapproved.
+
+\begin{center}
+. . . . . . . . . . . . . . .
+\end{center}
+
+\begin{center}
+\textsc{Gauss} to \textsc{Olbers}. Braunschweig, 30 July 1806.
+\end{center}
+
+\begin{center}
+. . . . . . . . . . .
+\end{center}
+
+Mr.\ \textsc{von Zach} also writes to me that you had offered to review \textsc{Legendre}'s work on cometary orbits. I shall therefore gladly send to you in Bremen the copy that Mr.\ \textsc{von Zach} sent me,
+%% ---- begin native146.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{146}though I hope you will allow me to keep it a few weeks longer. From a preliminary glance it seems to me to contain much that is admirable. I find in this book, too, much of what was distinctive in my method, especially in its earliest form. It seems to be my fate to compete with \textsc{Legendre} in almost all my theoretical work. So it was in higher arithmetic, in the investigations of transcendental functions connected with the rectification of the ellipse, in the first principles of geometry, and now once again here. Thus, e.\,g.\ the principle I have used since 1794, that to represent as well as possible several quantities that cannot all be represented exactly one must make the sum of the squares a minimum, is likewise adopted and put into practice quite ably in \textsc{Legendre}'s work.
+
+\begin{center}
+. . . . . . . . . . . . .
+\end{center}
+
+\par\Needspace{10\baselineskip}\begin{center}
+\textsc{Gauss} to \textsc{Olbers}. Göttingen, 4 October 1809.
+\end{center}
+
+. . . . . . . . . Do you still remember, my dearest friend, that during my first visit to Bremen in 1803 I spoke to you about the principle I used to represent observations as accurately as possible, namely that where the observations are of equal weight the sum of the squares of the differences must be a minimum? I still remember every circumstance of our discussion of it in 1804 in Rehburg. It matters to me to know this. I shall tell you the reason for the question another time.
+
+\begin{center}
+. . . . . . . . . . . . . . .
+\end{center}
+%
+%% ---- begin native147.tex (inlined; the line after its last line continues the line that input it)
+
+\par\Needspace{7\baselineskip}\medskip
+\SourceLeaf{147}
+\begin{center}
+\textsc{Gauss} to \textsc{Olbers}. Göttingen, 24 January 1812.
+\end{center}
+
+\noindent . . . . . . . . . . . I hear that Mr.\ \textsc{Delambre} has written a very long-winded rhetorical exercise, in his own fashion, on the moindres carrés in the French\ Moniteur. I do not read the Moniteur, which in any case reaches us only in annual installments. Perhaps you will have an opportunity sometime to attest \textls{publicly} that I explained its main points to you as early as our first meeting in person in 1803. Among my papers I find that in June 1798, when I had \textls{long} been using that method, I first saw \textsc{Laplace}'s method and noted its incompatibility with the principles of the calculus of probabilities in a brief journal\HistoricalNote{[*)]}{[*)}{In the diary of \textsc{Gauss} already mentioned on page 20, the following entry appears for 1798: »\emph{Calculus probabilitatis contra La Place defensus. Gott. Jun. 17}«.]} of my mathematical pursuits. In the autumn of 1802 I entered the \textsc{viii}\textsuperscript{th} set of elements of Ceres in my astronomical draft notebook, having obtained them by the method of least squares. The papers in which I applied that method in earlier years, e.\,g.\ in the spring of 1799, to \textsc{Ulugh Beigh}'s table of the equation of time have been lost. The only wonder is that this principle, which suggests itself so readily that one can set no special value on the idea alone, was not applied 50 or 100 years earlier by others, e.\,g.\ by \textsc{Euler}, \textsc{Lambert}, \textsc{Halley}, or \textsc{Tobias Mayer}, though it could very well be that, e.\,g.\ the last of these applied something of the kind without proclaiming it, just as every reckoner necessarily devises for himself many shortcuts and methods that he passes on only occasionally by word of mouth.
+
+\noindent . . . . . . . . . . . . .
+
+%
+%% ---- begin native148.tex (inlined; the line after its last line continues the line that input it)
+
+\par\Needspace{7\baselineskip}\medskip
+\SourceLeaf{148}
+\begin{center}
+\textsc{Gauss} to \textsc{Schumacher}. Göttingen, 6 July 1840.
+\end{center}
+
+\noindent . . . . . . . . . . .
+
+You know that I myself never set much store by the procedure I have used since 1794, which was later given the name Méthode des moindres quarrés. Understand me rightly. I am not speaking of the great service it renders, which is clear enough, but that is not how I appraise things. The reason, or the sense in which I attached little value to it, is that from the very beginning the idea struck me as so natural, so very obvious, that I never doubted in the least that many people who had had to deal with numerical calculation must have hit upon such a device on their own and used it, without thinking it worth their while to make much ado about so natural a thing. Above all it was \textsc{Tobias Mayer} who occurred to me, and I remember very distinctly that \textls{often}, when I spoke to others about my method (as I did, e.\,g.\ on many occasions during my student years, 1795--1798), I said that I would make the largest wager imaginable that \textsc{Tobias Mayer} had already used the same method in his calculations. I now know from those papers that I would have \textls{lost} the wager. They do indeed contain eliminations, e.\,g.\ of 3 unknown quantities from 4 or 5 equations, but carried out as the most commonplace reckoner would do them, without any trace of a subtler art.
+
+\noindent . . . . . . . . . . . .
+
+%
+%% ---- begin native149.tex (inlined; the line after its last line continues the line that input it)
+
+\par\Needspace{11\baselineskip}\medskip
+\pdfbookmark[1]{IV. Critical remarks on the method of least squares}{en05-div-149-0}\SourceLeaf{149}
+\begin{center}
+[IV.]
+
+{\large [CRITICAL REMARKS ON THE METHOD OF LEAST SQUARES.]}
+\end{center}
+
+
+
+\Needspace{6\baselineskip}
+\begin{center}
+\textsc{Gauss} to \textsc{Olbers}. Göttingen, 22 February 1819.
+\end{center}
+
+\noindent . . . . . . . . . . . I am also now working on a new justification of the so-called method of least squares. My first justification assumes that the probability of the observational error $x$ is represented by $e^{-hhxx}$. The method then gives the most probable results with full rigor and in every case. If the law of errors is unknown, it is \textls{impossible} to specify the most probable results from observations \textls{already made}. \textsc{Laplace} approached the matter from a different side and chose a principle that also leads to the\,method\,of\,least\ squares\HistoricalNote{*)}{*)}{Independently of the law of errors, in fact.} when the number of observations is infinitely large. With a moderate number of observations, however, one remains entirely in the dark if the law of errors is unknown. Even \textsc{Laplace} has nothing better to say in this case than that one should apply the method\ of least\ squares here too, because it makes for convenient calculation. I have now found that if one chooses a principle somewhat different from \textsc{Laplace}'s (one that \textls{no one} can deny we have at least as much right to adopt as the one chosen by \textsc{Laplace}, and that, in my opinion, \textls{anyone without a preconceived view} must declare more natural than \textsc{Laplace}'s), one enjoys all those
+%% ---- begin native150.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{150}advantages together. The\,method\,of\,least\ squares is absolutely the most advantageous in every case and for every law of errors. The comparison of the precision of the results with that of the observations, which in my Theoria I based on the law of errors $e^{-hhxx}$, remains generally valid. One also has the advantage that everything is proved and worked out through very clear and simple analytical developments. This hardly seems to be the case with \textsc{Laplace}'s principle and treatment. In particular, the extension of his conclusion from 2 unknown quantities to any number does not yet seem sufficiently evident.
+
+\noindent . . . . . . . . . . .
+
+
+
+\Needspace{6\baselineskip}
+\begin{center}
+\textsc{Gauss} to \textsc{Schumacher}. Göttingen, 2 February 1825.
+\end{center}
+
+\noindent . . . . . . . . . . I would in fact like to dispense altogether with the so-called probable errors, since they depend on a hypothesis. One may nevertheless calculate them by multiplying the mean errors by 0,6744897.
+
+\noindent . . . . . . . . . . .
+
+
+
+\Needspace{6\baselineskip}
+\begin{center}
+\textsc{Gauss} to \textsc{Olbers}. Göttingen, 15 March 1827.
+\end{center}
+
+\noindent I am much obliged to you, my dearest friend, for kindly sending the three issues of the Philosophical Magazine. I have looked through \textsc{Ivory}'s articles, and I would have to say that I was quite taken aback by them had I not already been prepared by the paper in the Philosophical Transactions (1824), which I mentioned in my last letter. I had long esteemed Mr I.\ as an acute mathematician with great skill in calculation. I still stand by \textls{this} judgment. On the main point of the paper in question, however, I find the logical
+%% ---- begin native151.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{151}coherence lacking, and I see in it nothing more than a bare Petitio principii. You will not misunderstand me. I attach little importance to a strictly logical presentation, which in writings for men and experts would often be mere pedantry. A strict logical connection must, however, be demonstrable throughout whenever it is called for. That is an indispensable condition of a good exposition. If I think very highly of a mathematician and find something missing in this respect, I always think first that it is \textls{merely} in the presentation, and I am reluctant to assume that the idea itself is empty. In the case of Mr \textsc{Ivory}'s three articles I am unfortunately forced to do so.
+
+The paper on least squares is indeed beneath all criticism. What confusion, obscurity, and complete lack of logical cogency! One could still overlook this if there were a genuine idea behind it. That is altogether lacking. How can the prattle on pp. 163 and 164 be passed off to us as a \textls{proof} that this principle leads \textls{necessarily} to the method of the least squares!
+
+Far from showing the \textls{necessity} of the method of least squares, this whole argument\HistoricalNote{*)}{*)}{Except, of course, for the consequence that $\varepsilon\varepsilon+\varepsilon^{\prime}\varepsilon^{\prime}+\varepsilon^{\prime\prime}\varepsilon^{\prime\prime}+\cdots$ becomes a minimum. But this is precisely what is to be proved and must not be an \textls{axiom}.} can in fact be applied to \textls{any} other treatment of the given equations. For example, instead of multiplying them by $a$, $a^{\prime}$, $a^{\prime\prime}$, one could multiply them by any power of these coefficients or even divide by them. The paper really seems to have been written half asleep. You will surely spare me pointing out several more individual passages, which you will notice at once yourself if you do not start from the preconceived opinion that there is anything in it.
+
+The other paper on pendulum lengths seems to me little better. Its objections to applying the method of least squares show only that its spirit is entirely foreign to Mr I. I find that Mr \textsc{Sabine} applied this method quite correctly in essentials (— the form of the application is admittedly not the most expedient, and between ourselves I actually had \textsc{Sabine}, \textsc{Paucker}, and \textsc{Muncke} in the new edition of \textsc{Gehler} in mind in my
+%% ---- begin native152.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{152}note in A. N. No. 110, p. 230\HistoricalNote{[*)]}{[*)}{See Vol. VI, p. 457.]}, as well —). His mistake was to leave out the mean error to be expected in the results. Moreover, by combining the different results from different combinations, in which his observations near the equator must always retain a predominant influence, he creates the appearance of a much greater precision in the final results than they actually have. This is a point Mr \textsc{Ivory} rightly criticizes. The case indeed resembles, though to a much smaller degree, the way the late \textsc{Ende} would sometimes determine polar altitudes by \textsc{Douwes}'s method. He would always combine \textls{the same} altitude near noon with \textls{different} altitudes far removed from noon and then obtain results agreeing within $0^{\prime\prime},01$.
+
+It is equally difficult to refute this paper by \textsc{Ivory} point by point, for it has just as little logical order. I find in it not the slightest argument against the suitability of the method of least squares. But what is one to say of the procedure that \textsc{Ivory} would substitute for it, combining the shortest pendulum length with many at high latitudes? This is quite unworthy of a sensible mathematician and is really \textsc{Ende}'s procedure\HistoricalNote{[**)]}{[**)}{The foregoing criticism refers to the following works by J. \textsc{Ivory}:
+\par\hangindent1.5em 1. On the method of least squares. Phil. Mag. (Tilloch), \textsc{lxviii}, 1826, pp. 161—165.
+\par\hangindent1.5em 2. On the Ellipticity of the Earth, as deduced from Experiments made with the Pendulum. Phil. Mag. (Tilloch), \textsc{lxviii}, 1826, pp. 3—10, 92—101, 241—245, 246—251, 321—326, 350—353.]}. . . . . . . .
+
+\Needspace{6\baselineskip}
+\begin{center}\textsc{Gauss} to \textsc{Encke}. Göttingen, 23 August 1831.\end{center}
+
+. . . . . . . . . . . . . .
+
+I was interested to learn from your letter about the course you took to justify taking the arithmetic mean. I find this course highly commendable insofar as the aim is to give an answer to the question of what to do entirely independent of any considerations of
+%% ---- begin native153.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{153}probability theory. I can hardly agree, though, to call what one obtains in this way the \textls{most probable} value. In fact, finding the most probable value is a mathematically quite definite problem, but by its nature it presupposes knowledge of the law of errors. It leads to arithmetic means \textls{only} in the single case in which that law is expressed in the form $e^{-kkxx}$. Generally speaking, the probability of the most probable value is itself only infinitely small. If $a$ is the most probable value in a \textls{continuous} set, this really means only that
+
+\Needspace{7\baselineskip}
+\begin{quote}
+the probability that the true value lies between $a-\omega$ and $a+\omega$ is greater than the probability that it lies between any other pair of limits just as far apart, provided that $\omega$ is infinitely small.
+\end{quote}
+
+On closer inspection, however, precisely for this reason such a most probable value has little practical interest, much less than the value for which the error to be feared is least harmful on average. This is why, apart from other reasons that are of course just as important or much more so, I have preferred the second principle, which must not be confused with the first.
+
+. . . . . . . . . . . .
+
+\Needspace{6\baselineskip}
+\begin{center}\textsc{Gauss} to \textsc{Bessel}. Göttingen, 28 February 1839.\end{center}
+
+. . . . . . . . . . . . . . . .
+
+I read with great interest your paper in the Astronomische Nachrichten on how the law governing the probability of observational errors arising from combined sources approaches the formula $e^{-\frac{xx}{hh}}$. To speak frankly, my interest was less in the matter itself than in your presentation. I have been familiar with the matter for many years, though I myself never got around to working out the development in full.
+
+%
+%% ---- begin native154.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{154}
+One of the principal reasons I later set aside the metaphysics used in the Theoria Motus Corporum Coelestium for the method of least squares is one I have not mentioned publicly. I must in every respect consider it less important to determine the value of an unknown quantity whose probability is greatest, since that probability is always only infinitely small, than to determine the value which, if one adheres to it, makes for the least disadvantageous gamble. Or, if $fa$ denotes the probability of the value $a$ for the unknown $x$, it matters less that $fa$ attain a maximum than that $\int fx \cdot F(x-a)\,dx$, extended over all possible values of $x$, attain a minimum. Here one chooses for $F$ a function that is always positive and in a suitable way always grows larger for larger arguments. The choice of the square is purely arbitrary, and this arbitrariness lies in the nature of the matter. Were it not for the well-known, extraordinarily great advantages of choosing the square, one could choose any other function meeting those conditions, as one does in quite exceptional cases. I do not know, however, whether I have expressed myself clearly enough about what I really mean by this distinction. If not, I ask you kindly to excuse me.
+
+. . . . . . . . . . . . . . . .
+
+\Needspace{6\baselineskip}
+\begin{center}\textsc{Gauss} to \textsc{Schumacher}. Göttingen, 25 November 1844.\end{center}
+
+. . . . . . . . . . . .
+
+In teaching the method of least squares orally, I usually take exactly the reverse course from the sensible one in a printed paper. I teach \textls{first} how to apply it, mixing in more or fewer of the finer devices as circumstances warrant. Only then, as far as time permits, do I take up the different justifications,
+%% ---- begin native155.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{155}whose study can be of keen interest only to someone who
+already knows how to use the methods. I usually present three
+justifications.
+
+\begin{enumerate}
+\item[1)] one based solely on principles of expediency, which can easily be given in a very
+convincing way,
+\item[2)] the way taught in the Th. M. C. C. of connecting the method
+with probability theory,
+\item[3)] the \textls{entirely different} way, presented in the Theoria Combinationis
+Observationum, of connecting the method with probability theory. I am convinced
+that it is the sole
+admissible one.
+\end{enumerate}
+
+For anyone still entirely unfamiliar with this subject, I consider this
+order the most expedient. I know of no expositions by others, however,
+that I could recommend. As for No. 1), Mr
+\textsc{Warensdorf} can learn it from countless books (as far as the A. B. C. of the matter
+is concerned), and it makes little difference which he chooses, provided he later
+takes the opportunity to improve for himself what almost all of them do poorly.
+For example, these books do not place sufficient emphasis on the fact
+that even when the observed quantities are already linear
+functions of the unknown elements (as with the pendulum length
+$x+y\sin\varphi^2$), one should still avoid treating those elements as the unknown
+quantities of the problem. The unknowns should be the corrections to previously known values,
+\textls{approximated as closely as possible}, and so on.
+
+. . . . . . . . . . . .
+%
+%% ---- begin native156.tex (inlined; the line after its last line continues the line that input it)
+
+\par\Needspace{11\baselineskip}\medskip
+\pdfbookmark[1]{V. Shorter contributions to the method of least squares}{en05-div-156-0}\SourceLeaf{156}
+\begin{center}
+[V.]
+
+{\large [MINOR CONTRIBUTIONS\\
+TO THE METHOD OF LEAST SQUARES.]}
+\end{center}
+
+
+
+Let $A,\ B,\ B^{\prime},\ \ldots\ B^{(n-1)}$ be linear functions of $x$ and other unknown quantities.
+\[
+\begin{array}{rl}
+A&=\alpha x+\cdots\\
+B&=\beta x+\cdots\\
+B^{\prime}&=\beta^{\prime} x+\cdots\\
+.&\hphantom{=} .\\[-.6em]
+.&\hphantom{=} .\\
+B^{(n-1)}&=\beta^{(n-1)}x+\cdots.
+\end{array}
+\]
+The quantity
+\[
+\Omega = (\lambda A)^2+(\mu B)^2+(\mu^{\prime} B^{\prime})^2+(\mu^{\prime\prime} B^{\prime\prime})^2+\cdots
+\]
+is to be made a minimum.
+
+Set
+\[
+\frac{\alpha}{\beta}=l,\qquad \frac{\mu}{\lambda l}=\mathrm{tang}\,\varphi,\qquad
+\frac{\mu\,\mathrm{tang}\,\varphi}{\lambda}=k,
+\]
+\[
+A+kB=A^{\prime},\qquad A-lB=C,
+\]
+\[
+\lambda\cos\varphi=\lambda^{\prime},\qquad \lambda\sin\varphi=\nu,
+\]
+Then
+\[
+(\lambda^{\prime} A^{\prime})^2+(\nu C)^2=(\lambda A)^2+(\mu B)^2,
+\]
+and $C$ is independent of $x$.
+
+The coefficient of $x$ in $A^{\prime}$ becomes $=\dfrac{\alpha}{\cos\varphi^2}$.
+
+%
+%% ---- begin native157.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{157}
+Continuing in the same way, $\Omega$ takes the form
+\[
+\Omega = (\nu C)^2+(\nu^{\prime} C^{\prime})^2+(\nu^{\prime\prime} C^{\prime\prime})^2+\cdots+(\nu^{(n-1)} C^{(n-1)})^2+(\beta^{(n)} B^{(n)})^2,
+\]
+where all the $C$ are independent of $x$.
+
+
+
+\Needspace{6\baselineskip}
+\begin{center}
+\textsc{Gauss} to \textsc{Olbers}. Göttingen, 14 April 1819.
+\end{center}
+
+\begin{center}
+. . . . . . . . . . . . . . . .
+\end{center}
+
+Likewise, I do not quite understand your objection to the correct formula for the weight of the result of combining 2 determinations with weights $p$, $q$, namely $\dfrac{pq}{p+q}$, unless you did not compare my letter with the passage in \textsc{Littrow}. I do indeed assume that the partial results are \textls{independent} of one another. But the issue is \emph{what kind of} combination is meant. In the \emph{present case}, the fact that $\dfrac{pq}{p+q}$ is always $<p$ and $<q$ is quite reasonable. The opposite would be absurd. Take another very similar case. \textsc{Schumacher} intends to measure an arc of longitude. Let the endpoints be $A$ and $C$. He cannot compare them, that is, his rockets, directly, and needs an intermediate point $B$. If he first compares $A$ with $B$ 100 times, and then $C$ with $B$ also 100 times, the partial differences in longitude $B-A$, $C-B$ have a high and equal reliability, whose weight is given by $100=p$, $100=q$. But the difference between the locations $C$, $A$ derived by combining the two will clearly be less reliable than if it had been derived from 100 direct comparisons. Only probability theory can tell how much lower the weight of the result of this combination is. It shows that this \textls{inferred} result is only as accurate as the mean of 50 direct comparisons. Only if $q=\infty$, and hence $C-B$ is absolutely exact, will the \textls{inferred} result for $C-A$ be as accurate as the $B-A$ used, as indeed follows from the nature of the case. \textsc{Littrow}'s incorrect formula would give for $q=\infty$ the absurd result $4p$. --- I suppose that \textsc{Littrow} was led astray by the fact that the
+%% ---- begin native158.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{158}determination of the altitude of the pole from $p$ lower and $q$ upper culminations is assigned the weight $\dfrac{4pq}{p+q}$, which is quite correct. But the altitude of the pole is not the sum, only \textls{half} the sum of the zenith distances at upper and lower culmination. The case is therefore quite different. It can be shown in general, \textls{without much effort} from the principles of my Theoria and \textls{with the greatest ease} using my new formulation of its foundations, that, --- if a quantity $w$ arises from a combination of the quantities $x,y,z$ etc., so that $w=\alpha x+\beta y+\gamma z+\text{etc.}$, and if the values of $x,y,z$ etc. are further determined independently of one another so that the respective weights $p,q,r$ etc. are assigned to those determinations, --- the resulting value of $w$ has a reliability whose weight is expressed by $\frac{1}{\dfrac{\alpha\alpha}{p}+\dfrac{\beta\beta}{q}+\dfrac{\gamma\gamma}{r}+\text{etc.}} $.
+
+(Weight, incidentally, is always directly proportional to the square of the accuracy, or inversely proportional to the square of the so-called probable error. This is no theorem. It is simply the \textls{definition} of the word weight.)
+
+
+
+\Needspace{6\baselineskip}
+\begin{center}
+\textsc{Gauss} to \textsc{Olbers}. Göttingen, 25 February 1825.
+\end{center}
+
+\begin{center}
+. . . . . . . . . . . . . . . . .
+\end{center}
+
+P. S. Dividing the errors into groups to find the sum of the squares \textls{always} has the effect of making the sum too small, so that the accuracy appears greater than it is.
+
+Let the errors be
+\[
+\begin{array}{lll}
+a,\ a^{\prime},\ a^{\prime\prime}\ .\ .\ .\ .\ ., & \text{Number}=\alpha, & \text{Mean}=A, \\
+b,\ b^{\prime},\ b^{\prime\prime}\ .\ .\ .\ .\ ., & \text{»}\ \ \beta, & \text{»}\ \ B, \\
+c,\ c^{\prime},\ c^{\prime\prime}\ .\ .\ .\ .\ ., & \text{»}\ \ \gamma, & \text{»}\ \ C, \\
+& \text{etc.,} &
+\end{array}
+\]
+Then we have exactly
+\[
+aa+a^{\prime}a^{\prime}+a^{\prime\prime}a^{\prime\prime}\ldots=\alpha A^2+(a-A)^2+(a^{\prime}-A)^2+(a^{\prime\prime}-A)^2+\text{etc.}
+\]
+\[
+bb+b^{\prime}b^{\prime}+b^{\prime\prime}b^{\prime\prime}\ldots=\beta B^2+(b-B)^2+(b^{\prime}-B)^2+(b^{\prime\prime}-B)^2+\text{etc.}
+\]
+\[
+cc+c^{\prime}c^{\prime}+c^{\prime\prime}c^{\prime\prime}\ldots=\gamma C^2+(c-C)^2+(c^{\prime}-C)^2+(c^{\prime\prime}-C)^2+\text{etc.}
+\]
+\[
+\text{etc.}
+\]
+
+%
+%% ---- begin native159.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{159}
+Thus, in taking $\alpha A^2+\beta B^2+\gamma C^2+\cdots$ as the sum, one neglects all of $(a-A)^2+(a^{\prime}-A)^2+\cdots$, $(b-B)^2+(b^{\prime}-B)^2+\cdots$, $\cdots$, which are all positive.
+
+The proof is easy. We have
+\[
+\begin{aligned}
+aa &= [A+(a-A)]^2 = AA+2A(a-A)+(a-A)^2\\
+a^{\prime}a^{\prime} &= [A+(a^{\prime}-A)]^2 = AA+2A(a^{\prime}-A)+(a^{\prime}-A)^2\\
+a^{\prime\prime}a^{\prime\prime} &= [A+(a^{\prime\prime}-A)]^2 = AA+2A(a^{\prime\prime}-A)+(a^{\prime\prime}-A)^2
+\end{aligned}
+\]
+\begin{center}
+. . . . . . . . . . . . . . . . .
+\end{center}
+\[
+\Sigma aa = \alpha AA+2A\Sigma(a-A)+\Sigma(a-A)^2
+\]
+or, since $\Sigma(a-A)=\Sigma a-\alpha A=0,$
+\[
+\Sigma aa = \alpha AA+\Sigma(a-A)^2.
+\]
+\Needspace{6\baselineskip}
+\begin{center}
+\textsc{Gauss} to \textsc{Olbers}. Göttingen, 3 May 1827.
+\end{center}
+
+\begin{center}
+. . . . . . . . . . . . . . . . .
+\end{center}
+
+For a successful application of probability theory to observations, a thorough knowledge of the \textls{subject} is always of the highest importance. Where it is lacking, exclusion on account of a larger discrepancy is always problematic unless the number of observations available is very large. All the individual components of observational error that we cannot avoid surely have limits, even if we cannot specify them precisely. In very many cases we can say with certainty that a large error that has occurred lies outside the limits of possibility of such errors, and that an extraordinary mistake must have been made. Such cases must of course be excluded. But as long as it is conceivable that the error arose from an unfortunate combination of the components, it should not be excluded. There may occasionally be cases in which one doubts whether to count them in the first or second class. One may then proceed as one wishes,
+%% ---- begin native160.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{160}but one should make it a rule to conceal nothing, so that others can calculate differently if they wish. The numerical values of the results will be equally serviceable however one proceeds. But one risks overstating their reliability if one is too quick to exclude observations. Decisions of this kind seem to me more akin to \textls{acting in everyday life}, where mathematical rigour and certainty are seldom or never available and one must be content to proceed according to one's best considered judgement.
+
+\begin{center}
+. . . . . . . . . . . . . . . . .
+\end{center}
+
+
+
+\Needspace{6\baselineskip}
+\begin{center}
+\textsc{Gauss} to \textsc{Gerling}. Göttingen, 2 April 1840.
+\end{center}
+
+. . . . . . . . . . As to the scientific content of your letter, I shall merely say a few words in reply to the difficulty you raise, unnecessarily, on account of the heterogeneity of angular and linear measurements.
+
+Suppose $q, q^{\prime}, q^{\prime\prime}, q^{\prime\prime\prime}$ etc. are quantities found by observation (whether homogeneous or heterogeneous makes no difference) and that $dq, dq^{\prime}, dq^{\prime\prime}\ldots$ denote the differences between observation and calculation according to some system of elements. The principle of the method of least squares \textls{by no means} requires that
+\[
+dq^2+dq^{\prime2}+dq^{\prime\prime2}+\text{etc.}
+\]
+be a minimum. It requires that
+$\left(\dfrac{dq}{m}\right)^2+\left(\dfrac{dq^{\prime}}{m^{\prime}}\right)^2+\left(\dfrac{dq^{\prime\prime}}{m^{\prime\prime}}\right)^2+$etc.
+be a minimum, where $m, m^{\prime}, m^{\prime\prime}\ldots$ denote the respective mean errors to be expected in the individual data. Cases in which $m=m^{\prime}=m^{\prime\prime}=m^{\prime\prime\prime}$ etc. can or must be assumed occur so overwhelmingly often in practice that one is led to accept the first statement and to forget that only the second is generally valid.
+
+To make use of this principle one must have at least an approximate knowledge, where exact knowledge is unavailable, if not of the quantities
+%% ---- begin native161.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{161}$m, m^{\prime}, m^{\prime\prime}, m^{\prime\prime\prime}$ etc. themselves, then of their ratio (i. e. the ratio of the numbers by which they are expressed, with arbitrary units chosen for each in the heterogeneous case). With ordinary ingenuity one can almost always find at least some means of estimation. Where all knowledge is entirely lacking, it is surely no fault of the method itself that it cannot be of service. One can never dispense with \textls{knowledge of the subject} when applying the method of least squares. It will therefore always depend on \textls{knowledge of the subject} to what extent, in \textls{linear measurements}, the mean error to be expected is to be taken as equal or unequal for shorter and longer distances, and, in the latter case, how it is to be taken to depend on the magnitude. Consider, for example, short distances. If, say, they are measured with a measuring rod 3 metres long, then for a distance of \textls{very few} metres the error will depend entirely or almost entirely on the graduations. But if the rod must be turned end for end many hundreds of times, a quite different source of error comes into play.
+
+\begin{center}
+. . . . . . . . . . . .
+\end{center}
+%
+%% ---- begin native162.tex (inlined; the line after its last line continues the line that input it)
+
+\par\Needspace{11\baselineskip}\medskip
+\pdfbookmark[1]{VI. A formula for fitting mortality tables}{en05-div-162-0}\SourceLeaf{162}
+\begin{center}
+[VI.]
+
+{\large [A FITTING FORMULA FOR\\ MORTALITY TABLES.]}
+\end{center}
+
+
+
+The direct result of the observations on tontines is as follows.
+
+$a$ is the number alive at the beginning of the third year, and $\dfrac{a}{x}$ the number alive at the beginning of the $n$th year.
+
+\begin{center}
+\begin{tabular}{cc|cc}
+$n$ & $\log x$ & $n$ & $\log x$ \\
+3 & 0 & 52 & 0,24220 \\
+7 & 0,03547 & 57 & 0,28735 \\
+12 & 0,06075 & 62 & 0,34577 \\
+17 & 0,07687 & 67 & 0,42323 \\
+22 & 0,09718 & 72 & 0,54021 \\
+27 & 0,11871 & 77 & 0,72623 \\
+32 & 0,14038 & 82 & 1,02073 \\
+37 & 0,16404 & 87 & 1,43402 \\
+42 & 0,18579 & 92 & 2,09812 \\
+47 & 0,21004 & 97 & 3,17730 \\
+\end{tabular}
+\end{center}
+
+A satisfactory representation of $\log x$ is given by the formula
+\[
+\log x = A+Bb^n-Cc^n,
+\]
+%% ---- begin native163.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{163}where
+\[
+\begin{array}{rl}
+A &= 0{,}48213\\
+\log B &= 6{,}66231 - 10\\
+\log C &= 9{,}67925 - 10\\
+\log b &= 0{,}03909.7 \\
+\log c &= -0{,}00422.25
+\end{array}
+\]
+
+
+The value of $A$ follows from
+\[
+\begin{array}{r@{\quad}l|r@{\quad}l}
+n=3 & 0{,}46347 & n=52 & 0{,}48081\\
+7 & 0{,}48097 & 57 & 0{,}48409\\
+12 & 0{,}48459 & 62 & 0{,}48527\\
+17 & 0{,}47976 & 67 & 0{,}48097\\
+22 & 0{,}47966 & 72 & 0{,}47736\\
+27 & 0{,}48097 & 77 & 0{,}48150\\
+32 & 0{,}48224 & 82 & 0{,}49766\\
+37 & 0{,}48463 & 87 & 0{,}48097\\
+42 & 0{,}48325 & 92 & 0{,}47698\\
+47 & 0{,}48097 & 97 & 0{,}51417
+\end{array}
+\]
+
+\Needspace{7\baselineskip}
+\begin{center}
+REMARKS.
+\end{center}
+
+Problems [I.] and [II.] and the first note under [V.], pp.\,149/150, are taken from one and the same handbook. Item [VI.] is on a leaf at the end of a book in \textsc{Gauss}'s library, Essai sur les probabilités de la durée de la vie humaine. Par M. \textsc{Deparcieux}. Paris, 1746.
+
+\par\nobreak\hfill \textsc{Börsch}, \textsc{Krüger}.
+%

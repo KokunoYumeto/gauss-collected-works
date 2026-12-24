@@ -1,0 +1,276 @@
+% Publisher’s notice, from translations/volume_VIII/english/parts/04_numerisches_rechnen/source.tex. See the edition notice for scope and credits.
+%% the edition's own definitions, from its preamble, set inside its part
+\GaussNewcommand{\SourceLeaf}[1]{\hypertarget{native-#1}{}}
+\GaussNewcommand{\BareRoot}[1]{\mathord{\surd}#1}
+\setlength{\parindent}{1.2em}
+\setlength{\emergencystretch}{1.4em}
+\widowpenalty=10000\clubpenalty=10000\raggedbottom
+\GaussNewcommand{\SourceLeaf}[1]{\GPleaf{\GPlang}{#1}}
+
+%% the text
+
+%% GDZ scan leaf 125 is blank in the 1900 volume.
+%% ---- begin native126.tex (inlined; the line after its last line continues the line that input it)
+\pdfbookmark[0]{Numerical calculation}{en04-div-126-0}\hypertarget{en04-div-126-0}{}\zlabel{en04-div-126-0}\SourceLeaf{126}
+\thispagestyle{empty}
+\vspace*{.22\textheight}
+\begin{center}
+{\Large NUMERICAL CALCULATION.}\par\bigskip
+{\large SUPPLEMENTS TO VOLUME III.}
+\end{center}
+\clearpage
+%
+%% GDZ scan leaf 127 is blank in the 1900 volume.
+%% ---- begin native128.tex (inlined; the line after its last line continues the line that input it)
+\pdfbookmark[1]{Notice of Leonelli’s logarithmic supplement}{en04-div-128-0}\SourceLeaf{128}
+\begin{center}
+\textbf{REVIEW.}
+\end{center}
+
+\medskip
+\noindent\rule{\linewidth}{.3pt}
+
+\noindent Allgemeine Literatur-Zeitung for 1808. Halle-Leipzig 1808. No.\,45. February 12. pp.\,353--358.
+
+\noindent\rule{\linewidth}{.3pt}
+\medskip
+
+Dresden, at Walther's Court Bookshop: \textsc{Leonelli}'s \emph{logarithmische Supplemente, als ein Beitrag, Mängel der gewöhnlichen Logarithmentafeln zu ersetzen. Translated from the French with some additions by} \textsc{Gottfried Wilhelm Leonhardi}, \emph{second lieutenant in the Electoral Saxon Field Artillery Corps.} 1806. 88 pp. in octavo.
+
+This little book contains two independent papers with a common purpose. Both are intended to accomplish something that ordinary logarithmic tables, without further aids, cannot achieve as accurately or as conveniently. The first is meant to use some readily adaptable auxiliary tables supplied here to calculate the logarithm of any given number without too much effort, to more decimal places than ordinary tables permit. The second develops the idea of a special table for finding, in a single operation, the logarithms of sums or differences of two quantities given only by their logarithms. It is meant to make the calculation more convenient than other procedures and, according to the author's plan, likewise to give an unusually large number of decimal places (14). The book includes only a sample of this table so far. Since numerical work with logarithms and anything that facilitates it are of great importance to anyone who does much numerical calculation, it should be worth giving these investigations more than a
+%% ---- begin native129.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{129}superficial examination, particularly to assess the practical value of the advantages we may expect from them.
+
+The author had submitted his work to the French National Institute for assessment. The report that \textsc{Delambre} made on it and that the Institute approved is appended to the work itself. \textsc{Leonelli} was not entirely satisfied with it, and in his counterremarks, also appended, he sometimes expresses his resentment quite vigorously. We must also touch on \textsc{Delambre}'s report and \textsc{Leonelli}'s reply, as both now form part of the book itself.
+
+The method set out in the \emph{first} part for calculating the logarithm of any given quantity $A$ rests on the idea of expressing that quantity as a product of the form
+\[
+10^{\mu} a \left(1+\frac{1}{10} b\right)\left(1+\frac{1}{100} c\right)\left(1+\frac{1}{1000} d\right)\ldots
+\]
+where $a$, $b$, $c$, $d\ldots$ denote simple integers. First, the logarithms of the individual factors will form a decreasing sequence. One can be content with a greater or smaller number of them according as the logarithm of the product is wanted to more or fewer decimal places. Second, all those individual logarithms can be kept ready in a table calculated once and for all. \textsc{Leonelli} first supplies such a table here for Briggsian logarithms to 20 decimal places. It contains first the logarithms of the integers from 2 to 9, then the logarithms for all $1+\frac{1}{10} b$, i.\,e. for 1,1; 1,2; 1,3 up to 1,9, then for all $1+\frac{1}{100} c$ and so on. Thus, besides the 8 integers, there are 9 logarithms for each order of the fractional quantities. The table need extend only to the eleventh order, since the logarithms of the twelfth have the same significant digits as those of the eleventh, and so on for the succeeding orders. In this way the table includes only 107 logarithms, which suffice to calculate the logarithm of any product of the above form to 18 or 19 digits by addition alone. The twentieth digit clearly always remains uncertain. \textsc{Leonelli} has appended a similar table of the same extent for the hyperbolic logarithms.
+
+%
+%% ---- begin native130.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{130}
+It is easy to see how any number $A$ can be brought into the above form. The values of $\mu$ and $a$ are immediately apparent. If one then sets $A = 10^{\mu} a B$, $b$ is the digit in the first decimal place of $B$. If one further sets $B = \left(1+\frac{1}{10} b\right) C$, $c$ is the digit in the second decimal place of $C$, and so on. A closer look shows that it is still more convenient to bring $\frac{1}{A}$ into the above form without actually calculating this quotient, by setting successively $10^{\mu} a A = B$, $\left(1+\frac{1}{10} b\right) B = C$, and so on. Thus one obtains $B$ from $A$, $C$ from $B$, and so on, by multiplication, whereas the first method requires division. \textsc{Leonelli} has, however, further shortened the calculation in both methods by reducing it to a fixed procedure. Anyone expecting to use these tables frequently would do well to become familiar with it. After some practice, one will surely soon come to exercise the requisite attention automatically. We therefore agree with \textsc{Leonelli} that \textsc{Delambre}'s objection is hasty when he says that wearisome attention is necessary unless one writes down all those superfluous zeros every time.
+
+It is easy to see that one can similarly bring $A$ or $\frac{1}{A}$ into the form
+\[
+10^{\mu} a \left(1+\frac{1}{100} b\right)\left(1+\frac{1}{10000} c\right)\ldots
+\]
+so that $a$, $b$, $c\ldots$ all denote integers below 100. In each individual case one will then need only half as many terms. The auxiliary table likewise needs only half as many orders, but 99 logarithms in each, and must therefore be almost five times as extensive. \textsc{Leonelli} has appended such an auxiliary table too, though only for Briggsian logarithms and only to 15 decimal places. It contains 485 logarithms. It is a pity that this table too has not been calculated to 20 decimal places.
+
+\textsc{Leonelli}'s tables are no less applicable to the inverse problem of finding the number for a given logarithm. Breaking the given logarithm down into its constituents found in the tables gives the sequence of factors of the number. Multiplying them, for which a convenient algorithm is easily found, gives the number itself.
+
+%
+%% ---- begin native131.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{131}
+Where seven or ten decimal places suffice, the ordinary tables or \textsc{Vlacq}'s, also published by \textsc{Vega}, are admittedly far more convenient than \textsc{Leonelli}'s. Indeed, without exception, the former tables are more accurate than necessary even in the most exacting astronomical calculations or other calculations relating to the physical world. In analytical calculations, however, or in the initial construction of tables, greater accuracy is often wanted. Then, provided one does not require more than 13 or 18 digits, \textsc{Leonelli}'s tables are unquestionably the most useful and convenient available for this purpose.
+
+According to \textsc{Delambre}'s report, \textsc{Brigg} had in fact presented exactly the same method in his \emph{arithmetica logarithmica} and calculated a similar auxiliary table to 14 decimal places. Yet the French geometers themselves could find only one copy of this rare work, and that very part was missing from it. \textsc{Leonelli} thus retains the full credit for his independent invention and calculation, and it is only fair that we give him due thanks especially for the latter.
+
+We have already stated the purpose of the second paper. We will now see how \textsc{Leonelli} proposes to achieve it. He proposes a table consisting of three columns. For brevity, instead of using \textsc{Leonelli}'s cumbersome and unnecessary terminology, we will denote corresponding entries in these three columns by $P$, $Q$, $R$. These quantities are to be related as follows. Let the number whose logarithm is $P$ be denoted by $x$. Then
+\[
+Q = \log\left(1+\frac{1}{x}\right), \qquad R = \log(1+x)
+\]
+Hence $R = P+Q$ always holds. The table is to be ordered using $x$ only through its logarithm $P$, so $P$ is to increase uniformly from zero to infinity, or rather until $Q$ may be regarded as vanishing. The use of such a table is easy to see. To determine from $\log a$ and $\log b$ the logarithm of $a+b$, assuming that $a$ is greater than $b$, enter the first column with $\log a - \log b$, or set this difference $= P$. Then clearly
+\[
+\log(a+b) = Q + \log a = R + \log b.
+\]
+
+%
+%% ---- begin native132.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{132}
+To determine the logarithm of the difference, one will find $\log a - \log b$ in the second or third column according as this difference is smaller or larger than $\log 2$. In the first case, when one sets $\log a - \log b = Q$, the result will be $\log(a-b) = \log b - P = \log a - R$. In the second, when one sets $\log a - \log b = \log R$, the required logarithm will be
+\[
+= \log b + P = \log a - Q.
+\]
+
+It is curious that \textsc{Leonelli} did not at once notice this way of determining the logarithm of the difference when the difference of the logarithms is smaller than $\log 2$. In the book itself he gives a different, more complicated procedure for this case. Only when \textsc{Delambre}'s report pointed out the deficiency was he led to this readily apparent way of using the table. He explains the procedure at great length in his remarks on the report.
+
+Although we cannot withhold our general approval of \textsc{Leonelli}'s idea of simplifying logarithmic calculations by such a table, and indeed consider it desirable that such a table should actually be produced, we can attach little value to the rest of what \textsc{Leonelli} says on the subject. His explanation of how to use the table is unnecessarily long for so elementary a matter. We find no investigation that goes even a little deeper into the law governing the progression of the tables and of the differences, though such an investigation would be essential to deciding how far the tables should extend. There are, however, a few offhand remarks, some expressed rather confusedly, which suggest that \textsc{Leonelli} either made no such investigation or did so quite incorrectly. This includes, e.\,g., the thoroughly false claim that, when $P$ increases by a fixed increment of 0,0005 and approaches the value 6, the first differences of $Q$ will have only one or two significant digits left if $Q$ is expressed to 14 decimal places. A simple calculation shows that these differences retain at least five significant digits up to that point. Still less do they vanish when $P$ exceeds 6. Only at $P = 10,7$ will they have
+%% ---- begin native133.tex (inlined; the line after its last line continues the line that input it)
+decrea\SourceLeaf{133}sed to one unit in the fourteenth decimal place. By then, however, the table would have more than 21000 entries. More importantly, one must by no means regard the third differences as vanishing everywhere, as \textsc{Leonelli} imagines, considering it sufficient to take account only of the second differences. He seems to have been led into this error by the sample he calculated for the beginning of the table, where the third differences do indeed vanish. A simple calculation shows, however, that these third differences \emph{increase} farther on and can become appreciable if one wants to give 14 decimal places and use no increments in $P$ smaller than 0,0005. For $x = 2+\BareRoot{3}$, or for $P = 0,5719$, where the third differences reach their maximum, we find under the above assumptions that their value is $= 6377$ units in the fourteenth decimal place. Thus \textsc{Leonelli} is far from being able to make do with fewer than 5000 entries. If the second differences are to suffice everywhere, the table would have to be so extensive that calculating it would not repay the effort. But why use fourteen decimal places at all? Calculations that need such precision are exceedingly rare. There is little point in securing a fairly small saving of work for so rare a case. For everyday calculations, on the other hand, where seven decimal places are quite enough, even a modest saving of work would be valuable if it recurred often. To offer the necessary convenience, however, the table would then have to be arranged so that the second differences also vanish everywhere. This could readily be achieved with a little more than 15000 entries, which would make only a modest little volume. This is not the place to go into further detail.
+
+A further example of how superficially \textsc{Leonelli} treated his subject is the formula given on p.\,60. For a given value of $R$ falling between two tabulated values, it is meant to find the corresponding value of $Q$ with allowance for the second differences. The formula, whose derivation cost the translator so much fruitless effort by his own admission, is quite wrong. In place of
+\[
+2\delta(r^{\prime}n - n) \quad \text{should stand} \quad \frac{(D+d)\delta rn}{d}.
+\]
+%
+%% ---- begin native134.tex (inlined; the line after its last line continues the line that input it)
+\Needspace{7\baselineskip}
+\SourceLeaf{134}
+\noindent We further note that if the numbers in the first column are regarded as twice the logarithms of tangents, the numbers in the second and third columns will be twice the complements of the logarithms of the corresponding sines and cosines. Ordinary trigonometric tables can therefore serve the intended purpose in exactly the same way as those proposed by \textsc{Leonelli}. The latter do save division and multiplication by 2, which anyone with moderate practice in calculation can easily do mentally, and yield twice the accuracy when calculated to the same number of decimal places. It is curious that \textsc{Delambre} does not mention the method of using trigonometric tables for the same purpose based on this observation, since he describes another, far less convenient one. \textsc{Leonelli} is quite right to complain that anyone should propose putting such a procedure on a par with his own.\par\medskip\begin{center}\rule{.24\linewidth}{.3pt}\end{center}
+
+%
+%% ---- begin native135.tex (inlined; the line after its last line continues the line that input it)
+
+\par\Needspace{12\baselineskip}\medskip
+\pdfbookmark[1]{Posthumous notes}{en04-div-135-0}\SourceLeaf{135}
+
+
+
+
+\begin{center}
+\textbf{POSTHUMOUS PAPERS.}
+\end{center}
+
+\begin{center}
+[I.]
+\end{center}
+
+\begin{center}
+\textbf{INSTRUCTIONS FOR FINDING THE LOGARITHM OF THE SINE OF A
+SMALL ARC.}
+\end{center}
+
+\[
+\log\mathrm{hyp}\sin\varphi = \log\varphi - \tfrac{1}{6}\varphi\varphi - \tfrac{1}{180}\varphi^4 - \tfrac{1}{2835}\varphi^6 - \tfrac{1}{37800}\varphi^8 - \ldots
+\]
+\[
+\log\mathrm{brigg}\sin n^{\prime\prime} = 4{,}6855748.668 + \log n^{\prime\prime} - An^{\prime\prime}n^{\prime\prime};
+\]
+\[
+\log A\ \mathrm{proxime} = -\left\{\!\begin{smallmatrix}11\\4\end{smallmatrix}\!\right\}{,}7692172 + \tfrac{1}{5}n^{\prime\prime}n^{\prime\prime}A.
+\]
+
+More accurately:
+
+\[
+\log A^{\prime} = -\left\{\!\begin{smallmatrix}11\\4\end{smallmatrix}\!\right\}{,}7692172;
+\]
+\[
+\log A = -\left\{\!\begin{smallmatrix}11\\4\end{smallmatrix}\!\right\}{,}7692172 + \tfrac{1}{5}n^{\prime\prime}n^{\prime\prime}\left\{A+\tfrac{17}{42}(A-A^{\prime})\right\}.
+\]
+
+This gives the logarithm up to and beyond $30^{0}$, accurate to the last digit [7th decimal place].
+
+\[
+\log\mathrm{hyp}\cos\varphi = -\tfrac{1}{2}\varphi\varphi - \tfrac{1}{12}\varphi^4 - \tfrac{1}{45}\varphi^6 - \ldots
+\]
+\[
+\log\mathrm{brigg}\cos n^{\prime\prime} = -Bn^{\prime\prime}n^{\prime\prime};
+\]
+\[
+\log B\ \mathrm{proxime}\ = -\left\{\!\begin{smallmatrix}11\\4\end{smallmatrix}\!\right\}{,}2920960 + \tfrac{1}{3}n^{\prime\prime}n^{\prime\prime}B
+\]
+\[
+= -\left\{\!\begin{smallmatrix}11\\4\end{smallmatrix}\!\right\}{,}2920960 + \tfrac{1}{3}n^{\prime\prime}n^{\prime\prime}\left\{B+\tfrac{1}{10}(B-B^{\prime})\right\}.
+\]
+
+\[
+\log\mathrm{hyp}\,\mathrm{tang}\,\varphi = \log\varphi + \tfrac{1}{3}\varphi\varphi + \tfrac{7}{90}\varphi^4 + \tfrac{62}{2835}\varphi^6 + \ldots
+\]
+\[
+\log\mathrm{brigg}\,\mathrm{tang}\,n^{\prime\prime} = 4{,}6855748.668 + \log n^{\prime\prime} + Cn^{\prime\prime}n^{\prime\prime};
+\]
+\[
+\log C\ \mathrm{proxime} = -\left\{\!\begin{smallmatrix}11\\4\end{smallmatrix}\!\right\}{,}4681872 + \tfrac{7}{10}n^{\prime\prime}n^{\prime\prime}\left\{C-\tfrac{599}{2058}(C-C^{\prime})\right\}. 
+\]
+%
+%% ---- begin native136.tex (inlined; the line after its last line continues the line that input it)
+\par\Needspace{10\baselineskip}\medskip
+\SourceLeaf{136}
+\begin{center}
+[II.]
+
+\medskip
+\textbf{[INTERPOLATION OF THE COTANGENTS AND COSECANTS OF SMALL ARCS.]}
+\end{center}
+
+The following formulas are the most useful for interpolating the cotangents
+and cosecants of small arcs:
+
+If the values correspond as follows
+\begin{center}
+\begin{tabular}{cc}
+arcs & cotangents (or cosecants) \\
+$a$ & $\theta$ \\
+$x$ & $y$ \\
+$a^{\prime}$ & $\theta^{\prime}$, \\
+\end{tabular}
+\end{center}
+then
+\[
+\begin{aligned}
+\mathrm{I.}\quad x &= a+\frac{(\theta-y)a(a^{\prime}-a)}{(\theta-y)a+(y-\theta^{\prime})a^{\prime}}
+=a+\frac{(\theta-y)(a^{\prime}-a)}{\theta-\theta^{\prime}+\dfrac{a^{\prime}-a}{a}(y-\theta^{\prime})}\\[5pt]
+&=a^{\prime}-\frac{(y-\theta^{\prime})a^{\prime}(a^{\prime}-a)}{(\theta-y)a+(y-\theta^{\prime})a^{\prime}}
+=a^{\prime}-\frac{(y-\theta^{\prime})(a^{\prime}-a)}{\theta-\theta^{\prime}+\dfrac{a^{\prime}-a}{a^{\prime}}(y-\theta)}.
+\end{aligned}
+\]
+\[
+\begin{aligned}
+\mathrm{II.}\quad y&=\frac{a^{\prime}\theta^{\prime}-a\theta}{a^{\prime}-a}+\frac{(\theta-\theta^{\prime})aa^{\prime}}{(a^{\prime}-a)x}
+=\theta-\frac{(\theta-\theta^{\prime})(x-a)a^{\prime}}{(a^{\prime}-a)x}\\[5pt]
+&=\theta^{\prime}+\frac{(\theta-\theta^{\prime})(a^{\prime}-x)a}{(a^{\prime}-a)x}\,.
+\end{aligned}
+\]
+
+Example for II.\quad We seek $\mathrm{cotg}\,0{,}060335$.
+\begin{center}\small
+\begin{tabular}{r@{\;}r@{\quad}l@{\;}l}
+$\theta=$ & $10{,}5259499$ &&\\
+$\theta^{\prime}=$ & $10{,}5084181$ &&\\\cline{2-2}
+$\theta-\theta^{\prime}=$ & $175318$ & $\log\; .\ .\ .\ .\ .\ .\ .$ & $8{,}2438265-10$\\
+$x-a=$ & $0{,}000035$ & $\log\; .\ .\ .\ .\ .\ .\ .$ & $5{,}5440680-10$\\
+\multicolumn{2}{r}{$[a^{\prime}=0{,}0604]$} & $\log\; .\ .\ .\ .\ .\ .\ .$ & $8{,}7810369-10$\\
+&& $\mathrm{Compl.}\;\log x(a^{\prime}-a)\; .\ .$ & $5{,}2194307$\\\cline{3-4}
+\multicolumn{4}{r}{$0{,}00614274\; .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\ .\;7{,}7883621-10$}\\
+&$10{,}5259499$&&\\\cline{2-2}
+&$10{,}5198072$&&
+\end{tabular}
+\end{center}
+%
+%% ---- begin native137.tex (inlined; the line after its last line continues the line that input it)
+\par\Needspace{10\baselineskip}\medskip
+\SourceLeaf{137}
+\begin{center}
+[III.]
+
+\medskip
+\textbf{WORKED CALCULATION. GIVEN $A=p\cos P$, $B=p\sin P$,\\
+FIND $p$ AND $P$.}
+\end{center}
+
+\begin{center}\small
+\begin{tabular}{l@{\;}l@{\qquad\hspace{.8em}}l}
+$B\; .\ .\ .\ .\ .\ .$ & $9{,}56905\;69225\,n$ &\\
+$A\; .\ .\ .\ .\ .\ .$ & $0{,}28523\;04177\,n$ &\\\cmidrule(r{1.4em}){1-2}
+$\mathrm{tg}\,P\; .\ .\ .\ .\ .$ & $9{,}28382\;65048$ & $P=190^{0}\,52^{\prime}\,52^{\prime\prime}{,}913567$\\
+$\mathrm{tg}\,P^*\; .\ .\ .\ .$ & $9{,}28379\;34121$ & $P^*=190\;52\;50$\\\cmidrule(r{1.4em}){1-2}
+$\cos P^*\; .\ .\ .$ & $9{,}99212\;15841\,n$ &\\
+& $-11792$ & $5{,}5197322\; .\ .\ .\ .\ .\;3\;30927$\\
+$\cos P\; .\ .\ .\ .$ & $9{,}99212\;04049\,n$ & $\underline{9{,}9842419}\; .\ .\ .\ .\;\cos P\cos P^*$\\\cmidrule(r{1.4em}){1-2}
+$p\; .\ .\ .\ .\ .\ .\ .$ & $0{,}29311\;00128$ & $5{,}5039741$
+\end{tabular}
+\end{center}
+
+\begin{center}\small
+\GaussNewcommand{\arraystretch}{1.35}
+\begin{tabular}{r@{\;}l@{\;}l}
+\multirow{2}{*}{$11792\Bigg\{$}&$9{,}2838100\; .\ .\ .\ .\;\BareRoot{(\mathrm{tg}\,P\mathrm{tg}\,P^*)}$&\\
+&$\overline{4{,}7877841}$&\multirow{2}{*}{$\Bigg\}\;2^{\prime\prime}{,}913567.$}\\
+$\left[-\log\frac{\mathrm{Mod.}}{206264{,}8}\right]=\mathrm{Const.}\; .\ .\ .$&$-4{,}3233592$&
+\end{tabular}
+\end{center}
+
+\medskip
+\begin{center}\textbf{REMARKS.}\end{center}
+
+That the review on pp. 121--127 was written by \textsc{Gauss} is clear from a
+letter from \textsc{Gauss} to \textsc{Olbers} dated 3 December 1808. The letter reads:
+
+\begin{quotation}\itshape
+„I should very much like, for example, a table of the kind proposed by \textup{\textsc{Leonelli}}
+(my review: Hallische L.Z. 1808 of 12 Feb.) to be made. I once began one myself
+to just 5 decimal places. In calculations that require very many logarithms of
+sums or differences (as, for example, in my method for calculating perturbations),
+such a table would considerably ease the work«.
+\end{quotation}
+
+Note [I.] is taken from a handbook. [II.] and [III.] are on sheets attached to the
+books in the \textsc{Gauss} library by \textsc{Hobert} and \textsc{Ideler},
+Trigonometrische Tafeln, and \textsc{Vega}, Thesaurus Logarithmorum.
+\hfill \textsc{Börsch, Krüger}.
+%

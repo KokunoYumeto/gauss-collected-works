@@ -1,12 +1,11 @@
 # The Gauss site: builds docs/index.html with site/build_site.py, fetches the newest reader PDFs from the releases into
-# docs/pdf/ (served in the browser as "Read online"; never committed), and deploys docs/ to GitHub Pages.
+# docs/pdf/ (served in the browser as "Read online"; never committed), and deploys docs/ to GitHub Pages. A release does not start it
+# (tags may not deploy there): after a release push the new README, or run it by hand.
 name: Pages
 on:
   push:
     branches: [main]
     paths: ["README.md", "site/**", "docs/**", ".github/workflows/pages.yml"]
-  release:
-    types: [published, edited]
   workflow_dispatch:
 permissions:
   contents: read

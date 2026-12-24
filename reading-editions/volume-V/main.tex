@@ -1,0 +1,155 @@
+% Carl Friedrich Gauss, Werke, volume V (1867): Mathematical physics. Reading edition in the original language, English and modern German.
+% Run pdflatex on main.tex until the references and page numbers settle (four or five runs). https://github.com/KokunoYumeto/gauss-collected-works/tree/main/reading-editions
+\documentclass[11pt,oneside,openany]{book}
+\usepackage[paperwidth=7.4in,paperheight=10.4in,margin=.75in,headheight=20pt]{geometry}
+\usepackage[LGR,T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage[latin,german,ngerman,english]{babel}
+% Greek letters in running text in the LGR Greek fonts; T1 stays the default
+\usepackage{textalpha}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{needspace}
+\usepackage{tikz}
+% microtype's font expansion is off: the XeLaTeX editions have none (XeTeX cannot expand fonts), and in the first build of
+% Volume V (15 Dec 2026) pdfTeX's output of an expanded line put all its words outside the page (printed page 327 of the
+% original part: each word re-selected in its own expanded font and moved about 480 pt to the left)
+\makeatletter\@ifpackageloaded{microtype}{\microtypesetup{expansion=false}}{}\makeatother
+\usepackage{xcolor}
+\usepackage[unicode,colorlinks=true,linkcolor={blue!50!black},urlcolor={blue!50!black},bookmarksnumbered=false,bookmarksopen=true,bookmarksopenlevel=-1,pdfpagemode=UseOutlines,hypertexnames=false,hyperfootnotes=false]{hyperref}
+\usepackage[user,abspage]{zref}
+% a contents line: the title, dot leaders, and its page in a box at the right margin, so that a long title never runs
+% into its page number (the series' \dotfill form did, 15 Dec 2026: "... swing. 1837878")
+\makeatletter\newcommand{\DepositEntry}[3]{\par\begingroup\parindent=0pt\rightskip=2.6em plus 1fil\parfillskip=-\rightskip\hangindent=1.6em\hangafter=1\ifnum#1<0 \medskip\leftskip=0pt\textbf{\hyperlink{#3}{#2}}\else\leftskip=1.6em\hyperlink{#3}{#2}\fi\nobreak\leaders\hbox{$\m@th\mkern4.5mu\hbox{.}\mkern4.5mu$}\hfill\nobreak\hb@xt@2.6em{\hss\zref[abspage]{#3}}\par\endgroup}\makeatother
+\hypersetup{pdftitle={Carl Friedrich Gauss, Collected Works (Werke), Volume V (1867). Mathematical Physics. AI-transcribed Latin and German with English and modern German AI translations},pdfauthor={Carl Friedrich Gauss}}
+\setlength{\emergencystretch}{6em}\tolerance=2000\relax
+\newcommand{\EdPrefix}{}
+% a bookmark name built from an argument such as 358.\ 359 must not keep the control space (it breaks main.out):
+% the name is expanded with \ and ~ as hyphens; the bookmark's title is not touched
+\makeatletter\NewCommandCopy\Gauss@pdfbookmark\pdfbookmark\renewcommand*{\pdfbookmark}[3][0]{\begingroup\def\ {-}\def~{-}\let\protect\@empty\edef\x{\endgroup\noexpand\Gauss@pdfbookmark[#1]{\unexpanded{#2}}{#3}}\x}\makeatother
+% an edition's \newcommand or \renewcommand, inside its part: undefine the name, then define it as the edition does
+\makeatletter\newcommand{\GaussNewcommand}{\@ifstar{\Gauss@nc{*}}{\Gauss@nc{}}}\def\Gauss@nc#1#2{\let#2\@undefined\newcommand#1{#2}}\makeatother
+\providecommand{\BookRunningTitle}{}
+\makeatletter\@ifpackageloaded{graphicx}{}{\usepackage{graphicx}}\@ifpackageloaded{microtype}{}{\usepackage{microtype}}\@ifpackageloaded{adjustbox}{}{\usepackage{adjustbox}}\@ifpackageloaded{environ}{}{\usepackage{environ}}\makeatother
+% fontspec's letter spacing (\addfontfeatures{LetterSpace=..}) as microtype's
+\providecommand{\addfontfeatures}[1]{\lsstyle}\providecommand{\addfontfeature}[1]{\lsstyle}
+% the texts whose rights are not ours: this deposit leaves them out and prints one line in their place
+\providecommand{\OtherRightsOmittedText}[1]{[\textit{A passage by #1 is left out of this deposit: its rights belong to its author or heirs. It is in our edition on GitHub.}]}
+\newif\ifOmitOtherRights\OmitOtherRightstrue
+\NewEnviron{OtherRights}[1]{\ifOmitOtherRights\par\noindent\OtherRightsOmittedText{#1}\par\else\par\BODY\par\fi}
+\providecommand{\OtherRightsInput}[2]{\ifOmitOtherRights\par\noindent\OtherRightsOmittedText{#1}\par\else\input{#2}\fi}
+%% Unicode values for extensible mathematical symbols in Latin Modern.
+\pdfglyphtounicode{tfm:lmex10/parenleftbig}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightbig}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftbig}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightbig}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftbig}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightbig}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalbig}{221A}
+\pdfglyphtounicode{tfm:lmex10/parenleftBig}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightBig}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftBig}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightBig}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftBig}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightBig}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalBig}{221A}
+\pdfglyphtounicode{tfm:lmex10/parenleftbigg}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightbigg}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftbigg}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightbigg}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftbigg}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightbigg}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalbigg}{221A}
+\pdfglyphtounicode{tfm:lmex10/parenleftBigg}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightBigg}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftBigg}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightBigg}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftBigg}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightBigg}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalBigg}{221A}
+\pdfglyphtounicode{tfm:lmex10/summationtext}{2211}
+\pdfglyphtounicode{tfm:lmex10/producttext}{220F}
+\pdfglyphtounicode{tfm:lmex10/integraltext}{222B}
+\pdfglyphtounicode{tfm:lmex10/summationdisplay}{2211}
+\pdfglyphtounicode{tfm:lmex10/productdisplay}{220F}
+\pdfglyphtounicode{tfm:lmex10/integraldisplay}{222B}
+\pdfglyphtounicode{tfm:lmex10/tildewide}{0303}
+\pdfglyphtounicode{tfm:lmex10/vextendsingle}{23D0}
+\pdfglyphtounicode{tfm:lmex10/vextenddouble}{2016}
+\pdfglyphtounicode{tfm:lmex10/radicalbt}{23B7}
+\pdfglyphtounicode{tfm:lmex10/radicaltp}{250C}
+\pdfglyphtounicode{tfm:lmex10/radicalvertex}{2502}
+\pdfglyphtounicode{tfm:lmex10/bracehtipdownleft}{256D}
+\pdfglyphtounicode{tfm:lmex10/bracehtipdownright}{256E}
+\pdfglyphtounicode{tfm:lmex10/bracehtipupleft}{2570}
+\pdfglyphtounicode{tfm:lmex10/bracehtipupright}{256F}
+\usepackage{array,longtable,needspace}
+\input{navigation}
+\begin{document}
+\frontmatter\pagenumbering{arabic}
+\pdfbookmark[-1]{Title page}{deposit-title}
+\input{gauss_werke_05_about}
+\clearpage
+\markboth{}{}
+
+\renewcommand{\EdPrefix}{orig-}\gdef\GPlang{orig}\gdef\GPedition{Original}
+\pdfbookmark[-1]{Part I. Original text}{orig-edition}
+\hypertarget{part-orig}{}\zlabel{part-orig}
+\begingroup
+\input{gauss_werke_05_original}
+\clearpage
+\endgroup
+\clearpage
+\markboth{}{}
+
+\renewcommand{\EdPrefix}{en-}\gdef\GPlang{en}\gdef\GPedition{English}
+\pdfbookmark[-1]{Part II. English translation}{en-edition}
+\hypertarget{part-en}{}\zlabel{part-en}
+\begingroup
+\input{gauss_werke_05_english}
+\clearpage
+\endgroup
+\clearpage
+\markboth{}{}
+
+\renewcommand{\EdPrefix}{de-}\gdef\GPlang{de}\gdef\GPedition{Deutsch}
+\pdfbookmark[-1]{Part III. Modern German translation}{de-edition}
+\hypertarget{part-de}{}\zlabel{part-de}
+\begingroup
+\input{gauss_werke_05_german}
+\clearpage
+\endgroup
+\clearpage
+\begingroup\markboth{}{}\thispagestyle{empty}
+\pdfbookmark[-1]{Terminology and notation}{reading-key}\gdef\GPedition{Glossary}\hypertarget{editorial-end}{}\zlabel{editorial-end}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}\normalfont\normalsize\raggedright
+{\small\scshape Editorial appendix\par}\medskip
+{\LARGE\bfseries Terminology and notation\par}\medskip
+
+Magnetic declination measures the horizontal angle from geographic north. Inclination measures the dip of the field relative to the horizontal. Check the direction counted as positive in the particular table.\par\medskip
+Each headword is followed by its English and present-day German equivalents. Numbers link to sources. Italic links return to the terms.\par\smallskip
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-1}{}}\textbf{Erdmagnetismus}\enspace{\footnotesize [\hyperlink{gl-ref-1}{1},~\hyperlink{gl-ref-2}{2}]}\par terrestrial magnetism\enspace\textperiodcentered\enspace\textit{Erdmagnetismus}\par
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-2}{}}\textbf{magnetische Intensität}\enspace{\footnotesize [\hyperlink{gl-ref-1}{1},~\hyperlink{gl-ref-2}{2}]}\par magnetic intensity\enspace\textperiodcentered\enspace\textit{magnetische Intensität}\par
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-3}{}}\textbf{Declination}\enspace{\footnotesize [\hyperlink{gl-ref-3}{3},~\hyperlink{gl-ref-4}{4}]}\par declination\enspace\textperiodcentered\enspace\textit{Deklination}\par
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-4}{}}\textbf{Inclination}\enspace{\footnotesize [\hyperlink{gl-ref-3}{3},~\hyperlink{gl-ref-2}{2}]}\par inclination\enspace\textperiodcentered\enspace\textit{Inklination}\par
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-5}{}}\textbf{Magnetometer}\enspace{\footnotesize [\hyperlink{gl-ref-1}{1},~\hyperlink{gl-ref-2}{2}]}\par magnetometer\enspace\textperiodcentered\enspace\textit{Magnetometer}\par
+\medskip{\small The form \emph{magnetischen Intensität} on \hyperlink{usage-364}{PDF p.~\zref[abspage]{usage-364}} is inflected. Its dictionary form appears above.\par}
+\medskip{\small \raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{usage-comment}{}}In the 1837 instructions (\hyperlink{usage-380}{scan leaf~380}), \emph{Schwingungsdauer} is the duration of one swing of the needle, from one extreme position to the next. A return to the first side takes two swings. Compare Gauss and Weber, \emph{Scientific Memoirs} II (1841), pp.~43--46.\par}
+\medskip{\small\bfseries Reading the notation\par}\smallskip
+\begingroup\small
+The bare radical in the formula for the distance \(\rho\) takes in all three squares. In modern notation \(\rho=\sqrt{(a-\xi)^2+(b-\eta)^2+(c-\zeta)^2}\). In the discussion below, \(P^{\prime}, P^{\prime\prime}, P^{\prime\prime\prime}\) label successive points.\par\smallskip
+{\footnotesize Source. \hyperlink{orig-native-11}{Attraction of ellipsoids, p.~7} in the original text.\par}
+\endgroup
+\medskip{\small\bfseries Further reading\par}\smallskip\footnotesize
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-1}{}}\makebox[1.7em][l]{[1]}\href{https://hgss.copernicus.org/articles/5/11/2014/hgss-5-11-2014.html}{C. F. Gauss, General Theory of Terrestrial Magnetism}\\*E. J. Sabine’s translation revised by K.-H. Glassmeier and B. T. Tsurutani (2014).\\*\hyperlink{gl-term-1}{\textit{magnetism}}\enspace/\enspace \hyperlink{gl-term-2}{\textit{intensity}}\enspace/\enspace \hyperlink{gl-term-5}{\textit{magnetometer}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-2}{}}\makebox[1.7em][l]{[2]}\href{https://www.gfz.de/sektion/geomagnetismus/daten-produkte-dienste/haeufig-gestellte-fragen-zum-thema-erdmagnetismus}{GFZ, Erdmagnetismus}\hfill \hyperlink{gl-term-1}{\textit{magnetism}}\enspace/\enspace \hyperlink{gl-term-2}{\textit{intensity}}\enspace/\enspace \hyperlink{gl-term-4}{\textit{inclination}}\enspace/\enspace \hyperlink{gl-term-5}{\textit{magnetometer}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-3}{}}\makebox[1.7em][l]{[3]}\href{https://www.geomag.bgs.ac.uk/education/earthmag.html}{BGS, The Earth’s magnetic field}\hfill \hyperlink{gl-term-3}{\textit{declination}}\enspace/\enspace \hyperlink{gl-term-4}{\textit{inclination}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-4}{}}\makebox[1.7em][l]{[4]}\href{https://www.spektrum.de/lexikon/geowissenschaften/deklination/3030}{Spektrum, Deklination}\hfill \hyperlink{gl-term-3}{\textit{declination}}\par\smallskip
+\vfill\smallskip\footnotesize AI-produced editorial glossary, corrections and typesetting by Codex (OpenAI GPT-6.3 Astra, reasoning effort max).\par
+\clearpage\endgroup
+\end{document}

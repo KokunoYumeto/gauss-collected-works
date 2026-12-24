@@ -1,0 +1,776 @@
+% Verlagsanzeige, from translations/volume_VIII/german/parts/03_pentagramma/source.tex. See the edition notice for scope and credits.
+%% the edition's own definitions, from its preamble, set inside its part
+\GaussNewcommand{\SourceLeaf}[1]{\hypertarget{native-#1}{}}
+\GaussNewcommand{\BareRoot}[1]{\mathord{\surd}#1}
+\GaussNewcommand{\thefootnote}{*)}
+\setlength{\parindent}{1.2em}
+\setlength{\emergencystretch}{1.4em}
+\widowpenalty=10000\clubpenalty=10000\raggedbottom
+\GaussNewcommand{\StepDown}[2]{\raisebox{-#1em}{$\displaystyle #2$}}
+\GaussNewcommand{\TriLetter}[1]{\tikz[baseline=-.55ex,x=1ex,y=1ex,line width=.35pt]{\draw (0,0)--(2.1,2.1)--(4.2,0)--cycle;\node[inner sep=0pt] at (2.1,.65) {$\scriptstyle #1$};}}
+\GaussNewcommand{\Arc}[1]{\overset{\frown}{#1}}
+\GaussNewcommand{\HistAngle}{\mathord{\tikz[baseline=-.3ex,x=1ex,y=1ex,line width=.35pt]{\draw (1.35,1.0)--(0,.5)--(1.35,0);\draw (.18,1.18) .. controls (.85,.95) and (.85,.05) .. (.18,-.18);}}}
+\GaussNewcommand{\SourceLeaf}[1]{\GPleaf{\GPlang}{#1}}
+
+%% the text
+
+%% ---- begin native113.tex (inlined; the line after its last line continues the line that input it)
+\par\Needspace{10\baselineskip}\medskip
+\pdfbookmark[1]{Weitere Fragmente über das Pentagramma mirificum}{de03-div-113-0}\SourceLeaf{113}
+
+\begin{center}\textbf{[WEITERE FRAGMENTE ÜBER DAS PENTAGRAMMA MIRIFICUM.]}\end{center}
+
+\begin{center}\rule{1.5cm}{.4pt}\end{center}
+
+\begin{center}[9.]\end{center}
+
+Die Exponenten der Verjüngung der Hauptachsen der zentralen Projektionsellipse sind
+
+\[
+\sqrt{\dfrac{G^{\prime}-1}{G^{\prime}}} = \dfrac{2G^{\prime}-1}{\sqrt{\alpha\beta\gamma\delta\varepsilon}} \quad \text{für die erste Achse } \dfrac{1}{\sqrt{G^{\prime}}},
+\]
+\[
+\sqrt{\dfrac{G^{\prime\prime}-1}{G^{\prime\prime}}} = \dfrac{2G^{\prime\prime}-1}{\sqrt{\alpha\beta\gamma\delta\varepsilon}} \quad \text{für die zweite Achse } \dfrac{1}{\sqrt{G^{\prime\prime}}},
+\]
+oder weil
+
+\[
+GG^{\prime}G^{\prime\prime} = -\tfrac14 \alpha\beta\gamma\delta\varepsilon,
+\]
+\[
+(G-1)(G^{\prime}-1)(G^{\prime\prime}-1) = -\tfrac14,
+\]
+\[
+(2G-1)(2G^{\prime}-1)(2G^{\prime\prime}-1) = -\alpha\beta\gamma\delta\varepsilon
+\]
+[gilt], die Verjüngung der projizierten Achsen $= \dfrac{1}{1-2G}$.
+
+Es ist vorteilhaft, neben den vorigen Größen $G$, $G^{\prime}$, $G^{\prime\prime}$ auch die Wurzeln der Gleichung
+
+\[
+\frac{u^3+u}{uu-1} = \sqrt{\alpha\beta\gamma\delta\varepsilon}
+\]
+einzuführen. Sind diese $\xi$, $\eta$, $\zeta$, so gilt
+
+\[
+\xi+\eta+\zeta = -\xi\eta\zeta = \sqrt{\alpha\beta\gamma\delta\varepsilon},
+\]
+\[
+\xi\eta+\eta\zeta+\zeta\xi = 1,
+\]
+
+%% ---- begin native114.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{114}
+\[
+G = \frac{\zeta\zeta}{\zeta\zeta-1} \quad \text{oder} \quad \zeta = \sqrt{\frac{G}{G-1}},
+\]
+\[
+G^{\prime} = \frac{\xi\xi}{\xi\xi-1} \quad \text{oder} \quad \xi = \sqrt{\frac{G^{\prime}}{G^{\prime}-1}},
+\]
+\[
+G^{\prime\prime} = \frac{\eta\eta}{\eta\eta-1} \quad \text{oder} \quad \eta = \sqrt{\frac{G^{\prime\prime}}{G^{\prime\prime}-1}}.
+\]
+
+\Needspace{8\baselineskip}Auf das innere Pentagon (das sphärische) beziehen sich die Koordinaten
+
+\[
+\frac{\dfrac{x}{\xi}}{\sqrt{\dfrac{xx}{\xi\xi}+\dfrac{yy}{\eta\eta}+\dfrac{zz}{\zeta\zeta}}}, \quad
+\frac{\dfrac{y}{\eta}}{\sqrt{\dfrac{xx}{\xi\xi}+\dfrac{yy}{\eta\eta}+\dfrac{zz}{\zeta\zeta}}}, \quad
+\frac{\dfrac{z}{\zeta}}{\sqrt{\dfrac{xx}{\xi\xi}+\dfrac{yy}{\eta\eta}+\dfrac{zz}{\zeta\zeta}}};
+\]
+für das nächste innere Pentagon ergäben sich
+
+\[
+\frac{\dfrac{x}{\xi\xi}}{\sqrt{\dfrac{xx}{\xi^4}+\dfrac{yy}{\eta^4}+\dfrac{zz}{\zeta^4}}}, \quad
+\frac{\dfrac{y}{\eta\eta}}{\sqrt{\dfrac{xx}{\xi^4}+\dfrac{yy}{\eta^4}+\dfrac{zz}{\zeta^4}}}, \quad
+\frac{\dfrac{z}{\zeta\zeta}}{\sqrt{\dfrac{xx}{\xi^4}+\dfrac{yy}{\eta^4}+\dfrac{zz}{\zeta^4}}}
+\]
+usf. Für das äußere Pentagon sind die Koordinaten hingegen
+
+\[
+\frac{\xi x}{\sqrt{\xi\xi xx+\eta\eta yy+\zeta\zeta zz}}, \quad
+\frac{\eta y}{\sqrt{\xi\xi xx+\eta\eta yy+\zeta\zeta zz}}, \quad
+\frac{\zeta z}{\sqrt{\xi\xi xx+\eta\eta yy+\zeta\zeta zz}},
+\]
+usf.
+
+Für unser Beispiel, in dem $\alpha\beta\gamma\delta\varepsilon = 20$ ist, lauten die Zahlenwerte
+
+\[
+\xi = 3{,}9276268 \qquad \eta = 1{,}3735071 \qquad \zeta = -0{,}8289980.
+\]
+
+\begin{center}\rule{3cm}{.4pt}\end{center}
+
+\Needspace{12\baselineskip}\begin{center}[10.]\end{center}
+
+$\lambda$, $\mu$ sind Verjüngungskoeffizienten (negative Brüche).
+
+\[
+\begin{aligned}
+a,\; a\lambda,\; a\lambda\lambda,\; a\lambda^3,\; \ldots \\
+b,\; b\mu,\; b\mu\mu,\; b\mu^3,\; \ldots
+\end{aligned}
+\Bigg\} \begin{gathered}\text{aufeinanderfolgende Hauptachsen}\\\text{der Projektionsellipsen.}\end{gathered}
+\]
+
+$a\xi+b\eta i$, $a\xi^{\prime}+b\eta^{\prime} i$ usw. sind die fünf Punkte des Polygons (in Sternform).
+
+$\lambda$, $\mu$, $\nu$ sind Wurzeln der Gleichung
+
+\[
+\frac{\lambda\lambda+1}{\lambda^3-\lambda} = \frac{\mu\mu+1}{\mu^3-\mu} = \frac{\nu\nu+1}{\nu^3-\nu} = \sqrt{\alpha\beta\gamma\delta\varepsilon} = \frac{1}{\omega}.
+\]
+
+%% ---- begin native115.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{115}
+
+\[
+\lambda+\mu+\nu=\lambda\mu\nu=\omega,
+\]
+\[
+\lambda\mu+\mu\nu+\nu\lambda+1=0,
+\]
+\[
+\lambda\lambda+\mu\mu+\nu\nu=\omega\omega+2.
+\]
+\[
+\lambda=\operatorname{tang}\boldsymbol{L}, \qquad \mu=\operatorname{tang}\boldsymbol{M}, \qquad \nu=\operatorname{tang}\boldsymbol{N},
+\]
+\[
+\boldsymbol{L}+\boldsymbol{M}+\boldsymbol{N}=0.
+\]
+
+In unserem Beispiel gilt
+\[
+\boldsymbol{L}=-14^{0}17^{\prime}4^{\prime\prime}, \qquad \boldsymbol{M}=-36^{0}3^{\prime}26^{\prime\prime}, \qquad \boldsymbol{N}=50^{0}20^{\prime}30^{\prime\prime}.
+\]
+\[
+G^{\prime}=\frac{1}{1-\lambda\lambda}=\frac{\cos \boldsymbol{L}^{2}}{\cos 2\boldsymbol{L}},
+\]
+\[
+G^{\prime\prime}=\frac{1}{1-\mu\mu}=\frac{\cos \boldsymbol{M}^{2}}{\cos 2\boldsymbol{M}},
+\]
+\[
+G\phantom{^{\prime}}=\frac{1}{1-\nu\nu}=\frac{\cos \boldsymbol{N}^{2}}{\cos 2\boldsymbol{N}},
+\]
+\[
+(1-\lambda\lambda)\xi\xi^{\prime}+(1-\mu\mu)\eta\eta^{\prime}+(1-\nu\nu)=0,
+\]
+\[
+\left(\lambda+\frac{1}{\lambda}\right)\xi\xi^{\prime}+\left(\mu+\frac{1}{\mu}\right)\eta\eta^{\prime}+\left(\nu+\frac{1}{\nu}\right)=0,
+\]
+\[
+\left(\lambda-\frac{1}{\lambda}\right)\xi\xi^{\prime\prime}+\left(\mu-\frac{1}{\mu}\right)\eta\eta^{\prime\prime}+\left(\nu-\frac{1}{\nu}\right)=0,
+\]
+\[
+\frac{\lambda\lambda+1}{\lambda\lambda}\,\xi\xi^{\prime\prime}+\frac{\mu\mu+1}{\mu\mu}\,\eta\eta^{\prime\prime}+\frac{\nu\nu+1}{\nu\nu}=0,
+\]
+\[
+\frac{\xi\xi^{\prime}}{\sin 2\boldsymbol{L}}+\frac{\eta\eta^{\prime}}{\sin 2\boldsymbol{M}}+\frac{1}{\sin 2\boldsymbol{N}}=0,
+\]
+\[
+\frac{\xi\xi^{\prime\prime}}{\operatorname{tang} 2\boldsymbol{L}}+\frac{\eta\eta^{\prime\prime}}{\operatorname{tang} 2\boldsymbol{M}}+\frac{1}{\operatorname{tang} 2\boldsymbol{N}}=0.
+\]
+
+Die vier Punkte $\lambda\xi+\mu\eta i$, $\xi^{\prime}+\eta^{\prime}i$, $\xi^{\prime\prime}+\eta^{\prime\prime}i$, $\lambda\xi^{\prime\prime\prime}+\mu\eta^{\prime\prime\prime}i$ liegen auf einer Geraden, und dasselbe
+gilt für vier andere Kombinationen aus jeweils vier anderen Punkten.
+
+\[
+\frac{\lambda\lambda+1}{\lambda}(\xi^{\prime\prime\prime}-\xi)\xi^{\prime\prime\prime\prime}=\frac{\mu\mu+1}{\mu}(\eta-\eta^{\prime\prime\prime})\eta^{\prime\prime\prime\prime},
+\]
+\[
+\frac{\lambda\lambda+1}{\lambda\lambda}(\xi^{\prime}-\xi^{\prime\prime})\xi^{\prime\prime\prime\prime}=\frac{\mu\mu+1}{\mu\mu}(\eta^{\prime\prime}-\eta^{\prime})\eta^{\prime\prime\prime\prime}.
+\]
+
+\begin{center}\rule{3cm}{.4pt}\end{center}
+
+%% ---- begin native116.tex (inlined; the line after its last line continues the line that input it)
+
+
+\par\Needspace{22\baselineskip}\medskip
+\SourceLeaf{116}\begin{center}[11.]\end{center}
+
+\noindent\begin{minipage}[t]{.46\textwidth}
+\vspace{0pt}
+\[
+\begin{gathered}
+\beta+\varepsilon+\lambda=\boldsymbol{A}, \\
+\gamma+\alpha+\lambda=\boldsymbol{B}, \\
+\delta+\beta+\lambda=\boldsymbol{C}, \\
+\varepsilon+\gamma+\lambda=\boldsymbol{D}, \\
+\alpha+\delta+\lambda=\boldsymbol{E},
+\end{gathered}
+\]
+
+\[
+\begin{gathered}
+\gamma+\delta+\lambda=\boldsymbol{A}^{\prime}, \\
+\delta+\varepsilon+\lambda=\boldsymbol{B}^{\prime}, \\
+\varepsilon+\alpha+\lambda=\boldsymbol{C}^{\prime}, \\
+\alpha+\beta+\lambda=\boldsymbol{D}^{\prime}, \\
+\beta+\gamma+\lambda=\boldsymbol{E}^{\prime},
+\end{gathered}
+\]
+
+\end{minipage}\hfill\begin{minipage}[t]{.50\textwidth}
+\vspace{0pt}
+\begin{center}\resizebox{5.1cm}{!}{%% ---- begin figures/figure116.tex (inlined; the line after its last line continues the line that input it)
+\GaussFigure{g03-001}{\begin{tikzpicture}[x=.006cm,y=-.006cm,line width=.45pt,line cap=round,line join=round,every node/.style={inner sep=0pt,font=\normalsize}]
+\coordinate (A) at (177,347);
+\coordinate (B) at (522,101);
+\coordinate (C) at (894,390);
+\coordinate (D) at (739,738);
+\coordinate (E) at (232,706);
+\draw (A) -- (B);
+\draw (B) -- (C);
+\draw (C) -- (D);
+\draw (D) -- (E);
+\draw (E) -- (A);
+\draw (A) -- (C);
+\draw (A) -- (D);
+\draw (B) -- (E);
+\draw (B) -- (D);
+\draw (C) -- (E);
+\node at (135,347) {$A$};
+\node at (517,70) {$B$};
+\node at (922,385) {$C$};
+\node at (760,756) {$D$};
+\node at (195,738) {$E$};
+\node at (360,272) {$d$};
+\node at (510,280) {$\beta$};
+\node at (666,286) {$e$};
+\node at (302,384) {$\alpha$};
+\node at (706,424) {$\gamma$};
+\node at (508,456) {$\lambda$};
+\node at (248,493) {$c$};
+\node at (356,566) {$\varepsilon$};
+\node at (756,533) {$a$};
+\node at (626,588) {$\delta$};
+\node at (480,655) {$b$};
+\end{tikzpicture}}
+}\end{center}
+
+\[
+\begin{gathered}
+c+d+\alpha=\mathfrak{A}, \\
+d+e+\beta=\mathfrak{B}, \\
+e+a+\gamma=\mathfrak{C}, \\
+a+b+\delta=\mathfrak{D}, \\
+b+c+\varepsilon=\mathfrak{E},
+\end{gathered}
+\]
+\end{minipage}
+
+
+\[
+a+b+c+d+e=s,
+\]
+\[
+\alpha+\beta+\gamma+\delta+\varepsilon=\sigma,
+\]
+\[
+\boldsymbol{A}+\boldsymbol{B}+\boldsymbol{C}+\boldsymbol{D}+\boldsymbol{E}=\boldsymbol{S}=\boldsymbol{A}^{\prime}+\boldsymbol{B}^{\prime}+\boldsymbol{C}^{\prime}+\boldsymbol{D}^{\prime}+\boldsymbol{E}^{\prime},
+\]
+\[
+\mathfrak{A}+\mathfrak{B}+\mathfrak{C}+\mathfrak{D}+\mathfrak{E}=\mathfrak{S},
+\]
+\[
+\boldsymbol{S}=2\sigma+5\lambda=\boldsymbol{S}^{\prime},
+\]
+\[
+\mathfrak{S}=\sigma+2s, \qquad \omega=s+\sigma+\lambda.
+\]
+
+Proportionalitäten:
+\[
+a\boldsymbol{A}=(e+\gamma)(b+\delta),
+\]
+\[
+b\boldsymbol{B}=(a+\delta)(c+\varepsilon),
+\]
+\[
+c\boldsymbol{C}=(b+\varepsilon)(d+\alpha),
+\]
+\[
+d\boldsymbol{D}=(c+\alpha)(e+\beta),
+\]
+\[
+e\boldsymbol{E}=(d+\beta)(a+\gamma),
+\]
+%% ---- begin native117.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{117}alle aus dem Prinzip, dass die Produkte der voneinander abgewandten (bloß
+eine gemeinsame Spitze oder, noch knapper gesagt, keine gemeinsame Seite
+habenden) Dreiecke, in die ein Viereck durch seine Diagonalen zerlegt wird, gleich sind.
+
+Die allgemeine baryzentrische Gleichung zwischen vier Punkten, z.\,B. $(A)$, $(B)$, $(C)$,
+$(D)$ lautet
+\[
+\TriLetter{A}\,(A)+\TriLetter{B}\,(B)+\TriLetter{C}\,(C)+\TriLetter{D}\,(D)=0,
+\]
+wobei $\TriLetter{A}$ das Dreieck $BCD$, $\TriLetter{B}$ das Dreieck $CDA$
+usw. (mit Rücksicht auf [das] Vorzeichen) bezeichnet. Ergänzt man in unserem
+Fall die obigen Bezeichnungen durch
+\[
+\boldsymbol{A}^{*}=\alpha+\gamma+\delta+a+\lambda, \quad \text{usw.}
+\]
+\[
+\boldsymbol{A}^{*}=\omega-\mathfrak{B}-\mathfrak{E}, \quad \text{usw.},
+\]
+so hat die Gleichung zwischen vier Punkten die Form
+\[
+\mathfrak{C}(A)+\boldsymbol{D}^{*}(C)=\boldsymbol{A}^{*}(B)+\mathfrak{B}(D),
+\]
+wobei $(A)$ den betreffenden Eckpunkt des äußeren Pentagons bezeichnet. Gleichwertig dazu ist
+\[
+\begin{gathered}\mathfrak{C}(A)+(\omega-\mathfrak{E}-\mathfrak{C})(C)\\=(\omega-\mathfrak{B}-\mathfrak{E})(B)+\mathfrak{B}(D)\\=(\omega-\mathfrak{E})(e),\end{gathered}
+\]
+wobei $(e)$ den betreffenden Punkt des inneren Pentagons bezeichnet.
+
+\begin{center}\rule{3cm}{.4pt}\end{center}
+
+\begin{center}\resizebox{7cm}{!}{%% ---- begin figures/figure117.tex (inlined; the line after its last line continues the line that input it)
+\GaussFigure{g03-002}{\begin{tikzpicture}[x=.006cm,y=-.006cm,line width=.45pt,line cap=round,line join=round,every node/.style={inner sep=0pt,font=\small}]
+\coordinate (A) at (158,408);
+\coordinate (B) at (673,96);
+\coordinate (C) at (1039,413);
+\coordinate (D) at (784,885);
+\coordinate (E) at (258,787);
+\draw (A) -- (B);
+\draw (B) -- (C);
+\draw (C) -- (D);
+\draw (D) -- (E);
+\draw (E) -- (A);
+\draw (A) -- (C);
+\draw (A) -- (D);
+\draw (B) -- (E);
+\draw (B) -- (D);
+\draw (C) -- (E);
+\node at (118,400) {$A$};
+\node at (662,65) {$B$};
+\node at (1071,403) {$C$};
+\node at (803,916) {$D$};
+\node at (213,814) {$E$};
+\node at (415,330) {$\delta$};
+\node at (611,344) {$\scriptstyle b-\delta-\varepsilon$};
+\node at (797,337) {$\varepsilon$};
+\node at (332,443) {$\scriptstyle a-\gamma-\delta$};
+\node at (819,445) {$\scriptstyle c-\varepsilon-\alpha$};
+\node at (565,522) {$\lambda$};
+\node at (267,596) {$\gamma$};
+\node at (410,664) {\scalebox{.84}{$\scriptstyle e-\beta-\gamma$}};
+\node at (491,747) {$\beta$};
+\node at (636,681) {$\scriptstyle d-\alpha-\beta$};
+\node at (834,612) {$\alpha$};
+\end{tikzpicture}}
+}\end{center}
+
+\[
+\boldsymbol{A}c\varepsilon+\boldsymbol{C}c(b-\varepsilon)=\boldsymbol{B}b(c-\varepsilon)+\boldsymbol{D}b\varepsilon,
+\]
+\[
+\boldsymbol{B}d\alpha+\boldsymbol{D}d(c-\alpha)=\boldsymbol{C}c(d-\alpha)+\boldsymbol{E}c\alpha,
+\]
+\[
+\boldsymbol{C}e\beta+\boldsymbol{E}e(d-\beta)=\boldsymbol{D}d(e-\beta)+\boldsymbol{A}d\beta,
+\]
+\[
+\boldsymbol{D}a\gamma+\boldsymbol{A}a(e-\gamma)=\boldsymbol{E}e(a-\gamma)+\boldsymbol{B}e\gamma,
+\]
+\[
+\boldsymbol{E}b\delta+\boldsymbol{B}b(a-\delta)=\boldsymbol{A}a(b-\delta)+\boldsymbol{C}a\delta,
+\]
+
+%% ---- begin native118.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{118}
+
+\[
+\lambda\alpha=(c-\alpha)(d-\alpha)-(e+b-\beta-\gamma-\delta-\varepsilon)\alpha,
+\]
+\[
+\lambda \beta=(d-\beta)(e-\beta)-(a+c-\gamma-\delta-\varepsilon-\alpha)\beta,
+\]
+\[
+\lambda \gamma=(e-\gamma)(a-\gamma)-(b+d-\delta-\varepsilon-\alpha-\beta)\gamma,
+\]
+\[
+\lambda \delta=(a-\delta)(b-\delta)-(c+e-\varepsilon-\alpha-\beta-\gamma)\delta,
+\]
+\[
+\lambda \varepsilon=(b-\varepsilon)(c-\varepsilon)-(d+a-\alpha-\beta-\gamma-\delta)\varepsilon,
+\]
+oder in der folgenden Schreibweise
+\[
+\lambda(0)=(8+9)(1+2)-0(3+7)
+\]
+oder, wenn
+\[
+\alpha+\beta+\gamma+\delta+\varepsilon=\sigma, \qquad a+b+c+d+e=s
+\]
+gesetzt wird,
+\[
+cd=(s+\lambda-\sigma-a)\alpha,
+\]
+\[
+de=(s+\lambda-\sigma-b)\beta,
+\]
+\[
+ea=(s+\lambda-\sigma-c)\gamma,
+\]
+\[
+ab=(s+\lambda-\sigma-d)\delta,
+\]
+\[
+bc=(s+\lambda-\sigma-e)\varepsilon.
+\]
+
+Also [ergibt sich]
+\[
+\lambda=\omega-s+\frac{cd}{\omega-a}+\frac{de}{\omega-b}+\frac{ea}{\omega-c}+\frac{ab}{\omega-d}+\frac{bc}{\omega-e},
+\]
+\[
+=\frac{acd}{\omega\omega-\omega a}+\frac{bde}{\omega\omega-\omega b}+\frac{cea}{\omega\omega-\omega c}+\frac{dab}{\omega\omega-\omega d}+\frac{ebc}{\omega\omega-\omega e}.
+\]
+
+Folglich gilt, wenn $ab+bc+cd+de+ea=\boldsymbol{S}$ und $a\alpha+b\beta+c\gamma+d\delta+e\varepsilon=\Sigma$ gesetzt werden,
+\[
+\boldsymbol{S}=\sigma(s+\lambda-\sigma)-\Sigma.
+\]
+
+Der Flächeninhalt des äußeren Polygons ist $=s+\lambda-\sigma=\omega$. Also
+\[
+\boldsymbol{S}=\sigma\omega-\Sigma.
+\]
+
+\begin{center}\rule{3cm}{.4pt}\end{center}
+
+%% ---- begin remarks.tex (inlined; the line after its last line continues the line that input it)
+\par\Needspace{9\baselineskip}\medskip
+\SourceLeaf{119}
+\begin{center}\bfseries BEMERKUNGEN ZU DEN ELF\\PENTAGRAMM-FRAGMENTEN.\end{center}
+
+Die zahlreichen Entwicklungen und Notizen über das »Pentagramma mirificum«, die sich in
+\textsc{Gauss}' Nachlass gefunden haben, stammen aus sehr verschiedenen Zeiten und zeigen eine
+vielfach wechselnde Bezeichnungsweise. Dem entsprechen die vielen verschiedenen
+Standpunkte, von denen aus \textsc{Gauss} das Pentagramm betrachtete. Neben den acht in
+Band III der Gesammelten Werke, S. 481 ff., veröffentlichten Fragmenten kommen in dieser Hinsicht noch
+zwei Auffassungen in Betracht, die den drei oben abgedruckten Fragmenten
+zugrunde liegen. Einige weitere unveröffentlichte Entwicklungen enthalten teils
+Wiederholungen, teils ausführliche numerische Rechnungen zu dem von \textsc{Gauss} immer wieder
+herangezogenen Beispiel mit $\alpha\beta\gamma\delta\varepsilon = 20$.
+
+Um die Fragmente [9] bis [11] sachlich zu erläutern, muss man auf die
+Fragmente [1] bis [8] zurückgreifen.
+
+Als »Pentagramma mirificum« bezeichnet \textsc{Gauss} ein bereits von \textsc{Neper}\footnote{Da die
+fraglichen Untersuchungen \textsc{Neper}s verhältnismäßig wenig bekannt sind, sei es erlaubt,
+hier ein paar Bemerkungen darüber einzuschalten. Sie stehen in Liber II,
+Caput IV
+von \textsc{Neper}s »Mirifici Logarithmorum canonis descriptio« (Lugduni 1619) und
+gipfeln in dem heute als »\textsc{Neper}sche Regel« bezeichneten Theorem. Sind $h$ die Hypotenuse,
+$a, b$ die Katheten eines rechtwinkligen sphärischen Dreiecks und $\alpha, \beta$ die
+den Seiten $a$ bzw. $b$ gegenüberliegenden Winkel, so sind mit $a, b, h, \alpha, \beta$ stets auch
+\[
+a^{\prime} = \frac{\pi}{2}-h, \qquad b^{\prime} = \frac{\pi}{2}-\beta, \qquad h^{\prime} = \frac{\pi}{2}-b, \qquad
+\alpha^{\prime} = \frac{\pi}{2}-a, \qquad \beta^{\prime} = \alpha
+\]
+fünf Bestimmungsstücke eines rechtwinkligen sphärischen Dreiecks gegeben. Der Übergang
+vom ersten zum zweiten Dreieck ist dabei eine Operation, die sich nach fünfmaliger Wiederholung
+von selbst schließt, da man dann zu den ursprünglichen Bestimmungsstücken
+$a, b, h, \alpha, \beta$ zurückkehrt. \textsc{Neper} selbst sagt von dieser Regel, sie gehe
+ganz unmittelbar aus der Figur eines Fünfecks hervor, wie es auch \textsc{Gauss} in den hier behandelten
+Fragmenten untersucht. Geben wir tatsächlich in der gleich im Text näher
+beschriebenen Figur dem auf der Kugel gedachten Dreieck $P_1P_2Q_4$ die Bestimmungsstücke
+$\Arc{P_1Q_4}=a$, $\Arc{P_2Q_4}=b$, $\Arc{P_1P_2}=h$ usw., so erhält gerade das
+benachbarte rechtwinklige Dreieck $P_2P_3Q_5$ die zuvor mit $a^{\prime}, b^{\prime}, h^{\prime}, \alpha^{\prime},
+\beta^{\prime}$ bezeichneten Bestimmungsstücke. Man kann daher ein einzelnes
+rechtwinkliges sphärisches Dreieck als Ausgangspunkt nehmen und von ihm aus durch
+Verlängern zweier Seiten um ihre Komplemente und so weiter zu den übrigen vier Dreiecken der
+Figur und damit zum Pentagramm gelangen. ---} bei seinen Untersuchungen über das rechtwinklige sphärische Dreieck benutztes sphärisches
+Fünfeck ohne einspringende Winkel, in dem jede Ecke der Pol der Gegenseite
+ist und die fünf Diagonalen daher Quadranten der Kugel sind. Alle diese
+offenbar selbstpolaren Fünfecke bilden ein zweifach unendliches Kontinuum. Die
+beigefügte Figur zeigt in stereografischer Projektion ein Pentagramm
+$P_1P_2P_3P_4P_5$.
+
+\begin{center}%% ---- begin figures/figure119.tex (inlined; the line after its last line continues the line that input it)
+\GaussFigure{g03-003}{\begin{tikzpicture}[x=.009cm,y=-.009cm,line width=.45pt,line cap=round,line join=round,every node/.style={inner sep=0pt,font=\normalsize}]
+\draw (30,336) .. controls (98.333,322.667) and (166.088,300.054) .. (235,296) .. controls (307.754,291.72) and (382.8,299.361) .. (455,311) .. controls (515.133,320.694) and (576.765,334.843) .. (632,360) .. controls (711.431,396.177) and (792.68,438.845) .. (859,495) .. controls (929.68,554.845) and (994.637,629.074) .. (1043,708) .. controls (1090.637,785.741) and (1112.333,879.333) .. (1147,965);
+\draw[line width=1.6pt] (455,311) .. controls (515.133,320.694) and (576.765,334.843) .. (632,360);
+\draw (35,815) .. controls (72.667,815) and (110.544,817.961) .. (148,815) .. controls (194.877,811.294) and (242.02,804.899) .. (288,795) .. controls (338.02,784.232) and (387.904,770.49) .. (436,753) .. controls (497.904,730.49) and (562.028,709.139) .. (618,675) .. controls (703.028,623.139) and (786.386,563.041) .. (859,495) .. controls (918.72,439.041) and (963,367) .. (1015,303);
+\draw[line width=1.6pt] (436,753) .. controls (497.904,730.49) and (562.028,709.139) .. (618,675);
+\draw (273,15) .. controls (262.333,59) and (247.038,102.352) .. (241,147) .. controls (234.371,196.019) and (232.728,246.548) .. (235,296) .. controls (237.062,340.882) and (243.206,386.471) .. (254,430) .. controls (263.54,468.471) and (276.537,507.458) .. (296,542) .. controls (337.203,615.124) and (384.695,686.552) .. (436,753) .. controls (460.362,784.552) and (490.015,813.844) .. (523,836) .. controls (578.348,873.177) and (638.442,907.813) .. (701,931) .. controls (772.442,957.48) and (849.434,979.239) .. (925,985) .. controls (998.101,990.573) and (1073,971.667) .. (1147,965);
+\draw[line width=1.6pt] (296,542) .. controls (337.203,615.124) and (384.695,686.552) .. (436,753);
+\draw (273,15) .. controls (326,37.667) and (386.337,49.75) .. (432,83) .. controls (489.337,124.75) and (540.299,182.245) .. (582,240) .. controls (606.966,274.578) and (621.666,318.357) .. (632,360) .. controls (644,408.357) and (651.209,460.287) .. (649,510) .. controls (646.543,565.287) and (637.872,623.584) .. (618,675) .. controls (595.872,732.251) and (564.027,790.74) .. (523,836) .. controls (480.027,883.406) and (418.333,914) .. (366,953);
+\draw[line width=1.6pt] (632,360) .. controls (644,408.357) and (651.209,460.287) .. (649,510) .. controls (646.543,565.287) and (637.872,623.584) .. (618,675);
+\draw (1015,303) .. controls (958.333,277) and (904.034,241.758) .. (845,225) .. controls (800.7,212.425) and (751.28,212.36) .. (705,215) .. controls (663.614,217.36) and (620.594,225.18) .. (582,240) .. controls (537.261,257.18) and (492.239,280.979) .. (455,311) .. controls (416.572,341.979) and (383.122,382.143) .. (355,423) .. controls (330.122,459.143) and (309.499,500.335) .. (296,542) .. controls (282.499,583.668) and (275.386,629.178) .. (274,673) .. controls (272.719,713.512) and (275.405,756.668) .. (288,795) .. controls (306.072,850.002) and (340,900.333) .. (366,953);
+\draw[line width=1.6pt] (455,311) .. controls (416.572,341.979) and (383.122,382.143) .. (355,423) .. controls (330.122,459.143) and (309.499,500.335) .. (296,542);
+\node at (289,58) {$R_2$};
+\node at (1030,330) {$R_1$};
+\node at (376,907) {$R_4$};
+\node at (1102,938) {$R_5$};
+\node at (274,326) {$Q_5$};
+\node at (644,264) {$Q_4$};
+\node at (856,541) {$Q_3$};
+\node at (328,821) {$Q_1$};
+\node at (568,823) {$Q_2$};
+\node at (460,345) {$P_2$};
+\node at (598,391) {$P_1$};
+\node at (331,533) {$P_3$};
+\node at (449,716) {$P_4$};
+\node at (582,656) {$P_5$};
+\end{tikzpicture}}
+\end{center}
+
+Dieses wird von zwei weiteren, zwei- bzw. dreifach gewundenen Fünfecken begleitet,
+$Q_1Q_3Q_5Q_2Q_4$ und $R_1R_4R_2R_5R_3$. Nach der Grundeigenschaft des Pentagramms sind
+die Winkel dieser beiden Fünf\SourceLeaf{120}ecke durchweg rechte Winkel. Sind $s_k$ die Seitenlängen des Pentagramms $P_1\ldots P_5$ (bei
+Kugelradius 1), so ergeben sich die Seiten der weiteren Fünfecke aus
+
+\[
+\Arc{P_kQ_{k+2}} = \frac{\pi}{2} - s_{k-2}, \qquad \Arc{P_kQ_{k-2}} = \frac{\pi}{2} - s_{k+2},
+\]
+\[
+\Arc{Q_kR_{k+2}} = s_{k+1}, \qquad \Arc{Q_kR_{k-2}} = s_{k-1}.
+\]
+
+Unter den Pentagrammen befindet sich insbesondere ein reguläres. Es hat die Seitenlänge
+$s = \operatorname{arc\,sin}\sqrt{\dfrac{-1+\sqrt{5}}{2}}$ und lässt sich aus dem sphärischen Dreieck mit den
+Winkeln $\dfrac{2\pi}{5}, \dfrac{\pi}{2}, \dfrac{\pi}{4}$ durch Wiederholung um die Ecke des
+ersten Winkels erzeugen.
+
+Die soeben am allgemeinen Pentagramm aufgezeigten geometrischen Beziehungen lassen sich
+mithilfe der Grundformeln des rechtwinkligen sphärischen Dreiecks als eine Reihe von
+Gleichungen schreiben. Dies ist in den Fragmenten [1] und [3] ausgeführt. ---
+
+Projiziert man das Pentagramm aus dem Kugelmittelpunkt auf eine Tangentialebene mit einem im
+Pentagramm gelegenen Berührungspunkt $O$, so entsteht ein ebenes Fünfeck, in dem die fünf
+Geraden $\overline{OP_k}$ die Höhen liefern. Das ebene Fünfeck hat somit die folgenden beiden
+Eigenschaften, die es auch bestimmen.
+
+1) Die fünf Höhen verlaufen alle durch denselben Punkt $O$.
+
+2) Jede Höhe wird durch $O$ in zwei Stücke geteilt, deren Produkt für alle Höhen
+gleich ist und dem Quadrat des Kugelradius entspricht.
+
+\textsc{Gauss} verwendet nun die Projektionsebene zur Darstellung der komplexen Zahlen (vgl. Fragment [2])
+und wählt insbesondere $O$ als Nullpunkt. Die weiteren Entwicklungen in Fragment [2]
+haben folgenden Sinn. Auf fünf von $O$ ausgehenden Strahlen werden fünf
+Punkte $p, p^{\prime}, \ldots, p^{\prime\prime\prime\prime}$ beliebig gewählt. Die von \textsc{Gauss} angegebene Verschiebung
+dieser Punkte auf ihren jeweiligen Strahlen bis in die Lagen $q, q^{\prime}, \ldots, q^{\prime\prime\prime\prime}$ liefert
+in den so erreichten Punkten die Ecken eines Pentagramms unserer Art. ---
+
+Ist $M$ der Kugelmittelpunkt, so lässt sich durch die fünf zu den Pentagrammecken $P_k$
+verlaufenden Strahlen $\overline{MP_k}$ ein eindeutig bestimmter Kegel zweiten Grades legen.
+Dieser Kegel und insbesondere seine Trans\SourceLeaf{121}formation auf die Hauptachsen spielen in den weiteren Entwicklungen von \textsc{Gauss}
+eine grundlegende Rolle. Die kubische Gleichung dieser Hauptachsentransformation, die
+allein vom Produkt der fünf Tangenten der Pentagrammseiten abhängt, wird auch
+numerisch in [5] behandelt. Will man die zahlreichen Beziehungen der
+Fragmente [5] und [6] beweisen, so geht man am besten von den bekannten neueren
+Grundformeln für die Hauptachsentransformation eines Kegels aus. In dem von \textsc{Gauss} zunächst
+gewählten Koordinatensystem $x, y, z$ lassen sich aus diesen Grundformeln die Gleichungen
+der genannten Fragmente fast ohne Rechnung ableiten. ---
+
+Die Entwicklungen unter [7] und [8], die das Datum 1843 April 20 tragen, begründen die
+Beziehung des Pentagramms zur Fünfteilung der elliptischen Funktionen.
+Zweifellos hat \textsc{Gauss} diese Beziehung auf Anregung von \textsc{Jacobi}s Abhandlung »Über die
+Anwendung der elliptischen Transcendenten auf ein bekanntes Problem der
+Elementargeometrie«\footnote{\textsc{Crelle}s Journal, Bd. 3 (1828).} erkannt. \textsc{Jacobi} untersucht
+dort Fünfecke, die jeweils einem Kreis eingeschrieben sind und zugleich einen zweiten Kreis
+umschreiben, und zeigt ihre Beziehung zu den elliptischen Funktionen.
+
+Um vom Pentagramm zum \textsc{Jacobi}schen Fünfeck überzugehen, projiziert man
+das Pentagramm vom Kugelmittelpunkt auf diejenige Tangentialebene der Kugel, deren
+Berührungspunkt der Schnittpunkt der Kugel mit der Kegelachse ist. Der Kegel wird von
+dieser Projektionsebene in einer Ellipse geschnitten, der das projizierte Pentagramm
+eingeschrieben ist. Die in der nebenstehenden Figur angedeutete affine Transformation liefert in
+$P_1^{\prime}P_2^{\prime}\,..\,P_5^{\prime}$ ein \textsc{Jacobi}sches Fünfeck.
+
+\begin{center}%% ---- begin figures/figure121.tex (inlined; the line after its last line continues the line that input it)
+\GaussFigure{g03-004}{\begin{tikzpicture}[x=.009cm,y=-.009cm,line width=.45pt,line cap=round,line join=round,every node/.style={inner sep=0pt,font=\normalsize}]
+\draw (41,480) .. controls (41,232) and (246,31) .. (499,31) .. controls (748,31) and (949,232) .. (949,480) .. controls (949,729) and (748,931) .. (499,931) .. controls (246,931) and (41,729) .. cycle;
+\draw (41,480) .. controls (41,428.851) and (85.182,379.65) .. (130,355) .. controls (241.436,293.71) and (371.821,258) .. (499,258) .. controls (583.138,258) and (668.88,273.752) .. (747,305) .. controls (829.716,338.086) and (949,390.913) .. (949,480) .. controls (949,524.365) and (919.197,570.822) .. (882,595) .. controls (769.994,667.804) and (632.589,713) .. (499,713) .. controls (462.875,713) and (426.725,709.359) .. (391,704) .. controls (282.267,687.69) and (164.746,653.746) .. (87,576) .. controls (61.909,550.909) and (41,515.484) .. (41,480);
+\draw (41,481)--(949,481);
+\draw (498,481)--(746,108);
+\draw (746,108)--(746,481);
+\draw (498,481)--(130,218);
+\draw (130,218)--(130,481);
+\draw (498,481)--(87,674);
+\draw (87,674)--(87,481);
+\draw (498,481)--(391,919);
+\draw (391,919)--(391,481);
+\draw (498,481)--(882,714);
+\draw (882,714)--(882,481);
+\draw[line width=1.6pt] (747,305)--(130,355)--(87,576)--(391,704)--(882,595)--cycle;
+\node at (772,78) {$P_1^{\prime}$};
+\node at (175,213) {$P_2^{\prime}$};
+\node at (133,691) {$P_3^{\prime}$};
+\node at (389,956) {$P_4^{\prime}$};
+\node at (911,727) {$P_5^{\prime}$};
+\node at (787,284) {$P_1$};
+\node at (156,386) {$P_2$};
+\node at (123,551) {$P_3$};
+\node at (418,665) {$P_4$};
+\node at (827,581) {$P_5$};
+\node at (544,457) {$O$};
+\end{tikzpicture}}
+\end{center}
+
+Die Richtigkeit dieser Angaben zeigt sich an der Übereinstimmung der Formeln von \textsc{Gauss} in [7]
+und [8] mit den von \textsc{Jacobi} an der zitierten Stelle entwickelten Gleichungen. Zum Beweis der
+Beziehungen von \textsc{Gauss} kann man wie folgt vorgehen.
+
+Benutzt man in der Projektionsebene die Hauptachsen der Ellipse als Achsen $x, y$ und setzt den
+Kugelradius gleich 1, so liegt der Kugelmittelpunkt senkrecht zur Ebene unter $O$ in der
+Entfernung 1. Die Grundeigenschaft des Pentagramms, dass nämlich
+$\HistAngle P_{k-1}MP_{k+1} = \dfrac{\pi}{2}$ ist, liefert die fünf Gleichungen
+
+\[
+x_{k-1}x_{k+1} + y_{k-1}y_{k+1} + 1 = 0,\tag{1}
+\]
+\SourceLeaf{122}wobei $x_k, y_k$ die Koordinaten von $P_k$ sind. Jedes Paar $x_k, y_k$ kommt in zwei
+Gleichungen vor, aus deren Auflösung man erhält
+
+\[
+x_k = \dfrac{y_{k+2}-y_{k-2}}{x_{k+2}y_{k-2}-x_{k-2}y_{k+2}}, \qquad
+y_k = \dfrac{x_{k-2}-x_{k+2}}{x_{k+2}y_{k-2}-x_{k-2}y_{k+2}}.\tag{2}
+\]
+
+Ist nun, wie bei \textsc{Gauss}, $\varphi_k$ die exzentrische Anomalie von $P_k$, so sind die
+Koordinaten von $P_k^{\prime}$ offenbar $\cos\varphi_k, \sin\varphi_k$, und für die
+Koordinaten von $P_k$ erhält man
+
+\[
+x_k = \sqrt{\dfrac{-G}{G^{\prime}}}\cos\varphi_k, \qquad y_k = \sqrt{\dfrac{-G}{G^{\prime\prime}}}\sin\varphi_k,
+\]
+
+wobei $G, G^{\prime}$ und $G^{\prime\prime}$ im Sinne von \textsc{Gauss} gebraucht sind. Setzt man diese Werte in die
+Gleichungen (2) ein, so erhält man die ersten unter [7] angegebenen Gleichungen von \textsc{Gauss}.
+
+\[
+\dfrac{\cos\frac{1}{2}(\varphi_{k+2}+\varphi_{k-2})}{\cos\frac{1}{2}(\varphi_{k+2}-\varphi_{k-2})}
+= \dfrac{G}{G^{\prime}}\cos\varphi_k, \qquad
+\dfrac{\sin\frac{1}{2}(\varphi_{k+2}+\varphi_{k-2})}{\cos\frac{1}{2}(\varphi_{k+2}-\varphi_{k-2})}
+= \dfrac{G}{G^{\prime\prime}}\sin\varphi_k.
+\]
+
+Eliminiert man hier $\varphi_k$ und schreibt danach $k$ statt $k+2$, so folgt
+
+\[
+G^{\prime2}\cos^2\tfrac{1}{2}(\varphi_k+\varphi_{k+1}) + G^{\prime\prime2}\sin^2\tfrac{1}{2}(\varphi_k+\varphi_{k+1})
+= G^2\cos^2\tfrac{1}{2}(\varphi_k-\varphi_{k+1}),
+\]
+\[
+G^2\cos(\varphi_{k+1}-\varphi_k) + (G^{\prime\prime2}-G^{\prime2})\cos\varphi_{k+1}+\varphi_k) = G^{\prime2}+G^{\prime\prime2}-G^2.
+\]
+
+Durch Entwicklung der Kosinus und Einsetzen der Koordinaten der Punkte $P_k$ folgt weiter
+
+\[
+(G^2-G^{\prime2}+G^{\prime\prime2})G^{\prime}x_kx_{k+1} + (G^2+G^{\prime2}-G^{\prime\prime2})G^{\prime\prime}y_ky_{k+1} +
+(-G^2+G^{\prime2}+G^{\prime\prime2})G = 0.\tag{3}
+\]
+
+Nun sind $G, G^{\prime}, G^{\prime\prime}$ Wurzeln der Gleichung
+
+\[
+G(2G-1)^2 = \alpha\beta\gamma\delta\varepsilon(G-1).
+\]
+
+Für das Absolutglied der letzten Gleichung ergibt sich demnach
+
+\[
+(G^2+G^{\prime2}+G^{\prime\prime2}-2G^2)G = \left(\dfrac{1+\alpha\beta\gamma\delta\varepsilon}{2} - 2G^2\right)G
+= \dfrac{\alpha\beta\gamma\delta\varepsilon}{2}\cdot\dfrac{1}{2G-1},
+\]
+
+und man findet entsprechende Ausdrücke für die Koeffizienten der ersten beiden Glieder der
+Gleichung (3), sodass sie übergeht in
+
+\[
+\dfrac{x_kx_{k+1}}{2G^{\prime}-1} + \dfrac{y_ky_{k+1}}{2G^{\prime\prime}-1} + \dfrac{1}{2G-1} = 0.\tag{4}
+\]
+
+Behandelt man diese Gleichung ebenso wie (1), so ergeben sich die weiteren in Fragment
+[7] zusammengestellten Beziehungen.
+
+Die vorstehenden Angaben über die Beziehung zwischen \textsc{Gauss} und \textsc{Jacobi} erscheinen in einem neuen
+Licht, wenn man bemerkt, dass jedes gewöhnliche Fünfeck ohne
+einspringende Winkel durch eine Kollineation in ein \textsc{Jacobi}sches Fünfeck und damit auch in ein \textsc{Gauss}sches
+Pentagramm transformiert werden kann. Dem gegebenen Fünfeck lässt sich nämlich eine
+bestimmte Ellipse einschreiben und ein ebenso bestimmter Kegelschnitt umschreiben.
+Man braucht dieses Kegelschnittpaar nur durch eine Kollineation in ein Kreispaar zu überführen,
+was mit den heute bekannten Methoden keine Schwierigkeiten bereitet.
+
+Diese Bemerkung ist auch für die Entwicklungen in den Fragmenten [9] bis [11]
+wichtig. \textsc{Gauss} konstruiert hier zunächst durch wiederholtes Ziehen der Diagonalen bzw.
+Verlängern der Seiten eine nach beiden
+\SourceLeaf{123}Seiten hin unendliche Kette von Fünfecken und erkennt, dass dieses Netz einander umschließender Fünfecke
+
+\begin{center}%% ---- begin figures/figure123.tex (inlined; the line after its last line continues the line that input it)
+\GaussFigure{g03-005}{\begin{tikzpicture}[x=.01cm,y=-.01cm,line width=.45pt,line cap=round,line join=round,every node/.style={inner sep=0pt,font=\normalsize}]
+\coordinate (Q5) at (392,534);
+\coordinate (Q4) at (863,403);
+\coordinate (Q3) at (1219,767);
+\coordinate (Q2) at (859,1194);
+\coordinate (Q1) at (413,887);
+\coordinate (P2) at (668.717,611.962);
+\coordinate (P1) at (861.668,666.325);
+\coordinate (P5) at (860.89,820.317);
+\coordinate (P4) at (619.971,856.186);
+\coordinate (P3) at (542.909,747.276);
+\draw (Q5)--(Q4);
+\draw (Q4)--(Q3);
+\draw (Q3)--(Q2);
+\draw (Q2)--(Q1);
+\draw (Q1)--(Q5);
+\draw (Q5)--(Q3);
+\draw (Q3)--(Q1);
+\draw (Q1)--(Q4);
+\draw (Q4)--(Q2);
+\draw (Q2)--(Q5);
+\draw (P2)--(P5);
+\draw (P5)--(P3);
+\draw (P3)--(P1);
+\draw (P1)--(P4);
+\draw (P4)--(P2);
+\draw[line width=1.6pt] (P2)--(P1)--(P5)--(P4)--(P3)--cycle;
+\draw[line width=1.6pt] (646.984,720.845)--(745.96,695.71)--(778.856,731.376)--(709.811,785.614)--(637.377,768.975)--cycle;
+\node at (480,534) {$Q_5$};
+\node at (895,490) {$Q_4$};
+\node at (1155,800) {$Q_3$};
+\node at (890,1110) {$Q_2$};
+\node at (500,905) {$Q_1$};
+\node at (700,602) {$P_2$};
+\node at (900,650) {$P_1$};
+\node at (902,844) {$P_5$};
+\node at (672,880) {$P_4$};
+\node at (538,783) {$P_3$};
+\end{tikzpicture}}
+\end{center}
+
+durch die Kollineation
+
+\[
+x^{\prime} = \dfrac{2\,G-1}{2\,G^{\prime}-1}\,x, \qquad y^{\prime} = \dfrac{2\,G-1}{2\,G^{\prime\prime}-1}\,y\tag{5}
+\]
+
+in sich überführt wird. Zur Erläuterung dient die beigefügte Figur. \textsc{Gauss} hat selbst Zeichnungen dieser Art angefertigt, in denen die Fünfecknetze noch viel weiter fortgesetzt sind. Die auf der rechten Seite von (5) stehenden Koeffizienten sind die »Exponenten« oder »Coefficienten der Verjüngung«, die in [9] und [10] auftreten. Es liegt nahe, diesen Sachverhalt im Sinne der modernen Theorie der diskontinuierlichen Substitutionsgruppen aufzufassen. Der Nullpunkt $O$ erscheint dabei als der innere Grenzpunkt des Pentagrammnetzes und ist einer der drei Grenzpunkte der aus (5) hervorgehenden zyklischen Kollineationsgruppe.
+
+Nach der vorangehenden Bemerkung liegt derselbe Sachverhalt bei jedem Fünfeck mit einspringenden Winkeln vor. Diese Verhältnisse sind in der neueren Literatur wohlbekannt.
+
+Die Angaben von \textsc{Gauss} lassen sich folgendermaßen bestätigen. Das an $P_1P_2\,..\,P_5$ unmittelbar anschließende äußere Fünfeck $Q_1Q_2\,..\,Q_5$ ist dasselbe, das durch Projektion aus dem gleich bezeichneten sphärischen Fünfeck entsteht. Hat $Q_k$ die Koordinaten $x^{\prime}_k$, $y^{\prime}_k$, so gelten wegen $\HistAngle\,Q_kMP_{k+1} = \dfrac{\pi}{2}$ die fünf Gleichungen
+
+\[
+x^{\prime}_k x_{k+1} + y^{\prime}_k y_{k+1} + 1 = 0.
+\]
+
+Der Vergleich mit den fünf Gleichungen (4) lässt die Formeln (5) für alle Indizes $k$ als richtig erscheinen.
+
+\SourceLeaf{124}
+Dass \textsc{Gauss} den projektiven Charakter seiner zuletzt besprochenen Entwicklungen erkannt hat, macht insbesondere Fragment [11] wahrscheinlich. \textsc{Gauss} wendet hier die Grundsätze des baryzentrischen Kalküls von \textsc{Moebius} auf die Figur des geradlinigen Pentagramms an. Die Formeln von \textsc{Gauss} lassen sich im Sinne dieses Kalküls ohne Mühe verstehen. Dessen projektivem Charakter entsprechend geht man hier von einem beliebigen Fünfeck aus. Nach einem Brief an \textsc{Schumacher} vom 15. Mai 1843 hat \textsc{Gauss} erst am 14. Mai dieses Jahres das 1827 erschienene Werk von \textsc{Moebius} über den baryzentrischen Kalkül kennengelernt, vermutlich aus Anlass der Aufgabe, den Mittelpunkt eines durch fünf Punkte gegebenen Kegelschnitts durch Konstruktion zu finden. Für die speziellen Fünfecknetze, auf die sich die Formeln der Fragmente [5] bis [10] beziehen, wäre diese Aufgabe gleichbedeutend mit dem Problem, den inneren Grenzpunkt des einzelnen Netzes zu konstruieren. Die Entwicklungen der Fragmente [7] und [8] stammen aus dem April 1843, und die des Fragments [11] schließt sich wahrscheinlich unmittelbar an den 14. Mai 1843 an. Demnach darf man annehmen, dass die in [9] und [10] aufgenommenen Untersuchungen in den Wochen zwischen beiden Daten ausgeführt wurden.
+
+\par\nobreak\hfill\textsc{Fricke}.
+
+\noindent\hrulefill\par
+

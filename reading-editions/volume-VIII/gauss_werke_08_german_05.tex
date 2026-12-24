@@ -1,0 +1,709 @@
+% Verlagsanzeige, from translations/volume_VIII/german/parts/05_wahrscheinlichkeit/source.tex. See the edition notice for scope and credits.
+%% the edition's own definitions, from its preamble, set inside its part
+\GaussNewcommand{\SourceLeaf}[1]{\hypertarget{native-#1}{}}
+\GaussNewcommand{\BareRoot}[1]{\mathord{\surd}#1}
+\setlength{\parindent}{1.2em}
+\setlength{\emergencystretch}{1.4em}
+\widowpenalty=10000\clubpenalty=10000\raggedbottom
+\GaussNewcommand{\HistoricalNote}[3]{\begingroup\GaussNewcommand{\thefootnote}{#1}\footnotemark\GaussNewcommand{\thefootnote}{#2}\footnotetext{#3}\endgroup}
+\makeatletter
+\long\def\@makefntext#1{\parindent1em\noindent\hb@xt@2.4em{\hss\@thefnmark\ }#1}
+\makeatother
+\providecommand{\SourceUncertain}[2]{#1}
+\GaussNewcommand{\SourceLeaf}[1]{\GPleaf{\GPlang}{#1}}
+
+%% the text
+
+%% ---- begin native138.tex (inlined; the line after its last line continues the line that input it)
+\pdfbookmark[0]{Wahrscheinlichkeitsrechnung}{de05-div-138-0}\hypertarget{de05-div-138-0}{}\zlabel{de05-div-138-0}\SourceLeaf{138}
+\thispagestyle{empty}
+\vspace*{.27\textheight}
+\begin{center}
+{\Large WAHRSCHEINLICHKEITSRECHNUNG.}\par\bigskip
+NACHTRÄGE ZU BAND IV.
+\end{center}
+\clearpage
+%
+%% GDZ scan leaf 139 is blank in the 1900 volume.
+%% ---- begin native140.tex (inlined; the line after its last line continues the line that input it)
+\pdfbookmark[1]{Nachlass und Briefwechsel I}{de05-div-140-0}\SourceLeaf{140}
+\begin{center}
+NACHLASS UND BRIEFWECHSEL.
+\end{center}
+
+\begin{center}
+[I.]
+\end{center}
+
+\begin{center}
+[AUFGABE AUS DER WAHRSCHEINLICHKEITSRECHNUNG.]
+\end{center}
+
+\bigskip
+\hrule
+\bigskip
+
+Es sei $\mu$ die Wahrscheinlichkeit eines bestimmten Erfolges $E$ aus einem
+einfachen Versuch, mithin $1-\mu$ die Wahrscheinlichkeit des Ausbleibens dieses
+Erfolges.
+
+Die Wahrscheinlichkeit, dass unter $n$ voneinander unabhängigen Versuchen $k$
+den Erfolg $E$ geben, ist
+
+\[
+\frac{n(n-1)(n-2)....(n-k+1)}{1.2.3....k}(1-\mu)^{n-k}\mu^k = \varphi k.
+\]
+
+\begin{center}
+\small\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lllllcl}
+Der & mittlere & Wert & von & $k$ & ist & $n\mu$, \\
+» & » & » & » & $k(k-1)$ & » & $n(n-1)\mu\mu$, \\
+» & » & » & » & $k(k-1)(k-2)$ & » & $n(n-1)(n-2)\mu^3$, \\
+\multicolumn{7}{c}{und\,so\,weiter}\\
+» & » & » & » & $(k-n\mu)^2$ & » & $n\mu(1-\mu)$. \\
+\end{tabular}
+\end{center}
+
+\bigskip
+\hrule
+%
+%% ---- begin native141.tex (inlined; the line after its last line continues the line that input it)
+
+\par\Needspace{11\baselineskip}\medskip
+\pdfbookmark[1]{II. Aufgabe}{de05-div-141-0}\SourceLeaf{141}
+\begin{center}
+[II.]
+\end{center}
+
+\begin{center}
+AUFGABE.
+\end{center}
+
+\bigskip
+\hrule
+\bigskip
+
+Es sind $p$ Plätze vorhanden, auf welchen $m$ Gegenstände verteilt werden,
+ganz nach Zufall, wobei angenommen wird, für jeden Gegenstand habe jeder
+Platz gleiche Wahrscheinlichkeit.
+
+Die Wahrscheinlichkeit, dass die Anzahl der so besetzten Plätze $= m-n$
+sein werde, bezeichnen wir mit $(m,n)$ und setzen $\dfrac{1}{p}=x$.
+
+
+Man hat dann:
+
+\[
+\begin{array}{l}
+(2,0) = 1-x \\
+(2,1) = x \\
+(3,0) = (1-x)(1-2x) \\
+(3,1) = 3x(1-x) \\
+(3,2) = xx \\
+(4,0) = (1-x)(1-2x)(1-3x) \\
+(4,1) = 6x(1-x)(1-2x) \\
+(4,2) = 7xx(1-x) \\
+(4,3) = x^3 \\
+(5,0) = (1-x)(1-2x)(1-3x)(1-4x) \\
+(5,1) = 10x(1-x)(1-2x)(1-3x) \\
+(5,2) = 25xx(1-x)(1-2x) \\
+(5,3) = 15x^3(1-x) \\
+(5,4) = x^4.
+\end{array}
+\]
+\begin{center}
+Koeffizienten für die folgenden Werte\\
+von $m$:
+
+\smallskip
+\begin{tabular}{c||c|c|c|c|c}
+$n$ & 5 & 6 & 7 & 8 & 9 \\ \hline\hline
+0 & 1 & 1 & 1 & 1 & 1 \\ \hline
+1 & 10 & 15 & 21 & 28 & 36 \\ \hline
+2 & 25 & 65 & 140 & 266 & 462 \\ \hline
+3 & 15 & 90 & 350 & 1050 & 2646 \\ \hline
+4 & 1 & 31 & 301 & 1701 & 6951 \\ \hline
+5 & & 1 & 63 & 966 & 7770 \\ \hline
+6 & & & 1 & 127 & 3025 \\ \hline
+7 & & & & 1 & 255 \\ \hline
+8 & & & & & 1 \\
+\end{tabular}
+
+\end{center}
+%
+%% ---- begin native142.tex (inlined; the line after its last line continues the line that input it)
+
+\par\Needspace{7\baselineskip}
+\SourceLeaf{142}
+Es ist der mittlere Wert von $n$ [für $m=5$ und $6$]
+
+\[
+(5,1)+2(5,2)+3(5,3)+4(5,4)
+\]
+\[
+= 10x-10xx+5x^3-x^4,
+\]
+\[
+(6,1)+2(6,2)+3(6,3)+4(6,4)+5(6,5)
+\]
+\[
+= 15x-20xx+15x^3-6x^4+x^5
+\]
+
+und allgemein
+
+\[
+(m,1)+2(m,2)+3(m,3)+\cdots = \frac{(1-x)^m-(1-mx)}{x}.
+\]
+
+Bezeichnet man die Zahlenkoeffizienten zum Beispiel von $(8,5)$ mit
+$C^{8.5}$, so ist z.\,B. $3C^{8.5}+C^{8.6}=C^{9.6}$,
+[und allgemein
+
+\[
+(m-n)C^{m.n}+C^{m.n+1}=C^{m+1.n+1}.
+\]
+
+Ferner ist] allgemein
+
+\[
+(m-n)x(m,n)+(1-(m-n-1)x)(m,n+1)=(m+1,n+1).
+\]
+
+Hieraus folgt leicht, wenn man
+
+\[
+(m,1)+2(m,2)+3(m,3)+4(m,4)+\cdots = S_m
+\]
+
+setzt, und sich erinnert, dass
+
+\[
+(m,0)+(m,1)+(m,2)+(m,3)+\cdots = 1
+\]
+
+ist,
+
+\[
+S_{m+1} = (1-x)S_m+mx,
+\]
+
+und daraus der oben angegebene Wert
+
+\[
+\frac{(1-x)^m-(1-mx)}{x}.
+\]
+
+\bigskip
+\hrule
+%
+%% ---- begin native143.tex (inlined; the line after its last line continues the line that input it)
+
+\par\Needspace{11\baselineskip}\medskip
+\pdfbookmark[1]{III. Zur Entdeckung der Methode der kleinsten Quadrate}{de05-div-143-0}\SourceLeaf{143}
+\begin{center}
+[III.]
+
+{[ZUR GESCHICHTE DER ENTDECKUNG DER METHODE DER\\
+KLEINSTEN QUADRATE.]}
+\end{center}
+
+\begin{center}
+Allgemeine Geographische Ephemeriden. Herausgegeben von F.\ \textsc{von Zach}.\\
+Vierter Band. 4. Stück. Oktober 1799. S.\,378. Weimar, 1799.
+\end{center}
+
+Erlauben Sie, dass ich einen im Juli-St.\ der A.\,G.\,E. bemerkten Druckfehler anzeige. S.\,xxxv der Einleitung, bei der Angabe des Bogens zwischen dem Panthéon und Évaux, muss statt 76545,74 stehen 76145,74. Die Summe ist richtig, und der Fehler kann auf kein anderes als dieses Stück fallen\HistoricalNote{*)}{*)}{Dieser Druckfehler hat seine Richtigkeit, und ist auch aus dem beigesetzten Dezimalgrad $2^{\circ}\!,66868$ zu erkennen. v.\,Z.}. Ich entdeckte diesen Fehler, indem ich meine Methode, von der ich Ihnen eine Probe gegeben habe\HistoricalNote{**)}{**)}{Hiervon ein andermal. v.\,Z.}, anwandte, um bloß aus diesen vier gemessenen Stücken die Ellipse zu bestimmen, und $\frac{1}{150}$ Abplattung fand; nach Verbesserung jenes Fehlers fand ich $\frac{1}{187}$, und den ganzen Quadranten 2565006 Modulen (nämlich ohne Rücksicht auf den Grad in Peru). Der Unterschied von $\frac{1}{150}$ und $\frac{1}{187}$ ist in diesem Falle eben nicht erheblich, da die Endpunkte zu nahe liegen.
+
+\bigskip
+\noindent Braunschweig, den 24. Aug.\ 1799. \hfill C.\,F.\,\textsc{Gauss}.
+
+%
+%% ---- begin native144.tex (inlined; the line after its last line continues the line that input it)
+
+\par\Needspace{7\baselineskip}\medskip
+\SourceLeaf{144}
+\begin{center}
+Monatliche Correspondenz zur Beförderung der Erd- und Himmelskunde. Herausgegeben von F.\ \textsc{von Zach}.\\
+Erster Band. S.\,193. Gotha, 1800.
+\end{center}
+
+\begin{center}
+\textls{Verbesserungen zum IV. Band der Allg.\ Geogr.\ Ephemer.}
+\end{center}
+
+\begin{center}
+. . . . . . . . . .
+\end{center}
+
+Ebendaselbst S.\,378 Nr.\,3 Zeile 9 statt $\frac{1}{150}$ Abplattung muss es heißen $\frac{1}{50}$ Abplattung. Zeile 12 statt der Worte »\emph{Der Unterschied von $\frac{1}{150}$ und $\frac{1}{187}$ ist in diesem Falle eben nicht erheblich}« kann man zu mehrerer Verständlichkeit folgendes setzen »\emph{Der Unterschied von $\frac{1}{150}$, [welche Abplattung] die Französischen Grad-Messer (A.\,G.\,E. IV.\,B.\ S.\,XXXVII der Einleitung und S.\,42) und $\frac{1}{187}$, die ich gefunden habe, ist in diesem Falle eben nicht erheblich}«.
+
+\bigskip
+\begin{center}
+[\textsc{Schumacher} \emph{an} \textsc{Gauss}. \emph{Altona, 30. November 1831.}]
+\end{center}
+
+\begin{center}
+. . . . . . . . . . .
+\end{center}
+
+\{Ich glaube Ihnen schon einmal gesagt zu haben, dass \textsc{Zach} in den Geographischen Ephemeriden (1799, Oktober.\ p.\,378) einen Brief von Ihnen hat abdrucken lassen, in dem Sie offenbar die Methode der kleinsten Quadrate erwähnen, die Sie also damals schon \textsc{Zach} mitgeteilt haben. Sie sprechen von der französischen Gradmessung:
+
+\begin{quote}
+»Ich entdeckte diesen Fehler, indem ich meine Methode, von der ich \textls{Ihnen eine Probe gegeben habe}, anwandte« und\,so\,weiter.
+\end{quote}
+
+\textsc{Zach} bemerkt dabei: »Hiervon ein andermal«, das andere Mal ist aber nie gekommen. Da Sie die Resultate Ihrer Rechnung geben, so scheint es mir, ist es leicht zu zeigen, dass diese durch die Methode der kleinsten Quadrate abgeleitet sind. \textsc{Zach} lebt zudem noch, und hat gewiss Ihren Brief aufgehoben. Finden Sie es nicht der Mühe wert, endlich die Sache einmal, selbst gegen die mir vor allen widerlichen \textls{höflichen} Zweifel der Franzosen, unwidersprechlich abzumachen?\}
+
+\begin{center}
+. . . . . . . . . . . . .
+\end{center}
+%
+%% ---- begin native145.tex (inlined; the line after its last line continues the line that input it)
+
+\par\Needspace{7\baselineskip}\medskip
+\SourceLeaf{145}
+\begin{center}
+\textsc{Gauss} an \textsc{Schumacher}. Göttingen, 3. Dezember 1831.
+\end{center}
+
+\begin{center}
+. . . . . . . . . . .
+\end{center}
+
+Die von Ihnen erwähnte Stelle in \textsc{Zachs} A.\,G.\,E. ist mir wohlbekannt. Die dort erwähnte Anwendung der M. der kl. Q. betrifft einen früher in derselben Zeitschrift abgedruckten Auszug aus \textsc{Ulugh Beighs} Zeitgleichungstafel, die zu manchen ganz kuriosen Ergebnissen geführt hatte. Diese Ergebnisse hatte ich \textsc{Zach} mit der Bemerkung mitgeteilt, dass ich dabei eine mir eigene, seit Jahren gebrauchte Methode benutzt habe, um Größen, die mit zufälligen Fehlern behaftet sind, auf willkürfreie und konsequente Weise zu kombinieren, ohne ihm jedoch das Wesen der Methode selbst mitzuteilen. Ich glaube, Ihnen schon einmal geschrieben zu haben, dass ich auf keinen Fall diese Stelle hervorheben werde, in der die Methode zum ersten Mal öffentlich angedeutet ist, und auch nicht wünsche, dass einer meiner Freunde es mit meiner Zustimmung tut. Das hieße \textls{anerkennen, als bedürfe} meine Angabe (Theoria Motus Corporum Coelestium), dass ich seit 1794 diese Methode vielfach gebraucht habe, einer Rechtfertigung, und dazu werde ich mich nie bereitfinden. Als \textsc{Olbers} bezeugte\HistoricalNote{[*)]}{[*)}{In seiner Abhandlung: Über den veränderlichen Stern im Halse des Schwans; v.\,\textsc{Lindenau} und \textsc{Bohnenberger}, Zeitschrift für Astronomie. Band II. Seite 192. September-Oktober 1816.]}, dass ich ihm 1802\HistoricalNote{[**)]}{[**)}{Sollte heißen »1803«.]} die ganze Methode mitgeteilt habe, war dies zwar gut gemeint. Hätte er mich aber vorher gefragt, so hätte ich es aufs Entschiedenste missbilligt.
+
+\begin{center}
+. . . . . . . . . . . . . . .
+\end{center}
+
+\begin{center}
+\textsc{Gauss} an \textsc{Olbers}. Braunschweig, 30. Juli 1806.
+\end{center}
+
+\begin{center}
+. . . . . . . . . . .
+\end{center}
+
+Herr\ \textsc{von Zach} schreibt mir noch, dass Sie sich zur Besprechung von \textsc{Legendres} Werk über die Kometenbahnen erboten hätten. Mit Vergnügen werde ich Ihnen also das mir von Herrn\ \textsc{von Zach} zugeschickte Exemplar nach Bremen
+%% ---- begin native146.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{146}senden, doch erlauben Sie wohl, dass ich es noch einige Wochen behalte. Beim ersten Durchblättern scheint es mir sehr viel Schönes zu enthalten. Vieles von dem, was ich in meiner Methode besonders in ihrer ersten Gestalt an Eigentümlichem hatte, finde ich auch in diesem Buch wieder. Es scheint mein Schicksal zu sein, fast in allen meinen theoretischen Arbeiten mit \textsc{Legendre} zu konkurrieren. So in der höheren Arithmetik, in den Untersuchungen über transzendente Funktionen, die mit der Rektifikation der Ellipse zusammenhängen, bei den ersten Grundlagen der Geometrie und nun wieder hier. So ist z.\,B.\ auch das von mir seit 1794 gebrauchte Prinzip, dass man, um mehrere Größen, die man nicht alle genau darstellen kann, möglichst gut darzustellen, die Summe der Quadrate zu einem Minimum machen muss, auch in \textsc{Legendres} Werk angewandt und recht wacker ausgeführt.
+
+\begin{center}
+. . . . . . . . . . . . .
+\end{center}
+
+\begin{center}
+\textsc{Gauss} an \textsc{Olbers}. Göttingen, 4. Oktober 1809.
+\end{center}
+
+. . . . . . . . . Erinnern Sie sich wohl noch, liebster Freund, dass ich bei meinem ersten Aufenthalt in Bremen 1803 mit Ihnen über das Prinzip gesprochen habe, das ich benutzte, um Beobachtungen so genau wie möglich darzustellen, dass nämlich bei gleichem Wert der Beobachtungen die Summe der Quadrate der Differenzen ein Kleinstes sein muss? Dass wir darüber 1804 in Rehburg gesprochen haben, davon sind mir noch alle Umstände gegenwärtig. Es liegt mir daran, dies zu wissen. Über den Grund der Frage ein andermal.
+
+\begin{center}
+. . . . . . . . . . . . . . .
+\end{center}
+%
+%% ---- begin native147.tex (inlined; the line after its last line continues the line that input it)
+
+\par\Needspace{7\baselineskip}\medskip
+\SourceLeaf{147}
+\begin{center}
+\textsc{Gauss} an \textsc{Olbers}. Göttingen, 24. Januar 1812.
+\end{center}
+
+\noindent . . . . . . . . . . . Herr\ \textsc{Delambre} soll, wie ich höre, im französischen\ Moniteur in seiner Art eine sehr weitschweifige Chrie über die moindres carrés gegeben haben. Ich lese den Moniteur nicht, der auch nur in jährlichen Lieferungen hierher kommt. Vielleicht finden Sie einmal Gelegenheit, \textls{öffentlich} zu bezeugen, dass ich Ihnen schon bei unserer ersten persönlichen Begegnung im Jahr 1803 die Hauptpunkte davon dargelegt habe. Unter meinen Papieren finde ich, dass ich im Juni 1798, als ich jene Methode bereits \textls{lange} angewandt hatte, zuerst \textsc{Laplaces} Methode gesehen und ihre Unvereinbarkeit mit den Grundsätzen der Wahrscheinlichkeitsrechnung in einem kurzen Notizjournal\HistoricalNote{[*)]}{[*)}{In dem bereits auf Seite 20 erwähnten Tagebuch von \textsc{Gauss} findet sich aus dem Jahr 1798 die Notiz: »\emph{Calculus probabilitatis contra La Place defensus. Gott. Jun. 17}«.]} über meine mathematischen Beschäftigungen festgehalten habe. Im Herbst 1802 habe ich die \textsc{viii}\textsuperscript{ten} Ceres-Elemente in meinem astronomischen Entwurfsbuch eingetragen, nachdem ich sie nach der Methode der kleinsten Quadrate gefunden hatte. Die Papiere, in denen ich in früheren Jahren, z.\,B.\ im Frühjahr 1799, jene Methode auf \textsc{Ulugh Beighs} Zeitgleichungstafel angewandt habe, sind verloren gegangen. Das Einzige, worüber man sich wundern kann, ist, dass dieses Prinzip, das sich so leicht von selbst darbietet, dass man auf den Gedanken allein gar keinen besonderen Wert legen kann, nicht schon 50 oder 100 Jahre früher von anderen, z.\,B.\ von \textsc{Euler} oder \textsc{Lambert} oder \textsc{Halley} oder \textsc{Tobias Mayer}, angewandt worden ist. Doch es kann ja sehr wohl sein, dass z.\,B.\ letzterer so etwas angewandt hat, ohne es zu verkünden, so wie jeder Rechner sich notwendigerweise selbst eine Menge Vorteile und Methoden verschafft, die er nur gelegentlich mündlich weitergibt.
+
+\noindent . . . . . . . . . . . . .
+
+%
+%% ---- begin native148.tex (inlined; the line after its last line continues the line that input it)
+
+\par\Needspace{7\baselineskip}\medskip
+\SourceLeaf{148}
+\begin{center}
+\textsc{Gauss} an \textsc{Schumacher}. Göttingen, 6. Juli 1840.
+\end{center}
+
+\noindent . . . . . . . . . . .
+
+Sie wissen, dass ich selbst auf das von mir seit 1794 gebrauchte Verfahren, dem später der Name Méthode des moindres quarrés gegeben wurde, niemals großen Wert gelegt habe. Verstehen Sie mich recht. Ich meine damit nicht den großen Nutzen, den das Verfahren bringt. Der ist klar genug, aber danach beurteile ich die Dinge nicht. Ich legte vielmehr deshalb oder insofern wenig Wert darauf, als mir der Gedanke von Anfang an so natürlich erschien und so außerordentlich nahe lag, dass ich nicht im Geringsten daran zweifelte, viele Menschen, die mit Zahlenrechnungen zu tun hatten, müssten von selbst auf einen solchen Kunstgriff gekommen sein und ihn gebraucht haben, ohne es deswegen der Mühe wert zu halten, um eine so natürliche Sache viel Aufhebens zu machen. Vor allem fiel mir \textsc{Tobias Mayer} ein, und ich erinnere mich sehr bestimmt, dass ich \textls{oft}, wenn ich mit anderen über meine Methode sprach (wie es z.\,B.\ während meiner Studienzeit 1795--1798 tatsächlich vielfach geschah), geäußert habe, ich wolle die allergrößte Wette eingehen, dass \textsc{Tobias Mayer} bei seinen Rechnungen dieselbe Methode schon gebraucht habe. Jetzt weiß ich aus jenen Papieren, dass ich jene Wette \textls{verloren} hätte. In der Tat enthalten sie Eliminationen, z.\,B.\ von 3 unbekannten Größen aus 4 oder 5 Gleichungen, doch so, wie der gewöhnlichste Rechner sie ausführen würde, ohne jede Spur irgendeiner feineren Kunst.
+
+\noindent . . . . . . . . . . . .
+
+%
+%% ---- begin native149.tex (inlined; the line after its last line continues the line that input it)
+
+\par\Needspace{11\baselineskip}\medskip
+\pdfbookmark[1]{IV. Kritische Bemerkungen zur Methode der kleinsten Quadrate}{de05-div-149-0}\SourceLeaf{149}
+\begin{center}
+[IV.]
+
+{\large [KRITISCHE BEMERKUNGEN ZUR METHODE DER KLEINSTEN QUADRATE.]}
+\end{center}
+
+
+
+\Needspace{6\baselineskip}
+\begin{center}
+\textsc{Gauss} an \textsc{Olbers}. Göttingen, 22. Februar 1819.
+\end{center}
+
+\noindent . . . . . . . . . . . Auch beschäftige ich mich gerade mit einer neuen Begründung der sogenannten Methode der kleinsten Quadrate. Meine erste Begründung setzt voraus, dass die Wahrscheinlichkeit des Beobachtungsfehlers $x$ durch $e^{-hhxx}$ dargestellt wird. Dann liefert jene Methode mit aller Strenge und in allen Fällen die wahrscheinlichsten Ergebnisse. Ist das Fehlergesetz unbekannt, so ist es \textls{unmöglich}, die wahrscheinlichsten Ergebnisse aus \textls{bereits gemachten} Beobachtungen anzugeben. \textsc{Laplace} hat die Sache von einer anderen Seite betrachtet und ein Prinzip gewählt, das ebenfalls zur\,Methode\,der\,kleinsten\ Quadrate führt\HistoricalNote{*)}{*)}{Und zwar unabhängig vom Fehlergesetz.}, wenn die Anzahl der Beobachtungen unendlich groß ist. Bei einer mäßigen Anzahl von Beobachtungen bleibt man dagegen völlig im Dunkeln, wenn das Fehlergesetz unbekannt ist. Selbst \textsc{Laplace} weiß für diesen Fall nichts Besseres zu sagen, als dass man auch hier die Methode\ der kleinsten\ Quadrate anwenden möge, weil sie ein bequemes Rechnen ermöglicht. Ich habe nun gefunden, dass man bei der Wahl eines etwas anderen Prinzips als desjenigen von \textsc{Laplace} (eines Prinzips, bei dem \textls{niemand} bestreiten kann, dass wir es mit mindestens ebenso viel Recht annehmen dürfen wie das von \textsc{Laplace}, und das meines Erachtens \textls{jeder Unvoreingenommene} für natürlicher erklären muss als das von \textsc{Laplace}), alle jene
+%% ---- begin native150.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{150}Vorteile vereint erhält. Die\,Methode\,der\,kleinsten\ Quadrate erweist sich in allen Fällen und bei jedem Fehlergesetz als die absolut vorteilhafteste. Der Vergleich der Genauigkeit der Ergebnisse mit der der Beobachtungen, den ich in meiner Theoria auf das Fehlergesetz $e^{-hhxx}$ gegründet hatte, bleibt allgemein gültig. Zugleich hat man den Vorteil, dass sich alles durch sehr klare und einfache analytische Entwicklungen beweisen und lösen lässt. Das scheint beim Prinzip und bei der Behandlung von \textsc{Laplace} keineswegs der Fall zu sein. Insbesondere scheint die Verallgemeinerung seines Schlusses von 2 unbekannten Größen auf eine beliebige Anzahl noch nicht hinreichend einleuchtend zu sein.
+
+\noindent . . . . . . . . . . .
+
+
+
+\Needspace{6\baselineskip}
+\begin{center}
+\textsc{Gauss} an \textsc{Schumacher}. Göttingen, 2. Februar 1825.
+\end{center}
+
+\noindent . . . . . . . . . . Die sogenannten wahrscheinlichen Fehler würde ich eigentlich ganz verwerfen, da sie von einer Hypothese abhängen. Man kann sie jedoch berechnen, indem man die mittleren Fehler mit 0,6744897 multipliziert.
+
+\noindent . . . . . . . . . . .
+
+
+
+\Needspace{6\baselineskip}
+\begin{center}
+\textsc{Gauss} an \textsc{Olbers}. Göttingen, 15. März 1827.
+\end{center}
+
+\noindent Ich bin Ihnen sehr verbunden, mein liebster Freund, dass Sie mir die drei Hefte des Philosophical Magazine freundlicherweise geschickt haben. Ich habe die Aufsätze von \textsc{Ivory} durchgesehen und müsste sagen, dass sie mich sehr befremden, wenn ich nicht bereits durch die Abhandlung in den Philosophical Transactions (1824), die ich in meinem letzten Brief erwähnte, darauf vorbereitet gewesen wäre. Ich habe Herrn I.\ seit Langem als scharfsinnigen Mathematiker mit großem Geschick im Rechnen geschätzt. Von \textls{diesem} Urteil gehe ich auch jetzt nicht ab. Im Hauptpunkt der erwähnten Abhandlung vermisse ich allerdings den logischen
+%% ---- begin native151.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{151}Zusammenhang und erkenne darin nichts weiter als eine bloße Petitio principii. Sie werden mich richtig verstehen. Ich lege wenig Wert auf eine streng logische Formulierung, die in Schriften für Männer und Kenner oft nur Pedanterie wäre. Der streng logische Zusammenhang muss sich aber überall nachweisen lassen, wenn es verlangt wird. Das ist eine unerlässliche Bedingung eines guten Vortrags. Wenn ich einen Mathematiker sehr hoch schätze und in dieser Hinsicht etwas vermisse, denke ich immer zuerst, dass es \textls{nur} an der Darstellung liegt, und nehme nur ungern an, dass der Gedanke selbst leer ist. Bei den drei Aufsätzen von Herrn \textsc{Ivory} bin ich leider dazu gezwungen.
+
+Die Abhandlung über die kleinsten Quadrate ist wirklich unter aller Kritik. Welche Verworrenheit, Unklarheit und welcher völlige Mangel an logischer Schlüssigkeit! Darüber könnte man noch hinwegsehen, wenn tatsächlich ein wirklicher Gedanke zugrunde läge. Das ist aber keineswegs der Fall. Wie ist es möglich, dass man uns das Geschwätz auf S. 163 und 164 als einen \textls{proof} that this principle leads \textls{necessarily} to the method of the least squares anpreist!
+
+Tatsächlich folgt daraus keineswegs die \textls{Notwendigkeit} der Methode der kleinsten Quadrate. Man kann das Ganze\HistoricalNote{*)}{*)}{Natürlich mit Ausnahme der Folgerung, dass $\varepsilon\varepsilon+\varepsilon^{\prime}\varepsilon^{\prime}+\varepsilon^{\prime\prime}\varepsilon^{\prime\prime}+\cdots$ ein Minimum wird. Aber genau das soll ja bewiesen werden und kein \textls{Axiom} sein.} auf \textls{jede beliebige} andere Behandlung der gegebenen Gleichungen anwenden. Man könnte sie zum Beispiel, statt sie mit $a$, $a^{\prime}$, $a^{\prime\prime}$ zu multiplizieren, mit irgendeiner Potenz dieser Koeffizienten multiplizieren oder auch durch sie dividieren. Die Abhandlung scheint tatsächlich im Halbschlaf geschrieben worden zu sein. Sie ersparen es mir wohl, noch weitere einzelne Stellen herauszugreifen, die Ihnen sofort selbst auffallen werden, sofern Sie nicht von der vorgefassten Meinung ausgehen, dass irgendetwas daran ist.
+
+Der andere Aufsatz über die Pendellängen scheint mir kaum besser. Die Einwände, die er gegen die Anwendung der Methode der kleinsten Quadrate erhebt, zeigen nur, dass ihr Geist Herrn I. völlig fremd ist. Ich finde, dass Herr \textsc{Sabine} diese Methode im Wesentlichen ganz richtig angewandt hat (— die Art der Anwendung ist allerdings nicht die zweckmäßigste, und unter uns gesagt hatte ich eigentlich auch \textsc{Sabine}, \textsc{Paucker} und \textsc{Muncke} in der neuen Ausgabe von \textsc{Gehler} bei meiner
+%% ---- begin native152.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{152}Anmerkung in den A. N. Nr. 110, S. 230\HistoricalNote{[*)]}{[*)}{Vgl. Band VI, S. 457.]}, im Sinn —). Er hat jedoch den zu erwartenden mittleren Fehler der Ergebnisse nicht mitberechnet. Außerdem erweckt er durch einen Umstand, den Herr \textsc{Ivory} zu Recht kritisiert, den Anschein einer viel größeren Genauigkeit der Endergebnisse, als sie wirklich haben. Er stellt nämlich die verschiedenen Ergebnisse aus verschiedenen Kombinationen zusammen, wobei seine Beobachtungen in der Nähe des Äquators stets einen überwiegenden Einfluss behalten müssen. Tatsächlich ähnelt das in gewissem Maß, wenn auch bei Weitem nicht im gleichen Umfang, dem Vorgehen des verstorbenen \textsc{Ende}, der zuweilen Polhöhen nach der Methode von \textsc{Douwes} bestimmte. Dabei verband er immer \textls{dieselbe} Höhe um die Mittagszeit mit \textls{verschiedenen} weit davon entfernten Höhen und erhielt dann Ergebnisse, die innerhalb von $0^{\prime\prime},01$ übereinstimmten.
+
+Auch diesen Aufsatz von \textsc{Ivory} kann man ebenso schwer Punkt für Punkt widerlegen, da ihm die logische Ordnung ebenso sehr fehlt. Ich finde darin nicht den geringsten Grund gegen die Zweckmäßigkeit der Methode der kleinsten Quadrate. Was soll man aber zu dem Verfahren sagen, das \textsc{Ivory} stattdessen anwenden will, indem er die kürzeste Pendellänge mit vielen in großer Breite kombiniert? Das ist eines verständigen Mathematikers ganz unwürdig und eigentlich das Verfahren von \textsc{Ende}\HistoricalNote{[**)]}{[**)}{Die vorstehende Kritik bezieht sich auf folgende Arbeiten von J. \textsc{Ivory}:
+\par\hangindent1.5em 1. On the method of least squares. Phil. Mag. (Tilloch), \textsc{lxviii}, 1826, S. 161—165.
+\par\hangindent1.5em 2. On the Ellipticity of the Earth, as deduced from Experiments made with the Pendulum. Phil. Mag. (Tilloch), \textsc{lxviii}, 1826, S. 3—10, 92—101, 241—245, 246—251, 321—326, 350—353.]}. . . . . . . .
+
+\Needspace{6\baselineskip}
+\begin{center}\textsc{Gauss} an \textsc{Encke}. Göttingen, 23. August 1831.\end{center}
+
+. . . . . . . . . . . . . .
+
+Mit Interesse habe ich Ihrem Brief entnommen, welchen Weg Sie eingeschlagen haben, um die Verwendung des arithmetischen Mittels zu rechtfertigen. Ich finde diesen Weg sehr überzeugend, sofern die Frage, was zu tun ist, ganz unabhängig von allen Überlegungen der
+%% ---- begin native153.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{153}Wahrscheinlichkeitsrechnung beantwortet werden soll. Nur kann ich kaum einräumen, das, was man auf diese Weise erhält, den \textls{wahrscheinlichsten} Wert zu nennen. Die Aufgabe, den wahrscheinlichsten Wert zu finden, ist tatsächlich mathematisch ganz bestimmt. Ihrer Natur nach setzt sie jedoch die Kenntnis des Fehlergesetzes voraus und führt \textls{nur} in dem einzigen Fall zu den arithmetischen Mitteln, in dem das Gesetz durch die Form $e^{-kkxx}$ ausgedrückt wird. Allgemein gesprochen ist die Wahrscheinlichkeit des wahrscheinlichsten Werts ebenfalls nur unendlich klein. Wenn $a$ der wahrscheinlichste Wert einer \textls{stetigen} Gesamtheit ist, bedeutet dies im Grunde nur, dass
+
+\Needspace{7\baselineskip}
+\begin{quote}
+die Wahrscheinlichkeit, dass der wahre Wert zwischen $a-\omega$ und $a+\omega$ liegt, größer ist als die Wahrscheinlichkeit, dass der wahre Wert zwischen irgendeinem anderen Paar gleich weit auseinanderliegender Grenzen liegt, sofern $\omega$ unendlich klein ist.
+\end{quote}
+
+Genau betrachtet ist aber gerade deshalb ein solcher wahrscheinlichster Wert praktisch nur von geringem Interesse, weit weniger als derjenige Wert, bei dem der zu befürchtende Irrtum im Durchschnitt am wenigsten schädlich ist. Daher habe ich, abgesehen von anderen, freilich ebenso wichtigen oder noch viel wichtigeren Gründen, dieses zweite Prinzip vorgezogen, das mit dem ersten keinesfalls verwechselt werden darf.
+
+. . . . . . . . . . . .
+
+\Needspace{6\baselineskip}
+\begin{center}\textsc{Gauss} an \textsc{Bessel}. Göttingen, 28. Februar 1839.\end{center}
+
+. . . . . . . . . . . . . . . .
+
+Ihren Aufsatz in den Astronomischen Nachrichten darüber, wie sich das Wahrscheinlichkeitsgesetz für Beobachtungsfehler aus zusammengesetzten Quellen der Formel $e^{-\frac{xx}{hh}}$ annähert, habe ich mit großem Interesse gelesen. Offen gesagt galt dieses Interesse weniger der Sache selbst als Ihrer Darstellung. Mit der Sache bin ich seit vielen Jahren vertraut, doch bin ich selbst nie dazu gekommen, die Entwicklung vollständig auszuführen.
+
+%
+%% ---- begin native154.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{154}
+Dass ich die in der Theoria Motus Corporum Coelestium für die Methode der kleinsten Quadrate verwendete Metaphysik später aufgegeben habe, geschah vor allem auch aus einem Grund, den ich selbst öffentlich nicht erwähnt habe. Ich halte es in jeder Hinsicht für weniger wichtig, denjenigen Wert einer unbekannten Größe zu ermitteln, dessen Wahrscheinlichkeit am größten ist, da sie doch immer nur unendlich klein bleibt. Wichtiger ist derjenige Wert, mit dem man sich auf das am wenigsten nachteilige Spiel einlässt. Oder anders gesagt, wenn $fa$ die Wahrscheinlichkeit des Werts $a$ für die Unbekannte $x$ bezeichnet, kommt es weniger darauf an, dass $fa$ ein Maximum wird, als darauf, dass $\int fx \cdot F(x-a)\,dx$, erstreckt über alle möglichen Werte von $x$, ein Minimum wird. Dabei wählt man für $F$ eine Funktion, die immer positiv ist und bei größeren Argumenten in geeigneter Weise immer größer wird. Die Wahl des Quadrats ist rein willkürlich, und diese Willkür liegt in der Natur der Sache. Ohne die bekannten außerordentlich großen Vorteile der Wahl des Quadrats könnte man jede andere Funktion wählen, die diesen Bedingungen genügt. In ganz besonderen Fällen tut man dies auch. Ich weiß aber nicht, ob ich hinreichend klar ausgedrückt habe, was ich mit dieser Unterscheidung eigentlich meine, und bitte andernfalls um freundliche Nachsicht.
+
+. . . . . . . . . . . . . . . .
+
+\Needspace{6\baselineskip}
+\begin{center}\textsc{Gauss} an \textsc{Schumacher}. Göttingen, 25. November 1844.\end{center}
+
+. . . . . . . . . . . .
+
+Beim mündlichen Vortrag über die Methode der kleinsten Quadrate pflege ich genau den umgekehrten Weg von dem einzuschlagen, der für eine gedruckte Abhandlung sinnvoll ist. Ich lehre nämlich \textls{zuerst}, wie man sie anwendet, und gehe je nach den Umständen mehr oder weniger auf die feineren Kunstgriffe ein. Erst dann behandle ich, soweit noch Zeit dafür bleibt, die verschiedenen Begründungsarten,
+%% ---- begin native155.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{155}deren Studium erst für denjenigen von lebhaftem Interesse sein kann, der
+die Methoden bereits anzuwenden versteht. Ich pflege drei Begründungsarten
+vorzutragen.
+
+\begin{enumerate}
+\item[1)] eine, die allein auf Zweckmäßigkeitsüberlegungen beruht und sich leicht und sehr
+einleuchtend darlegen lässt,
+\item[2)] die in der Th. M. C. C. gelehrte Art der Verbindung mit der
+Wahrscheinlichkeitsrechnung,
+\item[3)] die davon \textls{völlig verschiedene}, in der Theoria Combinationis
+Observationum dargelegte Art der Verbindung mit der Wahrscheinlichkeitsrechnung.
+Sie ist nach meiner Überzeugung die einzig
+zulässige.
+\end{enumerate}
+
+Für jeden, dem diese Lehre noch ganz unbekannt ist, halte ich diese
+Reihenfolge für die zweckmäßigste. Darstellungen anderer kenne ich aber
+keine, die ich empfehlen könnte. Was aber No. 1) betrifft, so kann Herr
+\textsc{Warensdorf} dies aus unzähligen Büchern lernen (soweit es um das A. B. C. der Sache
+geht), und es ist ziemlich gleichgültig, welches er wählt, sofern er später die Gelegenheit nutzt,
+für sich zu verbessern, was fast alle schlecht darstellen.
+So betonen diese Bücher zum Beispiel nicht hinreichend,
+dass man auch dann, wenn die beobachteten Größen bereits lineare
+Funktionen der unbekannten Elemente sind (wie bei der Pendellänge
+$x+y\sin\varphi^2$), nicht diese Elemente als Unbekannte der Aufgabe betrachten soll.
+Vielmehr soll man die Korrekturen wählen, die an bereits bekannten
+\textls{möglichst guten Näherungswerten} anzubringen sind, und so weiter.
+
+. . . . . . . . . . . .
+%
+%% ---- begin native156.tex (inlined; the line after its last line continues the line that input it)
+
+\par\Needspace{11\baselineskip}\medskip
+\pdfbookmark[1]{V. Kleinere Beiträge zur Methode der kleinsten Quadrate}{de05-div-156-0}\SourceLeaf{156}
+\begin{center}
+[V.]
+
+{\large [KLEINERE BEITRÄGE\\
+ZUR METHODE DER KLEINSTEN QUADRATE.]}
+\end{center}
+
+
+
+$A,\ B,\ B^{\prime},\ \ldots\ B^{(n-1)}$ seien lineare Funktionen von $x$ und anderen unbekannten Größen.
+\[
+\begin{array}{rl}
+A&=\alpha x+\cdots\\
+B&=\beta x+\cdots\\
+B^{\prime}&=\beta^{\prime} x+\cdots\\
+.&\hphantom{=} .\\[-.6em]
+.&\hphantom{=} .\\
+B^{(n-1)}&=\beta^{(n-1)}x+\cdots.
+\end{array}
+\]
+\[
+\Omega = (\lambda A)^2+(\mu B)^2+(\mu^{\prime} B^{\prime})^2+(\mu^{\prime\prime} B^{\prime\prime})^2+\cdots
+\]
+soll ein Minimum werden.
+
+Man setze
+\[
+\frac{\alpha}{\beta}=l,\qquad \frac{\mu}{\lambda l}=\mathrm{tang}\,\varphi,\qquad
+\frac{\mu\,\mathrm{tang}\,\varphi}{\lambda}=k,
+\]
+\[
+A+kB=A^{\prime},\qquad A-lB=C,
+\]
+\[
+\lambda\cos\varphi=\lambda^{\prime},\qquad \lambda\sin\varphi=\nu,
+\]
+Dann gilt
+\[
+(\lambda^{\prime} A^{\prime})^2+(\nu C)^2=(\lambda A)^2+(\mu B)^2,
+\]
+und $C$ ist von $x$ unabhängig.
+
+Der Koeffizient von $x$ in $A^{\prime}$ wird $=\dfrac{\alpha}{\cos\varphi^2}$.
+
+%
+%% ---- begin native157.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{157}
+Fährt man auf dieselbe Weise fort, so erhält $\Omega$ die Gestalt
+\[
+\Omega = (\nu C)^2+(\nu^{\prime} C^{\prime})^2+(\nu^{\prime\prime} C^{\prime\prime})^2+\cdots+(\nu^{(n-1)} C^{(n-1)})^2+(\beta^{(n)} B^{(n)})^2,
+\]
+wobei alle $C$ von $x$ unabhängig sind.
+
+
+
+\Needspace{6\baselineskip}
+\begin{center}
+\textsc{Gauss} an \textsc{Olbers}. Göttingen, 14. April 1819.
+\end{center}
+
+\begin{center}
+. . . . . . . . . . . . . . . .
+\end{center}
+
+Ebenso ist mir Ihr Einwand gegen die richtige Formel für das Gewicht des Ergebnisses aus einer Kombination von 2 Bestimmungen mit den Gewichten $p$, $q$, nämlich $\dfrac{pq}{p+q}$, nicht recht verständlich, es sei denn, Sie haben meinen Brief nicht mit der Stelle bei \textsc{Littrow} verglichen. Allerdings setze ich voraus, dass die Teilergebnisse voneinander \textls{unabhängig} sind. Es kommt aber darauf an, von \emph{welcher Art} die Kombination ist. Im \emph{vorliegenden Fall} ist der Umstand, dass $\dfrac{pq}{p+q}$ stets $<p$ und $<q$ ist, nicht widersinnig. Das Gegenteil wäre widersinnig. Nehmen wir einen anderen ganz ähnlichen Fall. \textsc{Schumacher} beabsichtigt, einen Längengradbogen zu messen. Seine äußersten Punkte seien $A$ und $C$. Er kann sie, das heißt seine Raketen, nicht unmittelbar vergleichen und braucht daher einen Zwischenpunkt $B$. Vergleicht er zuerst $A$ mit $B$ 100-mal und danach $C$ mit $B$ ebenfalls 100-mal, so sind die Teildifferenzen der geografischen Länge $B-A$, $C-B$ in hohem und gleichem Maße zuverlässig. Ihr Gewicht wird durch $100=p$, $100=q$ angegeben. Der aus der Verbindung beider abgeleitete Unterschied zwischen den Orten $C$, $A$ wird aber offenbar weniger zuverlässig sein, als wenn er aus 100 unmittelbaren Vergleichen abgeleitet worden wäre. Um wie viel geringer das Gewicht des Ergebnisses aus dieser Kombination ist, kann nur die Wahrscheinlichkeitstheorie lehren. Sie ergibt, dass dieses \textls{erschlossene} Ergebnis nur so genau ist wie das Mittel aus 50 direkten Vergleichen. Nur wenn $q=\infty$, also $C-B$ absolut genau ist, wird das \textls{erschlossene} Ergebnis für $C-A$ ebenso genau wie das verwendete $B-A$, wie es auch aus der Natur der Sache folgt. \textsc{Littrows} falsche Formel würde für $q=\infty$ das absurde Ergebnis $4p$ ergeben. --- Ich vermute, dass \textsc{Littrow} dadurch irregeleitet wurde, dass der
+%% ---- begin native158.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{158}Bestimmung der Polhöhe aus $p$ unteren und $q$ oberen Kulminationen das Gewicht $\dfrac{4pq}{p+q}$ beigelegt wird, was auch ganz richtig ist. Die Polhöhe ist aber nicht die Summe, sondern nur die \textls{halbe} Summe der Zenitdistanzen bei oberer und unterer Kulmination. Der Fall ist also ganz verschieden. Allgemein lässt sich \textls{ohne viel Mühe} aus den Grundsätzen meiner Theoria und \textls{äußerst leicht} mit meiner neuen Begründung zeigen, dass, --- wenn eine Größe $w$ aus der Kombination der Größen $x,y,z$ etc. entsteht, sodass $w=\alpha x+\beta y+\gamma z+\text{etc.}$, und wenn ferner die Werte von $x,y,z$ etc. unabhängig voneinander so ermittelt sind, dass diesen Bestimmungen die jeweiligen Gewichte $p,q,r$ etc. beizulegen sind, --- der daraus hervorgehende Wert von $w$ eine Zuverlässigkeit hat, deren Gewicht durch $\frac{1}{\dfrac{\alpha\alpha}{p}+\dfrac{\beta\beta}{q}+\dfrac{\gamma\gamma}{r}+\text{etc.}} $ ausgedrückt wird.
+
+(Das Gewicht ist übrigens immer dem Quadrat der Genauigkeit direkt oder dem Quadrat des sogenannten wahrscheinlichen Fehlers umgekehrt proportional. Das ist kein Lehrsatz, sondern bloß die \textls{Definition} des Wortes Gewicht.)
+
+
+
+\Needspace{6\baselineskip}
+\begin{center}
+\textsc{Gauss} an \textsc{Olbers}. Göttingen, 25. Februar 1825.
+\end{center}
+
+\begin{center}
+. . . . . . . . . . . . . . . . .
+\end{center}
+
+P. S. Die Verteilung der Fehler in Gruppen, um die Summe der Quadrate zu finden, bewirkt \textls{jedes Mal}, dass die Summe zu klein wird und die Genauigkeit deshalb größer erscheint, als sie ist.
+
+Die Fehler seien
+\[
+\begin{array}{lll}
+a,\ a^{\prime},\ a^{\prime\prime}\ .\ .\ .\ .\ ., & \text{Anzahl}=\alpha, & \text{Mittel}=A, \\
+b,\ b^{\prime},\ b^{\prime\prime}\ .\ .\ .\ .\ ., & \text{»}\ \ \beta, & \text{»}\ \ B, \\
+c,\ c^{\prime},\ c^{\prime\prime}\ .\ .\ .\ .\ ., & \text{»}\ \ \gamma, & \text{»}\ \ C, \\
+& \text{etc.,} &
+\end{array}
+\]
+Dann gilt genau
+\[
+aa+a^{\prime}a^{\prime}+a^{\prime\prime}a^{\prime\prime}\ldots=\alpha A^2+(a-A)^2+(a^{\prime}-A)^2+(a^{\prime\prime}-A)^2+\text{etc.}
+\]
+\[
+bb+b^{\prime}b^{\prime}+b^{\prime\prime}b^{\prime\prime}\ldots=\beta B^2+(b-B)^2+(b^{\prime}-B)^2+(b^{\prime\prime}-B)^2+\text{etc.}
+\]
+\[
+cc+c^{\prime}c^{\prime}+c^{\prime\prime}c^{\prime\prime}\ldots=\gamma C^2+(c-C)^2+(c^{\prime}-C)^2+(c^{\prime\prime}-C)^2+\text{etc.}
+\]
+\[
+\text{etc.}
+\]
+
+%
+%% ---- begin native159.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{159}
+Setzt man also $\alpha A^2+\beta B^2+\gamma C^2+\cdots$ als Summe an, so vernachlässigt man alle $(a-A)^2+(a^{\prime}-A)^2+\cdots$, $(b-B)^2+(b^{\prime}-B)^2+\cdots$, $\cdots$, die sämtlich positiv sind.
+
+Der Beweis ist einfach. Es gilt nämlich
+\[
+\begin{aligned}
+aa &= [A+(a-A)]^2 = AA+2A(a-A)+(a-A)^2\\
+a^{\prime}a^{\prime} &= [A+(a^{\prime}-A)]^2 = AA+2A(a^{\prime}-A)+(a^{\prime}-A)^2\\
+a^{\prime\prime}a^{\prime\prime} &= [A+(a^{\prime\prime}-A)]^2 = AA+2A(a^{\prime\prime}-A)+(a^{\prime\prime}-A)^2
+\end{aligned}
+\]
+\begin{center}
+. . . . . . . . . . . . . . . . .
+\end{center}
+\[
+\Sigma aa = \alpha AA+2A\Sigma(a-A)+\Sigma(a-A)^2
+\]
+oder, da $\Sigma(a-A)=\Sigma a-\alpha A=0,$
+\[
+\Sigma aa = \alpha AA+\Sigma(a-A)^2.
+\]
+\Needspace{6\baselineskip}
+\begin{center}
+\textsc{Gauss} an \textsc{Olbers}. Göttingen, 3. Mai 1827.
+\end{center}
+
+\begin{center}
+. . . . . . . . . . . . . . . . .
+\end{center}
+
+Für eine erfolgreiche Anwendung der Wahrscheinlichkeitsrechnung auf Beobachtungen ist umfassende \textls{Sach}kenntnis stets von höchster Wichtigkeit. Wo sie fehlt, ist es immer bedenklich, Beobachtungen wegen größerer Abweichungen auszuschließen, sofern ihre Zahl nicht sehr groß ist. Alle einzelnen Bestandteile des Beobachtungsfehlers, deren Vermeidung außerhalb unserer Möglichkeiten liegt, haben gewiss Grenzen, auch wenn wir sie nicht genau angeben können. In sehr vielen Fällen können wir mit Gewissheit sagen, dass ein aufgetretener großer Fehler außerhalb der Grenzen der Möglichkeit solcher Fehler liegt und ein außergewöhnliches Versehen begangen worden sein muss. Solche Fälle muss man natürlich ausschließen. Solange man sich aber vorstellen kann, dass der Fehler durch ein unglückliches Zusammentreffen der Bestandteile entstanden ist, soll man ihn nicht ausschließen. Gelegentlich kann es auch Fälle geben, bei denen zweifelhaft ist, ob sie zur ersten oder zur zweiten Klasse gehören. Dann mag man verfahren, wie man will,
+%% ---- begin native160.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{160}mache sich aber zur Regel, nichts zu verschweigen, damit andere auch anders rechnen können, wenn sie es wünschen. Die Zahlenwerte der Ergebnisse werden, wie man auch verfährt, gleich brauchbar sein. Man läuft aber Gefahr, ihre Zuverlässigkeit zu hoch anzugeben, wenn man zu schnell mit dem Ausschließen zur Hand ist. Entscheidungen dieser Art scheinen mir eher dem \textls{Handeln im Leben} ähnlich, wo mathematische Strenge und Gewissheit selten oder nie gegeben sind und man sich damit begnügen muss, nach bestem wohlüberlegtem Urteil zu verfahren.
+
+\begin{center}
+. . . . . . . . . . . . . . . . .
+\end{center}
+
+
+
+\Needspace{6\baselineskip}
+\begin{center}
+\textsc{Gauss} an \textsc{Gerling}. Göttingen, 2. April 1840.
+\end{center}
+
+. . . . . . . . . . Zum wissenschaftlichen Inhalt Ihres Briefes will ich nur einige Worte zu den Bedenken sagen, die Sie sich unnötigerweise wegen der Verschiedenartigkeit von Winkel- und Längenmessungen machen.
+
+Sind $q, q^{\prime}, q^{\prime\prime}, q^{\prime\prime\prime}$ etc. überhaupt durch Beobachtung gefundene Größen, gleichgültig, ob homogen oder heterogen, und bezeichnet man mit $dq, dq^{\prime}, dq^{\prime\prime}\ldots$ die Differenzen zwischen Beobachtung und Rechnung nach irgendeinem System von Elementen, so besagt das Prinzip der Methode der kleinsten Quadrate \textls{durchaus nicht}, dass
+\[
+dq^2+dq^{\prime2}+dq^{\prime\prime2}+\text{etc.}
+\]
+ein Minimum werden soll, sondern dass
+$\left(\dfrac{dq}{m}\right)^2+\left(\dfrac{dq^{\prime}}{m^{\prime}}\right)^2+\left(\dfrac{dq^{\prime\prime}}{m^{\prime\prime}}\right)^2+$etc.
+ein Minimum werden soll, wobei $m, m^{\prime}, m^{\prime\prime}\ldots$ die bei den einzelnen Daten jeweils zu erwartenden mittleren Fehler bezeichnen. Nur weil in der Praxis so überwiegend oft Fälle vorkommen, in denen $m=m^{\prime}=m^{\prime\prime}=m^{\prime\prime\prime}$ etc. gesetzt werden kann oder muss, lässt man sich dazu verleiten, die erste Aussage gelten zu lassen und zu vergessen, dass nur die zweite allgemein gültig ist.
+
+Um dieses Prinzip anwenden zu können, muss man, wenn auch nicht genau, so doch einigermaßen näherungsweise, wenn auch nicht die Größen
+%% ---- begin native161.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{161}$m, m^{\prime}, m^{\prime\prime}, m^{\prime\prime\prime}$ etc. selbst, so doch ihr Verhältnis kennen (d. h. das Verhältnis der Zahlen, durch die sie ausgedrückt werden, wobei bei heterogenen Größen für jede eine beliebige Einheit zugrunde gelegt wird). Mit gesundem Menschenverstand wird man fast immer wenigstens eine Möglichkeit finden, sie einigermaßen abzuschätzen. Wo aber jede Kenntnis gänzlich fehlt, liegt es wahrhaftig nicht an der Methode selbst, dass sie ihre Dienste versagen muss. Auf \textls{Sachkenntnis} kann bei der Anwendung der Methode der kleinsten Quadrate niemals verzichtet werden. Es wird also jedes Mal von der \textls{Sachkenntnis} abhängen, inwieweit man bei \textls{Längenmessungen} den zu erwartenden mittleren Fehler für kleinere und größere Entfernungen gleich oder ungleich ansetzen soll und im letzteren Fall, wie man ihn von der Größe abhängig machen soll. Betrachten wir zum Beispiel kleine Entfernungen. Misst man etwa mit einer 3 Meter langen Messlatte, so hängt der Fehler, wenn die Entfernung selbst nur \textls{sehr wenige} Meter beträgt, ganz oder fast allein von der Teilung ab. Muss aber der Maßstab viele hundert Mal umgeschlagen werden, so kommt eine ganz andere Fehlerquelle ins Spiel.
+
+\begin{center}
+. . . . . . . . . . . .
+\end{center}
+%
+%% ---- begin native162.tex (inlined; the line after its last line continues the line that input it)
+
+\par\Needspace{11\baselineskip}\medskip
+\pdfbookmark[1]{VI. Eine Ausgleichsformel für Mortalitätstafeln}{de05-div-162-0}\SourceLeaf{162}
+\begin{center}
+[VI.]
+
+{\large [EINE AUSGLEICHSFORMEL FÜR\\ STERBETAFELN.]}
+\end{center}
+
+
+
+Das reine Ergebnis der Erfahrungen über die Tontinen ist folgendes.
+
+$a$ ist die Anzahl der zu Beginn des $3^{\text{ten}}$, $\dfrac{a}{x}$ die Anzahl der zu Beginn des $n^{\text{ten}}$ Jahres Lebenden.
+
+\begin{center}
+\begin{tabular}{cc|cc}
+$n$ & $\log x$ & $n$ & $\log x$ \\
+3 & 0 & 52 & 0,24220 \\
+7 & 0,03547 & 57 & 0,28735 \\
+12 & 0,06075 & 62 & 0,34577 \\
+17 & 0,07687 & 67 & 0,42323 \\
+22 & 0,09718 & 72 & 0,54021 \\
+27 & 0,11871 & 77 & 0,72623 \\
+32 & 0,14038 & 82 & 1,02073 \\
+37 & 0,16404 & 87 & 1,43402 \\
+42 & 0,18579 & 92 & 2,09812 \\
+47 & 0,21004 & 97 & 3,17730 \\
+\end{tabular}
+\end{center}
+
+$\log x$ wird durch die Formel zufriedenstellend dargestellt
+\[
+\log x = A+Bb^n-Cc^n,
+\]
+%% ---- begin native163.tex (inlined; the line after its last line continues the line that input it)
+\SourceLeaf{163}wobei
+\[
+\begin{array}{rl}
+A &= 0{,}48213\\
+\log B &= 6{,}66231 - 10\\
+\log C &= 9{,}67925 - 10\\
+\log b &= 0{,}03909.7 \\
+\log c &= -0{,}00422.25
+\end{array}
+\]
+
+
+Der Wert von $A$ ergibt sich aus
+\[
+\begin{array}{r@{\quad}l|r@{\quad}l}
+n=3 & 0{,}46347 & n=52 & 0{,}48081\\
+7 & 0{,}48097 & 57 & 0{,}48409\\
+12 & 0{,}48459 & 62 & 0{,}48527\\
+17 & 0{,}47976 & 67 & 0{,}48097\\
+22 & 0{,}47966 & 72 & 0{,}47736\\
+27 & 0{,}48097 & 77 & 0{,}48150\\
+32 & 0{,}48224 & 82 & 0{,}49766\\
+37 & 0{,}48463 & 87 & 0{,}48097\\
+42 & 0{,}48325 & 92 & 0{,}47698\\
+47 & 0{,}48097 & 97 & 0{,}51417
+\end{array}
+\]
+
+\Needspace{7\baselineskip}
+\begin{center}
+BEMERKUNGEN.
+\end{center}
+
+Die Aufgaben [I.] und [II.] sowie die erste Notiz unter [V.], S.\,149/150, sind ein und demselben Handbuch entnommen. [VI.] steht auf einem Blatt am Ende eines Buches der \textsc{Gauss}-Bibliothek, Essai sur les probabilités de la durée de la vie humaine. Par M. \textsc{Deparcieux}. Paris, 1746.
+
+\par\nobreak\hfill \textsc{Börsch}, \textsc{Krüger}.
+%

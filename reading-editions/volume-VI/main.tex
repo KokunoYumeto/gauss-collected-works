@@ -1,0 +1,478 @@
+% Carl Friedrich Gauss, Werke, volume VI (1874): Astronomy and observations. Reading edition in the original language, English and modern German.
+% Run pdflatex on main.tex until the references and page numbers settle (four or five runs). https://github.com/KokunoYumeto/gauss-collected-works/tree/main/reading-editions
+\documentclass[11pt,oneside,openany]{book}
+\usepackage[paperwidth=7.4in,paperheight=10.4in,margin=.75in,headheight=20pt]{geometry}
+\usepackage[X2,LGR,T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage[latin,french,ngerman,english]{babel}
+% Greek letters in running text (such as the polytonic quotation in VI) in the LGR Greek fonts; T1 stays the default
+\usepackage{textalpha}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{needspace}
+\usepackage{longtable}
+\usepackage{xcolor}
+\usepackage[unicode,colorlinks=true,linkcolor={blue!50!black},urlcolor={blue!50!black},bookmarksnumbered=false,bookmarksopen=true,bookmarksopenlevel=-1,pdfpagemode=UseOutlines,hypertexnames=false,hyperfootnotes=false]{hyperref}
+\usepackage[user,abspage]{zref}
+\newcommand{\DepositEntry}[3]{\par\noindent\ifnum#1<0 \medskip\textbf{\hyperlink{#3}{#2}}\else\hspace*{1.6em}\hyperlink{#3}{#2}\fi\dotfill\zref[abspage]{#3}\par}
+\hypersetup{pdftitle={Carl Friedrich Gauss, Collected Works (Werke), Volume VI (1874). Astronomical Papers. AI-transcribed Latin and German with English and modern German AI translations},pdfauthor={Carl Friedrich Gauss}}
+\setlength{\emergencystretch}{6em}\tolerance=2000\relax
+\newcommand{\EdPrefix}{}
+% a bookmark name built from an argument such as 358.\ 359 must not keep the control space (it breaks main.out):
+% the name is expanded with \ and ~ as hyphens; the bookmark's title is not touched
+% (\NewCommandCopy, not \let: hyperref's \pdfbookmark has an optional argument, so \let would copy only its outer
+% shell, which calls the inner macro by name; the \renewcommand below replaces that inner macro, and the wrapper
+% would then call itself forever: every compile of 7 Dec 21:0x-21:4x UTC hung that way)
+\makeatletter\NewCommandCopy\Gauss@pdfbookmark\pdfbookmark\renewcommand*{\pdfbookmark}[3][0]{\begingroup\def\ {-}\def~{-}\let\protect\@empty\edef\x{\endgroup\noexpand\Gauss@pdfbookmark[#1]{\unexpanded{#2}}{#3}}\x}\makeatother
+% an edition's \newcommand or \renewcommand, inside its part: undefine the name, then define it as the edition does
+\makeatletter\newcommand{\GaussNewcommand}{\@ifstar{\Gauss@nc{*}}{\Gauss@nc{}}}\def\Gauss@nc#1#2{\let#2\@undefined\newcommand#1{#2}}\makeatother
+\providecommand{\BookRunningTitle}{}
+\makeatletter\@ifpackageloaded{graphicx}{}{\usepackage{graphicx}}\@ifpackageloaded{microtype}{}{\usepackage{microtype}}\@ifpackageloaded{adjustbox}{}{\usepackage{adjustbox}}\makeatother
+% fontspec's letter spacing (\addfontfeatures{LetterSpace=10 or 12}, headings in III and VI) as microtype's
+\providecommand{\addfontfeatures}[1]{\lsstyle}\providecommand{\addfontfeature}[1]{\lsstyle}
+% Volume VI: ten astronomical signs from the wasy fonts (text), copying as their Unicode characters; the beta of the approximate
+% latitude as Greek text; the beta symbol of the observed latitude and the three asteroid signs, which no font of Hexagon's TeX
+% has, from one-glyph PDFs that carry each sign as text (independent pen strokes), with its Unicode
+\DeclareFontFamily{U}{wasy}{}
+\DeclareFontShape{U}{wasy}{m}{n}{<-5.5> wasy5 <5.5-6.5> wasy6 <6.5-7.5> wasy7 <7.5-8.5> wasy8 <8.5-9.5> wasy9 <9.5-> wasy10}{}
+\DeclareFontShape{U}{wasy}{b}{n}{<-> ssub * wasy/m/n}{}
+\DeclareFontShape{U}{wasy}{bx}{n}{<-> ssub * wasy/m/n}{}
+\newcommand{\GaussWasy}[1]{{\usefont{U}{wasy}{m}{n}\char#1\relax}}
+\input{glyphtounicode}\input{wasy_tounicode}\pdfgentounicode=1
+\newcommand{\GaussGlyph}[2]{\leavevmode\pdfliteral page{/Span<</ActualText<FEFF#1>>>BDC}%
+\ifnum\pdfstrcmp{#1}{03D0}=0 \raisebox{-0.0100em}{\includegraphics[height=0.7260em]{#2}}%
+\else\raisebox{-0.1255em}{\includegraphics[height=0.8569em]{#2}}\fi\pdfliteral page{EMC}}
+%% Unicode values for extensible mathematical symbols in Latin Modern.
+\pdfglyphtounicode{tfm:lmex10/parenleftbig}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightbig}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftbig}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightbig}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftbig}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightbig}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalbig}{221A}
+\pdfglyphtounicode{tfm:lmex10/parenleftBig}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightBig}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftBig}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightBig}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftBig}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightBig}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalBig}{221A}
+\pdfglyphtounicode{tfm:lmex10/parenleftbigg}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightbigg}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftbigg}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightbigg}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftbigg}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightbigg}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalbigg}{221A}
+\pdfglyphtounicode{tfm:lmex10/parenleftBigg}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightBigg}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftBigg}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightBigg}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftBigg}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightBigg}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalBigg}{221A}
+\pdfglyphtounicode{tfm:lmex10/summationtext}{2211}
+\pdfglyphtounicode{tfm:lmex10/producttext}{220F}
+\pdfglyphtounicode{tfm:lmex10/integraltext}{222B}
+\pdfglyphtounicode{tfm:lmex10/summationdisplay}{2211}
+\pdfglyphtounicode{tfm:lmex10/productdisplay}{220F}
+\pdfglyphtounicode{tfm:lmex10/integraldisplay}{222B}
+\pdfglyphtounicode{tfm:lmex10/tildewide}{0303}
+\pdfglyphtounicode{tfm:lmex10/vextendsingle}{23D0}
+\pdfglyphtounicode{tfm:lmex10/vextenddouble}{2016}
+\pdfglyphtounicode{tfm:lmex10/radicalbt}{23B7}
+\pdfglyphtounicode{tfm:lmex10/radicaltp}{250C}
+\pdfglyphtounicode{tfm:lmex10/radicalvertex}{2502}
+\pdfglyphtounicode{tfm:lmex10/bracehtipdownleft}{256D}
+\pdfglyphtounicode{tfm:lmex10/bracehtipdownright}{256E}
+\pdfglyphtounicode{tfm:lmex10/bracehtipupleft}{2570}
+\pdfglyphtounicode{tfm:lmex10/bracehtipupright}{256F}
+\usepackage{array,longtable,needspace}
+\input{navigation}
+\begin{document}
+\frontmatter\pagenumbering{arabic}
+\pdfbookmark[-1]{Title page}{deposit-title}
+\input{gauss_werke_06_about}
+\clearpage
+\markboth{}{}
+\renewcommand{\EdPrefix}{orig-}\gdef\GPlang{orig}\gdef\GPedition{Original}
+\pdfbookmark[-1]{Part I. Original text}{orig-edition}
+\hypertarget{part-orig}{}\zlabel{part-orig}
+\begingroup
+\input{gauss_werke_06_original}
+\clearpage
+\endgroup
+\clearpage
+\markboth{}{}
+\renewcommand{\EdPrefix}{en-}\gdef\GPlang{en}\gdef\GPedition{English}
+\pdfbookmark[-1]{Part II. English translation}{en-edition}
+\hypertarget{part-en}{}\zlabel{part-en}
+\begingroup
+\input{gauss_werke_06_english}
+\clearpage
+\endgroup
+\clearpage
+\markboth{}{}
+\renewcommand{\EdPrefix}{de-}\gdef\GPlang{de}\gdef\GPedition{Deutsch}
+\pdfbookmark[-1]{Part III. Modern German translation}{de-edition}
+\hypertarget{part-de}{}\zlabel{part-de}
+\begingroup
+\input{gauss_werke_06_german}
+\clearpage
+\endgroup
+\clearpage
+
+\markboth{}{}
+\renewcommand{\EdPrefix}{notes-}\gdef\GPlang{notes}\gdef\GPedition{Notes}
+\pdfbookmark[-1]{Part IV. Editorial notes on the sources}{notes-edition}
+\hypertarget{part-notes}{}\zlabel{part-notes}
+\thispagestyle{empty}\vspace*{1cm}\begin{center}{\LARGE Part IV\par}\medskip{\Large Editorial notes on the sources\par}\end{center}\bigskip
+\noindent The English and the modern German edition attach notes to individual pieces: where a piece first appeared, which printing the translation follows, and how unclear readings were settled. They are AI-written, like the translations, and stand here together, first the notes of the English edition, then those of the modern German edition, each in the order of the volume.\par
+\begingroup\small\setlength{\tabcolsep}{0pt}\renewcommand{\arraystretch}{1.2}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.70\linewidth}>{\raggedleft\arraybackslash}p{.15\linewidth}>{\raggedleft\arraybackslash}p{.15\linewidth}@{}}
+\textbf{Source note} & \textbf{English} & \textbf{German}\\[2pt]\hline\endhead
+the 1813 Comet Observations & \GPgoto{nen-cometa1813-sources} & \GPgoto{nde-cometa1813-sources}\\
+A Particular Method for Determining the Elevation of the Pole & \GPgoto{nen-poli1808-sources} & \GPgoto{nde-poli1808-sources}\\
+the 1809 Review of Theoria motus & \GPgoto{nen-anzeige1809-sources} & \GPgoto{nde-anzeige1809-sources}\\
+the 1810 Pallas Review & \GPgoto{nen-anzeige1810-sources} & \GPgoto{nde-anzeige1810-sources}\\
+the 1814 Comet Review & \GPgoto{nen-anzeige1814-sources} & \GPgoto{nde-anzeige1814-sources}\\
+the 1808 Review on Pole Elevation & \GPgoto{nen-anzeige1808-sources} & \GPgoto{nde-anzeige1808-sources}\\
+Calculation of Easter (1800) & \GPgoto{nen-osterfest1800-sources} & \GPgoto{nde-osterfest1800-sources}\\
+Calculation of Passover (1802) & \GPgoto{nen-osterfest1802-sources} & \GPgoto{nde-osterfest1802-sources}\\
+Further Remarks on Easter (1807) & \GPgoto{nen-osterfest1807-sources} & \GPgoto{nde-osterfest1807-sources}\\
+the Heliocentric Rules (1802) & \GPgoto{nen-vorschriften1802-sources} & \GPgoto{nde-vorschriften1802-sources}\\
+Geocentric Positions of the Planets (1804) & \GPgoto{nen-bemerkungen1804-sources} & \GPgoto{nde-bemerkungen1804-sources}\\
+On the Limits of the Geocentric Positions of the Planets (1804) & \GPgoto{nen-grenzen1804-sources} & \GPgoto{nde-grenzen1804-sources}\\
+The Zodiac of Juno (1805) & \GPgoto{nen-zodiacus1805-sources} & \GPgoto{nde-zodiacus1805-sources}\\
+General Tables for Aberration and Nutation (1808) & \GPgoto{nen-aberration1808-sources} & \GPgoto{nde-aberration1808-sources}\\
+On a Problem of Spherical Astronomy (1808) & \GPgoto{nen-sphaerisch1808-sources} & \GPgoto{nde-sphaerisch1808-sources}\\
+Gauss to von Lindenau, 30 November 1808 & \GPgoto{nen-lindenau1808nov-sources} & \GPgoto{nde-lindenau1808nov-sources}\\
+Gauss to von Lindenau, 30 August 1808 & \GPgoto{nen-lindenau1808aug-sources} & \GPgoto{nde-lindenau1808aug-sources}\\
+the Outline of Orbit Determination (1809) & \GPgoto{nen-summarische1809-sources} & \GPgoto{nde-summarische1809-sources}\\
+the Table for the Correction to Noon (1811) & \GPgoto{nen-mittags1811-sources} & \GPgoto{nde-mittags1811-sources}\\
+the Table for the Sun’s Coordinates (1812) & \GPgoto{nen-sonnen1812-sources} & \GPgoto{nde-sonnen1812-sources}\\
+A New Prospect for Extending the Scope of Astronomy (1813) & \GPgoto{nen-aussicht1813-sources} & \GPgoto{nde-aussicht1813-sources}\\
+Refraction Tables (1822) & \GPgoto{nen-refraction1822-sources} & \GPgoto{nde-refraction1822-sources}\\
+Gauss to Schumacher (1 April 1843) & \GPgoto{nen-schumacher18430401-sources} & \GPgoto{nde-schumacher18430401-sources}\\
+Gauss to Schumacher (23 November 1847) & \GPgoto{nen-schumacher18471123-sources} & \GPgoto{nde-schumacher18471123-sources}\\
+the December 1801 Ceres Report & \GPgoto{nen-ceres180112-sources} & \GPgoto{nde-ceres180112-sources}\\
+the February 1802 Ceres Report & \GPgoto{nen-ceres180202-sources} & \GPgoto{nde-ceres180202-sources}\\
+the March 1802 Ceres Report & \GPgoto{nen-ceres180203-sources} & \GPgoto{nde-ceres180203-sources}\\
+the April 1802 Ceres Report & \GPgoto{nen-ceres180204-sources} & \GPgoto{nde-ceres180204-sources}\\
+the May 1802 Ceres Report & \GPgoto{nen-ceres180205-sources} & \GPgoto{nde-ceres180205-sources}\\
+the June 1802 Pallas Report & \GPgoto{nen-pallas180206-sources} & \GPgoto{nde-pallas180206-sources}\\
+the July 1802 Pallas Report & \GPgoto{nen-pallas180207-sources} & \GPgoto{nde-pallas180207-sources}\\
+the August 1802 Pallas Report & \GPgoto{nen-pallas180208-sources} & \GPgoto{nde-pallas180208-sources}\\
+Gauss’s September 1802 Letter to Bode & \GPgoto{nen-bode18020910-sources} & \GPgoto{nde-bode18020910-sources}\\
+the June 1802 Ceres Report & \GPgoto{nen-ceres180206-sources} & \GPgoto{nde-ceres180206-sources}\\
+the October 1802 Ceres Report & \GPgoto{nen-ceres180210-sources} & \GPgoto{nde-ceres180210-sources}\\
+the October 1802 Pallas Report & \GPgoto{nen-pallas180210-sources} & \GPgoto{nde-pallas180210-sources}\\
+the November 1802 Ceres Report & \GPgoto{nen-ceres180211-sources} & \GPgoto{nde-ceres180211-sources}\\
+the November 1802 Pallas Report & \GPgoto{nen-pallas180211-sources} & \GPgoto{nde-pallas180211-sources}\\
+the 1802 Mercury Transit Report & \GPgoto{nen-mercur18021103-sources} & \GPgoto{nde-mercur18021103-sources}\\
+the December 1802 Pallas Report & \GPgoto{nen-pallas180212-sources} & \GPgoto{nde-pallas180212-sources}\\
+the 3 March 1803 Letter to Bode & \GPgoto{nen-bode18030303-sources} & \GPgoto{nde-bode18030303-sources}\\
+the Ceres Perturbation Tables & \GPgoto{nen-ceresstoerungen180303-sources} & \GPgoto{nde-ceresstoerungen180303-sources}\\
+the April, May and June 1803 Pallas Reports & \GPgoto{nen-pallas18030406-sources} & \GPgoto{nde-pallas18030406-sources}\\
+the July 1803 Pallas Report & \GPgoto{nen-pallas180307-sources} & \GPgoto{nde-pallas180307-sources}\\
+the September and October 1803 Ceres Report & \GPgoto{nen-ceres18030910-sources} & \GPgoto{nde-ceres18030910-sources}\\
+the March 1804 Ceres and Pallas Report & \GPgoto{nen-cerespallas180403-sources} & \GPgoto{nde-cerespallas180403-sources}\\
+the May 1804 New Comet Report & \GPgoto{nen-comet180405-sources} & \GPgoto{nde-comet180405-sources}\\
+Gauss’s 1804 Letters to Bode on Juno & \GPgoto{nen-bodejuno1804-sources} & \GPgoto{nde-bodejuno1804-sources}\\
+the October 1804 Report on Harding’s Discovery & \GPgoto{nen-harding1804-sources} & \GPgoto{nde-harding1804-sources}\\
+Gauss’s October 1804 Notice on Juno & \GPgoto{nen-nachrichten1804-sources} & \GPgoto{nde-nachrichten1804-sources}\\
+the November 1804 Juno Report & \GPgoto{nen-juno180411-sources} & \GPgoto{nde-juno180411-sources}\\
+the Occultation Notice & \GPgoto{nen-occultation1804-sources} & \GPgoto{nde-occultation1804-sources}\\
+the December 1804 Juno Report & \GPgoto{nen-juno180412-sources} & \GPgoto{nde-juno180412-sources}\\
+the February 1805 Juno Report & \GPgoto{nen-juno180502-sources} & \GPgoto{nde-juno180502-sources}\\
+the March 1805 Ceres Report & \GPgoto{nen-ceres180503-sources} & \GPgoto{nde-ceres180503-sources}\\
+the April 1805 Pallas Report & \GPgoto{nen-pallas180504-sources} & \GPgoto{nde-pallas180504-sources}\\
+the May 1805 Juno Report & \GPgoto{nen-juno180505-sources} & \GPgoto{nde-juno180505-sources}\\
+the First Comet of 1805 & \GPgoto{nen-comet1805-1-sources} & \GPgoto{nde-comet1805-1-sources}\\
+the Second Comet of 1805 & \GPgoto{nen-comet1805-2-sources} & \GPgoto{nde-comet1805-2-sources}\\
+Gauss’s Letter to Bode of 14 March 1806 & \GPgoto{nen-bode18060314-sources} & \GPgoto{nde-bode18060314-sources}\\
+the March 1806 Pallas and Juno Report & \GPgoto{nen-pallasjuno180603-sources} & \GPgoto{nde-pallasjuno180603-sources}\\
+the Letter on the Second Comet of 1805 & \GPgoto{nen-cometletter18060520-sources} & \GPgoto{nde-cometletter18060520-sources}\\
+the Letter on the Second Comet of 1805 & \GPgoto{nen-cometletter18060708-sources} & \GPgoto{nde-cometletter18060708-sources}\\
+the Letter on Pallas and Juno & \GPgoto{nen-pallasjuno18060708-sources} & \GPgoto{nde-pallasjuno18060708-sources}\\
+the Letter to Bode & \GPgoto{nen-bode18060730-sources} & \GPgoto{nde-bode18060730-sources}\\
+the 25 August 1806 Letter & \GPgoto{nen-zach18060825-sources} & \GPgoto{nde-zach18060825-sources}\\
+the 3 January 1807 Letter & \GPgoto{nen-zach18070103-sources} & \GPgoto{nde-zach18070103-sources}\\
+the 10 March 1807 Letter & \GPgoto{nen-zach18070310-sources} & \GPgoto{nde-zach18070310-sources}\\
+the Vesta Notice & \GPgoto{nen-vesta1807-sources} & \GPgoto{nde-vesta1807-sources}\\
+the Letter of 8 May 1807 & \GPgoto{nen-bode18070508-sources} & \GPgoto{nde-bode18070508-sources}\\
+the Letter of 23 August 1807 & \GPgoto{nen-bode18070823-sources} & \GPgoto{nde-bode18070823-sources}\\
+the June 1807 Report on Vesta & \GPgoto{nen-vesta1807june-sources} & \GPgoto{nde-vesta1807june-sources}\\
+the July 1807 Report on Vesta & \GPgoto{nen-vesta1807july-sources} & \GPgoto{nde-vesta1807july-sources}\\
+the September 1807 Report on Vesta & \GPgoto{nen-vesta1807september-sources} & \GPgoto{nde-vesta1807september-sources}\\
+the December 1807 Comet Report & \GPgoto{nen-comet1807december-sources} & \GPgoto{nde-comet1807december-sources}\\
+the January 1808 Juno Notice & \GPgoto{nen-juno1808elementsVII-sources} & \GPgoto{nde-juno1808elementsVII-sources}\\
+the Two 1808 Letters to Bode & \GPgoto{nen-bode1808letters-sources} & \GPgoto{nde-bode1808letters-sources}\\
+the 25 January 1808 Letter to von Lindenau & \GPgoto{nen-lindenau1808-sources} & \GPgoto{nde-lindenau1808-sources}\\
+the Notice on the Comet of 1807 & \GPgoto{nen-comet1807-feb1808-sources} & \GPgoto{nde-comet1807-feb1808-sources}\\
+Ceres, Elements XII & \GPgoto{nen-ceres1808xii-sources} & \GPgoto{nde-ceres1808xii-sources}\\
+the 2 April 1808 Notice on the Comet of 1807 & \GPgoto{nen-comet1807-apr1808-sources} & \GPgoto{nde-comet1807-apr1808-sources}\\
+the 27 June 1808 Letter to von Lindenau & \GPgoto{nen-lindenau1808june-sources} & \GPgoto{nde-lindenau1808june-sources}\\
+the Report on Vesta, Juno, Pallas and Ceres & \GPgoto{nen-planets1808july-sources} & \GPgoto{nde-planets1808july-sources}\\
+the 6 August 1808 Letter to von Lindenau & \GPgoto{nen-lindenau1808aug06-sources} & \GPgoto{nde-lindenau1808aug06-sources}\\
+Juno Elements VIII & \GPgoto{nen-juno1808viii-sources} & \GPgoto{nde-juno1808viii-sources}\\
+the 30 August 1808 Letter to von Lindenau & \GPgoto{nen-lindenau1808aug30-sources} & \GPgoto{nde-lindenau1808aug30-sources}\\
+Vesta, Ceres, Comet (10 November 1808) & \GPgoto{nen-vestacerescomet1808nov-sources} & \GPgoto{nde-vestacerescomet1808nov-sources}\\
+Vesta (8 April 1809) & \GPgoto{nen-vesta1809apr-sources} & \GPgoto{nde-vesta1809apr-sources}\\
+the 20 May 1809 Letter to von Lindenau & \GPgoto{nen-lindenau1809may-sources} & \GPgoto{nde-lindenau1809may-sources}\\
+Ceres Elements XIII (3 June 1809) & \GPgoto{nen-ceres1809xiii-sources} & \GPgoto{nde-ceres1809xiii-sources}\\
+the 14 August 1809 Letter to von Lindenau & \GPgoto{nen-lindenau1809aug14-sources} & \GPgoto{nde-lindenau1809aug14-sources}\\
+Pallas, Ceres, Vesta (26 August 1809) & \GPgoto{nen-planets1809aug-sources} & \GPgoto{nde-planets1809aug-sources}\\
+the letter of 23 February 1810 & \GPgoto{nen-lindenau1810feb23-sources} & \GPgoto{nde-lindenau1810feb23-sources}\\
+Pallas (24 February 1810) & \GPgoto{nen-pallas1810feb24-sources} & \GPgoto{nde-pallas1810feb24-sources}\\
+the letter of 17 August 1810 & \GPgoto{nen-gaussexcerpt1810aug-sources} & \GPgoto{nde-gaussexcerpt1810aug-sources}\\
+the letter to Bode & \GPgoto{nen-bode1810sep-sources} & \GPgoto{nde-bode1810sep-sources}\\
+New Elements of Pallas & \GPgoto{nen-pallaselements1810oct-sources} & \GPgoto{nde-pallaselements1810oct-sources}\\
+Pallas (December 1810) & \GPgoto{nen-pallas1810dec-sources} & \GPgoto{nde-pallas1810dec-sources}\\
+Pallas (14 January 1811) & \GPgoto{nen-pallas1811jan-sources} & \GPgoto{nde-pallas1811jan-sources}\\
+the letter of 14 January 1811 & \GPgoto{nen-lindenau1811jan-sources} & \GPgoto{nde-lindenau1811jan-sources}\\
+Juno (10 June 1811) & \GPgoto{nen-juno1811jun-sources} & \GPgoto{nde-juno1811jun-sources}\\
+the letter of 3 August 1811 & \GPgoto{nen-lindenau1811aug-sources} & \GPgoto{nde-lindenau1811aug-sources}\\
+Pallas. Comet. (17 August 1811) & \GPgoto{nen-pallascomet1811aug-sources} & \GPgoto{nde-pallascomet1811aug-sources}\\
+Juno (August 1811) & \GPgoto{nen-juno1811aug-sources} & \GPgoto{nde-juno1811aug-sources}\\
+Pallas (10 February and 29 August 1811) & \GPgoto{nen-pallas1811letters-sources} & \GPgoto{nde-pallas1811letters-sources}\\
+Comet (10 September 1811) & \GPgoto{nen-comet1811sep10-sources} & \GPgoto{nde-comet1811sep10-sources}\\
+Comet (letters of 8 and 16 September 1811) & \GPgoto{nen-comet1811septletters-sources} & \GPgoto{nde-comet1811septletters-sources}\\
+Comet (21 September 1811) & \GPgoto{nen-comet1811sept21-sources} & \GPgoto{nde-comet1811sept21-sources}\\
+Comet (October 1811) & \GPgoto{nen-comet1811oct-sources} & \GPgoto{nde-comet1811oct-sources}\\
+Comet (November 1811) & \GPgoto{nen-comet1811nov-sources} & \GPgoto{nde-comet1811nov-sources}\\
+Comet (19 December 1811) & \GPgoto{nen-comet1811dec19-sources} & \GPgoto{nde-comet1811dec19-sources}\\
+Comet (December 1811, Monatliche Correspondenz) & \GPgoto{nen-comet1811decmc-sources} & \GPgoto{nde-comet1811decmc-sources}\\
+Comet (January 1812, Monatliche Correspondenz) & \GPgoto{nen-comet1812janmc-sources} & \GPgoto{nde-comet1812janmc-sources}\\
+Comet (25 January 1812) & \GPgoto{nen-comet1812jan25-sources} & \GPgoto{nde-comet1812jan25-sources}\\
+Comet (letter of 1 March 1812) & \GPgoto{nen-comet1812march1-sources} & \GPgoto{nde-comet1812march1-sources}\\
+Observation (7 March 1812) & \GPgoto{nen-observation1812march7-sources} & \GPgoto{nde-observation1812march7-sources}\\
+Pallas (letter of 15 April 1812) & \GPgoto{nen-pallas1812apr15-sources} & \GPgoto{nde-pallas1812apr15-sources}\\
+Pallas (25 April 1812) & \GPgoto{nen-pallas1812apr25-sources} & \GPgoto{nde-pallas1812apr25-sources}\\
+Gauss to Bode (5 May 1812) & \GPgoto{nen-bode1812may5-sources} & \GPgoto{nde-bode1812may5-sources}\\
+Pallas (letter of 4 August 1812) & \GPgoto{nen-pallas1812aug4-sources} & \GPgoto{nde-pallas1812aug4-sources}\\
+Pallas (report of 8 August 1812) & \GPgoto{nen-pallas1812aug8-sources} & \GPgoto{nde-pallas1812aug8-sources}\\
+Gauss to Bode (22 August 1812) & \GPgoto{nen-bode1812aug22-sources} & \GPgoto{nde-bode1812aug22-sources}\\
+Juno (9 September 1812) & \GPgoto{nen-juno1812sept9-sources} & \GPgoto{nde-juno1812sept9-sources}\\
+Vesta (24 December 1812) & \GPgoto{nen-vesta1812dec24-sources} & \GPgoto{nde-vesta1812dec24-sources}\\
+Comet (April 1813) & \GPgoto{nen-comet1813apr-sources} & \GPgoto{nde-comet1813apr-sources}\\
+Instruments (10 May 1813) & \GPgoto{nen-instruments1813may-sources} & \GPgoto{nde-instruments1813may-sources}\\
+Comet (5 and 12 July 1813) & \GPgoto{nen-comet1813jul-sources} & \GPgoto{nde-comet1813jul-sources}\\
+Pallas (31 August 1813) & \GPgoto{nen-pallas1813aug-sources} & \GPgoto{nde-pallas1813aug-sources}\\
+Pallas (4 November 1813) & \GPgoto{nen-pallas1813nov-sources} & \GPgoto{nde-pallas1813nov-sources}\\
+Juno (8, 9 and 16 December 1813) & \GPgoto{nen-juno1813dec-sources} & \GPgoto{nde-juno1813dec-sources}\\
+Juno (23 December 1813) & \GPgoto{nen-juno1813dec23-sources} & \GPgoto{nde-juno1813dec23-sources}\\
+Comet (31 January 1814) & \GPgoto{nen-comet1814jan-sources} & \GPgoto{nde-comet1814jan-sources}\\
+Juno (31 January 1814) & \GPgoto{nen-juno1814jan-sources} & \GPgoto{nde-juno1814jan-sources}\\
+Pallas (29 May 1814) & \GPgoto{nen-pallas1814may-sources} & \GPgoto{nde-pallas1814may-sources}\\
+Vesta (13 August 1814) & \GPgoto{nen-vesta1814aug-sources} & \GPgoto{nde-vesta1814aug-sources}\\
+Pallas (12 December 1814) & \GPgoto{nen-pallas1814dec-sources} & \GPgoto{nde-pallas1814dec-sources}\\
+Comet (20 March 1815) & \GPgoto{nen-comet1815mar-sources} & \GPgoto{nde-comet1815mar-sources}\\
+Comet (8 April 1815) & \GPgoto{nen-comet1815apr-sources} & \GPgoto{nde-comet1815apr-sources}\\
+Pallas (letters of 1 February and 24 April 1815) & \GPgoto{nen-pallascorr1815-sources} & \GPgoto{nde-pallascorr1815-sources}\\
+Comet (3 July 1815) & \GPgoto{nen-comet1815jul-sources} & \GPgoto{nde-comet1815jul-sources}\\
+Gauss to Bode (9 August 1815) & \GPgoto{nen-bode1815aug-sources} & \GPgoto{nde-bode1815aug-sources}\\
+Comet (18 September 1815) & \GPgoto{nen-comet1815sep-sources} & \GPgoto{nde-comet1815sep-sources}\\
+Gauss to Bode (10 August 1816) & \GPgoto{nen-bode1816aug-sources} & \GPgoto{nde-bode1816aug-sources}\\
+Polaris and the Sun (18 July 1817) & \GPgoto{nen-polaris1817jul-sources} & \GPgoto{nde-polaris1817jul-sources}\\
+Gauss to Bode (17 March and 15 August 1817) & \GPgoto{nen-bodemaraug1817-sources} & \GPgoto{nde-bodemaraug1817-sources}\\
+the stellar occultations (8 March 1818) & \GPgoto{nen-occult1818mar-sources} & \GPgoto{nde-occult1818mar-sources}\\
+the comet report (March and April 1818) & \GPgoto{nen-comet1818zaa-sources} & \GPgoto{nde-comet1818zaa-sources}\\
+the comet report (13 April 1818) & \GPgoto{nen-comet1818gga-sources} & \GPgoto{nde-comet1818gga-sources}\\
+Borda’s Circle & \GPgoto{nen-bordacircle1818-sources} & \GPgoto{nde-bordacircle1818-sources}\\
+Instruments (8 August 1818) & \GPgoto{nen-instruments1818aug-sources} & \GPgoto{nde-instruments1818aug-sources}\\
+Gauss to Bode (7 September 1818) & \GPgoto{nen-bodesep1818-sources} & \GPgoto{nde-bodesep1818-sources}\\
+Comet (18 February 1819) & \GPgoto{nen-cometfeb1819-sources} & \GPgoto{nde-cometfeb1819-sources}\\
+Comet (24 May 1819) & \GPgoto{nen-cometmay1819-sources} & \GPgoto{nde-cometmay1819-sources}\\
+Instruments (18 October 1819) & \GPgoto{nen-instrumentsoct1819-sources} & \GPgoto{nde-instrumentsoct1819-sources}\\
+Instruments (Yearbook for 1822) & \GPgoto{nen-instruments1822-sources} & \GPgoto{nde-instruments1822-sources}\\
+Gauss to Bode (21 March 1820) & \GPgoto{nen-bodemarch1820-sources} & \GPgoto{nde-bodemarch1820-sources}\\
+Meridian Circle (5 June 1820) & \GPgoto{nen-meridianjune1820-sources} & \GPgoto{nde-meridianjune1820-sources}\\
+Gauss to Bode (3 September 1820) & \GPgoto{nen-bodeseptember1820-sources} & \GPgoto{nde-bodeseptember1820-sources}\\
+Instruments (20 November 1820) & \GPgoto{nen-instrumentsnov1820-sources} & \GPgoto{nde-instrumentsnov1820-sources}\\
+Comet (10 February 1821) & \GPgoto{nen-cometfeb1821-sources} & \GPgoto{nde-cometfeb1821-sources}\\
+Bright Spot on the Moon & \GPgoto{nen-moonmarch1821-sources} & \GPgoto{nde-moonmarch1821-sources}\\
+Comet (17 May 1821) & \GPgoto{nen-cometmay1821-sources} & \GPgoto{nde-cometmay1821-sources}\\
+Gauss to Bode (26 December 1821) & \GPgoto{nen-bodedecember1821-sources} & \GPgoto{nde-bodedecember1821-sources}\\
+Moon observations (February 1822) & \GPgoto{nen-moonfebruary1822-sources} & \GPgoto{nde-moonfebruary1822-sources}\\
+Moon observations (April 1822) & \GPgoto{nen-moonapril1822-sources} & \GPgoto{nde-moonapril1822-sources}\\
+Comet (15 February 1823) & \GPgoto{nen-cometfeb1823-sources} & \GPgoto{nde-cometfeb1823-sources}\\
+Moon Stars (February 1823) & \GPgoto{nen-nicolai1823-sources} & \GPgoto{nde-nicolai1823-sources}\\
+Wire Spacings (November 1823) & \GPgoto{nen-wire1823-sources} & \GPgoto{nde-wire1823-sources}\\
+the Pleiades Occultation (29 August 1820) & \GPgoto{nen-pleiades1824-sources} & \GPgoto{nde-pleiades1824-sources}\\
+Gauss to Bode (21 April 1824) & \GPgoto{nen-bode1824april-sources} & \GPgoto{nde-bode1824april-sources}\\
+the June 1824 Comet Report & \GPgoto{nen-cometjun1824-sources} & \GPgoto{nde-cometjun1824-sources}\\
+Gauss to Bode (5 August 1825) & \GPgoto{nen-bodeaug1825-sources} & \GPgoto{nde-bodeaug1825-sources}\\
+the Comet Report (10 April 1826) & \GPgoto{nen-biela1826-sources} & \GPgoto{nde-biela1826-sources}\\
+Hardy’s Pendulum Clock (26 June 1826) & \GPgoto{nen-hardy1826-sources} & \GPgoto{nde-hardy1826-sources}\\
+Gauss to Bode (10 July 1826) & \GPgoto{nen-bodejul1826-sources} & \GPgoto{nde-bodejul1826-sources}\\
+Determining Longitude by Chronometer & \GPgoto{nen-chronometric1826-sources} & \GPgoto{nde-chronometric1826-sources}\\
+Comet Report (September 1827) & \GPgoto{nen-comet1827-sources} & \GPgoto{nde-comet1827-sources}\\
+Observations of Pallas (October 1827) & \GPgoto{nen-pallas1827-sources} & \GPgoto{nde-pallas1827-sources}\\
+The Sun’s Greatest Altitude (1827) & \GPgoto{nen-sunheight1827-sources} & \GPgoto{nde-sunheight1827-sources}\\
+Observations of Ceres in Göttingen (1829) & \GPgoto{nen-ceres1829-sources} & \GPgoto{nde-ceres1829-sources}\\
+Gauss to Schumacher (20 July 1830) & \GPgoto{nen-cerespallas1830-sources} & \GPgoto{nde-cerespallas1830-sources}\\
+Gauss to Schumacher (12 May 1832) & \GPgoto{nen-mercury1832-sources} & \GPgoto{nde-mercury1832-sources}\\
+Opposition of Pallas (1834) & \GPgoto{nen-pallas1834-sources} & \GPgoto{nde-pallas1834-sources}\\
+Stellar Occultation at the Göttingen Observatory (1838) & \GPgoto{nen-occultation1838-sources} & \GPgoto{nde-occultation1838-sources}\\
+Solar Eclipse Observed at Göttingen (15 March 1838) & \GPgoto{nen-eclipse1838-sources} & \GPgoto{nde-eclipse1838-sources}\\
+Occultation of 42 Omega Prime Geminorum (1841) & \GPgoto{nen-occultation1841-sources} & \GPgoto{nde-occultation1841-sources}\\
+Notice of Goldschmidt’s Comet Observations & \GPgoto{nen-goldschmidtobs1842-sources} & \GPgoto{nde-goldschmidtobs1842-sources}\\
+Notice of Goldschmidt’s Elliptical Elements (1844) & \GPgoto{nen-goldschmidtelements1844-sources} & \GPgoto{nde-goldschmidtelements1844-sources}\\
+Gauss to Schumacher (17 January 1844) & \GPgoto{nen-cometletterjan1844-sources} & \GPgoto{nde-cometletterjan1844-sources}\\
+Schumacher’s Comet Report (17 February 1844) & \GPgoto{nen-cometreportfeb1844-sources} & \GPgoto{nde-cometreportfeb1844-sources}\\
+Observation of the Lunar Eclipse of 31 May 1844 at Göttingen & \GPgoto{nen-lunareclipse1844-sources} & \GPgoto{nde-lunareclipse1844-sources}\\
+Observations and Elements of the Comet (1 August 1844) & \GPgoto{nen-cometaug1844observations-sources} & \GPgoto{nde-cometaug1844observations-sources}\\
+Notice of Goldschmidt’s Comet Elements (17 August 1844) & \GPgoto{nen-cometaug1844notice-sources} & \GPgoto{nde-cometaug1844notice-sources}\\
+Gauss’s Comet Observations of 8 and 10 August 1844 & \GPgoto{nen-cometaug1844gauss-sources} & \GPgoto{nde-cometaug1844gauss-sources}\\
+Gauss to Schumacher (18 August 1844) & \GPgoto{nen-cometaug18-sources} & \GPgoto{nde-cometaug18-sources}\\
+Extracts from Gauss’s September 1844 Comet Letters & \GPgoto{nen-cometsep1844-sources} & \GPgoto{nde-cometsep1844-sources}\\
+Gauss’s Letters on De Vico’s Comet (October and November 1844) & \GPgoto{nen-cometdevico-sources} & \GPgoto{nde-cometdevico-sources}\\
+Schumacher’s Report on d’Arrest’s Comet (January 1845) & \GPgoto{nen-cometdarrest-sources} & \GPgoto{nde-cometdarrest-sources}\\
+Meridian Observation of Colla’s Comet & \GPgoto{nen-cometcolla-sources} & \GPgoto{nde-cometcolla-sources}\\
+First Observations of Le Verrier’s Planet & \GPgoto{nen-leverrierfirst-sources} & \GPgoto{nde-leverrierfirst-sources}\\
+Gauss to Schumacher on Le Verrier’s Planet (22 October 1846) & \GPgoto{nen-leverrierletter-sources} & \GPgoto{nde-leverrierletter-sources}\\
+Gauss to Schumacher on the Nadir Point (31 October 1846) & \GPgoto{nen-nadir-sources} & \GPgoto{nde-nadir-sources}\\
+Gauss’s Meridian Observations of Neptune (August 1847) & \GPgoto{nen-neptune1847-sources} & \GPgoto{nde-neptune1847-sources}\\
+Gauss’s Observations of Iris (September 1847) & \GPgoto{nen-iris1847-sources} & \GPgoto{nde-iris1847-sources}\\
+Gauss’s Meridian Observations of Iris and Neptune & \GPgoto{nen-irisneptune611-sources} & \GPgoto{nde-irisneptune611-sources}\\
+Gauss’s Meridian Observations of Iris (September 1847) & \GPgoto{nen-iris613-sources} & \GPgoto{nde-iris613-sources}\\
+the Iris observations in October 1847 & \GPgoto{nen-irisoctober-sources} & \GPgoto{nde-irisoctober-sources}\\
+the Flora observations of December 1847 & \GPgoto{nen-flora622-sources} & \GPgoto{nde-flora622-sources}\\
+the Flora observation of 3 January 1848 & \GPgoto{nen-flora623-sources} & \GPgoto{nde-flora623-sources}\\
+the Flora observation of 5 January 1848 & \GPgoto{nen-flora625-sources} & \GPgoto{nde-flora625-sources}\\
+Graham’s planet, 22 May 1848 & \GPgoto{nen-graham639-sources} & \GPgoto{nde-graham639-sources}\\
+Graham’s planet, 4 June 1848 & \GPgoto{nen-graham641-sources} & \GPgoto{nde-graham641-sources}\\
+Hind’s star, 19 August 1848 & \GPgoto{nen-hind650-sources} & \GPgoto{nde-hind650-sources}\\
+Observations of Parthenope & \GPgoto{nen-parthenope719-sources} & \GPgoto{nde-parthenope719-sources}\\
+Observations of Victoria, 31 October 1850 & \GPgoto{nen-victoria740-sources} & \GPgoto{nde-victoria740-sources}\\
+the solar eclipse of 28 July 1851 & \GPgoto{nen-eclipse771-sources} & \GPgoto{nde-eclipse771-sources}\\
+the elements of Psyche & \GPgoto{nen-psyche818-sources} & \GPgoto{nde-psyche818-sources}\\
+Schering’s notice on the later letters & \GPgoto{nen-schering485-sources} & \GPgoto{nde-schering485-sources}\\
+the 1805 review of Rohde & \GPgoto{nen-rohde1805-sources} & \GPgoto{nde-rohde1805-sources}\\
+the barometric-height excerpt of 1806 & \GPgoto{nen-lindenau1806laplace-sources} & \GPgoto{nde-lindenau1806laplace-sources}\\
+von Lindenau’s letter of 17 February 1806 & \GPgoto{nen-lindenau1806letter-sources} & \GPgoto{nde-lindenau1806letter-sources}\\
+von Zach’s letter of 6 April 1807 & \GPgoto{nen-zach1807letter-sources} & \GPgoto{nde-zach1807letter-sources}\\
+the review of Güssmann & \GPgoto{nen-guessmann1807-sources} & \GPgoto{nde-guessmann1807-sources}\\
+the review of von Zach’s tables & \GPgoto{nen-zach1808tables-sources} & \GPgoto{nde-zach1808tables-sources}\\
+the review of the Connoissance des tems & \GPgoto{nen-connoissance1808-sources} & \GPgoto{nde-connoissance1808-sources}\\
+the review of Cagnoli’s star catalogue & \GPgoto{nen-cagnoli1808-sources} & \GPgoto{nde-cagnoli1808-sources}\\
+the review of Pasquich’s observatory proposals & \GPgoto{nen-pasquich1808-sources} & \GPgoto{nde-pasquich1808-sources}\\
+the report on Seeberg Observatory & \GPgoto{nen-seeberg1808-sources} & \GPgoto{nde-seeberg1808-sources}\\
+Gauss’s review of Laplace & \GPgoto{nen-laplace1808-sources} & \GPgoto{nde-laplace1808-sources}\\
+the review of Bode’s yearbook for 1810 & \GPgoto{nen-bode1810review-sources} & \GPgoto{nde-bode1810review-sources}\\
+the notice of Picot and Sigorgne & \GPgoto{nen-picot1808-sources} & \GPgoto{nde-picot1808-sources}\\
+the Bouvard review & \GPgoto{nen-bouvard1808-sources} & \GPgoto{nde-bouvard1808-sources}\\
+the Humboldt and Oltmans review & \GPgoto{nen-humboldt1808-sources} & \GPgoto{nde-humboldt1808-sources}\\
+the review of Harding’s star atlas & \GPgoto{nen-harding1809-sources} & \GPgoto{nde-harding1809-sources}\\
+the review of Humboldt and Bonpland’s Voyage & \GPgoto{nen-voyage1809-sources} & \GPgoto{nde-voyage1809-sources}\\
+the review of the Connoissance des tems for 1810 & \GPgoto{nen-connoissance1810-sources} & \GPgoto{nde-connoissance1810-sources}\\
+the report on Lindenau’s solar-diameter investigations & \GPgoto{nen-lindenausolar1809-sources} & \GPgoto{nde-lindenausolar1809-sources}\\
+the review of Rossel’s second volume & \GPgoto{nen-rossel1809-sources} & \GPgoto{nde-rossel1809-sources}\\
+the review of Regner on solar parallax & \GPgoto{nen-regner1810-sources} & \GPgoto{nde-regner1810-sources}\\
+Lindenau’s 1810 solar-diameter report & \GPgoto{nen-lindenausolar1810-sources} & \GPgoto{nde-lindenausolar1810-sources}\\
+the review of the Connaissance des tems for 1811 & \GPgoto{nen-connaissance1811-sources} & \GPgoto{nde-connaissance1811-sources}\\
+the review of Knitlmayer on planetary distances & \GPgoto{nen-knitlmayer1810-sources} & \GPgoto{nde-knitlmayer1810-sources}\\
+the review of Bessel on the comet of 1807 & \GPgoto{nen-bessel1811-sources} & \GPgoto{nde-bessel1811-sources}\\
+the review of Schulze on the system of the world & \GPgoto{nen-schulze1811-sources} & \GPgoto{nde-schulze1811-sources}\\
+the review of Seyffer on the longitude of Munich & \GPgoto{nen-seyffer1811-sources} & \GPgoto{nde-seyffer1811-sources}\\
+the review of Nouet on astronomical observations in Egypt & \GPgoto{nen-nouet1811-sources} & \GPgoto{nde-nouet1811-sources}\\
+the review of Pasquich's Epitome & \GPgoto{nen-pasquich1811-sources} & \GPgoto{nde-pasquich1811-sources}\\
+the review of Klüber on the Mannheim Observatory & \GPgoto{nen-klueber1811-sources} & \GPgoto{nde-klueber1811-sources}\\
+the review of Connoissance des tems for 1812 & \GPgoto{nen-connoissance1812-sources} & \GPgoto{nde-connoissance1812-sources}\\
+the review of d’Aguila & \GPgoto{nen-aguila1812-sources} & \GPgoto{nde-aguila1812-sources}\\
+the review of Harding's star atlas & \GPgoto{nen-harding1812-sources} & \GPgoto{nde-harding1812-sources}\\
+the Gerling review & \GPgoto{nen-gerling1812-sources} & \GPgoto{nde-gerling1812-sources}\\
+the Carlini review & \GPgoto{nen-carlini1812-sources} & \GPgoto{nde-carlini1812-sources}\\
+the review of von Zach's tables & \GPgoto{nen-zach1812-sources} & \GPgoto{nde-zach1812-sources}\\
+the review of Bode's yearbooks & \GPgoto{nen-bode1813-sources} & \GPgoto{nde-bode1813-sources}\\
+the review of Burckhardt's lunar tables & \GPgoto{nen-burckhardt1813-sources} & \GPgoto{nde-burckhardt1813-sources}\\
+Connaissance des tems, 1813 & \GPgoto{nen-connaissance1813-sources} & \GPgoto{nde-connaissance1813-sources}\\
+the review of the Milan ephemerides & \GPgoto{nen-effemeridi1813-sources} & \GPgoto{nde-effemeridi1813-sources}\\
+the report on Lindenau’s Mercury tables & \GPgoto{nen-lindenaumercury1813-sources} & \GPgoto{nde-lindenaumercury1813-sources}\\
+the report on Bessel’s work on precession & \GPgoto{nen-besselprecession1814-sources} & \GPgoto{nde-besselprecession1814-sources}\\
+the review of the Philosophical Transactions & \GPgoto{nen-philosophical1813-sources} & \GPgoto{nde-philosophical1813-sources}\\
+the review of Bode’s 1816 yearbook & \GPgoto{nen-bode1816-sources} & \GPgoto{nde-bode1816-sources}\\
+the review of the Milan ephemerides for 1814 & \GPgoto{nen-carlini1814-sources} & \GPgoto{nde-carlini1814-sources}\\
+Sources and verse translations for the Mollweide review & \GPgoto{nen-mollweide1814-vi-sources} & \GPgoto{nde-mollweide1814-vi-sources}\\
+the review of Zach on mountain attraction & \GPgoto{nen-zachmontagnes-sources} & \GPgoto{nde-zachmontagnes-sources}\\
+the review of the Milan ephemerides for 1815 & \GPgoto{nen-carlini1815-sources} & \GPgoto{nde-carlini1815-sources}\\
+the review of Bode’s Astronomical Yearbook for 1817 & \GPgoto{nen-bode1817-sources} & \GPgoto{nde-bode1817-sources}\\
+the review of Connaissance des tems for 1816 & \GPgoto{nen-connaissance1816-sources} & \GPgoto{nde-connaissance1816-sources}\\
+the review of Soldner and Stefenelli & \GPgoto{nen-soldner1815-sources} & \GPgoto{nde-soldner1815-sources}\\
+the review of Piazzi’s star catalogue & \GPgoto{nen-piazzi1815-sources} & \GPgoto{nde-piazzi1815-sources}\\
+the review of Müller’s guide to solar eclipses & \GPgoto{nen-mueller1816-sources} & \GPgoto{nde-mueller1816-sources}\\
+the review of the Milan ephemerides for 1816 & \GPgoto{nen-carlini1816-sources} & \GPgoto{nde-carlini1816-sources}\\
+the review of Harding’s celestial charts & \GPgoto{nen-harding1817-sources} & \GPgoto{nde-harding1817-sources}\\
+the review of Connaissance des tems for 1818 & \GPgoto{nen-connaissance1818-sources} & \GPgoto{nde-connaissance1818-sources}\\
+the review of Schumacher on the latitude of Mannheim & \GPgoto{nen-schumacher1817-sources} & \GPgoto{nde-schumacher1817-sources}\\
+the review of the Roman parallax tables & \GPgoto{nen-tavole1817-sources} & \GPgoto{nde-tavole1817-sources}\\
+the review of the 1817 Milan ephemerides & \GPgoto{nen-carlini1817-sources} & \GPgoto{nde-carlini1817-sources}\\
+the review of Delambre’s tables & \GPgoto{nen-delambre1818-sources} & \GPgoto{nde-delambre1818-sources}\\
+the review of Nova Acta Upsaliensis & \GPgoto{nen-upsala1818-sources} & \GPgoto{nde-upsala1818-sources}\\
+the review of Bode’s astronomical yearbook for 1820 & \GPgoto{nen-bode1820-sources} & \GPgoto{nde-bode1820-sources}\\
+the review of Connaissance des tems for 1820 & \GPgoto{nen-connaissance1820-sources} & \GPgoto{nde-connaissance1820-sources}\\
+the review of Bode’s astronomical yearbook for 1821 & \GPgoto{nen-bode1821-sources} & \GPgoto{nde-bode1821-sources}\\
+the review of Connaissance des tems for 1821 & \GPgoto{nen-connaissance1821-sources} & \GPgoto{nde-connaissance1821-sources}\\
+the review of Piazzi’s Lezioni elementari di astronomia & \GPgoto{nen-piazzi1820-sources} & \GPgoto{nde-piazzi1820-sources}\\
+the review of Hallaschka’s Elementa eclipsium & \GPgoto{nen-hallaschka1820-sources} & \GPgoto{nde-hallaschka1820-sources}\\
+the review of Bode’s Astronomical Yearbook for 1822 & \GPgoto{nen-bode1822-sources} & \GPgoto{nde-bode1822-sources}\\
+the notice on Gerling’s eclipse calculations & \GPgoto{nen-gerling1820-sources} & \GPgoto{nde-gerling1820-sources}\\
+the review of Bode’s Astronomical Yearbook for 1823 & \GPgoto{nen-bode1823-sources} & \GPgoto{nde-bode1823-sources}\\
+the review of Brambilla’s Milan ephemerides for 1823 & \GPgoto{nen-brambilla1823-sources} & \GPgoto{nde-brambilla1823-sources}\\
+the review of Bode’s Astronomical Yearbook for 1826 & \GPgoto{nen-bode1826-sources} & \GPgoto{nde-bode1826-sources}\\
+Gauss’s vindication of Pasquich & \GPgoto{nen-ehrenrettung-sources} & \GPgoto{nde-ehrenrettung-sources}\\
+the review of Connaissance des tems for 1826 & \GPgoto{nen-connaissance1826-sources} & \GPgoto{nde-connaissance1826-sources}\\
+the review of Damoiseau’s lunar tables & \GPgoto{nen-damoiseau1824-sources} & \GPgoto{nde-damoiseau1824-sources}\\
+the review of the Paris Observatory observations & \GPgoto{nen-parisobservations1825-sources} & \GPgoto{nde-parisobservations1825-sources}\\
+the review of Herschel and South on double stars & \GPgoto{nen-herschelsouth1826-sources} & \GPgoto{nde-herschelsouth1826-sources}\\
+the review of Tobias Mayer’s observations & \GPgoto{nen-mayer1826-sources} & \GPgoto{nde-mayer1826-sources}\\
+the review of Connaissance des tems for 1829 & \GPgoto{nen-connaissance1829-sources} & \GPgoto{nde-connaissance1829-sources}\\
+the review of Gerrit Moll on the transit of Mercury & \GPgoto{nen-moll1833-sources} & \GPgoto{nde-moll1833-sources}\\
+the report on Steinheil’s prism photometer & \GPgoto{nen-steinheil1835-sources} & \GPgoto{nde-steinheil1835-sources}\\
+the review of Beer and Mädler & \GPgoto{nen-beermaedler1841-sources} & \GPgoto{nde-beermaedler1841-sources}\\
+the review of Beima on Saturn’s ring & \GPgoto{nen-beima1842-sources} & \GPgoto{nde-beima1842-sources}\\
+Ernst Schering’s remarks & \GPgoto{nen-schering1874-sources} & \GPgoto{nde-schering1874-sources}\\
+\end{longtable}\endgroup
+\clearpage
+\begingroup
+\input{gauss_werke_06_notes_english}
+\clearpage
+\endgroup
+\begingroup
+\input{gauss_werke_06_notes_german}
+\clearpage
+\endgroup
+\clearpage
+\begingroup\markboth{}{}\thispagestyle{empty}
+\pdfbookmark[-1]{Terminology and notation}{reading-key}\gdef\GPedition{Glossary}\hypertarget{editorial-end}{}\zlabel{editorial-end}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}\normalfont\normalsize\raggedright
+{\small\scshape Editorial appendix\par}\medskip
+{\LARGE\bfseries Terminology and notation\par}\medskip
+
+Right ascension may be stated in time units. One hour of right ascension corresponds to \(15^\circ\), and one minute of time to \(15\) minutes of arc.\par\medskip
+Each headword is followed by its English and present-day German equivalents. Numbers link to sources. Italic links return to the terms.\par\smallskip
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-1}{}}\textbf{Bahn}\enspace{\footnotesize [\hyperlink{gl-ref-1}{1},~\hyperlink{gl-ref-2}{2}]}\par orbit\enspace\textperiodcentered\enspace\textit{Bahn}\par
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-2}{}}\textbf{Excentricität}\enspace{\footnotesize [\hyperlink{gl-ref-1}{1},~\hyperlink{gl-ref-2}{2}]}\par eccentricity\enspace\textperiodcentered\enspace\textit{Exzentrizität}\par
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-3}{}}\textbf{Perihel}\enspace{\footnotesize [\hyperlink{gl-ref-1}{1},~\hyperlink{gl-ref-2}{2}]}\par perihelion\enspace\textperiodcentered\enspace\textit{Perihel}\par
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-4}{}}\textbf{Rectascension}\enspace{\footnotesize [\hyperlink{gl-ref-1}{1},~\hyperlink{gl-ref-3}{3}]}\par right ascension\enspace\textperiodcentered\enspace\textit{Rektaszension}\par
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-5}{}}\textbf{Präcession}\enspace{\footnotesize [\hyperlink{gl-ref-4}{4},~\hyperlink{gl-ref-5}{5}]}\par precession\enspace\textperiodcentered\enspace\textit{Präzession}\par
+\medskip{\small\bfseries Reading the notation\par}\smallskip
+\begingroup\small
+In the row for 30~June 1803, \(\mathrm h,\mathrm m,\mathrm s\) mark units of time at the Göttingen meridian. The longitude \(277^{0}\,39^{\prime}\,24^{\prime\prime}0\) is angular. Its last field reads \(24.0\) seconds of arc.\par\smallskip
+{\footnotesize Source. \hyperlink{orig-native-9}{Oppositions of Pallas, p.~4} in the original text.\par}
+\endgroup
+\medskip{\small\bfseries Further reading\par}\smallskip\footnotesize
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-1}{}}\makebox[1.7em][l]{[1]}\href{https://www.loc.gov/item/05031473/}{C. F. Gauss, Theory of the Motion of the Heavenly Bodies, trans. C. H. Davis (1857)}\\*\hyperlink{gl-term-1}{\textit{orbit}}\enspace/\enspace \hyperlink{gl-term-2}{\textit{eccentricity}}\enspace/\enspace \hyperlink{gl-term-3}{\textit{perihelion}}\enspace/\enspace \hyperlink{gl-term-4}{\textit{right ascension}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-2}{}}\makebox[1.7em][l]{[2]}\href{https://www.spektrum.de/lexikon/physik/bahnelemente/1156}{Spektrum, Bahnelemente}\hfill \hyperlink{gl-term-1}{\textit{orbit}}\enspace/\enspace \hyperlink{gl-term-2}{\textit{eccentricity}}\enspace/\enspace \hyperlink{gl-term-3}{\textit{perihelion}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-3}{}}\makebox[1.7em][l]{[3]}\href{https://www.spektrum.de/lexikon/physik/rektaszension/12299}{Spektrum, Rektaszension}\hfill \hyperlink{gl-term-4}{\textit{right ascension}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-4}{}}\makebox[1.7em][l]{[4]}\href{https://aa.usno.navy.mil/faq/asa_glossary}{US Naval Observatory, Astronomical Almanac Glossary}\hfill \hyperlink{gl-term-5}{\textit{precession}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-5}{}}\makebox[1.7em][l]{[5]}\href{https://www.spektrum.de/lexikon/physik/praezession/11605}{Spektrum, Präzession}\hfill \hyperlink{gl-term-5}{\textit{precession}}\par\smallskip
+\vfill\smallskip\footnotesize AI-produced editorial glossary, corrections and typesetting by Codex (OpenAI GPT-6.3 Astra, reasoning effort max). Additional source readings by Codex (OpenAI GPT-6.3 Astra, reasoning effort ultra).\par
+\clearpage\endgroup
+\end{document}

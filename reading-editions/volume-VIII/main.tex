@@ -1,0 +1,289 @@
+% Carl Friedrich Gauss, Werke, volume VIII (1900): Supplements to volumes I to IV. Reading edition in the original language, English and modern German.
+% Run pdflatex on main.tex until the references and page numbers settle (four or five runs). https://github.com/KokunoYumeto/gauss-collected-works/tree/main/reading-editions
+\documentclass[11pt,oneside,openany]{book}
+\usepackage[paperwidth=7.4in,paperheight=10.4in,margin=.75in,headheight=20pt]{geometry}
+\usepackage[OT2,X2,LGR,T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage[latin,french,ngerman,english]{babel}
+% Greek letters in running text (such as the polytonic quotation in VI) in the LGR Greek fonts; T1 stays the default
+\usepackage{textalpha}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{microtype}
+\usepackage{needspace}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{multirow}
+\usepackage{booktabs}
+\usepackage{calc}
+\usepackage{xcolor}
+\usepackage[unicode,colorlinks=true,linkcolor={blue!50!black},urlcolor={blue!50!black},bookmarksnumbered=false,bookmarksopen=true,bookmarksopenlevel=-1,pdfpagemode=UseOutlines,hypertexnames=false,hyperfootnotes=false]{hyperref}
+\usepackage[user,abspage]{zref}
+\newcommand{\DepositEntry}[3]{\par\noindent\ifnum#1<0 \medskip\textbf{\hyperlink{#3}{#2}}\else\hspace*{1.6em}\hyperlink{#3}{#2}\fi\dotfill\zref[abspage]{#3}\par}
+\hypersetup{pdftitle={Carl Friedrich Gauss, Collected Works (Werke), Volume VIII (1900). Supplements to Volumes I-IV. AI-transcribed Latin and German with English and modern German AI translations},pdfauthor={Carl Friedrich Gauss}}
+\setlength{\emergencystretch}{6em}\tolerance=2000\relax
+\newcommand{\EdPrefix}{}
+% a bookmark name built from an argument such as 358.\ 359 must not keep the control space (it breaks main.out):
+% the name is expanded with \ and ~ as hyphens; the bookmark's title is not touched
+% (\NewCommandCopy, not \let: hyperref's \pdfbookmark has an optional argument, so \let would copy only its outer
+% shell, which calls the inner macro by name; the \renewcommand below replaces that inner macro, and the wrapper
+% would then call itself forever: every compile of 7 Dec 21:0x-21:4x UTC hung that way)
+\makeatletter\NewCommandCopy\Gauss@pdfbookmark\pdfbookmark\renewcommand*{\pdfbookmark}[3][0]{\begingroup\def\ {-}\def~{-}\let\protect\@empty\edef\x{\endgroup\noexpand\Gauss@pdfbookmark[#1]{\unexpanded{#2}}{#3}}\x}\makeatother
+% an edition's \newcommand or \renewcommand, inside its part: undefine the name, then define it as the edition does
+\makeatletter\newcommand{\GaussNewcommand}{\@ifstar{\Gauss@nc{*}}{\Gauss@nc{}}}\def\Gauss@nc#1#2{\let#2\@undefined\newcommand#1{#2}}\makeatother
+\providecommand{\BookRunningTitle}{}
+\makeatletter\@ifpackageloaded{graphicx}{}{\usepackage{graphicx}}\@ifpackageloaded{microtype}{}{\usepackage{microtype}}\@ifpackageloaded{adjustbox}{}{\usepackage{adjustbox}}\makeatother
+% fontspec's letter spacing (\addfontfeatures{LetterSpace=10 or 12}, headings in III and VI) as microtype's
+\providecommand{\addfontfeatures}[1]{\lsstyle}\providecommand{\addfontfeature}[1]{\lsstyle}
+% Volume VIII: the Russian in OT2 with the AMS Washington Cyrillic fonts; its copied text in Unicode Cyrillic
+\input{glyphtounicode}\input{ot2_tounicode}\pdfgentounicode=1
+%% The second argument contains the editable TikZ drawing.
+\def\GaussFigure#1{}
+% Vector contours use the picture's x and y units. Each GM begins one
+% subpath, GL draws its next straight edge and GZ closes the subpath.
+% PGF fills all subpaths together with the even-odd rule. The coordinates
+% and labels are editable here in the source of each drawing.
+\makeatletter
+\newcommand{\GaussContours}[2]{%
+\begin{pgfscope}%
+\def\GaussInk{#1}\ifx\GaussInk\@empty\else\pgfsetfillcolor{#1}\fi
+\def\GM(##1,##2){\pgfpathmoveto{\pgfqpoint{##1\pgf@xx}{##2\pgf@yy}}}%
+\def\GL(##1,##2){\pgfpathlineto{\pgfqpoint{##1\pgf@xx}{##2\pgf@yy}}}%
+\def\GZ{\pgfpathclose}%
+\pgfseteorule
+#2%
+\pgfusepath{fill}%
+\end{pgfscope}}
+\makeatother
+%% Unicode values for extensible mathematical symbols in Latin Modern.
+\pdfglyphtounicode{tfm:lmex10/parenleftbig}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightbig}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftbig}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightbig}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftbig}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightbig}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalbig}{221A}
+\pdfglyphtounicode{tfm:lmex10/parenleftBig}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightBig}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftBig}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightBig}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftBig}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightBig}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalBig}{221A}
+\pdfglyphtounicode{tfm:lmex10/parenleftbigg}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightbigg}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftbigg}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightbigg}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftbigg}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightbigg}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalbigg}{221A}
+\pdfglyphtounicode{tfm:lmex10/parenleftBigg}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightBigg}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftBigg}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightBigg}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftBigg}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightBigg}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalBigg}{221A}
+\pdfglyphtounicode{tfm:lmex10/summationtext}{2211}
+\pdfglyphtounicode{tfm:lmex10/producttext}{220F}
+\pdfglyphtounicode{tfm:lmex10/integraltext}{222B}
+\pdfglyphtounicode{tfm:lmex10/summationdisplay}{2211}
+\pdfglyphtounicode{tfm:lmex10/productdisplay}{220F}
+\pdfglyphtounicode{tfm:lmex10/integraldisplay}{222B}
+\pdfglyphtounicode{tfm:lmex10/tildewide}{0303}
+\pdfglyphtounicode{tfm:lmex10/vextendsingle}{23D0}
+\pdfglyphtounicode{tfm:lmex10/vextenddouble}{2016}
+\pdfglyphtounicode{tfm:lmex10/radicalbt}{23B7}
+\pdfglyphtounicode{tfm:lmex10/radicaltp}{250C}
+\pdfglyphtounicode{tfm:lmex10/radicalvertex}{2502}
+\pdfglyphtounicode{tfm:lmex10/bracehtipdownleft}{256D}
+\pdfglyphtounicode{tfm:lmex10/bracehtipdownright}{256E}
+\pdfglyphtounicode{tfm:lmex10/bracehtipupleft}{2570}
+\pdfglyphtounicode{tfm:lmex10/bracehtipupright}{256F}
+\usepackage{array,longtable}
+\input{navigation}
+\begin{document}
+\frontmatter\pagenumbering{arabic}
+\pdfbookmark[-1]{Title page}{deposit-title}
+\input{gauss_werke_08_about}
+\clearpage
+\markboth{}{}
+\pagestyle{plain}
+\renewcommand{\EdPrefix}{orig-}\gdef\GPlang{orig}\gdef\GPedition{Original}
+\pdfbookmark[-1]{Part I. Original text}{orig-edition}
+\hypertarget{part-orig}{}\zlabel{part-orig}
+\begingroup
+\input{gauss_werke_08_original_01}
+\par
+\endgroup
+\begingroup
+\input{gauss_werke_08_original_02}
+\par
+\endgroup
+\begingroup
+\input{gauss_werke_08_original_03}
+\clearpage
+\endgroup
+\begingroup
+\input{gauss_werke_08_original_04}
+\clearpage
+\endgroup
+\begingroup
+\input{gauss_werke_08_original_05}
+\clearpage
+\endgroup
+\begingroup
+\input{gauss_werke_08_original_06}
+\clearpage
+\endgroup
+\begingroup
+\input{gauss_werke_08_original_07}
+\clearpage
+\endgroup
+\begingroup
+\input{gauss_werke_08_original_08}
+\clearpage
+\endgroup
+\begingroup
+\input{gauss_werke_08_original_09}
+\clearpage
+\endgroup
+\begingroup
+\input{gauss_werke_08_original_10}
+\clearpage
+\endgroup
+\begingroup
+\input{gauss_werke_08_original_11}
+\clearpage
+\endgroup
+\clearpage
+\markboth{}{}
+\pagestyle{plain}
+\renewcommand{\EdPrefix}{en-}\gdef\GPlang{en}\gdef\GPedition{English}
+\pdfbookmark[-1]{Part II. English translation}{en-edition}
+\hypertarget{part-en}{}\zlabel{part-en}
+\begingroup
+\input{gauss_werke_08_english_01}
+\par
+\endgroup
+\begingroup
+\input{gauss_werke_08_english_02}
+\par
+\endgroup
+\begingroup
+\input{gauss_werke_08_english_03}
+\clearpage
+\endgroup
+\begingroup
+\input{gauss_werke_08_english_04}
+\clearpage
+\endgroup
+\begingroup
+\input{gauss_werke_08_english_05}
+\clearpage
+\endgroup
+\begingroup
+\input{gauss_werke_08_english_06}
+\clearpage
+\endgroup
+\begingroup
+\input{gauss_werke_08_english_07}
+\clearpage
+\endgroup
+\begingroup
+\input{gauss_werke_08_english_08}
+\clearpage
+\endgroup
+\begingroup
+\input{gauss_werke_08_english_09}
+\clearpage
+\endgroup
+\begingroup
+\input{gauss_werke_08_english_10}
+\clearpage
+\endgroup
+\begingroup
+\input{gauss_werke_08_english_11}
+\clearpage
+\endgroup
+\clearpage
+\markboth{}{}
+\pagestyle{plain}
+\renewcommand{\EdPrefix}{de-}\gdef\GPlang{de}\gdef\GPedition{Deutsch}
+\pdfbookmark[-1]{Part III. Modern German translation}{de-edition}
+\hypertarget{part-de}{}\zlabel{part-de}
+\begingroup
+\input{gauss_werke_08_german_01}
+\par
+\endgroup
+\begingroup
+\input{gauss_werke_08_german_02}
+\par
+\endgroup
+\begingroup
+\input{gauss_werke_08_german_03}
+\clearpage
+\endgroup
+\begingroup
+\input{gauss_werke_08_german_04}
+\clearpage
+\endgroup
+\begingroup
+\input{gauss_werke_08_german_05}
+\clearpage
+\endgroup
+\begingroup
+\input{gauss_werke_08_german_06}
+\clearpage
+\endgroup
+\begingroup
+\input{gauss_werke_08_german_07}
+\clearpage
+\endgroup
+\begingroup
+\input{gauss_werke_08_german_08}
+\clearpage
+\endgroup
+\begingroup
+\input{gauss_werke_08_german_09}
+\clearpage
+\endgroup
+\begingroup
+\input{gauss_werke_08_german_10}
+\clearpage
+\endgroup
+\begingroup
+\input{gauss_werke_08_german_11}
+\clearpage
+\endgroup
+\clearpage
+\begingroup\markboth{}{}\thispagestyle{empty}
+\pdfbookmark[-1]{Terminology and notation}{reading-key}\gdef\GPedition{Glossary}\hypertarget{editorial-end}{}\zlabel{editorial-end}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}\normalfont\normalsize\raggedright
+{\small\scshape Editorial appendix\par}\medskip
+{\LARGE\bfseries Terminology and notation\par}\medskip
+
+In modular arithmetic, a primitive root generates the invertible residue classes by its powers. The modulus determines which classes are invertible.\par\medskip
+Each headword is followed by its English and present-day German equivalents. Numbers link to sources. Italic links return to the terms.\par\smallskip
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-1}{}}\textbf{numerus primus}\enspace{\footnotesize [\hyperlink{gl-ref-1}{1},~\hyperlink{gl-ref-2}{2}]}\par prime number\enspace\textperiodcentered\enspace\textit{Primzahl}\par
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-2}{}}\textbf{residuum biquadraticum}\enspace{\footnotesize [\hyperlink{gl-ref-3}{3},~\hyperlink{gl-ref-2}{2}]}\par biquadratic residue\enspace\textperiodcentered\enspace\textit{biquadratischer Rest}\par
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-3}{}}\textbf{radix primitiva}\enspace{\footnotesize [\hyperlink{gl-ref-1}{1},~\hyperlink{gl-ref-2}{2}]}\par primitive root\enspace\textperiodcentered\enspace\textit{Primitivwurzel}\par
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-4}{}}\textbf{Methode der kleinsten Quadrate}\enspace{\footnotesize [\hyperlink{gl-ref-4}{4},~\hyperlink{gl-ref-5}{5}]}\par method of least squares\enspace\textperiodcentered\enspace\textit{Methode der kleinsten Quadrate}\par
+\medskip{\small The form \emph{numeri primi} on \hyperlink{usage-12}{PDF p.~\zref[abspage]{usage-12}} is the genitive singular, “of a prime number”.\par}
+\medskip{\small\bfseries Reading the notation\par}\smallskip
+\begingroup\small
+\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{usage-comment}{}}In the \hyperlink{usage-43}{expansion in series}, \(m^{\mathrm{tus}}\), \(m^{\mathrm{ti}}\) and \(m^{\mathrm{tum}}\) refer to the \(m\)th term. The raised Latin endings mark grammatical case.\par\smallskip
+\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{inselsberg-note}{}}The Inselsberg row gives \(-4\overset{\prime\prime}{,}95247\). The comma separates the fractional part and the two strokes above it mark seconds of arc. The correction is \(-4.95247\) arcseconds. The rows for Hohehagen and Brocken use the same unit.\par\smallskip
+{\footnotesize Source. \hyperlink{inselsberg-row}{Angle corrections, p.~402} in the original text.\par}
+\endgroup
+\medskip{\small\bfseries Further reading\par}\smallskip\footnotesize
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-1}{}}\makebox[1.7em][l]{[1]}\href{https://link.springer.com/book/10.1007/978-1-4939-7560-0}{C. F. Gauss, Disquisitiones Arithmeticae, trans. A. A. Clarke}\\*Revised by W. C. Waterhouse, C. Greither and A. W. Grootendorst (1986).\\*\hyperlink{gl-term-1}{\textit{prime}}\enspace/\enspace \hyperlink{gl-term-3}{\textit{primitive root}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-2}{}}\makebox[1.7em][l]{[2]}\href{https://books.google.com/books/about/Carl_Friedrich_Gauss_Untersuchungen_\%C3\%BCbe.html?id=0nezp0bp3UcC}{C. F. Gauss, Untersuchungen über höhere Arithmetik, trans. H. Maser}\\*\hyperlink{gl-term-1}{\textit{prime}}\enspace/\enspace \hyperlink{gl-term-2}{\textit{biquadratic residue}}\enspace/\enspace \hyperlink{gl-term-3}{\textit{primitive root}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-3}{}}\makebox[1.7em][l]{[3]}\href{https://encyclopediaofmath.org/index.php?title=Power_residue}{Encyclopedia of Mathematics, Power residue}\hfill \hyperlink{gl-term-2}{\textit{biquadratic residue}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-4}{}}\makebox[1.7em][l]{[4]}\href{https://encyclopediaofmath.org/wiki/Least_squares\%2C_method_of}{Encyclopedia of Mathematics, Least squares}\hfill \hyperlink{gl-term-4}{\textit{least squares}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-5}{}}\makebox[1.7em][l]{[5]}\href{https://cvg.cit.tum.de/_media/teaching/ws2016/numerics/in0019-04_qr.pdf}{TU München, Methode der kleinsten Quadrate}\hfill \hyperlink{gl-term-4}{\textit{least squares}}\par\smallskip
+\vfill\smallskip\footnotesize AI-produced editorial glossary, corrections and typesetting by Codex (OpenAI GPT-6.3 Astra, reasoning effort max). Additional source readings by Codex (OpenAI GPT-6.3 Astra, reasoning effort ultra).\par
+\clearpage\endgroup
+\end{document}

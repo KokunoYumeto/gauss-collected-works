@@ -1,0 +1,161 @@
+% Carl Friedrich Gauss, Werke, volume I (1863): Disquisitiones Arithmeticae. Reading edition in the original language, English and modern German.
+% Run pdflatex on main.tex until the references and page numbers settle (four or five runs). https://github.com/KokunoYumeto/gauss-collected-works/tree/main/reading-editions
+\def\BookRunningTitle{Gauss, Collected Works, Volume I}
+\documentclass[11pt,oneside,openany]{book}
+\usepackage[paperwidth=7.4in,paperheight=10.4in,margin=.75in,headheight=20pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage[latin,ngerman,english]{babel}
+\usepackage{amsmath,amssymb,graphicx,array,microtype,fancyhdr,needspace}
+\usepackage{tabularx,pdflscape,longtable}
+\usepackage{xcolor}
+\usepackage[unicode,colorlinks=true,linkcolor={blue!50!black},urlcolor={blue!50!black},bookmarksnumbered=false,bookmarksopen=true,bookmarksopenlevel=-1,pdfpagemode=UseOutlines,hypertexnames=false,hyperfootnotes=false]{hyperref}
+\usepackage[user,abspage]{zref}
+\newcommand{\DepositEntry}[3]{\par\noindent\ifnum#1<0 \medskip\textbf{\hyperlink{#3}{#2}}\else\hspace*{1.6em}\hyperlink{#3}{#2}\fi\dotfill\zref[abspage]{#3}\par}
+\hypersetup{pdftitle={Carl Friedrich Gauss, Collected Works (Werke), Volume I (1863). Disquisitiones Arithmeticae. AI-transcribed Latin and German with English and modern German AI translations},pdfauthor={Carl Friedrich Gauss}}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0pt plus 0.3pt}
+\setlength{\emergencystretch}{3em}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\nouppercase{\BookRunningTitle}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.25pt}
+\newcommand{\EdPrefix}{}
+\newcommand{\SourceLeaf}[1]{\GPleaf{\GPlang}{#1}}
+\newcommand{\BookRule}[1]{\par\smallskip\centerline{\rule{#1}{0.35pt}}\smallskip}
+\newcommand{\Article}[1]{\par\smallskip\centerline{\raisebox{12pt}[0pt][0pt]{\pdfbookmark[1]{Art. #1}{\EdPrefix article-#1}}\textbf{#1.}}\nobreak\smallskip}
+\newcommand{\GaussFourDots}{\mathinner{\ldotp\ldotp\ldotp\ldotp}}
+\newcommand{\HistoricalNote}[2]{\begingroup\renewcommand{\thefootnote}{#1}\footnote{#2}\endgroup}
+\newcommand{\SourceUncertain}[2]{#1}
+% the curled beta of the print (U+03D0), which no pdfLaTeX font of Hexagon's TeX has: the one-glyph PDF of the series
+% standard (GaussBetaSymbol.pdf, independent pen strokes), carried as text with its Unicode
+\newcommand{\GaussGlyph}[2]{\leavevmode\pdfliteral page{/Span<</ActualText<FEFF#1>>>BDC}\raisebox{-0.0100em}{\includegraphics[height=0.7260em]{#2}}\pdfliteral page{EMC}}
+\newcommand{\varbeta}{\mathord{\text{\GaussGlyph{03D0}{GaussBetaSymbol.pdf}}}}
+\newcommand{\BareRoot}[2][]{\mathord{\if\relax\detokenize{#1}\relax\surd\else{}^{#1}\!\surd\fi}{#2}}
+\newcommand{\HistoricalHead}[3]{%
+  \par\nobreak\smallskip\noindent
+  \hbox to \linewidth{\small
+    \if L#2\rlap{#1}\fi\hfil{\footnotesize #3}\hfil
+    \if R#2\llap{#1}\fi}\par\nobreak\smallskip}
+\newcommand{\HistoricalFoot}[2]{%
+  \par\nobreak\smallskip\noindent
+  \hbox to \linewidth{\footnotesize #1\hfil #2}\par}
+\newcommand{\HistoricalDisplayNote}[2]{\begingroup\renewcommand{\thefootnote}{#1}\footnotetext{#2}\endgroup}
+
+\newcommand{\ContentsEntry}[1]{\par\begingroup\leftskip=1.2em\parindent=0pt\hangindent=0.8em #1\par\endgroup}
+\newcommand{\ContentsHeading}[2]{\par\medskip\Needspace{4\baselineskip}\noindent\parbox[t]{\dimexpr\linewidth-3.8em\relax}{\raggedright #1\dotfill}\hfill\makebox[3.8em][r]{#2}\par\smallskip}
+
+%% Unicode values for extensible mathematical symbols in Latin Modern.
+\pdfglyphtounicode{tfm:lmex10/parenleftbig}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightbig}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftbig}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightbig}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftbig}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightbig}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalbig}{221A}
+\pdfglyphtounicode{tfm:lmex10/parenleftBig}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightBig}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftBig}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightBig}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftBig}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightBig}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalBig}{221A}
+\pdfglyphtounicode{tfm:lmex10/parenleftbigg}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightbigg}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftbigg}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightbigg}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftbigg}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightbigg}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalbigg}{221A}
+\pdfglyphtounicode{tfm:lmex10/parenleftBigg}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightBigg}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftBigg}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightBigg}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftBigg}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightBigg}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalBigg}{221A}
+\pdfglyphtounicode{tfm:lmex10/summationtext}{2211}
+\pdfglyphtounicode{tfm:lmex10/producttext}{220F}
+\pdfglyphtounicode{tfm:lmex10/integraltext}{222B}
+\pdfglyphtounicode{tfm:lmex10/summationdisplay}{2211}
+\pdfglyphtounicode{tfm:lmex10/productdisplay}{220F}
+\pdfglyphtounicode{tfm:lmex10/integraldisplay}{222B}
+\pdfglyphtounicode{tfm:lmex10/tildewide}{0303}
+\pdfglyphtounicode{tfm:lmex10/vextendsingle}{23D0}
+\pdfglyphtounicode{tfm:lmex10/vextenddouble}{2016}
+\pdfglyphtounicode{tfm:lmex10/radicalbt}{23B7}
+\pdfglyphtounicode{tfm:lmex10/radicaltp}{250C}
+\pdfglyphtounicode{tfm:lmex10/radicalvertex}{2502}
+\pdfglyphtounicode{tfm:lmex10/bracehtipdownleft}{256D}
+\pdfglyphtounicode{tfm:lmex10/bracehtipdownright}{256E}
+\pdfglyphtounicode{tfm:lmex10/bracehtipupleft}{2570}
+\pdfglyphtounicode{tfm:lmex10/bracehtipupright}{256F}
+\makeatletter
+% A sideways table opens at the whole page, including its heading.
+\AddToHook{env/landscape/begin}{\def\@pdfview{Fit}}
+\makeatother
+\usepackage{array,longtable}
+\input{navigation}
+\begin{document}
+\frontmatter\pagenumbering{arabic}
+\pdfbookmark[-1]{Title page}{deposit-title}
+\input{gauss_werke_01_about}
+\clearpage
+\renewcommand{\EdPrefix}{orig-}\gdef\GPlang{orig}\gdef\GPedition{Original}
+\renewcommand{\BookRunningTitle}{Disquisitiones Arithmeticae}
+\selectlanguage{latin}
+\pdfbookmark[-1]{Part I. Latin text and German editorial matter}{orig-edition}
+\hypertarget{part-orig}{}\zlabel{part-orig}
+\begingroup   % the part's own redefinitions (the Latin redefines \Article and \SourceLeaf) end with it
+\input{gauss_werke_01_original}
+\clearpage
+\endgroup
+\clearpage
+\renewcommand{\EdPrefix}{en-}\gdef\GPlang{en}\gdef\GPedition{English}
+\renewcommand{\BookRunningTitle}{Arithmetical Investigations}
+\selectlanguage{english}
+\pdfbookmark[-1]{Part II. English translation}{en-edition}
+\hypertarget{part-en}{}\zlabel{part-en}
+\begingroup   % the part's own redefinitions (the Latin redefines \Article and \SourceLeaf) end with it
+\input{gauss_werke_01_english}
+\clearpage
+\endgroup
+\clearpage
+\renewcommand{\EdPrefix}{de-}\gdef\GPlang{de}\gdef\GPedition{Deutsch}
+\renewcommand{\BookRunningTitle}{Untersuchungen \"uber h\"ohere Arithmetik}
+\selectlanguage{ngerman}
+\pdfbookmark[-1]{Part III. Modern German translation}{de-edition}
+\hypertarget{part-de}{}\zlabel{part-de}
+\begingroup   % the part's own redefinitions (the Latin redefines \Article and \SourceLeaf) end with it
+\input{gauss_werke_01_german}
+\clearpage
+\endgroup
+\clearpage
+\begingroup\markboth{}{}\thispagestyle{empty}
+\pdfbookmark[-1]{Terminology and notation}{reading-key}\gdef\GPedition{Glossary}\hypertarget{editorial-end}{}\zlabel{editorial-end}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}\normalfont\normalsize\raggedright
+{\small\scshape Editorial appendix\par}\medskip
+{\LARGE\bfseries Terminology and notation\par}\medskip
+
+The modulus belongs to the whole congruence. For instance, \(17\equiv 2\pmod{5}\) means that \(5\) divides \(17-2\).\par\medskip
+Each headword is followed by its English and present-day German equivalents. Numbers link to sources. Italic links return to the terms.\par\smallskip
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-1}{}}\textbf{congruentia}\enspace{\footnotesize [\hyperlink{gl-ref-1}{1},~\hyperlink{gl-ref-2}{2}]}\par congruence\enspace\textperiodcentered\enspace\textit{Kongruenz}\par
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-2}{}}\textbf{modulus}\enspace{\footnotesize [\hyperlink{gl-ref-1}{1},~\hyperlink{gl-ref-2}{2}]}\par modulus\enspace\textperiodcentered\enspace\textit{Modul}\par
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-3}{}}\textbf{residuum quadraticum}\enspace{\footnotesize [\hyperlink{gl-ref-1}{1},~\hyperlink{gl-ref-2}{2}]}\par quadratic residue\enspace\textperiodcentered\enspace\textit{quadratischer Rest}\par
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-4}{}}\textbf{nonresiduum}\enspace{\footnotesize [\hyperlink{gl-ref-1}{1},~\hyperlink{gl-ref-2}{2}]}\par nonresidue\enspace\textperiodcentered\enspace\textit{Nichtrest}\par
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-5}{}}\textbf{radix primitiva}\enspace{\footnotesize [\hyperlink{gl-ref-1}{1},~\hyperlink{gl-ref-2}{2}]}\par primitive root\enspace\textperiodcentered\enspace\textit{Primitivwurzel}\par
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-6}{}}\textbf{numerus primus}\enspace{\footnotesize [\hyperlink{gl-ref-1}{1},~\hyperlink{gl-ref-2}{2}]}\par prime number\enspace\textperiodcentered\enspace\textit{Primzahl}\par
+\medskip{\small\bfseries Reading the notation\par}\smallskip
+\begingroup\small
+In \(\surd(bb-ac)\pmod M\), the parentheses indicate the reach of the radical. A value \(r\) of this expression solves \(r^2\equiv bb-ac\pmod M\). In the same article the prime on \(\mu^{\prime}\) distinguishes a second choice of coefficient.\par\smallskip
+{\footnotesize Source. \hyperlink{orig-native-127}{Art.~155, p.~122} in the original text.\par}
+\endgroup
+\medskip{\small\bfseries Further reading\par}\smallskip\footnotesize
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-1}{}}\makebox[1.7em][l]{[1]}\href{https://link.springer.com/book/10.1007/978-1-4939-7560-0}{C. F. Gauss, Disquisitiones Arithmeticae, trans. A. A. Clarke}\\*Revised by W. C. Waterhouse, C. Greither and A. W. Grootendorst (1986).\\*\hyperlink{gl-term-1}{\textit{congruence}}\enspace/\enspace \hyperlink{gl-term-2}{\textit{modulus}}\enspace/\enspace \hyperlink{gl-term-3}{\textit{quadratic residue}}\enspace/\enspace \hyperlink{gl-term-4}{\textit{nonresidue}}\enspace/\enspace \hyperlink{gl-term-5}{\textit{primitive root}}\enspace/\enspace \hyperlink{gl-term-6}{\textit{prime}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-2}{}}\makebox[1.7em][l]{[2]}\href{https://books.google.com/books/about/Carl_Friedrich_Gauss_Untersuchungen_\%C3\%BCbe.html?id=0nezp0bp3UcC}{C. F. Gauss, Untersuchungen über höhere Arithmetik, trans. H. Maser}\\*\hyperlink{gl-term-1}{\textit{congruence}}\enspace/\enspace \hyperlink{gl-term-2}{\textit{modulus}}\enspace/\enspace \hyperlink{gl-term-3}{\textit{quadratic residue}}\enspace/\enspace \hyperlink{gl-term-4}{\textit{nonresidue}}\enspace/\enspace \hyperlink{gl-term-5}{\textit{primitive root}}\enspace/\enspace \hyperlink{gl-term-6}{\textit{prime}}\par\smallskip
+\vfill\smallskip\footnotesize AI-produced editorial glossary, corrections and typesetting by Codex (OpenAI GPT-6.3 Astra, reasoning effort max). Additional source readings by Codex (OpenAI GPT-6.3 Astra, reasoning effort ultra).\par
+\clearpage\endgroup
+\end{document}
