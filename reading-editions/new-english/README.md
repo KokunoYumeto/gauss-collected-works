@@ -32,7 +32,7 @@ So a mistake can still be there. If you find one, please open an [issue](https:/
 
 ## The original texts and the scans
 
-On the same day the original texts of all fourteen books were compared with the scans of the print. A program for the recognition of printed text (Tesseract) read every page, and its words were compared with ours, 1.96 million in all. Where the two differed by more than the letters that such programs commonly confuse, Claude Opus 5.6 looked at the scan. In this way 975 words were corrected. Most of them were older spellings and endings that the transcription had modernized (*einmal* for *einmahl*, *gegebenen* for *gegebnen*).
+On the same day the original texts of all fourteen books were compared with the scans of the print. A program for the recognition of printed text (Tesseract) read every page, and its words were compared with ours, 1.96 million in all. Where the two differed by more than the letters that such programs commonly confuse, Claude Opus 5.6 looked at the scan. In this way 973 words and signs were corrected, mostly older spellings, endings and misprints that the transcription had smoothed over (*einmal* for *einmahl*, *gegebenen* for *gegebnen*).
 
 The translator and the readers had also marked places in formulas, numbers and words that looked wrong to them. In the six volumes above, 1,717 such places were looked up in the scan: 239 were mistakes of the transcription and are corrected; the others stand in the print as we have them. Formulas that nobody marked were not compared again.
 
