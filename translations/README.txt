@@ -1,7 +1,7 @@
 Carl Friedrich Gauss: Collected Works
 Modern English and German translations
 
-The English and modern German readers contain the works described below from Volumes I–VI and the complete Volumes VIII and IX.
+The collected readers contain all fourteen books in English and twelve in modern German (X.2 and XI.2 are German in the original). This file describes Volumes I–VI, VIII and IX. For VII see volume_VII/README.md, for X to XII the notices in their folders.
 Each contains complete Volume I, followed by the historical title matter,
 the first five complete papers of Volume II:
 

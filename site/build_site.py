@@ -66,21 +66,11 @@ intro = readme.split("\n## ")[0].split("\n", 1)[1].strip()
 
 rel = json.loads(subprocess.run(["gh", "release", "list", "-R", REPO, "--limit", "50", "--json", "tagName,publishedAt"],
                                 capture_output=True, text=True, encoding="utf-8").stdout)
-# Treat the combined collection and the individual translations as one catalogue.
-# A later publication of a particular title takes precedence.
-series = sorted((r for r in rel if r["tagName"].startswith(("gauss-english-german-", "gauss-translations-"))
-                 and r.get("publishedAt")), key=lambda r: r["publishedAt"])
-tags = {prefix: next(r["tagName"] for r in reversed(series) if r["tagName"].startswith(prefix))
-        for prefix in ("gauss-english-german-", "gauss-translations-")}
-tag = tags["gauss-english-german-"]
-url = {}
-for rec in series:
-    if rec["tagName"] not in tags.values():
-        continue
-    info = subprocess.run(["gh", "release", "view", rec["tagName"], "-R", REPO, "--json", "assets"],
-                          capture_output=True, text=True, encoding="utf-8", check=True)
-    for a in json.loads(info.stdout)["assets"]:
-        url[a["name"]] = a["url"]
+# The newest edition that holds every book: tag gauss-YYYY-MM-DD.
+tag = max(r["tagName"] for r in rel if re.fullmatch(r"gauss-\d{4}-\d\d-\d\d", r["tagName"]) and r.get("publishedAt"))
+info = subprocess.run(["gh", "release", "view", tag, "-R", REPO, "--json", "assets"],
+                      capture_output=True, text=True, encoding="utf-8", check=True)
+url = {a["name"]: a["url"] for a in json.loads(info.stdout)["assets"]}
 
 VOLS = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X.1", "X.2", "XI.1", "XI.2", "XII"]
 
@@ -105,20 +95,16 @@ by_vol = {r[0]: r for r in orig}
 for v in VOLS:
     key = {"X.1": "X, part 1", "X.2": "X, part 2", "XI.1": "XI, part 1", "XI.2": "XI, part 2"}.get(v, v)
     r = by_vol.get(key)
-    extra = ""
-    if v == "VII":
-        extra = (f'<br><span class="small">The two translated PDFs omit the second [11] on pp. 561–564. '
-                 f'<a href="https://github.com/{REPO}/tree/main/translations/volume_VII">Both translations in LaTeX</a></span>')
     ppn, sp = scans.get(v, ("", ""))
     scan = f'<a href="https://gdz.sub.uni-goettingen.de/id/{ppn}">GDZ {ppn}</a><br><span class="small">{sp} scan pages</span>' if ppn else ""
     if r:
         rows.append(f"<tr><th>{v}</th><td>{inline(r[2])}</td><td>{readers(inline(r[3]))}{(' · ' + inline(r[4])) if len(r) > 4 and r[4] else ''}<br><span class='small'>{r[1]} pages</span></td>"
-                    f"<td>{tr_link(v, 'English')}<br>{tr_link(v, 'Deutsch')}{extra}</td><td>{scan}</td></tr>")
+                    f"<td>{tr_link(v, 'English')}<br>{tr_link(v, 'Deutsch')}</td><td>{scan}</td></tr>")
     else:
         rows.append(f"<tr><th>{v}</th><td><span class='none'>not yet transcribed</span></td><td>—</td><td>—</td><td>{scan}</td></tr>")
 
-coll = "<br>".join(f'{lab}: {pair(url[n])}' for n, lab in (("Gauss_Collected_English.pdf", "English collection"),
-                                                                ("Gauss_Werke_Deutsch.pdf", "German collection")) if n in url)
+coll = "<br>".join(f'{lab}: {pair(url[n])}' for n, lab in (("Gauss_Collected_English.pdf", "English, all fourteen books"),
+                                                                ("Gauss_Werke_Deutsch.pdf", "Modern German, twelve books")) if n in url)
 page = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gauss, Werke: editions and translations</title>
@@ -139,11 +125,10 @@ thead th{{font-size:.85rem;color:var(--mute)}}
 </style></head><body><main>
 <h1>Carl Friedrich Gauss, <em>Werke</em></h1>
 <p>{inline(intro.splitlines()[0].split("[Read online]")[0])}</p>
-<p><strong>Collected translations of I–VI, VIII and IX</strong><br> {coll}</p>
+<p><strong>The whole <em>Werke</em> in one PDF</strong><br> {coll}</p>
 <h2>Volumes</h2>
 <p class="small">Original language: the reader PDF and the editable LaTeX of each volume. Translations: the English and
-modern German readers from the <a href="https://github.com/{REPO}/releases/tag/{tag}">collected edition</a> and the
-<a href="https://github.com/{REPO}/releases/tag/{tags['gauss-translations-']}">individual translations</a>.
+modern German readers. All PDFs belong to the <a href="https://github.com/{REPO}/releases/tag/{tag}">newest edition</a>.
 The scans come from the
 Göttingen State and University Library (GDZ) digitization of the volume.</p>
 <div class="wrap"><table><thead><tr><th>Vol.</th><th>Coverage</th><th>Original language</th><th>Translations</th><th>Scan</th></tr></thead>

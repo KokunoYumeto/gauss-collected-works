@@ -1,6 +1,6 @@
 # Carl Friedrich Gauss: Werke — Volume V
 
-[605 pages](https://github.com/KokunoYumeto/gauss-collected-works/blob/main/original-language/volume-V/edition-20261209/Gauss_V_Original.pdf) · [LaTeX](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/original-language/volume-V/edition-20261209/) · [PPN236006339](https://gdz.sub.uni-goettingen.de/id/PPN236006339) · [All volumes](../)
+[605 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24/Gauss_V_Original.pdf) · [LaTeX](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/original-language/volume-V/edition-20261209/) · [PPN236006339](https://gdz.sub.uni-goettingen.de/id/PPN236006339) · [All volumes](../)
 
 Mathematical physics and terrestrial magnetism. The geographical maps listed in the historical contents are outside this selection.
 
