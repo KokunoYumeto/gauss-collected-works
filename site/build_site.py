@@ -61,6 +61,7 @@ def table_rows(block):
 
 
 orig = table_rows(section("Original-language editions"))
+reading = {r[0]: r for r in table_rows(section("Reading editions"))}
 authorship = [p.strip() for p in section("Authorship and sources").split("\n\n") if p.strip()]
 intro = readme.split("\n## ")[0].split("\n", 1)[1].strip()
 
@@ -85,6 +86,15 @@ def tr_link(vol, lang):
     raise ValueError(f"No {lang} reader for {vol}")
 
 
+def reading_link(vol):
+    """The reading edition: original, English and German in one PDF. Release files get both controls, others a plain link."""
+    r = reading.get(vol)
+    if not r:
+        return "—"
+    u = re.search(r"\]\(([^)\s]+)\)", r[3]).group(1)
+    return f'{pair(u) if RELDL.fullmatch(u) else f"<a href={chr(34)}{u}{chr(34)}>Read online</a>"}<br><span class="small">{r[2]} pages</span>'
+
+
 scans = {}
 for line in (ROOT / "site" / "scans.tsv").read_text(encoding="utf-8").splitlines()[1:]:
     v, ppn, pages = line.split("\t")
@@ -98,10 +108,10 @@ for v in VOLS:
     ppn, sp = scans.get(v, ("", ""))
     scan = f'<a href="https://gdz.sub.uni-goettingen.de/id/{ppn}">GDZ {ppn}</a><br><span class="small">{sp} scan pages</span>' if ppn else ""
     if r:
-        rows.append(f"<tr><th>{v}</th><td>{inline(r[2])}</td><td>{readers(inline(r[3]))}{(' · ' + inline(r[4])) if len(r) > 4 and r[4] else ''}<br><span class='small'>{r[1]} pages</span></td>"
+        rows.append(f"<tr><th>{v}</th><td>{inline(r[2])}</td><td>{reading_link(v)}</td><td>{readers(inline(r[3]))}{(' · ' + inline(r[4])) if len(r) > 4 and r[4] else ''}<br><span class='small'>{r[1]} pages</span></td>"
                     f"<td>{tr_link(v, 'English')}<br>{tr_link(v, 'Deutsch')}</td><td>{scan}</td></tr>")
     else:
-        rows.append(f"<tr><th>{v}</th><td><span class='none'>not yet transcribed</span></td><td>—</td><td>—</td><td>{scan}</td></tr>")
+        rows.append(f"<tr><th>{v}</th><td><span class='none'>not yet transcribed</span></td><td>—</td><td>—</td><td>—</td><td>{scan}</td></tr>")
 
 coll = "<br>".join(f'{lab}: {pair(url[n])}' for n, lab in (("Gauss_Collected_English.pdf", "English, all fourteen books"),
                                                                 ("Gauss_Werke_Deutsch.pdf", "Modern German, twelve books")) if n in url)
@@ -120,18 +130,19 @@ th,td{{border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:top;te
 thead th{{font-size:.85rem;color:var(--mute)}}
 @media (max-width:640px){{thead{{display:none}} table,tbody,tr,td,th{{display:block;width:auto}}
  tr{{border:1px solid var(--line);border-radius:6px;margin:0 0 12px;padding:6px 8px}} td,th{{border:0;padding:4px 0}}
- td:nth-of-type(1):before{{content:"Coverage: ";color:var(--mute)}} td:nth-of-type(2):before{{content:"Original: ";color:var(--mute)}}
- td:nth-of-type(3):before{{content:"Translations: ";color:var(--mute)}} td:nth-of-type(4):before{{content:"Scan: ";color:var(--mute)}}}}
+ td:nth-of-type(1):before{{content:"Coverage: ";color:var(--mute)}} td:nth-of-type(2):before{{content:"Reading edition: ";color:var(--mute)}}
+ td:nth-of-type(3):before{{content:"Original: ";color:var(--mute)}} td:nth-of-type(4):before{{content:"Translations: ";color:var(--mute)}} td:nth-of-type(5):before{{content:"Scan: ";color:var(--mute)}}}}
 </style></head><body><main>
 <h1>Carl Friedrich Gauss, <em>Werke</em></h1>
 <p>{inline(intro.splitlines()[0].split("[Read online]")[0])}</p>
 <p><strong>The whole <em>Werke</em> in one PDF</strong><br> {coll}</p>
 <h2>Volumes</h2>
-<p class="small">Original language: the reader PDF and the editable LaTeX of each volume. Translations: the English and
-modern German readers. All PDFs belong to the <a href="https://github.com/{REPO}/releases/tag/{tag}">newest edition</a>.
+<p class="small">Reading edition: the original, the English translation and, except in X.2 and XI.2, the modern German one in one PDF,
+linked passage by passage. Original language and translations: the full archive, each language in a PDF of its own, from the
+<a href="https://github.com/{REPO}/releases/tag/{tag}">newest edition</a>.
 The scans come from the
 Göttingen State and University Library (GDZ) digitization of the volume.</p>
-<div class="wrap"><table><thead><tr><th>Vol.</th><th>Coverage</th><th>Original language</th><th>Translations</th><th>Scan</th></tr></thead>
+<div class="wrap"><table><thead><tr><th>Vol.</th><th>Coverage</th><th>Reading edition</th><th>Original language</th><th>Translations</th><th>Scan</th></tr></thead>
 <tbody>
 {chr(10).join(rows)}
 </tbody></table></div>
@@ -140,7 +151,7 @@ Göttingen State and University Library (GDZ) digitization of the volume.</p>
 sources</a>, <a href="https://github.com/{REPO}/tree/main/translations">English and German sources</a>, and the
 <a href="https://github.com/{REPO}/blob/main/docs/english-german.md">translation guide</a>. All releases:
 <a href="https://github.com/{REPO}/releases">github.com/{REPO}/releases</a>.</p>
-<p><a href="https://github.com/{REPO}#rights">Rights and conditions of use</a> · <a href="https://github.com/{REPO}#on-hexagon">Hexagon editions</a></p>\n<h2>Authorship and sources</h2>
+<p><a href="https://github.com/{REPO}#rights">Rights and conditions of use</a> · <a href="https://github.com/{REPO}#reading-editions">Reading editions, also on Hexagon</a></p>\n<h2>Authorship and sources</h2>
 {chr(10).join(f"<p>{inline(p)}</p>" for p in authorship)}
 <p class="small">Read the <a href="https://github.com/{REPO}/blob/main/docs/original-language.md">source notes</a> for the scope of each selection and the readings in damaged copies.</p>
 </main></body></html>

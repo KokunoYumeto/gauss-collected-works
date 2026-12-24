@@ -6,28 +6,30 @@ Each of the fourteen books of the *Werke* has an original-language reader and an
 
 > **Reading the tables.** Citations in the text generally use the printed page numbers. The counts below refer to PDF pages. For a doubtful sign or number, compare the [Göttingen scans and original-language editions](docs/original-language.md). The [C3](second-pass/C3/README.md) and [C4](second-pass/C4/README.md) records cover 653 selected readings in I–IV, VI and VIII.
 
-**Edition of 24 December 2026.** All PDFs on this page belong to [one release](https://github.com/KokunoYumeto/gauss-collected-works/releases/tag/gauss-2026-12-24), built from the LaTeX in this repository. Its notes say what was corrected. See [Authorship and sources](#authorship-and-sources) and [Rights](#rights) for credits and conditions of use.
+**Edition of 24 December 2026.** The PDFs of the originals and translations below belong to [one release](https://github.com/KokunoYumeto/gauss-collected-works/releases/tag/gauss-2026-12-24), built from the LaTeX in this repository. Its notes say what was corrected. See [Authorship and sources](#authorship-and-sources) and [Rights](#rights) for credits and conditions of use.
 
-## On Hexagon
+## Reading editions
 
-Each book has a separate edition on [Hexagon](https://hexagonmath.org) with the original text and the translations available for that book. These deposits omit some later contributions. For the scope of the GitHub editions see [Rights](#rights).
+Each book is one PDF with the original text, the English translation and, except in the two volumes of German essays X.2 and XI.2, a modern German translation. The prose runs on across the old page breaks, the printed page numbers stand in the margin, and the letters **O**, **E** and **D** beside a passage open the same passage in the other languages. Each has a glossary and a guide to the notation. What is still protected is left out and named on the opening pages. The fourteen have 17,458 pages together; they are also on [Hexagon](https://hexagonmath.org) and on [openmaths.org](https://openmaths.org/editions/gauss/).
 
-| Volume | Hexagon |
-|---|---|
-| I | [2612.00714](https://hexagonmath.org/2612.00714) |
-| II | [2612.00729](https://hexagonmath.org/2612.00729) |
-| III | [2612.00826](https://hexagonmath.org/2612.00826) |
-| IV | [2612.00742](https://hexagonmath.org/2612.00742) |
-| V | [2612.01874](https://hexagonmath.org/2612.01874) |
-| VI | [2612.01875](https://hexagonmath.org/2612.01875) |
-| VII | [2612.01877](https://hexagonmath.org/2612.01877) |
-| VIII | [2612.00743](https://hexagonmath.org/2612.00743) |
-| IX | [2612.00744](https://hexagonmath.org/2612.00744) |
-| X.1 | [2612.01873](https://hexagonmath.org/2612.01873) |
-| X.2 | [2612.01842](https://hexagonmath.org/2612.01842) |
-| XI.1 | [2612.05494](https://hexagonmath.org/2612.05494) |
-| XI.2 | [2612.01837](https://hexagonmath.org/2612.01837) |
-| XII | [2612.01850](https://hexagonmath.org/2612.01850) |
+| Volume | Contents | Pages | Read | Editable source | Hexagon |
+|---|---|---:|---|---|---|
+| I | *Disquisitiones Arithmeticae* | 1,021 | [PDF](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-reading-editions-2026-12-24/Gauss_Werke_I_Reading_Edition.pdf) | [LaTeX](reading-editions/volume-I/) | [2612.00714](https://hexagonmath.org/2612.00714) |
+| II | Higher arithmetic | 1,532 | [PDF](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-reading-editions-2026-12-24/Gauss_Werke_II_Reading_Edition.pdf) | [LaTeX](reading-editions/volume-II/) | [2612.00729](https://hexagonmath.org/2612.00729) |
+| III | Analysis | 1,387 | [PDF](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-reading-editions-2026-12-24/Gauss_Werke_III_Reading_Edition.pdf) | [LaTeX](reading-editions/volume-III/) | [2612.00826](https://hexagonmath.org/2612.00826) |
+| IV | Probability and geometry | 1,382 | [PDF](https://openmaths.org/editions/gauss/2026-12-24/Gauss_Werke_IV.pdf) | [LaTeX](https://openmaths.org/editions/gauss/2026-12-24/Gauss_Werke_IV_LaTeX.zip) | [2612.00742](https://hexagonmath.org/2612.00742) |
+| V | Mathematical physics | 1,360 | [PDF](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-reading-editions-2026-12-24/Gauss_Werke_V_Reading_Edition.pdf) | [LaTeX](reading-editions/volume-V/) | [2612.01874](https://hexagonmath.org/2612.01874) |
+| VI | Astronomy and observations | 2,102 | [PDF](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-reading-editions-2026-12-24/Gauss_Werke_VI_Reading_Edition.pdf) | [LaTeX](reading-editions/volume-VI/) | [2612.01875](https://hexagonmath.org/2612.01875) |
+| VII | Theoretical astronomy | 1,970 | [PDF](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-reading-editions-2026-12-24/Gauss_Werke_VII_Reading_Edition.pdf) | [LaTeX](reading-editions/volume-VII/) | [2612.01877](https://hexagonmath.org/2612.01877) |
+| VIII | Supplements to volumes I to IV | 1,051 | [PDF](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-reading-editions-2026-12-24/Gauss_Werke_VIII_Reading_Edition.pdf) | [LaTeX](reading-editions/volume-VIII/) | [2612.00743](https://hexagonmath.org/2612.00743) |
+| IX | Geodesy, continuing volume IV | 1,073 | [PDF](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-reading-editions-2026-12-24/Gauss_Werke_IX_Reading_Edition.pdf) | [LaTeX](reading-editions/volume-IX/) | [2612.00744](https://hexagonmath.org/2612.00744) |
+| X.1 | Supplements to pure mathematics, with the mathematical diary | 1,589 | [PDF](https://openmaths.org/editions/gauss/2026-12-24/Gauss_Werke_X_1.pdf) | [LaTeX](https://openmaths.org/editions/gauss/2026-12-24/Gauss_Werke_X_1_LaTeX.zip) | [2612.01873](https://hexagonmath.org/2612.01873) |
+| X.2 | Essays on Gauss's work in pure mathematics | 509 | [PDF](https://openmaths.org/editions/gauss/2026-12-24/Gauss_Werke_X_2.pdf) | [LaTeX](https://openmaths.org/editions/gauss/2026-12-24/Gauss_Werke_X_2_LaTeX.zip) | [2612.01842](https://hexagonmath.org/2612.01842) |
+| XI.1 | Supplements to physics, chronology and astronomy | 959 | [PDF](https://openmaths.org/editions/gauss/2026-12-24/Gauss_Werke_XI_1.pdf) | [LaTeX](https://openmaths.org/editions/gauss/2026-12-24/Gauss_Werke_XI_1_LaTeX.zip) | [2612.05494](https://hexagonmath.org/2612.05494) |
+| XI.2 | Essays on Gauss's scientific work | 585 | [PDF](https://openmaths.org/editions/gauss/2026-12-24/Gauss_Werke_XI_2.pdf) | [LaTeX](https://openmaths.org/editions/gauss/2026-12-24/Gauss_Werke_XI_2_LaTeX.zip) | [2612.01837](https://hexagonmath.org/2612.01837) |
+| XII | Varia, and the Atlas of Terrestrial Magnetism of 1840 | 938 | [PDF](https://openmaths.org/editions/gauss/2026-12-24/Gauss_Werke_XII.pdf) | [LaTeX](https://openmaths.org/editions/gauss/2026-12-24/Gauss_Werke_XII_LaTeX.zip) | [2612.01850](https://hexagonmath.org/2612.01850) |
+
+[About the reading editions](reading-editions/): what each volume contains, how it was made, and how to translate it into another language. The PDFs further down this page are the full archive, with every page of the print and each language in a PDF of its own.
 
 ## Original-language editions
 
