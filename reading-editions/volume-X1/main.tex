@@ -134,6 +134,7 @@
   \@ifundefined{GPmap#1}{\expandafter\gdef\csname GPmap#1\endcsname{}}{}%
   \expandafter\g@addto@macro\csname GPmap#1\endcsname{\GPdraw{#2}{#3}{#4}{#5}}}
 \newcommand{\GPway}[2]{\hyperlink{#1-native-\GPkey}{\strut#2}}
+\newcommand{\GPmislink}{\ifcsname GPmis-\GPkey\endcsname\hskip4pt\hyperlink{mis-\GPkey}{\strut M}\fi}
 \newcommand{\GPkeysorig}{\GPway{en}{E}\hskip6pt\GPway{de}{D}}
 \newcommand{\GPkeysen}{\GPway{orig}{O}\hskip6pt\GPway{de}{D}}
 \newcommand{\GPkeysde}{\GPway{orig}{O}\hskip6pt\GPway{en}{E}}
@@ -145,7 +146,7 @@
   \put(0,0){\makebox[0pt][l]{\kern24pt\raisebox{\GPtop}[0pt][0pt]{%
     \vtop{\hsize=25pt\offinterlineskip\normalfont\sffamily\fontsize{7.2}{9}\selectfont
     \hbox to25pt{\hfil{\color{black!66}\strut#4}\hfil}\kern1pt
-    \hbox to25pt{\hfil\csname GPkeys#2\endcsname\hfil}}}}}%
+    \hbox to25pt{\hss\csname GPkeys#2\endcsname\GPmislink\hss}}}}}%
   \endgroup}
 \AddToHook{shipout/foreground}{\csname GPmap\number\ReadonlyShipoutCounter\endcsname}
 \newcommand{\GPleaf}[2]{%
@@ -814,6 +815,150 @@
     \def\@makefnmark{\GPbackat{#1}{\GPoldmark}}%
     \GPoldtext{##1}}}
 \makeatother
+% pages of the print with an entry in the list of misprints
+\expandafter\def\csname GPmis-10\endcsname{}
+\expandafter\def\csname GPmis-22\endcsname{}
+\expandafter\def\csname GPmis-24\endcsname{}
+\expandafter\def\csname GPmis-029\endcsname{}
+\expandafter\def\csname GPmis-033\endcsname{}
+\expandafter\def\csname GPmis-036\endcsname{}
+\expandafter\def\csname GPmis-037\endcsname{}
+\expandafter\def\csname GPmis-038\endcsname{}
+\expandafter\def\csname GPmis-058\endcsname{}
+\expandafter\def\csname GPmis-061\endcsname{}
+\expandafter\def\csname GPmis-070\endcsname{}
+\expandafter\def\csname GPmis-079\endcsname{}
+\expandafter\def\csname GPmis-087\endcsname{}
+\expandafter\def\csname GPmis-089\endcsname{}
+\expandafter\def\csname GPmis-092\endcsname{}
+\expandafter\def\csname GPmis-100\endcsname{}
+\expandafter\def\csname GPmis-101\endcsname{}
+\expandafter\def\csname GPmis-102\endcsname{}
+\expandafter\def\csname GPmis-117\endcsname{}
+\expandafter\def\csname GPmis-118\endcsname{}
+\expandafter\def\csname GPmis-121\endcsname{}
+\expandafter\def\csname GPmis-122\endcsname{}
+\expandafter\def\csname GPmis-124\endcsname{}
+\expandafter\def\csname GPmis-126\endcsname{}
+\expandafter\def\csname GPmis-135\endcsname{}
+\expandafter\def\csname GPmis-136\endcsname{}
+\expandafter\def\csname GPmis-137\endcsname{}
+\expandafter\def\csname GPmis-141\endcsname{}
+\expandafter\def\csname GPmis-153\endcsname{}
+\expandafter\def\csname GPmis-154\endcsname{}
+\expandafter\def\csname GPmis-155\endcsname{}
+\expandafter\def\csname GPmis-156\endcsname{}
+\expandafter\def\csname GPmis-157\endcsname{}
+\expandafter\def\csname GPmis-160\endcsname{}
+\expandafter\def\csname GPmis-163\endcsname{}
+\expandafter\def\csname GPmis-165\endcsname{}
+\expandafter\def\csname GPmis-169\endcsname{}
+\expandafter\def\csname GPmis-170\endcsname{}
+\expandafter\def\csname GPmis-171\endcsname{}
+\expandafter\def\csname GPmis-172\endcsname{}
+\expandafter\def\csname GPmis-175\endcsname{}
+\expandafter\def\csname GPmis-180\endcsname{}
+\expandafter\def\csname GPmis-189\endcsname{}
+\expandafter\def\csname GPmis-192\endcsname{}
+\expandafter\def\csname GPmis-193\endcsname{}
+\expandafter\def\csname GPmis-194\endcsname{}
+\expandafter\def\csname GPmis-195\endcsname{}
+\expandafter\def\csname GPmis-199\endcsname{}
+\expandafter\def\csname GPmis-204\endcsname{}
+\expandafter\def\csname GPmis-209\endcsname{}
+\expandafter\def\csname GPmis-215\endcsname{}
+\expandafter\def\csname GPmis-221\endcsname{}
+\expandafter\def\csname GPmis-222\endcsname{}
+\expandafter\def\csname GPmis-227\endcsname{}
+\expandafter\def\csname GPmis-229\endcsname{}
+\expandafter\def\csname GPmis-230\endcsname{}
+\expandafter\def\csname GPmis-231\endcsname{}
+\expandafter\def\csname GPmis-232\endcsname{}
+\expandafter\def\csname GPmis-233\endcsname{}
+\expandafter\def\csname GPmis-234\endcsname{}
+\expandafter\def\csname GPmis-236\endcsname{}
+\expandafter\def\csname GPmis-237\endcsname{}
+\expandafter\def\csname GPmis-240\endcsname{}
+\expandafter\def\csname GPmis-241\endcsname{}
+\expandafter\def\csname GPmis-255\endcsname{}
+\expandafter\def\csname GPmis-258\endcsname{}
+\expandafter\def\csname GPmis-259\endcsname{}
+\expandafter\def\csname GPmis-260\endcsname{}
+\expandafter\def\csname GPmis-261\endcsname{}
+\expandafter\def\csname GPmis-263\endcsname{}
+\expandafter\def\csname GPmis-265\endcsname{}
+\expandafter\def\csname GPmis-266\endcsname{}
+\expandafter\def\csname GPmis-269\endcsname{}
+\expandafter\def\csname GPmis-271\endcsname{}
+\expandafter\def\csname GPmis-272\endcsname{}
+\expandafter\def\csname GPmis-278\endcsname{}
+\expandafter\def\csname GPmis-280\endcsname{}
+\expandafter\def\csname GPmis-281a\endcsname{}
+\expandafter\def\csname GPmis-282\endcsname{}
+\expandafter\def\csname GPmis-284\endcsname{}
+\expandafter\def\csname GPmis-286a\endcsname{}
+\expandafter\def\csname GPmis-286b\endcsname{}
+\expandafter\def\csname GPmis-290a\endcsname{}
+\expandafter\def\csname GPmis-291\endcsname{}
+\expandafter\def\csname GPmis-292\endcsname{}
+\expandafter\def\csname GPmis-295\endcsname{}
+\expandafter\def\csname GPmis-297\endcsname{}
+\expandafter\def\csname GPmis-299\endcsname{}
+\expandafter\def\csname GPmis-300\endcsname{}
+\expandafter\def\csname GPmis-301\endcsname{}
+\expandafter\def\csname GPmis-303\endcsname{}
+\expandafter\def\csname GPmis-305\endcsname{}
+\expandafter\def\csname GPmis-310\endcsname{}
+\expandafter\def\csname GPmis-312\endcsname{}
+\expandafter\def\csname GPmis-314\endcsname{}
+\expandafter\def\csname GPmis-315\endcsname{}
+\expandafter\def\csname GPmis-316\endcsname{}
+\expandafter\def\csname GPmis-317\endcsname{}
+\expandafter\def\csname GPmis-322\endcsname{}
+\expandafter\def\csname GPmis-323\endcsname{}
+\expandafter\def\csname GPmis-326\endcsname{}
+\expandafter\def\csname GPmis-327\endcsname{}
+\expandafter\def\csname GPmis-328\endcsname{}
+\expandafter\def\csname GPmis-329\endcsname{}
+\expandafter\def\csname GPmis-331\endcsname{}
+\expandafter\def\csname GPmis-332\endcsname{}
+\expandafter\def\csname GPmis-334\endcsname{}
+\expandafter\def\csname GPmis-337\endcsname{}
+\expandafter\def\csname GPmis-348\endcsname{}
+\expandafter\def\csname GPmis-349\endcsname{}
+\expandafter\def\csname GPmis-351\endcsname{}
+\expandafter\def\csname GPmis-352\endcsname{}
+\expandafter\def\csname GPmis-354\endcsname{}
+\expandafter\def\csname GPmis-358\endcsname{}
+\expandafter\def\csname GPmis-359\endcsname{}
+\expandafter\def\csname GPmis-362\endcsname{}
+\expandafter\def\csname GPmis-364\endcsname{}
+\expandafter\def\csname GPmis-366\endcsname{}
+\expandafter\def\csname GPmis-368\endcsname{}
+\expandafter\def\csname GPmis-370\endcsname{}
+\expandafter\def\csname GPmis-380\endcsname{}
+\expandafter\def\csname GPmis-385\endcsname{}
+\expandafter\def\csname GPmis-392\endcsname{}
+\expandafter\def\csname GPmis-395\endcsname{}
+\expandafter\def\csname GPmis-401\endcsname{}
+\expandafter\def\csname GPmis-413\endcsname{}
+\expandafter\def\csname GPmis-426\endcsname{}
+\expandafter\def\csname GPmis-439\endcsname{}
+\expandafter\def\csname GPmis-463\endcsname{}
+\expandafter\def\csname GPmis-474\endcsname{}
+\expandafter\def\csname GPmis-487\endcsname{}
+\expandafter\def\csname GPmis-488\endcsname{}
+\expandafter\def\csname GPmis-531\endcsname{}
+\expandafter\def\csname GPmis-535\endcsname{}
+\expandafter\def\csname GPmis-544\endcsname{}
+\expandafter\def\csname GPmis-545\endcsname{}
+\expandafter\def\csname GPmis-561\endcsname{}
+\expandafter\def\csname GPmis-564\endcsname{}
+\expandafter\def\csname GPmis-567\endcsname{}
+\expandafter\def\csname GPmis-568\endcsname{}
+\expandafter\def\csname GPmis-578\endcsname{}
+\expandafter\def\csname GPmis-579\endcsname{}
+\expandafter\def\csname GPmis-606\endcsname{}
 \begin{document}\frenchspacing
 \pdflinkmargin=0pt\relax
 \frontmatter\pagenumbering{arabic}\pagestyle{plain}
@@ -851,6 +996,7 @@
 \endgroup
 \clearpage
 \input{gauss_werke_10_1_notes}
+\input{gauss_werke_10_1_misprints}
 \begingroup\markboth{}{}\thispagestyle{plain}
 \pdfbookmark[-1]{Terminology and notation}{reading-key}\hypertarget{editorial-end}{}\zlabel{editorial-end}
 \setlength{\parindent}{0pt}\setlength{\parskip}{0pt}\normalfont\normalsize\raggedright

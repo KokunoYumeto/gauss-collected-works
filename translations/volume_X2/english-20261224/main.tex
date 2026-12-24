@@ -53,6 +53,8 @@
   \put(0,0){\makebox[0pt][l]{\kern5pt\raisebox{\Xtop}[0pt][0pt]{%
     \hbox to41pt{\hfil\normalfont\sffamily\fontsize{7.5}{10}\selectfont
     \hyperlink{#2-native-#3}{\strut #4}}}}}%
+  \ifcsname GPmis-#3\endcsname\put(0,0){\makebox[0pt][l]{\kern5pt\raisebox{\dimexpr\Xtop-9pt\relax}[0pt][0pt]{%
+    \hbox to41pt{\hfil\normalfont\sffamily\fontsize{7.5}{10}\selectfont\hyperlink{mis-#3}{\strut M}}}}}\fi
   \endgroup}
 \AddToHook{shipout/foreground}{\csname Xmap\number\ReadonlyShipoutCounter\endcsname}
 \newcommand{\Xleaf}[4]{%
@@ -139,6 +141,85 @@
     \def\@makefnmark{\GPbackat{#1}{\GPoldmark}}%
     \GPoldtext{##1}}}
 \makeatother
+% pages of the print with an entry in the list of misprints
+\expandafter\def\csname GPmis-14\endcsname{}
+\expandafter\def\csname GPmis-18\endcsname{}
+\expandafter\def\csname GPmis-31\endcsname{}
+\expandafter\def\csname GPmis-34\endcsname{}
+\expandafter\def\csname GPmis-42\endcsname{}
+\expandafter\def\csname GPmis-45\endcsname{}
+\expandafter\def\csname GPmis-46\endcsname{}
+\expandafter\def\csname GPmis-48\endcsname{}
+\expandafter\def\csname GPmis-49\endcsname{}
+\expandafter\def\csname GPmis-53\endcsname{}
+\expandafter\def\csname GPmis-55\endcsname{}
+\expandafter\def\csname GPmis-59\endcsname{}
+\expandafter\def\csname GPmis-61\endcsname{}
+\expandafter\def\csname GPmis-65\endcsname{}
+\expandafter\def\csname GPmis-69\endcsname{}
+\expandafter\def\csname GPmis-334\endcsname{}
+\expandafter\def\csname GPmis-335\endcsname{}
+\expandafter\def\csname GPmis-350\endcsname{}
+\expandafter\def\csname GPmis-359\endcsname{}
+\expandafter\def\csname GPmis-361\endcsname{}
+\expandafter\def\csname GPmis-371\endcsname{}
+\expandafter\def\csname GPmis-374\endcsname{}
+\expandafter\def\csname GPmis-375\endcsname{}
+\expandafter\def\csname GPmis-378\endcsname{}
+\expandafter\def\csname GPmis-384\endcsname{}
+\expandafter\def\csname GPmis-397\endcsname{}
+\expandafter\def\csname GPmis-398b\endcsname{}
+\expandafter\def\csname GPmis-409a\endcsname{}
+\expandafter\def\csname GPmis-411\endcsname{}
+\expandafter\def\csname GPmis-421\endcsname{}
+\expandafter\def\csname GPmis-430\endcsname{}
+\expandafter\def\csname GPmis-431\endcsname{}
+\expandafter\def\csname GPmis-435\endcsname{}
+\expandafter\def\csname GPmis-436\endcsname{}
+\expandafter\def\csname GPmis-437a\endcsname{}
+\expandafter\def\csname GPmis-439\endcsname{}
+\expandafter\def\csname GPmis-440\endcsname{}
+\expandafter\def\csname GPmis-443\endcsname{}
+\expandafter\def\csname GPmis-444\endcsname{}
+\expandafter\def\csname GPmis-448\endcsname{}
+\expandafter\def\csname GPmis-450b\endcsname{}
+\expandafter\def\csname GPmis-463\endcsname{}
+\expandafter\def\csname GPmis-471\endcsname{}
+\expandafter\def\csname GPmis-472\endcsname{}
+\expandafter\def\csname GPmis-475\endcsname{}
+\expandafter\def\csname GPmis-487\endcsname{}
+\expandafter\def\csname GPmis-492\endcsname{}
+\expandafter\def\csname GPmis-506\endcsname{}
+\expandafter\def\csname GPmis-509\endcsname{}
+\expandafter\def\csname GPmis-511\endcsname{}
+\expandafter\def\csname GPmis-526\endcsname{}
+\expandafter\def\csname GPmis-527\endcsname{}
+\expandafter\def\csname GPmis-529\endcsname{}
+\expandafter\def\csname GPmis-534\endcsname{}
+\expandafter\def\csname GPmis-539\endcsname{}
+\expandafter\def\csname GPmis-542\endcsname{}
+\expandafter\def\csname GPmis-548\endcsname{}
+\expandafter\def\csname GPmis-560\endcsname{}
+\expandafter\def\csname GPmis-563\endcsname{}
+\expandafter\def\csname GPmis-573\endcsname{}
+\expandafter\def\csname GPmis-575\endcsname{}
+\expandafter\def\csname GPmis-579\endcsname{}
+\expandafter\def\csname GPmis-581\endcsname{}
+\expandafter\def\csname GPmis-584\endcsname{}
+\expandafter\def\csname GPmis-585\endcsname{}
+\expandafter\def\csname GPmis-586\endcsname{}
+\expandafter\def\csname GPmis-588\endcsname{}
+\expandafter\def\csname GPmis-589\endcsname{}
+\expandafter\def\csname GPmis-592\endcsname{}
+\expandafter\def\csname GPmis-593\endcsname{}
+\expandafter\def\csname GPmis-596\endcsname{}
+\expandafter\def\csname GPmis-599\endcsname{}
+\expandafter\def\csname GPmis-601\endcsname{}
+\expandafter\def\csname GPmis-609\endcsname{}
+\expandafter\def\csname GPmis-612\endcsname{}
+\expandafter\def\csname GPmis-614\endcsname{}
+\expandafter\def\csname GPmis-615\endcsname{}
+\expandafter\def\csname GPmis-617\endcsname{}
 % The English text alone: no letters O and D in the margin; links into the original and the modern German are plain text here.
 \providecommand{\GPkeysen}{}\renewcommand{\GPkeysen}{}
 \let\EOhyperlink\hyperlink
@@ -157,6 +238,7 @@
 \clearpage
 \endgroup
 \clearpage
+\input{gauss_werke_10_2_misprints}
 \begingroup\markboth{}{}\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[L]{\small\hyperlink{x2-guide}{Contents}}\fancyfoot[C]{\thepage}\fancyfoot[R]{\small\hyperlink{deposit-about}{About the edition}}
 \pdfbookmark[-1]{Terminology and notation}{reading-key}\hypertarget{x2-terms}{}\zlabel{x2-terms}
 \setlength{\parindent}{0pt}\setlength{\parskip}{0pt}\normalfont\normalsize\raggedright

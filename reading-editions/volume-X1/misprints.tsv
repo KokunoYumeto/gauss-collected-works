@@ -1,0 +1,202 @@
+page of the print	printed	read	note
+3	in seinem 18ten Jahre	in seinem 19ten Jahre	Gauss was born on 30 April 1777, so on 18 April 1796 he was eighteen and in his nineteenth year
+15	$0{,}569974$; $1{,}1471896$; Const. $=0{,}697413$	$0{,}569961$; $1{,}1471767$; Const. $=0{,}697400$	the full sum $\frac6{\pi\pi}\sum\frac{\log n}{nn}$ is $0{,}5699610$; even from the printed $1{,}1471896$ one gets $0{,}697408$. That "etc." is missing after the three terms is harmless
+17	die Mengen aller Zahlen	die Menge aller Zahlen	the verb is "ist"
+22	$(r^{n-2}-r^{n-2})$	$(r^{n-2}-r^{-(n-2)})$	as printed the last factor is zero
+26	cadunt infra $\frac12p$	cadunt supra $\frac12p$	formula 1) counts the residues above $\frac12p$; for $k=1$ it gives 0
+29	$+x^{\alpha^{p+1}+\alpha^{p-2}}$	$-x^{\alpha^{p+1}+\alpha^{p-2}}$	last row of the array; the signs alternate, as in the rows above
+30	$x^{\alpha^u}-x^{\alpha^{u+1}}$; $x^{\alpha^u}-x^{\alpha^{\mu+1}}$	$x^{\alpha^\mu}-x^{\alpha^{\mu+1}}$ (both times)	$q\equiv\alpha^\mu$
+31	$(\pm p)^{\frac12q-1}$ (five times)	$(\pm p)^{\frac12(q-1)}$	as in the formula $lq\pm p(\varepsilon-(\pm p)^{\frac12(q-1)})=0$ on the same page
+31	in den Falle	in dem Falle	
+51	$\frac14n(a-1)=\sum\left[\frac{fa}{4n}+\frac14\right]+\ldots$	$\frac14(n+1)(a-1)=\sum\left[\frac{fa}{4n}+\frac14\right]+\ldots$	$n=1$, $a=5$: the sums give 2, not 1; the conclusion drawn from the two lines is not affected
+51	$\frac14n(a-1)=\sum\left[\frac{ga}{2n}+\frac12\right]+\ldots$	$\frac14(n+1)(a-1)=\sum\left[\frac{ga}{2n}+\frac12\right]+\ldots$	$n=1$, $a=5$: the sums give 2, not 1; the conclusion drawn from the two lines is not affected
+54	$+\frac14(a\alpha+b\beta-1)$	$+\frac12(a\alpha+b\beta-1)$	computed for some thousand pairs of primes $p$, $\pi$: with $\frac12$ it always holds modulo 4, with $\frac14$ mostly not
+54	$=\frac14(a\alpha-b\beta-1)$	$=\frac12(a\alpha-b\beta-1)$	computed as for the line before
+54	$m^{\frac{p-1}4}\equiv i^\rho\ (\mathrm{mod.}\ m')$, $m'^{\frac{p'-1}4}\equiv i^\rho\ (\mathrm{mod.}\ m)$	$m^{\frac{p'-1}4}\equiv i^\rho\ (\mathrm{mod.}\ m')$, $m'^{\frac{p-1}4}\equiv i^{\rho'}\ (\mathrm{mod.}\ m)$	$p$, $p'$ are the norms of $m$, $m'$; the exponent belongs to the norm of the modulus, and the second character is $\rho'$
+63	$\left[\frac{\frac12(b-1)a+b}{2b}\right]$	$\left[\frac{(\frac12b-1)a+b}{2b}\right]$	the term before $\frac12ba+b$; $b$ is even
+72	me delivrer	me livrer	the phrase is "se livrer à"
+72	donc je me sois jamais occupé	dont je me sois jamais occupé	
+72	79. 94.	79. 97.	94 is not a prime; 97 is the next prime $3n+1$
+72	$20^4\equiv2\ (\mathrm{mod.}\ 113)$	$27^4\equiv2\ (\mathrm{mod.}\ 113)$	$20^4\equiv105$; the fourth roots of 2 are $\pm27$ and $\pm47$
+80	$xx+(mn+nn+pp)yy$	$xx+(mm+nn+pp)yy$	$\triangle=mm+nn+pp$
+82	$f=\nu u;\ g=\nu t$	$f=\nu u;\ g=-\nu t$	needed for $af+bg=0$; only the squares are used afterwards
+85	$a'=\nu t$, $c'=\nu u$	$a'=\nu u$, $c'=-\nu t$	needed for $aa'+cc'=0$; the two decompositions of $A$ are not affected
+93	$\frac{p+mq}a$	$\frac{p+m'q}a$	$p+m'q\equiv p(1+mm')\equiv0$ modulo $a$; so also on p. 94, second line
+94	$\frac{(mc-b)(m'c'-b')-\Delta}c$; $a-mb'-m'b+mm'c$ (twice)	$\frac{(mc-b')(m'c-b)-\Delta}c$; $a-mb-m'b'+mm'c$	put $x=-u$, $y=t+mu$ into $axx'+bx'y+b'xy'+cyy'$
+95	$a,\ ma+b,\ a-mb'-m'b+mm'c$	$a,\ ma+b,\ c+mb'+m'b+mm'a$	the third coefficient must become $c$ for $m=0$, and $\Delta=bb'-ac$ must be kept
+110	Leipzig 32, 1910	Leipzig 62, 1910	the volume of the Berichte for 1910 is the 62nd
+111	$\frac{21\pm21\surd-3}2$; $\frac{39\pm39\surd-3}2$	$\frac{7\pm21\surd-3}2$; $\frac{-65\pm39\surd-3}2$	for $z^3-21z-7$ and $z^3-39z+65$ the two cubes have the sums 7 and $-65$; so also in the table on p. 112
+114	die Wurzeln 7, 9, 10	die Wurzeln 7, 8, 10	$x^3+x^2-2x-1$ is $559=43\cdot13$ for $x=8$ and 791 for $x=9$
+115	$m^e\equiv1$ modulo $p$	$m^f\equiv1$ modulo $p$	the roots are periods of $f$ terms; so also in [1.] on p. 114, where $m$ is an $f$-th root of 1
+117	$(\text{mod. }p,\ x^{\beta-1},\ x^{\beta-2},\ldots)$	$(\text{mod. }p,\ x^{\beta-1}+x^{\beta-2}+\ldots)$	the proof uses $1+R+R^2+\ldots\equiv0$
+119	wo $\lambda,\mu',\nu'$ etc. Divisoren	wo $\lambda,\mu',\nu''$ etc. Divisoren	the formulas that follow divide by $\lambda$, $\mu'$, $\nu''$
+128	$(4)=A^4-4AAB+6B^2+4AC-4D$	$(4)=A^4-4AAB+2B^2+4AC-4D$	the general formula below gives 2 for $n=4$; the roots 2, 3, 5, 7 have the sum of fourth powers 3123
+128	$-nA^{n-3}C$	$+nA^{n-3}C$	$n=3$ gives $+3C$ and $n=4$ gives $+4AC$, as in the list above it
+128	$-\frac{n.n-7.n-8}{1.2.3}A^{n-9}C^3$	$+\frac{n.n-7.n-8}{1.2.3}A^{n-9}C^3$	all terms in $A$ and $C$ alone are positive
+129	$f\alpha=-80-64i+g$	$f\alpha=-80+64i+g$	$\alpha=+2i$
+129	$f\beta=+42+10i+g$	$f\beta=-52+32i+g$	$\beta=-1+i$; the page that follows was calculated with the wrong value
+130	$g=-36\frac{12}{17}$	$g=-36\frac{12}{37}$	from Gauss's own values, $\frac{64}{-g}=\frac{10}{42+g}$; only this gives the printed $\frac{37}{21}$
+134	nichts stets	nicht stets	
+146	$\frac23x^{\frac23}$	$\frac23x^{\frac32}$	the integral of $\surd x$
+147	$\frac{2(s+s^3c}{1+s^4}$	$\frac{2(sc+s^3c)}{1+s^4}$	as in the formula $sc\frac{2+2ss}{1+s^4}$ further down
+147	$=\frac{1-2cc-c^4}{1+2cc-c^4}$	$=-\frac{1-2cc-c^4}{1+2cc-c^4}$	for $s=0$, $c=1$ it must be $+1$
+147	$c\frac{3-6c^4-c^8}{1+4cc-6c^4+4c^6+c^8}=c\frac{1+6s^4-3s^8}{1+4ss-6s^4+4s^6+s^8}$	$-c\frac{3-6c^4-c^8}{1+6c^4-3c^8}=c\frac{1-4ss-6s^4-4s^6+s^8}{1+4ss-6s^4+4s^6+s^8}$	computed; the first follows from the formula for the sine, and both are $+1$ for $s=0$, $c=1$
+148	$\frac{1+ss}{cs}d\varphi$	$c(1+ss)d\varphi$	$1+cc=\frac2{1+ss}$
+148	$dt=\left(\frac12\left(1+\frac1{cc}\right)+\frac12\left(\frac1{cc}+\frac{ss}{cc}\right)\right)d\varphi$	$dt=\left(ss+\frac1{cc}\right)d\varphi$	for $\varphi=0$ the printed bracket is $\frac32$ and not 1
+148	$-26s^8-20s^{12}+s^{16}$	$-26s^8+20s^{12}+s^{16}$	as in the denominator on p. 160; computed
+149	$b=\frac14-\frac14.\frac{3.3}{2.6}.\frac{5.5}{4.8}+$ etc.	$b=\frac14-\frac14.\frac{3.3}{2.6}+\frac14.\frac{3.3}{2.6}.\frac{5.5}{4.8}-$ etc.	only so $b=2a-\frac2A=0{,}143734$
+150	$AB=\frac\pi2$	$AB=\frac\pi4$	$1{,}311029\cdot0{,}599070=0{,}785398$
+150	Wert von $A$ zu klein, entsprechend ist der Eulersche Wert von $B$ zu groß	Wert von $A$ zu groß, entsprechend ist der Eulersche Wert von $B$ zu klein	$1{,}311031>1{,}3110288$ and $0{,}599061<0{,}5990701$
+153	$x\left(1+\frac{x^4}{\Pi^4}\right)\left(1+\frac{x^4}{16\Pi^4}\right)\left(1+\frac{x^4}{81\Pi^4}\right)$	$x\left(1+\frac{x^4}{4\Pi^4}\right)\left(1+\frac{x^4}{64\Pi^4}\right)\left(1+\frac{x^4}{324\Pi^4}\right)$	these factors belong to the zeros $m(1\pm\surd-1)\Pi$, with the fourth power $-4m^4\Pi^4$
+153	$-\frac{13}{10080}y^9$	$+\frac{15}{10080}y^9$	$\frac5{3600}+\frac1{10080}=\frac{15}{10080}$
+156	$\left(N\frac{1[\varphi]}{1+\surd-1}\right)^2\mp\left(M\frac{1[\varphi]}{1+\surd-1}\right)^2$	$\left(N\frac{1[\varphi]}{1+\surd-1}\right)^2\mp\surd-1\left(M\frac{1[\varphi]}{1+\surd-1}\right)^2$	upper sign for $\mu$, lower sign for $\nu$; computed
+156	$\left(N\frac{1[\varphi]}{1+\surd-1}\right)^4-\left(M\frac{1[\varphi]}{1+\surd-1}\right)^4$	$\left(N\frac{1[\varphi]}{1+\surd-1}\right)^4+\left(M\frac{1[\varphi]}{1+\surd-1}\right)^4$	as in the line drawn from it, $N^4+M^4=N2[\varphi]$
+158	$+16(N^8\nu^8-N^8\nu^6\mu^2-\nu^8N^6M^2)$	$+16M^4N^4\mu^4\nu^4$	$N4\varphi=(N2\varphi)^4+(M2\varphi)^4$ with $M2\varphi=2MN\mu\nu$; computed
+158	$1{,}06291846$	$1{,}06296846$	only so is the sum $1{,}24534493$
+162	$\sin\text{ lemn }\frac{k\varpi}5$ für $k=1,2,3,4$	$\sin\text{ lemn }\frac{2k\varpi}5$ für $k=1,2,3,4$	with $\frac{k\varpi}5$ there are only two different values; the real roots are $\pm\sin\text{ lemn }\frac\varpi5$, $\pm\sin\text{ lemn }\frac{2\varpi}5$
+162	$+0{,}0733810047\ [=(\sin\text{ lemn }\frac{2\varpi}5)^4]$; $+0{,}7594355\ [=(\sin\text{ lemn }\frac{4\varpi}5)^4]$	$+0{,}0733810047\ [=(\sin\text{ lemn }\frac{4\varpi}5)^4]$; $+0{,}7594355\ [=(\sin\text{ lemn }\frac{2\varpi}5)^4]$	the two additions of the editor are interchanged; so also at $0{,}07338100477$ further down
+163	$16\frac{(1-t)^2t}{(1+t)^2}$	$16\frac{(1-t)^2t}{(1+t)^4}$	only so one gets $0{,}7594348$; the logarithm used is that of $(1+t)^4$
+163	$-l(1+t)^2=0{,}8769844-1$	$-l(1+t)^4=0{,}8769844-1$	$4\cdot0{,}0307539=0{,}1230156$
+163	$(\sin0{,}4)^4=0{,}0733810146\ 9111846047\ 7731504831\ 80010$	$(\sin0{,}4)^4=0{,}0733810146\ 9111846047\ 8194920158\ 78768$	the correction of the root in the line above was not carried over
+164	$(\sin0{,}8)^4=0{,}7594347153\ 0635789643\ 2352519994\ 51472$	$(\sin0{,}8)^4=0{,}7594347153\ 0635789643\ 1889104616\ 52706$	here too the uncorrected root was used
+165	$M=x-\frac1{16}x^5$	$M=x-\frac1{60}x^5$	as in the series on p. 153
+168	$\frac{90}\pi-\frac{90}{\varpi\varpi}$	$\frac{180}\pi-\frac{360}{\varpi\varpi}$	$=4{,}93356$, the coefficient of $\sin2\varphi$ beside it, and $0{,}0861$ in arc measure
+173	$\surd(1+z)-2$	$2\surd(1+z)-2$	$2\surd(1+z)-2=z-\frac14zz+\frac18z^3-\ldots$
+182	$\frac{xx-1}{xx+1}=tt$, so wird $xx=\frac{1+tt}{1-tt}$	$\frac{xx+1}{xx-1}=tt$, so wird $xx=\frac{tt+1}{tt-1}$	only so the equation before it becomes $\Psi\frac{1+tt}{2t}=\frac1t\Psi tt$; as printed one gets $t\Psi\frac1{tt}$ on the right
+185	$2zA-4A'+3zA=0$	$2zA-4A'+3zA''=0$	as in the two equations below it
+186	$\delta=\frac{469}{36384}$	$\delta=\frac{469}{16384}$	computed from [13], [14]
+186	$d=\frac{4769}{49152}$	$d=\frac{4737}{49152}$	computed; only so it agrees with $\frac{2701}{2^{16}}$ in [8]
+186	$-3z^{-9}-\frac12z^{-11}+6z^{-13}+\frac34z^{-15}-22z^{-17}-3\frac12z^{-19}+64z^{-21}$	$+5z^{-9}-\frac12z^{-11}-10z^{-13}+\frac34z^{-15}+18z^{-17}+\frac12z^{-19}-32z^{-21}$	computed from $x=\frac14z\left(\frac{1+2z^{-2}+2z^{-8}+\ldots}{1+z^{-4}+z^{-12}+\ldots}\right)^2$
+186	$-\frac{23}{16384}y^{-7}$	$-\frac7{16384}y^{-7}$	inversion of $y=x-\frac14x^{-1}-\frac5{64}x^{-3}-\frac{11}{256}x^{-5}-\frac{469}{16384}x^{-7}$
+187	erit numerator	erit denominator	[18] is the denominator of [7], as in [12]; for $x=1{,}3$ both are $1{,}44339$, the numerator is $1{,}65280$
+188	[24], [24]	[23], [24]	the number [24] stands at two formulas and [23] is missing; the first of the two is [23]
+188	$\frac{41}{8024}x^{-6}$	$\frac{41}{1024}x^{-6}$	computed from $\frac{Gx}{Fx}$
+192	$1+\left(\frac12\right)^2+\left(\frac{1.3}{2.4}\right)^3$	$1+\left(\frac12\right)^3+\left(\frac{1.3}{2.4}\right)^3$	the series of the cubes, as before and after it
+197	$\mu\mu xx'(xy+x'y')$	$\mu\mu xy(xx'+yy')$	from 1), since $\surd(1+\mu\mu xx)(1-xx)=x'(1+\mu\mu xx)$
+202	$\frac1{M\cos\varphi}=\frac{(\Pi z^4)^6}{(\Pi zz)^4}$	$\frac1{M\cos\varphi}=\frac{(\Pi z^4)^{10}}{(\Pi zz)^4(\Pi z^8)^4}$	only this equals $pp+qq=1+4zz+4z^4+\ldots$. The same wrong quotient stands twice on p. 203, and the framed formula made from it is wrong with it
+202	$Q=zzP,\ R=z^4Q,\ S=z^6R$	$Q=-zzP,\ R=-z^4Q,\ S=-z^6R$	for small $z$ the coefficient of $\alpha^3$ is $-zz$
+208	$\frac12\cdot\frac M{x'}\left(1+2\frac{y'(x'x'-y'y')}{y(xx-yy)}+4\frac{y''(x''x''-y''y'')}{y(xx-yy)}\ldots\right)$	$\frac12M\left(\frac1{x'}+\frac2{x''}\cdot\frac{y'(x'x'-y'y')}{y(xx-yy)}+\frac4{x'''}\cdot\frac{y''(x''x''-y''y'')}{y(xx-yy)}\ldots\right)$	repeating the line above brings in $\frac1{x''}$, $\frac1{x'''}$; for $x=3$, $y=1$ the derivative is $0{,}69049$, the printed series gives $0{,}67543$
+214	$\frac{chA'^{\frac12}A''^{\frac14}A'''^{\frac18}\ldots}{4x}$	$\frac{4xxhA'^{\frac12}A''^{\frac14}A'''^{\frac18}\ldots}c$	by [1] $a'^{\frac12}a''^{\frac14}a'''^{\frac18}\ldots=\frac c{4xx}$
+215	$\operatorname{tg}2\omega'.\surd\cos2M'=\operatorname{tg}2\omega'.\surd\frac{b'}{a'}$; $\operatorname{tg}2\omega''.\surd\cos2M''=\operatorname{tg}2\omega''.\surd\frac{b''}{a''}$	$\operatorname{tg}2\omega':\surd\cos2M'=\operatorname{tg}2\omega'.\surd\frac{a'}{b'}$; $\operatorname{tg}2\omega'':\surd\cos2M''=\operatorname{tg}2\omega''.\surd\frac{a''}{b''}$	computed for $\frac ba=0{,}26$, $\varphi=0{,}9$: only so the series $\omega,\frac12\omega',\frac14\omega''$ ends in $\varphi^\infty=0{,}590066$; as printed it ends in $0{,}616362$. The line for $\omega'$ is right
+220	$\frac{1.9.25}{4.16.64}a^6$, $\frac{1.9.25}{4.16.64}b^6$	$\frac{1.9.25}{4.16.36}a^6$, $\frac{1.9.25}{4.16.36}b^6$	the last factor is $\left(\frac56\right)^2=\frac{25}{36}$; so also on p. 181
+222	$\alpha=1{,}01832497$	$\alpha=10{,}0078864$	$10+0{,}0680556+0{,}0674671-0{,}1276363$; the printed figure belongs to the number, $10^\alpha=1{,}01832497\cdot10^{10}$
+223	$P(e^{-\pi t},\,e^{2\pi u})=p(t,u)$	$P(e^{-\pi t},\,e^u)=p(t,u)$	so that it agrees with the factor $e^{-\frac{uu}{4\pi t}}$ and with $p\left(\frac1t,\frac{iu}t\right)$; if $e^{2\pi u}$ is kept, the factor must be $e^{-\frac{\pi uu}t}$
+224	case 3: $hqN=pM$, $hrN=qM$	case 3: $hqN=qM$, $hrN=pM$	from $\frac1N=\frac1M+i$; as printed, $hpN$ and $hqN$ are the same in cases 3 and 5
+224	$i^\alpha\surd(\delta+\gamma M)$	$i^\alpha\surd(\delta+\gamma Mi)$	the denominator of $N$ is $\delta+\gamma Mi$
+225	$\alpha\alpha+\beta\beta=A$, $\gamma\gamma+\delta\delta=C$	$\alpha\alpha+\beta\beta=C$, $\gamma\gamma+\delta\delta=A$	$M=\frac{\alpha+\beta i}{\delta-\gamma i}=\frac{D+Bi}{\gamma\gamma+\delta\delta}$, and the algorithm begins with $M=\frac{D+Bi}{A}$
+225	$DD+B''B''=A''A''$	$DD+B''B''=A''A'''$	as in the two lines above, $AA'$ and $A'A''$
+225	$\varepsilon^h\surd\frac{D+Bi}{A}\cdot qM=rM'$	$\varepsilon^{-h}\surd\frac{D+Bi}{A}\cdot qM=rM'$	$\surd M\cdot qM=r\frac1M=r(M'-hi)=\varepsilon^h\,rM'$, since $r(t+hi)=e^{-\frac14\pi hi}\,rt$; also checked with numbers
+226	mag man $D=-1$ setzen	mag man $D=1$ setzen	$AC-BB=DD=1$ for the form $\frac1g,\frac hg,\frac{gg+hh}g$, and $M=\frac{D+Bi}A=g+hi$ only with $D=1$; it is the determinant $-DD$ that is $-1$
+227	$\int\frac{dT''}{\surd(a''a''\sin2{T''}^2+b''b''\cos2{T''}^2)}$	$\int\frac{dT''}{\surd(a''a''\sin4{T''}^2+b''b''\cos4{T''}^2)}$	checked with numbers; the editor gives it so in a footnote on p. 283
+229	$-(4a'''a'''-b'''b''')$	$-4(a'''a'''-b'''b''')$	must be $-64c'''c'''$, as in art. 13, and $a'''a'''-b'''b'''=16c'''c'''$
+230	$+2a'p'\cos T+4a''p''\cos T'+8a'''p'''\cos T''$	$+2a'c'p'\cos T+4a''c''p''\cos T'+8a'''c'''p'''\cos T''$	$8c'\sin T'=2a'c'p'$, because $4\sin T'=a'p'$; checked with numbers
+230	$b'\ 302{,}27944$, logarithm $2{,}4804086$	$b'\ 302{,}27959$, logarithm $2{,}4804088$	$\sqrt{302{,}78\cdot301{,}78}=302{,}279586$; the mean $\alpha$ is then $302{,}27979$ (logarithm $2{,}4804091$), not $302{,}27977$
+233	$\delta^n=D^n=-\frac5{2.128}$	$\delta^n=D^n=-\frac{21}{8.128}$ (from $n=3$ on)	slip in Pfaff's calculation, noted by the editor on p. 283: $-\frac5{2.128}$ holds only for $D''$, and $\delta''=-\frac{11}{4.128}$
+233	wenigtens für gewisse Werthe	wenigstens für gewisse Werthe	
+234	$f(1,\sin\omega)=\frac{\cos\omega}{\log\operatorname{tg}\frac12\omega}$	$f(1,\sin\omega)=\frac{\cos\omega}{\log\operatorname{cotg}\frac12\omega}$	$\frac{1+\cos\omega}{\sin\omega}=\operatorname{cotg}\frac12\omega$; as printed the mean is negative
+248	Crelles Journal 2 (1828), S. 101	Crelles Journal 2 (1827), S. 101	the same footnote says that this part appeared on 20 September 1827
+251	Gauss an Bessel, oben S. 247	Gauss an Bessel, oben S. 249	the letter to Bessel begins on p. 248; the words on Pfaff's book that did not appear are on p. 249
+252	$c^2=\sqrt{a^2-b^2}$	$c=\sqrt{a^2-b^2}$	as in (4a) and (15)
+253	$\lim\frac{a_{-n}}{2^n}=\lim\frac{b_{-n}}{2^n}$ (after $\lim\bar a_n=\lim\bar c_n$)	$\lim\frac{a_{-n}}{2^n}=\lim\frac{c_{-n}}{2^n}$	by (8) $\frac{c_{-n}}{2^n}=\bar c_n$, while $\frac{b_{-n}}{2^n}$ tends to $0$
+254	$-\frac1{c^2}d\log k'=-\frac C{a^2}(AdB-BdA)$	$-\frac1{c^2}d\log k'=\frac C{a^2}(AdB-BdA)$	from (13) with $\frac{M(a,b)}{M(a,c)}=\frac AB$; only so does (17) follow
+254	$B=1+\frac14k^2+\left(\frac{1.3}{2.4}\right)^2k^2+\cdots$	$B=1+\frac14k^2+\left(\frac{1.3}{2.4}\right)^2k^4+\cdots$	as in (18)
+256	$r(x)=2x^{\frac14}(1+x^2+x^6+x^{10}+\cdots)$	$r(x)=2x^{\frac14}(1+x^2+x^6+x^{12}+\cdots)$	the exponents are $n(n+1)$
+258	S. 25, l. (1)	S. 25, Gl. (1)	the G has dropped out; the two references after it have "Gl."
+259	$z=\frac12x+\frac1{16}xx+\frac1{32}x^3-\cdots$	$z=\frac12x-\frac1{16}xx+\frac1{32}x^3-\cdots$	as in formula [1], p. 172
+262	$1-4z^2+20z^4+663z^6+\ldots$	$1-4z^2+20z^4-64z^6+\ldots$	[3]$'$ put into [1] gives $-176+192-80=-64$ for the coefficient of $z^6$, as Gauss has it in [22], p. 188
+264	er lautet $\frac{41}{16048}$	er lautet $\frac{41}{2048}$	the division of $[34]''$ by [33] gives $\frac{41}{2048}$; formula [13] on p. 178 is printed with this value
+265	$q=a\nu(1-\nu^2)\frac\pi2\frac{dK}{d\nu}+(1-\nu^2)\frac\pi2K$	$q=a\nu(1-\nu^2)\frac\pi2\frac{dK}{d\nu}+a(1-\nu^2)\frac\pi2K$	from $(\alpha)$; the next formula has the factor $a$ in both terms
+265	Werke III, S. 261 ff., besonders S. 373	Werke III, S. 361 ff., besonders S. 373	the paper of 1800 stands in Werke III, pp. 361 to 374
+271	läßt jetzt $Q$ als agM. erkennen	läßt jetzt $Q$ als reziproken Wert eines agM. erkennen	by [14] and [20] $Q=\frac1{M(x,\sqrt{x^2-1})}$; $Q$ is the function $\varphi x$ of [III.], the reciprocal of an agM.
+273	am 14. Dezember 1798 zu Helmstedt	am 14. Dezember 1799 zu Helmstedt	No. 101 stands between No. 100 (November 1799) and No. 102 (23 December 1799)
+274	$\frac4{e^{\frac32\pi}-e^{-\frac32\pi}}\operatorname{sc}3\varphi$	$\frac4{e^{\frac32\pi}+e^{-\frac32\pi}}\operatorname{sc}3\varphi$	as in the first term and in [2], p. 194; checked with numbers
+275	$\vartheta_{01}(n\mid q)=1\quad2q\cos2n\pi+\ldots$	$\vartheta_{01}(n\mid q)=1-2q\cos2n\pi+\ldots$	the minus sign has dropped out
+277	Summa io quarundam serierum singularium	Summatio quarundam serierum singularium	a t has dropped out of the title
+279	$\frac BA=\frac{\vartheta_{01}^2(v\mid q)}{\vartheta_{01}^2(v\mid q)}$	$\frac BA=\frac{\vartheta_{01}^2(v\mid q)}{\vartheta_{00}^2(v\mid q)}$	by $[5]'$ $A=H\cdot\vartheta_{00}^2(v\mid q)$
+279	$v=e^{2\pi iy}$	$y=e^{2\pi iv}$	$y$ is the factor in [5], p. 214, and $v$ the argument that is doubled in $\vartheta(2v\mid q^2)$; so also on p. 321
+279	Größe $x$ ist mit der ... durch $z$ bezeichneten Größe identisch	$x^2$ ist mit der ... durch $z$ bezeichneten Größe identisch	by [18], p. 197, $z^2=e^{-\pi\frac{M(a,b)}{M(a,c)}}$, and the formula that follows here gives this value to $x^4$
+283	$b=1-a=\frac{\mathrm b}{\mathrm a-\mathrm b}$	$b=a-1=\frac{\mathrm b}{\mathrm a-\mathrm b}$	$b=301{,}78=302{,}78-1$
+283	$a''=\frac{a'+b'}2,\quad a''=\sqrt{a'b'}$	$a''=\frac{a'+b'}2,\quad b''=\sqrt{a'b'}$	
+284	de methodo angentium inversa	de methodo tangentium inversa	a t has dropped out
+285	Marquis de la Romaña	Marquis de la Romana	the name is La Romana; Gauss writes it so on p. 245
+288	$\bigl(\cos2k\omega\pi-i\sin2k\omega\pi\bigr)$ (formula after "Allgemeiner")	$\bigl(\cos2k\omega\pi+i\sin2k\omega\pi\bigr)$	as printed the two sides are conjugate to each other (checked with numbers); the manuscript, with $-i$ on both sides, was right, and the editor's change on the left (footnote *) made the formula wrong
+288	$\sum e^{-\alpha'(k+\omega')^2}\bigl(\cos2k\omega\pi-i\sin2k\omega\pi\bigr)$	$\sum e^{-\alpha'(k+\omega')^2}\bigl(\cos2k\omega\pi+i\sin2k\omega\pi\bigr)$	with $-i$ on the left the right side needs $+i$; checked with numbers
+290	fourth term of $P$: $\frac{x^{2n}.1-x^{2n+3}.1-x^{n+1}.1-x^{n+2}}{\ldots}$	$\frac{x^{3n}.1-x^{2n+3}.1-x^{n+1}.1-x^{n+2}}{\ldots}$	only so does the subtraction of the fourth term of $Q$ give the fourth term of $R$
+290	$1+x^n.1+x^{n+1}.1+x^{n-2}.1+x^{n+3}$	$1+x^n.1+x^{n+1}.1+x^{n+2}.1+x^{n+3}$	as in the denominators of $P$ and $Q$
+290	allgemein, so lange $n>1$	allgemein, so lange $n>0$	the relation holds for $n=1$ too and is used there on the next page; only $n=0$ is an exception
+292	$1\quad x^{n+3}.1-x^{n+5}$	$1-x^{n+3}.1-x^{n+5}$	the minus sign has dropped out
+292	$(1-x^2)(1-x^4)(1-x^{16})\ldots$	$(1-x^2)(1-x^4)(1-x^6)\ldots$	the product is $[xx]$, as $\frac{[xx]^2}{[x]}$ requires
+292	$[-x]=\frac{[xx]}{[x][x^4]}$	$[-x]=\frac{[xx]^3}{[x][x^4]}$	checked with numbers
+293	$[x^3]=1-3x+5x^3-7x^6+\ldots$	$[x]^3=1-3x+5x^3-7x^6+\ldots$	the series is the cube of $[x]$; checked with numbers
+294	$1-x\left(y^4+\frac1{y^4}\right)+x^4\left(y^{16}+\frac1{y^{16}}\right)$; last formula: $\left(y^3+\frac1{y^3}\right)y^9$	$1-x\left(y^4+\frac1{y^4}\right)+x^4\left(y^8+\frac1{y^8}\right)$; $\left(y^3+\frac1{y^3}\right)x^9$	the first checked with numbers; the second as in the formula before it
+296	$\frac{(2)^{10}}{(1)^4(4)^4}-\frac{(6)^{16}}{(3)^4(12)^4}$	$\frac{(2)^{10}}{(1)^4(4)^4}-\frac{(6)^{10}}{(3)^4(12)^4}$	checked with numbers
+296	$\varepsilon-\varepsilon\varepsilon=\surd3$	$\varepsilon-\varepsilon\varepsilon=\surd-3$	$\varepsilon$ is a cube root of unity, so $(\varepsilon-\varepsilon\varepsilon)^2=-3$
+298	$\left(1-\frac{x^{17}}y\right)\left(1-\frac{x^{19}}y\right)$	$\left(1-\frac{x^{17}}y\right)\left(1+\frac{x^{19}}y\right)$	as $\left(1-\frac{x^7}y\right)\left(1+\frac{x^9}y\right)$; the expansion holds only so
+303	$x^{\frac1{12}+\omega\omega}F(x,x^{2\omega})=F(x',e^{-iP\omega})x'^{\frac1{12}}$	$x^{-\frac1{12}+\omega\omega}F(x,x^{2\omega})=F(x',e^{-iP\omega})x'^{-\frac1{12}}$	from the formula in the text; checked with numbers
+303	$=2(1+\surd5)\frac{[xx]^2[x^5][x^{20}]}{[x][x^4][x^{10}]}$	$=(1+\surd5)\frac{[xx]^2[x^5][x^{20}]}{[x][x^4][x^{10}]}$	for $x=0$ the left side is $1+\surd5$; checked with numbers
+303	$\left(1+\frac{x^4\varepsilon^4}{y^6}\right)$	$\left(1+\frac{x^4\varepsilon^4}y\right)$	as $\left(1+\frac{xx\varepsilon^4}y\right)$
+305	$=\varepsilon N[-x](1+x^3)(1-\varepsilon^3x)(1-\varepsilon^2x)\ldots$	$=\varepsilon N[-x](1+\varepsilon^3)(1-\varepsilon^3x)(1-\varepsilon^2x)\ldots$	for $x=0$ the line before gives $N(\varepsilon+\varepsilon^4)=\varepsilon N(1+\varepsilon^3)$
+307	$\frac{48b^4-2144b^5+6144b^3-4096b}{823\,543}[B]$	$\frac{48b^7-2144b^5+6144b^3-4096b}{823\,543}[B]$	from the equation for $A$; checked with numbers
+307	last term of the equation for $B$: $-\frac1{823\,543}$	$-\frac{b^8}{823\,543}$	from the equation for $A$; checked with numbers
+307	$T^4+(12t-16t^3)T^3+6ttT^3-\ldots$	$T^4+(12t-16t^3)T^3+6ttT^2-\ldots$	from $(T-t)^4$
+307	$3\{T(1-tt)+t(1-TT)\}$	$3\{T(1-tt)-t(1-TT)\}$	as in the last formula of the article, with $\sin(2N-2n)$ in the denominator; checked with numbers
+308	$(1+2xx\cos2\varphi+2x^4\cos4\varphi+\text{etc.})$ in $P'P'-PP''$	$(1+2xx\cos2\varphi+2x^8\cos4\varphi+\text{etc.})$	this is the series $p$, as in $PP$; checked with numbers
+309	$-2x^{\frac92}\sin\frac32\varphi$	$-2x^{\frac94}\sin\frac32\varphi$	the exponents are $\frac14,\frac94,\frac{25}4,\frac{49}4$
+309	$P'P'-PP''=\ldots-\frac{ab'+ba'}{aa+bb}RR$	$P'P'-PP''=\ldots-\frac{ab'-ba'}{aa+bb}RR$	from $PP=ap+br$, $RR=bp-ar$; checked with numbers
+310	$(PR'-RP')^2=\frac14(aa+bb)(ap-br)(bp+ar)$	$(PR'-RP')^2=\frac14(aa+bb)^2(ap-br)(bp+ar)$	each factor of the next line has the factor $aa+bb$; checked with numbers
+315	$\frac uU-\frac12\frac{uu}{UU}-\ldots$	$-\frac uU-\frac12\frac{uu}{UU}-\ldots$	expansion of $\log\left(1-\frac uU\right)$; [9] has $-\cos(E-e)$
+316	$\frac13(1-\lambda^3)B'''\cos3E$	$\frac13(1-\lambda^3)B'''\sin3E$	as the other terms with $B$
+319	$\frac B{A^3}=\lambda-3\lambda^3+10\lambda^5-29\lambda^7\ldots$	$\frac B{A^3}=-(\lambda-3\lambda^3+10\lambda^5-29\lambda^7\ldots)$	by the lines before it $B=-A(\lambda+\ldots)$
+320	$t=T\frac{(1-\mu^4)^2+\mu^6TT}{(1-\mu\mu)^2+\mu\mu TT}\cdot\frac{(1-\mu^8)^2+\mu^{14}TT}{(1-\mu^6)^2+\mu^{10}TT}\cdot$ etc.	$t=T\frac{(1-\mu^8)^2+\mu^6TT}{(1-\mu^4)^2+\mu\mu TT}\cdot\frac{(1-\mu^{16})^2+\mu^{14}TT}{(1-\mu^{12})^2+\mu^{10}TT}\cdot$ etc.	from [15] with $u=\mu x$, $\lambda=\mu\mu$; checked with numbers
+320	$\frac{(1-\mu^4)(1-\mu^8)(1-\mu^{12})\ldots}{(1-\mu\mu)(1-\mu^6)(1-\mu^{10})\ldots}$	$\left(\frac{(1-\mu^8)(1-\mu^{16})(1-\mu^{24})\ldots}{(1-\mu^4)(1-\mu^{12})(1-\mu^{20})\ldots}\right)^2$	the factor must be $A$ of [25]; in the fractions after it, too, read $(1-\mu^8)^2$, $(1-\mu^4)^2$, $(1-\mu^{16})^2$, $(1-\mu^{12})^2$ for $(1-\mu^4)^2$, $(1-\mu\mu)^2$, $(1-\mu^8)^2$, $(1-\mu^6)^2$
+321	Handbuch 18, Bd, S. 221—223	Handbuch 18, Bd, S. 221—233	so on pp. 278, 280 and 337
+322	Werke III, S. 436—415	Werke III, S. 436—445	the paper begins on p. 436, and the next one on p. 446
+324	$t=\frac{P(x,y)}{Q(x,y)}$	$t=\frac{P(x,y)}{R(x,y)}$	by p. 321 $R(x,y)=\vartheta_{10}(v\mid q)$ and $Q(x,y)=\vartheta_{01}(v\mid q)$
+325	$\arcsin\frac T{2\mu}=i\log u$	$\arcsin\frac T{2\mu}=\frac\pi2+i\log\frac u\mu$	$\frac T{2\mu}=\frac12\left(\frac u\mu+\frac\mu u\right)=\cos\left(i\log\frac u\mu\right)$; in the formula for $t$ that follows, too, $\frac\pi2+i\log\frac u\mu$ must stand for $i\log u$ (checked with numbers)
+327	$T=1+\frac{3.10}{13}xx+\frac{5.10.12}{13.15}x^4+\ldots$	$T=1+\frac{3.10}{13}xx+\frac{6.10.12}{13.15}x^4+\ldots$	the first factors are $1,3,6,10$, as in $U$
+330	autet, ergibt sich aus diesem	lautet, ergibt sich aus diesem	the l has dropped out
+341	$(\alpha+\beta-\gamma+1)(\gamma+1-(\alpha+\beta+1)x)$	$(\alpha+\beta-\gamma+1)(1-\gamma+(\alpha+\beta+1)x)$	by differentiating (22); checked with numbers
+342	(26) $F'(\alpha+1,\beta+1,\gamma+1)=\frac\gamma{\alpha\beta}F'(\alpha,\beta,\gamma)$	$F(\alpha+1,\beta+1,\gamma+1)=\frac\gamma{\alpha\beta}F'(\alpha,\beta,\gamma)$	this is equation (1)
+344	(38) $F(\alpha-1,\beta+1,\gamma)-F(\alpha+1,\beta-1,\gamma)$	$F(\alpha,\beta+1,\gamma)-F(\alpha+1,\beta,\gamma)$	difference of (34) and (35); checked with numbers
+345	(41) $\frac{2(\gamma-\beta)}{\gamma.\gamma+1}x$	$\frac{1(\gamma-\beta)}{\gamma.\gamma+1}x$	$\alpha+1$ in (40) for $\alpha=0$; checked with numbers
+345	(41) $\frac{3(\gamma+1-\beta)}{\gamma+2.\gamma+3}x$	$\frac{2(\gamma+1-\beta)}{\gamma+2.\gamma+3}x$	$\alpha+2$ in (40) for $\alpha=0$; checked with numbers
+347	(46), at the end: $1+$ etc.	$1-$ etc.	as in (39), from which it comes
+347	vermittelst der Formeln (43) die übrigen $A',A''$ etc.	vermittelst der Formeln (44) die übrigen $A',A''$ etc.	(44) gives $A'$ from $A^0$ and $B^0$, and so on; (43) is the relation between three coefficients
+351	$\mathfrak A=\frac{\Pi(-\frac12).\Pi(-\frac12-\alpha+\beta).\Pi(-\frac12+\alpha-\beta)}{\Pi(-\frac12-\alpha).\Pi(-\frac12-\beta).\Pi(-\frac12-\alpha-\beta)}$	$\mathfrak A=\frac{\Pi(\alpha-\frac12).\Pi(\beta-\frac12)}{2\Pi(-\frac12).\Pi(\alpha+\beta-\frac12)}$	for $\alpha=\beta=0$ V. requires $\mathfrak A=\frac12$, the print gives $1$; with the right value V. and VI. were checked with numbers
+352	$R=A\left(-2\Pi'0-\ldots\right)$	$R=A\left(2\Pi'0-\ldots\right)$	for $\alpha=\beta=\frac12$ the bracket must be $4\log2$; checked with numbers
+352	$\left.-\frac{\Pi'(\beta-1)}{\Pi(\beta-1)}\right)+(1)\alpha\beta x+((1)+(2))\ldots+$ etc.	$\left.-\frac{\Pi'(\beta-1)}{\Pi(\beta-1)}\right)P-A\bigl((1)\alpha\beta x+((1)+(2))\ldots+\text{etc.}\bigr)$	the bracket multiplies the series $P$, and the second series has the factor $-A$; checked with numbers
+355	$+\alpha(\beta-\gamma)F(\alpha+1.\beta,\gamma)$	$+\alpha(\beta-\gamma)F(\alpha+1,\beta,\gamma+1)$	only so is the sum $0$; checked with numbers
+357	$((\alpha+\beta-\gamma-\delta+2)t+\gamma+\delta-1)\frac{dP}{dt}$	$((\alpha+\beta-\gamma-\delta)t+\gamma+\delta-1)\frac{dP}{dt}$	by substituting $x=\frac t{t-1}$ in the equation before; checked with numbers
+359	insofern von $F\left(\theta,1+\theta,n+1,-\frac{ff}{1-ff}\right)$	insofern von $F\left(\theta,1-\theta,n+1,-\frac{ff}{1-ff}\right)$	as in the line before
+361	$-\frac1{aa}\left(\frac12tt+\frac13t^3+\frac16t^4+\text{etc.}\right)$	$-\frac1{aa}\left(\frac12tt+\frac13t^3+\frac18t^4+\text{etc.}\right)$	the integral of $\frac{t^3}2$ is $\frac{t^4}8$
+363	art. 20. der Disquisitiones circa seriem, Werke III, S. 152	art. 29. der Disquisitiones circa seriem, Werke III, S. 152	the series with the Bernoulli numbers stands in art. 29; art. 20 is on pp. 145 and 146
+373	the errors wich happen	the errors which happen	in the quoted English title
+378	$x=3{,}183\,297\pm6{,}896\,441\sqrt{-1}$	$x=3{,}186\,308\pm6{,}897\,636\sqrt{-1}$	the polar form in the next line gives $3{,}186308\pm6{,}897629\,i$; the zero computed again is $3{,}186308\pm6{,}897636\,i$, with modulus $7{,}598022$ (print $7{,}598016$)
+385	die allgemeine Lösung von [1] in der Form [11]	die allgemeine Lösung von [2] in der Form [11]	[1] is the series, [2] the differential equation; the footnote on the same place has "Die Lösung [11] der Differentialgleichung [2]"
+388	$\lambda=\frac12\pi\left(k+\frac12\right)-\frac{3}{32\lambda}+\cdots$	$\lambda=\frac12\pi\left(k+\frac14\right)-\frac{3}{32\lambda}+\cdots$	as in [17] with $\lambda=\sqrt x$; the first zero of $J_1(2\lambda)$ is $\lambda=1{,}91585$, and the formula gives $1{,}9158$ with $\frac14$, $2{,}3165$ with $\frac12$
+394	$L'<M^m$ and $L^n\leqq L'$	$L^l<M^m$ and $L^n\leqq L^l$	the letter $l$ was read as a prime: any term $L^l$ is compared with any term $M^m$, and the next words speak of $l$ and $m$
+394	die kleiner als 1 und $m$ (oder auch der kleinsten von beiden gleich) ist	die grösser als $l$ und $m$ (oder auch der grössten von beiden gleich) ist	"1" is the letter $l$; $L^n\leqq L^l$ and $M^n\geqq M^m$ hold for $n\geqq l$ and $n\geqq m$, since the $L$ do not increase and the $M$ do not decrease
+406	$\alpha-1,\ \beta-1,\ \gamma-1$, u.s.w.	$\alpha,\ \beta-1,\ \gamma-1$, u.s.w.	the terms behave like $e^{-\alpha n}n^{-\beta}(\log n)^{-\gamma}\cdots$, and $\sum e^{-\alpha n}$ converges for every $\alpha>0$; with $\alpha-1$ the series $\sum n^{-2}$ would diverge
+419	$P_1=\frac12A_1(e^y+e^{-y})+\frac12iB(e^y-e^{-y})$	$P_1=\frac12A_1(e^y+e^{-y})+\frac12iB_1(e^y-e^{-y})$	the general formula in the next line with $n=1$
+432	art. [2.], Gleichung [28], S. 423	art. [3.], Gleichung [28], S. 423	art. [3.] begins before eq. [24] on the same p. 423
+456	$\psi(\Delta,\frac12))-\psi(\Delta,\frac12b)$	$\psi(\Delta,\frac12(a+b))-\psi(\Delta,\frac12b)$	the angle $BCF$ given just above
+456	Von $O$ fälle man auf $AB$ das Lot $OD$, auf $AC$ das Lot $BF$	Von $O$ fälle man auf $AB$ das Lot $OD$, von $B$ auf $AC$ das Lot $BF$	$BF$ starts at $B$; it is used below as a side of the right triangles $BAF$ and $BCF$
+467	hircum mulcere	hircum mulgere	the saying is "to milk the he-goat", as in the verse of Virgil quoted on p. 468 ("mulgeat hircos"); "mulcere" is "to stroke"; again on p. 468
+480	eine bestimmte Verminderung $\lambda_2$	eine bestimmte Verminderung $2\lambda_2$	the equation that follows, $\delta x_1\,\delta^2x_1+\cdots=-\lambda_2$, prescribes a decrease of the sum of squares by $2\lambda_2$, as on p. 474; the editors put in the same factor 2 for $\lambda_1$ a few lines before
+481	der grösste positive Coefficient $K_n$	der grösste negative Coefficient $K_n$	$K_1\delta u_1+\cdots+K_n\delta u_n=-\lambda_1$ is to be negative with all $\delta u\geqq0$; p. 479 has "den grössten negativen Werth"
+481	von der Dim[ension] $(n-2)$ durch $4n$	von der Dim[ension] $(n-2)$ durch $2n(n-1)$	in Wachter's letter; the cube of $n$ dimensions has $4\cdot\frac{n(n-1)}{2}$ boundaries of dimension $n-2$; $4n$ is right only for $n=3$ (12 edges)
+502	Numeros fractionum inaequalium	Numerus fractionum inaequalium	subject of the sentence; the facsimile, p. 487, has "Numerus"
+502	muß es statt 185 heißen 165	Gauss's 185 is right and stays	from $\Phi^{\prime2}=1-\Phi^3$ the coefficient of $z^{16}$ is $-\frac{37}{20873216}=-\frac{3\cdot185}{1792\cdot52\cdot14\cdot15\cdot16}$; the 165 comes from the factor $11\cdot15$ on p. 140, last line, which should be 185
+502	$-\frac{1\cdot3\cdot3\cdot5\cdot5\cdot9\cdot9\cdot11\cdot11\cdot15}{1\cdot2\cdot3\cdots14\cdot15}$	$-\frac{1\cdot3\cdot3\cdot5\cdot5\cdot9\cdot9\cdot11\cdot185}{1\cdot2\cdot3\cdots15\cdot16}$	the factor 16 is missing below, and $11\cdot15=165$ should be 185; the value is $-\frac{37}{20873216}$
+506	$(2c-a-b)^2+3(b-c)^2$	$(2c-a-b)^2+3(a-b)^2$	as in the two lines above; with $a=1$, $b=c=0$ one has $4(m+1)=4$, but the print gives 1
+515	art. 28. … Werke III, S. 251	art. 28. … Werke III, S. 151	the paper circa seriem ends before p. 163 of Werke III, and its art. 28 begins on p. 151
+516	$=\frac12\sum_{m,n}\left\{\frac{1}{(m+n\sqrt{-1})^4}+\frac{1}{(m-n\sqrt{-1})^4}\right\}^k$	$=\frac{1}{2^k}\sum_{m,n}\left\{\frac{1}{(m+n\sqrt{-1})^4}+\frac{1}{(m-n\sqrt{-1})^4}\right\}^k$	the factor $\frac12$ belongs inside the $k$-th power
+516	von der $k$-ten Potenz der Größe $\Pi$	von der $4k$-ten Potenz der Größe $\Pi$	$s_k$ is the coefficient belonging to $\frac{x^{4k}}{\Pi^{4k}}$; for example $s_1=\frac{1}{15}\left(2\int_0^1\frac{dx}{\sqrt{1-x^4}}\right)^4$
+516	$\Pi=\int_0^1\frac{dx}{\sqrt{1-x^4}}$	$\Pi=2\int_0^1\frac{dx}{\sqrt{1-x^4}}$	the factors $1-\frac{1}{(m+n\sqrt{-1})^4}\frac{x^4}{\Pi^4}$ must vanish at the zeros of sinlemn, whose smallest positive one is $2\int_0^1\frac{dx}{\sqrt{1-x^4}}=2{,}62206$
+532	deren große Achse gleich 1 ist	deren große Halbachse gleich 1 ist	$\int_0^\pi\sqrt{1-x^2\cos^2\varphi}\,d\varphi$ is called half the perimeter below; that holds for the semi-axis 1 (for $x=0$ it is $\pi$)
+535	$\frac{4}{e^{\frac32\pi}-e^{-\frac32\pi}}$	$\frac{4}{e^{\frac32\pi}+e^{-\frac32\pi}}$	as in the first term; with the factor $\frac{\pi}{\varpi}$ plus gives $0{,}0430495$ as in no. 91b, minus gives $0{,}0430564$
+538	$4\left(z^{\frac12}+z^{\frac92}+z^{\frac{25}{4}}+\ldots\right)^2$	$4\left(z^{\frac12}+z^{\frac92}+z^{\frac{25}{2}}+\ldots\right)^2$	with $z=e^{-\frac12\pi}$ the third term must become $e^{-\frac{25}{4}\pi}$
+539	Klügels Analytischer Geometrie, 1770	Klügels Analytischer Trigonometrie, 1770	Klügel's book of 1770 is the Analytische Trigonometrie
+549	$\left(1+\frac{x}{\alpha}\right)\left(1+\frac{x^3}{\alpha}\right)\left(1+\frac{x^5}{\alpha}\right)$	$\left(1+\frac{x}{\alpha}\right)\left(1+\frac{x^3}{\alpha}\right)\left(1+\frac{x^5}{\alpha}\right)\ldots$	the second product is infinite like the first
+550	$\frac{mn}{M(a,b)}$	$\frac{mn}{M(m,n)}$	the two numbers are $m$ and $n$; $a$ and $b$ do not occur here
+577	in der zweiten Abhandlung des vorliegenden zehnten Bandes	in der zweiten Abteilung des vorliegenden zehnten Bandes	volume X has two parts ("Abteilungen"); elsewhere the text has "in der zweiten Abteilung dieses Bandes"

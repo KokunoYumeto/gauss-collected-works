@@ -16,6 +16,7 @@
     \edef\GPout{\csname GPother\GPhere-\GPkey-#1\endcsname}%
     \ifx\GPout\@empty\else\hyperlink{#1-native-\GPout}{\strut#2}\fi
   \else\hyperlink{#1-native-\GPkey}{\strut#2}\fi}
+\newcommand{\GPmislink}{\ifcsname GPmis-\GPkey\endcsname\hskip4pt\hyperlink{mis-\GPkey}{\strut M}\fi}
 \newcommand{\GPkeysorig}{\GPway{en}{E}\hskip6pt\GPway{de}{D}}
 \newcommand{\GPkeysen}{\GPway{orig}{O}\hskip6pt\GPway{de}{D}}
 \newcommand{\GPkeysde}{\GPway{orig}{O}\hskip6pt\GPway{en}{E}}
@@ -40,7 +41,7 @@
   \put(0,0){\makebox[0pt][l]{\kern19pt\raisebox{\GPtop}[0pt][0pt]{%
     \vtop{\hsize=28pt\offinterlineskip\normalfont\sffamily\fontsize{7.5}{9}\selectfont
     \hbox to28pt{\hfil{\color{black!66}\strut#4}\hfil}\kern1pt
-    \hbox to28pt{\hfil\csname GPkeys#2\endcsname\hfil}}}}}%
+    \hbox to28pt{\hss\csname GPkeys#2\endcsname\GPmislink\hss}}}}}%
   \endgroup}
 \AddToHook{shipout/foreground}{%
   \global\GPprev=0pt

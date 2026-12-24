@@ -50,10 +50,27 @@ The translator and the readers had also marked places in formulas, numbers and w
 | X.1 | 129,144 | 81 | 470 | 36 |
 | X.2 | 109,936 | 79 | 238 | 40 |
 | XI.1 | 147,724 | 133 | 249 | 30 |
-| XI.2 | 146,598 | 30 | 247 | 19 |
+| XI.2 | 146,598 | 28 | 247 | 19 |
 | XII | 142,802 | 13 | 208 | 11 |
 
-Misprints of the edition stay in the original as they are printed. The English gives what is plainly meant for words, dates and names; in formulas it keeps what is printed. Worn commas, specks of dust and lost dots over letters are not copied.
+Misprints of the edition stay in the original as they are printed. The English has what is meant where a word is misprinted and in a few plain cases of dates and numbers; its formulas, and most of its dates and numbers, are those of the print. Worn commas, specks of dust and lost dots over letters are not copied.
+
+## The misprints of the print
+
+Of the marked places in the six volumes, 1,474 really stand in the print so. Whether something is wrong there, and what is meant, was worked out a second time by ten helpers (Claude Opus 5.6 at effort high): numbers were computed again, formulas derived from the lines around them or tested with numbers, words judged from the sentence. [misprints.md](misprints.md) is their brief. We had mixed 88 invented places into their lists to see whether every line is really worked through; none of these inventions was accepted.
+
+833 of the places are misprints or slips. In 535 the print is right or the matter misleads nobody, 83 need more than a changed sign, and 23 stayed open. Places that belong together were joined, so each volume now ends with a list: the page, what is printed, what is meant and, where it is not plain, the reason. An M in the margin leads to it. The same lists are tables beside the sources, tab-separated: `misprints.tsv`, and `remarks.tsv` for statements that need a condition or a further step.
+
+| Volume | Misprints and slips | Remarks |
+|---|---:|---:|
+| IV | 94 | 6 |
+| X.1 | 201 | 25 |
+| X.2 | 101 | 19 |
+| XI.1 | 91 | 10 |
+| XI.2 | 128 | 14 |
+| XII | 99 | 4 |
+
+Among them are a few with consequences: the table of forces on p. 188 of XI.1, which rests on a slip in an integral (p. 185); the example of an achromatic double lens in XI.1, pp. 137–138; four values of the Swiss triangle in IV, p. 284, that have changed places; and in X.1 two corrections by the editor where Gauss's own figures are right (pp. 262 and 502). No person has checked these lists. If an entry is wrong, please open an [issue](https://github.com/KokunoYumeto/gauss-collected-works/issues).
 
 ## Rights
 

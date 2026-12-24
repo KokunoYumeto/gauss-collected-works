@@ -1,6 +1,6 @@
 # Carl Friedrich Gauss: Werke — Volume VII
 
-[826 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24b/Gauss_VII_Original.pdf) · [LaTeX](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/original-language/volume-VII/edition-20261209/) · [PPN236008730](https://gdz.sub.uni-goettingen.de/id/PPN236008730) · [All volumes](../) · [Pallas in translation](../../translations/volume_VII/)
+[826 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24c/Gauss_VII_Original.pdf) · [LaTeX](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/original-language/volume-VII/edition-20261209/) · [PPN236008730](https://gdz.sub.uni-goettingen.de/id/PPN236008730) · [All volumes](../) · [Pallas in translation](../../translations/volume_VII/)
 
 Astronomy, including the two Pallas fragments numbered [11] in Nachlass VI. The notes identify the figures and row labels obscured by the binding on pp. 562–563.
 

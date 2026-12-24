@@ -1,6 +1,6 @@
 # Carl Friedrich Gauss: Werke — Volume X, part 1
 
-[723 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24b/Gauss_X1_Original.pdf) · [LaTeX](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/original-language/volume-X1/edition-20261209/) · [PPN236018647](https://gdz.sub.uni-goettingen.de/id/PPN236018647) · [All volumes](../) · [Reading notes](edition-20261209/README.md)
+[723 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24c/Gauss_X1_Original.pdf) · [LaTeX](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/original-language/volume-X1/edition-20261209/) · [PPN236018647](https://gdz.sub.uni-goettingen.de/id/PPN236018647) · [All volumes](../) · [Reading notes](edition-20261209/README.md)
 
 Supplements to pure mathematics, correspondence and the printed mathematical diary through entry 146, including 91a and 91b. The manuscript leaves are transcribed in part.
 
