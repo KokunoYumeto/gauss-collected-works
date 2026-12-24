@@ -6,7 +6,7 @@ Each of the fourteen books of the *Werke* has an original-language reader and an
 
 > **Reading the tables.** Citations in the text generally use the printed page numbers. The counts below refer to PDF pages. For a doubtful sign or number, compare the [Göttingen scans and original-language editions](docs/original-language.md). The [C3](second-pass/C3/README.md) and [C4](second-pass/C4/README.md) records cover 653 selected readings in I–IV, VI and VIII.
 
-**Edition of 24 December 2026.** The PDFs of the originals and translations below belong to [one release](https://github.com/KokunoYumeto/gauss-collected-works/releases/tag/gauss-2026-12-24), built from the LaTeX in this repository. Its notes say what was corrected. See [Authorship and sources](#authorship-and-sources) and [Rights](#rights) for credits and conditions of use.
+**Edition of 24 December 2026.** The PDFs of the originals and translations below belong to [one release](https://github.com/KokunoYumeto/gauss-collected-works/releases/tag/gauss-2026-12-24), built from the LaTeX in this repository. Its notes say what was corrected. The LaTeX has had one more correction since then: at 345 places in the originals, most of them in volumes I to VI, a comma with a worn tail or a speck of dust had been transcribed as a period, and the translations had sometimes followed it. The next release will have these corrections in its PDFs. See [Authorship and sources](#authorship-and-sources) and [Rights](#rights) for credits and conditions of use.
 
 ## Reading editions
 
