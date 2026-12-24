@@ -1,0 +1,60 @@
+# The new English of volumes IV and X to XII
+
+On 24 December 2026 the English of six of the fourteen books was made anew from the original: volumes IV, X.1, X.2, XI.1, XI.2 and XII, 603,205 words of German, Latin and French in 9,852 paragraphs. This page says how it was done, so that others can do the same for another book or another language.
+
+**Why.** Many people speak in these volumes: Gauss in a memoir, Gauss jotting something down for himself, letters to Olbers, Bessel and Schumacher, petitions to a ministry, the dry remark of an editor, long essays about Gauss's work. The first English often kept the sentences of the German and the Latin, and it made everybody sound alike. The new one is meant to be understood at the first reading and to let you hear who is speaking.
+
+## The steps
+
+1. **The original.** The LaTeX of the original text stayed the basis. A program set aside the displayed formulas, tables, drawings and headings and gave every paragraph a number.
+2. **The translation.** GPT-6.2 Sol (OpenAI) at reasoning effort max translated the running text and the notes, in 84 requests of about 7,000 words each, over the Batch API. It read every formula in its place and returned only the words. This cost about 26 dollars. [instructions.txt](instructions.txt) has the whole of what it was asked. The main points: every sentence in full and nothing added; imagine the author speaking today; the English as formal as the author meant to sound, no more and no less; the author's images stay; a catchword stays a catchword; technical words follow the glossary.
+3. **The glossary.** [glossary.tsv](glossary.tsv) has the words that had to be the same everywhere. The glossary at the end of each volume names the works that the terms come from.
+4. **Back into the book.** A program put the formulas back and compared the formulas inside the sentences, the notes and the page marks with the original.
+5. **The reading.** Forty readers, Claude Opus 5.6 (Anthropic) at effort high, read all of it beside the original, sentence by sentence, for changed meanings, wrong terms and sentences that one has to read twice. [readers.md](readers.md) is their brief.
+6. **The corrections.** Claude Opus 5.6 at effort max prepared the volumes, decided on every remark of the readers, looked the doubtful places up in the scan and corrected about a thousand passages.
+
+What stays from the first translation: headings, contents, title pages, tables, and the words inside displayed formulas. The opening pages of each volume say who made it.
+
+## How much such a reading finds
+
+Before the reading, a program had put 280 changes of meaning into the readers' copies: "always" had become "often", a "not" was gone, "before" had become "after". The readers knew that there were some, but not where. They found 262 of them. Half of the 18 that were missed were an "only" that had been left out. [planted.tsv](planted.tsv) lists all 280.
+
+| Volume | Words | Changes planted | Found |
+|---|---:|---:|---:|
+| IV | 89,860 | 42 | 35 |
+| X.1 | 92,347 | 49 | 47 |
+| X.2 | 92,749 | 42 | 41 |
+| XI.1 | 92,930 | 49 | 44 |
+| XI.2 | 130,864 | 56 | 53 |
+| XII | 104,455 | 42 | 42 |
+
+So a mistake can still be there. If you find one, please open an [issue](https://github.com/KokunoYumeto/gauss-collected-works/issues), with the volume and the page.
+
+## The original texts and the scans
+
+On the same day the original texts of all fourteen books were compared with the scans of the print. A program for the recognition of printed text (Tesseract) read every page, and its words were compared with ours, 1.96 million in all. Where the two differed by more than the letters that such programs commonly confuse, Claude Opus 5.6 looked at the scan. In this way 975 words were corrected. Most of them were older spellings and endings that the transcription had modernized (*einmal* for *einmahl*, *gegebenen* for *gegebnen*).
+
+The translator and the readers had also marked places in formulas, numbers and words that looked wrong to them. In the six volumes above, 1,717 such places were looked up in the scan: 239 were mistakes of the transcription and are corrected; the others stand in the print as we have them. Formulas that nobody marked were not compared again.
+
+| Volume | Words compared | Words corrected | Marked places looked up | Of these corrected |
+|---|---:|---:|---:|---:|
+| I | 122,084 | 60 | | |
+| II | 127,650 | 68 | | |
+| III | 82,966 | 75 | | |
+| IV | 145,633 | 160 | 305 | 103 |
+| V | 165,454 | 81 | | |
+| VI | 281,826 | 130 | | |
+| VII | 171,387 | 10 | | |
+| VIII | 75,970 | 28 | | |
+| IX | 110,416 | 27 | | |
+| X.1 | 129,144 | 81 | 470 | 36 |
+| X.2 | 109,936 | 79 | 238 | 40 |
+| XI.1 | 147,724 | 133 | 249 | 30 |
+| XI.2 | 146,598 | 30 | 247 | 19 |
+| XII | 142,802 | 13 | 208 | 11 |
+
+Misprints of the edition stay in the original as they are printed. The English gives what is plainly meant for words, dates and names; in formulas it keeps what is printed. Worn commas, specks of dust and lost dots over letters are not copied.
+
+## Rights
+
+Our part of all this is dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).

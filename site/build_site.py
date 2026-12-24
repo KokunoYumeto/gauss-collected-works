@@ -67,8 +67,8 @@ intro = readme.split("\n## ")[0].split("\n", 1)[1].strip()
 
 rel = json.loads(subprocess.run(["gh", "release", "list", "-R", REPO, "--limit", "50", "--json", "tagName,publishedAt"],
                                 capture_output=True, text=True, encoding="utf-8").stdout)
-# The newest edition that holds every book: tag gauss-YYYY-MM-DD.
-tag = max(r["tagName"] for r in rel if re.fullmatch(r"gauss-\d{4}-\d\d-\d\d", r["tagName"]) and r.get("publishedAt"))
+# The newest edition that holds every book: tag gauss-YYYY-MM-DD, with a letter for a further release of the same day.
+tag = max(r["tagName"] for r in rel if re.fullmatch(r"gauss-\d{4}-\d\d-\d\d[a-z]?", r["tagName"]) and r.get("publishedAt"))
 info = subprocess.run(["gh", "release", "view", tag, "-R", REPO, "--json", "assets"],
                       capture_output=True, text=True, encoding="utf-8", check=True)
 url = {a["name"]: a["url"] for a in json.loads(info.stdout)["assets"]}
@@ -80,7 +80,9 @@ def tr_link(vol, lang):
     v = vol.replace(".", "")
     for n in url:
         if re.fullmatch(rf"Gauss_Werke_{v}_{lang}(_Selection|_Auswahl)?\.pdf", n):
-            return f'{"English" if lang == "English" else "Deutsch"}: {pair(url[n])}'
+            first = f"Gauss_Werke_{v}_{lang}_First_Translation.pdf"
+            more = f'<br><span class="small">First translation: {pair(url[first])}</span>' if first in url else ""
+            return f'{"English" if lang == "English" else "Deutsch"}: {pair(url[n])}{more}'
     if lang == "Deutsch" and vol in {"X.2", "XI.2"}:
         return '<span class="none">Original in German</span>'
     raise ValueError(f"No {lang} reader for {vol}")

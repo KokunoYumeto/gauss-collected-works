@@ -1,10 +1,10 @@
 # Gauss: English and German translations
 
-**The whole *Werke* in one PDF:** [English, all fourteen books, 9,008 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24/Gauss_Collected_English.pdf) · [modern German, twelve books, 7,779 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24/Gauss_Werke_Deutsch.pdf)
+**The whole *Werke* in one PDF:** [English, all fourteen books, 8,928 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24b/Gauss_Collected_English.pdf) · [modern German, twelve books, 7,780 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24b/Gauss_Werke_Deutsch.pdf)
 
-See [all fourteen books](../translations/) for the individual readers. This guide describes I–VI, VIII and IX. The [Pallas guide](../translations/volume_VII/) describes VII; the notices in the folders of X.1 to XII describe those books.
+See [all fourteen books](../translations/) for the individual readers. This guide describes I–VI, VIII and IX. Volumes IV and X.1 to XII have a [new English translation](../reading-editions/new-english/) of 24 December 2026; what is said here about the English of IV concerns the first one. The [Pallas guide](../translations/volume_VII/) describes VII; the notices in the folders of X.1 to XII describe those books.
 
-[Download the LaTeX of the translations](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24/Gauss_English_German_Collected_LaTeX.zip) · [Browse the source tree](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/translations/) · [Release with all PDFs](https://github.com/KokunoYumeto/gauss-collected-works/releases/tag/gauss-2026-12-24)
+[Download the LaTeX of the translations](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24b/Gauss_English_German_Collected_LaTeX.zip) · [Browse the source tree](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/translations/) · [Release with all PDFs](https://github.com/KokunoYumeto/gauss-collected-works/releases/tag/gauss-2026-12-24b)
 
 Both languages contain Volume I in full: the historical title matter,
 dedication, preface, all seven sections of the *Disquisitiones Arithmeticae*
@@ -79,14 +79,14 @@ The complete Contributions to the Theory of Algebraic Equations follows with its
 
 | Component reader | English | German |
 |---|---|---|
-| Volume I | [410 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24/Gauss_Werke_I_English.pdf) | [432 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24/Gauss_Werke_I_Deutsch.pdf) |
-| Volume II selection | [637 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24/Gauss_Werke_II_English_Selection.pdf) | [646 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24/Gauss_Werke_II_Deutsch_Auswahl.pdf) |
-| Volume III, algebraic and analytic works | [709 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24/Gauss_Werke_III_English_Selection.pdf) | [725 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24/Gauss_Werke_III_Deutsch_Auswahl.pdf) |
-| Volume IV, observations, geometry and geodesy | [559 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24/Gauss_Werke_IV_English.pdf) | [579 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24/Gauss_Werke_IV_Deutsch.pdf) |
-| Volume V, mathematical physics | [576 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24/Gauss_Werke_V_English.pdf) | [605 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24/Gauss_Werke_V_Deutsch.pdf) |
-| Volume VI, astronomical writings | [1,183 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24/Gauss_Werke_VI_English.pdf) | [1,224 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24/Gauss_Werke_VI_Deutsch.pdf) |
-| Volume VIII, supplements to Volumes I–IV | [434 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24/Gauss_Werke_VIII_English.pdf) | [445 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24/Gauss_Werke_VIII_Deutsch.pdf) |
-| Volume IX, complete geodesy volume | [548 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24/Gauss_Werke_IX_English.pdf) | [549 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24/Gauss_Werke_IX_Deutsch.pdf) |
+| Volume I | [408 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24b/Gauss_Werke_I_English.pdf) | [432 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24b/Gauss_Werke_I_Deutsch.pdf) |
+| Volume II selection | [637 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24b/Gauss_Werke_II_English_Selection.pdf) | [646 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24b/Gauss_Werke_II_Deutsch_Auswahl.pdf) |
+| Volume III, algebraic and analytic works | [708 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24b/Gauss_Werke_III_English_Selection.pdf) | [725 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24b/Gauss_Werke_III_Deutsch_Auswahl.pdf) |
+| Volume IV, observations, geometry and geodesy | [461 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24b/Gauss_Werke_IV_English.pdf); [first translation, 559 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24b/Gauss_Werke_IV_English_First_Translation.pdf) | [579 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24b/Gauss_Werke_IV_Deutsch.pdf) |
+| Volume V, mathematical physics | [575 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24b/Gauss_Werke_V_English.pdf) | [605 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24b/Gauss_Werke_V_Deutsch.pdf) |
+| Volume VI, astronomical writings | [1,183 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24b/Gauss_Werke_VI_English.pdf) | [1,224 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24b/Gauss_Werke_VI_Deutsch.pdf) |
+| Volume VIII, supplements to Volumes I–IV | [434 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24b/Gauss_Werke_VIII_English.pdf) | [445 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24b/Gauss_Werke_VIII_Deutsch.pdf) |
+| Volume IX, complete geodesy volume | [548 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24b/Gauss_Werke_IX_English.pdf) | [549 pages](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24b/Gauss_Werke_IX_Deutsch.pdf) |
 
 The algebraic Reviews division contains the complete reviews of 23 December 1815, 2 March 1816 and 30 July 1849 from the Göttingische gelehrte Anzeigen, including the handwritten remarks accompanying the review of 1816. The complete reviews of Coytier of 6 March 1813 and Fourier of 25 February 1833 follow. The review of 1815 discusses the form and existence of roots and the different foundations of Gauss’s proofs. The review of 1816 gives the double-integral proof in full, its discussion of finite values and multivalued inverse tangents, and the accompanying root and equilibrium statements. The review of 1849 discusses the distinct foundations of the proofs, the nature of complex quantities, series and practical methods for equations with three terms. The review of Coytier treats the meanings of analysis and synthesis, roots, equations and functions. The review of Fourier discusses his numerical solution methods, coefficient sign continuations, real-root bounds and the qualifications concerning imaginary root pairs. Their historical formulations and qualifications remain those of the source. The German reader renders the original German reviews in modern German; the historical originals are supplied separately.
 
@@ -148,7 +148,7 @@ The title vignettes in Volumes I, III, IV, VIII and IX use the matching unsigned
 
 Volume VIII was AI-translated into English and modern German and typeset by OpenAI GPT-6.1 Sol (max). The original-language transcription and editable mathematical drawings were produced by OpenAI GPT-6 Astra (max).
 
-[Original-language VIII reader](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24/Gauss_VIII_Original.pdf) · [Original-language VIII LaTeX](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/original-language/volume-VIII/)
+[Original-language VIII reader](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24b/Gauss_VIII_Original.pdf) · [Original-language VIII LaTeX](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/original-language/volume-VIII/)
 
 Earlier VIII selection · [Original-language VIII reader](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-original-language-2026-10-24/Gauss_VIII_Original_Language_20261023.pdf) · [Original-language VIII editable sources](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-original-language-2026-10-24/Gauss_VIII_Original_Language_20261024_LaTeX.zip)
 
@@ -164,7 +164,7 @@ The Royal Society of Sciences at Göttingen issued the 1903 edition, distributed
 
 The translation source is `Gauss_Werke_Band_VIII_LaTeX.zip` (SHA-256 `308f50749cdbf971f447662cb6a3ea41f8db2e1c7cac16673ab148a5eaeb2ef0`).
 
-In Volume IV, several short English formulations in the mapping paper’s surface definition and Articles 4–6, 8–10 and 12–14 follow the historical English translation in [*Philosophical Magazine and Annals of Philosophy*, New Series, vol. 4 (1828), pp. 104–113 and 206–215](https://archive.org/details/philosophicalmax04lond). The translator is unidentified in the opening.
+In the first English of Volume IV, several short formulations in the mapping paper’s surface definition and Articles 4–6, 8–10 and 12–14 follow the historical English translation in [*Philosophical Magazine and Annals of Philosophy*, New Series, vol. 4 (1828), pp. 104–113 and 206–215](https://archive.org/details/philosophicalmax04lond). The translator is unidentified in the opening.
 
 The title-page vignettes in Volumes V and VI come from copies digitized by University of California Libraries, the [1877 second printing of Volume V](https://archive.org/details/Werkecarlf05gausrich/page/n8/mode/1up) and the [1874 printing of Volume VI](https://archive.org/details/werkecarlf06gausrich/page/n8/mode/1up).
 
@@ -241,7 +241,7 @@ For the Second Part, related English expression, substitution, quantity and argu
 
 ## Translation sources and terminology
 
-These English and German texts are AI-translated from Gauss’s original-language editions. The per-work notes identify the historical and modern translations consulted. The Volume IV mapping paper credits the 1828 English wording specified above. The mathematical formulations follow the historical sources.
+These English and German texts are AI-translated from Gauss’s original-language editions. The per-work notes identify the historical and modern translations consulted. The first English of the mapping paper in Volume IV credits the wording of 1828 specified above. The mathematical formulations follow the historical sources.
 
 H. Maser, German editor and translator, Carl Friedrich Gauss' Untersuchungen
 über höhere Arithmetik, Berlin: Julius Springer, 1889, is a reference for
@@ -279,7 +279,7 @@ Crystallographic terminology references: Ian O. Angell and Moreton Moore, *Proje
 
 ## AI authorship and sources
 
-OpenAI GPT-6.1 Sol (max) produced the principal AI translations and typesetting in these eight volumes. Claude Opus 5.5 (high) translated the material on Göttingen scan leaves 292–350 of V into English and modern German. The [English](../translations/volume_V/english/edition_note_20261215.tex) and [German](../translations/volume_V/german/edition_note_20261215.tex) notices identify the individual pieces. Gauss is the author of the historical mathematical text; signed historical editorial contributions retain their authorship. The named human translations and writings cited above are credited for their stated terminology and usage roles.
+OpenAI GPT-6.1 Sol (max) produced the principal AI translations and typesetting in these eight volumes, in IV the first English; the new English of IV is by OpenAI GPT-6.2 Sol (max), corrected by Claude Opus 5.6 (high and max). Claude Opus 5.5 (high) translated the material on Göttingen scan leaves 292–350 of V into English and modern German. The [English](../translations/volume_V/english/edition_note_20261215.tex) and [German](../translations/volume_V/german/edition_note_20261215.tex) notices identify the individual pieces. Gauss is the author of the historical mathematical text; signed historical editorial contributions retain their authorship. The named human translations and writings cited above are credited for their stated terminology and usage roles.
 
 These editions are freely available for study and teaching.
 

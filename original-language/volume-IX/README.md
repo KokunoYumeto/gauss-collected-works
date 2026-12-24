@@ -1,6 +1,6 @@
 # Carl Friedrich Gauss: Werke — Volume IX
 
-[Read the 550-page PDF](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24/Gauss_IX_Original.pdf) · [Download the editable LaTeX](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/original-language/volume-IX/edition-20261114/) · [Browse the repository sources](edition-20261114/)
+[Read the 550-page PDF](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2026-12-24b/Gauss_IX_Original.pdf) · [Download the editable LaTeX](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/original-language/volume-IX/edition-20261114/) · [Browse the repository sources](edition-20261114/)
 
 The 1903 geodesy volume: historical preliminaries and printed pages 1–528, the Hannover foldout map, final blank leaf and publisher advertisement.
 

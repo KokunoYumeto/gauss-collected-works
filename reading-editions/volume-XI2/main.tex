@@ -1,0 +1,237 @@
+% Carl Friedrich Gauss, Werke, volume XI.2 (1924–1929, a selection): Essays on Gauss's scientific work. Reading edition in the original language, English.
+% Run pdflatex on main.tex until the references and page numbers settle (four or five runs). https://github.com/KokunoYumeto/gauss-collected-works/tree/main/reading-editions
+\documentclass[11pt,oneside,openany]{book}
+\usepackage[paperwidth=7.4in,paperheight=10.4in,margin=.75in,headheight=20pt]{geometry}
+\usepackage[LGR,T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage[latin,german,ngerman,english]{babel}
+% Greek letters in running text in the LGR Greek fonts; T1 stays the default
+\usepackage{textalpha}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{needspace}
+\usepackage{tikz}
+\usepackage{array}
+\usepackage{ragged2e}
+\usepackage{newunicodechar}
+\usepackage{environ}
+\usepackage{yfonts}
+\usepackage{adjustbox}
+% microtype's font expansion is off: the XeLaTeX editions have none (XeTeX cannot expand fonts), and in the first build of
+% Volume V (15 Dec 2026) pdfTeX's output of an expanded line put all its words outside the page (printed page 327 of the
+% original part: each word re-selected in its own expanded font and moved about 480 pt to the left)
+\makeatletter\@ifpackageloaded{microtype}{\microtypesetup{expansion=false}}{}\makeatother
+\usepackage{xcolor}
+\usepackage[unicode,colorlinks=true,linkcolor={blue!50!black},urlcolor={blue!50!black},bookmarksnumbered=false,bookmarksopen=true,bookmarksopenlevel=-1,pdfpagemode=UseOutlines,hypertexnames=false,hyperfootnotes=false]{hyperref}
+\usepackage[user,abspage]{zref}
+% a contents line: the title, dot leaders, and its page in a box at the right margin, so that a long title never runs
+% into its page number (the series' \dotfill form did, 15 Dec 2026: "... swing. 1837878")
+\makeatletter\newcommand{\DepositEntry}[3]{\par\begingroup\parindent=0pt\rightskip=2.6em plus 1fil\parfillskip=-\rightskip\hangindent=1.6em\hangafter=1\ifnum#1<0 \medskip\leftskip=0pt\textbf{\hyperlink{#3}{#2}}\else\leftskip=1.6em\hyperlink{#3}{#2}\fi\nobreak\leaders\hbox{$\m@th\mkern4.5mu\hbox{.}\mkern4.5mu$}\hfill\nobreak\hb@xt@2.6em{\hss\zref[abspage]{#3}}\par\endgroup}\makeatother
+\hypersetup{pdftitle={Carl Friedrich Gauss, Collected Works (Werke), Volume XI, Part 2 (1924–1929). Galle on Geodesy and Brendel on Astronomy. AI-transcribed German with English AI translation},pdfauthor={Andreas Galle, Martin Brendel}}
+\setlength{\emergencystretch}{6em}\tolerance=2000\relax
+\newcommand{\EdPrefix}{}
+% a bookmark name built from an argument such as 358.\ 359 must not keep the control space (it breaks main.out):
+% the name is expanded with \ and ~ as hyphens; the bookmark's title is not touched
+\makeatletter\NewCommandCopy\Gauss@pdfbookmark\pdfbookmark\renewcommand*{\pdfbookmark}[3][0]{\begingroup\def\ {-}\def~{-}\let\protect\@empty\edef\x{\endgroup\noexpand\Gauss@pdfbookmark[#1]{\unexpanded{#2}}{#3}}\x}\makeatother
+% an edition's \newcommand or \renewcommand, inside its part: undefine the name, then define it as the edition does
+\makeatletter\newcommand{\GaussNewcommand}{\@ifstar{\Gauss@nc{*}}{\Gauss@nc{}}}\def\Gauss@nc#1#2{\let#2\@undefined\newcommand#1{#2}}\makeatother
+\providecommand{\BookRunningTitle}{}
+\makeatletter\@ifpackageloaded{graphicx}{}{\usepackage{graphicx}}\@ifpackageloaded{microtype}{}{\usepackage{microtype}}\@ifpackageloaded{adjustbox}{}{\usepackage{adjustbox}}\@ifpackageloaded{environ}{}{\usepackage{environ}}\makeatother
+% fontspec's letter spacing (\addfontfeatures{LetterSpace=..}) as microtype's
+\providecommand{\addfontfeatures}[1]{\lsstyle}\providecommand{\addfontfeature}[1]{\lsstyle}
+% the texts whose rights are not ours: this deposit leaves them out and prints one line in their place
+\providecommand{\OtherRightsOmittedText}[1]{[\textit{A passage by #1 is left out of this deposit: its rights belong to its author or heirs. It is in our edition on GitHub.}]}
+\newif\ifOmitOtherRights\OmitOtherRightstrue
+\NewEnviron{OtherRights}[1]{\ifOmitOtherRights\par\noindent\OtherRightsOmittedText{#1}\par\else\par\BODY\par\fi}
+\providecommand{\OtherRightsInput}[2]{\ifOmitOtherRights\par\noindent\OtherRightsOmittedText{#1}\par\else\input{#2}\fi}
+% the macros of the translated editions' file hooks (their build_hooks.tex of 15 Dec 2026, items 3 and 5), for pdfLaTeX
+\RequirePackage[normalem]{ulem}
+\newsavebox{\GaussFitBox}
+\newif\ifGaussFitTables
+\NewCommandCopy{\GaussOrigTabular}{\tabular}
+\NewCommandCopy{\GaussOrigEndtabular}{\endtabular}
+\renewenvironment{tabular}
+  {\ifGaussFitTables\begin{lrbox}{\GaussFitBox}\fi\GaussOrigTabular}
+  {\GaussOrigEndtabular\ifGaussFitTables\end{lrbox}\GaussPutFit{\linewidth}\fi}
+\newcommand{\GaussPutFit}[1]{\ifdim\wd\GaussFitBox>#1\relax\resizebox{#1}{!}{\usebox{\GaussFitBox}}\else\usebox{\GaussFitBox}\fi}
+\AtBeginDocument{\NewCommandCopy{\GaussOrigLBr}{\[}\NewCommandCopy{\GaussOrigRBr}{\]}}
+\def\GaussFitDisplay#1\]{\GaussOrigLBr\sbox{\GaussFitBox}{$\displaystyle #1$}\GaussPutFit{\displaywidth}\GaussOrigRBr}
+\NewCommandCopy{\GaussOrigUnderline}{\underline}
+\newcommand{\GaussBreakUnderline}[1]{\ifmmode\GaussOrigUnderline{#1}\else\uline{#1}\fi}
+\makeatletter
+\newcommand{\GaussContentsRow}[5]{\par\begingroup\leftskip=#1\relax\rightskip=5em plus 1fil\relax\parfillskip=-\rightskip
+  \parindent=0pt\hangindent=1.5em\hangafter=1\relax #2\nobreak\hskip.4em\leaders\hbox{$\m@th\mkern4.5mu\hbox{.}\mkern4.5mu$}\hfill
+  \nobreak\hb@xt@5em{\hss\mbox{#4\quad #5}}\par\endgroup}
+\makeatother
+% the signs that the editions take from system fonts, in fonts of the TeX distribution (see SIGN_CODE in hexform.py)
+\usepackage{pifont}
+\DeclareFontFamily{U}{wasy}{}
+\DeclareFontShape{U}{wasy}{m}{n}{<-5.5> wasy5 <5.5-6.5> wasy6 <6.5-7.5> wasy7 <7.5-8.5> wasy8 <8.5-9.5> wasy9 <9.5-> wasy10}{}
+\DeclareFontShape{U}{wasy}{b}{n}{<-> ssub * wasy/m/n}{}
+\DeclareFontShape{U}{wasy}{bx}{n}{<-> ssub * wasy/m/n}{}
+\newcommand{\GaussWasy}[1]{{\usefont{U}{wasy}{m}{n}\char#1\relax}}
+\input{glyphtounicode}\input{gauss_wasy_tounicode}\pdfgentounicode=1
+\newcommand{\GaussGlyph}[2]{\leavevmode\pdfliteral page{/Span<</ActualText<FEFF#1>>>BDC}%
+\ifnum\pdfstrcmp{#1}{03D0}=0 \raisebox{-0.0100em}{\includegraphics[height=0.7260em]{#2}}%
+\else\raisebox{-0.1255em}{\includegraphics[height=0.8569em]{#2}}\fi\pdfliteral page{EMC}}
+\newcommand{\GaussActual}[2]{\leavevmode\pdfliteral page{/Span<</ActualText<FEFF#1>>>BDC}#2\pdfliteral page{EMC}}
+% the pound sign: l and b with a bar through both ascenders; the response sign: R with a stroke through its leg
+\newcommand{\GaussLbBar}{\GaussActual{2114}{\mbox{l\kern-.02em b\llap{\rule[.56em]{.42em}{.045em}\kern.35em}}}}
+\newcommand{\GaussResponse}{\GaussActual{211F}{\mbox{R\llap{\raisebox{-.2em}{/}\kern.04em}}}}
+\makeatletter
+\newcommand{\GaussSignCode}[1]{\ifcsname Gauss@sign@#1\endcsname\csname Gauss@sign@#1\endcsname\else\PackageError{hexform}{no pdfLaTeX form for the sign U+#1}{}\fi}
+\@namedef{Gauss@sign@2609}{\GaussActual{2609}{\ensuremath{\odot}}}
+\@namedef{Gauss@sign@263D}{\GaussWasy{37}}
+\@namedef{Gauss@sign@263E}{\GaussWasy{36}}
+\@namedef{Gauss@sign@263F}{\GaussWasy{39}}
+\@namedef{Gauss@sign@2640}{\raisebox{.2ex}{\GaussWasy{25}}}
+\@namedef{Gauss@sign@2641}{\GaussWasy{38}}
+\@namedef{Gauss@sign@2642}{\raisebox{-.2ex}{\GaussWasy{26}}}
+\@namedef{Gauss@sign@2643}{\GaussWasy{88}}
+\@namedef{Gauss@sign@2644}{\GaussWasy{89}}
+\@namedef{Gauss@sign@2645}{\GaussWasy{90}}
+\@namedef{Gauss@sign@260A}{\GaussWasy{19}}
+\@namedef{Gauss@sign@260B}{\GaussWasy{20}}
+\@namedef{Gauss@sign@260C}{\GaussWasy{86}}
+\@namedef{Gauss@sign@260D}{\GaussWasy{87}}
+\@namedef{Gauss@sign@2648}{\GaussWasy{23}}
+\@namedef{Gauss@sign@26B3}{\GaussGlyph{26B3}{GaussCeres.pdf}}
+\@namedef{Gauss@sign@26B4}{\GaussGlyph{26B4}{GaussPallas.pdf}}
+\@namedef{Gauss@sign@26B5}{\GaussGlyph{26B5}{GaussJuno.pdf}}
+\@namedef{Gauss@sign@261B}{\GaussActual{261B}{\ding{42}}}
+\@namedef{Gauss@sign@261E}{\GaussActual{261E}{\ding{43}}}
+\makeatother
+% the editions' font switches for the signs and for Greek and Cyrillic passages (fontspec families in the editions)
+\providecommand{\AstroFont}{}\providecommand{\GreekFont}{}\providecommand{\SignSerif}{}
+\providecommand{\CyrFont}{\fontencoding{OT2}\fontfamily{wncyr}\selectfont}
+\DeclareUnicodeCharacter{2114}{\GaussLbBar}\DeclareUnicodeCharacter{211F}{\GaussResponse}
+\DeclareUnicodeCharacter{03D0}{\GaussGlyph{03D0}{GaussBetaSymbol.pdf}}
+% the editions' TikZ libraries (loaded once for the whole document)
+\usetikzlibrary{calc}
+% the editions' \newunicodechar declarations (preamble only under pdfLaTeX)
+\newunicodechar{☉}{\AstroSign{2609}}
+\newunicodechar{☽}{\AstroSign{263D}}
+\newunicodechar{☾}{\AstroSign{263E}}
+\newunicodechar{☿}{\AstroSign{263F}}
+\newunicodechar{♀}{\AstroSign{2640}}
+\newunicodechar{♁}{\AstroSign{2641}}
+\newunicodechar{♂}{\AstroSign{2642}}
+\newunicodechar{♃}{\AstroSign{2643}}
+\newunicodechar{♄}{\AstroSign{2644}}
+\newunicodechar{♅}{\AstroSign{2645}}
+\newunicodechar{⚳}{\AstroSign{26B3}}
+\newunicodechar{⚴}{\AstroSign{26B4}}
+\newunicodechar{⚵}{\AstroSign{26B5}}
+\newunicodechar{⚶}{\AstroSign{26B6}}
+\newunicodechar{☊}{\AstroSign{260A}}
+\newunicodechar{☋}{\AstroSign{260B}}
+\newunicodechar{☌}{\AstroSign{260C}}
+\newunicodechar{☍}{\AstroSign{260D}}
+\newunicodechar{♈}{\AstroSign{2648}}
+\newunicodechar{☛}{\AstroSign{261B}}
+\newunicodechar{☞}{\AstroSign{261E}}
+%% Unicode values for extensible mathematical symbols in Latin Modern.
+\pdfglyphtounicode{tfm:lmex10/parenleftbig}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightbig}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftbig}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightbig}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftbig}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightbig}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalbig}{221A}
+\pdfglyphtounicode{tfm:lmex10/parenleftBig}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightBig}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftBig}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightBig}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftBig}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightBig}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalBig}{221A}
+\pdfglyphtounicode{tfm:lmex10/parenleftbigg}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightbigg}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftbigg}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightbigg}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftbigg}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightbigg}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalbigg}{221A}
+\pdfglyphtounicode{tfm:lmex10/parenleftBigg}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightBigg}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftBigg}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightBigg}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftBigg}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightBigg}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalBigg}{221A}
+\pdfglyphtounicode{tfm:lmex10/summationtext}{2211}
+\pdfglyphtounicode{tfm:lmex10/producttext}{220F}
+\pdfglyphtounicode{tfm:lmex10/integraltext}{222B}
+\pdfglyphtounicode{tfm:lmex10/summationdisplay}{2211}
+\pdfglyphtounicode{tfm:lmex10/productdisplay}{220F}
+\pdfglyphtounicode{tfm:lmex10/integraldisplay}{222B}
+\pdfglyphtounicode{tfm:lmex10/tildewide}{0303}
+\pdfglyphtounicode{tfm:lmex10/vextendsingle}{23D0}
+\pdfglyphtounicode{tfm:lmex10/vextenddouble}{2016}
+\pdfglyphtounicode{tfm:lmex10/radicalbt}{23B7}
+\pdfglyphtounicode{tfm:lmex10/radicaltp}{250C}
+\pdfglyphtounicode{tfm:lmex10/radicalvertex}{2502}
+\pdfglyphtounicode{tfm:lmex10/bracehtipdownleft}{256D}
+\pdfglyphtounicode{tfm:lmex10/bracehtipdownright}{256E}
+\pdfglyphtounicode{tfm:lmex10/bracehtipupleft}{2570}
+\pdfglyphtounicode{tfm:lmex10/bracehtipupright}{256F}
+\usepackage{array,longtable,needspace}
+\input{navigation}
+\begin{document}\frenchspacing
+\frontmatter\pagenumbering{arabic}
+\pdfbookmark[-1]{Title page}{deposit-title}
+\input{gauss_werke_11_2_about}
+\clearpage
+\markboth{}{}
+
+\renewcommand{\EdPrefix}{orig-}\gdef\GPlang{orig}\gdef\GPedition{Original}
+\pdfbookmark[-1]{Part I. Original text}{orig-edition}
+\hypertarget{part-orig}{}\zlabel{part-orig}
+\begingroup
+\input{gauss_werke_11_2_original}
+\clearpage
+\endgroup
+\clearpage
+\markboth{}{}
+
+\renewcommand{\EdPrefix}{en-}\gdef\GPlang{en}\gdef\GPedition{English}
+\pdfbookmark[-1]{Part II. English translation}{en-edition}
+\hypertarget{part-en}{}\zlabel{part-en}
+\begingroup
+\input{gauss_werke_11_2_english}
+\clearpage
+\endgroup
+\clearpage
+\begingroup\markboth{}{}\thispagestyle{empty}
+\pdfbookmark[-1]{Terminology and notation}{reading-key}\gdef\GPedition{Glossary}\hypertarget{editorial-end}{}\zlabel{editorial-end}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}\normalfont\normalsize\raggedright
+{\small\scshape Editorial appendix\par}\medskip
+{\LARGE\bfseries Terminology and notation\par}\medskip
+
+An azimuth is measured in the observer’s local horizontal plane. Right ascension is measured along the celestial equator. Both may be given in angular units.\par\medskip
+Each headword is followed by the English translation and a modern German equivalent for comparison. Numbers link to sources. Italic links return to the terms.\par\smallskip
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-1}{}}\textbf{Triangulation}\enspace{\footnotesize [\hyperlink{gl-ref-1}{1},~\hyperlink{gl-ref-2}{2}]}\par triangulation\enspace\textperiodcentered\enspace\textit{Triangulation}\par
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-2}{}}\textbf{Azimuth}\enspace{\footnotesize [\hyperlink{gl-ref-1}{1},~\hyperlink{gl-ref-5}{5}]}\par azimuth\enspace\textperiodcentered\enspace\textit{Azimut}\par
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-3}{}}\textbf{Rektaszension}\enspace{\footnotesize [\hyperlink{gl-ref-3}{3},~\hyperlink{gl-ref-4}{4}]}\par right ascension\enspace\textperiodcentered\enspace\textit{Rektaszension}\par
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-4}{}}\textbf{Präzession}\enspace{\footnotesize [\hyperlink{gl-ref-6}{6},~\hyperlink{gl-ref-7}{7}]}\par precession\enspace\textperiodcentered\enspace\textit{Präzession}\par
+\medskip{\small The older spellings \emph{Rectascension} and \emph{Präcession} occur elsewhere in the collection. This text uses \emph{Rektaszension} and \emph{Präzession} (PDF pp.~\hyperlink{usage-489}{\zref[abspage]{usage-489}} and~\hyperlink{usage-401}{\zref[abspage]{usage-401}}).\par}
+\medskip{\small\bfseries Reading the notation\par}\smallskip
+\begingroup\small
+In the entry for 8~April 1813 the latitude is \(51^0\,31^{\prime}\,55\overset{\prime\prime}{,}61\). The raised zero marks degrees. The prime marks minutes of arc. The double prime over the decimal comma gives the unit of the last field, \(55.61\) seconds of arc.\par\smallskip
+{\footnotesize Source. \hyperlink{orig-native-57}{A.~Galle, Geodesy, p.~50} in the original text.\par}
+\endgroup
+\medskip{\small\bfseries Further reading\par}\smallskip\footnotesize
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-1}{}}\makebox[1.7em][l]{[1]}\href{https://geodesy.noaa.gov/PUBS_LIB/Geodesy4Layman/geo4lay.pdf}{NOAA, Geodesy for the Layman}\hfill \hyperlink{gl-term-1}{\textit{triangulation}}\enspace/\enspace \hyperlink{gl-term-2}{\textit{azimuth}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-2}{}}\makebox[1.7em][l]{[2]}\href{https://www.spektrum.de/lexikon/kartographie-geomatik/triangulation/4987}{Spektrum, Triangulation}\hfill \hyperlink{gl-term-1}{\textit{triangulation}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-3}{}}\makebox[1.7em][l]{[3]}\href{https://www.loc.gov/item/05031473/}{C. F. Gauss, Theory of the Motion of the Heavenly Bodies, trans. C. H. Davis (1857)}\\*\hyperlink{gl-term-3}{\textit{right ascension}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-4}{}}\makebox[1.7em][l]{[4]}\href{https://www.spektrum.de/lexikon/physik/rektaszension/12299}{Spektrum, Rektaszension}\hfill \hyperlink{gl-term-3}{\textit{right ascension}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-5}{}}\makebox[1.7em][l]{[5]}\href{https://www.spektrum.de/lexikon/kartographie-geomatik/azimut/369}{Spektrum, Azimut}\hfill \hyperlink{gl-term-2}{\textit{azimuth}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-6}{}}\makebox[1.7em][l]{[6]}\href{https://aa.usno.navy.mil/faq/asa_glossary}{US Naval Observatory, Astronomical Almanac Glossary}\hfill \hyperlink{gl-term-4}{\textit{precession}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-7}{}}\makebox[1.7em][l]{[7]}\href{https://www.spektrum.de/lexikon/physik/praezession/11605}{Spektrum, Präzession}\hfill \hyperlink{gl-term-4}{\textit{precession}}\par\smallskip
+\vfill\smallskip\footnotesize AI-produced editorial glossary, corrections and typesetting by Codex (OpenAI GPT-6.3 Astra, reasoning effort max). Additional source readings by Codex (OpenAI GPT-6.3 Astra, reasoning effort ultra).\par
+\clearpage\endgroup
+\end{document}

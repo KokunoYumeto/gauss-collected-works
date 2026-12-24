@@ -1,0 +1,193 @@
+% Carl Friedrich Gauss, Collected Works (Werke), volume X.2: the English translation of 24 December 2026 alone.
+% Run pdflatex on main.tex until the references and page numbers settle (four or five runs).
+\documentclass[11pt,oneside,openany]{book}
+\usepackage[paperwidth=7.4in,paperheight=10.4in,margin=.75in,headheight=20pt]{geometry}
+\usepackage[LGR,T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage[latin,german,ngerman,english]{babel}
+% Greek letters in running text in the LGR Greek fonts; T1 stays the default
+\usepackage{textalpha}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{needspace}
+\usepackage{tikz}
+\usepackage{tabularx}
+\usepackage{graphicx}
+% microtype's font expansion is off: the XeLaTeX editions have none (XeTeX cannot expand fonts), and in the first build of
+% Volume V (15 Dec 2026) pdfTeX's output of an expanded line put all its words outside the page (printed page 327 of the
+% original part: each word re-selected in its own expanded font and moved about 480 pt to the left)
+\makeatletter\@ifpackageloaded{microtype}{\microtypesetup{expansion=false}}{}\makeatother
+\usepackage{xcolor}
+\usepackage[unicode,colorlinks=true,linkcolor={blue!50!black},urlcolor={blue!50!black},bookmarksnumbered=false,bookmarksopen=true,bookmarksopenlevel=-1,pdfpagemode=UseOutlines,hypertexnames=false,hyperfootnotes=false]{hyperref}
+\usepackage[user,abspage]{zref}
+
+\definecolor{EditionBlue}{HTML}{174972}
+\hypersetup{linkcolor=EditionBlue,urlcolor=EditionBlue}
+\pdflinkmargin=0pt\relax
+\newcommand{\Xplace}[1]{\raisebox{.86\baselineskip}[0pt][0pt]{\hypertarget{#1}{}}}
+\newcommand{\Xnumber}[1]{\hyperlink{#1}{\strut\zref[abspage]{#1}}}
+\newcommand{\Xpair}[3]{\par\noindent\hbox to\linewidth{\vtop{\hsize=.66\linewidth\raggedright\strut #1\strut\par}\hfil\hbox to.145\linewidth{\hfil\large\Xnumber{#2}}\hbox to.17\linewidth{\hfil\large\Xnumber{#3}}}\par}
+\newcommand{\Xhist}[4]{\par\noindent\hbox to\linewidth{%
+  \hbox to.074\linewidth{\hfil\if\relax\detokenize{#2}\relax\else\hyperlink{#1}{\strut #2}\fi\enspace}%
+  \vtop{\hsize=.807\linewidth\raggedright\parindent=0pt\strut\hyperlink{#1}{#3}\strut\par}%
+  \hfil\hyperlink{#1}{\strut #4}}\par}
+\newcommand{\Xdivision}[2]{\par\addvspace{.36\baselineskip}\noindent
+  \vbox{\hsize=\linewidth\raggedright\strut\hyperlink{#1}{#2}\strut\par}\par\nobreak}
+
+% Essay, historical page and optional subdivision. The margin link follows the
+% actual position in this version and goes to the same point in the other one.
+\makeatletter
+\newcommand{\Xleafrec}[5]{%
+  \@ifundefined{Xmap#1}{\expandafter\gdef\csname Xmap#1\endcsname{}}{}%
+  \expandafter\g@addto@macro\csname Xmap#1\endcsname{\Xdraw{#2}{#3}{#4}{#5}}}
+\newdimen\Xtop
+\newcommand{\Xdraw}[4]{\begingroup
+  \Xtop=\dimexpr#1sp-\paperheight-3pt\relax
+  \ifdim\Xtop>-52pt\Xtop=-52pt\fi
+  \ifnum\pdfstrcmp{#3}{333}=0 \advance\Xtop by-14pt\fi
+  \ifdim\Xtop<\dimexpr-\paperheight+55pt\relax\Xtop=\dimexpr-\paperheight+55pt\relax\fi
+  \put(0,0){\makebox[0pt][l]{\kern5pt\raisebox{\Xtop}[0pt][0pt]{%
+    \hbox to41pt{\hfil\normalfont\sffamily\fontsize{7.5}{10}\selectfont
+    \hyperlink{#2-native-#3}{\strut #4}}}}}%
+  \endgroup}
+\AddToHook{shipout/foreground}{\csname Xmap\number\ReadonlyShipoutCounter\endcsname}
+\newcommand{\Xleaf}[4]{%
+  \ifhmode\raisebox{.98\baselineskip}[0pt][0pt]{\hypertarget{#1-native-#3}{}}\else\hypertarget{#1-native-#3}{}\fi\zlabel{#1-native-#3}%
+  \pdfsavepos
+  \begingroup\edef\Xnext{\noexpand\write\noexpand\@auxout{%
+    \string\Xleafrec{\noexpand\number\noexpand\ReadonlyShipoutCounter}{\noexpand\the\noexpand\pdflastypos}{#2}{#3}{#4}}}\Xnext\endgroup}
+\makeatother
+\hypersetup{pdftitle={Carl Friedrich Gauss, Collected Works (Werke), Volume X, Part 2 (1922–1933). Essays by Bachmann, Stäckel, Bolza and Maennchen. AI-transcribed German with English AI translation},pdfauthor={Paul Bachmann, Paul Stäckel, Oskar Bolza, Philipp Maennchen}}
+\setlength{\emergencystretch}{6em}\tolerance=2000\relax
+\newcommand{\EdPrefix}{}
+% a bookmark name built from an argument such as 358.\ 359 must not keep the control space (it breaks main.out):
+% the name is expanded with \ and ~ as hyphens; the bookmark's title is not touched
+\makeatletter\NewCommandCopy\Gauss@pdfbookmark\pdfbookmark\renewcommand*{\pdfbookmark}[3][0]{\begingroup\def\ {-}\def~{-}\let\protect\@empty\edef\x{\endgroup\noexpand\Gauss@pdfbookmark[#1]{\unexpanded{#2}}{#3}}\x}\makeatother
+% an edition's \newcommand or \renewcommand, inside its part: undefine the name, then define it as the edition does
+\makeatletter\newcommand{\GaussNewcommand}{\@ifstar{\Gauss@nc{*}}{\Gauss@nc{}}}\def\Gauss@nc#1#2{\let#2\@undefined\newcommand#1{#2}}\makeatother
+\providecommand{\BookRunningTitle}{}
+\makeatletter\@ifpackageloaded{graphicx}{}{\usepackage{graphicx}}\@ifpackageloaded{microtype}{}{\usepackage{microtype}}\@ifpackageloaded{adjustbox}{}{\usepackage{adjustbox}}\@ifpackageloaded{environ}{}{\usepackage{environ}}\makeatother
+% fontspec's letter spacing (\addfontfeatures{LetterSpace=..}) as microtype's
+\providecommand{\addfontfeatures}[1]{\lsstyle}\providecommand{\addfontfeature}[1]{\lsstyle}
+% Omission labels for the restricted edition.
+\newsavebox{\GaussPageBox}\newlength{\GaussPageRoom}
+\newcommand{\GaussFitPage}[1]{\setlength{\GaussPageRoom}{\dimexpr\textheight-2\baselineskip\relax}\sbox{\GaussPageBox}{#1}\ifdim\dimexpr\ht\GaussPageBox+\dp\GaussPageBox\relax>\GaussPageRoom\resizebox*{!}{\GaussPageRoom}{\usebox{\GaussPageBox}}\else\usebox{\GaussPageBox}\fi}
+%% Unicode values for extensible mathematical symbols in Latin Modern.
+\pdfglyphtounicode{tfm:lmex10/parenleftbig}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightbig}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftbig}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightbig}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftbig}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightbig}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalbig}{221A}
+\pdfglyphtounicode{tfm:lmex10/parenleftBig}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightBig}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftBig}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightBig}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftBig}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightBig}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalBig}{221A}
+\pdfglyphtounicode{tfm:lmex10/parenleftbigg}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightbigg}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftbigg}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightbigg}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftbigg}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightbigg}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalbigg}{221A}
+\pdfglyphtounicode{tfm:lmex10/parenleftBigg}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightBigg}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftBigg}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightBigg}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftBigg}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightBigg}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalBigg}{221A}
+\pdfglyphtounicode{tfm:lmex10/summationtext}{2211}
+\pdfglyphtounicode{tfm:lmex10/producttext}{220F}
+\pdfglyphtounicode{tfm:lmex10/integraltext}{222B}
+\pdfglyphtounicode{tfm:lmex10/summationdisplay}{2211}
+\pdfglyphtounicode{tfm:lmex10/productdisplay}{220F}
+\pdfglyphtounicode{tfm:lmex10/integraldisplay}{222B}
+\pdfglyphtounicode{tfm:lmex10/tildewide}{0303}
+\pdfglyphtounicode{tfm:lmex10/vextendsingle}{23D0}
+\pdfglyphtounicode{tfm:lmex10/vextenddouble}{2016}
+\pdfglyphtounicode{tfm:lmex10/radicalbt}{23B7}
+\pdfglyphtounicode{tfm:lmex10/radicaltp}{250C}
+\pdfglyphtounicode{tfm:lmex10/radicalvertex}{2502}
+\pdfglyphtounicode{tfm:lmex10/bracehtipdownleft}{256D}
+\pdfglyphtounicode{tfm:lmex10/bracehtipdownright}{256E}
+\pdfglyphtounicode{tfm:lmex10/bracehtipupleft}{2570}
+\pdfglyphtounicode{tfm:lmex10/bracehtipupright}{256F}
+
+% The original signs can recur on one page. Give each call its own return point.
+\makeatletter
+\newcommand{\GPspot}[1]{\Hy@raisedlink{\hypertarget{#1}{}}}
+\newcommand{\GPmarkat}[2]{\GPspot{call-#1}\hyperlink{note-#1}{#2}}
+\newcommand{\GPbackat}[2]{\GPspot{note-#1}\hyperlink{call-#1}{#2}}
+\newcommand{\GPalsoat}[2]{\hyperlink{note-#1}{#2}}
+\newcommand{\GPplainnote}[1]{%
+  \let\GPoldmark\@makefnmark
+  \def\@makefnmark{\GPbackat{#1}{\GPoldmark}}}
+\newcommand{\GPbothways}[1]{%
+  \let\GPoldmark\@makefnmark
+  \let\GPoldtext\@makefntext
+  \def\@makefnmark{\GPmarkat{#1}{\GPoldmark}}%
+  \long\def\@makefntext##1{%
+    \def\@makefnmark{\GPbackat{#1}{\GPoldmark}}%
+    \GPoldtext{##1}}}
+\makeatother
+% The English text alone: no letters O and D in the margin; links into the original and the modern German are plain text here.
+\providecommand{\GPkeysen}{}\renewcommand{\GPkeysen}{}
+\let\EOhyperlink\hyperlink
+\renewcommand{\hyperlink}[2]{\ifnum\pdfmatch{^(part-|varia-|hist-)?(orig|de)(-|$)}{#1}=1 #2\else\EOhyperlink{#1}{#2}\fi}
+\begin{document}\frenchspacing
+\frontmatter\pagenumbering{arabic}
+\pdfbookmark[-1]{Title page}{deposit-title}
+\input{gauss_werke_10_2_about}
+\clearpage
+\markboth{}{}
+\renewcommand{\EdPrefix}{en-}
+\pdfbookmark[-1]{English translation}{en-edition}
+\hypertarget{part-en}{}\zlabel{part-en}
+\begingroup
+\input{gauss_werke_10_2_english}
+\clearpage
+\endgroup
+\clearpage
+\begingroup\markboth{}{}\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[L]{\small\hyperlink{x2-guide}{Contents}}\fancyfoot[C]{\thepage}\fancyfoot[R]{\small\hyperlink{deposit-about}{About the edition}}
+\pdfbookmark[-1]{Terminology and notation}{reading-key}\hypertarget{x2-terms}{}\zlabel{x2-terms}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}\normalfont\normalsize\raggedright
+{\small\scshape Editorial appendix\par}\medskip
+{\LARGE\bfseries Terminology and notation\par}\medskip
+
+In the arithmetic-geometric mean the arithmetic and geometric means are formed from the same pair at each step. The two sequences converge to a common limit for positive real starting values.\par\medskip
+Each headword is followed by the English translation and a modern German equivalent for comparison. Numbers link to sources. Italic links return to the terms.\par\smallskip
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-1}{}}\textbf{biquadratische Reste}\enspace{\footnotesize [\hyperlink{gl-ref-1}{1},~\hyperlink{gl-ref-2}{2}]}\par biquadratic residues\enspace\textperiodcentered\enspace\textit{biquadratische Reste}\par
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-2}{}}\textbf{arithmetisch-geometrisches Mittel}\enspace{\footnotesize [\hyperlink{gl-ref-3}{3},~\hyperlink{gl-ref-4}{4}]}\par arithmetic-geometric mean\enspace\textperiodcentered\enspace\textit{arithmetisch-geometrisches Mittel}\par
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-3}{}}\textbf{elliptische Funktion}\enspace{\footnotesize [\hyperlink{gl-ref-5}{5},~\hyperlink{gl-ref-6}{6}]}\par elliptic function\enspace\textperiodcentered\enspace\textit{elliptische Funktion}\par
+\smallskip\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-4}{}}\textbf{geodätische Linie}\enspace{\footnotesize [\hyperlink{gl-ref-7}{7},~\hyperlink{gl-ref-8}{8}]}\par geodesic line\enspace\textperiodcentered\enspace\textit{geodätische Linie}\par
+\medskip{\small The collection glossary lists \emph{medium arithmetico-geometricum}, \emph{elliptische Function} and \emph{linea geodetica}.\par}
+\medskip{\small\bfseries\leavevmode\Xplace{bachmann-terms}Prime functions\par}\smallskip
+{\footnotesize Bachmann counts \hyperlink{en-bachmann-term}{\emph{Primfunktionen}} (\hyperlink{en-bachmann-term}{\emph{prime functions}}) on p.~43 of essay~I. As in Volume~II, \emph{Analysis Residuorum}, arts.~340--343, these are irreducible polynomials modulo a prime. Compare \emph{functio prima} in the diary, Volume~X.1, nos.~75--76. On p.~42 the words \emph{relative Primfunktionen} mean relatively prime polynomials. The identity involving \(A,B,C,D\) says that \(A\) and \(B\) have no common nonconstant factor. See \href{https://dummit.cos.northeastern.edu/teaching_sp20_3527/3527_lecture_25_finite_fields.pdf\#page=34}{E.~Dummit, \emph{Finite Fields}, slide~34}.\par}
+\medskip{\small\bfseries Historical references\par}\smallskip
+{\small The essays use \emph{W.} for the \emph{Werke} of Gauss, \emph{Bd.} for \emph{Band} (volume) and \emph{S.} for \emph{Seite} (page). In Bachmann, \emph{D.~A.} denotes the \emph{Disquisitiones arithmeticae}, \emph{A.~R.} the \emph{Analysis Residuorum} and \emph{T.} the mathematical diary. See \hyperlink{en-native-10}{essay~I, p.~3} and its \hyperlink{en-native-10}{English translation}.\par}
+\medskip{\small\bfseries Reading the notation\par}\smallskip
+\begingroup\small
+For odd \(f\) from \(1\) to \(n-2\), Stern groups the numbers \(af/n\) by the residue of their integer part modulo~\(4\). The labels \(f^0,f^{\prime},f^{\prime\prime},f^{\prime\prime\prime}\) correspond to residues \(0,1,2,3\) in order. The capital letters \(F^0,F^{\prime},F^{\prime\prime},F^{\prime\prime\prime}\) give the sizes of these groups.\par\smallskip
+{\footnotesize Source. \hyperlink{en-native-78}{M.~A.~Stern, essay~I, p.~71} in the original text.\par}
+\endgroup
+\medskip{\small\bfseries Further reading\par}\smallskip\footnotesize
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-1}{}}\makebox[1.7em][l]{[1]}\href{https://encyclopediaofmath.org/index.php?title=Power_residue}{Encyclopedia of Mathematics, Power residue}\hfill \hyperlink{gl-term-1}{\textit{residues}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-2}{}}\makebox[1.7em][l]{[2]}\href{https://books.google.com/books/about/Carl_Friedrich_Gauss_Untersuchungen_\%C3\%BCbe.html?id=0nezp0bp3UcC}{C. F. Gauss, Untersuchungen über höhere Arithmetik, trans. H. Maser}\hfill \hyperlink{gl-term-1}{\textit{residues}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-3}{}}\makebox[1.7em][l]{[3]}\href{https://dlmf.nist.gov/19.8}{NIST, DLMF §19.8}\hfill \hyperlink{gl-term-2}{\textit{mean}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-4}{}}\makebox[1.7em][l]{[4]}\href{https://www.spektrum.de/lexikon/mathematik/arithmetisch-geometrisches-mittel/773}{Spektrum, Arithmetisch-geometrisches Mittel}\hfill \hyperlink{gl-term-2}{\textit{mean}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-5}{}}\makebox[1.7em][l]{[5]}\href{https://dlmf.nist.gov/22.20}{NIST, DLMF §22.20}\hfill \hyperlink{gl-term-3}{\textit{elliptic function}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-6}{}}\makebox[1.7em][l]{[6]}\href{https://www.spektrum.de/lexikon/mathematik/elliptische-funktion/4485}{Spektrum, Elliptische Funktion}\hfill \hyperlink{gl-term-3}{\textit{elliptic function}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-7}{}}\makebox[1.7em][l]{[7]}\href{https://geographiclib.sourceforge.io/2009-03/geodesic.html}{Karney, Geodesics on the Ellipsoid}\hfill \hyperlink{gl-term-4}{\textit{geodesic}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-8}{}}\makebox[1.7em][l]{[8]}\href{https://www.spektrum.de/lexikon/geowissenschaften/geodaetische-hauptaufgaben/5590}{Spektrum, Geodätische Hauptaufgaben}\hfill \hyperlink{gl-term-4}{\textit{geodesic}}\par\smallskip
+\vfill\smallskip\footnotesize AI-produced editorial glossary, corrections and typesetting by Codex (OpenAI GPT-6.3 Astra, reasoning effort max).\par
+\clearpage\endgroup
+\end{document}

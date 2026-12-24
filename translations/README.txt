@@ -331,7 +331,7 @@ Crystallographic terminology references: Ian O. Angell and Moreton Moore, Projec
 
 AI authorship and historical sources
 
-OpenAI GPT-6.1 Sol (max) produced the principal AI translations and typesetting in these eight volumes. Claude Opus 5.5 (high) translated the material on Göttingen scan leaves 292–350 of V into English and modern German. Carl Friedrich Gauss is the author of the historical mathematical text. Signed historical editorial contributions retain their authorship. The edition notes and bibliographies identify the human translations, their exact editions and the roles described for each work, including the credited 1828 English wording in Volume IV.
+OpenAI GPT-6.1 Sol (max) produced the principal AI translations and typesetting in these eight volumes, in IV the first English; the new English of IV and X.1 to XII (24 December 2026, folders english-20261224) is by OpenAI GPT-6.2 Sol (max), corrected by Claude Opus 5.6 (high and max). Claude Opus 5.5 (high) translated the material on Göttingen scan leaves 292–350 of V into English and modern German. Carl Friedrich Gauss is the author of the historical mathematical text. Signed historical editorial contributions retain their authorship. The edition notes and bibliographies identify the human translations, their exact editions and the roles described for each work, including the credited 1828 English wording in Volume IV.
 
 The historical texts and portraits are drawn from the cited original editions of the nineteenth and early twentieth centuries.
 

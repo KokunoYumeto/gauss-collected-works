@@ -1,6 +1,6 @@
 # Carl Friedrich Gauss: Werke — Volume XI, part 1
 
-[Read the 602-page PDF](Gauss_XI1_Original.pdf) · [Main LaTeX file](source.tex) · [Edition notice](edition_notice.tex) · [Build instructions](BUILD.txt)
+[Read the 604-page PDF](Gauss_XI1_Original.pdf) · [Main LaTeX file](source.tex) · [Edition notice](edition_notice.tex) · [Build instructions](BUILD.txt)
 
 [November source selection](../source-20261114/) · [Earlier 206-page PDF](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-original-language-2026-10-24/Gauss_XI1_Original_Language_Native002_003_006_008_147.pdf)
 

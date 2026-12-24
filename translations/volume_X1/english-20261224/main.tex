@@ -1,0 +1,872 @@
+% Carl Friedrich Gauss, Collected Works (Werke), volume X.1: the English translation of 24 December 2026 alone.
+% Run pdflatex on main.tex until the references and page numbers settle (four or five runs).
+\documentclass[11pt,oneside,openany]{book}
+\usepackage[paperwidth=7.4in,paperheight=10.4in,margin=.75in,headheight=20pt]{geometry}
+\usepackage[LGR,T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage[latin,german,ngerman,english]{babel}
+% Greek letters in running text in the LGR Greek fonts; T1 stays the default
+\usepackage{textalpha}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{needspace}
+\usepackage{tikz}
+\usepackage{graphicx}
+% Keep the fixed character widths of the separate editions.
+\makeatletter\@ifpackageloaded{microtype}{\microtypesetup{expansion=false}}{}\makeatother
+\usepackage{xcolor}
+\usepackage[unicode,colorlinks=true,linkcolor={blue!50!black},urlcolor={blue!50!black},bookmarksnumbered=false,bookmarksopen=true,bookmarksopenlevel=-1,pdfpagemode=UseOutlines,hypertexnames=false,hyperfootnotes=false]{hyperref}
+\usepackage[user,abspage]{zref}
+% Keep the printed page number separate from the title and leaders.
+\makeatletter\newcommand{\DepositEntry}[3]{\par\begingroup\parindent=0pt\rightskip=2.6em plus 1fil\parfillskip=-\rightskip\hangindent=1.6em\hangafter=1\ifnum#1<0 \medskip\leftskip=0pt\textbf{\hyperlink{#3}{#2}}\else\leftskip=1.6em\hyperlink{#3}{#2}\fi\nobreak\leaders\hbox{$\m@th\mkern4.5mu\hbox{.}\mkern4.5mu$}\hfill\nobreak\hb@xt@2.6em{\hss\hyperlink{#3}{\zref[abspage]{#3}}}\par\endgroup}\makeatother
+\hypersetup{pdftitle={Carl Friedrich Gauss, Collected Works (Werke), Volume X, Part 1 (1917). Selected Supplements to Pure Mathematics. AI-transcribed German, Latin and French with English and modern German AI translations},pdfauthor={Carl Friedrich Gauss},pdfsubject={AI transcription and typesetting by OpenAI GPT-6 Astra and Anthropic Claude Opus 5.5. English and modern German by GPT-6.2 Sol and Claude Opus 5.5, with GPT-6.1 Sol on the English. Further transcription, translation, editing and typesetting by GPT-6.3 Astra. Earlier edition checked by Claude Fable 5.2.}}
+\setlength{\emergencystretch}{6em}\tolerance=2000\relax
+\newcommand{\EdPrefix}{}
+% Use hyphens in bookmark identifiers while retaining spaces in the printed title.
+\makeatletter\NewCommandCopy\Gauss@pdfbookmark\pdfbookmark\renewcommand*{\pdfbookmark}[3][0]{\begingroup\def\ {-}\def~{-}\let\protect\@empty\edef\x{\endgroup\noexpand\Gauss@pdfbookmark[#1]{\unexpanded{#2}}{#3}}\x}\makeatother
+% an edition's \newcommand or \renewcommand, inside its part: undefine the name, then define it as the edition does
+\makeatletter\newcommand{\GaussNewcommand}{\@ifstar{\Gauss@nc{*}}{\Gauss@nc{}}}\def\Gauss@nc#1#2{\let#2\@undefined\newcommand#1{#2}}\makeatother
+\providecommand{\BookRunningTitle}{}
+\makeatletter\@ifpackageloaded{graphicx}{}{\usepackage{graphicx}}\@ifpackageloaded{microtype}{}{\usepackage{microtype}}\@ifpackageloaded{adjustbox}{}{\usepackage{adjustbox}}\@ifpackageloaded{environ}{}{\usepackage{environ}}\makeatother
+% fontspec's letter spacing (\addfontfeatures{LetterSpace=..}) as microtype's
+\providecommand{\addfontfeatures}[1]{\lsstyle}\providecommand{\addfontfeature}[1]{\lsstyle}
+% Generic omission marker for the editions’ file hooks.
+\providecommand{\OtherRightsOmittedText}[1]{[\textit{This edition omits a passage by #1.}]}
+\newif\ifOmitOtherRights\OmitOtherRightstrue
+\NewEnviron{OtherRights}[1]{\ifOmitOtherRights\par\noindent\OtherRightsOmittedText{#1}\par\else\par\BODY\par\fi}
+\providecommand{\OtherRightsInput}[2]{\ifOmitOtherRights\par\noindent\OtherRightsOmittedText{#1}\par\else\input{#2}\fi}
+% the macros of the translated editions' file hooks (their build_hooks.tex of 15 Dec 2026, items 3 and 5), for pdfLaTeX
+\RequirePackage[normalem]{ulem}
+\newsavebox{\GaussFitBox}
+\newif\ifGaussFitTables
+\NewCommandCopy{\GaussOrigTabular}{\tabular}
+\NewCommandCopy{\GaussOrigEndtabular}{\endtabular}
+\renewenvironment{tabular}
+  {\ifGaussFitTables\begin{lrbox}{\GaussFitBox}\fi\GaussOrigTabular}
+  {\GaussOrigEndtabular\ifGaussFitTables\end{lrbox}\GaussPutFit{\linewidth}\fi}
+\newcommand{\GaussPutFit}[1]{\ifdim\wd\GaussFitBox>#1\relax\resizebox{#1}{!}{\usebox{\GaussFitBox}}\else\usebox{\GaussFitBox}\fi}
+\AtBeginDocument{\NewCommandCopy{\GaussOrigLBr}{\[}\NewCommandCopy{\GaussOrigRBr}{\]}}
+\def\GaussFitDisplay#1\]{\GaussOrigLBr\sbox{\GaussFitBox}{$\displaystyle #1$}\GaussPutFit{\displaywidth}\GaussOrigRBr}
+\NewCommandCopy{\GaussOrigUnderline}{\underline}
+\newcommand{\GaussBreakUnderline}[1]{\ifmmode\GaussOrigUnderline{#1}\else\uline{#1}\fi}
+\makeatletter
+% Destinations at the actual headings in this language, above the type.
+\newcommand{\GPHplace}[1]{\leavevmode\raisebox{1.15em}[0pt][0pt]{\hypertarget{#1}{}}}
+\newcommand{\GPHrow}[2]{\def\GPHtitle{#1}\def\GPHpages{#2}}
+\newcommand{\GaussContentsRow}[5]{\par\begingroup\leftskip=#1\relax\rightskip=5em plus 1fil\relax\parfillskip=-\rightskip
+  \parindent=0pt\hangindent=1.5em\hangafter=1\relax \hyperlink{\GPHtitle}{#2}\nobreak\hskip.4em\leaders\hbox{$\m@th\mkern4.5mu\hbox{.}\mkern4.5mu$}\hfill
+  \nobreak\hb@xt@5em{\hss\mbox{#4\quad \GPHpages}}\par\endgroup}
+\makeatother
+\DeclareUnicodeCharacter{2212}{\ifmmode-\else\textminus\fi}
+%% Unicode values for extensible mathematical symbols in Latin Modern.
+\pdfglyphtounicode{tfm:lmex10/parenleftbig}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightbig}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftbig}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightbig}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftbig}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightbig}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalbig}{221A}
+\pdfglyphtounicode{tfm:lmex10/parenleftBig}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightBig}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftBig}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightBig}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftBig}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightBig}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalBig}{221A}
+\pdfglyphtounicode{tfm:lmex10/parenleftbigg}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightbigg}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftbigg}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightbigg}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftbigg}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightbigg}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalbigg}{221A}
+\pdfglyphtounicode{tfm:lmex10/parenleftBigg}{0028}
+\pdfglyphtounicode{tfm:lmex10/parenrightBigg}{0029}
+\pdfglyphtounicode{tfm:lmex10/bracketleftBigg}{005B}
+\pdfglyphtounicode{tfm:lmex10/bracketrightBigg}{005D}
+\pdfglyphtounicode{tfm:lmex10/braceleftBigg}{007B}
+\pdfglyphtounicode{tfm:lmex10/bracerightBigg}{007D}
+\pdfglyphtounicode{tfm:lmex10/radicalBigg}{221A}
+\pdfglyphtounicode{tfm:lmex10/summationtext}{2211}
+\pdfglyphtounicode{tfm:lmex10/producttext}{220F}
+\pdfglyphtounicode{tfm:lmex10/integraltext}{222B}
+\pdfglyphtounicode{tfm:lmex10/summationdisplay}{2211}
+\pdfglyphtounicode{tfm:lmex10/productdisplay}{220F}
+\pdfglyphtounicode{tfm:lmex10/integraldisplay}{222B}
+\pdfglyphtounicode{tfm:lmex10/tildewide}{0303}
+\pdfglyphtounicode{tfm:lmex10/vextendsingle}{23D0}
+\pdfglyphtounicode{tfm:lmex10/vextenddouble}{2016}
+\pdfglyphtounicode{tfm:lmex10/parenlefttp}{239B}
+\pdfglyphtounicode{tfm:lmex10/parenleftex}{239C}
+\pdfglyphtounicode{tfm:lmex10/parenleftbt}{239D}
+\pdfglyphtounicode{tfm:lmex10/parenrighttp}{239E}
+\pdfglyphtounicode{tfm:lmex10/parenrightex}{239F}
+\pdfglyphtounicode{tfm:lmex10/parenrightbt}{23A0}
+\pdfglyphtounicode{tfm:lmex10/bracketlefttp}{23A1}
+\pdfglyphtounicode{tfm:lmex10/bracketleftex}{23A2}
+\pdfglyphtounicode{tfm:lmex10/bracketleftbt}{23A3}
+\pdfglyphtounicode{tfm:lmex10/bracketrighttp}{23A4}
+\pdfglyphtounicode{tfm:lmex10/bracketrightex}{23A5}
+\pdfglyphtounicode{tfm:lmex10/bracketrightbt}{23A6}
+\pdfglyphtounicode{tfm:lmex10/bracelefttp}{23A7}
+\pdfglyphtounicode{tfm:lmex10/braceleftmid}{23A8}
+\pdfglyphtounicode{tfm:lmex10/braceleftbt}{23A9}
+\pdfglyphtounicode{tfm:lmex10/braceex}{23AA}
+\pdfglyphtounicode{tfm:lmex10/bracerighttp}{23AB}
+\pdfglyphtounicode{tfm:lmex10/bracerightmid}{23AC}
+\pdfglyphtounicode{tfm:lmex10/bracerightbt}{23AD}
+\pdfglyphtounicode{tfm:lmex10/radicalbt}{23B7}
+\pdfglyphtounicode{tfm:lmex10/radicaltp}{250C}
+\pdfglyphtounicode{tfm:lmex10/radicalvertex}{2502}
+\pdfglyphtounicode{tfm:lmex10/bracehtipdownleft}{256D}
+\pdfglyphtounicode{tfm:lmex10/bracehtipdownright}{256E}
+\pdfglyphtounicode{tfm:lmex10/bracehtipupleft}{2570}
+\pdfglyphtounicode{tfm:lmex10/bracehtipupright}{256F}
+
+% In each reading text the two letters under a printed folio link to the same
+% passage in the other two texts. An s before a number denotes a scan leaf.
+\makeatletter
+\newcommand{\GPRec}[5]{%
+  \@ifundefined{GPmap#1}{\expandafter\gdef\csname GPmap#1\endcsname{}}{}%
+  \expandafter\g@addto@macro\csname GPmap#1\endcsname{\GPdraw{#2}{#3}{#4}{#5}}}
+\newcommand{\GPway}[2]{\hyperlink{#1-native-\GPkey}{\strut#2}}
+\newcommand{\GPkeysorig}{\GPway{en}{E}\hskip6pt\GPway{de}{D}}
+\newcommand{\GPkeysen}{\GPway{orig}{O}\hskip6pt\GPway{de}{D}}
+\newcommand{\GPkeysde}{\GPway{orig}{O}\hskip6pt\GPway{en}{E}}
+\newdimen\GPtop
+\newcommand{\GPdraw}[4]{\begingroup\def\GPkey{#3}%
+  \GPtop=\dimexpr#1sp-\paperheight+5pt\relax
+  \ifdim\GPtop>-47pt\GPtop=-47pt\fi
+  \ifdim\GPtop<\dimexpr-\paperheight+70pt\relax\GPtop=\dimexpr-\paperheight+70pt\relax\fi
+  \put(0,0){\makebox[0pt][l]{\kern24pt\raisebox{\GPtop}[0pt][0pt]{%
+    \vtop{\hsize=25pt\offinterlineskip\normalfont\sffamily\fontsize{7.2}{9}\selectfont
+    \hbox to25pt{\hfil{\color{black!66}\strut#4}\hfil}\kern1pt
+    \hbox to25pt{\hfil\csname GPkeys#2\endcsname\hfil}}}}}%
+  \endgroup}
+\AddToHook{shipout/foreground}{\csname GPmap\number\ReadonlyShipoutCounter\endcsname}
+\newcommand{\GPleaf}[2]{%
+  \ifvmode\Needspace{3\baselineskip}\fi
+  \hypertarget{#1-native-#2}{}%
+  \pdfsavepos
+  \begingroup\edef\GPnext{\noexpand\write\noexpand\@auxout{%
+    \string\GPRec{\noexpand\number\noexpand\ReadonlyShipoutCounter}{\noexpand\the\noexpand\pdflastypos}{#1}{#2}{\csname GPfol#2\endcsname}}}\GPnext\endgroup
+  \ifvmode\nobreak\fi}
+\makeatother
+\expandafter\def\csname GPfol2\endcsname{s2}
+\expandafter\def\csname GPfol4\endcsname{s4}
+\expandafter\def\csname GPfol6\endcsname{s6}
+\expandafter\def\csname GPfol8\endcsname{s8}
+\expandafter\def\csname GPfol10\endcsname{3}
+\expandafter\def\csname GPfol11\endcsname{4}
+\expandafter\def\csname GPfol12\endcsname{5}
+\expandafter\def\csname GPfol13\endcsname{6}
+\expandafter\def\csname GPfol14\endcsname{7}
+\expandafter\def\csname GPfol15\endcsname{8}
+\expandafter\def\csname GPfol16\endcsname{9}
+\expandafter\def\csname GPfol18\endcsname{11}
+\expandafter\def\csname GPfol19\endcsname{12}
+\expandafter\def\csname GPfol20\endcsname{13}
+\expandafter\def\csname GPfol21\endcsname{14}
+\expandafter\def\csname GPfol22\endcsname{15}
+\expandafter\def\csname GPfol23\endcsname{16}
+\expandafter\def\csname GPfol23b\endcsname{16b}
+\expandafter\def\csname GPfol24\endcsname{17}
+\expandafter\def\csname GPfol25\endcsname{18}
+\expandafter\def\csname GPfol26\endcsname{19}
+\expandafter\def\csname GPfol27\endcsname{20}
+\expandafter\def\csname GPfol28\endcsname{21}
+\expandafter\def\csname GPfol029\endcsname{22}
+\expandafter\def\csname GPfol030\endcsname{23}
+\expandafter\def\csname GPfol031\endcsname{24}
+\expandafter\def\csname GPfol032\endcsname{25}
+\expandafter\def\csname GPfol033\endcsname{26}
+\expandafter\def\csname GPfol034\endcsname{27}
+\expandafter\def\csname GPfol035\endcsname{28}
+\expandafter\def\csname GPfol036\endcsname{29}
+\expandafter\def\csname GPfol037\endcsname{30}
+\expandafter\def\csname GPfol038\endcsname{31}
+\expandafter\def\csname GPfol039\endcsname{32}
+\expandafter\def\csname GPfol040\endcsname{33}
+\expandafter\def\csname GPfol041\endcsname{34}
+\expandafter\def\csname GPfol042\endcsname{35}
+\expandafter\def\csname GPfol043\endcsname{36}
+\expandafter\def\csname GPfol044\endcsname{37}
+\expandafter\def\csname GPfol045\endcsname{38}
+\expandafter\def\csname GPfol046\endcsname{39}
+\expandafter\def\csname GPfol047\endcsname{40}
+\expandafter\def\csname GPfol048\endcsname{41}
+\expandafter\def\csname GPfol049\endcsname{42}
+\expandafter\def\csname GPfol050\endcsname{43}
+\expandafter\def\csname GPfol051\endcsname{44}
+\expandafter\def\csname GPfol052\endcsname{45}
+\expandafter\def\csname GPfol053\endcsname{46}
+\expandafter\def\csname GPfol054\endcsname{47}
+\expandafter\def\csname GPfol055\endcsname{48}
+\expandafter\def\csname GPfol056\endcsname{49}
+\expandafter\def\csname GPfol057\endcsname{50}
+\expandafter\def\csname GPfol058\endcsname{51}
+\expandafter\def\csname GPfol059\endcsname{52}
+\expandafter\def\csname GPfol060\endcsname{53}
+\expandafter\def\csname GPfol061\endcsname{54}
+\expandafter\def\csname GPfol062\endcsname{55}
+\expandafter\def\csname GPfol063\endcsname{56}
+\expandafter\def\csname GPfol064\endcsname{57}
+\expandafter\def\csname GPfol065\endcsname{58}
+\expandafter\def\csname GPfol066\endcsname{59}
+\expandafter\def\csname GPfol067\endcsname{60}
+\expandafter\def\csname GPfol068\endcsname{61}
+\expandafter\def\csname GPfol069\endcsname{62}
+\expandafter\def\csname GPfol070\endcsname{63}
+\expandafter\def\csname GPfol071\endcsname{64}
+\expandafter\def\csname GPfol072\endcsname{65}
+\expandafter\def\csname GPfol073\endcsname{66}
+\expandafter\def\csname GPfol074\endcsname{67}
+\expandafter\def\csname GPfol075\endcsname{68}
+\expandafter\def\csname GPfol076\endcsname{69}
+\expandafter\def\csname GPfol077\endcsname{70}
+\expandafter\def\csname GPfol078\endcsname{71}
+\expandafter\def\csname GPfol079\endcsname{72}
+\expandafter\def\csname GPfol080\endcsname{73}
+\expandafter\def\csname GPfol081\endcsname{74}
+\expandafter\def\csname GPfol082\endcsname{75}
+\expandafter\def\csname GPfol083\endcsname{76}
+\expandafter\def\csname GPfol084\endcsname{77}
+\expandafter\def\csname GPfol085\endcsname{78}
+\expandafter\def\csname GPfol086\endcsname{79}
+\expandafter\def\csname GPfol087\endcsname{80}
+\expandafter\def\csname GPfol088\endcsname{81}
+\expandafter\def\csname GPfol089\endcsname{82}
+\expandafter\def\csname GPfol090\endcsname{83}
+\expandafter\def\csname GPfol091\endcsname{84}
+\expandafter\def\csname GPfol092\endcsname{85}
+\expandafter\def\csname GPfol093\endcsname{86}
+\expandafter\def\csname GPfol094\endcsname{87}
+\expandafter\def\csname GPfol095\endcsname{88}
+\expandafter\def\csname GPfol096\endcsname{89}
+\expandafter\def\csname GPfol097\endcsname{90}
+\expandafter\def\csname GPfol098\endcsname{91}
+\expandafter\def\csname GPfol099\endcsname{92}
+\expandafter\def\csname GPfol100\endcsname{93}
+\expandafter\def\csname GPfol101\endcsname{94}
+\expandafter\def\csname GPfol102\endcsname{95}
+\expandafter\def\csname GPfol104\endcsname{97}
+\expandafter\def\csname GPfol106\endcsname{99}
+\expandafter\def\csname GPfol107\endcsname{100}
+\expandafter\def\csname GPfol108\endcsname{101}
+\expandafter\def\csname GPfol109\endcsname{102}
+\expandafter\def\csname GPfol110\endcsname{103}
+\expandafter\def\csname GPfol111\endcsname{104}
+\expandafter\def\csname GPfol112\endcsname{105}
+\expandafter\def\csname GPfol113\endcsname{106}
+\expandafter\def\csname GPfol114\endcsname{107}
+\expandafter\def\csname GPfol115\endcsname{108}
+\expandafter\def\csname GPfol116\endcsname{109}
+\expandafter\def\csname GPfol117\endcsname{110}
+\expandafter\def\csname GPfol118\endcsname{111}
+\expandafter\def\csname GPfol119\endcsname{112}
+\expandafter\def\csname GPfol120\endcsname{113}
+\expandafter\def\csname GPfol121\endcsname{114}
+\expandafter\def\csname GPfol122\endcsname{115}
+\expandafter\def\csname GPfol123\endcsname{116}
+\expandafter\def\csname GPfol124\endcsname{117}
+\expandafter\def\csname GPfol125\endcsname{118}
+\expandafter\def\csname GPfol126\endcsname{119}
+\expandafter\def\csname GPfol127\endcsname{120}
+\expandafter\def\csname GPfol128\endcsname{121}
+\expandafter\def\csname GPfol129\endcsname{122}
+\expandafter\def\csname GPfol130\endcsname{123}
+\expandafter\def\csname GPfol131\endcsname{124}
+\expandafter\def\csname GPfol132\endcsname{125}
+\expandafter\def\csname GPfol133\endcsname{126}
+\expandafter\def\csname GPfol134\endcsname{127}
+\expandafter\def\csname GPfol135\endcsname{128}
+\expandafter\def\csname GPfol136\endcsname{129}
+\expandafter\def\csname GPfol137\endcsname{130}
+\expandafter\def\csname GPfol138\endcsname{131}
+\expandafter\def\csname GPfol139\endcsname{132}
+\expandafter\def\csname GPfol140\endcsname{133}
+\expandafter\def\csname GPfol141\endcsname{134}
+\expandafter\def\csname GPfol142\endcsname{135}
+\expandafter\def\csname GPfol144\endcsname{137}
+\expandafter\def\csname GPfol145\endcsname{138}
+\expandafter\def\csname GPfol146\endcsname{139}
+\expandafter\def\csname GPfol147\endcsname{140}
+\expandafter\def\csname GPfol148\endcsname{141}
+\expandafter\def\csname GPfol149\endcsname{142}
+\expandafter\def\csname GPfol150\endcsname{143}
+\expandafter\def\csname GPfol151\endcsname{144}
+\expandafter\def\csname GPfol152\endcsname{145}
+\expandafter\def\csname GPfol153\endcsname{146}
+\expandafter\def\csname GPfol154\endcsname{147}
+\expandafter\def\csname GPfol155\endcsname{148}
+\expandafter\def\csname GPfol156\endcsname{149}
+\expandafter\def\csname GPfol157\endcsname{150}
+\expandafter\def\csname GPfol158\endcsname{151}
+\expandafter\def\csname GPfol159\endcsname{152}
+\expandafter\def\csname GPfol160\endcsname{153}
+\expandafter\def\csname GPfol161\endcsname{154}
+\expandafter\def\csname GPfol162\endcsname{155}
+\expandafter\def\csname GPfol163\endcsname{156}
+\expandafter\def\csname GPfol164\endcsname{157}
+\expandafter\def\csname GPfol165\endcsname{158}
+\expandafter\def\csname GPfol166\endcsname{159}
+\expandafter\def\csname GPfol167\endcsname{160}
+\expandafter\def\csname GPfol168\endcsname{161}
+\expandafter\def\csname GPfol169\endcsname{162}
+\expandafter\def\csname GPfol170\endcsname{163}
+\expandafter\def\csname GPfol171\endcsname{164}
+\expandafter\def\csname GPfol172\endcsname{165}
+\expandafter\def\csname GPfol173\endcsname{166}
+\expandafter\def\csname GPfol174\endcsname{167}
+\expandafter\def\csname GPfol175\endcsname{168}
+\expandafter\def\csname GPfol176\endcsname{169}
+\expandafter\def\csname GPfol177\endcsname{170}
+\expandafter\def\csname GPfol178\endcsname{171}
+\expandafter\def\csname GPfol179\endcsname{172}
+\expandafter\def\csname GPfol180\endcsname{173}
+\expandafter\def\csname GPfol181\endcsname{174}
+\expandafter\def\csname GPfol182\endcsname{175}
+\expandafter\def\csname GPfol183\endcsname{176}
+\expandafter\def\csname GPfol184\endcsname{177}
+\expandafter\def\csname GPfol185\endcsname{178}
+\expandafter\def\csname GPfol186\endcsname{179}
+\expandafter\def\csname GPfol187\endcsname{180}
+\expandafter\def\csname GPfol188\endcsname{181}
+\expandafter\def\csname GPfol189\endcsname{182}
+\expandafter\def\csname GPfol190\endcsname{183}
+\expandafter\def\csname GPfol191\endcsname{184}
+\expandafter\def\csname GPfol192\endcsname{185}
+\expandafter\def\csname GPfol193\endcsname{186}
+\expandafter\def\csname GPfol194\endcsname{187}
+\expandafter\def\csname GPfol195\endcsname{188}
+\expandafter\def\csname GPfol196\endcsname{189}
+\expandafter\def\csname GPfol197\endcsname{190}
+\expandafter\def\csname GPfol198\endcsname{191}
+\expandafter\def\csname GPfol199\endcsname{192}
+\expandafter\def\csname GPfol200\endcsname{193}
+\expandafter\def\csname GPfol201\endcsname{194}
+\expandafter\def\csname GPfol202\endcsname{195}
+\expandafter\def\csname GPfol203\endcsname{196}
+\expandafter\def\csname GPfol204\endcsname{197}
+\expandafter\def\csname GPfol205\endcsname{198}
+\expandafter\def\csname GPfol206\endcsname{199}
+\expandafter\def\csname GPfol207\endcsname{200}
+\expandafter\def\csname GPfol208\endcsname{201}
+\expandafter\def\csname GPfol209\endcsname{202}
+\expandafter\def\csname GPfol210\endcsname{203}
+\expandafter\def\csname GPfol211\endcsname{204}
+\expandafter\def\csname GPfol212\endcsname{205}
+\expandafter\def\csname GPfol213\endcsname{206}
+\expandafter\def\csname GPfol214\endcsname{207}
+\expandafter\def\csname GPfol215\endcsname{208}
+\expandafter\def\csname GPfol216\endcsname{209}
+\expandafter\def\csname GPfol217\endcsname{210}
+\expandafter\def\csname GPfol218\endcsname{211}
+\expandafter\def\csname GPfol219\endcsname{212}
+\expandafter\def\csname GPfol220\endcsname{213}
+\expandafter\def\csname GPfol221\endcsname{214}
+\expandafter\def\csname GPfol222\endcsname{215}
+\expandafter\def\csname GPfol223\endcsname{216}
+\expandafter\def\csname GPfol224\endcsname{217}
+\expandafter\def\csname GPfol225\endcsname{218}
+\expandafter\def\csname GPfol226\endcsname{219}
+\expandafter\def\csname GPfol227\endcsname{220}
+\expandafter\def\csname GPfol228\endcsname{221}
+\expandafter\def\csname GPfol229\endcsname{222}
+\expandafter\def\csname GPfol230\endcsname{223}
+\expandafter\def\csname GPfol231\endcsname{224}
+\expandafter\def\csname GPfol232\endcsname{225}
+\expandafter\def\csname GPfol233\endcsname{226}
+\expandafter\def\csname GPfol234\endcsname{227}
+\expandafter\def\csname GPfol235\endcsname{228}
+\expandafter\def\csname GPfol236\endcsname{229}
+\expandafter\def\csname GPfol237\endcsname{230}
+\expandafter\def\csname GPfol238\endcsname{231}
+\expandafter\def\csname GPfol239\endcsname{232}
+\expandafter\def\csname GPfol240\endcsname{233}
+\expandafter\def\csname GPfol241\endcsname{234}
+\expandafter\def\csname GPfol242\endcsname{235}
+\expandafter\def\csname GPfol243\endcsname{236}
+\expandafter\def\csname GPfol244\endcsname{237}
+\expandafter\def\csname GPfol244b\endcsname{237b}
+\expandafter\def\csname GPfol245\endcsname{238}
+\expandafter\def\csname GPfol246\endcsname{239}
+\expandafter\def\csname GPfol247\endcsname{240}
+\expandafter\def\csname GPfol248\endcsname{241}
+\expandafter\def\csname GPfol249\endcsname{242}
+\expandafter\def\csname GPfol249b\endcsname{242b}
+\expandafter\def\csname GPfol250\endcsname{243}
+\expandafter\def\csname GPfol250b\endcsname{243b}
+\expandafter\def\csname GPfol251\endcsname{244}
+\expandafter\def\csname GPfol252\endcsname{245}
+\expandafter\def\csname GPfol252b\endcsname{245b}
+\expandafter\def\csname GPfol253\endcsname{246}
+\expandafter\def\csname GPfol254\endcsname{247}
+\expandafter\def\csname GPfol255\endcsname{248}
+\expandafter\def\csname GPfol255b\endcsname{248b}
+\expandafter\def\csname GPfol256\endcsname{249}
+\expandafter\def\csname GPfol257\endcsname{250}
+\expandafter\def\csname GPfol258\endcsname{251}
+\expandafter\def\csname GPfol258b\endcsname{251b}
+\expandafter\def\csname GPfol259\endcsname{252}
+\expandafter\def\csname GPfol260\endcsname{253}
+\expandafter\def\csname GPfol261\endcsname{254}
+\expandafter\def\csname GPfol262\endcsname{255}
+\expandafter\def\csname GPfol263\endcsname{256}
+\expandafter\def\csname GPfol264a\endcsname{257a}
+\expandafter\def\csname GPfol264b\endcsname{257b}
+\expandafter\def\csname GPfol265\endcsname{258}
+\expandafter\def\csname GPfol266\endcsname{259}
+\expandafter\def\csname GPfol267\endcsname{260}
+\expandafter\def\csname GPfol268a\endcsname{261a}
+\expandafter\def\csname GPfol268b\endcsname{261b}
+\expandafter\def\csname GPfol269\endcsname{262}
+\expandafter\def\csname GPfol270\endcsname{263}
+\expandafter\def\csname GPfol271\endcsname{264}
+\expandafter\def\csname GPfol272\endcsname{265}
+\expandafter\def\csname GPfol273a\endcsname{266a}
+\expandafter\def\csname GPfol273b\endcsname{266b}
+\expandafter\def\csname GPfol274\endcsname{267}
+\expandafter\def\csname GPfol275\endcsname{268}
+\expandafter\def\csname GPfol276\endcsname{269}
+\expandafter\def\csname GPfol277\endcsname{270}
+\expandafter\def\csname GPfol278\endcsname{271}
+\expandafter\def\csname GPfol279\endcsname{272}
+\expandafter\def\csname GPfol280\endcsname{273}
+\expandafter\def\csname GPfol281a\endcsname{274a}
+\expandafter\def\csname GPfol281b\endcsname{274b}
+\expandafter\def\csname GPfol282\endcsname{275}
+\expandafter\def\csname GPfol283\endcsname{276}
+\expandafter\def\csname GPfol284\endcsname{277}
+\expandafter\def\csname GPfol285a\endcsname{278a}
+\expandafter\def\csname GPfol285b\endcsname{278b}
+\expandafter\def\csname GPfol286a\endcsname{279a}
+\expandafter\def\csname GPfol286b\endcsname{279b}
+\expandafter\def\csname GPfol287a\endcsname{280a}
+\expandafter\def\csname GPfol287b\endcsname{280b}
+\expandafter\def\csname GPfol288\endcsname{281}
+\expandafter\def\csname GPfol289\endcsname{282}
+\expandafter\def\csname GPfol290a\endcsname{283a}
+\expandafter\def\csname GPfol290b\endcsname{283b}
+\expandafter\def\csname GPfol291\endcsname{284}
+\expandafter\def\csname GPfol292\endcsname{285}
+\expandafter\def\csname GPfol293\endcsname{286}
+\expandafter\def\csname GPfol294\endcsname{287}
+\expandafter\def\csname GPfol295\endcsname{288}
+\expandafter\def\csname GPfol296\endcsname{289}
+\expandafter\def\csname GPfol297\endcsname{290}
+\expandafter\def\csname GPfol298\endcsname{291}
+\expandafter\def\csname GPfol299\endcsname{292}
+\expandafter\def\csname GPfol300\endcsname{293}
+\expandafter\def\csname GPfol301\endcsname{294}
+\expandafter\def\csname GPfol302\endcsname{295}
+\expandafter\def\csname GPfol303\endcsname{296}
+\expandafter\def\csname GPfol304\endcsname{297}
+\expandafter\def\csname GPfol305\endcsname{298}
+\expandafter\def\csname GPfol306\endcsname{299}
+\expandafter\def\csname GPfol307\endcsname{300}
+\expandafter\def\csname GPfol308\endcsname{301}
+\expandafter\def\csname GPfol309\endcsname{302}
+\expandafter\def\csname GPfol310\endcsname{303}
+\expandafter\def\csname GPfol311\endcsname{304}
+\expandafter\def\csname GPfol312\endcsname{305}
+\expandafter\def\csname GPfol313\endcsname{306}
+\expandafter\def\csname GPfol314\endcsname{307}
+\expandafter\def\csname GPfol315\endcsname{308}
+\expandafter\def\csname GPfol316\endcsname{309}
+\expandafter\def\csname GPfol317\endcsname{310}
+\expandafter\def\csname GPfol318\endcsname{311}
+\expandafter\def\csname GPfol319\endcsname{312}
+\expandafter\def\csname GPfol320\endcsname{313}
+\expandafter\def\csname GPfol321\endcsname{314}
+\expandafter\def\csname GPfol322\endcsname{315}
+\expandafter\def\csname GPfol322b\endcsname{315b}
+\expandafter\def\csname GPfol323\endcsname{316}
+\expandafter\def\csname GPfol323b\endcsname{316b}
+\expandafter\def\csname GPfol324\endcsname{317}
+\expandafter\def\csname GPfol325\endcsname{318}
+\expandafter\def\csname GPfol325b\endcsname{318b}
+\expandafter\def\csname GPfol326\endcsname{319}
+\expandafter\def\csname GPfol326b\endcsname{319b}
+\expandafter\def\csname GPfol327\endcsname{320}
+\expandafter\def\csname GPfol327b\endcsname{320b}
+\expandafter\def\csname GPfol328\endcsname{321}
+\expandafter\def\csname GPfol329\endcsname{322}
+\expandafter\def\csname GPfol330a\endcsname{323a}
+\expandafter\def\csname GPfol330b\endcsname{323b}
+\expandafter\def\csname GPfol331\endcsname{324}
+\expandafter\def\csname GPfol332\endcsname{325}
+\expandafter\def\csname GPfol333\endcsname{326}
+\expandafter\def\csname GPfol334\endcsname{327}
+\expandafter\def\csname GPfol335a\endcsname{328a}
+\expandafter\def\csname GPfol335b\endcsname{328b}
+\expandafter\def\csname GPfol336\endcsname{329}
+\expandafter\def\csname GPfol337\endcsname{330}
+\expandafter\def\csname GPfol338\endcsname{331}
+\expandafter\def\csname GPfol339\endcsname{332}
+\expandafter\def\csname GPfol340\endcsname{333}
+\expandafter\def\csname GPfol341\endcsname{334}
+\expandafter\def\csname GPfol342\endcsname{335}
+\expandafter\def\csname GPfol343\endcsname{336}
+\expandafter\def\csname GPfol344\endcsname{337}
+\expandafter\def\csname GPfol345\endcsname{338}
+\expandafter\def\csname GPfol346\endcsname{339}
+\expandafter\def\csname GPfol347\endcsname{340}
+\expandafter\def\csname GPfol348\endcsname{341}
+\expandafter\def\csname GPfol349\endcsname{342}
+\expandafter\def\csname GPfol350\endcsname{343}
+\expandafter\def\csname GPfol351\endcsname{344}
+\expandafter\def\csname GPfol352\endcsname{345}
+\expandafter\def\csname GPfol353\endcsname{346}
+\expandafter\def\csname GPfol354\endcsname{347}
+\expandafter\def\csname GPfol355\endcsname{348}
+\expandafter\def\csname GPfol356\endcsname{349}
+\expandafter\def\csname GPfol357\endcsname{350}
+\expandafter\def\csname GPfol358\endcsname{351}
+\expandafter\def\csname GPfol359\endcsname{352}
+\expandafter\def\csname GPfol360\endcsname{353}
+\expandafter\def\csname GPfol361\endcsname{354}
+\expandafter\def\csname GPfol362\endcsname{355}
+\expandafter\def\csname GPfol363\endcsname{356}
+\expandafter\def\csname GPfol364\endcsname{357}
+\expandafter\def\csname GPfol365\endcsname{358}
+\expandafter\def\csname GPfol366\endcsname{359}
+\expandafter\def\csname GPfol367\endcsname{360}
+\expandafter\def\csname GPfol368\endcsname{361}
+\expandafter\def\csname GPfol369\endcsname{362}
+\expandafter\def\csname GPfol370\endcsname{363}
+\expandafter\def\csname GPfol371\endcsname{364}
+\expandafter\def\csname GPfol372\endcsname{365}
+\expandafter\def\csname GPfol373\endcsname{366}
+\expandafter\def\csname GPfol374\endcsname{367}
+\expandafter\def\csname GPfol375\endcsname{368}
+\expandafter\def\csname GPfol376\endcsname{369}
+\expandafter\def\csname GPfol377\endcsname{370}
+\expandafter\def\csname GPfol378\endcsname{371}
+\expandafter\def\csname GPfol379\endcsname{372}
+\expandafter\def\csname GPfol380\endcsname{373}
+\expandafter\def\csname GPfol381\endcsname{374}
+\expandafter\def\csname GPfol382\endcsname{375}
+\expandafter\def\csname GPfol383\endcsname{376}
+\expandafter\def\csname GPfol384\endcsname{377}
+\expandafter\def\csname GPfol385\endcsname{378}
+\expandafter\def\csname GPfol386\endcsname{379}
+\expandafter\def\csname GPfol387\endcsname{380}
+\expandafter\def\csname GPfol388\endcsname{381}
+\expandafter\def\csname GPfol389\endcsname{382}
+\expandafter\def\csname GPfol390\endcsname{383}
+\expandafter\def\csname GPfol391\endcsname{384}
+\expandafter\def\csname GPfol392\endcsname{385}
+\expandafter\def\csname GPfol393\endcsname{386}
+\expandafter\def\csname GPfol394\endcsname{387}
+\expandafter\def\csname GPfol395\endcsname{388}
+\expandafter\def\csname GPfol396\endcsname{389}
+\expandafter\def\csname GPfol397\endcsname{390}
+\expandafter\def\csname GPfol398\endcsname{391}
+\expandafter\def\csname GPfol399\endcsname{392}
+\expandafter\def\csname GPfol400\endcsname{393}
+\expandafter\def\csname GPfol401\endcsname{394}
+\expandafter\def\csname GPfol402\endcsname{395}
+\expandafter\def\csname GPfol403\endcsname{396}
+\expandafter\def\csname GPfol404\endcsname{397}
+\expandafter\def\csname GPfol405\endcsname{398}
+\expandafter\def\csname GPfol406\endcsname{399}
+\expandafter\def\csname GPfol407\endcsname{400}
+\expandafter\def\csname GPfol408\endcsname{401}
+\expandafter\def\csname GPfol409\endcsname{402}
+\expandafter\def\csname GPfol410\endcsname{403}
+\expandafter\def\csname GPfol411\endcsname{404}
+\expandafter\def\csname GPfol412\endcsname{405}
+\expandafter\def\csname GPfol413\endcsname{406}
+\expandafter\def\csname GPfol414\endcsname{407}
+\expandafter\def\csname GPfol415\endcsname{408}
+\expandafter\def\csname GPfol416\endcsname{409}
+\expandafter\def\csname GPfol417\endcsname{410}
+\expandafter\def\csname GPfol418\endcsname{411}
+\expandafter\def\csname GPfol419\endcsname{412}
+\expandafter\def\csname GPfol420\endcsname{413}
+\expandafter\def\csname GPfol421\endcsname{414}
+\expandafter\def\csname GPfol422\endcsname{415}
+\expandafter\def\csname GPfol423\endcsname{416}
+\expandafter\def\csname GPfol424\endcsname{417}
+\expandafter\def\csname GPfol425\endcsname{418}
+\expandafter\def\csname GPfol426\endcsname{419}
+\expandafter\def\csname GPfol427\endcsname{420}
+\expandafter\def\csname GPfol428\endcsname{421}
+\expandafter\def\csname GPfol429\endcsname{422}
+\expandafter\def\csname GPfol430\endcsname{423}
+\expandafter\def\csname GPfol431\endcsname{424}
+\expandafter\def\csname GPfol432\endcsname{425}
+\expandafter\def\csname GPfol433\endcsname{426}
+\expandafter\def\csname GPfol434\endcsname{427}
+\expandafter\def\csname GPfol435\endcsname{428}
+\expandafter\def\csname GPfol436\endcsname{429}
+\expandafter\def\csname GPfol437\endcsname{430}
+\expandafter\def\csname GPfol438\endcsname{431}
+\expandafter\def\csname GPfol439\endcsname{432}
+\expandafter\def\csname GPfol440\endcsname{433}
+\expandafter\def\csname GPfol441\endcsname{434}
+\expandafter\def\csname GPfol442\endcsname{435}
+\expandafter\def\csname GPfol443\endcsname{436}
+\expandafter\def\csname GPfol444\endcsname{437}
+\expandafter\def\csname GPfol445\endcsname{438}
+\expandafter\def\csname GPfol446\endcsname{439}
+\expandafter\def\csname GPfol447\endcsname{440}
+\expandafter\def\csname GPfol448\endcsname{441}
+\expandafter\def\csname GPfol449\endcsname{442}
+\expandafter\def\csname GPfol450\endcsname{443}
+\expandafter\def\csname GPfol451\endcsname{444}
+\expandafter\def\csname GPfol452\endcsname{445}
+\expandafter\def\csname GPfol453\endcsname{446}
+\expandafter\def\csname GPfol454\endcsname{447}
+\expandafter\def\csname GPfol456\endcsname{449}
+\expandafter\def\csname GPfol458\endcsname{451}
+\expandafter\def\csname GPfol459\endcsname{452}
+\expandafter\def\csname GPfol460\endcsname{453}
+\expandafter\def\csname GPfol461\endcsname{454}
+\expandafter\def\csname GPfol462\endcsname{455}
+\expandafter\def\csname GPfol463\endcsname{456}
+\expandafter\def\csname GPfol464\endcsname{457}
+\expandafter\def\csname GPfol465\endcsname{458}
+\expandafter\def\csname GPfol466\endcsname{459}
+\expandafter\def\csname GPfol467\endcsname{460}
+\expandafter\def\csname GPfol468\endcsname{461}
+\expandafter\def\csname GPfol469\endcsname{462}
+\expandafter\def\csname GPfol470\endcsname{463}
+\expandafter\def\csname GPfol471\endcsname{464}
+\expandafter\def\csname GPfol472\endcsname{465}
+\expandafter\def\csname GPfol473\endcsname{466}
+\expandafter\def\csname GPfol474\endcsname{467}
+\expandafter\def\csname GPfol475\endcsname{468}
+\expandafter\def\csname GPfol476\endcsname{469}
+\expandafter\def\csname GPfol477\endcsname{470}
+\expandafter\def\csname GPfol478\endcsname{471}
+\expandafter\def\csname GPfol479\endcsname{472}
+\expandafter\def\csname GPfol480\endcsname{473}
+\expandafter\def\csname GPfol481\endcsname{474}
+\expandafter\def\csname GPfol482\endcsname{475}
+\expandafter\def\csname GPfol483\endcsname{476}
+\expandafter\def\csname GPfol484\endcsname{477}
+\expandafter\def\csname GPfol485\endcsname{478}
+\expandafter\def\csname GPfol486\endcsname{479}
+\expandafter\def\csname GPfol487\endcsname{480}
+\expandafter\def\csname GPfol488\endcsname{481}
+\expandafter\def\csname GPfol489\endcsname{482}
+\expandafter\def\csname GPfol490\endcsname{s490}
+\expandafter\def\csname GPfol492\endcsname{s492}
+\expandafter\def\csname GPfol493\endcsname{s493}
+\expandafter\def\csname GPfol494\endcsname{s494}
+\expandafter\def\csname GPfol495\endcsname{s495}
+\expandafter\def\csname GPfol496\endcsname{s496}
+\expandafter\def\csname GPfol497\endcsname{s497}
+\expandafter\def\csname GPfol498\endcsname{s498}
+\expandafter\def\csname GPfol499\endcsname{s499}
+\expandafter\def\csname GPfol500\endcsname{s500}
+\expandafter\def\csname GPfol501\endcsname{s501}
+\expandafter\def\csname GPfol502\endcsname{s502}
+\expandafter\def\csname GPfol503\endcsname{s503}
+\expandafter\def\csname GPfol504\endcsname{s504}
+\expandafter\def\csname GPfol505\endcsname{s505}
+\expandafter\def\csname GPfol506\endcsname{s506}
+\expandafter\def\csname GPfol507\endcsname{s507}
+\expandafter\def\csname GPfol508\endcsname{s508}
+\expandafter\def\csname GPfol509\endcsname{s509}
+\expandafter\def\csname GPfol510\endcsname{s510}
+\expandafter\def\csname GPfol512\endcsname{s512}
+\expandafter\def\csname GPfol514\endcsname{485}
+\expandafter\def\csname GPfol515\endcsname{486}
+\expandafter\def\csname GPfol516\endcsname{487}
+\expandafter\def\csname GPfol517\endcsname{488}
+\expandafter\def\csname GPfol518\endcsname{489}
+\expandafter\def\csname GPfol519\endcsname{490}
+\expandafter\def\csname GPfol520\endcsname{491}
+\expandafter\def\csname GPfol521\endcsname{492}
+\expandafter\def\csname GPfol522\endcsname{493}
+\expandafter\def\csname GPfol523\endcsname{494}
+\expandafter\def\csname GPfol524\endcsname{495}
+\expandafter\def\csname GPfol525\endcsname{496}
+\expandafter\def\csname GPfol526\endcsname{497}
+\expandafter\def\csname GPfol527\endcsname{498}
+\expandafter\def\csname GPfol528\endcsname{499}
+\expandafter\def\csname GPfol529\endcsname{500}
+\expandafter\def\csname GPfol530\endcsname{501}
+\expandafter\def\csname GPfol531\endcsname{502}
+\expandafter\def\csname GPfol532\endcsname{503}
+\expandafter\def\csname GPfol533\endcsname{504}
+\expandafter\def\csname GPfol534\endcsname{505}
+\expandafter\def\csname GPfol535\endcsname{506}
+\expandafter\def\csname GPfol536\endcsname{507}
+\expandafter\def\csname GPfol537\endcsname{508}
+\expandafter\def\csname GPfol538\endcsname{509}
+\expandafter\def\csname GPfol539\endcsname{510}
+\expandafter\def\csname GPfol540\endcsname{511}
+\expandafter\def\csname GPfol541\endcsname{512}
+\expandafter\def\csname GPfol542\endcsname{513}
+\expandafter\def\csname GPfol543\endcsname{514}
+\expandafter\def\csname GPfol544\endcsname{515}
+\expandafter\def\csname GPfol545\endcsname{516}
+\expandafter\def\csname GPfol546\endcsname{517}
+\expandafter\def\csname GPfol547\endcsname{518}
+\expandafter\def\csname GPfol548\endcsname{519}
+\expandafter\def\csname GPfol549\endcsname{520}
+\expandafter\def\csname GPfol550\endcsname{521}
+\expandafter\def\csname GPfol551\endcsname{522}
+\expandafter\def\csname GPfol552\endcsname{523}
+\expandafter\def\csname GPfol553\endcsname{524}
+\expandafter\def\csname GPfol554\endcsname{525}
+\expandafter\def\csname GPfol555\endcsname{526}
+\expandafter\def\csname GPfol556\endcsname{527}
+\expandafter\def\csname GPfol557\endcsname{528}
+\expandafter\def\csname GPfol558\endcsname{529}
+\expandafter\def\csname GPfol559\endcsname{530}
+\expandafter\def\csname GPfol560\endcsname{531}
+\expandafter\def\csname GPfol561\endcsname{532}
+\expandafter\def\csname GPfol562\endcsname{533}
+\expandafter\def\csname GPfol563\endcsname{534}
+\expandafter\def\csname GPfol564\endcsname{535}
+\expandafter\def\csname GPfol565\endcsname{536}
+\expandafter\def\csname GPfol566\endcsname{537}
+\expandafter\def\csname GPfol567\endcsname{538}
+\expandafter\def\csname GPfol568\endcsname{539}
+\expandafter\def\csname GPfol569\endcsname{540}
+\expandafter\def\csname GPfol570\endcsname{541}
+\expandafter\def\csname GPfol571\endcsname{542}
+\expandafter\def\csname GPfol572\endcsname{543}
+\expandafter\def\csname GPfol573\endcsname{544}
+\expandafter\def\csname GPfol574\endcsname{545}
+\expandafter\def\csname GPfol575\endcsname{546}
+\expandafter\def\csname GPfol576\endcsname{547}
+\expandafter\def\csname GPfol577\endcsname{548}
+\expandafter\def\csname GPfol578\endcsname{549}
+\expandafter\def\csname GPfol579\endcsname{550}
+\expandafter\def\csname GPfol580\endcsname{551}
+\expandafter\def\csname GPfol581\endcsname{552}
+\expandafter\def\csname GPfol582\endcsname{553}
+\expandafter\def\csname GPfol583\endcsname{554}
+\expandafter\def\csname GPfol584\endcsname{555}
+\expandafter\def\csname GPfol585\endcsname{556}
+\expandafter\def\csname GPfol586\endcsname{557}
+\expandafter\def\csname GPfol587\endcsname{558}
+\expandafter\def\csname GPfol588\endcsname{559}
+\expandafter\def\csname GPfol589\endcsname{560}
+\expandafter\def\csname GPfol590\endcsname{561}
+\expandafter\def\csname GPfol591\endcsname{562}
+\expandafter\def\csname GPfol592\endcsname{563}
+\expandafter\def\csname GPfol593\endcsname{564}
+\expandafter\def\csname GPfol594\endcsname{565}
+\expandafter\def\csname GPfol595\endcsname{566}
+\expandafter\def\csname GPfol596\endcsname{567}
+\expandafter\def\csname GPfol597\endcsname{568}
+\expandafter\def\csname GPfol598\endcsname{569}
+\expandafter\def\csname GPfol599\endcsname{570}
+\expandafter\def\csname GPfol600\endcsname{571}
+\expandafter\def\csname GPfol601\endcsname{572}
+\expandafter\def\csname GPfol602\endcsname{573}
+\expandafter\def\csname GPfol603\endcsname{574}
+\expandafter\def\csname GPfol604\endcsname{s604}
+\expandafter\def\csname GPfol605\endcsname{576}
+\expandafter\def\csname GPfol606\endcsname{577}
+\expandafter\def\csname GPfol607\endcsname{578}
+\expandafter\def\csname GPfol608\endcsname{579}
+\expandafter\def\csname GPfol609\endcsname{580}
+\expandafter\def\csname GPfol610\endcsname{581}
+\expandafter\def\csname GPfol611\endcsname{582}
+\expandafter\def\csname GPfol612\endcsname{583}
+\expandafter\def\csname GPfol613\endcsname{584}
+\expandafter\def\csname GPfol614\endcsname{585}
+\expandafter\def\csname GPfol615\endcsname{586}
+\expandafter\def\csname GPfol617\endcsname{s617}
+
+% The printed marker remains at its call. A note stays with that marker when the text flows.
+\makeatletter
+\long\def\GPfoot#1{\begingroup
+  \long\def\@makefntext##1{\noindent##1}%
+  \insert\footins{\reset@font\footnotesize
+    \interlinepenalty\interfootnotelinepenalty
+    \splittopskip\footnotesep \splitmaxdepth\dp\strutbox
+    \floatingpenalty\@MM\hsize\columnwidth \@parboxrestore
+    \color@begingroup \noindent\rule{0pt}{\footnotesep}\ignorespaces#1\@finalstrut\strutbox\par\color@endgroup}%
+  \endgroup}
+\makeatother
+
+% The original signs can recur on one page. Give each call its own return point.
+\makeatletter
+
+% Enclose each sign rather than the height of its surrounding formula.
+\newcommand{\GPspot}[1]{\raisebox{1.5em}[0pt][0pt]{\hypertarget{#1}{}}}
+\newcommand{\GPmarkat}[2]{\ifmmode
+  \hbox{\GPspot{call-#1}\hyperlink{note-#1}{$\scriptstyle#2$}}%
+  \else\hbox{\GPspot{call-#1}\hyperlink{note-#1}{#2}}\fi}
+\newcommand{\GPbackat}[2]{\hbox{\GPspot{note-#1}\hyperlink{call-#1}{#2}}}
+\newcommand{\GPalsoat}[2]{\hbox{\hyperlink{note-#1}{#2}}}
+\newcommand{\GPplainnote}[1]{%
+  \let\GPoldmark\@makefnmark
+  \def\@makefnmark{\GPbackat{#1}{\GPoldmark}}}
+\newcommand{\GPbothways}[1]{%
+  \let\GPoldmark\@makefnmark
+  \let\GPoldtext\@makefntext
+  \def\@makefnmark{\GPmarkat{#1}{\GPoldmark}}%
+  \long\def\@makefntext##1{%
+    \def\@makefnmark{\GPbackat{#1}{\GPoldmark}}%
+    \GPoldtext{##1}}}
+\makeatother
+% The English text alone: no letters O and D in the margin; links into the original and the modern German are plain text here.
+\providecommand{\GPkeysen}{}\renewcommand{\GPkeysen}{}
+\let\EOhyperlink\hyperlink
+\renewcommand{\hyperlink}[2]{\ifnum\pdfmatch{^(part-|varia-|hist-)?(orig|de)(-|$)}{#1}=1 #2\else\EOhyperlink{#1}{#2}\fi}
+\begin{document}\frenchspacing
+\pdflinkmargin=0pt\relax
+\frontmatter\pagenumbering{arabic}\pagestyle{plain}
+\pdfbookmark[-1]{Title page}{deposit-title}
+\input{gauss_werke_10_1_about}
+\clearpage
+\markboth{}{}
+
+\renewcommand{\EdPrefix}{en-}
+\pdfbookmark[-1]{English translation}{en-edition}
+\hypertarget{part-en}{}\zlabel{part-en}
+\begingroup
+\input{gauss_werke_10_1_english}
+\clearpage
+\endgroup
+\clearpage
+\input{gauss_werke_10_1_notes}
+\begingroup\markboth{}{}\thispagestyle{plain}
+\pdfbookmark[-1]{Terminology and notation}{reading-key}\hypertarget{editorial-end}{}\zlabel{editorial-end}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}\normalfont\normalsize\raggedright
+{\small\scshape Editorial appendix\par}\medskip
+{\LARGE\bfseries Terminology and notation\par}\medskip
+
+An integer \(a\) is a quadratic residue modulo \(m\) if \(x^2\equiv a\pmod m\) for some integer \(x\). The meaning of \emph{residue} depends on the power considered.\par
+{\small Latin, English and modern German. Numbers link to sources. Italic links return here.\par
+\smallskip\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-1}{}}\textbf{residuum quadraticum}\enspace{\footnotesize [\hyperlink{gl-ref-1}{1}, \hyperlink{gl-ref-2}{2}]}\enspace quadratic residue\enspace\textperiodcentered\enspace\textit{quadratischer Rest}\par
+\smallskip\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-2}{}}\textbf{nonresiduum}\enspace{\footnotesize [\hyperlink{gl-ref-1}{1}, \hyperlink{gl-ref-2}{2}]}\enspace nonresidue\enspace\textperiodcentered\enspace\textit{Nichtrest}\par
+\smallskip\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-3}{}}\textbf{medium arithmetico-geometricum}\enspace{\footnotesize [\hyperlink{gl-ref-3}{3},~\hyperlink{gl-ref-4}{4}]}\par\nobreak\hspace*{1.5em}arithmetic-geometric~mean\enspace\textperiodcentered\enspace\textit{arithmetisch-geometrisches Mittel}\par
+\smallskip\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-4}{}}\textbf{lemniscata}\enspace{\footnotesize [\hyperlink{gl-ref-5}{5}, \hyperlink{gl-ref-6}{6}]}\enspace lemniscate\enspace\textperiodcentered\enspace\textit{Lemniskate}\par
+\smallskip\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-term-5}{}}\textbf{functio prima}\enspace{\footnotesize [\hyperlink{gl-ref-7}{7}, \hyperlink{gl-ref-8}{8}]}\enspace irreducible polynomial\enspace\textperiodcentered\enspace\textit{irreduzibles Polynom}\par
+\smallskip Entries 75 and 76 concern polynomials modulo a prime. Compare \emph{prime function} and \emph{Primfunktion} in Volume~II, \emph{Analysis Residuorum}, arts.~340--343. In his note on entry 78 Bachmann reads the \emph{moduli multiplices} of entry 77 as prime powers. See also arts.~372--374 of the same work.\par}
+\medskip{\small\bfseries Reading the notation\par}\smallskip
+\begingroup\small
+The first line shows \emph{seriebus} raised above the word it replaces, \emph{fractionibus}, which is struck through. An underline elsewhere reproduces a separate manuscript mark.\par\smallskip
+{\footnotesize Source. \hyperlink{en-native-493}{Diary specimen, scan leaf~493}.\par}
+\smallskip On \hyperlink{en-native-033}{p.~26}, \(\left(\frac{\underline{k}}{p}\right)\) counts the listed products with least positive residue below \(p/2\). Both bars belong to the sign. On \hyperlink{en-native-062}{p.~55}, \(\mathrm{Dec.}\) precedes a fraction, as in Volume~II, p.~334. The print has \emph{Dezident} in the heading on p.~26 and \emph{Decident} on \hyperlink{en-native-065}{p.~58} and \hyperlink{en-native-067}{p.~60}.\par
+\smallskip On \hyperlink{en-native-035}{p.~28}, $\alpha$ denotes a primitive root modulo $p$. The $a$ in the remainder $R$ on \hyperlink{en-native-038}{p.~31} is a coefficient. For the lemniscate, Gauss writes $s$, sin and sl for the chord (\hyperlink{en-native-157}{p.~150}) and $c$, cos and cl for the chord of the complement (\hyperlink{en-native-158}{p.~151}), as Schlesinger explains.\par
+\smallskip In (5), \(\psi'(\Delta)\) is a derivative. In (V), the primes on \(f',g',h'\) are indices. See Stäckel on \hyperlink{en-primes}{p.~455}.\par
+\smallskip As Klein explains on \hyperlink{en-native-606}{p.~577}, square brackets mark editorial insertions and braces enclose extracts from other writers' letters and communications. In the manuscript transcription, \textnormal{[?]} marks a doubtful reading. In references, \emph{S.} means page, \emph{Bd.} volume and \emph{Nr.} number.\par
+\endgroup
+\smallskip{\small\bfseries Further reading\par}\smallskip\footnotesize
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-1}{}}\makebox[1.7em][l]{[1]}\href{https://link.springer.com/book/10.1007/978-1-4939-7560-0}{C. F. Gauss, Disquisitiones Arithmeticae, trans. A. A. Clarke}\hfill\enspace{\itshape \hyperlink{gl-term-1}{residue}\enspace/\enspace \hyperlink{gl-term-2}{nonresidue}}\par\noindent\hspace*{1.7em}Revised by W. C. Waterhouse, C. Greither and A. W. Grootendorst (1986).\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-2}{}}\makebox[1.7em][l]{[2]}\href{https://books.google.com/books/about/Carl_Friedrich_Gauss_Untersuchungen_\%C3\%BCbe.html?id=0nezp0bp3UcC}{C. F. Gauss, Untersuchungen über höhere Arithmetik, trans. H. Maser}\hfill\enspace{\itshape \hyperlink{gl-term-1}{residue}\enspace/\enspace \hyperlink{gl-term-2}{nonresidue}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-3}{}}\makebox[1.7em][l]{[3]}\href{https://dlmf.nist.gov/19.8}{NIST, DLMF §19.8}\hfill\enspace{\itshape \hyperlink{gl-term-3}{mean}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-4}{}}\makebox[1.7em][l]{[4]}\href{https://www.spektrum.de/lexikon/mathematik/arithmetisch-geometrisches-mittel/773}{Spektrum, Arithmetisch-geometrisches Mittel}\hfill\enspace{\itshape \hyperlink{gl-term-3}{mean}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-5}{}}\makebox[1.7em][l]{[5]}\href{https://mathworld.wolfram.com/BernoulliLemniscate.html}{MathWorld, Bernoulli Lemniscate}\hfill\enspace{\itshape \hyperlink{gl-term-4}{lemniscate}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-6}{}}\makebox[1.7em][l]{[6]}\href{https://www.spektrum.de/lexikon/mathematik/lemniskate/5895}{Spektrum, Lemniskate}\hfill\enspace{\itshape \hyperlink{gl-term-4}{lemniscate}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-7}{}}\makebox[1.7em][l]{[7]}\href{https://dummit.cos.northeastern.edu/teaching_sp20_3527/3527_lecture_25_finite_fields.pdf\#page=34}{E. Dummit, Number Theory 1, lecture 25, Finite Fields, slide 34}\hfill\enspace{\itshape \hyperlink{gl-term-5}{polynomial}}\par\smallskip
+\hangindent=1.7em\noindent\raisebox{.72\baselineskip}[0pt][0pt]{\hypertarget{gl-ref-8}{}}\makebox[1.7em][l]{[8]}\href{https://www.math.uni-bielefeld.de/~hebestreit/LA2-2024/LA-skript.pdf\#page=145}{F. Hebestreit, Lineare Algebra, Korollar 5.18 and discussion, p.~145}\hfill\enspace{\itshape \hyperlink{gl-term-5}{polynomial}}\par
+\vfill\smallskip\footnotesize AI-produced editorial glossary, corrections and typesetting by Codex (OpenAI GPT-6.3 Astra, reasoning effort max). Additional source readings by Codex (OpenAI GPT-6.3 Astra, reasoning effort ultra).\par
+\clearpage\endgroup
+\end{document}
