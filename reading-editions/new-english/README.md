@@ -59,6 +59,8 @@ Misprints of the edition stay in the original as they are printed. The English h
 
 The tables of the fourteen books hold about 178,600 numbers. A program written for this work, two small neural networks trained on the figures of these very volumes, read them in the scans, and its reading was compared with our texts number by number. About 95 percent agreed. Wherever the program clearly read another number, Claude Opus 5.6 at effort max looked at the scan. Columns that run smoothly, add up or are the differences of others were also tested by calculation: that is how three broken zeros in volume VII came out that look like a 6. In volume IV the directions on pp. 451 to 480 were computed again from the coordinates on pp. 415 to 445, and every number that the program had not confirmed was looked at. In the other volumes about 7,500 numbers were neither confirmed by the program nor all looked at.
 
+The six trained PyTorch checkpoints (two 3-fold rounds), training logs, scripts, and full fix logs (`numfix_log.tsv`, `brackets_log.tsv`) are in [`reading-editions/table-audit/`](../table-audit/README.md).
+
 125 misread numbers were corrected, most of them in volume IV, and 92 decimal points set that the scan does not show. The original keeps the wrong numbers of the print. Those of volumes IV and X.1 to XII are in the lists described below. The other volumes have no list; in II, V, VI, VII and IX the German and the English have the right figures in brackets at 37 places where the misprint is beyond doubt, for example 1.[3]2840.
 
 | Volume | Numbers in tables | Misread, corrected | Lost points set | Misprints with the right figures in brackets |
