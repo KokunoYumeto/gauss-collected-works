@@ -2,12 +2,49 @@
 % Complete final entry corresponding to printed71.
 \clearpage\SourceLeaf{500}\NoSourceHead
 \begingroup\fontsize{10}{15}\selectfont\itshape
+\newcommand{\DiaryStrike}[1]{\tikz[baseline=(t.base)]{\node[inner sep=0pt,outer sep=0pt] (t) {\strut #1};\draw[line width=.55pt] ([yshift=.15ex]t.west)--([yshift=.15ex]t.east);}}
+\noindent\underline{and all the coefficients in \(B\) are rational, then}\\
+\hspace*{2em}\underline{these too will all be integers, and the last, \(n\), will be divisible by the last,}\\
+\hspace*{2em}\underline{\(m\).}\hfill 23 July.
+
+\medskip
+\noindent Perhaps all the products\\
+\hspace*{2em}of \((a+b\rho+c\rho^2+d\rho^3\ldotp\,\ldotp\,\ldotp)\),\\
+\hspace*{2em}with \(\rho\) ranging over all the primitive roots of the \shortstack[b]{eq.\\\DiaryStrike{\SourceUncertain{congr.[?]}{congr.}}} \(x^n=1\),\\
+\hspace*{2em}can be reduced to the form \((x-\rho y)(x-\rho^2y)\ldotp\,\ldotp\,\ldotp\,\ldotp\)\ .\kern.35em.\\
+\hspace*{2em}For we have
+\[
+(a+b\rho+c\rho^2)\times(a+b\rho^2+c\rho)=(a-b)^2+(\overset{\SourceUncertain{b\text{\tiny[?]}}{6}}{a}-b)(c-a)+(c-a)^2
+\]
+\[
+\begin{aligned}
+&(a+b\rho+c\rho^2+d\rho^3)\times(a+b\rho^3+c\rho^2+d\rho)\\
+&\hspace{9em}=(a-c)^2+(b-d)^2
+\end{aligned}
+\]
+\[
+\begin{aligned}
+(a+b\rho\mathbin{\SourceUncertain{+\text{\tiny[?]}}{short descending stroke}}c\rho^2+d\rho^3+e\rho^4+f\rho^5)\times{}&=(a+b-d-e)^2\\
+&\quad{}-(a+b-d-e)(a-c-d-f)\\
+\text{See 4 February.}\hspace{8em}&\quad{}+(a-c-d-f)^2\\
+&=(a+b-d-e)^2\\
+&\quad{}+(a+b-d-e)(b+c-e-f)\\
+\text{This is false}\hspace{8em}&\quad{}+(b+c-e-f)^2
+\end{aligned}
+\]
+\noindent 
+For it would follow that the product of any two numbers expressible \SourceUncertain{in[?]}{n} the form\\
+\hspace*{2em}of a product of \((x-\rho y)\) would have the same form,\\
+\hspace*{2em}which is easily refuted
+
+\medskip
 \noindent\tikz[baseline=-.3ex,x=1em,y=1em]{
 \draw[line width=.3pt] (.10,-.25)--(.32,.85);
 \draw[line width=.3pt] (.03,-.65)--(.09,-.45);
 \draw[line width=.3pt] (.25,-.7)--(.53,.75);
 \draw[line width=.8pt] (-.02,.42) .. controls (.2,.14) .. (.62,.17);
 \draw[line width=.8pt] (-.10,-.19) .. controls (.2,-.42) .. (.62,-.39);
-}\quad\underline{That several periods of the roots of the equation \(x^n=1\)}\\
-\hspace*{2em}\underline{cannot have the same sum is proved}\hfill Jul. 27. Gott
+}\quad\underline{Proved that no two periods of the roots of the equation \(x^n=1\)}\\
+\hspace*{2em}\underline{can have the same sum}\hfill 27 July. Göttingen
 \endgroup
+% Taken over from reading-editions/volume-X1 on 27 December 2026 (Claude Opus 5.6 at effort max): the whole page of the autograph, no longer a selection

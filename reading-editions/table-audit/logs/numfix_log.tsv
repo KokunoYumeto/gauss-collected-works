@@ -215,3 +215,27 @@ XB	476	22 25705	22,25705	o: done | d: done | e: done | archive o: done | archive
 XB	476	9 86508	9,86508	o: done | d: done | e: done | archive o: done | archive d: done | archive e: done	decimal point that the scan does not show; the other numbers of the column have it
 VII	370	14\,22,\!639	14\,22,\!039	o: done | d: done | e: done | archive o: done | archive d: done | archive e: done	a broken 0 read as 6; the differences of the column give 14 22,039
 IX	16	49{,}02	49{,}03	o: done | d: done | e: done | archive o: done | archive d: done | archive e: done	damaged 3 read as 2
+II	478	(?<!\d)2832\.[\s\\,~$&]{0,12}(2068)(?!\d)	2968	o: done | d: done | e: done | archive o: done | archive d: done | archive e: done	figure read wrongly; the print has 2968 (found by calculating the class numbers)
+II	480	(?<!\d)(9038)\.[\s\\,~$&]{0,12}9050\.[\s\\,~$&]{0,12}9074	9008	o: done | d: done | e: done | archive o: done | archive d: done | archive e: done	figure read wrongly; the print has 9008 (found by calculating the class numbers)
+II	480	9435\.[\s\\,~$&]{0,12}(9461)\.[\s\\,~$&]{0,12}9504	9464	o: done | d: done | e: done | archive o: done | archive d: done | archive e: done	figure read wrongly; the print has 9464 (found by calculating the class numbers)
+II	494	(?<!\d)(257665)(?!\d)	257065	o: done | d: done | e: done | archive o: done | archive d: done | archive e: done	figure read wrongly; the print has 257065 (found by the factor table)
+II	497	(?<!\d)(26620229)(?!\d)	20620229	o: done | d: done | e: done | archive o: done | archive d: done | archive e: done	figure read wrongly; the print has 20620229 (found by the factor table)
+II	500	30467\$?\.[\s\\,~$&]{0,12}(14777)(?!\d)	141777	o: done | d: done | e: done | archive o: done | archive d: done | archive e: done	figure left out; the print has 141777 (found by the factor table)
+IV	467	\(266\\?\)[^\n]{0,12}\(8\\?\)[^\n]{0,8}\((21)\.5\\?\)[^\n]{0,24}Imsum	31	o: done | d: done | e: done | archive o: done | archive d: done | archive e: done	figure read wrongly; the print has 31.5
+IV	461	-2369\.(0)33	9	e: done | archive e: already	the original has -2369.933 (this stood in a working file only; the published English had 9)
+V	155	122\{,\}936\s*ee\s*(\+)\s*152\{,\}589\s*e\^\{?3\}?	\mathbin{[-]}	d: done | e: done | archive d: done | archive e: done	the coefficient g(4,1) of art. 26 is -152,589, and X is calculated with it
+V	155	45\{,\}092\s*-\s*22\{,\}766\s*e\s*(-)\s*42\{,\}573\s*ee	\mathbin{[+]}	d: done | e: done | archive d: done | archive e: done	the coefficient h(4,2) of art. 26 is +42,573, and X is calculated with it
+V	155	175\{,\}330\s*e\s*\+\s*(68\{,\}098)\s*ee	68{,}[2]98	d: done | e: done | archive d: done | archive e: done	3 x 22,766 = 68,298
+VII	583	(9\{,\}63864)	9{,}6[4]864	d: done | e: done | archive d: done | archive e: done	calculated from the harmonics of the column; the neighbours give it
+VII	583	(215)\\quad\s*10\\quad\s*12	2[0]5	d: done | e: done | archive d: done | archive e: done	calculated from the harmonics of the column; the neighbours give it
+XB	p. 468	0.87086	0.87096	all six texts	table h 2), decade 5, sum of xz
+XB	p. 469	9.56229	9.56223	all six texts	table h 2), decade 14, log Y
+XB	p. 469	975760	9.75760	all six texts	lost decimal point, decade 2
+XB	p. 478	544948; 1478727	5.44948; 14.78727	all six texts	two lost decimal points
+XB	p. 454, 458-461, 468-471	31 numbers with a comma	the same with a point	all six texts	the columns have points
+XII	440	(\\SourceUncertain\{\$\+170(?:\.|\{,\})8\$\}\{(?:[^{}]|\{[^{}]*\})*\})	$+170{,}8$	o: done | d: done | e: done | archive o: done | archive d: done | archive e: done	calculated 170,89; the column has commas
+XII	440	(\\SourceUncertain\{\$\+160\{,\}0\$\}\{(?:[^{}]|\{[^{}]*\})*\})	$+160{,}0$	o: done | d: done | e: done | archive o: done | archive d: done | archive e: done	calculated 160,04
+XII	441	(\\SourceUncertain\{\$59\{,\}2\$\}\{(?:[^{}]|\{[^{}]*\})*\})	$59{,}2$	o: done | d: done | e: done | archive o: done | archive d: done | archive e: done	calculated 59,19
+XII	441	(\\SourceUncertain\{\$28\{,\}8\$\}\{(?:[^{}]|\{[^{}]*\})*\})	$28{,}8$	o: done | d: done | e: done | archive o: done | archive d: done | archive e: done	calculated 28,73
+XII	441	(\\SourceUncertain\{\$1648\{,\}3\$\}\{(?:[^{}]|\{[^{}]*\})*\})	$1648{,}3$	o: done | d: done | e: done | archive o: done | archive d: done | archive e: done	calculated 1648,41, not 1649,3
+XII	441	(\\SourceUncertain\{\$1286\{,\}3\$\}\{(?:[^{}]|\{[^{}]*\})*\})	$1286{,}3$	o: done | d: done | e: done | archive o: done | archive d: done | archive e: done	calculated 1286,30, not 1236,3

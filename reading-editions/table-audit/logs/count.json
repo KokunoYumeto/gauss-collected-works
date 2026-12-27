@@ -2,7 +2,8 @@
  "IV": {
   "cells": "26,000",
   "wrong": 102,
-  "points": 15
+  "points": 15,
+  "later": "Seven wide tables between p.~449 and p.~464, which this program had left out, were compared on 27~December 2026; one more misread number is corrected. "
  },
  "I": {
   "cells": "1,600"
@@ -10,7 +11,8 @@
  "II": {
   "cells": "30,000",
   "wrong": 5,
-  "brackets": 1
+  "brackets": 1,
+  "later": "The long rows of the tables on pp.~449 to 496, some 13,000 figures that this program had left out, were tested on 27~December 2026 by calculation: the classes and genera of all determinants on pp.~450 to 476, their marks of irregularity, and all factors on pp.~479 to 496. Six misread numbers are corrected. The errors of the print stay as they are; \\texttt{table-errors.tsv} beside this edition on GitHub lists them with the right values. "
  },
  "III": {
   "cells": "3,200",
@@ -21,18 +23,21 @@
   "cells": "10,100",
   "wrong": 3,
   "points": 23,
-  "brackets": 12
+  "brackets": 12,
+  "later": "On p.~150 two signs and one figure in the formulas for the magnetic force, wrong beyond doubt, are right in brackets in the German and the English as well. "
  },
  "VI": {
   "cells": "25,500",
   "points": 18,
-  "brackets": 8
+  "brackets": 8,
+  "later": "Four wide tables on pp.~169 to 171 and 237, which this program had left out, were tested by calculation and compared with the scan on 27~December 2026; no misread number was found. "
  },
  "VII": {
   "cells": "37,600",
   "wrong": 7,
   "points": 3,
-  "brackets": 15
+  "brackets": 17,
+  "later": "The wide table on p.~577, which this program had left out, was tested by calculation and compared with the scan on 27~December 2026; no misread number was found. "
  },
  "VIII": {
   "cells": "900"
@@ -51,12 +56,14 @@
  },
  "XI1": {
   "cells": "15,600",
-  "points": 30
+  "points": 30,
+  "later": "The wide star tables on pp.~469, 471 and 479, which this program had left out, were tested by their own sums and products on 27~December 2026, and with them the decimal signs of all these tables: two misread numbers, three lost decimal points and 31 commas that stand for points are corrected. "
  },
  "XI2": {
   "cells": "900"
  },
  "XII": {
-  "cells": "3,800"
+  "cells": "3,800",
+  "later": "The four number tables of the atlas of terrestrial magnetism, which this program had left out, were calculated anew on 27~December 2026 from the 24 coefficients of the theory (vol.~V, p.~150). The transcription follows the print at every place; 26 misprints of these tables are in the list at the end. "
  }
 }

@@ -1,21 +1,31 @@
 # Table-Number Audit: Small Digit CNNs, Scripts, Logs, and Provenance
 
-On 24 December 2026, while auditing the numerical tables across all fourteen books of Carl Friedrich Gauss's *Werke* (`178,645` table numbers), **Claude Opus 5.6 at effort max** (session `fork 1`, `local_5c7e951b`) wrote and trained two 3-fold ensembles of small PyTorch convolutional neural networks directly on the figures of these volumes, combined them with mathematical smoothness/sum/coordinate checks, and verified flagged disagreements against enlarged scan crops.
+On 24 December 2026, while auditing the numerical tables of the fourteen books of Carl Friedrich Gauss's *Werke* (178,645 numbers), **Claude Opus 5.6 at effort max** wrote and trained two 3-fold ensembles of small PyTorch convolutional neural networks directly on the figures of these volumes, combined them with mathematical smoothness/sum/coordinate checks, and verified flagged disagreements against enlarged scan crops.
 
 This folder preserves the trained PyTorch checkpoints, training logs, scripts, and per-entry correction logs so anyone working on historical mathematical tables can inspect, verify, or adapt the same workflow.
 
 ## 1. Summary of Results
 
-- **Scope:** `178,645` numerical table cells across all 14 books (`I`–`XII`, incl. `X.1`, `X.2`, `XI.1`, `XI.2`).
-- **Corrections verified against the scans (`logs/numfix_log.tsv`, `217` entries):**
-  - **`125`** misread figures corrected (`102` in Volume IV, `7` in VII, `5` in II, `5` in IX, `3` in III, `3` in V).
-  - **`92`** lost decimal points restored (`30` in XI.1, `23` in V, `18` in VI, `15` in IV, `3` in VII, `2` in III, `1` in IX).
-- **Misprints of the original print bracketed in Modern German and English (`logs/brackets_log.tsv`, `37` entries):** `15` in VII, `12` in V, `8` in VI, `1` in II, `1` in IX (e.g. `1.[3]2840`; originals stay faithful to the print).
-- **Honest scope limits:**
-  - About `95%` of table cells agreed with the CNN reading; clear disagreements were inspected on enlarged scan crops by Claude Opus 5.6 at effort max.
-  - In Volume IV, directions on pp. 451–480 were recomputed from coordinates on pp. 415–445, and every cell not confirmed by the network was inspected.
-  - Outside Volume IV, about **`7,500`** table numbers were neither confirmed by the network nor all inspected individually (`scripts/look/unver.py`).
-  - Formulas that nobody marked were not re-checked by this pipeline.
+- **24 December 2026:** 178,645 numbers in the tables of all 14 books were compared with the scans by the program described below. 125 misread numbers (102 in Volume IV, 7 in VII, 5 in II, 5 in IX, 3 in III, 3 in V) and 92 lost decimal points (30 in XI.1, 23 in V, 18 in VI, 15 in IV, 3 in VII, 2 in III, 1 in IX) were corrected.
+- **What this left out, found on 27 December 2026:** the program did not read tables of more than 4,000 characters with a table inside them, nor rows with more than 110 figures: 77,102 figures on 37 scan leaves (II 13,222; IV 5,210; VI 6,012; VII 1,848; XI.1 3,679; XII 47,131). An earlier form of this page said that all tables had been covered; that was wrong.
+- **27 December 2026: these tables are tested as well.**
+
+| Volume | Tables | How they were tested | Result |
+|---|---|---|---|
+| II | pp. 449-476, classes and genera of quadratic forms | all class numbers, genera and irregular determinants calculated (`classes.py`, `classes2.py`, `classes3.py`, `classes4.py`, `irr_check.py`) | with the next row: 6 misread numbers corrected; the errors of the print are listed in [`table-errors.tsv`](../volume-II/table-errors.tsv) |
+| II | pp. 479-496, factors of *aa*+1 to *aa*+81 | every product and every index entry calculated (`cyclo.py`) | see above |
+| IV | between pp. 449 and 464 | compared with the scan (`gap_rows.py`, `geocrop.py`) | 1 misread number corrected |
+| VI | pp. 169-171, 237 | the logarithms for the noon calculated from their formulas, the tables for Ceres tested by differences (`noon.py`); compared with the scan | no misread number |
+| VII | p. 577 | each column is a sum of a few harmonics (`pallas583.py`); compared with the scan | no misread number; 2 misprints of the print now in brackets |
+| XI.1 | pp. 469, 471, 479, stars of Åbo | their own sums and products; decimal signs of all tables (`seps.py`) | 2 misread numbers, 3 lost decimal points and 31 commas that stand for points corrected |
+| XII | the four plates of numbers in the atlas of terrestrial magnetism | 10,656 values calculated from Gauss's 24 coefficients (`atlas.py`) | the transcription follows the print; 26 misprints and all other deviations in [`atlas-deviations.tsv`](../volume-XII/atlas-deviations.tsv) |
+
+- **Misprints of the original print, right in brackets in the modern German and the English (`logs/brackets_log.tsv`):** 42 places, 17 in VII, 15 in V, 8 in VI, 1 in II, 1 in IX (for example `1.[3]2840`); the original text keeps the print. Volumes IV and X.1 to XII have lists of misprints instead.
+- **What is not confirmed:**
+  - About 95 % of the numbers agreed with the reading of the networks at once; clear disagreements were looked at in enlarged pictures of the scan.
+  - In Volume IV the directions on pp. 451-480 were calculated again from the coordinates on pp. 415-445, and every number that the networks did not confirm was looked at.
+  - Outside Volume IV about 7,500 numbers were neither confirmed by the networks nor all looked at one by one (`scripts/look/unver.py`).
+  - Formulas that nobody had marked were not checked again.
 
 ## 2. How the Self-Supervised 3-Fold Digit CNN Pipeline Works
 
@@ -53,11 +63,11 @@ Instead of labeling digits by hand, the pipeline bootstraps training labels from
 ## 4. Contents & Portability Notes
 
 - `models/round1/`, `models/round2/`: PyTorch `state_dict` checkpoints (`net_0..2.pt`) and raw training logs (`net_train*.log`).
-- `logs/numfix_log.tsv`, `logs/brackets_log.tsv`, `logs/count.json`: full audit logs of all `217` table fixes and `37` bracketed print misprints.
+- `logs/numfix_log.tsv`, `logs/brackets_log.tsv`, `logs/count.json`: logs of all corrections and of the 42 misprints set right in brackets (the corrections of 27 December stand at the end).
 - `scripts/tool/`, `scripts/look/`: the exact Python and shell scripts authored by Claude Opus 5.6 (effort max), with local machine paths replaced by the `GAUSS_WORK` / `GAUSS_SCANS` environment variables.
 - **Excluded bulk intermediates (off GitHub by size):** The raw 18 GB per-page glyph bitmaps were deleted after the audit (reproducible from GDZ scans via `scripts/tool/digits_img2.py`); the intermediate `own.npz` arrays and `cells_*.json` / `geo_*.json` alignment tables (`~122 MB` zipped) are archived separately with the project's OCR training-data backup.
 
 ## 5. Provenance & Rights
 
-- **Model & session:** Claude Opus 5.6 (Anthropic) at effort max (session `fork 1`, `local_5c7e951b`), 24 December 2026; packaged and published with path sanitization and SHA-256 verification on 25 December 2026.
+- **Model & session:** Claude Opus 5.6 (Anthropic) at effort max, 24 December 2026; packaged and published with path sanitization and SHA-256 verification on 25 December 2026; the tables left out tested, and this page corrected, on 27 December 2026.
 - **License:** Dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).

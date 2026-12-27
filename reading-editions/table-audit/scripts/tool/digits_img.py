@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """digits_img.py V [...] : cuts the pages with number tables into glyphs -> digits/V_glyphs.npz (images 40x40, page, line, position) and digits/V_rows.json (the rows of our original with their digits).
 Part of the comparison of all table figures with the scans. Claude Opus 5.6 at effort max, 24 December 2026"""
+# Limits of rows(): a table of more than 4,000 characters with a table inside it is not read, nor a row with more than 110 figures. On 24 December 2026 this left out 77,102 figures on 37 leaves (look/skipped.py lists them); look/gap_rows.py reads them.
 import sys, os, re, json, numpy as np, cv2, fitz
 from concurrent.futures import ProcessPoolExecutor
 W = os.environ.get('GAUSS_WORK', './'); sys.path.insert(0, W + 'tool'); import coltest as ct, scanpage as sp

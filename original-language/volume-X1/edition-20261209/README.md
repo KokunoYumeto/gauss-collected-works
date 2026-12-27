@@ -4,7 +4,7 @@
 
 [November source selection](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-original-language-2026-10-24/Gauss_X1_Original_Language_Extended_LaTeX_Source_20261114.zip) · [Earlier 657-page PDF](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-original-language-2026-10-24/Gauss_X1_Original_Language_Native008_492_and_512_581a.pdf)
 
-Native leaves 2, 4–6, 8–492, 493 without its cancelled entry, 494, selected passages on 495–505, complete leaves 506–507, selected passages on 508–510, 511–615 and 617. The printed diary includes entries 1–146, its closing commentary and index, followed by the historical corrections, volume remarks, contents and printer imprint. Unresolved passages of the reproduced manuscript sheets remain excluded; their exact limits are given in edition_notice.tex.
+Native leaves 2, 4–6, 8–615 and 617, with the whole manuscript of the diary on leaves 492–510. The printed diary includes entries 1–146, its closing commentary and index, followed by the historical corrections, volume remarks, contents and printer imprint. Doubtful readings of the manuscript sheets, most of them under cancellations, are named in edition_notice.tex.
 
 The PDF at the top of this page belongs to the source files in this folder. See the [volume guide](../) for other selections.
 
