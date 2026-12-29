@@ -7,16 +7,16 @@ In October (or already in September) 1802 \textsc{Gauss} set about the first com
 
 What is his own is above all the expansion of the perturbing function, in which he was able to make use of his investigations on the arithmetic-geometric mean.
 
-The equations for the perturbations\begingroup\renewcommand{\thefootnote}{2}\GaussNoteCall{613b-2}\endgroup) take the following form with him\begingroup\renewcommand{\thefootnote}{3}\GaussNoteCall{613b-3}\endgroup):\begingroup\renewcommand{\thefootnote}{2)}\GaussNoteText{613b-2}{Ibid., S. 381.}\endgroup\begingroup\renewcommand{\thefootnote}{3)}\GaussNoteText{613b-3}{\(r,\ r'\) radius vectors of Ceres and Jupiter,\newline \(\delta r\) perturbations of the radius vector,\newline \(\delta v\) perturbations of the longitude in the orbit,\newline \(\theta\) latitude above the unperturbed orbital plane, assumed fixed,\newline \(\mu\) mass of Jupiter,\newline \(a,\ e,\ n\) orbital elements of Ceres,\newline \(V\) true anomaly, for which the true longitude \(v\) may also be put,\newline \(\rho=\delta r\).}\endgroup
+The equations for the perturbations\begingroup\renewcommand{\thefootnote}{2}\GaussNoteCall{613b-2}\endgroup) take the following form with him\begingroup\renewcommand{\thefootnote}{3}\GaussNoteCall{613b-3}\endgroup):\begingroup\renewcommand{\thefootnote}{2)}\GaussNoteText{613b-2}{Ibid., S. 381.}\endgroup\begingroup\renewcommand{\thefootnote}{3)}\GaussNoteText{613b-3}{\(r,\ r'\) radius vectors of Ceres and Jupiter,\newline \(\delta r\) perturbations of the radius vector,\newline \(\delta v\) perturbations of the longitude in the orbit,\newline \(\Theta\) latitude above the unperturbed orbital plane, assumed fixed,\newline \(\mu\) mass of Jupiter,\newline \(a,\ e,\ n\) orbital elements of Ceres,\newline \(V\) true anomaly, for which the true longitude \(v\) may also be put,\newline \(\rho=\delta r\).}\endgroup
 \[
 \begin{aligned}
 &&\delta r&=\frac{\mu a}{\sqrt{1-e^2}}\{\cos V\!\int\! rQ\sin V.n\,dt-\sin V\!\int\! rQ\cos V.n\,dt\}\\
 \text{52)}\qquad&&\delta v&=\frac{1}{\sqrt{1-e^2}}\Big\{\frac{2r\,d\rho+\rho\,dr}{a^2n\,dt}+3\mu a\iint\partial R.n\,dt+2\mu a\!\int\! r\Big(\frac{dR}{dr}\Big)n\,dt\Big\}\\
-&&\theta&=\frac{\mu a}{\sqrt{1-e^2}}\Big\{\cos V\!\int\! r\Big(\frac{dR}{dz}\Big)\sin V.n\,dt-\sin V\!\int\! r\Big(\frac{dR}{dz}\Big)\cos V.n\,dt\Big\}
+&&\Theta&=\frac{\mu a}{\sqrt{1-e^2}}\Big\{\cos V\!\int\! r\Big(\frac{dR}{dz}\Big)\sin V.n\,dt-\sin V\!\int\! r\Big(\frac{dR}{dz}\Big)\cos V.n\,dt\Big\}
 \end{aligned}
 \]
 \clearpage\SourceLeaf{614}\HistoricalHead{215}{R}{THEORETICAL ASTRONOMY.\ \ PERTURBATIONS OF CERES, FIRST METHOD.}
-\noindent where\begingroup\renewcommand{\thefootnote}{1}\footnotemark\renewcommand{\thefootnote}{1)}\footnotetext{\(z=r\theta\) distance of Ceres from the unperturbed orbital plane,\\
+\noindent where\begingroup\renewcommand{\thefootnote}{1}\footnotemark\renewcommand{\thefootnote}{1)}\footnotetext{\(z=r\Theta\) distance of Ceres from the unperturbed orbital plane,\\
 \(z'\) distance of Jupiter from the unperturbed orbital plane,\\
 \(\mathfrak{R}\) distance between Jupiter and Ceres,\\
 \(w\) angle between the radius vectors of Ceres and Jupiter,\\
@@ -381,7 +381,7 @@ In order to make clear the somewhat intricate procedure applied here by \textsc{
 \]
 \endgroup
 \clearpage\SourceLeaf{627}\HistoricalHead{228}{L}{MARTIN BRENDEL, ON THE ASTRONOMICAL WORKS OF GAUSS.}
-\noindent and\begingroup\renewcommand{\thefootnote}{1)}\footnote{$J$ inclination of the two orbits to each other,\\ $v'$ true longitude of Jupiter,\\ $\Node$ longitude of the node,\\ $\varepsilon'$ \SourceUncertain{equation of the center}{Mittelpunktagleichung} of Jupiter.}\endgroup
+\noindent and\begingroup\renewcommand{\thefootnote}{1)}\footnote{$J$ inclination of the two orbits to each other,\\ $v'$ true longitude of Jupiter,\\ $\Node$ longitude of the node,\\ $\varepsilon'$ equation of the center of Jupiter.}\endgroup
 \[
 z'=r'\sin J\sin\,(v'-\Node)=r'\sin J\sin\,(\Jupiter+\varepsilon'-\Node).
 \]
@@ -412,7 +412,7 @@ The situation is different for the quantity \(\frac{1}{\mathfrak{R}^3}\); one ha
 \[
 \mathfrak{R}=(r^2+r'^2-2\,rr'\cos w)^{\frac{1}{2}}.
 \]
-\noindent If for brevity one sets\footnote{\(\SourceUncertain{\alpha}{a}\) equation of the center of Ceres minus reduction to the orbit of Jupiter,\\ \(b\) heliocentric latitude of Ceres.} \(x=\Jupiter-\Ceres+\varepsilon'-\SourceUncertain{\alpha}{a}\), then \(\cos w=\cos b\cos x\) and one can put\footnote{Werke VII, 1906, S. 404.}
+\noindent If for brevity one sets\footnote{\(\alpha\) equation of the center of Ceres minus reduction to the orbit of Jupiter,\\ \(b\) heliocentric latitude of Ceres.} \(x=\Jupiter-\Ceres+\varepsilon'-\alpha\), then \(\cos w=\cos b\cos x\) and one can put\footnote{Werke VII, 1906, S. 404.}
 \begin{flalign*}
 \text{86)}&&\mathfrak{R}^2=\frac{rr'\cos b}{\beta}\,(1+\beta^2-2\,\beta\cos x),&&
 \end{flalign*}
@@ -453,7 +453,7 @@ As already mentioned, \textsc{Gauss} computed by the method just discussed only 
 
 The computation is simplified by various symmetries that occur, in particular also by that of the two terms in equation 82), of which we have considered above only the first. It is nevertheless extremely laborious. The computation of the perturbations in latitude, despite the space-
 \clearpage\SourceLeaf{630}\HistoricalHead{231}{R}{THEORETICAL ASTRONOMY. PERTURBATIONS OF CERES, SECOND METHOD.}
-\noindent saving notation of \SourceUncertain{\textsc{Gauss}}{\textsc{Gaüss}}, in which on average 2000---3000 digits stand on one quarto page of the \textit{Handbuch} Bc, extends over 11 pages.
+\noindent saving notation of \textsc{Gauss}, in which on average 2000---3000 digits stand on one quarto page of the \textit{Handbuch} Bc, extends over 11 pages.
 
 From his investigations on Ceres \textsc{Gauss} concludes, in the aforementioned letter of 2 July 1805, that »all the equations of longitude, latitude and radius vector that are perceptible for Pallas may easily rise to 500« and »that one may perhaps need several days to compute a single place« and continues: »By similar, but of course far more numerous tables, like my older ones\begingroup\renewcommand{\thefootnote}{1)}\footnote{Cf. above p.~221. --- \textsc{Brdl}.}\endgroup{} for the Ceres perturbations, the work can however be greatly eased, but the computation of such tables will also cost months, after the formulas have been developed«.
 

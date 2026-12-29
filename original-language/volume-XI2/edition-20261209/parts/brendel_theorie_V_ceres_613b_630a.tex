@@ -7,16 +7,16 @@ Im Oktober (oder schon im September) 1802 machte sich \textsc{Gauss} an die erst
 
 Das ihm Eigne ist in erster Linie die Entwicklung der Störungsfunktion, bei der er seine Untersuchungen über das arithmetisch-geometrische Mittel ausnutzen konnte.
 
-Die Gleichungen für die Störungen\begingroup\renewcommand{\thefootnote}{2}\GaussNoteCall{613b-2}\endgroup) nehmen bei ihm die folgende Form an\begingroup\renewcommand{\thefootnote}{3}\GaussNoteCall{613b-3}\endgroup):\begingroup\renewcommand{\thefootnote}{2)}\GaussNoteText{613b-2}{Ebenda, S. 381.}\endgroup\begingroup\renewcommand{\thefootnote}{3)}\GaussNoteText{613b-3}{\(r,\ r'\) Radiusvektoren von Ceres und Jupiter,\newline \(\delta r\) Störungen des Radiusvektor,\newline \(\delta v\) Störungen der Länge in der Bahn,\newline \(\theta\) Breite über der als fest angenommenen ungestörten Bahnebene,\newline \(\mu\) Jupitermasse,\newline \(a,\ e,\ n\) Bahnelemente der Ceres,\newline \(V\) wahre Anomalie, wofür auch die wahre Länge \(v\) gesetzt werden kann,\newline \(\rho=\delta r\).}\endgroup
+Die Gleichungen für die Störungen\begingroup\renewcommand{\thefootnote}{2}\GaussNoteCall{613b-2}\endgroup) nehmen bei ihm die folgende Form an\begingroup\renewcommand{\thefootnote}{3}\GaussNoteCall{613b-3}\endgroup):\begingroup\renewcommand{\thefootnote}{2)}\GaussNoteText{613b-2}{Ebenda, S. 381.}\endgroup\begingroup\renewcommand{\thefootnote}{3)}\GaussNoteText{613b-3}{\(r,\ r'\) Radiusvektoren von Ceres und Jupiter,\newline \(\delta r\) Störungen des Radiusvektor,\newline \(\delta v\) Störungen der Länge in der Bahn,\newline \(\Theta\) Breite über der als fest angenommenen ungestörten Bahnebene,\newline \(\mu\) Jupitermasse,\newline \(a,\ e,\ n\) Bahnelemente der Ceres,\newline \(V\) wahre Anomalie, wofür auch die wahre Länge \(v\) gesetzt werden kann,\newline \(\rho=\delta r\).}\endgroup
 \[
 \begin{aligned}
 &&\delta r&=\frac{\mu a}{\sqrt{1-e^2}}\{\cos V\!\int\! rQ\sin V.n\,dt-\sin V\!\int\! rQ\cos V.n\,dt\}\\
 \text{52)}\qquad&&\delta v&=\frac{1}{\sqrt{1-e^2}}\Big\{\frac{2r\,d\rho+\rho\,dr}{a^2n\,dt}+3\mu a\iint\partial R.n\,dt+2\mu a\!\int\! r\Big(\frac{dR}{dr}\Big)n\,dt\Big\}\\
-&&\theta&=\frac{\mu a}{\sqrt{1-e^2}}\Big\{\cos V\!\int\! r\Big(\frac{dR}{dz}\Big)\sin V.n\,dt-\sin V\!\int\! r\Big(\frac{dR}{dz}\Big)\cos V.n\,dt\Big\}
+&&\Theta&=\frac{\mu a}{\sqrt{1-e^2}}\Big\{\cos V\!\int\! r\Big(\frac{dR}{dz}\Big)\sin V.n\,dt-\sin V\!\int\! r\Big(\frac{dR}{dz}\Big)\cos V.n\,dt\Big\}
 \end{aligned}
 \]
 \clearpage\SourceLeaf{614}\HistoricalHead{215}{R}{THEORETISCHE ASTRONOMIE.\ \ STÖRUNGEN DER CERES, ERSTE METHODE.}
-\noindent wo\begingroup\renewcommand{\thefootnote}{1}\footnotemark\renewcommand{\thefootnote}{1)}\footnotetext{\(z=r\theta\) Abstand der Ceres von der ungestörten Bahnebene,\\
+\noindent wo\begingroup\renewcommand{\thefootnote}{1}\footnotemark\renewcommand{\thefootnote}{1)}\footnotetext{\(z=r\Theta\) Abstand der Ceres von der ungestörten Bahnebene,\\
 \(z'\) Abstand des Jupiter von der ungestörten Bahnebene,\\
 \(\mathfrak{R}\) Abstand zwischen Jupiter und Ceres,\\
 \(w\) Winkel zwischen den Radienvektoren von Ceres und Jupiter,\\
@@ -381,7 +381,7 @@ Um das etwas verwickelte von \textsc{Gauss} hier angewandte Verfahren klar zu ma
 \]
 \endgroup
 \clearpage\SourceLeaf{627}\HistoricalHead{228}{L}{MARTIN BRENDEL, ÜBER DIE ASTRONOMISCHEN ARBEITEN VON GAUSS.}
-\noindent und\begingroup\renewcommand{\thefootnote}{1)}\footnote{$J$ Neigung beider Bahnen gegeneinander,\\ $v'$ wahre Länge Jupiters,\\ $\Node$ Knotenlänge,\\ $\varepsilon'$ \SourceUncertain{Mittelpunktsgleichung}{Mittelpunktagleichung} Jupiters.}\endgroup
+\noindent und\begingroup\renewcommand{\thefootnote}{1)}\footnote{$J$ Neigung beider Bahnen gegeneinander,\\ $v'$ wahre Länge Jupiters,\\ $\Node$ Knotenlänge,\\ $\varepsilon'$ Mittelpunktsgleichung Jupiters.}\endgroup
 \[
 z'=r'\sin J\sin\,(v'-\Node)=r'\sin J\sin\,(\Jupiter+\varepsilon'-\Node).
 \]
@@ -412,7 +412,7 @@ Anders liegt die Sache bei der Grösse \(\frac{1}{\mathfrak{R}^3}\); es ist
 \[
 \mathfrak{R}=(r^2+r'^2-2\,rr'\cos w)^{\frac{1}{2}}.
 \]
-\noindent Setzt man der Kürze halber\footnote{\(\SourceUncertain{\alpha}{a}\) Mittelpunktsgleichung der Ceres minus Reduktion auf die Jupiterbahn,\\ \(b\) heliozentrische Breite der Ceres.} \(x=\Jupiter-\Ceres+\varepsilon'-\SourceUncertain{\alpha}{a}\), so ist \(\cos w=\cos b\cos x\) und man kann setzen\footnote{Werke VII, 1906, S. 404.}
+\noindent Setzt man der Kürze halber\footnote{\(\alpha\) Mittelpunktsgleichung der Ceres minus Reduktion auf die Jupiterbahn,\\ \(b\) heliozentrische Breite der Ceres.} \(x=\Jupiter-\Ceres+\varepsilon'-\alpha\), so ist \(\cos w=\cos b\cos x\) und man kann setzen\footnote{Werke VII, 1906, S. 404.}
 \begin{flalign*}
 \text{86)}&&\mathfrak{R}^2=\frac{rr'\cos b}{\beta}\,(1+\beta^2-2\,\beta\cos x),&&
 \end{flalign*}
@@ -453,7 +453,7 @@ Wie bereits erwähnt, hat \textsc{Gauss} nach der eben besprochenen Methode nur 
 
 Die Rechnung wird vereinfacht durch verschiedene auftretende Symmetrien, insbesondere auch durch die der beiden Glieder in Gleichung 82), von denen wir oben nur das erste betrachtet haben. Sie ist aber dennoch äusserst umständlich. Die Berechnung der Breitenstörungen dehnt sich trotz der raum-
 \clearpage\SourceLeaf{630}\HistoricalHead{231}{R}{THEORETISCHE ASTRONOMIE. CERESSTÖRUNGEN, ZWEITE METHODE.}
-\noindent sparenden Schreibweise von \SourceUncertain{\textsc{Gauss}}{\textsc{Gaüss}}, bei der durchschnittlich 2000---3000 Ziffern auf einer Quartseite des \textit{Handbuchs} Bc stehen, über 11 Seiten aus.
+\noindent sparenden Schreibweise von \textsc{Gauss}, bei der durchschnittlich 2000---3000 Ziffern auf einer Quartseite des \textit{Handbuchs} Bc stehen, über 11 Seiten aus.
 
 Aus seinen Untersuchungen über Ceres schliesst \textsc{Gauss} im genannten Briefe vom 2. Juli 1805, dass »die sämtlichen bei der Pallas merklichen Gleichungen der Länge, Breite und des Radiusvektor leicht auf 500 steigen können« und »dass man vielleicht mehrere Tage nötig hat, um einen einzigen Ort zu berechnen« und fährt fort: »Durch ähnliche, aber freilich viel zahlreichere Tafeln, wie meine älteren\begingroup\renewcommand{\thefootnote}{1)}\footnote{Vergl. oben S. 221. --- \textsc{Brdl}.}\endgroup{} für die Ceresstörungen, wird indes die Arbeit sehr erleichtert werden können, aber die Berechnung solcher Tafeln wird auch Monate kosten, nachdem die Formeln entwickelt sind«.
 

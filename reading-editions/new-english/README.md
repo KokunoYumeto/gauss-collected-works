@@ -61,7 +61,7 @@ A program written for this work, two small neural networks trained on the figure
 
 **Correction of 27 December 2026.** This page used to say that all tables had been compared. That was wrong: the program had left out the widest ones, 77,102 figures on 37 pages of the scans. They are tested now, most of them by calculation: in volume II the classes and genera of the quadratic forms (pp. 449 to 476) and the factors of the numbers *aa* + 1 to *aa* + 81 (pp. 479 to 496); in VI the tables for the noon (pp. 169 to 171) and for Ceres (p. 237); in VII the table for Pallas on p. 577; in XI.1 the star tables on pp. 469, 471 and 479; in XII the four plates of numbers in the atlas of terrestrial magnetism, 10,656 values that follow from Gauss's 24 coefficients (volume V, p. 150). The wide tables of IV, between pp. 449 and 464, were compared with the scan. [The account of the check](../table-audit/) has the programs and every single correction.
 
-Altogether 134 misread numbers were corrected, most of them in volume IV, and 95 lost decimal points set; in XI.1 also 31 commas that stand for points. The original keeps the wrong numbers of the print. Those of volumes IV and X.1 to XII are in the lists described below. The other volumes have no list; in II, V, VI, VII and IX the German and the English have the right figures in brackets at 42 places where the misprint is beyond doubt, for example 1.[3]2840. The tables of volume II have so many errors that they got a file of their own: [table-errors.tsv](../volume-II/table-errors.tsv), 322 entries with the right values. Likewise [atlas-deviations.tsv](../volume-XII/atlas-deviations.tsv) has the 515 values of the atlas that differ from the calculation.
+Altogether 134 misread numbers were corrected, most of them in volume IV, and 95 lost decimal points set; in XI.1 also 31 commas that stand for points. The original keeps the wrong numbers of the print. Those of volumes IV and X.1 to XII are in the lists described below. The other volumes have no list; in II, V, VI, VII and IX the German and the English have the right figures in brackets at 42 places where the misprint is beyond doubt, for example 1.[3]2840. The tables of volume II have so many errors that they got a file of their own: [table-errors.tsv](../volume-II/table-errors.tsv), 392 entries with the right values. Likewise [atlas-deviations.tsv](../volume-XII/atlas-deviations.tsv) has the 515 values of the atlas that differ from the calculation.
 
 | Volume | Numbers compared by the program | Figures left out at first, tested on 27 December | Misread numbers corrected | Lost points set | Misprints with the right figures in brackets |
 |---|---:|---:|---:|---:|---:|
@@ -80,20 +80,41 @@ Altogether 134 misread numbers were corrected, most of them in volume IV, and 95
 | XI.2 | 865 |  |  |  |  |
 | XII | 3,783 | 47,131 |  |  |  |
 
+## The formulas
+
+On 28 December 2026 every sign of twelve volumes, the formulas included, was compared with the scans by a small neural network. It learns the type of the volumes from their own pages: our page, on which every letter is known, and the scan are taken apart by the same rules into signs in reading order; the two rows are laid beside each other, and the pairs that fit teach the network what the printed letters look like. Nobody has to mark examples, and it runs on one desktop computer in about five minutes a volume. It confirmed 95.7 percent of 11.3 million signs. Claude Opus 5.6 at effort max looked at the places where it clearly read another sign and at a part of those that it could not decide; the others are not checked. Volumes VIII and X.1, pp. 271 to 299 of I and the maps and number tables of the atlas in XII were left out.
+
+811 misreadings were corrected. Most are letters in formulas: a Latin a for a printed α, a small θ for the capital Θ, an x for κ (volume III). Among the numbers are 15 small fractions in the letters of volume VI. Many tables were also calculated anew, among them the decimal fractions of volume II (56,277 figures), the tables for widows' pensions and for geodesy in IV and the perturbations of Pallas in VII. Volume II follows the second printing of 1876, which was set anew; the scan compared here was that of the first printing of 1863. The pages of 1876 were looked up for the tables and for a few other places; the other differences are not decided.
+
+| Volume | Signs confirmed, percent | Letters in formulas | Commas taken for full stops | Names of places | Other numbers and signs |
+|---|---:|---:|---:|---:|---:|
+| I | 96.3 | 8 | 57 |  | 3 |
+| II | 91.6 |  | 6 |  | 3 |
+| III | 95.2 | 129 | 22 |  | 9 |
+| IV | 93.5 | 22 | 1 | 63 | 1 |
+| V | 97.2 | 8 | 5 |  | 2 |
+| VI | 96.9 | 4 |  |  | 18 |
+| VII | 94.6 | 188 |  |  | 7 |
+| IX | 96.2 | 76 |  |  | 9 |
+| X.2 | 97.1 | 17 |  |  | 2 |
+| XI.1 | 95.5 |  |  |  | 2 |
+| XI.2 | 96.6 | 147 |  |  | 1 |
+| XII | 96.2 |  |  |  | 1 |
+
 ## The misprints of the print
 
 Of the marked places in the six volumes, 1,474 really stand in the print so. Whether something is wrong there, and what is meant, was worked out a second time by ten helpers (Claude Opus 5.6 at effort high): numbers were computed again, formulas derived from the lines around them or tested with numbers, words judged from the sentence. [misprints.md](misprints.md) is their brief. We had mixed 88 invented places into their lists to see whether every line is really worked through; none of these inventions was accepted.
 
-833 of the places are misprints or slips. In 535 the print is right or the matter misleads nobody, 83 need more than a changed sign, and 23 stayed open. Places that belong together were joined, so each volume now ends with a list: the page, what is printed, what is meant and, where it is not plain, the reason. An M in the margin leads to it. The same lists are tables beside the sources, tab-separated: `misprints.tsv`, and `remarks.tsv` for statements that need a condition or a further step. The checks of the numbers added 61 entries afterwards: 20 in IV, 11 in XI.1 and 30 in XII.
+833 of the places are misprints or slips. In 535 the print is right or the matter misleads nobody, 83 need more than a changed sign, and 23 stayed open. Places that belong together were joined, so each volume now ends with a list: the page, what is printed, what is meant and, where it is not plain, the reason. An M in the margin leads to it. The same lists are tables beside the sources, tab-separated: `misprints.tsv`, and `remarks.tsv` for statements that need a condition or a further step. The checks of the numbers added 61 entries afterwards: 20 in IV, 11 in XI.1 and 30 in XII. The comparison sign by sign added 9 more.
 
 | Volume | Misprints and slips | Remarks |
 |---|---:|---:|
-| IV | 114 | 8 |
+| IV | 120 | 8 |
 | X.1 | 201 | 25 |
 | X.2 | 101 | 19 |
-| XI.1 | 102 | 11 |
-| XI.2 | 128 | 14 |
-| XII | 129 | 5 |
+| XI.1 | 103 | 11 |
+| XI.2 | 129 | 14 |
+| XII | 130 | 5 |
 
 Among them are a few with consequences: the table of forces on p. 188 of XI.1, which rests on a slip in an integral (p. 185); the example of an achromatic double lens in XI.1, pp. 137–138; four values of the Swiss triangle in IV, p. 284, that have changed places; and in X.1 two corrections by the editor where Gauss's own figures are right (pp. 262 and 502). No person has checked these lists. If an entry is wrong, please open an [issue](https://github.com/KokunoYumeto/gauss-collected-works/issues).
 

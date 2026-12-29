@@ -169,7 +169,7 @@ Adjustment of Three Intersections.\par}
  a+ib,a'+ib',a''+ib''&\text{the observation stations}\\
  t,t',t''\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.&\text{the three measured azimuths}\\
  \mathrm{d}t,\mathrm{d}t',\mathrm{d}t''\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.&\text{their corrections}\\
- \theta,\theta',\theta''\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.&\text{their tangents}\\
+ \Theta,\Theta',\Theta''\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.&\text{their tangents}\\
  x+iy\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.&\text{the position to be determined}\\
  X\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.&\text{approximate value of }x\\
  &x=X+\xi.
@@ -180,9 +180,9 @@ Adjustment of Three Intersections.\par}
 \begin{array}{@{}l@{\qquad}c@{}}
  1)&
  \GaussOldenburgLeftBrace{\begin{aligned}
- Y&=b+\theta(X-a)\\
- Y'&=b'+\theta'(X-a')\\
- Y''&=b''+\theta''(X-a'')
+ Y&=b+\Theta(X-a)\\
+ Y'&=b'+\Theta'(X-a')\\
+ Y''&=b''+\Theta''(X-a'')
  \end{aligned}}\\[3pt]
  2)&r=\dfrac{X-a}{\cos t},\qquad r'=\dfrac{X-a'}{\cos t'},\qquad r''=\dfrac{X-a''}{\cos t''}\\[3pt]
  3)&l=r\sin(t''-t'),\qquad l'=r'\sin(t-t''),\qquad l''=r''\sin(t'-t)
@@ -207,9 +207,9 @@ Adjustment of Three Intersections.\par}
 \begin{array}{@{}l@{\qquad}c@{}}
  5)&
  \GaussOldenburgLeftBrace{\begin{aligned}
- y&=Y+\theta\xi+\lambda\varphi\\
- y&=Y'+\theta'\xi+\lambda'\varphi\\
- y&=Y''+\theta''\xi+\lambda''\varphi
+ y&=Y+\Theta\xi+\lambda\varphi\\
+ y&=Y'+\Theta'\xi+\lambda'\varphi\\
+ y&=Y''+\Theta''\xi+\lambda''\varphi
  \end{aligned}}
 \end{array}
 \]
@@ -241,7 +241,7 @@ The same formulas can be used,\kern.45mm\raisebox{.08ex}{\rule{.70mm}{.18mm}} st
 \]
 \[
 \resizebox{\linewidth}{!}{\(\begin{array}{@{}l@{\;}l@{\quad}r@{\;}l@{\quad}r@{\;}l@{}}
- \theta[=\operatorname{cotang}t]\,.&8{,}963\,2724&&9{,}603\,5071&&9{,}764\,8676_{n}\\
+ \Theta[=\operatorname{cotang}t]\,.&8{,}963\,2724&&9{,}603\,5071&&9{,}764\,8676_{n}\\
  Y-b\,.\,.\,.\,.\,.\,.&4{,}295\,4762&&3{,}801\,2566_{n}&&4{,}130\,5743_{n}\\
  \sin t\,.\,.\,.\,.\,.\,.\,.\,.&9{,}998\,1741&&9{,}967\,5708_{n}&&9{,}936\,6685_{n}\\
  r\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.&4{,}297\,3021&&3{,}833\,6858&&4{,}193\,9058\\
@@ -261,10 +261,10 @@ The same formulas can be used,\kern.45mm\raisebox{.08ex}{\rule{.70mm}{.18mm}} st
 \[
 \begin{array}{@{}r@{\;}r@{\quad}r@{\quad}r@{}}
  a=&-224765{,}616&-220411{,}663&-230811{,}734\\
- {[}\theta(Y-b)]=&+1814{,}465&-2539{,}591&+7860{,}351\\
+ {[}\Theta(Y-b)]=&+1814{,}465&-2539{,}591&+7860{,}351\\
  \hline
  X=&-222951{,}151&-222951{,}254&-222951{,}383\\
- \theta\eta=&+0{,}09189\eta&+0{,}40134\eta&-0{,}58193\eta\\
+ \Theta\eta=&+0{,}09189\eta&+0{,}40134\eta&-0{,}58193\eta\\
  \lambda\varphi=&-10{,}7192\varphi&+1{,}00000\varphi&+2{,}7816\varphi.
 \end{array}
 \]
@@ -272,9 +272,9 @@ The same formulas can be used,\kern.45mm\raisebox{.08ex}{\rule{.70mm}{.18mm}} st
 [Solving the equations
 \[
 \begin{aligned}
- x&=X+\theta\eta+\lambda\varphi\\
- x&=X'+\theta'\eta+\lambda'\varphi\\
- x&=X''+\theta''\eta+\lambda''\varphi
+ x&=X+\Theta\eta+\lambda\varphi\\
+ x&=X'+\Theta'\eta+\lambda'\varphi\\
+ x&=X''+\Theta''\eta+\lambda''\varphi
 \end{aligned}
 \]
 \noindent gives:]
@@ -293,9 +293,9 @@ The same formulas can be used,\kern.45mm\raisebox{.08ex}{\rule{.70mm}{.18mm}} st
 
 One can also modify the method above by setting
 \[
- l=\frac{r}{\cos t}(\theta''-\theta'),\qquad
- l'=\frac{r'}{\cos t'}(\theta-\theta''),\qquad
- l''=\frac{r''}{\cos t''}(\theta'-\theta)
+ l=\frac{r}{\cos t}(\Theta''-\Theta'),\qquad
+ l'=\frac{r'}{\cos t'}(\Theta-\Theta''),\qquad
+ l''=\frac{r''}{\cos t''}(\Theta'-\Theta)
 \]
 \noindent which saves at least one more logarithm.
 
@@ -325,20 +325,20 @@ Put
 
 \[
 \begin{array}{@{}r@{\;=\;}l@{\qquad}r@{\;=\;}l@{}}
- a&b\theta&m&bn\\
- a'&b'\theta'&m'&b'n'\\
- a''&b''\theta''&m''&b''n'';
+ a&b\Theta&m&bn\\
+ a'&b'\Theta'&m'&b'n'\\
+ a''&b''\Theta''&m''&b''n'';
 \end{array}
 \]
 \[
- (n-N)(\theta''-\theta')+(n'-N)(\theta-\theta'')+
- (n''-N)(\theta'-\theta)=h,
+ (n-N)(\Theta''-\Theta')+(n'-N)(\Theta-\Theta'')+
+ (n''-N)(\Theta'-\Theta)=h,
 \]
 {\centering \(N\) an arbitrary quantity;\par}
 \[
- \frac{\theta''-\theta'}{b}=f,\qquad
- \frac{\theta-\theta''}{b'}=f',\qquad
- \frac{\theta'-\theta}{b''}=f'',
+ \frac{\Theta''-\Theta'}{b}=f,\qquad
+ \frac{\Theta-\Theta''}{b'}=f',\qquad
+ \frac{\Theta'-\Theta}{b''}=f'',
 \]
 \noindent [then the condition equation follows from the error equations:
 \[
@@ -362,9 +362,9 @@ Then we have [when \(\Sigma\) is minimized subject to this condition:]
 \[
 \begin{array}{@{}l@{\qquad}c@{}}
  2)&\begin{aligned}
- (\theta''-\theta')x+(n''-n')&=\left(\frac{f''}{b''}-\frac{f'}{b'}\right)g\\
- (\theta-\theta'')x+(n-n'')&=\left(\frac{f}{b}-\frac{f''}{b''}\right)g\\
- (\theta'-\theta)x+(n'-n)&=\left(\frac{f'}{b'}-\frac{f}{b}\right)g.
+ (\Theta''-\Theta')x+(n''-n')&=\left(\frac{f''}{b''}-\frac{f'}{b'}\right)g\\
+ (\Theta-\Theta'')x+(n-n'')&=\left(\frac{f}{b}-\frac{f''}{b''}\right)g\\
+ (\Theta'-\Theta)x+(n'-n)&=\left(\frac{f'}{b'}-\frac{f}{b}\right)g.
  \end{aligned}
 \end{array}
 \]
@@ -374,9 +374,9 @@ Then we have [when \(\Sigma\) is minimized subject to this condition:]
 \[
 \begin{array}{@{}l@{\qquad}c@{}}
  3)&\begin{aligned}
- \theta x+y+n&=\frac{e}{b}=\frac{f}{b}g\\
- \theta'x+y+n'&=\frac{e'}{b'}=\frac{f'}{b'}g\\
- \theta''x+y+n''&=\frac{e''}{b''}=\frac{f''}{b''}g.
+ \Theta x+y+n&=\frac{e}{b}=\frac{f}{b}g\\
+ \Theta'x+y+n'&=\frac{e'}{b'}=\frac{f'}{b'}g\\
+ \Theta''x+y+n''&=\frac{e''}{b''}=\frac{f''}{b''}g.
  \end{aligned}
 \end{array}
 \]
@@ -392,21 +392,21 @@ The rules for the adjustment [of three intersections] can [therefore] also be st
 \par\clearpage
 \noindent\makebox[0pt][l]{\fontsize{13}{16}\selectfont 228}\hfill{\small\textbf{POSTHUMOUS PAPERS.}}\hfill\null\par\medskip
 
-\noindent or, putting \(\operatorname{tang}t=\theta\),
+\noindent or, putting \(\operatorname{tang}t=\Theta\),
 \[
  \frac{\mathrm{d}t}{206265}=\frac{\cos t^2}{X-a}
- \{-\theta\xi+y-(b+\theta(X-a))\} :]
+ \{-\Theta\xi+y-(b+\Theta(X-a))\} :]
 \]
 \[
 \begin{array}{@{}c@{\qquad}r@{\qquad}l@{}}
- \ast&1)&Y=b+\theta(X-a)\\[2pt]
+ \ast&1)&Y=b+\Theta(X-a)\\[2pt]
  \ast&2)&\rho=\dfrac{X-a}{\cos t^2}\\[4pt]
- \ast&3)&f=\rho(\theta''-\theta')\\[2pt]
+ \ast&3)&f=\rho(\Theta''-\Theta')\\[2pt]
  \ast&4)&\nu=\rho f\\[2pt]
- &5)&-h=(\theta''-\theta')(Y-N)+(\theta-\theta'')(Y'-N)+(\theta'-\theta)(Y''-N)\\[2pt]
+ &5)&-h=(\Theta''-\Theta')(Y-N)+(\Theta-\Theta'')(Y'-N)+(\Theta'-\Theta)(Y''-N)\\[2pt]
  &6)&g=\dfrac{h}{ff+f'f'+f''f''}\\[4pt]
  \ast&7)&\mathfrak{Y}=Y+\nu g\\[2pt]
- &8)&y=\mathfrak{Y}+\theta\xi=\mathfrak{Y}'+\theta'\xi=\mathfrak{Y}''+\theta''\xi\\[2pt]
+ &8)&y=\mathfrak{Y}+\Theta\xi=\mathfrak{Y}'+\Theta'\xi=\mathfrak{Y}''+\Theta''\xi\\[2pt]
  \ast&9)&\mathrm{d}t=206265fg\\[2pt]
  &10)&\mathrm{d}t^2+\mathrm{d}t^{\prime 2}+\mathrm{d}t^{\prime\prime 2}=206265^2gh.
 \end{array}

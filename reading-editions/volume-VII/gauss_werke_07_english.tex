@@ -28,6 +28,7 @@
 \GaussNewcommand{\HistoricalDisplayNoteMark}{\begingroup\GaussNewcommand{\thefootnote}{[*)]}\footnotemark\endgroup}\GaussNewcommand{\HistoricalDisplayNoteText}[1]{\begingroup\GaussNewcommand{\thefootnote}{[*)]}\long\def\@makefntext##1{\noindent [*)\ ##1}\footnotetext{#1}\endgroup\ignorespaces}
 \makeatother
 \providecommand{\AstroSymbols}{}
+\GaussNewcommand{\varbeta}{\mathord{\text{\GaussGlyph{03D0}{GaussBetaSymbol.pdf}}}}
 \GaussNewcommand{\AscendingNode}{\text{\mdseries\GaussWasy{19}}}
 \makeatletter
 \GaussNewcommand{\HistoricalNoteDouble}[1]{\begingroup
@@ -3697,7 +3698,7 @@ Let $v-\Pi$ be the true anomaly and denote the undetermined or variable radius v
 \]
 \noindent For our purpose the first two formulas will suffice.
 
-The first formula thus gives, in our problem, $\int\rho\rho\,\mathrm{d}v=\tfrac12\Delta(rr+r'r')=\dfrac{\Delta rr'}{\cos2\omega}$ if we set $\dfrac{r'}r=\operatorname{tang}(45^0+\omega)$. The first approximate value of $\BareRoot{p}$ will therefore be $=\dfrac{\Delta rr'}{kt\cos2\omega}$, which we set $=3a$.
+The first formula thus gives, in our problem, $\int\rho\rho\,\mathrm{d}v=\tfrac12\Delta(rr+r'r')=\dfrac{\Delta rr'}{\cos2\omega}$ if we set $\dfrac{r'}r=\operatorname{tang}(45^0+\omega)$. The first approximate value of $\BareRoot{p}$ will therefore be $=\dfrac{\Delta rr'}{kt\cos2\omega}$, which we set $=3\alpha$.
 
 The second formula gives the more accurate result $\int\rho\rho\,\mathrm{d}v=\tfrac16\Delta(rr+r'r'+4RR)$, where $R$ denotes the radius vector corresponding to the intermediate anomaly $\tfrac12N+\tfrac12N'-\Pi$. Expressing $p$ in terms of $r$, $R$, $r'$, $N$, $N+\tfrac12\Delta$, $N+\Delta$ by means of the formula given in Art. 82, we find
 \[
@@ -3720,48 +3721,48 @@ R=\frac{\cos\tfrac12\Delta\mathbin{.}\BareRoot{(rr'\cos2\omega)}}{\cos\omega\mat
 \]
 from which we obtain the second approximate value of $\BareRoot{p}$
 \[
-\BareRoot{p}=a+\frac{2a\cos\tfrac12\Delta^2\cos2\omega^2}{\cos\omega^2\left(1-\dfrac{\delta}{p}\right)^2}=a+\frac{\varepsilon}{\left(1-\dfrac{\delta}{p}\right)^2}\mathpunct{\raisebox{.45ex}{,}}
+\BareRoot{p}=\alpha+\frac{2\alpha\cos\tfrac12\Delta^2\cos2\omega^2}{\cos\omega^2\left(1-\dfrac{\delta}{p}\right)^2}=\alpha+\frac{\varepsilon}{\left(1-\dfrac{\delta}{p}\right)^2}\mathpunct{\raisebox{.45ex}{,}}
 \]
-if we set $2a\left(\dfrac{\cos\tfrac12\Delta\cos2\omega}{\cos\omega}\right)^2=\varepsilon$. Writing $\pi$ for $\BareRoot{p}$, we can thus determine $\pi$ from the equation $(\pi-a)\left(1-\dfrac{\delta}{\pi\pi}\right)^2=\varepsilon$, which, when expanded, would be of the fifth degree. Let $\pi=q+\mu$, where $q$ is an approximate value of $\pi$ and $\mu$ is a very small quantity whose square and higher powers may be neglected.
+if we set $2\alpha\left(\dfrac{\cos\tfrac12\Delta\cos2\omega}{\cos\omega}\right)^2=\varepsilon$. Writing $\pi$ for $\BareRoot{p}$, we can thus determine $\pi$ from the equation $(\pi-\alpha)\left(1-\dfrac{\delta}{\pi\pi}\right)^2=\varepsilon$, which, when expanded, would be of the fifth degree. Let $\pi=q+\mu$, where $q$ is an approximate value of $\pi$ and $\mu$ is a very small quantity whose square and higher powers may be neglected.
 
 This substitution gives
 \[
 \begin{aligned}
-&(q-a)\left(1-\frac{\delta}{qq}\right)^2\\[4pt]
-&\quad+\mu\left\{\left(1-\frac{\delta}{qq}\right)^2+\frac{4\delta(q-a)}{q^3}\left(1-\frac{\delta}{qq}\right)\right\}=\varepsilon,
+&(q-\alpha)\left(1-\frac{\delta}{qq}\right)^2\\[4pt]
+&\quad+\mu\left\{\left(1-\frac{\delta}{qq}\right)^2+\frac{4\delta(q-\alpha)}{q^3}\left(1-\frac{\delta}{qq}\right)\right\}=\varepsilon,
 \end{aligned}
 \]
 or
 \[
-\mu=\frac{\varepsilon q^5-(qq-aq)(qq-\delta)^2}{(qq-\delta)(q^3+3\delta q-4a\delta)}\mathpunct{\raisebox{.45ex}{,}}
+\mu=\frac{\varepsilon q^5-(qq-\alpha q)(qq-\delta)^2}{(qq-\delta)(q^3+3\delta q-4\alpha\delta)}\mathpunct{\raisebox{.45ex}{,}}
 \]
 and hence
 \[
-\pi=\frac{\varepsilon q^5+(qq-\delta)(aqq+4\delta q-5a\delta)q}{(qq-\delta)(q^3+3\delta q-4a\delta)}\mathpunct{\cdot}
+\pi=\frac{\varepsilon q^5+(qq-\delta)(\alpha qq+4\delta q-5\alpha\delta)q}{(qq-\delta)(q^3+3\delta q-4\alpha\delta)}\mathpunct{\cdot}
 \]
-In our problem we already have an approximate value of $\pi$, namely $=3a$. Substituting this value for $q$ in the preceding formula gives the corrected value
+In our problem we already have an approximate value of $\pi$, namely $=3\alpha$. Substituting this value for $q$ in the preceding formula gives the corrected value
 \[
-\pi=\frac{243a^4\varepsilon+3a(9aa-\delta)(9aa+7\delta)}{(9aa-\delta)(27aa+5\delta)}\mathpunct{\cdot}
+\pi=\frac{243\alpha^4\varepsilon+3\alpha(9\alpha\alpha-\delta)(9\alpha\alpha+7\delta)}{(9\alpha\alpha-\delta)(27\alpha\alpha+5\delta)}\mathpunct{\cdot}
 \]
-With $\dfrac{\delta}{27aa}=\beta$ and $\dfrac{\varepsilon}{(1-3\beta)a}=\gamma$, the formula therefore takes the form $\pi=\dfrac{a(1+\gamma+21\beta)}{1+5\beta}$. The following five formulas contain all the operations needed to solve the problem.
+With $\dfrac{\delta}{27\alpha\alpha}=\beta$ and $\dfrac{\varepsilon}{(1-3\beta)\alpha}=\gamma$, the formula therefore takes the form $\pi=\dfrac{\alpha(1+\gamma+21\beta)}{1+5\beta}$. The following five formulas contain all the operations needed to solve the problem.
 \[
 \begin{aligned}
 \mathrm{I.}\qquad&\frac{r'}{r}=\operatorname{tang}(45^0+\omega)\\[6pt]
-\mathrm{II.}\qquad&\frac{\Delta rr'}{3kt\cos2\omega}=a
+\mathrm{II.}\qquad&\frac{\Delta rr'}{3kt\cos2\omega}=\alpha
 \end{aligned}
 \]
 \SourceLeaf{117}
 \[
 \begin{aligned}
-\mathrm{III.}\qquad&\frac{2\sin\tfrac14\Delta^2\BareRoot{(rr'\cos2\omega)}}{27aa\cos\omega}=\beta\\[6pt]
+\mathrm{III.}\qquad&\frac{2\sin\tfrac14\Delta^2\BareRoot{(rr'\cos2\omega)}}{27\alpha\alpha\cos\omega}=\beta\\[6pt]
 \mathrm{IV.}\qquad&\frac{2\cos\tfrac12\Delta^2\cos2\omega^2}{(1-3\beta)\cos\omega^2}=\gamma\\[6pt]
-\mathrm{V.}\qquad&\frac{a(1+\gamma+21\beta)}{1+5\beta}=\BareRoot{p}.
+\mathrm{V.}\qquad&\frac{\alpha(1+\gamma+21\beta)}{1+5\beta}=\BareRoot{p}.
 \end{aligned}
 \]
 
 If we are willing to give up some of the precision of these formulas, we can develop still simpler expressions. Specifically, setting $\cos\omega$ and $\cos2\omega=1$ and expanding the value of $\BareRoot{p}$ in a series in powers of $\Delta$, we obtain the following after neglecting fourth and higher powers.
 \[
-\BareRoot{p}=a\left(3-\tfrac12\Delta\Delta+\frac{\Delta\Delta\BareRoot{rr'}}{18aa}\right),
+\BareRoot{p}=\alpha\left(3-\tfrac12\Delta\Delta+\frac{\Delta\Delta\BareRoot{rr'}}{18\alpha\alpha}\right),
 \]
 Here $\Delta$ must be expressed in parts of the radius. Setting $\dfrac{\Delta rr'}{kt}=\BareRoot{p'}$ therefore gives
 \[
@@ -3792,7 +3793,7 @@ I. Let $\log r=0{,}330\,7640$, $\log r'=0{,}322\,2239$, $\Delta=7^0\,34'\,53''{,
 \makebox[17em][l]{$\mathrm{C.}\log t$\hfill .\,.\,.\,.\,.\,.\,.\,.\,.} & $8{,}658\,8840$\\[.3em]
 \makebox[17em][l]{$\mathrm{C.}\log\cos2\omega$\hfill .\,.\,.\,.} & $0{,}000\,0840$\\[.3em]
 \hline
-\makebox[17em][l]{$\log a$\hfill .\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.} & $9{,}720\,8910$\\[.3em]
+\makebox[17em][l]{$\log \alpha$\hfill .\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.} & $9{,}720\,8910$\\[.3em]
 \end{tabular}
 \end{center}
 \begin{center}
@@ -3800,7 +3801,7 @@ I. Let $\log r=0{,}330\,7640$, $\log r'=0{,}322\,2239$, $\Delta=7^0\,34'\,53''{,
 \makebox[17em][l]{$\tfrac12\log rr'\cos2\omega$\hfill .\,.\,.} & $0{,}326\,4519$\\[.3em]
 \makebox[17em][l]{$2\log\sin\tfrac14\Delta$\hfill .\,.\,.\,.\,.} & $7{,}038\,9972$\\[.3em]
 \makebox[17em][l]{$\log\tfrac{2}{27}$\hfill .\,.\,.\,.\,.\,.\,.\,.\,.\,.} & $8{,}869\,6662$\\[.3em]
-\makebox[17em][l]{$\mathrm{C.}\log aa$\hfill .\,.\,.\,.\,.\,.\,.} & $0{,}558\,2180$\\[.3em]
+\makebox[17em][l]{$\mathrm{C.}\log \alpha\alpha$\hfill .\,.\,.\,.\,.\,.\,.} & $0{,}558\,2180$\\[.3em]
 \makebox[17em][l]{$\mathrm{C.}\log\cos\omega$\hfill .\,.\,.\,.\,.\,.} & $0{,}000\,0210$\\[.3em]
 \hline
 \makebox[17em][l]{$\log\beta$\hfill .\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.} & $6{,}793\,3543$\\[.3em]
@@ -3825,7 +3826,7 @@ $21\beta=$ & $0{,}013\,0489$\\[.3em]
 $1+\gamma+21\beta=$ & $3{,}007\,4471$\\[.3em]
 \hline
 \makebox[17em][l]{$\log$\hfill .\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.} & $0{,}478\,1980$\\[.3em]
-\makebox[17em][l]{$\log a$\hfill .\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.} & $9{,}720\,8910$\\[.3em]
+\makebox[17em][l]{$\log \alpha$\hfill .\,.\,.\,.\,.\,.\,.\,.\,.\,.\,.} & $9{,}720\,8910$\\[.3em]
 \makebox[17em][l]{$\mathrm{C.}\log(1+5\beta)$\hfill .\,.\,.\,.} & $9{,}998\,6528$\\[.3em]
 \hline
 \makebox[17em][l]{$\log\BareRoot{p}$\hfill .\,.\,.\,.\,.\,.\,.\,.\,.} & $0{,}197\,7418$\\[.3em]
@@ -3834,7 +3835,7 @@ $1+\gamma+21\beta=$ & $3{,}007\,4471$\\[.3em]
 \end{center}
 \noindent This value of $\log p$ differs from the true value by scarcely one unit in the seventh decimal place. In this example formula VI gives $\log p=0{,}395\,4822$, formula VII gives $0{,}395\,4780$, and finally formula VIII gives $0{,}395\,4754$.
 
-II. Let $\log r=0{,}428\,2792$, $\log r'=0{,}406\,2033$, $\Delta=62^0\,55'\,16''{,}64$, and $t=259{,}88477$ days. This gives $\omega=-1^0\,27'\,20''{,}14$, $\log a=9{,}748\,2348$, $\beta=0{,}045\,3511\,4$, $\gamma=1{,}681\,121$, $\log\BareRoot{p}=0{,}219\,8013$, and $\log p=0{,}439\,6026$. The last value is $211$ units too small in the seventh decimal place. The true value in this example is $0{,}439\,6237$. Formula VI gives $0{,}436\,8730$, formula VII gives $0{,}415\,9824$, and finally formula VIII gives $0{,}405\,1103$. The last two values here differ so much from the true value that they cannot even serve as approximations.
+II. Let $\log r=0{,}428\,2792$, $\log r'=0{,}406\,2033$, $\Delta=62^0\,55'\,16''{,}64$, and $t=259{,}88477$ days. This gives $\omega=-1^0\,27'\,20''{,}14$, $\log \alpha=9{,}748\,2348$, $\beta=0{,}045\,3511\,4$, $\gamma=1{,}681\,121$, $\log\BareRoot{p}=0{,}219\,8013$, and $\log p=0{,}439\,6026$. The last value is $211$ units too small in the seventh decimal place. The true value in this example is $0{,}439\,6237$. Formula VI gives $0{,}436\,8730$, formula VII gives $0{,}415\,9824$, and finally formula VIII gives $0{,}405\,1103$. The last two values here differ so much from the true value that they cannot even serve as approximations.
 
 %% ---- begin parts/article088_118b_120a.tex (inlined; the line after its last line continues the line that input it)
 \par\Needspace{6\baselineskip}\medskip
@@ -4072,7 +4073,7 @@ These rules apply to the first case, where $\cos f$ is positive. In the other ca
 \]
 so that equation $12^{\ast}$, after reduction, becomes
 \[
-\mathrm{15}^{\ast}\mathrm{)}\qquad H=\dfrac{(Y+1)YY}{Y-\frac13}\mathpunct{\cdot}
+\mathrm{15}^{\ast}\mathrm{)}\qquad H=\dfrac{(Y+1)YY}{Y-\frac19}\mathpunct{\cdot}
 \]
 This cubic equation thus determines $Y$ from $H$, and $x$ is in turn obtained from the equation
 \[
@@ -7319,7 +7320,7 @@ of the Sun was neglected altogether. This gave the following numbers for use in 
 \begin{center}\begingroup\footnotesize\setlength{\tabcolsep}{3pt}\GaussNewcommand{\arraystretch}{1.3}
 \begin{tabular}{l|c|c|c}
 Time 1805 Sept. & $5{,}51336$ & $139{,}42711$ & $265{,}39813$ \\
-$a$, $a'$, $a''$ & $95^0\,32'\,18''{,}56$ & $99^0\,49'\,5''{,}87$ & $118^0\,5'\,28''{,}85$ \\
+$\alpha$, $\alpha'$, $\alpha''$ & $95^0\,32'\,18''{,}56$ & $99^0\,49'\,5''{,}87$ & $118^0\,5'\,28''{,}85$ \\
 $\beta$, $\beta'$, $\beta''$ & $-0\quad59\quad34{,}06$ & $+7\quad16\quad36{,}80$ & $+7\quad38\quad49{,}39$ \\
 $l$, $l'$, $l''$ & $342\quad54\quad56{,}00$ & $117\quad12\quad43{,}25$ & $241\quad58\quad50{,}71$ \\
 $\log R$, $\log R'$, $\log R''$ & $0{,}003\,1514$ & $9{,}992\,9861$ & $0{,}005\,6974$ \\
@@ -7606,7 +7607,7 @@ Before explaining the solution, we give a list of the principal symbols. We shal
 \par\noindent
 \begin{tabular}{@{}ll@{}}
 $t,\ t',\ t'',\ t'''$ & the times of the four observations\\
-$a,\ a',\ a'',\ a'''$ & the geocentric longitudes of the celestial body\\
+$\alpha,\ \alpha',\ \alpha'',\ \alpha'''$ & the geocentric longitudes of the celestial body\\
 $\beta,\ \beta',\ \beta'',\ \beta'''$ & its latitudes\\
 $r,\ r',\ r'',\ r'''$ & the distances from the Sun\\
 $\rho,\ \rho',\ \rho'',\ \rho'''$ & the distances from the Earth\\
@@ -7667,31 +7668,31 @@ r''&=\surd(x''x''+a''a'').
 Combining equations 1 and 2 of Article 112 gives the following equations in the notation used here.
 \[
 \begin{aligned}
-0={}&(n12)R\cos B\sin(l-a)\\
-&-(n02)\bigl(\rho'\cos\beta'\sin(a'-a)+R'\cos B'\sin(l'-a)\bigr)\\
-&+(n01)\bigl(\rho''\cos\beta''\sin(a''-a)+R''\cos B''\sin(l''-a)\bigr)
+0={}&(n12)R\cos B\sin(l-\alpha)\\
+&-(n02)\bigl(\rho'\cos\beta'\sin(\alpha'-\alpha)+R'\cos B'\sin(l'-\alpha)\bigr)\\
+&+(n01)\bigl(\rho''\cos\beta''\sin(\alpha''-\alpha)+R''\cos B''\sin(l''-\alpha)\bigr)
 \end{aligned}
 \]
 \SourceLeaf{232}
 \[
 \begin{aligned}
-0={}&(n23)\bigl(\rho'\cos\beta'\sin(a'''-a')+R'\cos B'\sin(a'''-l')\bigr)\\
-&-(n13)\bigl(\rho''\cos\beta''\sin(a'''-a'')+R''\cos B''\sin(a'''-l'')\bigr)\\
-&+(n12)R'''\cos B'''\sin(a'''-l''').
+0={}&(n23)\bigl(\rho'\cos\beta'\sin(\alpha'''-\alpha')+R'\cos B'\sin(\alpha'''-l')\bigr)\\
+&-(n13)\bigl(\rho''\cos\beta''\sin(\alpha'''-\alpha'')+R''\cos B''\sin(\alpha'''-l'')\bigr)\\
+&+(n12)R'''\cos B'''\sin(\alpha'''-l''').
 \end{aligned}
 \]
 
 If we set
 \[
 \begin{gathered}
-\frac{R'\cos B'\sin(l'-a)}{\cos\beta'\sin(a'-a)}-R'\cos\delta'=b'\\[.7em]
-\frac{R\cos B\sin(l-a)}{\cos\beta''\sin(a''-a)}=\lambda\\[.7em]
-\frac{R''\cos B''\sin(a'''-l'')}{\cos\beta''\sin(a'''-a'')}-R''\cos\delta''=b''\\[.7em]
-\frac{R'''\cos B'''\sin(a'''-l''')}{\cos\beta'\sin(a'''-a')}=\lambda'''\\[.7em]
-\frac{R'\cos B'\sin(a'''-l')}{\cos\beta'\sin(a'''-a')}-R'\cos\delta'=\varkappa'\\[.7em]
-\frac{\cos\beta'\sin(a'-a)}{\cos\beta''\sin(a''-a)}=\mu'\\[.7em]
-\frac{R''\cos B''\sin(l''-a)}{\cos\beta''\sin(a''-a)}-R''\cos\delta''=\varkappa''\\[.7em]
-\frac{\cos\beta''\sin(a'''-a'')}{\cos\beta'\sin(a'''-a')}=\mu''
+\frac{R'\cos B'\sin(l'-\alpha)}{\cos\beta'\sin(\alpha'-\alpha)}-R'\cos\delta'=b'\\[.7em]
+\frac{R\cos B\sin(l-\alpha)}{\cos\beta''\sin(\alpha''-\alpha)}=\lambda\\[.7em]
+\frac{R''\cos B''\sin(\alpha'''-l'')}{\cos\beta''\sin(\alpha'''-\alpha'')}-R''\cos\delta''=b''\\[.7em]
+\frac{R'''\cos B'''\sin(\alpha'''-l''')}{\cos\beta'\sin(\alpha'''-\alpha')}=\lambda'''\\[.7em]
+\frac{R'\cos B'\sin(\alpha'''-l')}{\cos\beta'\sin(\alpha'''-\alpha')}-R'\cos\delta'=\varkappa'\\[.7em]
+\frac{\cos\beta'\sin(\alpha'-\alpha)}{\cos\beta''\sin(\alpha''-\alpha)}=\mu'\\[.7em]
+\frac{R''\cos B''\sin(l''-\alpha)}{\cos\beta''\sin(\alpha''-\alpha)}-R''\cos\delta''=\varkappa''\\[.7em]
+\frac{\cos\beta''\sin(\alpha'''-\alpha'')}{\cos\beta'\sin(\alpha'''-\alpha')}=\mu''
 \end{gathered}
 \]
 and carry out the necessary reductions, these equations take the form
@@ -7813,9 +7814,9 @@ In the first hypothesis we must use the uncorrected times $t,t',t'',t'''$, since
 \[
 \tag*{IX.}
 \begin{aligned}
-\rho\cos\beta={}&-R\cos B\cos(a-l)\\
-&+\frac{1+P'}{P'\left(1+\dfrac{Q'}{r'^3}\right)}\bigl(\rho'\cos\beta'\cos(a'-a)+R'\cos B'\cos(l'-a)\bigr)\\
-&-\frac{1}{P'}\bigl(\rho''\cos\beta''\cos(a''-a)+R''\cos B''\cos(l''-a)\bigr)
+\rho\cos\beta={}&-R\cos B\cos(\alpha-l)\\
+&+\frac{1+P'}{P'\left(1+\dfrac{Q'}{r'^3}\right)}\bigl(\rho'\cos\beta'\cos(\alpha'-\alpha)+R'\cos B'\cos(l'-\alpha)\bigr)\\
+&-\frac{1}{P'}\bigl(\rho''\cos\beta''\cos(\alpha''-\alpha)+R''\cos B''\cos(l''-\alpha)\bigr)
 \end{aligned}
 \]
 \[
@@ -7829,10 +7830,10 @@ In the first hypothesis we must use the uncorrected times $t,t',t'',t'''$, since
 \[
 \tag*{XI.}
 \begin{aligned}
-\rho'''\cos\beta'''={}&-R'''\cos B'''\cos(a'''-l''')\\
-&+\frac{1+P''}{P''\left(1+\dfrac{Q''}{r''^3}\right)}\bigl(\rho''\cos\beta''\cos(a'''-a'')\\
-&\qquad{}+R''\cos B''\cos(a'''-l'')\bigr)\\
-&-\frac{1}{P''}\bigl(\rho'\cos\beta'\cos(a'''-a')+R'\cos B'\cos(a'''-l')\bigr)
+\rho'''\cos\beta'''={}&-R'''\cos B'''\cos(\alpha'''-l''')\\
+&+\frac{1+P''}{P''\left(1+\dfrac{Q''}{r''^3}\right)}\bigl(\rho''\cos\beta''\cos(\alpha'''-\alpha'')\\
+&\qquad{}+R''\cos B''\cos(\alpha'''-l'')\bigr)\\
+&-\frac{1}{P''}\bigl(\rho'\cos\beta'\cos(\alpha'''-\alpha')+R'\cos B'\cos(\alpha'''-l')\bigr)
 \end{aligned}
 \]
 \[
@@ -7879,7 +7880,7 @@ The observed positions of the planet were then converted to longitudes and latit
 \begingroup\fontsize{9}{11}\selectfont\setlength{\tabcolsep}{2.5pt}
 \begin{tabular}{l|c|c|c|c}
 $t,\ t',\ t'',\ t'''$ & $89{,}505\,162$ & $137{,}344502$ & $192{,}419502$ & $251{,}288102$\\
-$a,\ a',\ a'',\ a'''$ & $178^0\,43'\,38''{,}87$ & $174^0\,1'\,30''{,}08$ & $187^0\,45'\,42''{,}23$ & $213^0\,34'\,15''{,}63$\\
+$\alpha,\ \alpha',\ \alpha'',\ \alpha'''$ & $178^0\,43'\,38''{,}87$ & $174^0\,1'\,30''{,}08$ & $187^0\,45'\,42''{,}23$ & $213^0\,34'\,15''{,}63$\\
 $\beta,\ \beta',\ \beta'',\ \beta'''$ & $12\quad27\quad6{,}16$ & $10\quad8\quad7{,}80$ & $6\quad47\quad25{,}51$ & $4\quad20\quad21{,}63$\\
 $l,\ l',\ l'',\ l'''$ & $189\quad21\quad33{,}71$ & $235\quad56\quad0{,}63$ & $288\quad35\quad20{,}32$ & $345\quad9\quad18{,}69$\\
 $\mathrm{logg}\,R,R',R'',R'''$ & $9{,}9997990$ & $0{,}005\,1376$ & $0{,}0071739$ & $0{,}0030625$
@@ -8129,8 +8130,8 @@ Logarithm of the semimajor axis . . . . . . . . . . . . . . . . . . & $0{,}372\,
 \end{center}
 
 If the geocentric positions of the planet are calculated from these elements for the corrected times $t$, $t'$, $t''$, $t'''$,
-the four longitudes agree with $a$, $a'$,
-$a''$, $a'''$, and the two intermediate latitudes with $\beta'$, $\beta''$, to within
+the four longitudes agree with $\alpha$, $\alpha'$,
+$\alpha''$, $\alpha'''$, and the two intermediate latitudes with $\beta'$, $\beta''$, to within
 one tenth of a second of arc; the first and last latitudes, however,
 come out as $12^{0}26'43''{,}7$ and $4^{0}20'40''{,}1$, the former too low by $22''{,}4$
 and the latter too high by $18''{,}5$. However, if the remaining elements are held fixed
@@ -8158,12 +8159,12 @@ It can be worth seeking the highest precision only when we are, so to speak, put
 \begin{center}\hypertarget{en-native-243-article173}{}\pdfbookmark[2]{173.}{en-article-173}\textbf{173.}\end{center}
 It is especially important that each geocentric position of the celestial body on which we intend to base the orbit should come from several observations, if possible, combined so that any errors cancel one another as far as possible, rather than from an isolated observation. Observations only a few days apart --- or even 15 or 20 days apart, as circumstances warrant --- should therefore yield a single position for the computation rather than as many distinct positions. This position is, so to speak, a mean of them all and thus admits of far greater precision than the individual observations considered separately. This procedure rests on the following principles.
 
-The geocentric places of the celestial body calculated from approximate elements should differ little from the true places, and the differences between them should change only very slowly, so that over a few days they may be regarded as practically constant, or at least their variations may be regarded as proportional to the times. If, therefore, the observations were free of all error, the differences between the places observed at times $t$, $t'$, $t''$, $t'''$ etc. and those computed from the elements, i.\,e. the differences between observed and computed longitudes and latitudes, or between observed and computed right ascensions and declinations, would be practically equal or at least would increase or decrease uniformly and very slowly. Let the observed right ascensions at those times be, e.\,g., $a$, $a'$, $a''$, $a'''$ etc., and the computed ones $a+\delta$, $a'+\delta'$, $a''+\delta''$, $a'''+\delta'''$ etc.; then the differences $\delta$, $\delta'$, $\delta''$, $\delta'''$ etc. will differ from the true deviations due to the elements only insofar as the observations themselves are erroneous: if those deviations can be regarded as constant for all these observations, the quantities $\delta$, $\delta'$, $\delta''$, $\delta'''$ etc. will give as many different determinations of the same magnitude. It will therefore be appropriate to take the arithmetic mean of those determinations as its correct value, insofar as there is no reason to prefer one \SourceLeaf{244}or another. If, however, the individual observations do not appear to merit the same degree of precision, let us suppose that their respective degrees of precision are to be reckoned proportional to the numbers $e$, $e'$, $e''$, $e'''$ etc., i.\,e. that errors inversely proportional to these numbers could have been made in the observations with equal ease; then, according to principles to be given below, the most probable mean value will no longer be the simple arithmetic mean, but
+The geocentric places of the celestial body calculated from approximate elements should differ little from the true places, and the differences between them should change only very slowly, so that over a few days they may be regarded as practically constant, or at least their variations may be regarded as proportional to the times. If, therefore, the observations were free of all error, the differences between the places observed at times $t$, $t'$, $t''$, $t'''$ etc. and those computed from the elements, i.\,e. the differences between observed and computed longitudes and latitudes, or between observed and computed right ascensions and declinations, would be practically equal or at least would increase or decrease uniformly and very slowly. Let the observed right ascensions at those times be, e.\,g., $\alpha$, $\alpha'$, $\alpha''$, $\alpha'''$ etc., and the computed ones $\alpha+\delta$, $\alpha'+\delta'$, $\alpha''+\delta''$, $\alpha'''+\delta'''$ etc.; then the differences $\delta$, $\delta'$, $\delta''$, $\delta'''$ etc. will differ from the true deviations due to the elements only insofar as the observations themselves are erroneous: if those deviations can be regarded as constant for all these observations, the quantities $\delta$, $\delta'$, $\delta''$, $\delta'''$ etc. will give as many different determinations of the same magnitude. It will therefore be appropriate to take the arithmetic mean of those determinations as its correct value, insofar as there is no reason to prefer one \SourceLeaf{244}or another. If, however, the individual observations do not appear to merit the same degree of precision, let us suppose that their respective degrees of precision are to be reckoned proportional to the numbers $e$, $e'$, $e''$, $e'''$ etc., i.\,e. that errors inversely proportional to these numbers could have been made in the observations with equal ease; then, according to principles to be given below, the most probable mean value will no longer be the simple arithmetic mean, but
 \[
 =\frac{ee\delta+e'e'\delta'+e''e''\delta''+e'''e'''\delta'''+\text{etc.}}
 {ee+e'e'+e''e''+e'''e'''+\text{etc.}}\mathpunct{\cdot}
 \]
-Taking this mean value $=\Delta$, we may take as the true right ascensions, respectively, $a+\delta-\Delta$, $a'+\delta'-\Delta$, $a''+\delta''-\Delta$, $a'''+\delta'''-\Delta$ etc., and it will then be immaterial which one we use in the computation. If, however, the observations are separated by too great an interval of time, or if sufficiently approximate elements of the orbit are not yet known, so that their deviations cannot be treated as constant for all the observations, it is easy to see that the only difference is that the mean deviation so found must be referred to a certain mean time, rather than assumed to be common to all the observations. This mean time must be derived from the individual times in the same way that $\Delta$ is derived from the individual deviations, and is therefore in general the time
+Taking this mean value $=\Delta$, we may take as the true right ascensions, respectively, $\alpha+\delta-\Delta$, $\alpha'+\delta'-\Delta$, $\alpha''+\delta''-\Delta$, $\alpha'''+\delta'''-\Delta$ etc., and it will then be immaterial which one we use in the computation. If, however, the observations are separated by too great an interval of time, or if sufficiently approximate elements of the orbit are not yet known, so that their deviations cannot be treated as constant for all the observations, it is easy to see that the only difference is that the mean deviation so found must be referred to a certain mean time, rather than assumed to be common to all the observations. This mean time must be derived from the individual times in the same way that $\Delta$ is derived from the individual deviations, and is therefore in general the time
 $\frac{eet+e'e't'+e''e''t''+e'''e'''t'''+\text{etc.}}{ee+e'e'+e''e''+e'''e'''+\text{etc.}}\mathpunct{\cdot}$
 If we wish to attain the utmost precision, we must therefore compute the geocentric place for that same time from the elements and then remove the mean error $\Delta$ from it, to obtain the most accurate position possible: in most cases, however, it will amply suffice to refer the mean error to the observation nearest the mean time. What we have said here about right ascensions applies equally to declinations, or, if preferred, to longitudes and latitudes: it will always be better, however, to compare the right ascensions and declinations computed from the elements directly with those observed; for this gives us not only a quicker computation, especially if we use the methods set out in arts.\ 53---60, but also the advantage that incomplete observations can be used. Moreover, if everything were referred to longitudes and latitudes, an observation made correctly in right ascension and poorly in declination (or the reverse) might be spoiled in both coordinates and so become entirely useless. --- The degree of precision to be assigned to the mean so found will, according to principles to be explained shortly, be $=\surd(ee+e'e'+e''e''+e'''e'''+\text{etc.})$, so that four or nine equally \SourceLeaf{245}accurate observations are required if the mean is to have twice or three times the precision, and so forth.
 
@@ -8559,7 +8560,7 @@ longitude and latitude, or right ascension and declination, denoted separately.
 \begin{center}
 \begin{tabular}{@{}l@{\quad}l@{\quad}l@{\quad}l@{\quad}l@{}}
 \makebox[12.8em][l]{in the first set\hfill .\,.\,.\,.\,.\,.} & $M$, & $M'$, & $M''$ & etc.\\[.3em]
-\makebox[12.8em][l]{in the second set\hfill .\,.\,.\,.\,.} & $M+a$, & $M'+a'$, & $M''+a''$ & etc.\\[.3em]
+\makebox[12.8em][l]{in the second set\hfill .\,.\,.\,.\,.} & $M+\alpha$, & $M'+\alpha'$, & $M''+\alpha''$ & etc.\\[.3em]
 \makebox[12.8em][l]{in the third set\hfill .\,.\,.\,.\,.\,.\,.} & $M+\beta$, & $M'+\beta'$, & $M''+\beta''$ & etc.
 \end{tabular}
 \end{center}
@@ -8574,7 +8575,7 @@ Now, insofar as small changes in the distances $D,D'$ produce proportional
 changes in the individual elements and in the geocentric positions calculated
 from them, we may assume that the geocentric positions calculated from a
 fourth set of elements based on the distances $D+x\delta,D'+y\delta'$ from
-the Earth will be $M+ax+\beta y,M'+a'x+\beta'y,M''+a''x+\beta''y$ etc.,
+the Earth will be $M+\alpha x+\beta y,M'+\alpha'x+\beta'y,M''+\alpha''x+\beta''y$ etc.,
 respectively. Following the preceding investigations, determine $x,y$ so
 that these quantities agree as closely as possible with the corresponding
 $N,N',N''$ etc., taking into account the relative precision of the observations.
@@ -11558,7 +11559,7 @@ Differential formulas for calculating oppositions.
 \(a\) & semimajor axis\\
 \(i\) & inclination of the orbit\\
 \(\AscendingNode\) & node\\
-\(\vartheta\) & heliocentric latitude\\
+\(\varbeta\) & heliocentric latitude\\
 \(\beta\) & geocentric latitude\\[5pt]
 \(n\) & days since the epoch\\
 \(\mathord{7}\) & daily motion
@@ -11578,8 +11579,8 @@ Differential formulas for calculating oppositions.
 \end{aligned}
 \]
 \[
-\frac{\sin\beta\sin(\beta-\vartheta)}{\sin\vartheta}=D,\qquad
-\sin\beta\cos(\beta-\vartheta)\cos\vartheta=\mathrm{E},
+\frac{\sin\beta\sin(\beta-\varbeta)}{\sin\varbeta}=D,\qquad
+\sin\beta\cos(\beta-\varbeta)\cos\varbeta=\mathrm{E},
 \]
 \[
 \frac{Da\operatorname{tang}\varphi\sin v}{r}=F,\qquad
@@ -11605,7 +11606,7 @@ Example. Opposition of Pallas in 1807.
 \(e=0{,}24476\) & \(\lambda=223\quad37\quad25\)\\
 \(\varphi=14^{0}\,10^{\prime}\,4^{\prime\prime}\) & \(\lambda^{\prime}=223\quad37\quad28]\)\\
 \(\tilde\omega=121\quad8\quad59\) & \(\beta=42\quad11\quad28\)\\
-\(\AscendingNode=172\quad32\quad24\) & \(\vartheta=28\quad14\quad51\)\\
+\(\AscendingNode=172\quad32\quad24\) & \(\varbeta=28\quad14\quad51\)\\
 \(i=34\quad37\quad32]\) &
 \end{tabular}
 \end{center}
@@ -11636,8 +11637,8 @@ the calculation gives:]
 \GaussNewcommand{\arraystretch}{1.4}
 \begin{tabular}{@{}lr@{}}
 \(\sin\beta\) . . . . . . & \(9{,}82712\)\\
-\(\sin(\beta-\vartheta)\) . . & \(9{,}38195\)\\
-\(\mathrm{C}\log\sin\vartheta\) . & \(0{,}32488\)\\
+\(\sin(\beta-\varbeta)\) . . & \(9{,}38195\)\\
+\(\mathrm{C}\log\sin\varbeta\) . & \(0{,}32488\)\\
 \hline
 \(D\) . . . . . . . . & \(9{,}53395\)\\
 \(\dfrac{2}{3\mathord{7}}\) . . . . . . . . & \(2{,}25167\)\\[4pt]
@@ -11654,8 +11655,8 @@ the calculation gives:]
 \GaussNewcommand{\arraystretch}{1.4}
 \begin{tabular}{@{}lr@{}}
 \(\sin\beta\) . . . . . . & \(9{,}82712\)\\
-\(\cos(\beta-\vartheta)\) . . & \(9{,}98701\)\\
-\(\cos\vartheta\) . . . . . . & \(9{,}94493\)\\
+\(\cos(\beta-\varbeta)\) . . & \(9{,}98701\)\\
+\(\cos\varbeta\) . . . . . . & \(9{,}94493\)\\
 \hline
 \(\mathrm{E}\) . . . . . . . . & \(9{,}75906\)\\
 \(\operatorname{tang}(\lambda^{\prime}-\AscendingNode)\)  & \(0{,}09293\)\\
@@ -12422,17 +12423,17 @@ hence]
 \[
 \begin{gathered}
 \begin{aligned}
-2k(t'-t)=\rho\BareRoot{(r'+r)}\,.\bigl\{1&-\tfrac1{24}a-\tfrac1{128}aa-\tfrac3{1024}a^3\\
-&-\bigl[\tfrac{143}{98304}a^4\bigr]\mathrm{etc.}\bigr\}
+2k(t'-t)=\rho\BareRoot{(r'+r)}\,.\bigl\{1&-\tfrac1{24}\alpha-\tfrac1{128}\alpha\alpha-\tfrac3{1024}\alpha^3\\
+&-\bigl[\tfrac{143}{98304}\alpha^4\bigr]\mathrm{etc.}\bigr\}
 \end{aligned}\\
-\frac{\mathrm{Sector}}{\mathrm{Triangle}}=1+\tfrac13a+\tfrac14aa+\tfrac5{24}a^3+\tfrac{35}{192}a^4+\mathrm{etc.},
+\frac{\mathrm{Sector}}{\mathrm{Triangle}}=1+\tfrac13\alpha+\tfrac14\alpha\alpha+\tfrac5{24}\alpha^3+\tfrac{35}{192}\alpha^4+\mathrm{etc.},
 \end{gathered}
 \]
-where \(a=\dfrac{\rho\rho}{(r'+r)^2}\ [=\sin\varphi^2].\)
+where \(\alpha=\dfrac{\rho\rho}{(r'+r)^2}\ [=\sin\varphi^2].\)
 
 If we set \(\dfrac{4kk(t'-t)^2}{(r'+r)^3}=\beta,\) we obtain
 \[
-\beta=a-\tfrac1{12}aa-\tfrac1{72}a^3-\tfrac1{192}a^4-\tfrac1{384}a^5-\mathrm{etc.}
+\beta=\alpha-\tfrac1{12}\alpha\alpha-\tfrac1{72}\alpha^3-\tfrac1{192}\alpha^4-\tfrac1{384}\alpha^5-\mathrm{etc.}
 \]
 Consequently,
 \[
@@ -12442,7 +12443,7 @@ Consequently,
 
 [The series above in the expression for \(2k(t'-t)\) can be approximated very closely by]
 \[
-\BareRoot[10]{(1-\tfrac5{12}a)}.
+\BareRoot[10]{(1-\tfrac5{12}\alpha)}.
 \]
 \begin{center}\rule{.3\linewidth}{.4pt}\end{center}
 
@@ -16292,7 +16293,7 @@ where \(v\) is the true longitude of {\GaussGlyph{26B3}{GaussCeres.pdf}} in its 
 \]
 \SourceLeaf{409}Hence
 \[
-\frac{1}{\mathfrak{R}^{3}}=\frac{1}{(rr+r'r'-2rr'\cos b\cos(D+\varepsilon'-\alpha))^{\frac{8}{2}}}\mathpunct{\cdot}
+\frac{1}{\mathfrak{R}^{3}}=\frac{1}{(rr+r'r'-2rr'\cos b\cos(D+\varepsilon'-\alpha))^{\frac{3}{2}}}\mathpunct{\cdot}
 \]
 
 We can expand this expression into the series
@@ -16500,7 +16501,7 @@ M'&\log r'&\varepsilon'&\log r'\cos3\varepsilon'&\log(\mp r'\sin3\varepsilon')\\
 \[
 \begin{array}{r|l|l}
 M'\rule[-18pt]{0pt}{18pt}&\begin{gathered}r'\cos3\varepsilon'\\\left\{\begin{aligned}&\mathrm{const.}\,r\cos2\alpha.\,Q''\sin(3D+\text{\GaussGlyph{26B3}{GaussCeres.pdf}}-\AscendingNode)\\&-\mathrm{const.}\,r\sin2\alpha.\,Q''\cos(3D+\text{\GaussGlyph{26B3}{GaussCeres.pdf}}-\AscendingNode)\end{aligned}\right\}\end{gathered}&\begin{gathered}\mp r'\sin3\varepsilon'\\\left\{\begin{aligned}&\mathrm{const.}\,r\cos2\alpha.\,Q''\cos(3D+\text{\GaussGlyph{26B3}{GaussCeres.pdf}}-\AscendingNode)\\&+\mathrm{const.}\,r\sin2\alpha.\,Q''\sin(3D+\text{\GaussGlyph{26B3}{GaussCeres.pdf}}-\AscendingNode)\end{aligned}\right\}\end{gathered}\\[1.2pt]\hline
-\pm18^{0}&\begin{aligned}&6{,}4862\sin(3D+\text{\GaussGlyph{26B3}{GaussCeres.pdf}}-\AscendingNode)\\&+2{,}0419\sin(3D+\text{\GaussGlyph{26B3}{GaussCeres.pdf}}-\AscendingNode+M)\end{aligned}&\begin{aligned}&0{,}5491\cos(3D+\text{\GaussGlyph{26B3}{GaussCeres.pdf}}-\AscendingNode)\\&+0{,}1729\cos(3D+\text{\GaussGlyph{26B3}{GaussCeres.pdf}}-\AscendingNode+M\end{aligned}\\[4pt]
+\pm18^{0}&\begin{aligned}&6{,}4862\sin(3D+\text{\GaussGlyph{26B3}{GaussCeres.pdf}}-\AscendingNode)\\&+2{,}0419\sin(3D+\text{\GaussGlyph{26B3}{GaussCeres.pdf}}-\AscendingNode+M)\end{aligned}&\begin{aligned}&0{,}5491\cos(3D+\text{\GaussGlyph{26B3}{GaussCeres.pdf}}-\AscendingNode)\\&+0{,}1729\cos(3D+\text{\GaussGlyph{26B3}{GaussCeres.pdf}}-\AscendingNode+M)\end{aligned}\\[4pt]
 \pm54^{0}&\begin{aligned}&6{,}8854\quad\text{»}\\&+2{,}1787\quad\text{»}\end{aligned}&\begin{aligned}&1{,}5802\quad\text{»}\\&+0{,}4999\quad\text{»}\end{aligned}\\[4pt]
 \pm90^{0}&\begin{aligned}&7{,}8147\quad\text{»}\\&+2{,}4961\quad\text{»}\end{aligned}&\begin{aligned}&2{,}3197\quad\text{»}\\&+0{,}7410\quad\text{»}\end{aligned}\\[4pt]
 \pm126^{0}&\begin{aligned}&9{,}2768\quad\text{»}\\&+2{,}9945\quad\text{»}\end{aligned}&\begin{aligned}&2{,}2910\quad\text{»}\\&+0{,}7396\quad\text{»}\end{aligned}\\[4pt]
@@ -16973,7 +16974,7 @@ Sum of the squares \(=525\), which by a slight refinement can be reduced further
 \begin{center}
 \begingroup\small\setlength{\tabcolsep}{5pt}
 \begin{tabular}{@{}lrrrr@{}}
-&\multicolumn{2}{c}{Old mass of Jupiter \(\left[\frac{1}{1067{,}09}\right]\)}&\multicolumn{2}{c}{Mass of Jupiter increased by \(\frac{1}{64}\)}\\[3pt]
+&\multicolumn{2}{c}{Old mass of Jupiter \(\left[\frac{1}{1067{,}09}\right]\)}&\multicolumn{2}{c}{Mass of Jupiter increased by \(\frac{1}{54}\)}\\[3pt]
 &\multicolumn{1}{c}{Mean long.}&\multicolumn{1}{c}{Hel. lat.}&\multicolumn{1}{c}{Mean long.}&\multicolumn{1}{c}{Hel. lat.}\\
 I.&\(-2''{,}6\)&\(-5''{,}1\)&\(+4''{,}4\)&\(-3''{,}0\)\\
 II.&\(-11{,}2\)&\(-12{,}2\)&\(+1{,}8\)&\(-8{,}5\)\\
@@ -18102,7 +18103,7 @@ and we have
 \begin{gathered}
 \rho=\BareRoot{((X'-X)^2+(Y'-Y)^2+Z'Z')}\\[4pt]
 \begin{aligned}
-\dfrac{R}{\mu}&=\dfrac{X'-X}{\rho^3}-\dfrac{X'}{r'^2}\\
+\dfrac{R}{\mu}&=\dfrac{X'-X}{\rho^3}-\dfrac{X'}{r'^3}\\
 \dfrac{S}{\mu}&=\dfrac{Y'-Y}{\rho^3}-\dfrac{Y'}{r'^3}\\
 \dfrac{W}{\mu}&=\dfrac{Z'}{\rho^3}-\dfrac{Z'}{r'^3}\mathpunct{\cdot}
 \end{aligned}
@@ -18353,22 +18354,22 @@ Q=Q^0&{}+\Delta a\cdot\left(\frac{\mathrm{d}Q^0}{\mathrm{d}a}\right)&&{}+\Delta 
 Let us first consider the periodic function \(\mathrm{X}\) of a single variable \(x\) and suppose that
 \[
 \begin{aligned}
-\mathrm{X}={}&a+a'\cos x+a''\cos2x+a'''\cos3x+\text{etc.}\\
+\mathrm{X}={}&\alpha+\alpha'\cos x+\alpha''\cos2x+\alpha'''\cos3x+\text{etc.}\\
 &{}+\beta'\sin x+\beta''\sin2x+\beta'''\sin3x+\text{etc.}
 \end{aligned}
 \]
-\noindent\SourceLeaf{476}We then have \(a=\frac{\int\mathrm{X}\mathrm{d}x}{2\pi}\), where the integral is taken from \(x=0\) to \(x=2\pi\). Indeed, indefinite integration gives
+\noindent\SourceLeaf{476}We then have \(\alpha=\frac{\int\mathrm{X}\mathrm{d}x}{2\pi}\), where the integral is taken from \(x=0\) to \(x=2\pi\). Indeed, indefinite integration gives
 \[
 \begin{aligned}
-\int\mathrm{X}\mathrm{d}x={}&\text{Const.}+ax+a'\sin x+\tfrac12a''\sin2x+\tfrac13a'''\sin3x+\text{etc.}\\
+\int\mathrm{X}\mathrm{d}x={}&\text{Const.}+\alpha x+\alpha'\sin x+\tfrac12\alpha''\sin2x+\tfrac13\alpha'''\sin3x+\text{etc.}\\
 &{}-\beta'\cos x-\tfrac12\beta''\cos2x-\tfrac13\beta'''\cos3x-\text{etc.}
 \end{aligned}
 \]
-\noindent and since all terms except \(ax\) have the same value at \(x=0\) as at \(x=2\pi\), the value of the integral between these limits is \(2\pi a\). In the same way we obtain
+\noindent and since all terms except \(\alpha x\) have the same value at \(x=0\) as at \(x=2\pi\), the value of the integral between these limits is \(2\pi \alpha\). In the same way we obtain
 \[
 \setlength{\arraycolsep}{4pt}
 \begin{array}{lll}
-a'=\dfrac{\int\mathrm{X}\cos x\mathrm{d}x}{\pi},&a''=\dfrac{\int\mathrm{X}\cos2x\mathrm{d}x}{\pi},&a'''=\dfrac{\int\mathrm{X}\cos3x\mathrm{d}x}{\pi}\quad\text{etc.}\\[4pt]
+\alpha'=\dfrac{\int\mathrm{X}\cos x\mathrm{d}x}{\pi},&\alpha''=\dfrac{\int\mathrm{X}\cos2x\mathrm{d}x}{\pi},&\alpha'''=\dfrac{\int\mathrm{X}\cos3x\mathrm{d}x}{\pi}\quad\text{etc.}\\[4pt]
 \beta'=\dfrac{\int\mathrm{X}\sin x\mathrm{d}x}{\pi},&\beta''=\dfrac{\int\mathrm{X}\sin2x\mathrm{d}x}{\pi},&\beta'''=\dfrac{\int\mathrm{X}\sin3x\mathrm{d}x}{\pi}\quad\text{etc.}
 \end{array}
 \]
@@ -18384,17 +18385,17 @@ a'=\dfrac{\int\mathrm{X}\cos x\mathrm{d}x}{\pi},&a''=\dfrac{\int\mathrm{X}\cos2x
 \noindent\hspace*{\parindent}We have just proved that \textit{if there exists} a series
 \[
 \begin{aligned}
-&a+a'\cos x+a''\cos2x+a'''\cos3x+\text{etc.}\\
+&\alpha+\alpha'\cos x+\alpha''\cos2x+\alpha'''\cos3x+\text{etc.}\\
 &\quad{}+\beta'\sin x+\beta''\sin2x+\beta'''\sin3x+\text{etc.,}
 \end{aligned}
 \]
-\noindent equal to the function \(\mathrm{X}\), the coefficients \(a\), \(a'\), \(\beta'\), \(a''\), \(\beta''\) etc. will conform to the stated formulas. But since the general possibility of such an expansion might seem doubtful, it will be appropriate to consider the converse theorem separately as well.
+\noindent equal to the function \(\mathrm{X}\), the coefficients \(\alpha\), \(\alpha'\), \(\beta'\), \(\alpha''\), \(\beta''\) etc. will conform to the stated formulas. But since the general possibility of such an expansion might seem doubtful, it will be appropriate to consider the converse theorem separately as well.
 \par
 Suppose, then, that \(\mathrm{f}x\) denotes a function of \(x\), whether periodic or not, whose value always remains \textit{finite} while \(x\) lies between \(0\) and \(2\pi\). Taking the integrals from \(x=0\) to \(x=2\pi\), let
 \[
 \begin{gathered}
-\int\mathrm{f}x.\mathrm{d}x=2\pi a,\quad\int\mathrm{f}x.\cos x.\mathrm{d}x=\pi a',\\[3pt]
-\int\mathrm{f}x.\cos2x.\mathrm{d}x=\pi a'',\quad\int\mathrm{f}x.\cos3x.\mathrm{d}x=\pi a'''\text{etc.}\\[3pt]
+\int\mathrm{f}x.\mathrm{d}x=2\pi \alpha,\quad\int\mathrm{f}x.\cos x.\mathrm{d}x=\pi \alpha',\\[3pt]
+\int\mathrm{f}x.\cos2x.\mathrm{d}x=\pi \alpha'',\quad\int\mathrm{f}x.\cos3x.\mathrm{d}x=\pi \alpha'''\text{etc.}\\[3pt]
 \int\mathrm{f}x.\sin x.\mathrm{d}x=\pi\beta',\quad\int\mathrm{f}x.\sin2x.\mathrm{d}x=\pi\beta'',\\[3pt]
 \int\mathrm{f}x.\sin3x.\mathrm{d}x=\pi\beta'''\text{etc.}
 \end{gathered}
@@ -18402,7 +18403,7 @@ Suppose, then, that \(\mathrm{f}x\) denotes a function of \(x\), whether periodi
 \noindent and let us seek to determine the value of the series
 \[
 \tag*{(T)}\begin{aligned}
-&a+a'\cos t+a''\cos2t+a'''\cos3t+\text{etc.}\\
+&\alpha+\alpha'\cos t+\alpha''\cos2t+\alpha'''\cos3t+\text{etc.}\\
 &\quad{}+\beta'\sin t+\beta''\sin2t+\beta'''\sin3t+\text{etc.}
 \end{aligned}
 \]
@@ -18411,7 +18412,7 @@ Suppose, then, that \(\mathrm{f}x\) denotes a function of \(x\), whether periodi
 Let us first consider the more general series
 \[
 \tag*{(U)}\begin{aligned}
-&a+a'\tfrac{1-e}{1+e}\cos t+a''\left(\tfrac{1-e}{1+e}\right)^2\cos2t+a'''\left(\tfrac{1-e}{1+e}\right)^3\cos3t+\text{etc.}\\[3pt]
+&\alpha+\alpha'\tfrac{1-e}{1+e}\cos t+\alpha''\left(\tfrac{1-e}{1+e}\right)^2\cos2t+\alpha'''\left(\tfrac{1-e}{1+e}\right)^3\cos3t+\text{etc.}\\[3pt]
 &\quad{}+\beta'\tfrac{1-e}{1+e}\sin t+\beta''\left(\tfrac{1-e}{1+e}\right)^2\sin2t+\beta'''\left(\tfrac{1-e}{1+e}\right)^3\sin3t+\text{etc.}
 \end{aligned}
 \]
@@ -20705,7 +20706,7 @@ Inclination of the two orbits \(\VSixPoint\VSixPoint\VSixPoint\VSixPoint\VSixPoi
 \(22\) & \(30\) &  & \(+4{,}203\) & \(+3{,}586\) &  & \(+3{,}780\) & \(+4{,}391\) &  & \(+8{,}731\) & \(+11{,}852\) & \(+13{,}009\) & \(+11{,}482\) & \(+10{,}610\)\\[2pt]
 \(30\) & \(0\) & \(+8{,}672\) & \(+6{,}244\) & \(+5{,}575\) & \(+5{,}432\) & \(+5{,}466\) & \(+6{,}129\) & \(+7{,}871\) & \(+10{,}681\) & \(+13{,}306\) & \(+12{,}524\) & \(+9{,}533\) & \(+10{,}293\)\\
 \(37\) & \(30\) &  & \(+7{,}877\) & \(+7{,}307\) &  & \(+7{,}071\) & \(+7{,}812\) &  & \(+12{,}407\) & \(+13{,}949\) & \(+9{,}838\) & \(+5{,}339\) & \(+8{,}945\)\\
-\(45\) & \(0\) & \(+9{,}309\) & \(+8{,}937\) & \(+8{,}677\) & \(+8{,}491\) & \(+8{,}550\) & \(+9{,}395\) & \(+11{,}330\) & \(+13{,}722\) & \(+13{,}169\) & \(+3{,}448\) & \(-1{,}668\) & \(+6{,}474\)\\
+\(45\) & \(0\) & \(+9{,}[526]\) & \(+8{,}937\) & \(+8{,}677\) & \(+8{,}491\) & \(+8{,}550\) & \(+9{,}395\) & \(+11{,}330\) & \(+13{,}722\) & \(+13{,}169\) & \(+3{,}448\) & \(-1{,}668\) & \(+6{,}474\)\\
 \(52\) & \(30\) &  & \(+9{,}241\) & \(+9{,}566\) &  & \(+9{,}848\) & \(+10{,}815\) &  & \(+14{,}330\) & \(+9{,}893\) & \(-8{,}908\) & \(-11{,}544\) & \(+2{,}978\)\\[2pt]
 \(60\) & \(0\) & \(+6{,}547\) & \(+8{,}585\) & \(+9{,}834\) & \(+10{,}416\) & \(+10{,}898\) & \(+11{,}994\) & \(+13{,}714\) & \(+13{,}768\) & \(+2{,}222\) & \(-30{,}028\) & \(-22{,}992\) & \(-1{,}145\)\\
 \(67\) & \(30\) &  & \(+6{,}755\) & \(+9{,}317\) &  & \(+11{,}617\) & \(+12{,}822\) &  & \(+11{,}259\) & \(-13{,}081\) & \(-63{,}925\) & \(-32{,}729\) & \(-5{,}166\)\\
@@ -20770,7 +20771,7 @@ Inclination of the two orbits \(\VSixPoint\VSixPoint\VSixPoint\VSixPoint\VSixPoi
 \(0^0\) & \(0'\) & \(-19\overset{\prime\prime}{,}423\) & \(-19\overset{\prime\prime}{,}082\) & \(-19\overset{\prime\prime}{,}729\) & \(-24\overset{\prime\prime}{,}990\) & \(-31\overset{\prime\prime}{,}567\) & \(-35\overset{\prime\prime}{,}737\) & \(-35\overset{\prime\prime}{,}618\) & \(-31\overset{\prime\prime}{,}127\) & \(-23\overset{\prime\prime}{,}278\) & \(-13\overset{\prime\prime}{,}768\) & \(-7\overset{\prime\prime}{,}577\) & \(-12\overset{\prime\prime}{,}509\)\\
 \(7\) & \(30\) &  & \(-18{,}866\) & \(-20{,}658\) &  & \(-31{,}951\) & \(-35{,}168\) &  & \(-28{,}132\) & \(-18{,}534\) & \(-6{,}650\) & \(+0{,}621\) & \(-7{,}240\)\\
 \(15\) & \(0\) & \(-13{,}846\) & \(-17{,}540\) & \(-20{,}411\) & \(-25{,}807\) & \(-31{,}186\) & \(-33{,}497\) & \(-31{,}104\) & \(-23{,}789\) & \(-11{,}924\) & \(+3{,}221\) & \(+11{,}578\) & \(-0{,}411\)\\
-\(22\) & \(30\) &  & \(-15{,}066\) & \(-18{,}911\) &  & \(-29{,}234\) & \(-30{,}677\) &  & \(-18{,}002\) & \(+3{,}070\) & \(+16{,}504\) & \(+25{,}538\) & \(+7{,}785\)\\[2pt]
+\(22\) & \(30\) &  & \(-15{,}066\) & \(-18{,}911\) &  & \(-29{,}234\) & \(-30{,}677\) &  & \(-18{,}002\) & \([-]3{,}070\) & \(+16{,}504\) & \(+25{,}538\) & \(+7{,}785\)\\[2pt]
 \(30\) & \(0\) & \(-3{,}978\) & \(-11{,}441\) & \(-16{,}099\) & \(-21{,}599\) & \(-26{,}053\) & \(-26{,}642\) & \(-21{,}646\) & \(-10{,}314\) & \(+8{,}497\) & \(+33{,}992\) & \(+42{,}477\) & \(+16{,}902\)\\
 \(37\) & \(30\) &  & \(-6{,}699\) & \(-11{,}930\) &  & \(-21{,}599\) & \(-21{,}330\) &  & \(-0{,}743\) & \(+23{,}346\) & \(+56{,}567\) & \(+61{,}600\) & \(+26{,}124\)\\
 \(45\) & \(0\) & \(+8{,}384\) & \(-0{,}919\) & \(-6{,}373\) & \(-11{,}981\) & \(-15{,}835\) & \(-14{,}694\) & \(-6{,}397\) & \(+11{,}018\) & \(+42{,}080\) & \(+84{,}646\) & \(+80{,}652\) & \(+34{,}209\)\\
@@ -20918,8 +20919,8 @@ the second those for \(T_1, V_1, W_1\), and\,so\,on.
 \raisebox{0pt}[\dimexpr\height+1.5pt\relax]{\shortstack{Coefficient\\of:}} & \(M=0^0\) & \(M=30^0\) & \(M=60^0\) & \(M=90^0\) & \(M=120^0\) & \(M=150^0\) & \(M=180^0\) & \(M=210^0\) & \(M=240^0\) & \(M=270^0\) & \(M=300^0\) & \(M=330^0\)\\
 \hline
 \endhead
-\textemdash & \(-1\overset{\prime\prime}{,}002\) & \(-5\overset{\prime\prime}{,}204\) & \(-3\overset{\prime\prime}{,}414\) & \(+0\overset{\prime\prime}{,}646\) & \(+2\overset{\prime\prime}{,}725\) & \(+2\overset{\prime\prime}{,}989\) & \(+1\overset{\prime\prime}{,}447\) & \(-2\overset{\prime\prime}{,}982\) & \(-9\overset{\prime\prime}{,}012\) & \(-9\overset{\prime\prime}{,}012\) & \(-2\overset{\prime\prime}{,}688\) & \(+0\overset{\prime\prime}{,}777\)\\
-\(\cos(M'-M)\) & \(-0{,}552\) & \(+2{,}565\) & \(+1{,}476\) & \(-2{,}596\) & \(-4{,}844\) & \(-4{,}955\) & \(-2{,}857\) & \(-0{,}629\) & \(+0{,}821\) & \(-1{,}544\) & \(-0{,}396\) & \(+0{,}034\)\\
+\textemdash & \(-1\overset{\prime\prime}{,}002\) & \(-5\overset{\prime\prime}{,}204\) & \(-3\overset{\prime\prime}{,}414\) & \(+0\overset{\prime\prime}{,}646\) & \(+2\overset{\prime\prime}{,}725\) & \(+2\overset{\prime\prime}{,}989\) & \(+1\overset{\prime\prime}{,}447\) & \(-2\overset{\prime\prime}{,}982\) & \(-9\overset{\prime\prime}{,}012\) & \(-9\overset{\prime\prime}{,}012\) & \(-2\overset{\prime\prime}{,}688\) & \(+0\overset{\prime\prime}{,}7[15]\)\\
+\(\cos(M'-M)\) & \(-0{,}552\) & \(+2{,}565\) & \(+1{,}476\) & \(-2{,}596\) & \(-4{,}844\) & \(-4{,}955\) & \(-2{,}857\) & \([+]0{,}629\) & \(+0{,}821\) & \(-1{,}544\) & \(-0{,}396\) & \(+0{,}034\)\\
 \(\cos 2(M'-M)\) & \(+5{,}853\) & \(+3{,}521\) & \(+1{,}293\) & \(+1{,}278\) & \(+2{,}102\) & \(+3{,}341\) & \(+6{,}038\) & \(+13{,}739\) & \(+25{,}354\) & \(+23{,}074\) & \(+11{,}137\) & \(+6{,}859\)\\
 \(\cos 3(M'-M)\) & \(-2{,}734\) & \(-5{,}668\) & \(-4{,}337\) & \(-2{,}635\) & \(-2{,}539\) & \(-3{,}761\) & \(-6{,}498\) & \(-9{,}737\) & \(-2{,}275\) & \(+8{,}138\) & \(+6{,}129\) & \(+1{,}310\)\\
 \(\cos 4(M'-M)\) & \(-0{,}589\) & \(+2{,}039\) & \(+2{,}696\) & \(+1{,}891\) & \(+1{,}717\) & \(+2{,}113\) & \(+1{,}969\) & \(-3{,}212\) & \(-15{,}339\) & \(-11{,}396\) & \(-2{,}542\) & \(-1{,}349\)\\
@@ -20983,7 +20984,7 @@ the second those for \(T_1, V_1, W_1\), and\,so\,on.
 \(\sin 7(M'-M)\) & \(-0{,}136\) & \(+0{,}274\) & \(+0{,}322\) & \(+0{,}139\) & \(+0{,}488\) & \(+2{,}151\) & \(+1{,}458\) & \(-11{,}296\) & \(-0{,}865\) & \(+7{,}393\) & \(+2{,}478\) & \(+0{,}315\)\\
 \(\sin 8(M'-M)\) & \(+0{,}009\) & \(-0{,}021\) & \(-0{,}226\) & \(-0{,}233\) & \(-0{,}442\) & \(-0{,}851\) & \(+2{,}038\) & \(+3{,}956\) & \(-10{,}739\) & \(-3{,}485\) & \(+0{,}378\) & \(-0{,}044\)\\
 \(\sin 9(M'-M)\) & \(+0{,}015\) & \(-0{,}036\) & \(+0{,}075\) & \(+0{,}128\) & \(+0{,}197\) & \(+0{,}019\) & \(-1{,}701\) & \(+3{,}246\) & \(+1{,}249\) & \(-3{,}892\) & \(-0{,}614\) & \(-0{,}057\)\\
-\(\sin 10(M'-M)\) & \(-0{,}003\) & \(+0{,}017\) & \(-0{,}004\) & \(-0{,}042\) & \(-0{,}041\) & \(+0{,}207\) & \(+0{,}325\) & \(-3{,}048\) & \(+5{,}039\) & \(+0{,}860\) & \(-0{,}288\) & \(-0{,}002\)\\
+\(\sin 10(M'-M)\) & \(-0{,}003\) & \(+0{,}017\) & \(-0{,}004\) & \(-0{,}042\) & \(-0{,}041\) & \(+0{,}207\) & \(+0{,}325\) & \(-3{,}048\) & \(+5{,}039\) & \(+0{,}[780]\) & \(-0{,}288\) & \(-0{,}002\)\\
 \(\sin 11(M'-M)\) & \(-0{,}002\) & \(-0{,}007\) & \(-0{,}010\) & \(+0{,}009\) & \(-0{,}012\) & \(-0{,}145\) & \(+0{,}269\) & \(-0{,}097\) & \(-0{,}976\) & \(+1{,}815\) & \(+0{,}092\) & \(+0{,}009\)\\
 \(\sin 12(M'-M)\) &  & \(+0{,}002\) & \(+0{,}008\) &  & \(+0{,}014\) & \(+0{,}049\) &  & \(+1{,}322\) & \(-2{,}293\) & \(+0{,}003\) & \(+0{,}110\) & \(+0{,}001\)\\
 \end{longtable}
@@ -20994,17 +20995,17 @@ the second those for \(T_1, V_1, W_1\), and\,so\,on.
 \raisebox{0pt}[\dimexpr\height+1.5pt\relax]{\shortstack{Coefficient\\of:}} & \(M=0^0\) & \(M=30^0\) & \(M=60^0\) & \(M=90^0\) & \(M=120^0\) & \(M=150^0\) & \(M=180^0\) & \(M=210^0\) & \(M=240^0\) & \(M=270^0\) & \(M=300^0\) & \(M=330^0\)\\
 \hline
 \endhead
-\textemdash & \(+10{,}983\) & \(+1{,}714\) & \(-13{,}648\) & \(-23{,}980\) & \(-29{,}309\) & \(-32{,}030\) & \(-36{,}142\) & \(-35{,}049\) & \(-20{,}078\) & \(+8{,}632\) & \(+16{,}803\) & \(+14{,}757\)\\
+\textemdash & \(+10{,}983\) & \(+1{,}714\) & \(-13{,}648\) & \(-23{,}980\) & \(-29{,}309\) & \(-3[3]{,}0[72]\) & \(-36{,}142\) & \(-35{,}049\) & \(-20{,}078\) & \(+8{,}632\) & \(+16{,}803\) & \(+14{,}757\)\\
 \(\cos(M'-M)\) & \(-2{,}092\) & \(+0{,}899\) & \(+11{,}026\) & \(+16{,}136\) & \(+19{,}671\) & \(+24{,}501\) & \(+24{,}756\) & \(+15{,}198\) & \(-3{,}029\) & \(-2{,}309\) & \(+5{,}297\) & \(+2{,}814\)\\
 \(\cos 2(M'-M)\) & \(-15{,}261\) & \(-18{,}081\) & \(-17{,}678\) & \(-10{,}501\) & \(+1{,}697\) & \(+19{,}009\) & \(+41{,}762\) & \(+58{,}266\) & \(+31{,}817\) & \(-22{,}304\) & \(-27{,}324\) & \(-17{,}354\)\\
 \(\cos 3(M'-M)\) & \(+1{,}536\) & \(+2{,}860\) & \(+0{,}012\) & \(-4{,}166\) & \(-11{,}666\) & \(-24{,}076\) & \(-32{,}958\) & \(-14{,}633\) & \(+29{,}831\) & \(+20{,}678\) & \(-1{,}787\) & \(-2{,}003\)\\
 \(\cos 4(M'-M)\) & \(+1{,}904\) & \(+1{,}599\) & \(+3{,}526\) & \(+5{,}578\) & \(+8{,}783\) & \(+12{,}037\) & \(+3{,}451\) & \(-25{,}779\) & \(-21{,}032\) & \(+16{,}609\) & \(+10{,}185\) & \(+3{,}427\)\\
 \(\cos 5(M'-M)\) & \(-0{,}509\) & \(-1{,}291\) & \(-2{,}166\) & \(-2{,}850\) & \(-3{,}538\) & \(-1{,}626\) & \(+11{,}064\) & \(+17{,}611\) & \(-15{,}513\) & \(-7{,}610\) & \(+3{,}581\) & \(+0{,}931\)\\
-\(\cos 6(M'-M)\) & \(-0{,}165\) & \(+0{,}322\) & \(+0{,}650\) & \(+0{,}796\) & \(+0{,}525\) & \(+2{,}182\) & \(-7{,}561\) & \(+4{,}645\) & \(+12{,}020\) & \(-9{,}309\) & \(-2{,}149\) & \(-0{,}446\)\\
+\(\cos 6(M'-M)\) & \(-0{,}165\) & \(+0{,}322\) & \(+0{,}650\) & \(+0{,}796\) & \(+0{,}525\) & \([-]2{,}182\) & \(-7{,}561\) & \(+4{,}645\) & \(+12{,}020\) & \(-9{,}309\) & \(-2{,}149\) & \(-0{,}446\)\\
 \(\cos 7(M'-M)\) & \(+0{,}082\) & \(+0{,}062\) & \(+0{,}007\) & \(+0{,}015\) & \(+0{,}392\) & \(+1{,}939\) & \(+1{,}846\) & \(-9{,}757\) & \(+7{,}114\) & \(+1{,}821\) & \(-1{,}710\) & \(-0{,}224\)\\
-\(\cos 8(M'-M)\) & \(+0{,}007\) & \(-0{,}077\) & \(-0{,}120\) & \(-0{,}153\) & \(-0{,}374\) & \(-0{,}755\) & \(+1{,}984\) & \(+1{,}946\) & \(-6{,}382\) & \(+4{,}495\) & \(+0{,}143\) & \(+0{,}033\)\\
+\(\cos 8(M'-M)\) & \(+0{,}007\) & \(-0{,}077\) & \(-0{,}120\) & \(-0{,}153\) & \(-0{,}374\) & \(-0{,}755\) & \(+1{,}984\) & \(+1{,}946\) & \(-6{,}382\) & \(+4{,}495\) & \(+0{,}143\) & \(+0{,}038\)\\
 \(\cos 9(M'-M)\) & \(-0{,}011\) & \(+0{,}025\) & \(+0{,}069\) & \(+0{,}094\) & \(+0{,}172\) & \(+0{,}012\) & \(-1{,}632\) & \(+3{,}399\) & \(-3{,}029\) & \(+0{,}007\) & \(+0{,}538\) & \(+0{,}042\)\\
-\(\cos 10(M'-M)\) & \(+0{,}001\) & \(+0{,}001\) & \(-0{,}020\) & \(-0{,}030\) & \(-0{,}040\) & \(+0{,}183\) & \(+0{,}325\) & \(-2{,}211\) & \(+3{,}249\) & \(-1{,}934\) & \(-0{,}114\) & \(+0{,}001\)\\
+\(\cos 10(M'-M)\) & \(+0{,}001\) & \(+0{,}001\) & \(-0{,}020\) & \(-0{,}030\) & \(-0{,}040\) & \(+0{,}183\) & \(+0{,}325\) & \(-2{,}211\) & \(+3{,}249\) & \(-1{,}934\) & \([+]0{,}11[1]\) & \(+0{,}001\)\\
 \(\cos 11(M'-M)\) & \(-0{,}006\) & \(-0{,}004\) & \(+0{,}000\) & \(+0{,}000\) & \(+0{,}006\) & \(-0{,}128\) & \(-0{,}487\) & \(-0{,}534\) & \(+1{,}211\) & \(-0{,}352\) & \(-0{,}120\) & \(-0{,}007\)\\
 \(\cos 12(M'-M)\) & \(-0{,}001\) & \(+0{,}002\) & \(+0{,}003\) & \(+0{,}003\) & \(+0{,}012\) & \(+0{,}040\) & \(-0{,}295\) & \(+1{,}138\) & \(-1{,}602\) & \(+0{,}746\) & \(-0{,}068\) & \(-0{,}001\)\\
 \noalign{\vskip4pt}
@@ -21012,7 +21013,7 @@ the second those for \(T_1, V_1, W_1\), and\,so\,on.
 \(\sin 2(M'-M)\) & \(-3{,}096\) & \(+2{,}112\) & \(+18{,}334\) & \(+30{,}569\) & \(+36{,}725\) & \(+38{,}280\) & \(+30{,}297\) & \(+2{,}555\) & \(-35{,}064\) & \(-26{,}766\) & \(-3{,}748\) & \(-0{,}363\)\\
 \(\sin 3(M'-M)\) & \(-5{,}763\) & \(-6{,}590\) & \(-10{,}691\) & \(-13{,}695\) & \(-14{,}506\) & \(-8{,}266\) & \(+13{,}419\) & \(+42{,}872\) & \(+27{,}197\) & \(-20{,}401\) & \(-18{,}373\) & \(-8{,}495\)\\
 \(\sin 4(M'-M)\) & \(+1{,}021\) & \(+2{,}701\) & \(+3{,}489\) & \(+3{,}364\) & \(+1{,}417\) & \(-6{,}647\) & \(-21{,}838\) & \(-18{,}833\) & \(+22{,}016\) & \(+13{,}166\) & \(-3{,}795\) & \(-1{,}603\)\\
-\(\sin 5(M'-M)\) & \(+0{,}591\) & \(-0{,}080\) & \(+0{,}012\) & \(+0{,}486\) & \(-2{,}272\) & \(+7{,}097\) & \(+8{,}615\) & \(-12{,}919\) & \(-16{,}155\) & \(+12{,}708\) & \(+5{,}001\) & \(+1{,}282\)\\
+\(\sin 5(M'-M)\) & \(+0{,}591\) & \(-0{,}080\) & \(+0{,}012\) & \(+0{,}486\) & \([+]2{,}272\) & \(+7{,}097\) & \(+8{,}615\) & \(-12{,}919\) & \(-16{,}155\) & \(+12{,}708\) & \(+5{,}001\) & \(+1{,}282\)\\
 \(\sin 6(M'-M)\) & \(-0{,}225\) & \(-0{,}410\) & \(-0{,}664\) & \(-0{,}969\) & \(-1{,}879\) & \(-3{,}105\) & \(+2{,}562\) & \(+13{,}937\) & \(-10{,}620\) & \(-3{,}995\) & \(+2{,}648\) & \(+0{,}475\)\\
 \(\sin 7(M'-M)\) & \(-0{,}039\) & \(+0{,}197\) & \(+0{,}393\) & \(+0{,}536\) & \(+0{,}803\) & \(+0{,}237\) & \(-4{,}596\) & \(+0{,}075\) & \(+8{,}808\) & \(-6{,}564\) & \(-0{,}747\) & \(-0{,}141\)\\
 \(\sin 8(M'-M)\) & \(+0{,}034\) & \(-0{,}023\) & \(-0{,}113\) & \(-0{,}166\) & \(-0{,}152\) & \(+0{,}651\) & \(+1{,}929\) & \(-6{,}116\) & \(+4{,}680\) & \(+0{,}601\) & \(-1{,}001\) & \(-0{,}099\)\\
@@ -22303,7 +22304,7 @@ Mutual inclination of the two orbits \(34^0\,15'\,45''{,}30.\)
 \(322\) & \(30\) & \(+4{,}793\) & \(-16{,}537\) & \(-55{,}143\) & \(-91{,}350\) & \(-80{,}547\) & \(-39{,}438\) & \(-8{,}387\) & \(+6{,}722\) & \(+11{,}553\) & \(+10{,}316\) & \(+5{,}402\) & \(-1{,}206\)\\[2pt]
 \(330\) & \(0\) & \(+11{,}846\) & \(-2{,}223\) & \(-35{,}160\) & \(-90{,}018\) & \(-119{,}369\) & \(-79{,}640\) & \(-29{,}169\) & \(-1{,}226\) & \(+9{,}695\) & \(+11{,}160\) & \(+7{,}263\) & \(+0{,}648\)\\
 \(337\) & \(30\) & \(+15{,}945\) & \(+8{,}403\) & \(-12{,}826\) & \(-60{,}276\) & \(-122{,}517\) & \(-120{,}572\) & \(-59{,}476\) & \(-14{,}328\) & \(+5{,}628\) & \(+11{,}122\) & \(+8{,}878\) & \(+2{,}621\)\\
-\(345\) & \(0\) & \(+15{,}571\) & \(+14{,}564\) & \(+3{,}180\) & \(-26{,}835\) & \(-85{,}398\) & \(-129{,}845\) & \(-91{,}316\) & \(-32{,}729\) & \(-1{,}215\) & \(+9{,}879\) & \(+10{,}069\) & \(+4{,}612\)\\
+\(345\) & \(0\) & \(+1[7]{,}571\) & \(+14{,}564\) & \(+3{,}180\) & \(-26{,}835\) & \(-85{,}398\) & \(-129{,}845\) & \(-91{,}316\) & \(-32{,}729\) & \(-1{,}215\) & \(+9{,}879\) & \(+10{,}069\) & \(+4{,}612\)\\
 \(352\) & \(30\) & \(+17{,}418\) & \(+17{,}229\) & \(+12{,}218\) & \(-3{,}799\) & \(-41{,}808\) & \(-97{,}210\) & \(-104{,}563\) & \(-52{,}818\) & \(-10{,}926\) & \(+7{,}122\) & \(+10{,}636\) & \(+6{,}498\)\\
 \end{longtable}
 % \begin{flushright}\small 67*\end{flushright}
@@ -22862,7 +22863,7 @@ As in the first calculation, each column is first expanded in multiples of \(M'-
 \(\cos 3(M'-M)\) & \(+1{,}578\) & \(+2{,}744\) & \(+2{,}848\) & \(+1{,}697\) & \(-0{,}094\) & \(-2{,}029\) & \(-4{,}284\) & \(-7{,}372\) & \(-11{,}720\) & \(-17{,}452\) & \(-24{,}060\) & \(-30{,}110\)\\
 \(\cos 4(M'-M)\) & \(+1{,}930\) & \(+1{,}530\) & \(+1{,}642\) & \(+2{,}472\) & \(+3{,}593\) & \(+4{,}605\) & \(+5{,}621\) & \(+6{,}960\) & \(+8{,}782\) & \(+10{,}813\) & \(+12{,}014\) & \(+10{,}399\)\\
 \(\cos 5(M'-M)\) & \(-0{,}533\) & \(-0{,}948\) & \(-1{,}311\) & \(-1{,}744\) & \(-2{,}182\) & \(-2{,}528\) & \(-2{,}845\) & \(-3{,}206\) & \(-3{,}516\) & \(-3{,}309\) & \(-1{,}614\) & \(+2{,}812\)\\
-\(\cos 6(M'-M)\) & \(-0{,}167\) & \(+0{,}080\) & \(+0{,}322\) & \(-0{,}508\) & \(+0{,}641\) & \(+0{,}729\) & \(+0{,}778\) & \(+0{,}752\) & \(+0{,}504\) & \(-0{,}316\) & \(-2{,}187\) & \(-5{,}158\)\\
+\(\cos 6(M'-M)\) & \(-0{,}167\) & \(+0{,}080\) & \(+0{,}322\) & \([+]0{,}508\) & \(+0{,}641\) & \(+0{,}729\) & \(+0{,}778\) & \(+0{,}752\) & \(+0{,}504\) & \(-0{,}316\) & \(-2{,}187\) & \(-5{,}158\)\\
 \(\cos 7(M'-M)\) & \(+93\) & \(+106\) & \(+67\) & \(+34\) & \(+17\) & \(+8\) & \(+27\) & \(+127\) & \(+402\) & \(+1{,}001\) & \(+1{,}938\) & \(+2{,}562\)\\
 \(\cos 8(M'-M)\) & \(+6\) & \(-44\) & \(-80\) & \(-105\) & \(-129\) & \(-135\) & \(-159\) & \(-227\) & \(-377\) & \(-615\) & \(-750\) & \(-142\)\\
 \(\cos 9(M'-M)\) & \(-12\) & \(-1\) & \(+25\) & \(+50\) & \(+69\) & \(+81\) & \(+96\) & \(+124\) & \(+169\) & \(+191\) & \(+7\) & \(-663\)\\
@@ -22922,7 +22923,7 @@ As in the first calculation, each column is first expanded in multiples of \(M'-
 \raisebox{0pt}[\dimexpr\height+1.5pt\relax]{\shortstack{Coefficient\\of:}} & \(M=180^0\) & \(M=195^0\) & \(M=210^0\) & \(M=225^0\) & \(M=240^0\) & \(M=255^0\) & \(M=270^0\) & \(M=285^0\) & \(M=300^0\) & \(M=315^0\) & \(M=330^0\) & \(M=345^0\)\\
 \hline
 \endhead
-\textemdash & \(+36\overset{\prime\prime}{,}094\) & \(-36\overset{\prime\prime}{,}572\) & \(-34\overset{\prime\prime}{,}926\) & \(-29\overset{\prime\prime}{,}153\) & \(-17\overset{\prime\prime}{,}812\) & \(-3\overset{\prime\prime}{,}171\) & \(+8\overset{\prime\prime}{,}936\) & \(+15\overset{\prime\prime}{,}248\) & \(+16\overset{\prime\prime}{,}925\) & \(+16\overset{\prime\prime}{,}287\) & \(+14\overset{\prime\prime}{,}844\) & \(+13\overset{\prime\prime}{,}174\)\\
+\textemdash & \([-]36\overset{\prime\prime}{,}094\) & \(-36\overset{\prime\prime}{,}572\) & \(-34\overset{\prime\prime}{,}926\) & \(-29\overset{\prime\prime}{,}153\) & \(-17\overset{\prime\prime}{,}812\) & \(-3\overset{\prime\prime}{,}171\) & \(+8\overset{\prime\prime}{,}936\) & \(+15\overset{\prime\prime}{,}248\) & \(+16\overset{\prime\prime}{,}925\) & \(+16\overset{\prime\prime}{,}287\) & \(+14\overset{\prime\prime}{,}844\) & \(+13\overset{\prime\prime}{,}174\)\\
 \(\cos(M'-M)\) & \(+25{,}661\) & \(+22{,}233\) & \(+15{,}200\) & \(+5{,}542\) & \(-3{,}026\) & \(-5{,}714\) & \(-2{,}268\) & \(+2{,}645\) & \(+5{,}262\) & \(+4{,}961\) & \(+2{,}757\) & \(-0{,}014\)\\
 \(\cos 2(M'-M)\) & \(+41{,}705\) & \(+52{,}503\) & \(+58{,}161\) & \(+52{,}321\) & \(+30{,}717\) & \(+0{,}314\) & \(-22{,}495\) & \(-30{,}013\) & \(-27{,}356\) & \(-21{,}827\) & \(-17{,}447\) & \(-15{,}386\)\\
 \(\cos 3(M'-M)\) & \(-32{,}934\) & \(-28{.}847\) & \(-14{,}741\) & \(+8{,}036\) & \(+28{,}857\) & \(+33{,}084\) & \(+20{,}696\) & \(+6{,}101\) & \(-1{,}631\) & \(-3{,}157\) & \(-1{,}918\) & \(-0{,}091\)\\
@@ -23739,7 +23740,7 @@ per year&\(-10{,}795\).]
 \par\medskip
 \pdfbookmark[2]{Posthumous papers VI [5]}{en-pallas-VI-fragment5}
 \begin{center}[5.]\end{center}
-\par\noindent\hspace*{\parindent}[We obtain the perturbations of the semimajor axis in exactly the same way as in the first calculation. Our example works out as follows if we set the constant \(=-\tfrac{2}{8}\lambda\dfrac{10000000}{206265}\), that is, if we choose the 7th\ decimal place as the unit:
+\par\noindent\hspace*{\parindent}[We obtain the perturbations of the semimajor axis in exactly the same way as in the first calculation. Our example works out as follows if we set the constant \(=-\tfrac{2}{8}\,[\tfrac{2}{3}]\,\lambda\dfrac{10000000}{206265}\), that is, if we choose the 7th\ decimal place as the unit:
 \par
 \begingroup\small
 \noindent\begin{minipage}[c]{.43\textwidth}
@@ -26809,7 +26810,7 @@ anomalies into 24 parts. The values in the following tables were thus obtained.]
 \(105\) & \(-676\) & \(-130\) & \(+494\) & \(+1260\) & \(+2265\) & \(+3681\) & \(+5822\) & \(+9314\) & \(+15389\) & \(+25774\) & \(+35227\) & \(+10614\)\\
 \(120\) & \(-324\) & \(+187\) & \(+750\) & \(+1414\) & \(+2251\) & \(+3380\) & \(+5013\) & \(+7611\) & \(+11851\) & \(+19532\) & \(+31715\) & \(+28693\)\\
 \(135\) & \(-15\) & \(+466\) & \(+981\) & \(+1571\) & \(+2289\) & \(+3228\) & \(+4535\) & \(+6494\) & \(+9721\) & \(+15364\) & \(+25935\) & \(+38377\)\\
-\(150\) & \(+269\) & \(+726\) & \(+1204\) & \(+1736\) & \(+2368\) & \(+3169\) & \(+4252\) & \(+5823\) & \(+8295\) & \(+12758\) & \(+20803\) & \(+36476\)\\
+\(150\) & \(+269\) & \(+726\) & \(+1204\) & \(+1736\) & \(+2368\) & \(+3169\) & \(+4252\) & \(+5823\) & \(+8295\) & \(+12[57]8\) & \(+20803\) & \(+36476\)\\
 \(165\) & \(+543\) & \(+982\) & \(+1428\) & \(+1915\) & \(+2481\) & \(+3180\) & \(+4100\) & \(+5395\) & \(+7367\) & \(+10666\) & \(+16871\) & \(+29993\)\\
 \(180\) & \(+822\) & \(+1246\) & \(+1667\) & \(+2118\) & \(+2630\) & \(+3250\) & \(+4045\) & \(+5134\) & \(+6737\) & \(+9315\) & \(+13958\) & \(+23572\)\\
 \(195\) & \(+1118\) & \(+1532\) & \(+1934\) & \(+2354\) & \(+2823\) & \(+3377\) & \(+4167\) & \(+4997\) & \(+6313\) & \(+8341\) & \(+11792\) & \(+18446\)\\
@@ -26819,7 +26820,7 @@ anomalies into 24 parts. The values in the following tables were thus obtained.]
 \(255\) & \(+2712\) & \(+3234\) & \(+3654\) & \(+4023\) & \(+4371\) & \(+4721\) & \(+5091\) & \(+5500\) & \(+5965\) & \(+6503\) & \(+7112\) & \(+7700\)\\
 \(270\) & \(+3209\) & \(+3895\) & \(+4404\) & \(+4805\) & \(+5141\) & \(+5437\) & \(+5708\) & \(+5960\) & \(+6190\) & \(+6380\) & \(+6472\) & \(+6300\)\\
 \(285\) & \(+3597\) & \(+4644\) & \(+5367\) & \(+5873\) & \(+6227\) & \(+6466\) & \(+6608\) & \(+6652\) & \(+6587\) & \(+6377\) & \(+5946\) & \(+5135\)\\
-\(300\) & \(+3535\) & \(+5324\) & \(+6544\) & \(+7337\) & \(+7800\) & \(+7995\) & \(+7957\) & \(+7700\) & \(+7223\) & \(+6508\) & \(+5508\) & \(+2416\)\\
+\(300\) & \(+3535\) & \(+5324\) & \(+6544\) & \(+7337\) & \(+7800\) & \(+7995\) & \(+7957\) & \(+7700\) & \(+7223\) & \(+6508\) & \(+5508\) & \(+[4126]\)\\
 \(315\) & \(+2392\) & \(+5457\) & \(+7735\) & \(+9263\) & \(+10107\) & \(+10346\) & \(+10061\) & \(+9329\) & \(+8224\) & \(+6811\) & \(+5136\) & \(+3209\)\\
 \(330\) & \(-261\) & \(+4177\) & \(+8206\) & \(+11372\) & \(+13356\) & \(+14034\) & \(+13491\) & \(+11978\) & \(+9826\) & \(+7357\) & \(+4814\) & \(+2326\)\\
 \(345\) & \(-3386\) & \(+1190\) & \(+6676\) & \(+12361\) & \(+17067\) & \(+19551\) & \(+19219\) & \(+16500\) & \(+12498\) & \(+8292\) & \(+4531\) & \(+1417\)\\
@@ -26856,7 +26857,7 @@ anomalies into 24 parts. The values in the following tables were thus obtained.]
 \(165\) & \(+42522\) & \(+1{,}10644\) & \(+34810\) & \(+9829\) & \(+4067\) & \(+2180\) & \(+1381\) & \(+981\) & \(+757\) & \(+622\) & \(+538\) & \(+486\)\\
 \(180\) & \(+17360\) & \(+98360\) & \(+62789\) & \(+12656\) & \(+4237\) & \(+2011\) & \(+1179\) & \(+793\) & \(+587\) & \(+466\) & \(+392\) & \(+345\)\\
 \(195\) & \(+4452\) & \(+25575\) & \(+68272\) & \(+12039\) & \(+3139\) & \(+1297\) & \(+698\) & \(+442\) & \(+313\) & \(+241\) & \(+197\) & \(+169\)\\
-\(210\) & \(+852\) & \(-3552\) & \(-18017\) & \(-7690\) & \(-1726\) & \(-624\) & \(-308\) & \(-184\) & \(-125\) & \(-92\) & \(-73\) & \(-61\)\\
+\(210\) & \([-]852\) & \(-3552\) & \(-18017\) & \(-7690\) & \(-1726\) & \(-624\) & \(-308\) & \(-184\) & \(-125\) & \(-92\) & \(-73\) & \(-61\)\\
 \(225\) & \(-2800\) & \(-8486\) & \(-33161\) & \(-44529\) & \(-13962\) & \(-4838\) & \(-2239\) & \(-1269\) & \(-825\) & \(-592\) & \(-456\) & \(-373\)\\
 \(240\) & \(-3370\) & \(-7901\) & \(-21842\) & \(-42506\) & \(-27992\) & \(-11783\) & \(-5518\) & \(-3052\) & \(-1928\) & \(-1345\) & \(-1012\) & \(-808\)\\
 \(255\) & \(-3379\) & \(-6467\) & \(-13701\) & \(-25722\) & \(-28304\) & \(-18010\) & \(-9815\) & \(-5647\) & \(-3570\) & \(-2460\) & \(-1820\) & \(-1427\)\\
@@ -26990,7 +26991,7 @@ This gives the following results.
 \hline
 \raisebox{0pt}[\dimexpr\height+1.5pt\relax]{\shortstack{Coefficient\\of:}} & \(M=180^0\) & \(M=195^0\) & \(M=210^0\) & \(M=225^0\) & \(M=240^0\) & \(M=255^0\) & \(M=270^0\) & \(M=285^0\) & \(M=300^0\) & \(M=315^0\) & \(M=330^0\) & \(M=345^0\)\\
 \hline
-\textemdash & \(8{,}89949\) & \(8{,}90709\) & \(8{,}91291\) & \(8{,}91371\) & \(8{,}90266\) & \(8{,}86457\) & \(8{,}76118\) & \(8{,}45286\) & \(8{,}16909_n\) & \(8{,}80298_n\) & \(9{,}03290_n\) & \(9{,}17751_n\)\\
+\textemdash & \(8{,}89949\) & \(8{,}90709\) & \(8{,}91291\) & \(8{,}91371\) & \(8{,}90266\) & \(8{,}86457\) & \(8{,}76118\) & \(8{,}45[607]\) & \(8{,}16909_n\) & \(8{,}80298_n\) & \(9{,}03290_n\) & \(9{,}17751_n\)\\
 \(\cos M'\) & \(9{,}59289\) & \(9{,}60258\) & \(9{,}60988\) & \(9{,}61375\) & \(9{,}61167\) & \(9{,}59891\) & \(9{,}56705\) & \(9{,}50691\) & \(9{,}42268\) & \(9{,}36427\) & \(9{,}40209\) & \(9{,}53044\)\\
 \(\cos 2M'\) & \(8{,}90639\) & \(8{,}95153\) & \(8{,}98308\) & \(8{,}99669\) & \(8{,}98200\) & \(8{,}91714\) & \(8{,}75420\) & \(8{,}39690\) & \(8{,}10823\) & \(8{,}68520\) & \(9{,}05150\) & \(9{,}11763\)\\
 \(\cos 3M'\) & \(8{,}15076\) & \(8{,}31260\) & \(8{,}41162\) & \(8{,}44778\) & \(8{,}38934\) & \(8{,}09795\) & \(7{,}81291_n\) & \(8{,}26126_n\) & \(7{,}34044\) & \(8{,}67321\) & \(8{,}69037\) & \(8{,}04258_n\)\\
@@ -27022,7 +27023,7 @@ This gives the following results.
 \(\cos M'\) & \(8{,}90445\) & \(9{,}39190\) & \(9{,}83311\) & \(9{,}74756\) & \(9{,}55524\) & \(9{,}42210\) & \(9{,}34826\) & \(9{,}31399\) & \(9{,}30332\) & \(9{,}30619\) & \(9{,}31704\) & \(9{,}33314\)\\
 \(\cos 2M'\) & \(9{,}27265\) & \(8{,}83765\) & \(9{,}44484_n\) & \(8{,}62859_n\) & \(8{,}96180\) & \(8{,}99599\) & \(8{,}89221\) & \(8{,}75504\) & \(8{,}61836\) & \(8{,}50569\) & \(8{,}43870\) & \(8{,}43072\)\\
 \(\cos 3M'\) & \(8{,}86888_n\) & \(8{,}33224_n\) & \(9{,}34711\) & \(8{,}68931_n\) & \(8{,}76768_n\) & \(7{,}96332_n\) & \(8{,}16879\) & \(8{,}27875\) & \(8{,}16967\) & \(7{,}92428\) & \(7{,}44560\) & \(6{,}87506_n\)\\
-\(\cos 4M'\) & \(8{,}48586\) & \(8{,}44840\) & \(9{,}07148_n\) & \(9{,}00643\) & \(7{,}95134\) & \(7{,}90472_n\) & \(7{,}71349_n\) & \(7{,}31175\) & \(7{,}70842\) & \(7{,}63849\) & \(7{,}23045\) & \(7{,}06070_n\)\\
+\(\cos 4M'\) & \(8{,}48586\) & \(8{,}44840\) & \(9{,}07148_n\) & \(9{,}00643\) & \([8{,}41219]\) & \(7{,}90472_n\) & \(7{,}71349_n\) & \(7{,}31175\) & \(7{,}70842\) & \(7{,}63849\) & \(7{,}23045\) & \(7{,}06070_n\)\\
 \(\cos 5M'\) & \(7{,}06446_n\) & \(8{,}35793_n\) & \(8{,}65108\) & \(8{,}89509_n\) & \(7{,}79727\) & \(7{,}79239\) & \(7{,}19312_n\) & \(7{,}23553_n\) & \(6{,}69897\) & \(7{,}23805\) & \(7{,}13672\) & \(5{,}47712\)\\[.6em]
 \(\sin M'\) & \(9{,}36090\) & \(9{,}17420\) & \(9{,}54614\) & \(9{,}71586\) & \(9{,}68657\) & \(9{,}63705\) & \(9{,}59388\) & \(9{,}55944\) & \(9{,}53242\) & \(9{,}51096\) & \(9{,}49459\) & \(9{,}48162\)\\
 \(\sin 2M'\) & \(8{,}82640\) & \(9{,}35464\) & \(8{,}67117_n\) & \(9{,}25957_n\) & \(8{,}67154_n\) & \(8{,}58569\) & \(8{,}86958\) & \(8{,}92469\) & \(8{,}91614\) & \(8{,}87990\) & \(8{,}82898\) & \(8{,}76997\)\\
@@ -27660,7 +27661,7 @@ years were also calculated by \textsc{Encke} (see~Berliner Astronomisches Jahrbu
 
 \par\noindent\hspace*{\parindent}The first investigation of Jupiter's mass is printed on p.~561. The course of \textsc{Gauss}'s work
 on this is shown by the correspondence on pp.~424—429. It is striking how accurately \textsc{Gauss} ultimately gives the value
-of this quantity in his letter to \textsc{Olbers} of 24~July 1816 as \(\frac{1}{1030}\).
+of this quantity in his letter to \textsc{Olbers} of 24~July 1816 as \(\frac{1}{1050}\).
 
 \par\noindent\hspace*{\parindent}The letters concerning the tables of perturbations by Jupiter printed on p.~572 date from
 \SourceLeaf{609}February 1817 to March 1818. The first plan for such a table is already mentioned in the letter to \textsc{Olbers} of
@@ -28000,7 +28001,7 @@ Jun. 1. \BJournalDay{☾}\nobreak\hspace{.2em}\mbox{.\,.\,.\,.\,.\,.\,.}\hfill&1
 \begin{tabular}{@{}p{.36\linewidth}rrl@{}}
 Jun. 10. \BJournalDay{☿}\nobreak\hspace{.2em}\mbox{.\,.\,.\,.\,.}\hfill&2016&2640&\(\mathit{135}^0\ V\)\\
 \hfill [Jun. 1.—10.]:&7488&15840&23328\\
-\hfill [still to do]&42912&92400&13512\\
+\hfill [still to do]&42912&92400&135[3]12\\
 Jun. 11. \BJournalDay{♃}\nobreak\hspace{.2em}\mbox{.\,.\,.\,.}\hfill&1728&2640&\(\mathit{135}^0\ W\)\\
 \hfill [Jun. 1.—11.]:&9216&18480&27696\\
 \hfill [to do]&41184&89760&130944\\
@@ -28032,7 +28033,7 @@ Jun. 18. \BJournalDay{♃}\nobreak\hspace{.2em}\mbox{.\,.\,.\,.\,.}\hfill&288&52
 \end{center}
 \begin{center}
 \begin{tabular}{@{}p{.36\linewidth}rrl@{}}
-Jun. 19. \BJournalDay{♀}\nobreak\hspace{.2em}\mbox{.\,.\,.\,.\,.\,.}\hfill&2440&2640&\(\mathit{330}^0\ T\)\\
+Jun. 19. \BJournalDay{♀}\nobreak\hspace{.2em}\mbox{.\,.\,.\,.\,.\,.}\hfill&[1]440&2640&\(\mathit{330}^0\ T\)\\
 \hfill [Jun. 1.—19.]:&20448&44880&65328\\
 \hfill [to do]&29952&63360&93312\\
 Jun. 20. \BJournalDay{♄}\nobreak\hspace{.2em}\mbox{.\,.\,.\,.\,.}\hfill&2016&2640&\(\mathit{90}^0\ V\)\\
@@ -28092,7 +28093,7 @@ Jun. 28.—29. \BJournalDay{☉}—\BJournalDay{☾}&2304&7920&\(\mathit{45}^0\ 
 \begin{center}
 \begin{tabular}{@{}p{.36\linewidth}rrl@{}}
 Jun. 30. \BJournalDay{♂}\nobreak\hspace{.2em}\mbox{.\,.\,.\,.\,.}\hfill&1440&2640&\(\mathit{45}^0\ T\)\\
-\hfill total for Jun.&37440&70200&116640\\
+\hfill total for Jun.&37440&7[9]200&116640\\
 \hfill to do&12960&29040&42000
 \end{tabular}
 \end{center}
@@ -28114,7 +28115,7 @@ Jul. 1.—8. \BJournalDay{☿}—\BJournalDay{☿}&7200&18480&\(\mathit{0}^0,\ma
 \multicolumn{4}{c}{in 95 days 332016}\\
 \multicolumn{4}{c}{daily.\qquad 3495}\\
 \multicolumn{4}{r}{complete on 13 July.}\\
-Jul. 9. \BJournalDay{♃}\nobreak\hspace{.2em}\mbox{.\,.\,.\,.\,.\,.\,.\,.\,.}\hfill&2204&2640&\(\mathit{30}^0\ T\)\\
+Jul. 9. \BJournalDay{♃}\nobreak\hspace{.2em}\mbox{.\,.\,.\,.\,.\,.\,.\,.\,.}\hfill&2[3]04&2640&\(\mathit{30}^0\ T\)\\
 \hfill [still to do]&3456&7920&11376\\
 \hline
 \end{tabular}

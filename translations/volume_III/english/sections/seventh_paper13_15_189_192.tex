@@ -8,23 +8,23 @@ so that $k^{(m)}$ is the difference between the true and the approximate value o
 \begin{aligned}
 &\frac{R}{t-a}+\frac{R^{\prime}}{t-a^{\prime}}+\frac{R^{\prime\prime}}{t-a^{\prime\prime}}+\text{etc.}+\frac{R^{(n)}}{t-a^{(n)}}\\
 &\quad=(1-k)t^{-1}+(\tfrac12-k^{\prime})t^{-2}+(\tfrac13-k^{\prime\prime})t^{-3}\\ &\qquad+(\tfrac14-k^{\prime\prime\prime})t^{-4}+\text{etc.}\\
-&\quad=t^{-1}+\tfrac12t^{-2}+\tfrac13t^{-3}+\tfrac14t^{-4}+\text{etc.}-\theta
+&\quad=t^{-1}+\tfrac12t^{-2}+\tfrac13t^{-3}+\tfrac14t^{-4}+\text{etc.}-\Theta
 \end{aligned}
 \]
 if we set
 \[
-\theta=kt^{-1}+k^{\prime}t^{-2}+k^{\prime\prime}t^{-3}+k^{\prime\prime\prime}t^{-4}+\text{etc.}
+\Theta=kt^{-1}+k^{\prime}t^{-2}+k^{\prime\prime}t^{-3}+k^{\prime\prime\prime}t^{-4}+\text{etc.}
 \]
 or rather (since we already know that $k$, $k^{\prime}$, $k^{\prime\prime}$, $k^{\prime\prime\prime}$, etc., up to $k^{(n)}$, must vanish automatically)
 \[
-\theta=k^{(n+1)}t^{-(n+2)}+k^{(n+2)}t^{-(n+3)}+k^{(n+3)}t^{-(n+4)}+\text{etc.}
+\Theta=k^{(n+1)}t^{-(n+2)}+k^{(n+2)}t^{-(n+3)}+k^{(n+3)}t^{-(n+4)}+\text{etc.}
 \]
 
 Multiplication by $T$ gives
 \[
-\begin{aligned}&T\left(\frac{R}{t-a}+\frac{R^{\prime}}{t-a^{\prime}}+\frac{R^{\prime\prime}}{t-a^{\prime\prime}}+\text{etc.}+\frac{R^{(n)}}{t-a^{(n)}}\right)\\ &=T^{\prime}+T^{\prime\prime}-T\theta\end{aligned}
+\begin{aligned}&T\left(\frac{R}{t-a}+\frac{R^{\prime}}{t-a^{\prime}}+\frac{R^{\prime\prime}}{t-a^{\prime\prime}}+\text{etc.}+\frac{R^{(n)}}{t-a^{(n)}}\right)\\ &=T^{\prime}+T^{\prime\prime}-T\Theta\end{aligned}
 \]
-The left side of this equation is a polynomial in $t$ of degree $n$, and its values for $t=a$, $t=a^{\prime}$, $t=a^{\prime\prime}$, etc., are respectively $MR$, $M^{\prime}R^{\prime}$, $M^{\prime\prime}R^{\prime\prime}$, etc. The same holds for the function $T^{\prime}$, as is evident from the very way in which the numbers $R$, $R^{\prime}$, $R^{\prime\prime}$, etc., are determined. Thus the left side of the equation must be identical with $T^{\prime}$, and hence $T^{\prime\prime}=T\theta$. Therefore $\theta$ is obtained by expanding the fraction $\frac{T^{\prime\prime}}{T}$; in this way the coefficients $k^{(n+1)}$, $k^{(n+2)}$, etc., can be determined as far as desired. Once these are found, the correction to our approximate value of the integral $\int y\,\mathrm{d}t$ will be
+The left side of this equation is a polynomial in $t$ of degree $n$, and its values for $t=a$, $t=a^{\prime}$, $t=a^{\prime\prime}$, etc., are respectively $MR$, $M^{\prime}R^{\prime}$, $M^{\prime\prime}R^{\prime\prime}$, etc. The same holds for the function $T^{\prime}$, as is evident from the very way in which the numbers $R$, $R^{\prime}$, $R^{\prime\prime}$, etc., are determined. Thus the left side of the equation must be identical with $T^{\prime}$, and hence $T^{\prime\prime}=T\Theta$. Therefore $\Theta$ is obtained by expanding the fraction $\frac{T^{\prime\prime}}{T}$; in this way the coefficients $k^{(n+1)}$, $k^{(n+2)}$, etc., can be determined as far as desired. Once these are found, the correction to our approximate value of the integral $\int y\,\mathrm{d}t$ will be
 \[
 =k^{(n+1)}K^{(n+1)}+k^{(n+2)}K^{(n+2)}+\text{etc.}
 \]
@@ -46,7 +46,7 @@ if, in general, $l^{(m)}$ denotes the correction to the approximate value of the
 \[
 \begin{aligned}&l^{(m)}=k^{(m)}-\tfrac12mk^{(m-1)}+\tfrac14\cdot\frac{m\cdot m-1}{1\cdot2}k^{(m-2)}\\ &-\tfrac18\cdot\frac{m\cdot m-1\cdot m-2}{1\cdot2\cdot3}k^{(m-3)}+\text{etc.}\end{aligned}
 \]
-To find them independently, however, let us consider that the function $\theta$, under the substitution $t=\tfrac12u+\tfrac12$, becomes
+To find them independently, however, let us consider that the function $\Theta$, under the substitution $t=\tfrac12u+\tfrac12$, becomes
 \[
 \begin{aligned}
 &\phantom{{}+{}}2k(u^{-1}-u^{-2}+u^{-3}-u^{-4}+\text{etc.})\\
@@ -71,7 +71,7 @@ or finally, since we know in advance that $l$, $l^{\prime}$, $l^{\prime\prime}$,
 \[
 \begin{aligned}&2^{n+2}l^{(n+1)}u^{-(n+2)}+2^{n+3}l^{(n+2)}u^{-(n+3)}\\ &+2^{n+4}l^{(n+4)}u^{-(n+4)}+\text{etc.}\end{aligned}
 \]
-But $\theta=\frac{T^{\prime\prime}}{T}$. Since $T$, $T^{\prime\prime}$, under the substitution $t=\tfrac12u+\tfrac12$, become $\frac{U}{2^{n+1}}$, $\frac{U^{\prime\prime}}{2^n}$ (Article 9), the function $\theta$ becomes $\frac{2U^{\prime\prime}}{U}$ under the same substitution. Thus, if we denote the series obtained by expanding the fraction $\frac{U^{\prime\prime}}{U}$ by $\Omega$, we shall have
+But $\Theta=\frac{T^{\prime\prime}}{T}$. Since $T$, $T^{\prime\prime}$, under the substitution $t=\tfrac12u+\tfrac12$, become $\frac{U}{2^{n+1}}$, $\frac{U^{\prime\prime}}{2^n}$ (Article 9), the function $\Theta$ becomes $\frac{2U^{\prime\prime}}{U}$ under the same substitution. Thus, if we denote the series obtained by expanding the fraction $\frac{U^{\prime\prime}}{U}$ by $\Omega$, we shall have
 \[
 \begin{aligned}&\Omega=2^{n+1}l^{(n+1)}u^{-(n+2)}+2^{n+2}l^{(n+2)}u^{-(n+3)}\\ &+2^{n+3}l^{(n+3)}u^{-(n+4)}+\text{etc.}\end{aligned}
 \]

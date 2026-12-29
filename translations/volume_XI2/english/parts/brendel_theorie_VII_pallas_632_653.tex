@@ -65,17 +65,17 @@ The second computation of the general perturbations is even more extensive than 
 
 If \(E\) is any one of the osculating orbital elements of the perturbed planet, then, after the expansion of the disturbing function and of the quantities depending on it, one obtains, as is well known, equations of the form:
 
-\par\noindent\hspace*{2em}\makebox[0pt][l]{91)}\hfill\(\displaystyle \frac{dE}{dt}=\sum\limits_{m}\sum\limits_{m'}a_{m\,.\,m'}\sin\,(m'L'-mL+A_{m\,.\,m'}),\)\hfill\null\par
+\par\noindent\hspace*{2em}\makebox[0pt][l]{91)}\hfill\(\displaystyle \frac{dE}{dt}=\sum\limits_{m}\sum\limits_{m'}\alpha_{m\,.\,m'}\sin\,(m'L'-mL+A_{m\,.\,m'}),\)\hfill\null\par
 
-\noindent where, if the perturbations of higher order are neglected, \(a_{m\,.\,m'}\) and \(A_{m\,.\,m'}\) are constants and\begingroup\renewcommand{\thefootnote}{1)}\footnote{\begin{tabular}[t]{@{}r@{\;}c@{\;}l@{}}\(L'\) & \(=\) & Mean longitude of Jupiter,\\ \(L\) & \(=\) & Mean longitude of Pallas,\\ \(n'\) & \(=\) & constant mean daily motion of Jupiter,\\ \(n\) & \(=\) & osculating mean daily motion of Pallas.\\ \(\varepsilon',\,\varepsilon\) & \(=\) & Values of \(L'\) and \(L\) for \(t=0\).\end{tabular}}\endgroup
+\noindent where, if the perturbations of higher order are neglected, \(\alpha_{m\,.\,m'}\) and \(A_{m\,.\,m'}\) are constants and\begingroup\renewcommand{\thefootnote}{1)}\footnote{\begin{tabular}[t]{@{}r@{\;}c@{\;}l@{}}\(L'\) & \(=\) & Mean longitude of Jupiter,\\ \(L\) & \(=\) & Mean longitude of Pallas,\\ \(n'\) & \(=\) & constant mean daily motion of Jupiter,\\ \(n\) & \(=\) & osculating mean daily motion of Pallas.\\ \(\varepsilon',\,\varepsilon\) & \(=\) & Values of \(L'\) and \(L\) for \(t=0\).\end{tabular}}\endgroup
 
 \par\noindent\hspace*{2em}\makebox[0pt][l]{92)}\hfill\(\displaystyle \begin{aligned}L'&=n't+\varepsilon',\\ L&=\int\limits_{0}^{t}n\,dt+\varepsilon\end{aligned}\)\hfill\null\par
 
 \noindent holds. By integration one finds, if one regards \(n\) as constant, which corresponds to neglecting the perturbations of higher order:
 
-\par\noindent\hspace*{2em}\makebox[0pt][l]{93)}\hfill\(\displaystyle \begin{aligned}E&=E_0+\delta E,\\ \delta E&=a_{0.0}\,t-\sum\tfrac{a_{m\cdot m'}}{m'n'-mn}\cos\,(m'L'-mL+A_{m.m'}).\end{aligned}\)\hfill\null\par
+\par\noindent\hspace*{2em}\makebox[0pt][l]{93)}\hfill\(\displaystyle \begin{aligned}E&=E_0+\delta E,\\ \delta E&=\alpha_{0.0}\,t-\sum\tfrac{\alpha_{m\cdot m'}}{m'n'-mn}\cos\,(m'L'-mL+A_{m.m'}).\end{aligned}\)\hfill\null\par
 
-\noindent \(E_0\) denotes the mean value of the element and \(\delta E\) its perturbations; \(a_{0.0}\,t\) is the secular perturbation term. The size of the periodic perturbation terms depends on the divisor \(m'n'-mn\), and indeed in the case of Pallas the largest perturbation term that occurs has the argument \(5\,L'-2\,L\); five times the mean motion of Jupiter minus twice that of Pallas \(=5\,n'-2\,n\) amounts to only about \(42''\).
+\noindent \(E_0\) denotes the mean value of the element and \(\delta E\) its perturbations; \(\alpha_{0.0}\,t\) is the secular perturbation term. The size of the periodic perturbation terms depends on the divisor \(m'n'-mn\), and indeed in the case of Pallas the largest perturbation term that occurs has the argument \(5\,L'-2\,L\); five times the mean motion of Jupiter minus twice that of Pallas \(=5\,n'-2\,n\) amounts to only about \(42''\).
 
 \textsc{Gauss} designates the corresponding terms, together with those depending on the double and triple argument (\(10\,L'-4\,L\) and \(15\,L'-6\,L\)),
 \clearpage\SourceLeaf{638}\HistoricalHead{239}{R}{THEORETICAL ASTRONOMY. PERTURBATIONS OF PALLAS. LIBRATION.}
@@ -126,7 +126,7 @@ According to Werke VII, 1906, S. 542, in the notation used there,
 \frac{dn}{dt}=3n^2aeT\sin(v-\pi)+\frac{3n^2b^2}{r^2}V.
 \]
 \noindent Let the expansion of the right-hand expression in the form 91) contain the critical term
-\par\noindent\hspace*{2em}94)\hfill\(\displaystyle n^2a\sin(m'L'-mL+A_{m.m'})\)\hfill\hphantom{94)}\hspace*{2em}\par
+\par\noindent\hspace*{2em}94)\hfill\(\displaystyle n^2\alpha\sin(m'L'-mL+A_{m.m'})\)\hfill\hphantom{94)}\hspace*{2em}\par
 \noindent where in our case \(m'=18\), \(m=7\). \ If one puts
 \par\noindent\hspace*{2em}95)\hfill\(\displaystyle u=m'L'-mL+A_{m.m'}\)\hfill\hphantom{95)}\hspace*{2em}\par
 \noindent and considers that
@@ -136,53 +136,53 @@ According to Werke VII, 1906, S. 542, in the notation used there,
 \noindent then
 \par\noindent\hspace*{2em}96)\hfill\(\displaystyle \frac{du}{dt}=m'n'-mn-m\frac{d\varepsilon}{dt}\)\hfill\hphantom{96)}\hspace*{2em}\par
 \noindent and
-\par\noindent\hspace*{2em}96)\hfill\(\displaystyle \frac{d^2u}{dt^2}=-mn^2a\sin u+P,\)\hfill\hphantom{96)}\hspace*{2em}\par
-\noindent where \(P\) contains only less important periodic terms. \ If one neglects \(P\) and assumes the factor \(n^2\) to be constant, the latter equation can be discussed exactly like the pendulum equation, namely under the assumption of an attracting or a repelling gravity, according as \(a\) is positive or negative; one obtains
-\par\noindent\hspace*{2em}98)\hfill\(\displaystyle \left(\frac{du}{n\,dt}\right)^2=C+2ma\cos u.\)\hfill\hphantom{98)}\hspace*{2em}\par
+\par\noindent\hspace*{2em}96)\hfill\(\displaystyle \frac{d^2u}{dt^2}=-mn^2\alpha\sin u+P,\)\hfill\hphantom{96)}\hspace*{2em}\par
+\noindent where \(P\) contains only less important periodic terms. \ If one neglects \(P\) and assumes the factor \(n^2\) to be constant, the latter equation can be discussed exactly like the pendulum equation, namely under the assumption of an attracting or a repelling gravity, according as \(\alpha\) is positive or negative; one obtains
+\par\noindent\hspace*{2em}98)\hfill\(\displaystyle \left(\frac{du}{n\,dt}\right)^2=C+2m\alpha\cos u.\)\hfill\hphantom{98)}\hspace*{2em}\par
 The individual cases of the motion of \(u\) may be listed here,
 \clearpage\SourceLeaf{641}\HistoricalHead{242}{L}{MARTIN BRENDEL, ON THE ASTRONOMICAL WORKS OF GAUSS.}
 \noindent since a really complete account can hardly be found in the literature. If
 \[
-1.\ \ C<-2m|a|,
+1.\ \ C<-2m|\alpha|,
 \]
 \noindent then no real motion takes place. If
 \[
-2.\quad -2m|a|<C<0,
+2.\quad -2m|\alpha|<C<0,
 \]
-\noindent then \(u\) oscillates periodically with the amplitude \(\pm\,\mathrm{arc\,cos}\,\frac{C}{2m|a|}\), and indeed about the stable position of rest \(u=0\) or \(\pi\), according as \(a\) is positive or negative; the amplitude, taken in absolute value, is smaller than \(\frac{\pi}{2}\). If
+\noindent then \(u\) oscillates periodically with the amplitude \(\pm\,\mathrm{arc\,cos}\,\frac{C}{2m|\alpha|}\), and indeed about the stable position of rest \(u=0\) or \(\pi\), according as \(\alpha\) is positive or negative; the amplitude, taken in absolute value, is smaller than \(\frac{\pi}{2}\). If
 \[
-3.\quad 0<C<2m|a|,
+3.\quad 0<C<2m|\alpha|,
 \]
 \noindent then \(u\) oscillates in the same way with the amplitude
 \[
-\pm\,\mathrm{arc\,cos}\Big(-\frac{C}{2m|a|}\Big),
+\pm\,\mathrm{arc\,cos}\Big(-\frac{C}{2m|\alpha|}\Big),
 \]
 \noindent which, taken in absolute value, is greater than \(\frac{\pi}{2}\). Finally, if
 \[
-4.\quad C>2m|a|,
+4.\quad C>2m|\alpha|,
 \]
 \noindent then \(\frac{du}{dt}\) can never vanish; the case of the pendulum swinging fully around occurs, and indeed in the one or the other direction, according to the sign of the initial value of \(\frac{du}{dt}\).
 
 In addition the following special cases hold:
 \[
-\mathrm{a.}\quad C=-2m|a|;
+\mathrm{a.}\quad C=-2m|\alpha|;
 \]
-\noindent stable position of rest at \(u=0\) or \(\pi\), according as \(a\) is positive or negative.
+\noindent stable position of rest at \(u=0\) or \(\pi\), according as \(\alpha\) is positive or negative.
 \[
 \mathrm{b.}\quad C=0;
 \]
 \noindent periodic oscillation of \(u\) with the amplitude \(\pm\frac{\pi}{2}\).
 \[
-\mathrm{c.}\quad C=2m|a|;
+\mathrm{c.}\quad C=2m|\alpha|;
 \]
 \noindent in this case
 \[
 \begin{array}{@{}l@{\qquad\qquad}l@{\;}l}
-\text{for positive } a\text{:} & \mathrm{tg}\Big(45^0+\dfrac{u}{4}\Big) & =e^{\pm\sqrt{ma}\,.\,n(t-t_0)},\\[2ex]
-\text{for negative } a\text{:} & \mathrm{tg}\,\dfrac{u}{4} & =e^{\pm\sqrt{m|a|}\,.\,n(t-t_0)}.
+\text{for positive } \alpha\text{:} & \mathrm{tg}\Big(45^0+\dfrac{u}{4}\Big) & =e^{\pm\sqrt{m\alpha}\,.\,n(t-t_0)},\\[2ex]
+\text{for negative } \alpha\text{:} & \mathrm{tg}\,\dfrac{u}{4} & =e^{\pm\sqrt{m|\alpha|}\,.\,n(t-t_0)}.
 \end{array}
 \]
-\noindent The motion here is doubly asymptotic; \(u\) approaches the unstable position of rest (\(u=\pi\) if \(a\) is positive, \(u=0\) if \(a\) is negative) for \(t=\pm\infty\), thus without
+\noindent The motion here is doubly asymptotic; \(u\) approaches the unstable position of rest (\(u=\pi\) if \(\alpha\) is positive, \(u=0\) if \(\alpha\) is negative) for \(t=\pm\infty\), thus without
 \clearpage\SourceLeaf{642}\HistoricalHead{243}{R}{THEORETICAL ASTRONOMY. PERTURBATIONS OF PALLAS. LIBRATION.}\HistoricalFoot{}{31*}
 \noindent reaching it in a finite time. Here, however, for \(\lim e^{\pm t_0}=0\) the still narrower special case occurs that \(u\) remains permanently in the unstable position of rest.
 
@@ -219,21 +219,21 @@ The quantity \(\frac{du}{dt}\) vanishes only for \(v=0\), i.e.\ according to 100
 u=\pm\,\mathrm{arc\,cos}\,\frac{c}{n_0\alpha}.
 \]
 \clearpage\SourceLeaf{643}\HistoricalHead{244}{L}{MARTIN BRENDEL, ON THE ASTRONOMICAL WORKS OF GAUSS.}
-\noindent If \(c>n_0|a|\), then \(\frac{du}{dt}\) never vanishes, corresponding to case 4. above. If \(|c|<n_0|a|\), then \(u\) oscillates periodically, as in cases 2. and 3., provided that \(\frac{dv}{dt}\) does not vanish at the same time. \(\frac{du}{dt}\) and \(\frac{dv}{dt}\) can vanish simultaneously only if \(c=\pm n_0|a|\). For this special value of \(c\) the special cases a. and c. occur: if \(u=0\) or \(\pi\), it remains permanently constant (case a.); if \(u\) is not equal to one of these values, the doubly asymptotic case under c. occurs.
+\noindent If \(c>n_0|\alpha|\), then \(\frac{du}{dt}\) never vanishes, corresponding to case 4. above. If \(|c|<n_0|\alpha|\), then \(u\) oscillates periodically, as in cases 2. and 3., provided that \(\frac{dv}{dt}\) does not vanish at the same time. \(\frac{du}{dt}\) and \(\frac{dv}{dt}\) can vanish simultaneously only if \(c=\pm n_0|\alpha|\). For this special value of \(c\) the special cases a. and c. occur: if \(u=0\) or \(\pi\), it remains permanently constant (case a.); if \(u\) is not equal to one of these values, the doubly asymptotic case under c. occurs.
 
 This investigation can be extended further insofar as the terms of \(P\) whose arguments are multiples of \(u\) can be taken into account in 97) without difficulty. One would then obtain equations of the form 99) in which
 \[
-H=n_0\sum\tfrac{a_i}{i}\cos iu+m'n'(v+\log(1-v))=c
+H=n_0\sum\tfrac{\alpha_i}{i}\cos iu+m'n'(v+\log(1-v))=c
 \]
 \noindent would hold. The investigation would then come down to the determination of the real roots of the equation
 \[
-n_0\sum\tfrac{a_i}{i}\cos iu-c=0
+n_0\sum\tfrac{\alpha_i}{i}\cos iu-c=0
 \]
-\noindent If the \(a_i\) converge strongly enough, this equation will have only the roots \(u=0\) and \(\pi\), and the results will be essentially the same as those above. That this case occurs is to be expected for Pallas, where \(m\) and \(m'\) are relatively large numbers. The case may be different if these numbers are small, if the mean motions are, say, in the ratio \(\frac{m}{m'}=\tfrac{1}{2}\), \(\tfrac{1}{3}\) or \(\tfrac{2}{3}\).
+\noindent If the \(\alpha_i\) converge strongly enough, this equation will have only the roots \(u=0\) and \(\pi\), and the results will be essentially the same as those above. That this case occurs is to be expected for Pallas, where \(m\) and \(m'\) are relatively large numbers. The case may be different if these numbers are small, if the mean motions are, say, in the ratio \(\frac{m}{m'}=\tfrac{1}{2}\), \(\tfrac{1}{3}\) or \(\tfrac{2}{3}\).
 
-If one wished to take into account further terms in \(P\) as well as the fact that the quantities \(a_{m.m'}\) and \(A_{m.m'}\) in the expressions 91) are, strictly speaking, not constant, the investigations become more difficult\begingroup\renewcommand{\thefootnote}{1}\footnotemark\renewcommand{\thefootnote}{1)}\footnotetext{We refer to \textsc{Charlier}, \textit{Mechanik des Himmels,} Leipzig, Vol. II, 1907, Section 11, \S~4---6, second revised edition 1927.}\endgroup).
+If one wished to take into account further terms in \(P\) as well as the fact that the quantities \(\alpha_{m.m'}\) and \(A_{m.m'}\) in the expressions 91) are, strictly speaking, not constant, the investigations become more difficult\begingroup\renewcommand{\thefootnote}{1}\footnotemark\renewcommand{\thefootnote}{1)}\footnotetext{We refer to \textsc{Charlier}, \textit{Mechanik des Himmels,} Leipzig, Vol. II, 1907, Section 11, \S~4---6, second revised edition 1927.}\endgroup).
 
-After \textsc{Gauss} had found, through his second computation of the general perturbations, the numerical values of the coefficients \(a\) and \(A\), he was able to compute the limits between which \(n\) fluctuates, as well as the length of the period, albeit only very uncertainly. On the first of the slips mentioned above there stand, besides the numerical computation for the quantities \(18L'-7L\) and \(C\), the equations:
+After \textsc{Gauss} had found, through his second computation of the general perturbations, the numerical values of the coefficients \(\alpha\) and \(A\), he was able to compute the limits between which \(n\) fluctuates, as well as the length of the period, albeit only very uncertainly. On the first of the slips mentioned above there stand, besides the numerical computation for the quantities \(18L'-7L\) and \(C\), the equations:
 \clearpage\SourceLeaf{644}\HistoricalHead{245}{R}{THEORETICAL ASTRONOMY. PERTURBATIONS OF PALLAS. LIBRATION.}%
 \providecommand{\Pallas}{\text{\fontspec{DejaVu Sans}\symbol{"26B4}}}%
 \providecommand{\Jupiter}{\text{\fontspec{DejaVu Sans}\symbol{"2643}}}%
@@ -241,26 +241,26 @@ After \textsc{Gauss} had found, through his second computation of the general pe
 \[
 \begin{aligned}
 \text{»}\frac{d^2\Pallas}{dt^2} &= \quad 0\overset{\prime\prime}{,}02955\sin(18\Jupiter-7\Pallas+198^0\,39'\,8''),\\
-\frac{d^2\Pallas}{dt^2} &= \quad 0\overset{\prime\prime}{,}02955\sin u\,[=a\sin u],\\
-\frac{d^2u}{dt^2} &= -0\overset{\prime\prime}{,}20685\sin u\,[=-7a\sin u],\\
-\left(\frac{du}{dt}\right)^2 &= C+0\overset{\prime\prime}{,}4137\cos u\,[=C+14a\cos u],\\
+\frac{d^2\Pallas}{dt^2} &= \quad 0\overset{\prime\prime}{,}02955\sin u\,[=\alpha\sin u],\\
+\frac{d^2u}{dt^2} &= -0\overset{\prime\prime}{,}20685\sin u\,[=-7\alpha\sin u],\\
+\left(\frac{du}{dt}\right)^2 &= C+0\overset{\prime\prime}{,}4137\cos u\,[=C+14\alpha\cos u],\\
 dt &= \frac{du}{\surd(-0{,}00000159+0{,}00000200\cos u)}\text{«.}
 \end{aligned}
 \]
 On the second slip the notes read (apart from the numerical computations mentioned on the following page):
 {\footnotesize \begin{alignat*}{2}
-&& \text{»}\frac{d^2\Pallas}{dt^2} &= a\sin(18\Jupiter-7\Pallas+A),\\
-\text{101)}\quad && \frac{d^2u}{dt^2} &= -7a\sin u,\qquad \frac{18\,d\Jupiter}{dt}=7+\mu,\\
-\text{102)}\quad && \left(\frac{du}{dt}\right)^2 &= C+14a\cos u=(14a+C)\cos^2\psi,\\
-\text{103)}\quad && C &= \mu^2-14a\cos U,\\
+&& \text{»}\frac{d^2\Pallas}{dt^2} &= \alpha\sin(18\Jupiter-7\Pallas+A),\\
+\text{101)}\quad && \frac{d^2u}{dt^2} &= -7\alpha\sin u,\qquad \frac{18\,d\Jupiter}{dt}=7+\mu,\\
+\text{102)}\quad && \left(\frac{du}{dt}\right)^2 &= C+14\alpha\cos u=(14\alpha+C)\cos^2\psi,\\
+\text{103)}\quad && C &= \mu^2-14\alpha\cos U,\\
 && \cos u &= 1-2\sin^2\tfrac{1}{2}u,\\
-&& \left(\frac{du}{dt}\right)^2 &= C+14a-28a\sin^2\frac{1}{2}u=(C+14a)\left(1-\frac{28\alpha}{C+14\alpha}\sin^2\frac{1}{2}u\right),\\
+&& \left(\frac{du}{dt}\right)^2 &= C+14\alpha-28\alpha\sin^2\frac{1}{2}u=(C+14\alpha)\left(1-\frac{28\alpha}{C+14\alpha}\sin^2\frac{1}{2}u\right),\\
 && \BarlessRoot\frac{28\alpha}{C+14\alpha}\right.\cdot\sin\frac{1}{2}u &= \sin\psi,\\
 && \BarlessRoot\frac{7\alpha}{C+14\alpha}\right.\cdot\cos\frac{1}{2}u\,.\,du &= \cos\psi\,.\,d\psi,\\
-&& \frac{du}{dt} &= \cos\psi\,.\surd(C+14a),\\
-&& \frac{d\psi}{dt} &= \surd7a\,.\BarlessRoot\left(1-\frac{C+14\alpha}{28\alpha}\sin^2\psi\right)\right.,\\
+&& \frac{du}{dt} &= \cos\psi\,.\surd(C+14\alpha),\\
+&& \frac{d\psi}{dt} &= \surd7\alpha\,.\BarlessRoot\left(1-\frac{C+14\alpha}{28\alpha}\sin^2\psi\right)\right.,\\
 \text{104)}\quad && &\qquad \frac{d\psi}{\BarlessRoot\left(7\alpha-\dfrac{C+14\alpha}{4}\sin^2\psi\right)\right.},\quad \frac{1}{M(\surd7\alpha,\ \surd(7\alpha\cos^2\tfrac{1}{2}U-\tfrac{1}{4}\mu^2))},\\
-\text{105)}\quad && \text{Maximum of }\frac{du}{dt} &= \surd(28a\sin^2\tfrac{1}{2}U+\mu^2)\text{.«}
+\text{105)}\quad && \text{Maximum of }\frac{du}{dt} &= \surd(28\alpha\sin^2\tfrac{1}{2}U+\mu^2)\text{.«}
 \end{alignat*}}
 Equations 101) and 102) correspond to equations 97) and 98); \textsc{Gauss} always writes \(dt\) for short instead of \(n\,dt\). By equation 103) he computes \(C\) on the first slip; \(\mu\) and \(U\) denote the initial values, to be determined from the observations, of \(\frac{du}{n\,dt}-18\frac{n'}{n}-7\) and \(u=18L'-7L+A\).
 \clearpage\SourceLeaf{645}\HistoricalHead{246}{L}{MARTIN BRENDEL, ON THE ASTRONOMICAL WORKS OF GAUSS.}
@@ -279,13 +279,13 @@ n&=769\overset{\prime\prime}{,}16512,
 
 In the computation of \(U\) \textsc{Gauss} apparently committed an oversight. For according to Werke VII, 1906, S. 557, there follows the critical term
 \[
-\frac{du}{n^{\SourceUncertain{2}{3}}dt}=+0\overset{\prime\prime}{,}012\cos(18M'-7M)-0\overset{\prime\prime}{,}027\sin(18M'-7M)
+\frac{du}{n^{2}dt}=+0\overset{\prime\prime}{,}012\cos(18M'-7M)-0\overset{\prime\prime}{,}027\sin(18M'-7M)
 \]
 \noindent or, combining the two parts:
 \[
 \frac{du}{n^2dt}=0\overset{\prime\prime}{,}02955\sin(18M'-7M+156^0\,2'\,14'').
 \]
-\noindent The coefficient \(a=0\overset{\prime\prime}{,}02955\) agrees exactly with \textsc{Gauss}'s value above. But if one sets, likewise with the values of Werke VII, 1906, S. 529,
+\noindent The coefficient \(\alpha=0\overset{\prime\prime}{,}02955\) agrees exactly with \textsc{Gauss}'s value above. But if one sets, likewise with the values of Werke VII, 1906, S. 529,
 \[
 \begin{aligned}
 M'&=L'-\pi'=L'-\phantom{1}11^0\,17'\,\phantom{5}5\overset{\prime\prime}{,}4\\
@@ -380,7 +380,7 @@ M'=E'-e'\sin E'=E'-e'\sin\varphi\cos(E'-\varphi)-e'\cos\varphi\sin(E'-\varphi)
 \clearpage\SourceLeaf{649}\HistoricalHead{250}{L}{MARTIN BRENDEL, ON THE ASTRONOMICAL WORKS OF GAUSS.}
 \noindent are put:
 \[
-M'=E'-\frac{e'\sin\varphi}{\sin\zeta}\SourceUncertain{-}{+}ie'\cos\varphi\,.\,\mathrm{ctg}\,\zeta.
+M'=E'-\frac{e'\sin\varphi}{\sin\zeta}-ie'\cos\varphi\,.\,\mathrm{ctg}\,\zeta.
 \]
 \noindent If one now puts
 \[
@@ -430,7 +430,7 @@ e^{y}\,\mathrm{tg}\,\tfrac{1}{2}\zeta=\mathrm{tg}\,\tfrac{1}{2}\zeta',
 \]
 This quantity is thus decomposed into two factors, and from the first factor \(\frac{(x'-x)\lambda}{\rho^{3}}\) the unfavorable convergence caused by the quantity \((\mathrm{M}-\cos(E'-\varphi))^{-\frac{3}{2}}\) has disappeared. This first factor can therefore be expanded by the method of interpolation in multiples of \(M'\) without one's needing to compute very many terms, and without one's needing to divide the circumference into all too many parts. In return, it is true, the second factor \(\frac{1}{\lambda}\)
 \clearpage\SourceLeaf{650}\HistoricalHead{251}{R}{THEORETICAL ASTRONOMY. PERTURBATIONS OF PALLAS BY MARS.}\HistoricalFoot{}{32*}
-\noindent will have to be expanded with a larger number of terms taken into account\SourceUncertain{,}{;} this factor, however, can easily be expanded as far as desired, since it is here nothing other than the expansion, so frequently considered by \textsc{Gauss}, of the expression
+\noindent will have to be expanded with a larger number of terms taken into account; this factor, however, can easily be expanded as far as desired, since it is here nothing other than the expansion, so frequently considered by \textsc{Gauss}, of the expression
 \[
 (\alpha-\beta\cos\psi)^{-\frac{3}{2}}
 \]
@@ -519,7 +519,7 @@ In the same place\footnote{Ibid., S. 357.} it is said: “By virtue of a theorem
 
 \bigskip
 \begin{center}9. \textls[120]{Concluding Remark.}\end{center}
-With the years 1816---17 \textsc{Gauss}'s work in the field of theoretical astronomy comes to a complete end. His later astronomical investigations belong to the field of observational and spherical astronomy, while the center of gravity of his work in general shifted to related fields; in the years immediately following, geodesy in particular stands in the foreground of his activity. For further details on \SourceUncertain{\textsc{Gauss}}{\textsc{Gaüss}}'s astronomical occupations in this period one may see the first section of this treatise.
+With the years 1816---17 \textsc{Gauss}'s work in the field of theoretical astronomy comes to a complete end. His later astronomical investigations belong to the field of observational and spherical astronomy, while the center of gravity of his work in general shifted to related fields; in the years immediately following, geodesy in particular stands in the foreground of his activity. For further details on \textsc{Gauss}'s astronomical occupations in this period one may see the first section of this treatise.
 
 \bigskip
 \begin{center}\rule{4.5cm}{.4pt}\end{center}
