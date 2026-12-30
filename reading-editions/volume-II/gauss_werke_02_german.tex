@@ -4165,7 +4165,7 @@ a+bi&a-bi\\
 b-ai&b+ai
 \end{array}
 \]
-wobei wir zwei Gruppen von vier assoziierten Zahlen und vier Paare konjugierter Zahlen sehen; die gemeinsame Norm aller ist $aa+bb$. Die acht Zahlen reduzieren sich jedoch auf vier verschiedene, wenn entweder $a=\pm b$ oder für eine der beiden Zahlen $a,b=0$ gilt.
+wobei wir zwei Gruppen von vier assoziierten Zahlen und vier Paare konjugierter Zahlen sehen; die gemeinsame Norm aller ist $aa+bb$. Die acht Zahlen reduzieren sich jedoch auf vier verschiedene, wenn entweder $a=\pm b$ oder eine der beiden Zahlen $a$, $b$ gleich $0$ ist.
 
 Aus den angeführten Definitionen ergibt sich unmittelbar Folgendes:
 
@@ -4661,7 +4661,7 @@ Da die Zahlen der Sammlung $C^{\prime\prime}$ der Reihe nach den Zahlen der Samm
 \textsc{Satz.} \emph{Bezeichnet $k$ wie im vorigen Artikel eine durch den Modul $m$ nicht teilbare ganze Zahl und $t$ den kleinsten Exponenten (außer $0$), für den $k^t\equiv1\pmod m$ gilt, so ist $t$ ein Teiler jedes anderen Exponenten $u$, für den $k^u\equiv1\pmod m$ gilt.}
 
 \SourceLeaf{133}%
-\emph{Beweis.} Wäre $t$ kein Teiler von $u$, so sei $gt$ das nächstgrößere Vielfache von $u$ über $u$, sodass $gt-u$ eine positive ganze Zahl kleiner als $t$ ist. Aus $k^t\equiv1,k^u\equiv1$ folgt $0\equiv k^{gt}-k^u\equiv k^u(k^{gt-u}-1)$ und daher $k^{gt-u}\equiv1$; es gibt also eine Potenz von $k$ mit einem Exponenten kleiner als $t$, die der Einheit kongruent ist, gegen die Voraussetzung.
+\emph{Beweis.} Wäre $t$ kein Teiler von $u$, so sei $gt$ das nächstgrößere Vielfache von $[t]$ über $u$, sodass $gt-u$ eine positive ganze Zahl kleiner als $t$ ist. Aus $k^t\equiv1,k^u\equiv1$ folgt $0\equiv k^{gt}-k^u\equiv k^u(k^{gt-u}-1)$ und daher $k^{gt-u}\equiv1$; es gibt also eine Potenz von $k$ mit einem Exponenten kleiner als $t$, die der Einheit kongruent ist, gegen die Voraussetzung.
 
 Als Folgerung ergibt sich daraus, dass $t$ gewiss die Zahl $p-1$ teilt.
 
@@ -4891,7 +4891,7 @@ Den Zahlen dieser Klassen legen wir der Reihe nach die \emph{biquadratischen Cha
 Um eine ausgedehnte Untersuchung von Zahlenbeispielen zu den Charakteren der Zahlen zu erleichtern, fügen wir hier eine übersichtliche Tabelle hinzu. Mit ihrer Hilfe lässt sich der Charakter jeder gegebenen Zahl bezüglich eines Moduls, dessen Norm den Wert $157$ nicht übersteigt, mit wenig Arbeit erhalten, sofern die folgenden Bemerkungen beachtet werden.
 
 \SourceLeaf{142}%
-Da der Charakter einer zusammengesetzten Zahl gleich der Summe der Charaktere ihrer einzelnen Faktoren oder ihr nach dem Modul $4$ kongruent ist, genügt es, wenn wir für einen gegebenen Modul die Charaktere der Primzahlen angeben können. Da ferner die Charaktere der Einheiten $-1,i,-i$ offenbar den Zahlen $\frac12(p-1),\frac14(p-1),\frac34(p-1)$ nach dem Modul $4$ kongruent sind, genügt es auch, die Charaktere der unter ihren Assoziierten primären Zahlen anzugeben. Da schließlich nach dem Modul $m$ kongruente Moduln denselben Charakter haben, genügt es, die Charaktere solcher Zahlen in die Tabelle aufzunehmen, die in einem System absolut kleinster Reste enthalten sind. Außerdem zeigt eine ähnliche Schlussfolgerung wie in Artikel~58, dass, wenn für den Modul $a+bi$ der Charakter der Zahl $A+Bi$ gleich $\lambda$ ist und für den Modul $a-bi$ $\lambda^{\prime}$ der Charakter der Zahl $A-Bi$ ist, stets $\lambda\equiv-\lambda^{\prime}\pmod4$ gilt, oder gleichbedeutend $\lambda+\lambda^{\prime}$ durch $4$ teilbar ist. Daher genügt es, Moduln in die Tabelle aufzunehmen, in denen $b$ entweder $0$ oder positiv ist.
+Da der Charakter einer zusammengesetzten Zahl gleich der Summe der Charaktere ihrer einzelnen Faktoren oder ihr nach dem Modul $4$ kongruent ist, genügt es, wenn wir für einen gegebenen Modul die Charaktere der Primzahlen angeben können. Da ferner die Charaktere der Einheiten $-1,i,-i$ offenbar den Zahlen $\frac12(p-1),\frac14(p-1),\frac34(p-1)$ nach dem Modul $4$ kongruent sind, genügt es auch, die Charaktere der unter ihren Assoziierten primären Zahlen anzugeben. Da schließlich nach dem Modul $m$ kongruente Zahlen denselben Charakter haben, genügt es, die Charaktere solcher Zahlen in die Tabelle aufzunehmen, die in einem System absolut kleinster Reste enthalten sind. Außerdem zeigt eine ähnliche Schlussfolgerung wie in Artikel~58, dass, wenn für den Modul $a+bi$ der Charakter der Zahl $A+Bi$ gleich $\lambda$ ist und für den Modul $a-bi$ $\lambda^{\prime}$ der Charakter der Zahl $A-Bi$ ist, stets $\lambda\equiv-\lambda^{\prime}\pmod4$ gilt, oder gleichbedeutend $\lambda+\lambda^{\prime}$ durch $4$ teilbar ist. Daher genügt es, Moduln in die Tabelle aufzunehmen, in denen $b$ entweder $0$ oder positiv ist.
 
 \Needspace{8\baselineskip}
 Wird zum Beispiel der Charakter der Zahl $11-6i$ bezüglich des Moduls $-5-6i$ gesucht, so ersetzen wir diese Zahlen durch $11+6i,-5+6i$. Sodann bestimmen wir (Artikel~43) den absolut kleinsten Rest der Zahl $11+6i$ nach dem Modul $-5+6i$; er ist $-1-4i=-1\times(1+4i)$. Da für den Modul $-5+6i$ der Charakter von $-1$ gleich $30$, der Charakter der Zahl $1+4i$ nach der Tabelle dagegen $2$ ist, ergibt sich $32$ oder $0$ als Charakter der Zahl $11+6i$ für den Modul $-5+6i$ und nach der letzten Bemerkung somit auch als Charakter der Zahl $11-6i$ für den Modul $-5-6i$. Wird ebenso der Charakter der Zahl $-5+6i$ bezüglich des Moduls $11+6i$ gesucht, so zerlegt sich ihr absolut kleinster Rest $1-5i$ in die Faktoren $-i\;1+i,\;3-2i$, denen die Charaktere $117,0,1$ entsprechen. Der gesuchte Charakter ist daher $118$ oder $2$; derselbe Charakter ist auch der Zahl $-5-6i$ bezüglich des Moduls $11-6i$ beizulegen.
@@ -5245,7 +5245,7 @@ Geben wir also im vorigen Artikel $k$ den Wert $1+i$, so gilt $c=0,c^{\prime}=0,
 Was wir in den Art.~69---72 dargelegt haben, ist eigentlich unabhängig von der Voraussetzung, dass $m$ eine primäre Zahl ist. Von nun an nehmen wir jedoch wenigstens an, dass $a$ ungerade und $b$ gerade ist und außerdem $a,b$ und $a-b$ positive Zahlen sind. Zunächst müssen wir die Grenzen der Werte von $x$ in der Sammlung $G$ bestimmen.
 
 \SourceLeaf{154}%
-Setzt man $ay-bx=\eta,(a+b)x-(a-b)y=\zeta,p-2ax-2by=\theta$, so besteht das Kriterium für die Zahlen $x+yi$, die zur Sammlung $G$ gehören, in den drei Bedingungen, dass $\eta,\zeta,\theta$ positive Zahlen sind. Da $px=(a-b)\eta+a\zeta,p(a-2x)=a\theta+2b\eta$ gilt, müssen offenbar $x$ und $2a-x$ positive Zahlen sein, oder $x$ muss einer der Zahlen $1,2,3\ldots\frac12(a-1)$ gleich sein. Da ferner $(a-b)\theta=2b\zeta+p(a-b-2x)$ gilt, ist klar: Solange $x$ kleiner als $\frac12(a-b)$ ist, schließt die zweite Bedingung (nach der $\zeta$ positiv sein muss) die dritte (dass $\theta$ positiv sein muss) bereits ein. Ist dagegen $x$ größer als $\frac12(a-b)$, so ist die zweite Bedingung bereits in der dritten enthalten. Für die Werte von $x$, nämlich $1,2,3\ldots\frac12(a-b-1)$, braucht man daher nur dafür zu sorgen, dass $\eta$ und $\zeta$ positiv werden, oder dass $y$ größer als $\frac{bx}{a}$ und kleiner als $\frac{(a+b)x}{a-b}$ ist. Für einen solchen gegebenen Wert von $x$ beträgt die Gesamtzahl der Zahlen $x+yi$ somit
+Setzt man $ay-bx=\eta,(a+b)x-(a-b)y=\zeta,p-2ax-2by=\theta$, so besteht das Kriterium für die Zahlen $x+yi$, die zur Sammlung $G$ gehören, in den drei Bedingungen, dass $\eta,\zeta,\theta$ positive Zahlen sind. Da $px=(a-b)\eta+a\zeta,p(a-2x)=a\theta+2b\eta$ gilt, müssen offenbar $x$ und $[a-2x]$ positive Zahlen sein, oder $x$ muss einer der Zahlen $1,2,3\ldots\frac12(a-1)$ gleich sein. Da ferner $(a-b)\theta=2b\zeta+p(a-b-2x)$ gilt, ist klar: Solange $x$ kleiner als $\frac12(a-b)$ ist, schließt die zweite Bedingung (nach der $\zeta$ positiv sein muss) die dritte (dass $\theta$ positiv sein muss) bereits ein. Ist dagegen $x$ größer als $\frac12(a-b)$, so ist die zweite Bedingung bereits in der dritten enthalten. Für die Werte von $x$, nämlich $1,2,3\ldots\frac12(a-b-1)$, braucht man daher nur dafür zu sorgen, dass $\eta$ und $\zeta$ positiv werden, oder dass $y$ größer als $\frac{bx}{a}$ und kleiner als $\frac{(a+b)x}{a-b}$ ist. Für einen solchen gegebenen Wert von $x$ beträgt die Gesamtzahl der Zahlen $x+yi$ somit
 \[
 \left[\frac{(a+b)x}{a-b}\right]-\left[\frac{bx}{a}\right]
 \]
@@ -5317,7 +5317,7 @@ Die erste Reihe stellen wir nach Umkehrung ihrer Gliederfolge so dar:
 &+\left[\frac12(a+5-b)-\frac{5a}{2b}\right]+\text{usw.}+\left[\frac12(a-1)-\frac{(b-1)a}{2b}\right]
 \end{aligned}
 \]
-Dieser Ausdruck. Da für eine ganze Zahl $t$ und eine gebrochene Zahl $u$ allgemein $[t-u]=t-1-[u]$ gilt, geht er in den folgenden über:
+Da für eine ganze Zahl $t$ und eine gebrochene Zahl $u$ allgemein $[t-u]=t-1-[u]$ gilt, geht dieser Ausdruck in den folgenden über:
 \[
 \begin{aligned}
 &\frac18b(2a-4-b)-\left[\frac{a}{2b}\right]-\left[\frac{3a}{2b}\right]-\left[\frac{5a}{2b}\right]-\text{ usw. }-\left[\frac{(b-1)a}{2b}\right]\\

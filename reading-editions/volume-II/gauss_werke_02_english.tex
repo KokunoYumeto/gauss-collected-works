@@ -4163,7 +4163,7 @@ a+bi&a-bi\\
 b-ai&b+ai
 \end{array}
 \]
-in which we see two groups of four associated numbers and four pairs of conjugates; their common norm is $aa+bb$. But the eight numbers reduce to four distinct ones whenever either $a=\pm b$, or $a,b=0$ for one of the two numbers.
+in which we see two groups of four associated numbers and four pairs of conjugates; their common norm is $aa+bb$. But the eight numbers reduce to four distinct ones whenever either $a=\pm b$, or one of the two numbers $a$, $b$ is $=0$.
 
 \Needspace{5\baselineskip}
 The following results follow immediately from these definitions:
@@ -4667,7 +4667,7 @@ Since the numbers in $C^{\prime\prime}$ are congruent, in succession, to the num
 \textsc{Theorem.} \emph{If $k$, as in the preceding article, denotes an integer not divisible by the modulus $m$, and $t$ the least exponent (apart from $0$) for which $k^t\equiv1\pmod m$, then $t$ divides every other exponent $u$ for which $k^u\equiv1\pmod m$.}
 
 \SourceLeaf{133}%
-\emph{Proof.} If $t$ did not divide $u$, let $gt$ be the multiple of $u$ next greater than $u$, so that $gt-u$ is a positive integer less than $t$. From $k^t\equiv1,k^u\equiv1$ it follows that $0\equiv k^{gt}-k^u\equiv k^u(k^{gt-u}-1)$, and hence $k^{gt-u}\equiv1$: there is a power of $k$ with an exponent less than $t$ that is congruent to unity, contrary to the hypothesis.
+\emph{Proof.} If $t$ did not divide $u$, let $gt$ be the multiple of $[t]$ next greater than $u$, so that $gt-u$ is a positive integer less than $t$. From $k^t\equiv1,k^u\equiv1$ it follows that $0\equiv k^{gt}-k^u\equiv k^u(k^{gt-u}-1)$, and hence $k^{gt-u}\equiv1$: there is a power of $k$ with an exponent less than $t$ that is congruent to unity, contrary to the hypothesis.
 
 It follows as a corollary that $t$ certainly divides $p-1$.
 
@@ -4898,7 +4898,7 @@ We shall assign to the numbers in these classes the \emph{biquadratic characters
 To make an extensive examination of examples concerning the characters of numbers easier, we append a compact table here. With its help, the character of any given number with respect to a modulus whose norm does not exceed $157$ is obtained with little work, provided that the following observations are taken into account.
 
 \SourceLeaf{142}%
-Since the character of a composite number is equal to, or congruent modulo $4$ to, the sum of the characters of its individual factors, it suffices if we can assign the characters of prime numbers for a given modulus. Further, since the characters of the units $-1,i,-i$ are evidently congruent to the numbers $\frac12(p-1),\frac14(p-1),\frac34(p-1)$ modulo $4$, it will also suffice to give the characters of numbers that are primary among their associates. Finally, since moduli congruent modulo $m$ have the same character, it suffices to enter in the table the characters of numbers contained in a system of absolutely least residues. In addition, reasoning similar to that in Article~58 shows that, if for the modulus $a+bi$ the character of $A+Bi$ is $\lambda$, while for the modulus $a-bi$ $\lambda^{\prime}$ is the character of $A-Bi$, then we always have $\lambda\equiv-\lambda^{\prime}\pmod4$, or, equivalently, $\lambda+\lambda^{\prime}$ is divisible by $4$. It therefore suffices to enter in the table moduli in which $b$ is either $0$ or positive.
+Since the character of a composite number is equal to, or congruent modulo $4$ to, the sum of the characters of its individual factors, it suffices if we can assign the characters of prime numbers for a given modulus. Further, since the characters of the units $-1,i,-i$ are evidently congruent to the numbers $\frac12(p-1),\frac14(p-1),\frac34(p-1)$ modulo $4$, it will also suffice to give the characters of numbers that are primary among their associates. Finally, since numbers congruent modulo $m$ have the same character, it suffices to enter in the table the characters of numbers contained in a system of absolutely least residues. In addition, reasoning similar to that in Article~58 shows that, if for the modulus $a+bi$ the character of $A+Bi$ is $\lambda$, while for the modulus $a-bi$ $\lambda^{\prime}$ is the character of $A-Bi$, then we always have $\lambda\equiv-\lambda^{\prime}\pmod4$, or, equivalently, $\lambda+\lambda^{\prime}$ is divisible by $4$. It therefore suffices to enter in the table moduli in which $b$ is either $0$ or positive.
 
 \Needspace{8\baselineskip}
 Thus, for example, if the character of $11-6i$ with respect to the modulus $-5-6i$ is sought, we substitute the numbers $11+6i,-5+6i$ for them. We then determine (Article~43) the absolutely least residue of $11+6i$ modulo $-5+6i$, which is $-1-4i=-1\times(1+4i)$. Since for the modulus $-5+6i$ the character of $-1$ is $30$, while the character of $1+4i$, from the table, is $2$, we obtain $32$, or $0$, as the character of $11+6i$ for the modulus $-5+6i$; and, by the last observation, this is also the character of $11-6i$ for the modulus $-5-6i$. Likewise, if the character of $-5+6i$ with respect to the modulus $11+6i$ is sought, its absolutely least residue $1-5i$ is factored into $-i\;1+i,\;3-2i$, to which the characters $117,0,1$ correspond. Hence the character sought will be $118$, or $2$; the same character must also be assigned to $-5-6i$ with respect to the modulus $11-6i$.
@@ -5248,7 +5248,7 @@ Thus, if in the preceding article we give $k$ the value $1+i$, we have $c=0,c^{\
 What we have set out in Arts.~69---72 is, strictly speaking, independent of the assumption that $m$ is a primary number. From now on, however, we shall at least suppose that $a$ is odd and $b$ even, and further that $a,b$ and $a-b$ are positive numbers. First of all, we must establish the bounds on the values of $x$ in the collection $G$.
 
 \SourceLeaf{154}%
-Putting $ay-bx=\eta,(a+b)x-(a-b)y=\zeta,p-2ax-2by=\theta$, the criterion for numbers $x+yi$ to belong to the collection $G$ consists in the three conditions that $\eta,\zeta,\theta$ be positive numbers. Since $px=(a-b)\eta+a\zeta,p(a-2x)=a\theta+2b\eta$, it is evident that $x$ and $2a-x$ must be positive numbers, or that $x$ must equal one of the numbers $1,2,3\ldots\frac12(a-1)$. Further, since $(a-b)\theta=2b\zeta+p(a-b-2x)$, it is clear that, as long as $x$ is less than $\frac12(a-b)$, the second condition (requiring $\zeta$ to be positive) already implies the third (that $\theta$ must be positive). Conversely, whenever $x$ is greater than $\frac12(a-b)$, the second condition is already contained in the third. Thus, for the values $x$ takes in $1,2,3\ldots\frac12(a-b-1)$, we need only ensure that $\eta$ and $\zeta$ are positive, or that $y$ is greater than $\frac{bx}{a}$ and less than $\frac{(a+b)x}{a-b}$. For such a given value of $x$, the total count of numbers $x+yi$ is therefore
+Putting $ay-bx=\eta,(a+b)x-(a-b)y=\zeta,p-2ax-2by=\theta$, the criterion for numbers $x+yi$ to belong to the collection $G$ consists in the three conditions that $\eta,\zeta,\theta$ be positive numbers. Since $px=(a-b)\eta+a\zeta,p(a-2x)=a\theta+2b\eta$, it is evident that $x$ and $[a-2x]$ must be positive numbers, or that $x$ must equal one of the numbers $1,2,3\ldots\frac12(a-1)$. Further, since $(a-b)\theta=2b\zeta+p(a-b-2x)$, it is clear that, as long as $x$ is less than $\frac12(a-b)$, the second condition (requiring $\zeta$ to be positive) already implies the third (that $\theta$ must be positive). Conversely, whenever $x$ is greater than $\frac12(a-b)$, the second condition is already contained in the third. Thus, for the values $x$ takes in $1,2,3\ldots\frac12(a-b-1)$, we need only ensure that $\eta$ and $\zeta$ are positive, or that $y$ is greater than $\frac{bx}{a}$ and less than $\frac{(a+b)x}{a-b}$. For such a given value of $x$, the total count of numbers $x+yi$ is therefore
 \[
 \left[\frac{(a+b)x}{a-b}\right]-\left[\frac{bx}{a}\right]
 \]
@@ -5319,7 +5319,7 @@ We write the first series, with the order of its terms reversed, as follows:
 &+\left[\frac12(a+5-b)-\frac{5a}{2b}\right]+\text{etc.}+\left[\frac12(a-1)-\frac{(b-1)a}{2b}\right]
 \end{aligned}
 \]
-This expression. Since, with $t$ denoting an integer and $u$ a fraction, we generally have $[t-u]=t-1-[u]$, it changes into the following:
+Since, with $t$ denoting an integer and $u$ a fraction, we generally have $[t-u]=t-1-[u]$, this expression changes into the following:
 \[
 \begin{aligned}
 &\frac18b(2a-4-b)-\left[\frac{a}{2b}\right]-\left[\frac{3a}{2b}\right]-\left[\frac{5a}{2b}\right]-\text{ etc. }-\left[\frac{(b-1)a}{2b}\right]\\
