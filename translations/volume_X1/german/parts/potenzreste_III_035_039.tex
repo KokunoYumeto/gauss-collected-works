@@ -3,15 +3,15 @@
 \SourceGroup{III}
 \HistoricTitle{FÜNFTER BEWEIS DES FUNDAMENTALSATZES ÜBER QUADRATISCHE RESTE.}
 \HistoricCitation{[Aus Handbuch 21, Bg. Aufsätze, Notizen und Rechnungen, die zur Mathematik und Astronomie gehören. Begonnen im September 1813, S. 4—5.]}
-\par\indent I) Es sei $p$ eine (ungerade) Primzahl, $a$ eine Primitivwurzel für den Modul $p$ und $x$ eine Größe, die unbestimmt bleibt. Wir bezeichnen mit $fx$ die Funktion
+\par\indent I) Es sei $p$ eine (ungerade) Primzahl, $\alpha$ eine Primitivwurzel für den Modul $p$ und $x$ eine Größe, die unbestimmt bleibt. Wir bezeichnen mit $fx$ die Funktion
 \[
-[1+]x+x^a+x^{aa}+x^{a^3}+x^{a^4}+x^{a^5}+\text{etc.}+x^{a^{p-2}}.
+[1+]x+x^\alpha+x^{\alpha\alpha}+x^{\alpha^3}+x^{\alpha^4}+x^{\alpha^5}+\text{etc.}+x^{\alpha^{p-2}}.
 \]
 \noindent Man sieht leicht, dass
 \[
 fx-([1+]x+xx+x^3+\text{etc.}+x^{p-1})
 \]
-\noindent durch $1-x^p$ teilbar sein muss, da die Zahlen $1,a,aa,a^3\ldots,a^{p-2}$ den Zahlen $1,\allowbreak2,\allowbreak3,\allowbreak4,\allowbreak\ldots,\allowbreak p-1$ nach dem Modul $p$ kongruent sind (ohne Berücksichtigung der Reihenfolge). Es ist also $fx$ durch
+\noindent durch $1-x^p$ teilbar sein muss, da die Zahlen $1,\alpha,\alpha\alpha,\alpha^3\ldots,\alpha^{p-2}$ den Zahlen $1,\allowbreak2,\allowbreak3,\allowbreak4,\allowbreak\ldots,\allowbreak p-1$ nach dem Modul $p$ kongruent sind (ohne Berücksichtigung der Reihenfolge). Es ist also $fx$ durch
 \[
 1+x+xx+\text{etc.}+x^{p-1}=\tfrac{1-x^p}{1-x}
 \]
@@ -26,38 +26,38 @@ fx-([1+]x+xx+x^3+\text{etc.}+x^{p-1})
 
 II) Man bezeichne ferner
 \[
-x-x^a+x^{aa}-x^{a^3}+\text{etc.}-x^{a^{p-2}}
+x-x^\alpha+x^{\alpha\alpha}-x^{\alpha^3}+\text{etc.}-x^{\alpha^{p-2}}
 \]
 \noindent mit $\xi$. Dann ist
 \[
-+x\xi-(x^2-x^{a+1}+x^{aa+1}-x^{a^3+1}+\text{etc.}-x^{a^{p-2}+1})=0
++x\xi-(x^2-x^{\alpha+1}+x^{\alpha\alpha+1}-x^{\alpha^3+1}+\text{etc.}-x^{\alpha^{p-2}+1})=0
 \]
 \noindent und die Größen
 \begingroup\small
 \[
 \begin{aligned}
--x^a\xi&-(x^{2a}-x^{aa+a}+x^{a^3+a}-x^{a^4+a}+\text{etc.}-x^{a^{p-1}+a}),\\
-+x^{aa}\xi&-(x^{2aa}-x^{a^3+aa}+x^{a^4+aa}-x^{a^5+aa}+\text{etc.}-x^{a^p+aa}),\\
--x^{a^3}\xi&-(x^{2a^3}-x^{a^4+a^3}+x^{a^5+a^3}-x^{a^6+a^3}+\text{etc.}-x^{a^{p+1}+a^3}),\\
-+x^{a^4}\xi&-(x^{2a^4}-x^{a^5+a^4}+x^{a^6+a^4}-x^{a^7+a^4}+\text{etc.}-x^{a^{p+2}+a^4})
+-x^\alpha\xi&-(x^{2\alpha}-x^{\alpha\alpha+\alpha}+x^{\alpha^3+\alpha}-x^{\alpha^4+\alpha}+\text{etc.}-x^{\alpha^{p-1}+\alpha}),\\
++x^{\alpha\alpha}\xi&-(x^{2\alpha\alpha}-x^{\alpha^3+\alpha\alpha}+x^{\alpha^4+\alpha\alpha}-x^{\alpha^5+\alpha\alpha}+\text{etc.}-x^{\alpha^p+\alpha\alpha}),\\
+-x^{\alpha^3}\xi&-(x^{2\alpha^3}-x^{\alpha^4+\alpha^3}+x^{\alpha^5+\alpha^3}-x^{\alpha^6+\alpha^3}+\text{etc.}-x^{\alpha^{p+1}+\alpha^3}),\\
++x^{\alpha^4}\xi&-(x^{2\alpha^4}-x^{\alpha^5+\alpha^4}+x^{\alpha^6+\alpha^4}-x^{\alpha^7+\alpha^4}+\text{etc.}-x^{\alpha^{p+2}+\alpha^4})
 \end{aligned}
 \]
 \begin{center}usw. bis zu\end{center}
 \[
--x^{a^{p-2}}\xi-(x^{2a^{p-2}}-x^{a^{p-1}+a^{p-2}}+x^{a^p+a^{p-2}}-x^{a^{p+1}+a^{p-2}}+\text{etc.}-x^{a^{2p-4}+a^{p-2}})
+-x^{\alpha^{p-2}}\xi-(x^{2\alpha^{p-2}}-x^{\alpha^{p-1}+\alpha^{p-2}}+x^{\alpha^p+\alpha^{p-2}}-x^{\alpha^{p+1}+\alpha^{p-2}}+\text{etc.}-x^{\alpha^{2p-4}+\alpha^{p-2}})
 \]
 \endgroup
 \noindent sind jeweils für sich durch $1-x^p$ teilbar. Addiert man alles, so ist folglich klar, dass
 \[
-\xi\xi-f(x^2)+f(x^{a+1})-f(x^{aa+1})+f(x^{a^3+1})-\text{etc.}+f(x^{a^{p-2}+1})
+\xi\xi-f(x^2)+f(x^{\alpha+1})-f(x^{\alpha\alpha+1})+f(x^{\alpha^3+1})-\text{etc.}+f(x^{\alpha^{p-2}+1})
 \]
 \noindent durch $1-x^p$ teilbar ist, also auch durch $\frac{1-x^p}{1-x}$. Nun ist aber bekanntlich unter den Zahlen
 \[
-2,\ a+1,\ aa+1,\ a^3+1\text{ etc. bis }a^{p-2}+1
+2,\ \alpha+1,\ \alpha\alpha+1,\ \alpha^3+1\text{ etc. bis }\alpha^{p-2}+1
 \]
-\noindent nur eine einzige, nämlich $a^{\frac12(p-1)}+1$, durch $p$ teilbar: Dem vorhergehenden Lehrsatz zufolge ist also
+\noindent nur eine einzige, nämlich $\alpha^{\frac12(p-1)}+1$, durch $p$ teilbar: Dem vorhergehenden Lehrsatz zufolge ist also
 \[
-\xi\xi\mp f(x^{a^{\frac12(p-1)}+1})
+\xi\xi\mp f(x^{\alpha^{\frac12(p-1)}+1})
 \]
 \noindent und folglich $\xi\xi\mp p$ durch $\frac{1-x^p}{1-x}$ teilbar, wobei das obere oder das untere Vorzeichen gilt, je nachdem, ob $\tfrac12(p-1)$ gerade oder ungerade ist, d. h. je nachdem, ob $p$ von der Form $4m+1$ oder $4m-1$ ist.
 \clearpage
@@ -75,24 +75,24 @@ x-x^a+x^{aa}-x^{a^3}+\text{etc.}-x^{a^{p-2}}
 
 IV) Nehmen wir jetzt noch an, dass auch $q$ eine von $p$ verschiedene Primzahl ist, so folgt aus dem Lehrsatz, der in den \textit{Disqu. Ar.} p. 46\begingroup\renewcommand{\thefootnote}{[*)}\footnote{Werke I, S. 42.]}\textsuperscript{]}\endgroup\ steht, dass
 \[
-\xi^q-(x^q-x^{aq}+x^{aaq}-x^{a^3q}+x^{a^4q}-\text{etc.}-x^{a^{p-2}q})
+\xi^q-(x^q-x^{\alpha q}+x^{\alpha\alpha q}-x^{\alpha^3q}+x^{\alpha^4q}-\text{etc.}-x^{\alpha^{p-2}q})
 \]
-\noindent durch $q$ teilbar ist, also die Form $q\mathbf X$ hat, wobei $\mathbf X$ eine Funktion mit lauter ganzzahligen Koeffizienten bezeichnet. Nun ist $q$ nach dem Modul $p$ zu einer Potenz von $a$ kongruent; es sei $q\equiv a^\mu$. Es ist also
+\noindent durch $q$ teilbar ist, also die Form $q\mathbf X$ hat, wobei $\mathbf X$ eine Funktion mit lauter ganzzahligen Koeffizienten bezeichnet. Nun ist $q$ nach dem Modul $p$ zu einer Potenz von $\alpha$ kongruent; es sei $q\equiv \alpha^\mu$. Es ist also
 \begingroup\small
 \[
 \begin{aligned}
-&x^q-x^{aq}+x^{aaq}-\text{etc.}-x^{a^{p-2}q}\\
-&\qquad-(x^{a^u}-x^{a^{u+1}}+x^{a^{\mu+2}}-x^{a^{\mu+3}}+\text{etc.}-x^{a^{p+\mu-2}})
+&x^q-x^{\alpha q}+x^{\alpha\alpha q}-\text{etc.}-x^{\alpha^{p-2}q}\\
+&\qquad-(x^{\alpha^u}-x^{\alpha^{u+1}}+x^{\alpha^{\mu+2}}-x^{\alpha^{\mu+3}}+\text{etc.}-x^{\alpha^{p+\mu-2}})
 \end{aligned}
 \]
 \endgroup
 \noindent durch $1-x^p$ teilbar; durch dieselbe Größe ist aber auch
 \[
-x^{a^u}-x^{a^{\mu+1}}+x^{a^{\mu+2}}-x^{a^{\mu+3}}+\text{etc.}-x^{a^{p+\mu-2}}\mp\xi
+x^{\alpha^u}-x^{\alpha^{\mu+1}}+x^{\alpha^{\mu+2}}-x^{\alpha^{\mu+3}}+\text{etc.}-x^{\alpha^{p+\mu-2}}\mp\xi
 \]
 \noindent teilbar, wobei das obere oder das untere Vorzeichen gilt, je nachdem, ob $\mu$ gerade oder ungerade ist, d. h. je nachdem, ob $q$ ein quadratischer Rest oder Nichtrest modulo $p$ ist. Um Verwirrung durch die doppelten Vorzeichen zu vermeiden, wollen wir annehmen, dass der Buchstabe $\varepsilon$ im ersten Fall die Größe $+1$, im zweiten die Größe $-1$ bezeichnet; folglich ist
 \[
-x^q-x^{aq}+x^{aaq}-x^{a^3q}+\text{etc.}-x^{a^{p-2}q}-\varepsilon\xi
+x^q-x^{\alpha q}+x^{\alpha\alpha q}-x^{\alpha^3q}+\text{etc.}-x^{\alpha^{p-2}q}-\varepsilon\xi
 \]
 \clearpage
 

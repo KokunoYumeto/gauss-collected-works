@@ -3,15 +3,15 @@
 \SourceGroup{III}
 \HistoricTitle{FIFTH PROOF OF THE FUNDAMENTAL THEOREM ON QUADRATIC RESIDUES.}
 \HistoricCitation{[From Notebook 21, Bg. Essays, notes, and calculations relating to mathematics and astronomy. Begun September 1813, S. 4—5.]}
-\par\indent I) Let $p$ be an (odd) prime number, $a$ a primitive root for the modulus $p$, and $x$ a quantity that remains indeterminate. We denote by $fx$ the function
+\par\indent I) Let $p$ be an (odd) prime number, $\alpha$ a primitive root for the modulus $p$, and $x$ a quantity that remains indeterminate. We denote by $fx$ the function
 \[
-[1+]x+x^a+x^{aa}+x^{a^3}+x^{a^4}+x^{a^5}+\text{etc.}+x^{a^{p-2}}.
+[1+]x+x^\alpha+x^{\alpha\alpha}+x^{\alpha^3}+x^{\alpha^4}+x^{\alpha^5}+\text{etc.}+x^{\alpha^{p-2}}.
 \]
 \noindent One easily sees that
 \[
 fx-([1+]x+xx+x^3+\text{etc.}+x^{p-1})
 \]
-\noindent must be divisible by $1-x^p$, since the numbers $1,a,aa,a^3\ldots,a^{p-2}$ are congruent to the numbers $1,\allowbreak2,\allowbreak3,\allowbreak4,\allowbreak\ldots,\allowbreak p-1$ modulo $p$ (without regard to the order). Thus $fx$ has
+\noindent must be divisible by $1-x^p$, since the numbers $1,\alpha,\alpha\alpha,\alpha^3\ldots,\alpha^{p-2}$ are congruent to the numbers $1,\allowbreak2,\allowbreak3,\allowbreak4,\allowbreak\ldots,\allowbreak p-1$ modulo $p$ (without regard to the order). Thus $fx$ has
 \[
 1+x+xx+\text{etc.}+x^{p-1}=\tfrac{1-x^p}{1-x}
 \]
@@ -26,38 +26,38 @@ fx-([1+]x+xx+x^3+\text{etc.}+x^{p-1})
 
 II) Further, let
 \[
-x-x^a+x^{aa}-x^{a^3}+\text{etc.}-x^{a^{p-2}}
+x-x^\alpha+x^{\alpha\alpha}-x^{\alpha^3}+\text{etc.}-x^{\alpha^{p-2}}
 \]
 \noindent be denoted by $\xi$. Then
 \[
-+x\xi-(x^2-x^{a+1}+x^{aa+1}-x^{a^3+1}+\text{etc.}-x^{a^{p-2}+1})=0
++x\xi-(x^2-x^{\alpha+1}+x^{\alpha\alpha+1}-x^{\alpha^3+1}+\text{etc.}-x^{\alpha^{p-2}+1})=0
 \]
 \noindent and the quantities
 \begingroup\small
 \[
 \begin{aligned}
--x^a\xi&-(x^{2a}-x^{aa+a}+x^{a^3+a}-x^{a^4+a}+\text{etc.}-x^{a^{p-1}+a}),\\
-+x^{aa}\xi&-(x^{2aa}-x^{a^3+aa}+x^{a^4+aa}-x^{a^5+aa}+\text{etc.}-x^{a^p+aa}),\\
--x^{a^3}\xi&-(x^{2a^3}-x^{a^4+a^3}+x^{a^5+a^3}-x^{a^6+a^3}+\text{etc.}-x^{a^{p+1}+a^3}),\\
-+x^{a^4}\xi&-(x^{2a^4}-x^{a^5+a^4}+x^{a^6+a^4}-x^{a^7+a^4}+\text{etc.}-x^{a^{p+2}+a^4})
+-x^\alpha\xi&-(x^{2\alpha}-x^{\alpha\alpha+\alpha}+x^{\alpha^3+\alpha}-x^{\alpha^4+\alpha}+\text{etc.}-x^{\alpha^{p-1}+\alpha}),\\
++x^{\alpha\alpha}\xi&-(x^{2\alpha\alpha}-x^{\alpha^3+\alpha\alpha}+x^{\alpha^4+\alpha\alpha}-x^{\alpha^5+\alpha\alpha}+\text{etc.}-x^{\alpha^p+\alpha\alpha}),\\
+-x^{\alpha^3}\xi&-(x^{2\alpha^3}-x^{\alpha^4+\alpha^3}+x^{\alpha^5+\alpha^3}-x^{\alpha^6+\alpha^3}+\text{etc.}-x^{\alpha^{p+1}+\alpha^3}),\\
++x^{\alpha^4}\xi&-(x^{2\alpha^4}-x^{\alpha^5+\alpha^4}+x^{\alpha^6+\alpha^4}-x^{\alpha^7+\alpha^4}+\text{etc.}-x^{\alpha^{p+2}+\alpha^4})
 \end{aligned}
 \]
 \begin{center}etc. up to\end{center}
 \[
--x^{a^{p-2}}\xi-(x^{2a^{p-2}}-x^{a^{p-1}+a^{p-2}}+x^{a^p+a^{p-2}}-x^{a^{p+1}+a^{p-2}}+\text{etc.}-x^{a^{2p-4}+a^{p-2}})
+-x^{\alpha^{p-2}}\xi-(x^{2\alpha^{p-2}}-x^{\alpha^{p-1}+\alpha^{p-2}}+x^{\alpha^p+\alpha^{p-2}}-x^{\alpha^{p+1}+\alpha^{p-2}}+\text{etc.}-x^{\alpha^{2p-4}+\alpha^{p-2}})
 \]
 \endgroup
 \noindent are each separately divisible by $1-x^p$. If one adds everything together, it is therefore clear that
 \[
-\xi\xi-f(x^2)+f(x^{a+1})-f(x^{aa+1})+f(x^{a^3+1})-\text{etc.}+f(x^{a^{p-2}+1})
+\xi\xi-f(x^2)+f(x^{\alpha+1})-f(x^{\alpha\alpha+1})+f(x^{\alpha^3+1})-\text{etc.}+f(x^{\alpha^{p-2}+1})
 \]
 \noindent will be divisible by $1-x^p$, and hence also by $\frac{1-x^p}{1-x}$. But it is well known that among the numbers
 \[
-2,\ a+1,\ aa+1,\ a^3+1\text{ etc. up to }a^{p-2}+1
+2,\ \alpha+1,\ \alpha\alpha+1,\ \alpha^3+1\text{ etc. up to }\alpha^{p-2}+1
 \]
-\noindent only one, namely $a^{\frac12(p-1)}+1$, is divisible by $p$: according to the preceding theorem, therefore,
+\noindent only one, namely $\alpha^{\frac12(p-1)}+1$, is divisible by $p$: according to the preceding theorem, therefore,
 \[
-\xi\xi\mp f(x^{a^{\frac12(p-1)}+1})
+\xi\xi\mp f(x^{\alpha^{\frac12(p-1)}+1})
 \]
 \noindent and consequently $\xi\xi\mp p$ will be divisible by $\frac{1-x^p}{1-x}$, where the upper or lower sign applies according as $\tfrac12(p-1)$ is even or odd, i.e. according as $p$ is of the form $4m+1$ or $4m-1$.
 \clearpage
@@ -75,24 +75,24 @@ x-x^a+x^{aa}-x^{a^3}+\text{etc.}-x^{a^{p-2}}
 
 IV) If we now assume further that $q$ too is a prime number distinct from $p$, it follows from the theorem given in the \textit{Disqu. Ar.} p. 46\begingroup\renewcommand{\thefootnote}{[*)}\footnote{Werke I, S. 42.]}\textsuperscript{]}\endgroup\ that
 \[
-\xi^q-(x^q-x^{aq}+x^{aaq}-x^{a^3q}+x^{a^4q}-\text{etc.}-x^{a^{p-2}q})
+\xi^q-(x^q-x^{\alpha q}+x^{\alpha\alpha q}-x^{\alpha^3q}+x^{\alpha^4q}-\text{etc.}-x^{\alpha^{p-2}q})
 \]
-\noindent will be divisible by $q$, or of the form $q\mathbf X$, so that $\mathbf X$ denotes a function with integer coefficients throughout. Now $q$ is congruent modulo $p$ to a power of $a$; let $q\equiv a^\mu$. Thus
+\noindent will be divisible by $q$, or of the form $q\mathbf X$, so that $\mathbf X$ denotes a function with integer coefficients throughout. Now $q$ is congruent modulo $p$ to a power of $\alpha$; let $q\equiv \alpha^\mu$. Thus
 \begingroup\small
 \[
 \begin{aligned}
-&x^q-x^{aq}+x^{aaq}-\text{etc.}-x^{a^{p-2}q}\\
-&\qquad-(x^{a^u}-x^{a^{u+1}}+x^{a^{\mu+2}}-x^{a^{\mu+3}}+\text{etc.}-x^{a^{p+\mu-2}})
+&x^q-x^{\alpha q}+x^{\alpha\alpha q}-\text{etc.}-x^{\alpha^{p-2}q}\\
+&\qquad-(x^{\alpha^u}-x^{\alpha^{u+1}}+x^{\alpha^{\mu+2}}-x^{\alpha^{\mu+3}}+\text{etc.}-x^{\alpha^{p+\mu-2}})
 \end{aligned}
 \]
 \endgroup
 \noindent is divisible by $1-x^p$; it is, however, by this same quantity that
 \[
-x^{a^u}-x^{a^{\mu+1}}+x^{a^{\mu+2}}-x^{a^{\mu+3}}+\text{etc.}-x^{a^{p+\mu-2}}\mp\xi
+x^{\alpha^u}-x^{\alpha^{\mu+1}}+x^{\alpha^{\mu+2}}-x^{\alpha^{\mu+3}}+\text{etc.}-x^{\alpha^{p+\mu-2}}\mp\xi
 \]
 \noindent will also be divisible, where the upper or lower sign applies according as $\mu$ is even or odd, i.e. according as $q$ is a quadratic residue or nonresidue of $p$. To avoid causing confusion with the double signs, we will assume that the letter $\varepsilon$ denotes the quantity $+1$ in the former case and the quantity $-1$ in the second; consequently,
 \[
-x^q-x^{aq}+x^{aaq}-x^{a^3q}+\text{etc.}-x^{a^{p-2}q}-\varepsilon\xi
+x^q-x^{\alpha q}+x^{\alpha\alpha q}-x^{\alpha^3q}+\text{etc.}-x^{\alpha^{p-2}q}-\varepsilon\xi
 \]
 \clearpage
 

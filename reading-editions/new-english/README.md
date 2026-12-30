@@ -82,24 +82,30 @@ Altogether 134 misread numbers were corrected, most of them in volume IV, and 95
 
 ## The formulas
 
-On 28 December 2026 every sign of twelve volumes, the formulas included, was compared with the scans by a small neural network. It learns the type of the volumes from their own pages: our page, on which every letter is known, and the scan are taken apart by the same rules into signs in reading order; the two rows are laid beside each other, and the pairs that fit teach the network what the printed letters look like. Nobody has to mark examples, and it runs on one desktop computer in about five minutes a volume. It confirmed 95.7 percent of 11.3 million signs. Claude Opus 5.6 at effort max looked at the places where it clearly read another sign and at a part of those that it could not decide; the others are not checked. Volumes VIII and X.1, pp. 271 to 299 of I and the maps and number tables of the atlas in XII were left out.
+On 28 and 29 December 2026 the signs of the fourteen volumes, the formulas included, were compared with the scans by a small neural network. It learns the type of the volumes from their own pages: our page, on which every letter is known, and the scan are taken apart by the same rules into signs in reading order; the two rows are laid beside each other, and the pairs that fit teach the network what the printed letters look like. Nobody has to mark examples, and it runs on one desktop computer in about five minutes a volume. It confirmed 95.7 percent of 12.6 million signs. Pages 271 to 299 of I and the maps and number tables of the atlas in XII were left out.
 
-811 misreadings were corrected. Most are letters in formulas: a Latin a for a printed α, a small θ for the capital Θ, an x for κ (volume III). Among the numbers are 15 small fractions in the letters of volume VI. Many tables were also calculated anew, among them the decimal fractions of volume II (56,277 figures), the tables for widows' pensions and for geodesy in IV and the perturbations of Pallas in VII. Volume II follows the second printing of 1876, which was set anew; the scan compared here was that of the first printing of 1863. The pages of 1876 were looked up for the tables and for a few other places; the other differences are not decided.
+The places where it clearly read another sign were looked at by Claude Opus 5.6 at effort max. In II, VIII and X.1 Claude Sonnet 5.6 at effort low judged them, on pictures that show the place in the print and on our page; of 72 errors planted among them it found 63, and it called one of 72 right places wrong. What it called wrong was looked at a second time. Places that the network could not decide are checked only in part. Volume II is compared with the printing of 1876, which our text follows; its number tables were tested by calculation.
 
-| Volume | Signs confirmed, percent | Letters in formulas | Commas taken for full stops | Names of places | Other numbers and signs |
-|---|---:|---:|---:|---:|---:|
-| I | 96.3 | 8 | 57 |  | 3 |
-| II | 91.6 |  | 6 |  | 3 |
-| III | 95.2 | 129 | 22 |  | 9 |
-| IV | 93.5 | 22 | 1 | 63 | 1 |
-| V | 97.2 | 8 | 5 |  | 2 |
-| VI | 96.9 | 4 |  |  | 18 |
-| VII | 94.6 | 188 |  |  | 7 |
-| IX | 96.2 | 76 |  |  | 9 |
-| X.2 | 97.1 | 17 |  |  | 2 |
-| XI.1 | 95.5 |  |  |  | 2 |
-| XI.2 | 96.6 | 147 |  |  | 1 |
-| XII | 96.2 |  |  |  | 1 |
+The words of all originals were then compared once more with a text recognition of the scans. Where the two differed by a letter or two, Claude Sonnet 5.6 typed the printed word from a picture without knowing our text, 1,184 words in all. Most of the 64 words corrected are Latin, where the transcription had changed a tense: *habebitur* for the printed *habetur*, *transit* for *transibit*.
+
+917 misreadings were corrected. Most are letters in formulas: a Latin a for a printed α, a small θ for the capital Θ, an x for κ (volume III). Among the numbers are 15 small fractions in the letters of volume VI. Many tables were also calculated anew, among them the decimal fractions of volume II (56,277 figures), the tables for widows' pensions and for geodesy in IV and the perturbations of Pallas in VII.
+
+| Volume | Signs confirmed, percent | Letters and signs in formulas | Commas taken for full stops | Names of places | Other numbers and signs | Words, 29 December |
+|---|---:|---:|---:|---:|---:|---:|
+| I | 96.3 | 8 | 57 |  | 3 | 13 |
+| II | 92.3 | 7 | 6 |  | 3 | 10 |
+| III | 95.2 | 129 | 22 |  | 9 | 10 |
+| IV | 93.5 | 22 | 1 | 63 | 2 | 8 |
+| V | 97.2 | 8 | 5 |  | 2 | 1 |
+| VI | 96.9 | 4 |  |  | 18 | 3 |
+| VII | 94.6 | 188 |  |  | 7 | 1 |
+| VIII | 94.8 | 29 |  |  | 2 | 4 |
+| IX | 96.2 | 76 |  |  | 9 | 2 |
+| X.1 | 95.0 | 2 |  |  | 1 | 11 |
+| X.2 | 97.1 | 17 |  |  | 2 |  |
+| XI.1 | 95.5 |  |  |  | 2 | 1 |
+| XI.2 | 96.6 | 147 |  |  | 1 |  |
+| XII | 96.2 |  |  |  | 1 |  |
 
 ## The misprints of the print
 
