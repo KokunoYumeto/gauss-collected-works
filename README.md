@@ -151,6 +151,12 @@ The translations distinguish the historical editors’ comments from Gauss’s o
 
 Browse the [original-language editions](original-language/) or [translations](translations/). Download the full source folder with its relative paths, including fonts, drawing files and image credits. Two packages hold the same files: [originals](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2027-01-02/Gauss_Original_Language_LaTeX.zip) and [translations](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-2027-01-02/Gauss_English_German_Collected_LaTeX.zip). For IX use the [repository sources](original-language/volume-IX/) for the Internet Archive reference to the comparison copy.
 
+## Glossary
+
+The technical words of this translation are collected in a glossary, which anyone may use for other translations: [German, Latin and French with the English](reading-editions/new-english/glossary.tsv).
+
+All our glossaries together: [look up a word](https://kokunoyumeto.github.io/mathematical-glossaries/) · [all lists with German words](https://github.com/KokunoYumeto/mathematical-glossaries/blob/main/languages/german.md) · [the whole collection](https://github.com/KokunoYumeto/mathematical-glossaries).
+
 ## Authorship and sources
 
 Carl Friedrich Gauss is the author of the historical mathematical text. Historical editors, correspondents and contributors retain their named credits. Original-language text is AI-transcribed, with AI-produced source comparisons and typesetting; the English and German texts are AI-translated. Exact model credits and source versions remain in the accompanying editions and guides.
