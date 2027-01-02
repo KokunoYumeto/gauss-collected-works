@@ -1,6 +1,7 @@
 % Part II. English translation, from the edition translations/volume_V/english/main.tex of https://github.com/KokunoYumeto/gauss-collected-works. See the edition notice for scope and credits.
 %% the edition's own definitions, from its preamble, set inside its part
 % the edition's language
+\GPhy{english}%
 \selectlanguage{english}
 \setlength{\parindent}{1.2em}\setlength{\parskip}{0pt plus .3pt}
 \setlength{\emergencystretch}{1.4em}
@@ -13511,7 +13512,7 @@ Take $x,y,z$ as the coordinates of an unspecified point on the first line and $x
 \int\int\frac{\begin{gathered}
 (x'-x)(\mathrm dy\,\mathrm dz'-\mathrm dz\,\mathrm dy')\\
 +(y'-y)(\mathrm dz\,\mathrm dx'-\mathrm dx\,\mathrm dz')\\
-+(z-z')(\mathrm dx\,\mathrm dy'-\mathrm dy\,\mathrm dx')
++([z'-z])(\mathrm dx\,\mathrm dy'-\mathrm dy\,\mathrm dx')
 \end{gathered}}{[(x'-x)^2+(y'-y)^2+(z'-z)^2]^{\frac{3}{2}}}=V
 \]
 Then, integrating along both lines, the value of the integral is
@@ -14756,8 +14757,8 @@ always holds when $\xi,\eta,\zeta$ in the first integral are the coordinates of 
 In No. 9 it was proved that the several expressions for the potential function $V$ all give the same value. We can put the proof in symmetric form by introducing the function $R$
 \[
 \begin{aligned}
-={}&xx\operatorname{arctang}\frac{yz}{xr}+yy\operatorname{arctang}\frac{zx}{yr}+zz\operatorname{arctang}\frac{xy}{zx}\\
-&+2yzi\operatorname{arctang}\frac{xi}r+2zxi\operatorname{arctang}\frac{yi}r+2xyi\operatorname{arctang}\frac{zi}r
+={}&xx\operatorname{arctang}\frac{yz}{xr}+yy\operatorname{arctang}\frac{zx}{yr}+zz\operatorname{arctang}\frac{xy}{z[r]}\\
+&+2yzi\operatorname{arctang}\frac{xi}r+2zx[i]\operatorname{arctang}\frac{yi}r+2xy[i]\operatorname{arctang}\frac{zi}r
 \end{aligned}
 \]
 where $i$ stands for $\BareRoot{-1}$, and noting that the equations
@@ -16348,3 +16349,4 @@ The 1833 note on linking also appears in English translation in Renzo L. Ricca a
 The pages 292--350 of the volume (the scan pages of the Göttingen copy, Werke V, 1867) were AI-translated from German on 15 December 2026 by Anthropic Claude Opus 5.5 at effort high, over the Anthropic Message Batches API: Gauss's manuscript note to the notice of 1813 (scan page 292); his notices of the \textit{Principia generalia theoriae figurae fluidorum in statu aequilibrii} (293--298), of the \textit{Intensitas vis magneticae terrestris ad mensuram absolutam revocata} (299--310), of the \textit{Allgemeine Lehrsätze} (311--314) and of the \textit{Dioptrische Untersuchungen} (315--318); the title of the \textit{Verschiedene Aufsätze über Magnetismus} (319--320) and \textit{Erdmagnetismus und Magnetometer} (321--350). The German source is our original-language edition of 9 December 2026 (\nolinkurl{original-language/volume-V/edition-20261209} in the repository gauss-collected-works). This draft translation retains the references to the source pages. Automated checks cover notation, numbers and footnote marks. Comparison with the scan covers selected passages. The original work is in the public domain; our translation and typesetting were produced by AI, and where any right of ours exists in them, it is dedicated to the public domain under CC0 1.0. The source files retain the positions of blank scan leaves 3, 124, 182, 200 and 320.
 \par
 %
+\GPhy{english}

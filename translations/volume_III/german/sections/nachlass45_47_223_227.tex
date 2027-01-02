@@ -142,7 +142,7 @@ So erhalten wir zum Beispiel für $\alpha=\frac12$, $\beta=\frac12$ (vergleiche 
 \]
 Den dritten Fall schließlich, in dem $\gamma$ eine positive ganze Zahl größer als eins ist, braucht man nicht gesondert zu behandeln, denn es gilt
 \[
-\begin{aligned}&F(\alpha,\beta,\alpha+\beta+1-\gamma,1-x)\\&=x^{\gamma-1}F(\alpha+1-\gamma,\beta+1-\gamma,\alpha+\beta+1-\gamma,1-x)\end{aligned}
+\begin{aligned}&F(\alpha,\beta,\alpha+\beta+1-\gamma,1-x)\\&=x^{[1-\gamma]}F(\alpha+1-\gamma,\beta+1-\gamma,\alpha+\beta+1-\gamma,1-x)\end{aligned}
 \]
 und die Umformung der Reihe $F(\alpha+1-\gamma,\beta+1-\gamma,\alpha+\beta+1-\gamma,1-x)$ für $\gamma>1$ führt von selbst auf den ersten Fall zurück.
 
@@ -178,7 +178,7 @@ Um aber eine Gleichung von ähnlicher Form wie 80 zu erhalten, setzen wir $P=(1-
 Nach dem Einsetzen dieser Ausdrücke und der Division durch $(1-y)^\mu$ ergibt sich
 \[
 \begin{aligned}[c]
-&0=P^{\prime}\{\alpha\beta-\mu(\gamma+(\alpha+\beta-1-\gamma)y+y(\mu\mu-\mu)\}\\
+&0=P^{\prime}\{\alpha\beta-\mu(\gamma+(\alpha+\beta-1-\gamma)y[)]+y(\mu\mu-\mu)\}\\
 &+\frac{\mathrm{d}P^{\prime}}{\mathrm{d}y}\{\gamma+(\alpha+\beta-1-\gamma)y-2\mu y\}(1-y)\\
 &+\frac{\mathrm{dd}P^{\prime}}{\mathrm{d}y^2}\{y-yy\}(1-y)
 \end{aligned}

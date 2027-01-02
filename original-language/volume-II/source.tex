@@ -1,5 +1,73 @@
 \def\BookRunningTitle{Theorematis arithmetici demonstratio nova}
 \input{common.tex}
+% hyphenation by the language of a passage, and nothing else: \GPhy{latin}, \GPhy{german} (old spelling), \GPhy{ngerman}, \GPhy{french}, \GPhy{english}
+% (the patterns as TeX has them at the start: a later \selectlanguage{german} may bring others, with another version of babel)
+\makeatletter\@for\GP@h:=latin,german,ngerman,french,english\do{\expandafter\let\csname GPhy@\GP@h\expandafter\endcsname\csname l@\GP@h\endcsname}
+\providecommand{\GPhy}[1]{\global\language=\csname GPhy@#1\endcsname\global\lefthyphenmin=2 \global\righthyphenmin=\ifnum\language=\GPhy@english 3 \else 2 \fi}\makeatother
+% the old spelling with th: the patterns for German would break Urt-heil, Mitt-heilung
+\AtBeginDocument{{\language=\csname GPhy@german\endcsname\hyphenation{%
+  ab-ge-theilt ab-lö-thungs ab-plat-tungs-wer-the ab-thei-len ab-thei-lun-gen ab-thei-lung ab-theilt ab-thun ab-ur-thei-lung ab-zu-thun
+  ae-gi-di-us-thurm al-ler-theu-er-ster al-ler-vor-theil-haf-te-sten al-ter-thums amt-haus-thurm amts-thurm an-der-en-theils an-dern-theils
+  an-dert-halb-hun-dert an-dre-as-thurm an-dre-as-thurms an-fangs-wer-the an-ge-ra-the-ne an-ge-ra-then an-ra-then an-thei-le an-theil an-zu-ra-then
+  an-zu-thun ans-ga-ri-us-thurm au-thor au-thor-ship aus-gangs-wer-the aus-glei-chungs-wer-the aus-glei-chungs-wer-then aus-theilt aus-wer-thung
+  azi-mu-thal-aus-deh-nung azi-mu-thal-be-ob-ach-tun-gen azi-mu-thal-be-stim-mun-gen azi-mu-thal-be-stim-mung azi-mu-thal-be-we-gung
+  azi-mu-thal-com-pass azi-mu-thal-schrau-be azi-mu-thal-un-ter-schie-de azi-mu-thal-un-ter-schie-den azi-mu-thal-zir-kel azi-mu-thal-än-de-run-gen
+  azi-mu-thal-än-de-rung azi-mu-thalbo azi-mu-thi azi-mu-thum azi-muth-re-duc-ti-on bald-thun-lichst bank-thurm be-dau-erns-wer-then
+  be-kla-gens-wer-then be-ob-ach-tungs-wer-the be-ob-ach-tungs-wer-then be-ra-then be-ra-then-den be-ra-thung be-stand-thei-le be-stand-thei-len
+  be-stand-theil be-stand-theil-chen be-stand-theils be-thei-lig-te be-thei-lig-ten be-thä-ti-gen be-thä-tigt be-ur-thei-le be-ur-thei-len
+  be-ur-thei-lun-gen be-ur-thei-lung be-ur-theilt ber-thoud blü-the blü-then bo-gen-se-cun-den-thei-le bo-gen-thei-le bo-gen-thei-len both-feld
+  both-mer brei-thaupt brocken-haus-thurm bruch-thei-le bruch-thei-len bruch-theil bör-sen-cours-wer-the ca-pi-tal-wer-the cal-cul-thei-le
+  cen-te-si-mal-ther-mo-me-ter chur-für-sten-thum claus-thor co-si-nus-thei-le com-mer-zi-en-ra-the con-fe-renz-ra-thes cur-ven-theil
+  de-ci-mal-ein-thei-lun-gen de-ci-mal-ein-thei-lung de-ci-mal-thei-le de-cli-na-ti-ons-wer-the de-mü-thi-gen-des de-mü-thi-gend
+  dich-tig-keits-wer-the dom-thurm dorf-kirch-thurm dorf-thurm drei-thei-lung drit-thei-len drit-theils durch-schnitt-werths durch-schnitts-wer-the
+  durch-schnitts-wer-then ei-gen-thum ei-gen-thü-mers ei-gen-thüm-li-che ei-gen-thüm-li-chen ei-gen-thüm-li-cher ei-gen-thüm-li-ches ei-gen-thüm-lich
+  ei-gen-thüm-lich-kei-ten ei-gen-thüm-lich-keit ei-nes-theils ei-sen-thei-le ein-ge-theil-te ein-ge-theil-ten ein-ge-theil-ter ein-ge-theilt
+  ein-thei-lung ein-wer-thi-ge ein-zu-thei-len elec-tri-ci-täts-thei-le emp-feh-lens-wer-ther emp-feh-lens-wer-thes end-wer-the end-wer-then
+  er-lö-sers-thurm er-ra-the-nen er-ra-then er-thei-len er-theil-te er-theil-ten er-theilt ex-trem-wer-the fall-thür fe-stungs-thurm flä-chen-thei-le
+  flä-chen-thei-len flä-chen-theil flä-chen-theils flüs-sig-keits-thei-le for-the-bung frei-mü-thig fried-richs-thurm fun-da-men-tal-wer-the
+  func-tio-nal-wer-the fünf-thei-lung für-sten-thum für-sten-thums ge-gen-thals-kopf ge-gen-theil ge-gen-theils ge-hei-ra-thet ge-nug-thuend ge-ra-the
+  ge-ra-the-ner ge-ra-the-wohl ge-ra-then ge-ra-then-sten ge-theil-te ge-theil-ten ge-theil-tes ge-theilt ge-ur-theilt ge-wichts-an-thei-le
+  geld-werths gen-thüm-li-chen glas-vor-ra-the gleich-wer-thi-ge go-thai-sche go-thai-schen go-tho-fre-dum grenz-wer-the grenz-wer-then grenz-wer-thes
+  gros-sen-theils grös-sen-wer-then grös-sten-theils haupt-ab-thei-lun-gen haupt-ab-thei-lung haupt-be-stand-thei-le haupt-be-stand-theil
+  haupt-ei-gen-thüm-lich-keit haupt-par-thien haupt-thei-le haupt-thei-len haupt-theil hei-lig-thum her-zog-thu-me her-zog-thum her-zog-thums
+  him-mel-thür him-mels-thür ho-fra-the hun-dert-thei-le hun-dert-thei-len hun-dert-theil hülfs-ein-thei-lung irr-thü-mer irr-thüm-lich
+  jo-han-nis-thurm kirch-thur-me kirch-thurm kirch-thurms kirch-thür-me kirch-thür-men koth-re-gen kreis-thei-lung kreis-thei-lungs-glei-chung
+  kur-für-sten-thum kur-für-sten-thums kö-nigs-thurm la-by-rin-thum lan-des-thei-le lan-des-thei-len leib-ren-ten-wer-the leib-ren-ten-wer-then
+  li-li-en-tha-lii li-li-en-thal-schen li-li-en-thals licht-theil-chen licht-theil-chens lo-bens-wer-the lo-bens-wer-then lo-cal-vor-thei-le
+  loth-fa-den loth-fa-dens loth-li-nie loth-platz luft-thei-le lüb-thee-ne mar-tins-thurm mas-sen-thei-le mas-sen-theil-chen mas-sen-theils
+  mas-sen-ver-thei-lun-gen mas-sen-ver-thei-lung mat-thi-as mat-thiae mat-thies-sen mat-thies-sens me-tall-ther-mo-me-ter mi-chae-lis-thur-me
+  mi-chae-lis-thurm mi-chae-lis-thurms mi-kro-me-ter-thei-le mi-ni-mal-wer-the mi-ni-mum-wer-the mi-ni-mum-werths mil-li-on-thei-le mis-ra-the-ne
+  mis-ra-then mit-ge-theil-te mit-ge-theil-ten mit-ge-theil-ter mit-ge-theil-tes mit-ge-theilt mit-tel-wer-the mit-tel-wer-then mit-tel-werths
+  mit-thei-le mit-thei-len mit-thei-lun-gen mit-thei-lung mit-theil-ba-re mit-theil-te mit-theil-ten mit-theilt mit-zu-thei-len mit-zu-thei-len-den
+  mu-thig mu-thig-sten mönchs-thurm möth-lich nach-thei-le nach-thei-li-ge nach-thei-li-gen nach-thei-li-ger nach-thei-lich nach-thei-lig nach-theil
+  nen-nens-wer-the nenn-wer-the no-mi-nal-wer-the no-thi-gen no-thinsk nor-mal-wer-the noth-be-helf noth-dürf-ti-ge noth-dürf-ti-gen noth-dürf-ti-ger
+  noth-dürf-tig noth-fall noth-wen-di-ge noth-wen-di-gem noth-wen-di-gen noth-wen-di-ger noth-wen-di-ger-wei-se noth-wen-dig noth-wen-dig-keit
+  noth-wen-dig-ste noth-wen-dig-sten null-wer-the nä-he-rungs-wer-the nä-he-rungs-wer-then par-thei-lich-keit par-thien path-gen pe-trus-thurm
+  per-thes pos-thu-me pos-thu-mes preis-aus-thei-lung pri-vat-mit-thei-lun-gen pri-vat-mit-thei-lung prim-thei-ler pro-por-tio-nal-thei-le
+  pro-por-tio-nal-thei-len pro-por-tio-nal-theil qua-drat-thei-le ra-the ra-the-now ra-then ra-ther rath-haus rath-haus-thurm raum-thei-len
+  rech-nungs-vor-thei-le reich-thum reich-thums ren-ten-wer-the ren-ten-wer-then rich-tungs-wer-the roth-gelb sca-la-thei-les sca-la-theil
+  sca-len-thei-le sca-len-thei-len sca-len-theil sca-len-theils schloss-thurm se-xa-ge-si-mal-ein-thei-lung sel-thon selbst-thä-tig-keit
+  si-gnal-thür-me si-gnal-thür-men si-nus-thei-le sie-ben-thei-lung ska-len-thei-le ska-len-thei-len ska-len-theil ska-len-theils
+  son-nen-ze-nith-di-stan-zen spie-gel-be-stand-thei-le spie-gel-be-stand-thei-len stadt-kirch-thurm stadt-thür-me stahl-theil-chen
+  stamm-theil-neh-mer stat-that stat-that-te stro-tha-gen struth-krug stö-rungs-wer-the stö-rungs-wer-then ta-fel-wer-the ta-fel-wer-then
+  tau-send-thei-le tau-send-thei-len tau-send-theil tau-send-theil-chen tel-wer-the ue-ber-gangs-wer-the un-ge-theilt un-par-thei-isch
+  un-ter-ab-thei-lun-gen un-ter-ab-thei-lung un-ter-thä-ni-gen un-ter-thä-ni-ges un-ter-thä-nig-stem un-ter-thä-nig-sten un-ter-thä-nig-ster
+  un-ter-thä-nig-stes un-ter-thä-nigst un-theil-ba-re un-theil-ba-ren un-theil-ba-rer un-theil-bar un-thun-lich un-ver-hei-ra-the-te
+  un-ver-hei-ra-the-ten un-vor-theil-haf-te un-vor-theil-haft un-wer-the ur-thei-le ur-thei-len ur-theil ur-theil-säus-se-rung ur-theil-te ur-theils
+  ur-theilt ver-hei-ra-the ver-hei-ra-the-te ver-hei-ra-the-ten ver-hei-ra-the-tes ver-hei-ra-then ver-hei-ra-then-de ver-hei-ra-thet ver-mu-thun-gen
+  ver-mu-thung ver-mu-thungs-wei-se ver-mö-gens-theils ver-nier-thei-lung ver-ra-then ver-suchs-wer-the ver-thei-di-gen ver-thei-di-ger
+  ver-thei-di-gung ver-thei-digt ver-thei-len ver-thei-len-de ver-thei-len-den ver-thei-lun-gen ver-thei-lung ver-thei-lungs-art
+  ver-thei-lungs-be-din-gung ver-thei-lungs-wei-se ver-thei-lungsar ver-theil-te ver-theil-tem ver-theil-ten ver-theil-ter ver-theilt ver-ur-thei-len
+  ver-wer-then viel-wer-thi-ge vor-thei-le vor-thei-len vor-theil vor-theil-haf-te vor-theil-haf-te-re vor-theil-haf-te-ste vor-theil-haf-te-sten
+  vor-theil-haf-ten vor-theil-haf-ter vor-theil-haf-tern vor-theil-haf-tes vor-theil-haf-test vor-theil-haft vor-ur-thei-le vor-ur-thei-len
+  vor-ur-theil wachs-thu-me wachs-thum wahl-wer-the welt-thei-le welt-thei-len welt-theil wer-the wer-the-paa-re wer-the-paar wer-the-ster wer-then
+  wer-then-sy-ste-me wer-ther wer-thers wer-thes werth-aus-mit-te-lung werth-be-stim-mung werth-los werth-vol-le werth-vol-les werth-än-de-rung
+  wie-der-ver-hei-ra-the-te wie-der-ver-hei-ra-then-de wien-thals-kopf win-kel-wer-the win-kel-wer-then win-kel-wer-thes win-kel-werths wit-wen-thums
+  wohl-that wohl-thä-ti-ge wohl-thä-ti-gen wohl-thä-tig wün-schens-wer-the wün-schens-wer-ther wün-schens-wer-thes zah-len-wer-the zah-len-wer-then
+  zahl-wer-the ze-ni-thal-ster-ne ze-ni-thal-ster-nen ze-nith-ab-stän-den ze-nith-be-ob-ach-tun-gen ze-nith-di ze-nith-di-stan-zen ze-nith-di-stanz
+  ze-nith-dist ze-nith-punkts zehn-tau-send-theil-chen zehn-thei-le zehn-thei-len zehn-theil zeit-ab-thei-lun-gen zeit-ab-thei-lung zeit-thei-le
+  zeit-theil-chen zeit-theil-chens zeit-wer-thes zer-thei-lung zer-theil-te zollab-thei-lun-gen zu-mu-thung zucht-haus-thurm zwi-schen-thü-ren
+  zwi-schen-wer-the ägy-di-us-thurm}}}
 \begin{document}\frenchspacing
 \frontmatter
 \input{sections/front_titles.tex}

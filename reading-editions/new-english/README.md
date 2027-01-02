@@ -107,17 +107,19 @@ The words of all originals were then compared once more with a text recognition 
 | XI.2 | 96.6 | 147 |  |  | 1 |  |
 | XII | 96.2 |  |  |  | 1 |  |
 
+In the volumes that have no list of misprints, the English and the German give the right sign in brackets where a misprint of a formula or a word is beyond doubt: in III 29 times, 21 of them after the list that Heinrich Simon published in 1887 (*Zeitschrift für Mathematik und Physik* 32, Historisch-literarische Abtheilung, pp. 99–101); in V four times (pp. 605 and 639), in VI four times (pp. 23, 79, 85 and 163), in VIII twice (the essay of 1825 on curved surfaces, Art. 8 and 11) and in IX once (p. 173).
+
 ## The misprints of the print
 
 Of the marked places in the six volumes, 1,474 really stand in the print so. Whether something is wrong there, and what is meant, was worked out a second time by ten helpers (Claude Opus 5.6 at effort high): numbers were computed again, formulas derived from the lines around them or tested with numbers, words judged from the sentence. [misprints.md](misprints.md) is their brief. We had mixed 88 invented places into their lists to see whether every line is really worked through; none of these inventions was accepted.
 
-833 of the places are misprints or slips. In 535 the print is right or the matter misleads nobody, 83 need more than a changed sign, and 23 stayed open. Places that belong together were joined, so each volume now ends with a list: the page, what is printed, what is meant and, where it is not plain, the reason. An M in the margin leads to it. The same lists are tables beside the sources, tab-separated: `misprints.tsv`, and `remarks.tsv` for statements that need a condition or a further step. The checks of the numbers added 61 entries afterwards: 20 in IV, 11 in XI.1 and 30 in XII. The comparison sign by sign added 9 more.
+833 of the places are misprints or slips. In 535 the print is right or the matter misleads nobody, 83 need more than a changed sign, and 23 stayed open. Places that belong together were joined, so each volume now ends with a list: the page, what is printed, what is meant and, where it is not plain, the reason. An M in the margin leads to it. The same lists are tables beside the sources, tab-separated: `misprints.tsv`, and `remarks.tsv` for statements that need a condition or a further step. The checks of the numbers added 61 entries afterwards: 20 in IV, 11 in XI.1 and 30 in XII. The comparison sign by sign added 9 more, and the search for earlier translations one in X.2.
 
 | Volume | Misprints and slips | Remarks |
 |---|---:|---:|
 | IV | 120 | 8 |
 | X.1 | 201 | 25 |
-| X.2 | 101 | 19 |
+| X.2 | 102 | 19 |
 | XI.1 | 103 | 11 |
 | XI.2 | 129 | 14 |
 | XII | 130 | 5 |
